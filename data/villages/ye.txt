@@ -1,0 +1,1301 @@
+YEIDA City	28.286,77.575
+YEIDA Sector 28	28.230,77.585
+YEIDA Sector 29	28.216,77.585
+YEIDA Sector 32	28.216,77.608
+YEIDA Sector 33	28.230,77.608
+Yearadka Todu	12.613,75.589
+Yeb Halla	12.719,77.594
+Yebakadmund	11.426,76.610
+Yebarhatti	16.534,74.979
+Yebbadi	14.055,75.192
+Yechabare	12.492,75.116
+Yechagam	33.987,74.752
+Yechahom	34.035,74.565
+Yechakut	33.978,74.748
+Yechali S	19.273,80.430
+Yechchagahalli	12.160,76.655
+Yechchi Nar	34.200,75.275
+Yechnad / Yechnar	33.868,75.321
+Yeda	14.998,74.195
+Yedaake Wasti	17.118,75.198
+Yedad	19.751,78.936
+Yedadalli	13.385,75.209
+Yedadka	12.604,75.133
+Yedadur	19.065,78.151
+Yedaganahalli	12.466,76.969
+Yedaguda	19.387,83.822
+Yedahaklu	13.627,74.923
+Yedahalli	12.610,76.475;12.430,76.506;12.247,76.592;12.361,76.886;12.923,77.119;13.322,78.078;13.094,78.356
+Yedakurudoddi	12.640,77.497
+Yedalbhavi	16.340,76.549
+Yedalekad	12.133,75.157
+Yedallacheruvaddipalle	13.539,79.085
+Yedallapura	16.879,77.313
+Yedamakki	13.594,74.851
+Yedamakot	21.347,79.843
+Yedamalai Ar	10.142,76.674
+Yedamale	13.557,75.016
+Yedamangala	12.706,75.437
+Yedamavina Hole	13.795,74.626
+Yedamoge	13.721,74.949
+Yedampalli	19.120,80.105;19.133,80.203;19.990,80.280
+Yedanhalli	12.707,77.047
+Yedaniur	13.279,74.790
+Yedanur	19.939,80.052
+Yedanvandlapalle	13.647,79.101
+Yedapalaiyam	13.260,80.298
+Yedapalli	18.680,77.947
+Yedapani	12.439,75.150
+Yedappalli	11.379,76.812
+Yedapudi	13.839,79.780
+Yedapur	20.574,80.314
+Yedarbail	14.531,75.028
+Yedarbuchi	21.542,79.719
+Yedarguda	17.527,78.035
+Yedasaru	13.582,74.809
+Yedasgondi	19.574,80.459
+Yedashi	19.775,78.884
+Yedatore	12.465,76.394
+Yedattur	12.822,78.907
+Yedaturu	12.138,76.304
+Yedavakunta	14.475,78.310
+Yedavalaparti	14.662,77.712
+Yedavali	15.255,77.453
+Yedavalli	14.635,79.575;17.314,79.669;16.971,79.144
+Yedavani	11.172,76.565
+Yedavare	12.519,75.863
+Yedavati	13.767,75.359
+Yedavattam	9.010,76.697
+Yedavelli	16.568,77.553
+Yedayankulam	13.395,80.309
+Yedayanpalaiyam	13.142,79.901;13.137,79.994
+Yedayapalaiyam	13.100,79.484
+Yedbuk	27.131,95.939
+Yeddal Konda	13.459,79.227
+Yeddalarevu Gamallapalem	14.414,80.166
+Yeddalarevusangam	14.506,80.016
+Yeddalavandlapalle	13.989,79.288
+Yeddaldinni	16.011,76.729
+Yeddigapalli	14.103,79.145
+Yeddikali Koppu	14.812,79.141
+Yeddu Mora	14.752,79.169
+Yedduladudem	16.118,77.713
+Yeddulanaddi	14.256,79.442
+Yeddularangadipalli	14.203,79.733
+Yeddulavandlapalle	13.929,78.381;13.950,78.411
+Yeddulavandlapalli	13.659,79.104
+Yeddulavaripalle	14.276,79.128
+Yeddulavaripalli	13.549,79.003
+Yeddumamidi	17.728,82.333
+Yeddur	19.039,78.053
+Yede	17.382,74.337
+Yede Machhindra	17.146,74.285
+Yede Nipani	16.973,74.286
+Yedegondanahalli	12.656,76.315
+Yedehalli	14.068,75.216;13.559,75.304;13.741,75.382;13.990,75.765;12.730,75.858
+Yedekop	14.522,75.021
+Yedekoppa	14.442,74.984
+Yedenalknad - Beppunad	12.169,75.787
+Yederi	13.824,74.676
+Yedeyil	12.353,75.078
+Yedeyur	12.013,76.969
+Yedgewadi	17.592,75.131
+Yedgod	14.447,75.547
+Yedijaru	12.783,75.282
+Yedipalem	18.198,83.269
+Yedira	17.031,78.003
+Yedirepalle	16.663,78.218
+Yedirepalli	16.663,78.218
+Yedirepalli Tanda	16.653,78.214
+Yeditha	16.866,81.891
+Yediyur	13.131,77.696;12.933,77.578;12.691,75.979
+Yedjal	20.556,80.509
+Yedkamhel	14.940,74.742
+Yedla Banjara	17.231,80.679
+Yedlabad	20.655,79.099
+Yedlapalli	16.226,80.806;18.602,79.863
+Yedlapet	18.941,79.547
+Yedlapur	19.794,78.765
+Yedmagondi	20.837,80.440
+Yedmara Betta	12.738,77.502
+Yedmuri Falls	12.416,76.594
+Yednad	12.607,74.992
+Yednali	13.675,74.856
+Yednir	12.520,75.073
+Yedola	17.778,76.281
+Yedpadivallia	13.222,75.134
+Yedpal Thanda Camp	18.543,77.886
+Yedpalle	18.679,77.949
+Yedpalli	19.476,79.013
+Yedrami	16.855,76.534
+Yedranga	19.086,80.163
+Yedranga Vagu	19.000,80.257
+Yedrav	17.390,75.508
+Yedrukala Tota	12.809,75.164
+Yedsalkeri	13.910,74.773
+Yedshi	18.316,75.961;19.998,78.148;20.371,77.224
+Yedsi	19.467,77.371;19.998,78.147;20.371,77.224;19.769,78.883;20.267,78.623
+Yedsi Tanda	19.462,77.373
+Yedtadi	13.493,74.779
+Yedtale Hole	12.731,75.760
+Yedtare	13.931,74.621;13.919,74.656;13.959,74.653;13.870,74.632
+Yeduchamala	17.337,75.007
+Yeduchutlakota	12.952,78.567
+Yedud	19.637,77.173
+Yedugondavanapalli	13.356,79.011
+Yedugundlapadu	15.561,80.050
+Yedugurallapalle	17.744,81.178
+Yedula	16.320,78.237
+Yedulavaripalli	14.276,79.128
+Yedullamma Lova	17.478,82.897
+Yeduluru Padu	15.223,79.834
+Yedulwada	19.323,79.313
+Yedupatturajupalem	13.778,79.898
+Yedur	18.287,77.489;13.132,77.696;12.620,75.820;12.281,75.833
+Yedur Buzurg	18.287,77.489
+Yedur Kh	18.293,77.488
+Yedur Khurd	18.293,77.488
+Yedurpalle	17.900,82.602
+Yeduru	13.330,78.512;13.240,78.684
+Yedurulanka	16.711,82.215
+Yeduruvaripalem	15.334,79.752
+Yedutla	16.358,78.174
+Yedvala	14.058,75.503
+Yedvanike	13.806,74.726
+Yedvelh	16.885,78.468
+Yedyadi Matyadi	13.572,74.796
+Yeelammaguda	17.679,78.251
+Yeerraguntapally	18.715,79.192
+Yegaon	19.554,77.438;20.736,80.029
+Yegarapalle	18.127,82.463
+Yegavamitta	14.243,80.001
+Yegavapalakur	13.329,79.064
+Yegavur	13.630,79.149
+Yeggigani Tanda	16.208,78.224
+Yegiwar	33.527,75.514
+Yegulavada	18.943,83.642
+Yegurapalem	13.727,79.071
+Yegurukandrika	14.520,80.041
+Yegutavalasa	18.644,83.405
+Yegutivalasa	18.645,83.405
+Yeguva Bondapalli	18.263,82.490
+Yeguva Burujuvada	18.611,84.039
+Yeguva Cherlo Palle	15.894,78.966
+Yeguva Jadupalli	18.702,84.208
+Yeguva Kiduvai	18.875,83.781
+Yeguva Kincholda	18.296,82.501
+Yeguva Kotaparthi	18.263,83.159
+Yeguva Machireddi Palle	13.553,78.565
+Yeguva Mendangi	18.684,83.125
+Yeguvabalijapalem	14.276,80.077
+Yeguvaballeru	18.866,83.751
+Yeguvaboodi	18.238,83.136
+Yeguvaganjaibhadra	18.649,83.038
+Yeguvaguntativandlapalle	13.634,79.114
+Yeguvajangampalli	13.696,79.040
+Yeguvamanda	18.961,83.610
+Yeguvamaredupalle	13.257,79.031
+Yeguvamasapalli	13.185,79.153
+Yeguvamoravaripalli	13.666,79.020
+Yeguvamukkavaripalli	14.063,79.286
+Yeguvanampalli	13.422,79.002
+Yeguvapalem	13.727,79.071;13.677,78.825
+Yeguvapalle	13.529,78.650
+Yeguvapalli	13.626,79.063
+Yeguvapatti	18.172,82.943
+Yeguvapeta	17.887,83.450
+Yeguvarajulapalle	13.742,79.123
+Yeguvarallaplle	14.592,79.315
+Yeguvarayavalasa	18.430,83.207
+Yeguvavutukurulavandlpalle	13.695,79.016
+Yeguvurayavalasa	18.431,83.210
+Yehal	34.173,74.884
+Yehala	19.853,77.642
+Yehel	19.853,77.642
+Yeheldari	19.925,77.489;19.841,77.304
+Yehiapur	26.149,85.396
+Yehlegaon Hatkar	19.842,77.303
+Yehugulacheruvumitta	12.930,78.544
+Yei	26.468,95.004
+Yejarkal Betta	12.553,77.369
+Yejgaon	19.979,79.699
+Yekalavya Nagar	15.676,79.849
+Yekamba	21.174,78.295;20.656,78.347;20.386,77.418;20.074,77.341;19.546,78.022
+Yekambi	18.160,76.294
+Yekambi Tanda	18.156,76.311
+Yekambiwadi	18.184,76.291
+Yekanchi	17.468,76.953
+Yekashipura	13.258,77.514
+Yekatapuram	16.152,77.926
+Yekdaria Kalan	27.084,80.842
+Yekdaria Khurd	27.070,80.839
+Yekgharpadli	20.216,75.373
+Yekhalaspur	16.762,77.468
+Yekhum	26.150,94.235
+Yekiv	17.738,73.845
+Yekkala	19.023,84.574
+Yekkambi	14.697,74.915
+Yekkanchi	16.537,76.957
+Yekkaru	12.998,74.880
+Yekkegondi	13.817,75.971;14.225,76.040
+Yekkele Gudde	12.967,75.403
+Yekkeri	15.832,75.143
+Yekkundi	15.816,75.028
+Yekkurti	17.600,79.069
+Yeklara	21.291,79.698;21.014,78.185;20.422,77.538;20.259,77.539;20.888,77.154;20.853,77.099;18.221,77.441
+Yeklaspur	18.559,77.813;21.327,77.465;14.634,75.735;18.247,79.284
+Yeklaspur Camp	18.546,77.817
+Yekodi	21.148,79.937;20.490,79.086;21.453,80.021
+Yekoditola	21.463,80.010
+Yekola	18.549,73.364
+Yekollu	13.809,79.937
+Yekona	20.254,78.924
+Yekondi	16.559,74.229
+Yekondi Lohara	18.022,76.561
+Yekopalli	14.863,78.645
+Yekpal	20.716,77.916
+Yekrajpur	34.063,74.821;13.145,77.820
+Yeksi	28.239,94.988
+Yekulaspur	16.545,77.715
+Yekunam Puram	15.217,79.228
+Yekuni	11.468,76.686
+Yekurli	20.587,78.694;20.247,78.661
+Yekuvuru	18.854,84.578
+Yekwapalli	16.932,78.162
+Yekya Thanda	17.768,78.385
+Yel	33.518,75.524
+Yela	19.079,79.899
+Yelabara	20.238,78.313
+Yelaccher	11.563,76.244
+Yelachagere	12.017,76.657
+Yelachenahalli	12.902,77.571
+Yelachikatte	12.632,77.426
+Yelachil	19.516,80.156;19.081,79.898
+Yelachodi	12.321,76.461
+Yelachvadi	12.937,77.121
+Yeladahalli	12.584,76.065;12.837,76.380;12.796,76.460
+Yeladevar Halla	13.403,77.335
+Yeladoddi	16.356,76.935
+Yeladodi	14.100,74.865
+Yeladumakki	14.015,74.830
+Yelagadapa	19.048,78.732
+Yelagal	13.928,75.191
+Yelagalagadda	17.992,80.329
+Yelagalammakunta	14.578,80.083
+Yelagamanuvalasa	18.492,83.087
+Yelagatavalli	12.708,76.141
+Yelagatti	16.267,76.739
+Yelageri	14.490,75.251
+Yelagi	17.329,75.547
+Yelagiri	12.589,78.632;12.544,78.586
+Yelagiri Hills	12.581,78.644
+Yelagodagi	13.230,75.661
+Yelagunda	13.148,76.115
+Yelahalli	12.056,76.526
+Yelahanka	13.101,77.596
+Yelaigudem	17.832,79.884
+Yelajita	13.848,74.707
+Yelakalabandam	17.879,80.491
+Yelakalagudem	17.491,80.859
+Yelakalapeta	18.298,83.604
+Yelakamanipalli	13.537,79.109
+Yelakanur	12.541,75.910
+Yelakatturu	13.376,79.677
+Yelakaturuvandlapalli	13.691,79.059
+Yelakeli	20.816,78.591
+Yelakki	13.839,74.729
+Yelakundli	14.308,74.990
+Yelakurru	16.269,81.036
+Yelala	18.719,79.660
+Yelamagudem	16.584,78.895
+Yelamanchili	17.550,82.854;18.489,84.154;18.530,83.992
+Yelamanchipadu	14.609,79.910
+Yelamanchiputtugu	18.960,84.643
+Yelamandiyam	13.614,79.514
+Yelamanipalle	13.539,79.116
+Yelamapalli	18.815,79.347
+Yelamb	18.230,75.823;18.794,75.826
+Yelambghat	18.794,75.827
+Yelampalli	13.458,74.802;18.399,79.589
+Yelamuru	13.097,78.971
+Yelamutturu	12.018,76.343
+Yelamwadi	17.952,75.650;18.059,76.736
+Yelanagaram	12.935,78.440
+Yelandur	12.046,77.030
+Yelanduru	12.046,77.031
+Yelangalpatti	12.297,78.127
+Yelangavalsa	18.923,83.300
+Yelapne	18.698,74.540
+Yelapprommuttan Mudi	10.119,76.937
+Yelapur	17.069,74.008;19.653,78.970
+Yelapura	13.266,77.057
+Yelasagaram	18.376,79.484
+Yelasangi	17.386,76.458
+Yelasapura	12.816,76.207
+Yelasi	14.379,75.045
+Yelatturdibba	15.781,80.874
+Yelaturu	13.089,74.839
+Yelava	14.152,75.036
+Yelavadhalli	14.540,75.472
+Yelavadi	13.330,79.616
+Yelavalli	14.003,75.450;12.499,77.355
+Yelavare	13.262,76.231
+Yelavarru	16.090,80.644
+Yelavati	13.919,75.630
+Yelavi	17.202,75.313;17.045,74.512
+Yelawali	19.039,73.553
+Yelawanti	17.352,76.700
+Yelayanellur	13.027,79.252
+Yelayudampalaiyam	11.036,77.878
+Yelbarga	15.615,76.012
+Yelbong	26.938,88.571
+Yelburga	15.615,76.013
+Yelchang	33.917,76.867
+Yelchanpalli	17.923,78.813
+Yelda	18.807,76.347
+Yeldandapahad	16.907,79.188
+Yeldara	18.612,77.085
+Yeldari	19.716,76.725;19.925,77.488;16.989,75.188;18.789,76.818
+Yeldari Tanda	18.815,77.036
+Yelde	18.451,79.260
+Yelderwadi	18.789,76.817
+Yeldur	14.113,74.920
+Yeldurthy	17.905,78.372
+Yeldurti	17.907,78.372
+Yele Muddanahalli	12.573,76.307
+Yelebethuru	14.489,75.945
+Yelechakanahalli	12.504,76.793
+Yelegalale	14.133,75.050
+Yelegaon	19.221,77.384;19.114,77.712
+Yelegaon Gawali	19.554,77.291
+Yelegaon Solunke	19.603,77.078
+Yelegaon(T)	19.589,77.453
+Yelehundi	12.118,76.232
+Yelekere	12.468,76.642
+Yelekudligi	15.845,76.692
+Yelellavarilanka	16.048,80.820
+Yelempalem	16.011,80.777
+Yeleru	17.625,80.903
+Yeleru River	17.509,81.951
+Yeleru Vagu	17.729,81.995
+Yelesar	14.448,74.845
+Yeleswaram	17.287,82.105
+Yeletotadakoppal	12.730,76.917
+Yelgach	14.865,75.512
+Yelgadap	19.048,78.732
+Yelgalaguda	17.096,79.037
+Yelgandla	16.591,77.674
+Yelgaon	17.129,74.027
+Yelgaon Dam	20.483,76.203
+Yelgapalli	17.429,77.321
+Yelgatur	18.926,78.433
+Yelgeguttatanda	17.842,78.150
+Yelgod	16.849,76.629
+Yelgoi	17.984,77.700;17.770,77.642
+Yelgonda	18.896,79.058
+Yelgonda Guda	17.137,78.121
+Yelgu Metta	18.401,81.467
+Yelgumetla	18.835,79.092
+Yelgunda	20.434,77.918
+Yelgundi	16.274,76.469
+Yelgur	17.879,79.738
+Yelgur Rangapeta Tanda	17.848,79.746
+Yeli	19.036,77.454;18.227,76.650;19.771,77.225;19.524,76.902;17.861,76.539;20.816,78.591
+Yeli Tanda	19.164,76.002
+Yelichetladibba	15.781,80.873
+Yelige	14.113,74.815
+Yelihond	14.892,74.733
+Yelikatta	17.164,79.104
+Yelimale	12.600,75.477
+Yeliminedu	17.145,78.594
+Yelimineti Vagu	17.192,78.626
+Yelinje	13.085,74.872
+Yelival	15.175,75.192;14.895,75.108;14.409,75.499
+Yeliya	12.988,75.074
+Yeliyur	12.990,76.332
+Yeliyuru	13.259,77.764
+Yeljal	16.819,78.362
+Yelka Guda	17.351,78.228
+Yelkal	17.849,78.580
+Yelkanti	18.805,79.575;17.850,78.581
+Yelkanur	18.009,81.834
+Yelkanur Konda	18.022,81.846
+Yelkanurguda	18.018,81.875
+Yelkapalle	19.270,79.763
+Yelkapalli	18.949,79.209;18.216,79.297
+Yelkatur	17.988,78.891;18.845,79.171;18.062,78.921
+Yelkaturti	18.101,79.449
+Yelkazari	21.239,79.821
+Yelkepalli	19.348,79.855
+Yelkesram	18.813,79.707
+Yelkeswar	18.699,80.006
+Yelkewadi	16.261,74.242
+Yelki	19.576,77.382;21.107,77.564
+Yelkicherla	16.626,78.116;17.075,78.084
+Yelkodu	14.133,74.823
+Yelkotge	14.285,74.589
+Yelkur	16.098,77.762
+Yelkurthi	17.971,78.074
+Yelkurti	17.972,79.438;17.996,79.746
+Yella Puram	16.809,79.677
+Yellabotharam	18.207,79.369
+Yelladerupalem	14.160,80.099
+Yellagarani	12.935,78.442
+Yellagaripalle	14.674,79.022;14.580,79.090
+Yellagaripalli	14.675,79.020
+Yellagiri	17.268,78.840
+Yellagonda	16.088,78.099
+Yellaguda	17.625,78.665
+Yellaiguda	17.859,78.816
+Yellaipally	18.236,78.914
+Yellaisharam	16.478,79.212
+Yellaiyapalli	18.236,78.915
+Yellakkapet	18.850,79.762
+Yellakona Bodu	14.426,79.285
+Yellakonda	17.440,78.037
+Yellakurti	17.970,78.074
+Yellam Kottur	12.711,77.882
+Yellama Gadda Thanda	17.552,77.932
+Yellama Gudibanda	13.835,78.739
+Yellamagudda	15.756,75.153
+Yellamalai	11.400,76.501
+Yellamanaidukandigai	13.340,79.751
+Yellamanda	13.799,79.044;16.185,80.054
+Yellamanigudem	16.831,79.053
+Yellamannumalai	11.269,76.458
+Yellamanur	9.552,78.646
+Yellamarajupalli	13.218,79.155
+Yellambai	17.269,78.849
+Yellambai Tanda	16.883,77.808
+Yellambalasi	13.572,76.107
+Yellamdoddi	16.112,77.552
+Yellamkunta	18.496,78.164
+Yellamla	17.701,79.113
+Yellamma Gutta	18.661,78.853;18.233,78.950
+Yellamma Thanda	17.068,78.752
+Yellammadevi Temple	16.045,77.102
+Yellammaguda	19.337,78.541
+Yellammagudem	17.079,79.502;17.679,78.250;17.231,79.611
+Yellammajalu	18.179,78.936
+Yellampalle	13.794,78.565;14.045,78.171;13.610,79.217;13.376,79.090;13.348,79.012;17.986,78.032;13.273,78.716
+Yellampalli	18.822,79.402;17.984,78.034;16.400,77.671;13.744,77.842;13.482,79.044
+Yellampet	17.683,78.490;17.454,79.862;14.387,79.206
+Yellampeta	18.403,78.498
+Yellamwadi	18.433,76.798
+Yellan Guddai	12.206,77.652
+Yellanalli	11.378,76.744
+Yellanarsupalli	18.325,78.925
+Yellanda	17.793,79.591
+Yellandu	17.592,80.322
+Yellanhalli	11.378,76.745
+Yellanigudem	17.410,79.920
+Yellanki	17.292,79.024
+Yellankivaripallle	13.550,79.091
+Yellanur	14.702,78.069
+Yellanuru	13.799,79.723
+Yellapalle	19.099,78.369
+Yellapalli	14.551,79.716;14.888,79.040
+Yellapatar	19.262,79.048
+Yellapeta	17.230,82.503;18.294,84.007
+Yellapetty	10.128,77.209
+Yellapgonda	18.307,78.444;18.032,78.001
+Yellapoor	18.029,78.197
+Yellappagudem	17.585,81.054
+Yellappakunta Thanda	17.002,79.730
+Yellappudur	11.167,77.895;11.018,77.830
+Yellapur	14.963,74.712;16.694,79.355;18.912,77.679;18.227,78.711;18.083,79.499;17.697,78.243;19.653,78.970;18.686,79.112;16.632,79.182;18.234,78.140;14.938,74.851;15.118,75.102;14.698,75.174;14.834,75.382;14.523,75.301;14.987,75.543
+Yellapur Ku	19.642,78.966
+Yellapur Thanda	16.687,79.353
+Yellapura	14.138,75.490;13.109,77.117
+Yellapuram	17.761,80.388;17.710,80.291;17.492,81.924;19.060,78.684;18.174,78.234;18.029,78.197
+Yellapuram Vagu	17.823,79.955
+Yellaram	17.678,77.911;18.357,77.771;19.385,79.267;18.285,78.159;19.018,80.250;19.517,79.882;18.939,79.172
+Yellare	13.373,74.969
+Yellareddi	18.195,78.012;18.375,78.654
+Yellareddi Bhavi	16.680,78.785
+Yellareddi Palle	18.169,78.263
+Yellareddigari Palle	13.973,78.891
+Yellareddiguda	17.431,78.443;17.490,78.574
+Yellareddigudem	17.162,79.209;17.738,79.260
+Yellareddikandigai	13.310,80.214
+Yellareddipalle	14.549,78.621;14.219,79.143;18.375,79.905;18.299,79.607
+Yellareddipalli	18.568,78.297;18.168,78.263;18.299,79.607
+Yellareddipallii	14.221,79.145
+Yellareddipet	19.154,78.390;18.371,78.310;18.029,78.763
+Yellareddipeta	14.655,79.144;18.029,78.763
+Yellareddyguda Thanda	17.760,78.242
+Yellareddypalle	18.262,79.982
+Yellareddypally	18.568,78.297
+Yellareddypet	18.376,78.655
+Yellargiri	17.267,78.841
+Yellargot Betta	12.409,75.333
+Yellaribayalu	13.485,78.578
+Yellarthy	15.479,77.126
+Yellasamudram	13.339,79.700
+Yellasiri	13.941,80.021
+Yellavahalli	13.293,77.823
+Yellavajjulapalle	14.116,79.573
+Yellavaram	17.428,82.031;17.909,82.296
+Yellavarimeraka	16.364,81.622
+Yellavathula	15.343,78.606
+Yellawaram	18.285,78.159
+Yellawat	18.921,77.864
+Yellayapalem	14.538,79.952
+Yellayapalle	14.063,79.303
+Yellayyagudem	17.052,79.519
+Yellayyapuram	18.702,84.159
+Yellebettu	13.255,75.004
+Yelledoddi	12.543,77.084
+Yellepalli	13.168,79.227
+Yellettu	13.255,75.010
+Yelli	18.474,76.368
+Yelliahpalle	19.406,78.394
+Yellikal	16.604,78.531
+Yellithemarathur	12.749,78.995
+Yellivayal	11.731,76.283
+Yelloor	13.813,74.771
+Yellori	18.205,76.391
+Yelloriwadi	18.226,76.400
+Yellorubayalu	13.485,78.578
+Yellovarsi	13.131,78.933
+Yellow Estate	10.369,76.957
+Yellow Temple	27.575,77.695
+Yellow Tower	34.123,75.728
+Yellu Guda	19.281,78.814
+Yellugaripalle	14.173,79.218
+Yellugaripalli	14.528,79.072;14.171,79.217
+Yellugere	13.709,75.774
+Yellukuru	12.030,76.950
+Yellupally	18.073,78.896
+Yellupet	18.037,78.010
+Yellur	16.118,78.346;19.269,79.783;18.786,77.378;13.176,74.801;14.842,75.136
+Yellur Halla	13.105,75.368
+Yelluri	18.206,76.390
+Yellurkanda	13.122,75.395
+Yellurmane	13.819,74.777
+Yellurupad	15.017,80.000
+Yellutla	13.835,78.585
+Yelmakanna	17.915,78.234;17.090,78.958
+Yelmalla	18.824,78.161;18.997,78.292
+Yelmanaid	17.241,79.024
+Yelmar	17.400,75.106
+Yelmudi	12.756,75.207
+Yelnur	18.046,76.810
+Yelodi	20.920,80.150
+Yelonawadi	18.323,73.387
+Yelpatti	15.994,74.785
+Yelpur	18.765,78.395
+Yelreddypally	17.087,77.823
+Yelsanpalle	16.858,77.546
+Yelsatthi Thanda	16.691,77.337
+Yelsettipalle	18.399,80.359
+Yelthurlapalle	18.305,79.901
+Yeltora	19.891,76.754
+Yeltur	21.345,79.056
+Yeluduru	18.042,83.576
+Yelugar	14.505,74.809
+Yelugodu	18.554,79.260
+Yelugomora	14.246,79.464
+Yelugu Gutta	17.586,80.860
+Yeluhundi	12.170,76.280
+Yelupugonda	18.032,78.000
+Yelur	16.942,74.268;16.926,73.924;18.777,77.378;15.782,74.518
+Yelurdevaru	12.641,75.589
+Yeluruvapalle	15.264,79.415
+Yeluruvaripalle	15.264,79.415
+Yeluvahalli	13.293,78.188
+Yelvade	16.533,74.082
+Yelvadikovur	13.975,74.577
+Yelvalli	14.499,74.464
+Yelvan	16.854,73.822;20.637,77.159
+Yelvatti	15.256,75.486;14.864,75.137
+Yelvewasti	17.068,74.111
+Yelvi Halla	15.660,75.407
+Yelwadi	16.796,73.891
+Yelwan	16.865,73.834
+Yelwarthy	17.429,78.145
+Yelwarti	17.429,78.145
+Yelwat	18.074,76.571
+Yemai Tanda	18.168,75.938
+Yemai Wasti	18.448,75.488
+Yemaikunta	19.506,78.657
+Yemajipuram	16.946,78.251
+Yemajipuram Tanda	16.948,78.236
+Yemalaswaminattam	13.183,79.958
+Yemali	19.503,80.280
+Yemampalaiyam	11.512,77.706
+Yemanal	16.456,76.998
+Yemanapalli	18.540,80.049
+Yemanpura	26.536,78.439
+Yemapadu	14.412,78.354
+Yemarach	33.731,74.995
+Yemaravalli	13.783,75.158
+Yembaigollagudem	17.070,79.032
+Yembuk Col	30.735,79.137
+Yembung	28.165,95.043
+Yemehatti	15.986,74.303
+Yemgirwadi	18.858,76.906
+Yemihatti	16.194,76.087;15.986,74.302
+Yeminadivandlapalem	15.892,80.735
+Yeminenivaripalem	16.043,80.663;15.892,80.735
+Yemjal	17.565,78.523
+Yemkonda Mora	14.458,79.148
+Yemkunta	17.489,78.231
+Yemkur	19.158,78.085
+Yemlapalli	18.277,79.611
+Yemmaikaimund	11.426,76.613
+Yemmanuru	14.117,79.208
+Yemmavipuzha	11.204,76.500
+Yemmedoddi Kaval	13.527,75.892
+Yemmeganur	14.050,76.243
+Yemmehatti	14.365,76.158;13.971,75.712
+Yemmekatte Koppal	12.485,76.141
+Yemmemadu	12.321,75.650
+Yemmiganur	15.768,77.482
+Yemmignur	14.565,75.234
+Yemnur	18.791,79.307
+Yempa Konda	17.637,82.117
+Yempad Thanda	16.847,77.279
+Yempalli	17.525,77.386;19.390,79.503
+Yemsing	28.104,95.005
+Yemul	33.379,75.294
+Yemulonipalle	16.297,77.720
+Yemulonivihar	16.954,78.494
+Yenad	19.889,79.075
+Yenada	21.256,78.123
+Yenadinayudukhandigai	13.327,79.620
+Yenadipalle	14.290,80.127
+Yenagandi Tanda	17.198,78.848
+Yenagi	15.758,74.962
+Yenagodi	21.605,79.894
+Yenagudde	13.287,74.752
+Yenagulamadugu	17.052,78.317
+Yenak	19.865,79.077
+Yenaki	17.580,75.629;18.327,77.099
+Yenakpalli	18.095,77.649
+Yenalaya	18.952,80.022
+Yenamadala	16.787,80.793
+Yenamadalavandlapalli	14.194,79.161
+Yenamadurru	16.489,81.528
+Yenamalachintala	14.758,78.085
+Yenapur	19.823,79.825
+Yenas	20.689,77.873;21.860,78.177
+Yenbodi	19.815,79.453
+Yenchawada	18.756,80.516
+Yencherla	16.341,78.312
+Yenda	19.440,78.733;19.544,78.126
+Yendabatl	16.474,78.181
+Yendabatla	16.501,78.329
+Yendabetla	16.501,78.329
+Yendabhadra	19.001,83.355
+Yendagandi	16.765,81.982
+Yendaguda	18.515,82.500
+Yendala	18.947,77.608
+Yendali	20.876,77.464
+Yendamuru	16.850,82.130
+Yendapalle	17.466,81.915;17.612,82.651
+Yendapallevaripalli	13.645,79.045
+Yendapalli	14.042,78.688;18.773,79.183
+Yendapallivandlapalle	13.648,79.074
+Yendavandlapalli	13.648,79.073
+Yendayar	9.618,76.889
+Yendli	20.876,77.464
+Yendra Palle	16.113,79.322
+Yendrial	18.279,78.235
+Yendupalli	15.928,77.700
+Yenduva	18.352,83.661
+Yenduvapeta	18.373,83.661
+Yenechawadi	16.182,74.435
+Yenegur	17.855,76.444
+Yenegurwadi	17.845,76.450
+Yenekal	12.669,75.559
+Yenekal Hole	12.705,75.554
+Yenepalli	14.718,79.220
+Yenepar	19.489,78.982
+YenetiKotturu	18.462,84.073
+Yengada	20.401,80.173
+Yengadi	21.982,75.446
+Yengal	17.819,79.739
+Yengalguda	17.217,78.706
+Yengalgudam	17.218,78.707
+Yengalkheda	20.530,80.291
+Yengamarri	15.298,77.791
+Yenganayakunipalem	16.833,80.280
+Yengaon	20.882,76.067;20.994,76.571;21.104,78.394
+Yengaraba	19.082,83.880
+Yengayyagaripalli	14.368,78.115
+Yengewadi	18.238,77.069
+Yengil	27.389,93.021
+Yengji	27.333,93.017
+Yenglampet	18.719,79.077
+Yenglapur	18.792,78.974;18.808,79.010
+Yengondla	17.919,78.088
+Yengundi	18.238,77.484
+Yengupara	18.806,81.544
+Yengur	34.242,74.701
+Yenhama	34.253,74.763
+Yeni	21.441,78.583;21.292,77.459
+Yeni Chal	12.294,75.399
+Yenigalathoddi	12.708,78.163
+Yenigamarri	15.298,77.791
+Yenigandla	17.920,78.090
+Yenikabanda	19.132,80.093
+Yenikapadu	15.512,79.874
+Yeniki Thanda	16.401,78.116
+Yenimireddivaripalle	15.385,79.644
+Yenka	19.435,78.764
+Yenkammaguda	17.226,78.110
+Yenkampalli	18.088,78.082;18.545,78.981
+Yenkampeta	16.247,77.832
+Yenkanchi	16.866,76.350
+Yenkannaguda	17.337,78.043;17.166,78.341
+Yenkapalle	17.197,77.545;17.324,78.311
+Yenkapalli	17.385,78.137;18.667,80.050
+Yenkatapalem	16.513,80.552
+Yenkatapalle	13.038,78.524
+Yenkatapur	17.848,78.591;16.984,77.371;17.494,78.504
+Yenkatapuram	16.918,77.689;16.269,77.562;18.649,78.304
+Yenkatesapuram	12.698,77.828
+Yenkathala	17.499,77.942
+Yenkatraopalli	18.706,79.533
+Yenkatraopet	17.986,78.683
+Yenkattur	12.464,78.453
+Yenkemori	18.144,77.628
+Yenkepalle	17.801,77.818;17.423,77.768;17.311,77.973;17.153,77.635;18.667,80.047;17.324,78.311
+Yenkepally	17.385,78.137
+Yenkeypally	17.502,77.855
+Yenkuvarigudem	17.206,81.160
+Yenmadi	12.841,75.264
+Yenmakaje	12.650,75.093;12.687,75.106
+Yenmalanpalli	16.298,77.720
+Yenmangandla	16.884,78.033
+Yenmireddipalle	15.385,79.644
+Yenmuru	12.681,75.443
+Yennahole	13.299,74.986
+Yennamajalu Bailu	12.686,75.534
+Yennaram	17.429,77.755;17.322,79.205
+Yenne Hole	14.110,74.874;13.319,74.959;12.152,76.723
+Yennegodlu	13.920,75.236
+Yennehole Koppal	12.432,76.648
+Yenneholerangan Betta	12.786,76.270
+Yennekoppa	14.544,75.206
+Yennihosahalli	14.546,75.731
+Yennur	13.297,77.917
+Yenoda	20.803,79.655
+Yenoli	20.469,79.596;20.421,79.753
+Yenoli Balapur	20.421,79.754
+Yenoli Tanda	19.664,76.710
+Yenor	20.489,78.827
+Yenora	19.485,76.167;20.489,78.828;20.803,79.655
+Yenorawadi	19.511,76.187
+Yenpe	17.110,74.035
+Yenpura	18.497,77.738
+Yenragunta	14.308,79.914
+Yensa	20.311,79.021
+Yenteru River	17.274,78.300
+Yentula Tanda	17.577,79.504
+Yenugakondayapalli	13.362,79.207
+Yenugonda	16.756,78.038
+Yenugu Tuni	17.589,82.886
+Yenugubayalu	17.996,82.098
+Yenugula Tanda	17.983,79.936
+Yenugulabhavi	14.826,80.038
+Yenuguladhari	17.181,79.172
+Yenugulavaripalem	16.023,80.761
+Yenugumidi Thanda	17.162,78.383
+Yenuguntapalli	14.292,79.504;13.222,79.047
+Yenugurai	18.348,82.544
+Yenuguvanilanka	16.448,81.755
+Yenuguwada	13.966,79.761
+Yenuguwanigudem	17.356,78.818
+Yenulu Buchahammapeta	18.616,83.390
+Yenulu Buchchammapeta	18.616,83.391
+Yenumaladoddi	14.383,77.111
+Yenumalamandai	12.198,77.977
+Yenumalapalle	14.144,77.817
+Yenumalnadd Mora	14.481,79.159
+Yenummulavaripalle	13.492,79.122
+Yenumulavandlapalle	13.708,78.517;13.616,78.533
+Yenumulavaripalli	13.491,79.121
+Yenumuldvaripalle	13.718,79.172
+Yenumulutimmapalli	12.961,78.460
+Yenumuluvandlapalli	13.718,79.171
+Yenupamla	17.216,79.670
+Yenur	13.012,75.144
+Yenvihira	21.242,78.774
+Yenwa	21.343,78.596
+Yeoda Bk	20.998,77.236
+Yeola	19.618,76.092;20.043,74.488
+Yeoli	20.084,79.998
+Yeonoli	20.469,79.596
+Yeoor	19.234,72.946
+Yeori	18.569,77.093
+Yeota	20.656,77.080;20.279,75.951;21.142,77.493
+Yeoti	18.965,77.804;19.813,78.755;20.589,77.930;18.619,77.409;20.362,78.844;20.356,78.682
+Yepakuppam	13.495,79.324
+Yepal Madhavaram	16.776,79.932
+Yepalagudem	16.734,79.465
+Yepalapalli	18.578,79.672
+Yepalgudem	19.241,79.444;18.960,79.158
+Yepatavoddepalleyarpalle	14.236,79.236
+Yepela Singaram	16.862,79.912
+Yepiligunta	14.775,79.318
+Yepur	17.201,78.991;17.294,79.737
+Yepuru	14.256,79.517
+Yera	12.814,75.429
+Yera Vagu	19.334,79.545
+Yerabali	18.028,79.351
+Yeraballe	16.143,77.903
+Yerachelake	12.871,75.822
+Yerad	20.628,77.989;20.337,78.253
+Yeradahankalu	13.580,75.852
+Yeraddlabonda	17.592,82.097
+Yeradipalem	14.104,79.882
+Yeradka	12.618,75.577
+Yeradu Gutta	18.594,78.640
+Yeradubadali Halla	12.012,76.160
+Yeragadda	19.075,80.108
+Yeragalla	17.243,80.742
+Yeragam	18.533,83.966
+Yeragamballi	12.022,77.061
+Yeraganahalu	14.168,75.535
+Yeragandlapalli	16.961,78.822
+Yeraganhal	13.844,75.577
+Yeragaru	14.204,74.767
+Yeragatipalli	14.012,80.073
+Yeragoti	16.373,76.676
+Yeraguntapalli	16.702,78.760
+Yeragutta	19.299,79.282
+Yerahalli	14.559,76.483
+Yeraiyursamudram	11.207,78.890
+Yerajerla	15.453,80.005
+Yerakalapalem	16.277,80.572
+Yerakalapeta	18.343,83.766
+Yerakannamdora Seetharamapuram	18.165,83.285
+Yerakapuram	17.392,82.300
+Yerakarayapuram	18.580,83.699
+Yerakayyapeta	18.568,84.145
+Yerakunta	19.298,79.722
+Yerala	21.317,77.995
+Yerali (New)	20.894,76.468
+Yeramarasa	16.260,77.353
+Yeramasal	16.415,76.994
+Yeramchiwadi	18.968,73.600
+Yeramnar tola	19.338,80.311
+Yerampatti	12.021,78.028
+Yeramras	16.203,77.023
+Yerand	20.285,77.170;20.629,77.990
+Yeranda	19.967,77.546;20.611,77.137;20.285,77.170;21.306,78.494
+Yerandai Sararkudi	8.367,77.822
+Yerandeshwar	19.854,76.354
+Yerandgaon	20.991,77.188;20.653,78.758;20.044,78.338;20.765,77.868;21.328,78.973
+Yerandi	18.258,76.581;20.740,80.051;20.596,80.229;20.874,80.068;20.868,80.171;20.265,80.223;16.412,76.842;19.967,77.546
+Yerandol	16.052,74.179
+Yerandpe	16.251,74.057
+Yerandwane	18.506,73.830
+Yerangaon	20.633,78.229;21.048,78.811;20.458,78.700
+Yeranhalli	12.562,77.474
+Yeranipaya	12.496,75.159
+Yeranpalya	12.974,77.238
+Yeranwadi	20.542,78.732
+Yerapuram	19.449,79.591
+Yeraram	18.117,78.034
+Yerattangal	12.951,78.825
+Yerawada	18.559,73.895
+Yerayalapalle	14.480,78.459
+Yerba	27.963,93.565
+Yercaud	11.785,78.208
+Yercaud Hills	11.788,78.240
+Yerdal	15.777,74.794
+Yerdanur	17.613,78.163
+Yere Belari	15.539,75.707
+Yere Beleri	15.539,75.707
+Yerebailu	15.048,74.928
+Yerebudihal	15.204,75.381
+Yerebudihala	15.205,75.381
+Yeregara	16.070,77.414
+Yeregudda	16.379,76.752
+Yerehalli	13.823,75.733
+Yerekatte	14.206,75.416
+Yerekoppa	14.018,75.494
+Yerendeshwar	19.298,76.956
+Yergaon Alias Belgaon	19.967,79.669
+Yergara	16.070,77.413
+Yergatla	18.908,78.487
+Yergavan	19.687,79.016
+Yergawanguda	19.691,79.024
+Yergi	18.451,77.564
+Yergipalli	17.633,78.048
+Yergodi	16.286,76.487
+Yergop	15.893,75.656;15.811,74.744
+Yerguddi	15.851,74.746
+Yergunti	16.199,76.441
+Yerguppi	15.309,75.312;14.274,74.529
+Yeri Konda	13.321,79.343
+Yerideo	29.686,79.738
+Yerigenahalli	13.400,76.364
+Yerigiri	15.734,77.205
+Yerik	28.008,93.567
+Yerikal Gudde	13.066,75.454
+Yerikalapudi	16.284,80.632
+Yerikambattu	13.440,79.581
+Yerikela Naddi	14.282,79.450
+Yerikelareddipalem	14.745,79.811
+Yerikilur	12.298,78.203
+Yerikinjedi	13.206,79.408
+Yerikinjeri	13.211,79.424
+Yerikisela Bodu	16.404,79.812
+Yerikop	15.398,75.001;14.978,75.171
+Yerikuppam	12.640,79.260
+Yerikuppi	14.597,75.582
+Yerimopo	28.033,88.473
+Yerinarayanpur	15.316,75.296
+Yerinjeriadka	12.523,75.130
+Yeriyal	12.525,74.973;12.480,75.111
+Yerjanti	16.318,76.709
+Yerka (Dhite)	21.333,78.561
+Yerkadahalla	11.370,76.930
+Yerkadi	20.650,80.360
+Yerkanganti	18.840,78.733
+Yerkar	20.344,80.369
+Yerkartola	20.353,80.360
+Yerkheda	20.471,79.148;20.566,79.394
+Yerkhera	21.216,79.185
+Yerkireddipalem	17.556,83.028
+Yerla	21.317,77.995;21.459,78.484;21.208,78.966;20.318,78.731;17.229,74.356;21.333,78.561
+Yerla Chhote	21.339,78.561
+Yerla River	16.933,74.510
+Yerlagudem	17.447,79.238
+Yerlampalle	13.975,78.389
+Yerlapadi	13.291,74.948
+Yerlapalli	17.405,78.143
+Yerlavanichenu	13.366,79.353
+Yerlayandlapalle	14.265,78.489
+Yerli	20.928,76.477;21.423,79.761;20.887,78.250
+Yermada	21.276,80.364
+Yermail	12.734,75.601
+Yermaje	12.792,75.173
+Yermakot	21.348,79.843
+Yermal	13.169,74.763;20.038,78.038
+Yermala	18.391,75.870
+Yermale	15.769,74.540
+Yermanar	19.336,80.296
+Yermara	21.276,80.364
+Yermaras	16.260,77.352
+Yermekaya	12.841,75.513
+Yermenele	12.767,75.062
+Yernadka	13.152,75.161
+Yernagudem	16.999,81.504
+Yernagulapalle	13.475,78.765
+Yerne	17.870,73.703
+Yeroga	33.250,75.307
+Yerol	18.372,76.886
+Yerole	12.433,75.050
+Yeromi Isapur	19.623,79.048
+Yeroor	8.936,76.946
+Yerpanhalli	13.436,77.269
+Yerpe	12.796,75.265
+Yerpedu	13.696,79.594
+Yerpet	13.718,79.565
+Yerphel	27.471,91.657
+Yerra Banjar	17.220,80.593
+Yerra Golla Thanda	17.002,78.684
+Yerra Gudda	14.024,79.003
+Yerra Kalava	15.935,80.508
+Yerra Kalva Thanda	16.808,79.646
+Yerra Konda	17.416,81.392;13.915,77.653;13.697,77.688;13.732,77.973;14.644,79.121;14.366,79.172;14.221,79.206
+Yerra Koneru	17.323,82.479
+Yerra Kunta Thanda	17.807,78.174
+Yerra Kuntla Chenchugudem	15.969,78.592
+Yerra Kurva	16.439,79.043
+Yerra Matti Thanda	16.939,78.726
+Yerra Obana Palle	15.745,79.607
+Yerra Samantha Valasa	18.724,83.210
+Yerra Sardar Thanda	18.279,77.718
+Yerra Thanda	17.877,78.188
+Yerra Vagu	19.218,79.827
+Yerraa Pothavaram	16.772,82.092
+Yerrabachchenahalli	13.509,77.984
+Yerrabad	18.293,78.220
+Yerrabalem	15.561,79.019;13.705,80.019
+Yerrabaliguda	17.643,79.725
+Yerraballe	14.952,79.239;14.773,79.518;14.636,79.053;14.825,79.573
+Yerraballepalem	14.826,79.574
+Yerraballi	14.522,79.528;14.427,79.397;13.804,78.249;14.949,79.242;14.635,79.053
+Yerraballi Colony	14.633,79.045
+Yerrabodireddikandigai	13.195,79.230
+Yerrabodu	17.469,80.330
+Yerraboinapalli	17.134,80.522
+Yerrabommanahalli	13.874,77.266
+Yerraboru	17.830,80.994;17.681,81.085;17.669,80.926
+Yerrabotlupalle	14.995,79.525
+Yerrabuguda	18.053,77.686
+Yerracbanapalle	15.473,79.546
+Yerrachennayapalli	14.827,79.064
+Yerrachennayyapalle	14.827,79.064
+Yerrachenupalle	14.053,78.270
+Yerrachenupalli	13.105,79.042
+Yerracheruvu Tanda	16.650,79.314
+Yerracheruvu Thanda	16.649,79.313
+Yerracheruvupalle	14.322,79.173
+Yerracheruvupalli	13.407,79.036
+Yerrachinnannagaripalle	14.337,77.678
+Yerradoddi	15.672,77.879;14.176,78.122
+Yerradoddipalli	14.092,78.608;15.019,79.312
+Yerragaddalagudem	17.082,79.375
+Yerragahgamma Devalam	14.388,79.050
+Yerragattu	16.846,79.872;17.667,81.113
+Yerragattu Gutta	18.055,79.533
+Yerragattu Junction	18.052,79.531
+Yerragattu Thanda	16.325,78.128;16.835,79.888;16.697,79.404
+Yerragattupalli	16.619,77.568
+Yerragollapahad	17.817,79.172
+Yerragonda Palem	16.039,79.303
+Yerragoppu	18.030,82.462
+Yerragoppula	17.873,81.848
+Yerragovindaputtugu	19.018,84.659
+Yerraguda Thanda	17.310,77.712
+Yerragudi	14.703,77.157;15.384,78.164
+Yerragudipadu	14.616,78.608;15.600,79.921
+Yerragudu	18.275,84.045
+Yerragumpu	17.367,80.963
+Yerragundavandlapalle	13.905,78.260
+Yerragundla	15.283,78.510
+Yerragundlapalli	13.667,77.975
+Yerragunta	14.528,77.555;13.910,77.481;14.836,77.011;19.092,78.895;17.145,78.230;15.564,78.487
+Yerragunta Thanda	16.519,78.116
+Yerragunta Vagu	17.275,78.297
+Yerraguntakandriga	13.463,79.361
+Yerraguntakhandrika	13.784,79.869
+Yerraguntakota	13.962,79.277
+Yerraguntalatanda	15.098,78.650
+Yerraguntapadu	17.139,80.784
+Yerraguntapalem	17.139,80.785
+Yerraguntapalle	13.938,78.183
+Yerraguntapalli	14.887,77.932;17.144,81.010;18.216,79.104
+Yerragunte	13.488,77.483
+Yerraguntla	14.842,77.531;14.637,78.540;15.564,78.487;14.004,78.741
+Yerraguntla Bavi	17.363,78.929
+Yerraguntlapalle	14.706,78.618;13.456,78.528;13.631,78.963
+Yerragutla	15.386,77.931
+Yerragutta	18.911,79.801
+Yerraguttachenu	12.671,78.418
+Yerrahalli	13.749,77.725;13.676,77.515;13.534,77.905;12.643,77.370
+Yerraigudem Stage	17.640,80.436
+Yerraipeta	17.242,82.519
+Yerrakotapalle	13.796,78.746
+Yerrakottai	11.983,78.189
+Yerrakunta	16.960,79.707;17.153,78.913;17.305,78.473;17.158,78.613;19.000,79.460
+Yerrakunta Tanda	16.645,79.062
+Yerrakunta Thanda	16.989,78.498
+Yerralachi Thanda	17.016,77.928
+Yerramachupalli	14.481,78.757
+Yerramadenahalli	13.633,77.624
+Yerramand	19.150,83.525
+Yerramarajupalli	13.425,79.346
+Yerramarenahalli	13.565,77.667
+Yerramatta	17.484,81.326
+Yerrambelly	17.461,78.954
+Yerrametta	18.179,82.995
+Yerramidi Dinne	14.040,79.043
+Yerrampalle	14.341,77.674;13.018,78.503
+Yerrampalli	14.508,77.119;14.291,77.625
+Yerrampeta	17.069,81.398;17.484,81.326
+Yerramreddigaripalle	14.233,78.716
+Yerramreddipalem	17.543,81.874
+Yerramreddipalle	13.437,79.329
+Yerramreddivaripalli	13.695,79.016
+Yerramreddivuru	13.152,79.266
+Yerramreddugaripalle	13.774,78.322
+Yerramsettiguda	17.064,79.737
+Yerramsettipalem	13.904,79.848
+Yerramudipalli	13.359,79.243
+Yerramukkam	18.839,84.568
+Yerranagehahalli	13.601,77.843
+Yerranagenahalli North	13.622,77.633
+Yerranagenahalli South	13.617,77.629
+Yerranapalya	13.015,77.672
+Yerranboyanapalle	13.435,78.395
+Yerranna Bhavi Thanda	16.239,78.214
+Yerraobanapalle	15.472,79.546
+Yerrapagunta	14.714,80.070
+Yerrapahad	18.292,78.221;17.347,79.652
+Yerrapalem	16.528,80.139;15.008,79.766;16.093,79.405
+Yerrapalle	13.792,78.159;14.228,79.129;14.773,79.517
+Yerrapalli	15.244,79.012;18.812,79.677;13.728,77.770;14.460,79.224;14.228,79.129;13.713,79.060;13.512,79.063;13.409,79.011
+Yerrapapanahalli	13.596,77.720
+Yerrappa Garipalle 8tkh00	14.047,78.895
+Yerrappa Gumpu	17.489,80.866
+Yerrappanahalli	13.217,77.703
+Yerrappanayudukhandriga	13.154,79.283
+Yerraram	16.895,79.941;18.124,78.021;17.859,78.020;16.596,78.843
+Yerrareddipalem	16.006,81.028
+Yerrasanipalle	13.790,78.463
+Yerrasanivari Banjar	17.140,80.731
+Yerrathimmarayachervu	15.153,77.561
+Yerravalle	17.411,77.877
+Yerravalli	16.147,77.907
+Yerravaram	17.230,82.122;17.546,82.844;16.896,79.941
+Yerravaripallem	13.705,79.133
+Yerrayyagaripalli	14.549,79.064
+Yerrepalli	13.360,79.026
+Yerripet	18.876,79.851
+Yerripolle	14.452,78.283
+Yerroniguda	17.197,78.112
+Yerronigudam	17.196,78.112
+Yerrugoppa	18.259,82.515
+Yerrulathur	11.748,76.198
+Yerrupalem	16.457,80.570;16.821,80.468
+Yerta Chhote	21.339,78.561
+Yertavandlapalle	13.648,78.749
+Yertikaranur	11.894,77.725
+Yertikuppa	19.128,83.566
+Yertikuppam	12.535,78.653
+Yerughatla	17.238,80.733
+Yerukadapu Halla	13.024,75.470
+Yerukalacheruvu	15.545,77.771
+Yerukalankadu	11.724,77.747
+Yerukalave	13.448,78.299
+Yerukalmalai	11.343,76.476
+Yerukodi	19.148,83.570
+Yerukollu	14.826,79.462
+Yerukonda	18.053,83.567
+Yerukonda hill	18.056,83.564
+Yerukone	13.782,74.684
+Yerukulapalem	14.579,79.990
+Yerukulareddipalle	14.740,79.809
+Yerukulavari Palem	16.286,80.586
+Yerul	19.983,75.150
+Yerula	18.372,76.885
+Yerumale	13.061,75.290
+Yerumale Hole	12.995,75.284
+Yerunutla	17.573,79.491
+Yerupalem	16.822,80.470
+Yerupalle	16.819,82.050
+Yerur	15.202,77.273;19.996,79.191;14.177,80.042;14.104,74.766
+Yerurpalem	14.160,80.043
+Yeruru	14.176,80.040
+Yeruvamarlapudi	14.194,79.621
+Yeruvuvaripalle	15.430,79.397
+Yerva Guda	17.410,78.127
+Yervada	21.947,74.721
+Yerwada	18.546,73.885
+Yerwaghat	21.660,79.869
+Yerwaghattola	21.676,79.867
+Yerweli	19.305,79.374
+Yerya Thanda	17.518,80.465
+Yesamba	21.297,79.205;20.644,78.727
+Yesantraopet	18.842,79.037
+Yesapur	19.949,78.793;20.073,76.501;20.419,77.472
+Yesgaon	19.947,74.488;19.786,75.098;20.695,78.417;20.091,75.327
+Yesgaon 2	20.109,75.319
+Yesgi	18.068,77.567;18.731,77.759
+Yesgoan	20.080,75.333
+Yeshvada Nadi	20.429,78.648
+Yeshvanthpur	13.018,77.899
+Yeshvantpur	20.803,77.323
+Yeshwandi	18.569,75.696
+Yeshwantanagara	15.044,76.498
+Yeshwanth Guda	19.653,78.608
+Yeshwanthapura	13.212,77.952
+Yeshwanthpur	13.030,77.540
+Yeshwantnagar	20.226,77.607;22.463,75.648
+Yeslewadi	17.109,73.926
+Yeslur	12.784,75.860
+Yesnicha Dongar	19.268,73.698
+Yesondoddi	16.171,77.507
+Yessegaon	19.543,76.676
+Yesthala	18.048,82.383
+Yesuguda	19.254,78.464
+Yesunadhapuram	15.131,78.507
+Yesunagar	18.111,79.893
+Yesupuram	15.842,80.876
+Yesurna	21.099,77.503
+Yesvantapuram	17.728,79.195
+Yesvantpur	13.024,77.553;13.213,77.953;13.175,77.920;13.466,77.974
+Yeswanthpur	13.022,77.553
+Yet Nar	34.060,75.284
+Yetala	18.941,77.798
+Yetapaka	17.689,80.903
+Yetapalem	18.028,83.286
+Yetapeta	18.224,83.497
+Yetar	20.510,78.782
+Yetatti Varai	11.822,77.605
+Yetavakili	13.375,78.525
+Yetawahi	19.813,80.280;19.863,80.246
+Yetepal	18.786,81.153
+Yetewahi	21.010,79.744;21.179,79.772;21.093,79.841
+Yetgaon	17.362,74.458;20.910,79.942
+Yethadka	12.621,75.126
+Yetham	16.209,78.263
+Yethani	29.223,79.754
+Yethbarpalle	17.272,78.207
+Yethina Betta	11.647,76.777
+Yethonda	18.616,77.821
+Yethonda Farm	18.604,77.829
+Yethula Sari	14.491,79.024
+Yetidaripalli	16.609,78.379
+Yetigadda Madigapalle	13.552,78.775
+Yetigaddarachapalle	13.970,78.902
+Yetigattu Thanda	16.775,79.790
+Yetimoga	15.651,80.258;16.938,82.248
+Yetipalle	17.474,81.963
+Yetipogrukapulapalem	16.378,81.563
+Yetiporakapulapalem	16.378,81.562
+Yetiporu	16.358,81.551
+Yetirazupalli	14.775,79.042
+Yetivatalapalli	14.162,79.338
+Yetla Yerravatti	17.247,78.094
+Yetnur	17.041,76.453
+Yetoba	19.169,73.544
+Yettaberu	13.884,74.673
+Yettagadahalli	12.515,76.918
+Yettanadu	10.154,78.896
+Yettepette	13.877,75.062
+Yetteri	13.265,79.218
+Yetthinadevarapura	13.223,77.946
+Yettige	13.967,75.004
+Yettinahalli	14.513,75.386
+Yettinhalli	14.621,75.228;14.513,75.386;14.360,75.462;14.726,75.664
+Yettirajpuram Thanda	16.881,79.993
+Yettirajupalle	14.775,79.042
+Yettivadu Upparapalem	15.998,80.419
+Yettukudukka	12.204,75.234
+Yettulu Malai	11.785,77.696
+Yettur	12.930,78.395
+Yetturallapadu	18.473,84.109
+Yetturpalle	13.387,78.535
+Yetukuri vari street	16.383,80.433
+Yeturu	14.438,79.648
+Yetwan	20.637,77.159
+Yeulkhed	20.871,76.651;20.730,77.070;20.552,77.114
+Yevada	20.999,77.236
+Yevali	19.334,77.698
+Yevali Tanda	19.295,77.696
+Yevalpimpri	19.593,76.082
+Yevalpimpri Tanda	19.589,76.087
+Yevalpimri Tanda	19.582,76.088
+Yevaluj	16.734,74.129
+Yevandur	12.542,75.219
+Yevardi	20.534,77.609
+Yevat	20.509,77.586
+Yevata	21.142,77.494;17.858,76.156
+Yevati	19.931,76.439;17.858,76.156;18.265,76.236;20.822,75.963;20.189,78.171;20.589,77.930
+Yevla	19.618,76.093
+Yevlewadi	17.119,74.220;17.297,74.423
+Yevli	20.084,79.998
+Yevta	20.279,75.951
+Yevti	18.620,77.408;21.242,78.027;20.355,78.682;20.114,78.349;20.823,75.963
+Yevur	16.735,76.605
+Yevura	16.736,76.605
+Yewalwadi	18.775,75.520;18.839,75.420;18.966,75.471
+Yewang	27.336,92.294
+Yewata	20.289,76.199;20.085,76.926
+Yewati	17.789,75.441;20.362,78.843;19.931,76.439
+Yewta	18.804,75.993
+Yeyyadi	12.898,74.862
+Yezami	26.050,94.567
+Yezashimi	25.964,94.620
+yellammagutta	18.677,78.111
+yenugula vari kottalu	15.004,79.136
+yerrigeddaKothavalasa	18.249,83.116

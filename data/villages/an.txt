@@ -1,0 +1,3504 @@
+ANACHUA	19.538,83.631
+ANAJIPUR	17.861,78.676
+ANAKKALLU MALA	9.794,76.620
+ANANDWAN	20.249,79.030
+ANTAAPALI SAHI	20.144,85.509
+ANUPAKHOR	26.676,82.869
+An	24.819,73.542;23.699,84.649
+An Juezhu	29.364,96.130
+Ana	25.290,73.494;29.911,79.594;31.808,76.849;30.357,75.466;33.806,75.197;12.814,75.325
+Ana Khedi	23.801,75.294
+Ana Todu	9.329,77.166
+Ana ka Pura	25.387,82.407
+Ana mukku	11.521,75.845
+Anaappara	11.846,76.037
+Anabadi	19.078,83.340
+Anabaru	14.266,76.030
+Anaberu	14.266,76.030
+Anabhapuram	14.660,78.242
+Anabi	16.853,76.898;32.443,75.992
+Anaburu	14.597,76.405
+Anachady	8.990,77.094
+Anachal	10.024,77.038
+Anachal Todu	10.121,76.270
+Anachehalli	12.992,76.052
+Anacherutta Malai	9.519,77.138
+Anachi	17.358,75.887
+Anackal	10.859,76.697
+Anad	20.541,75.768;8.633,77.011;20.611,75.974;8.665,76.993
+Anad Nagar	26.807,72.343
+Anadagu	13.082,76.731
+Anadapuram	15.487,79.263
+Anadibahal	20.988,82.797
+Anadikottai	9.625,78.474
+Anadimangalam	12.508,79.361
+Anadivandlapalle	14.039,78.682
+Anadka	13.145,75.372
+Anadpur	25.668,86.739;25.703,85.182
+Anadpur Durgariya	23.002,76.142
+Anadpura	26.743,72.124
+Anadra	24.637,72.654
+Anadur	17.816,76.242;12.580,76.137
+Anadura	17.911,77.410
+Anadurawadi	17.901,77.394
+Anadwadi	18.847,77.130;18.525,76.691
+Anaf	16.165,74.004
+Anagahalli	12.256,76.540
+Anagalapura	13.069,77.682
+Anagalli	13.635,74.718;12.180,77.104;12.142,77.377;12.244,77.090
+Anagallu	13.187,79.198
+Anagamkonappatti	10.508,78.299
+Anaganadi	10.815,76.338
+Anaganivaripalem	16.046,80.711
+Anagarapalli	12.768,78.287
+Anagatta	12.027,76.331
+Anagattahalli	13.658,77.626
+Anagattanahalli	13.658,77.626
+Anagatti	12.027,76.331
+Anagodu	14.395,76.044
+Anagondanahalli	13.231,76.456
+Anagpur	27.636,79.795
+Anagunta	13.661,79.542
+Anagur	11.907,79.521
+Anah	33.153,74.401;29.294,79.595
+Anahadgarh	30.466,75.306;30.301,75.307;30.325,75.387
+Anahra	28.584,77.909
+Anai	20.494,77.526;25.885,83.234;26.813,83.079;22.476,84.968
+Anai Bazar	25.451,82.737
+Anai Kadu	11.684,77.509
+Anai Kal	10.321,77.046
+Anai Mudi	10.168,77.062
+Anai pallam	11.723,77.837
+Anaiadiambalam	11.016,76.455
+Anaiayampatty pudur	11.494,78.684
+Anaibidda Halla	12.180,77.849
+Anaibiddamaduvu	12.225,77.816
+Anaibogi	12.539,79.493
+Anaigoaunampatty	10.783,78.498
+Anaihatti	12.156,77.596;11.431,76.853
+Anaikal	10.463,76.395;9.570,76.791
+Anaikallanur	12.118,77.919
+Anaikalmarigudi	11.524,76.742
+Anaikalmedu	11.585,78.625
+Anaikalpatty	11.000,78.243
+Anaikampara	10.242,76.812;10.246,76.613
+Anaikarai	8.447,77.624;8.331,77.797
+Anaikatti	11.116,76.748;11.129,76.574
+Anaikatti Pallam	11.118,76.748
+Anaikattpalayam	11.452,78.154
+Anaikattu pudur	11.407,78.267
+Anaikattupudur	11.477,78.449
+Anaikavundanur	11.640,77.684;11.564,77.606
+Anaikayam Ar	10.297,76.664
+Anaikayam Todu	10.227,76.697
+Anaikayamkottal	10.296,76.688
+Anaikerai	12.542,77.630
+Anaikettu	11.097,76.376
+Anaikkad	11.881,78.276
+Anaikkadu	10.336,79.225;10.406,79.348
+Anaikkalpalaiyam	11.308,77.279;11.441,77.899
+Anaikkalpatti	11.000,78.243
+Anaikkarai	11.140,79.452
+Anaikkaraikottalam	11.797,78.993
+Anaikkaraipatti	10.761,78.300;10.009,77.378
+Anaikkaraippatti	10.047,77.649;9.782,77.714
+Anaikkaranchattram	11.466,79.718
+Anaikkaranpatti	10.586,78.297
+Anaikkarappalaiyam	10.950,79.388
+Anaikkattu	12.877,78.987
+Anaikkattupalaiyam	11.294,77.732
+Anaikkavundanpatti	10.713,78.497
+Anaikkotanam	8.631,76.875
+Anaikkudam	11.137,79.377
+Anaikkudi	10.697,79.736;10.655,79.722;9.369,78.739
+Anaikkulam	8.400,77.669;8.447,77.749;9.768,78.130;9.752,78.305;9.502,78.455;9.483,78.296
+Anaikkulampatti	10.624,78.109
+Anaikkunnam	12.422,79.726
+Anaikkuppam	10.845,79.604;11.754,79.772
+Anaikoil	11.093,79.445;10.818,79.665
+Anaikoundanur	10.870,78.397
+Anaikudam	11.136,79.375
+Anaikudi	8.304,77.873;11.035,79.427;11.052,79.339
+Anaikudiyiruppu	8.303,77.871
+Anaikudy	10.929,79.133
+Anaikulam	9.009,77.449;10.022,78.037;9.483,78.296
+Anaikulattuseri	8.929,76.595
+Anaikuli Kavalai	10.272,76.537
+Anaila	24.854,85.662
+Anaili	25.696,87.637
+Anaimad Ar	10.250,76.798
+Anaimaduvu	11.997,78.849
+Anaimaduvu River	11.696,78.437
+Anaimalai	10.582,76.934
+Anaimalai Ar	10.223,76.987
+Anaimalaikottai	11.138,77.811
+Anaimalaipalaiyam	11.133,77.780
+Anaimalaiyanpatti	9.782,77.346
+Anaimallur	12.836,79.279
+Anaimangalam	10.795,79.752
+Anaimedu	11.742,78.410
+Anaimelagaram	11.074,79.591
+Anaimudi Ar	10.127,76.973
+Anaimudi Estate	10.267,76.936
+Anaimudi view	10.149,77.082
+Anaimudikal	10.160,76.967
+Anaimuttam	11.060,79.760
+Anain	32.232,76.130
+Anainthanadarpatti	8.799,77.475
+Anaipadam	10.431,76.407
+Anaipadi	11.099,78.939
+Anaipadu	11.740,77.634
+Anaipady	11.099,78.939
+Anaipakkam	13.152,79.731
+Anaipalayam	10.877,77.959;11.410,78.037;11.555,78.370;11.431,78.174
+Anaipalayam Hr Colony	11.429,78.171
+Anaipalayam Pallar Colony	11.433,78.174
+Anaiparaikadu	10.978,78.775
+Anaiparakki	9.663,78.165
+Anaipatti	10.424,78.647;10.261,78.760;10.964,78.484
+Anaipattiyancolony	11.496,78.164
+Anaippalaiyam	11.108,77.311;11.127,77.449;10.707,77.740;10.692,77.607;10.877,77.959;10.836,77.848;11.410,78.037;11.429,78.171
+Anaippatti	10.757,78.147;10.400,78.014;10.965,78.484;10.424,78.647;10.259,78.759;9.750,77.323;10.387,77.925
+Anaippudur	11.173,77.296;11.111,77.358;10.878,77.601
+Anaipudur	10.856,77.827
+Anaipur	23.756,87.525;26.635,79.230
+Anaiseri	9.416,78.500
+Anaisipur	25.936,80.204
+Anait	25.542,84.658
+Anaitalai Gundu	10.457,77.032
+Anaitandavapuram	11.143,79.661
+Anaitangal	12.942,79.380
+Anaitha	26.446,79.207
+Anaithanam	9.659,76.825
+Anaithenpathi	10.771,79.577
+Anaittalai Pacheri	8.852,77.789
+Anaivadapadi	10.786,79.577
+Anaivadapathi	10.783,79.579
+Anaivadi	12.462,79.123
+Anaivarai Malai	10.217,77.215
+Anaivari	11.811,79.390
+Anaivari Odai	11.368,79.241
+Anaivilundankeni	10.678,79.045
+Anaiya Khargapur	26.650,81.159
+Anaiyadi	9.964,78.913
+Anaiyadivayal	9.931,78.799
+Anaiyampatti	11.497,78.655
+Anaiyampatty	11.497,78.655
+Anaiyankuppam	11.482,79.717
+Anaiyappadi	11.256,77.382
+Anaiyappapuram	8.603,77.767
+Anaiyarkulam	8.684,77.755
+Anaiyeri	12.144,79.382
+Anaiyur	9.213,77.512;9.448,77.768;9.961,78.109;10.619,78.384;9.389,78.437
+Anaje	16.461,74.055
+Anajevadi	12.633,77.363
+Anaji	14.481,76.080;14.316,75.556;12.761,75.277
+Anaji Ki Dhani	27.756,75.932
+Anajiganahalli	13.304,78.151
+Anajigere	14.587,76.085
+Anajodi	19.814,83.476
+Anajooru	13.083,75.666
+Anajpur	17.949,78.652;17.271,78.693;17.459,78.903;16.746,78.788;17.056,79.616
+Anajpuram	17.398,79.270
+Anajur	13.074,75.670
+Anajwadi	18.848,77.130
+Anaka	19.061,83.381;28.054,76.718
+Anakabadi	19.247,83.472
+Anakaberni	21.183,84.643
+Anakadi	13.180,75.036
+Anakal	13.489,78.032
+Anakallu	9.451,76.951;11.520,76.403;11.082,76.572
+Anakanahalli	13.007,76.685
+Anakanuru	13.436,77.749
+Anakapalle	17.689,83.003
+Anakapalli	18.781,84.517
+Anakaputhur	12.981,80.130
+Anakaputtur	12.982,80.128
+Anakar	25.940,74.263
+Anakarlapudi	15.445,79.861
+Anakasugur	16.559,77.013
+Anakattaputtur	13.049,79.785
+Anakavolu	13.855,79.777
+Anakdeo	21.731,74.447
+Anakdhai	17.370,75.078
+Anakhar	25.941,74.261
+Anakhawari	22.248,78.741
+Anakhera	23.066,80.856
+Anaki Phom	26.724,94.731
+Anakkal	9.577,76.787
+Anakkal Todu	10.851,76.699
+Anakkallu	9.861,77.211
+Anakkallumpara Water Falls	11.392,76.074
+Anakkampoyil	11.438,76.061
+Anakkara	9.665,77.158;10.810,76.050
+Anakkarai	11.700,77.314
+Anakkarappatti	10.208,78.418
+Anakkavur	12.636,79.545
+Anakkayam	11.089,76.121
+Anakkayam Beach	10.163,76.737
+Anakkottur	9.003,76.743
+Anakkudi	11.034,79.427;11.053,79.340;10.929,79.134
+Anakkuzhy	12.348,75.177
+Anakoderu	16.497,81.495
+Anakudi	10.742,79.598;10.696,79.736;8.729,76.908
+Anakulam	8.869,76.988
+Anakulam Ar	10.149,76.904
+Anakulam Elephant Spotting Point	10.161,76.912
+Anakulam Waterfalls	8.506,77.201
+Anakulikkaramannu Todu	9.146,76.977
+Anakunnam	8.817,76.814
+Anakuppam	11.755,79.774
+Anakuppe	12.677,76.729
+Anakuthi	9.768,77.138
+Anakvada	20.789,77.110;21.646,74.481
+Anakvadi	20.206,74.442;20.767,74.691;21.693,75.666
+Anakvadl	20.785,74.694
+Anakwada	21.646,74.481
+Anakwadi	20.767,74.690;20.789,77.111;21.035,78.013
+Anakwara	22.764,80.038
+Anakwari	21.056,77.610
+Anal Kal	9.765,77.605
+Anala	18.436,75.435
+Analabereni	20.815,85.541
+Analaberni	20.987,84.761
+Analai	10.875,78.562
+Analakunte	13.199,78.092
+Analapal	21.533,86.669
+Analapeta	17.554,82.904
+Analgar	14.898,74.689
+Analgod	13.969,74.989
+Analguda	18.728,82.121
+Anali	11.156,76.607
+Anally Estate	10.373,76.931
+Analppatti	10.040,77.542
+Analpura	26.983,76.852
+Analukoppa	14.192,75.028
+Analur	9.213,77.512
+Anamakhera	28.100,78.104
+Anamala	11.873,76.150
+Anamanahalli	12.577,77.442
+Anamanamuru	15.741,79.971
+Anamanapudi	16.503,81.070
+Anamangad	10.932,76.266
+Anamanhalli	12.529,77.376
+Anamasamudrampeta	14.691,79.678
+Anamatchini	10.476,76.545
+Anambaka	14.092,79.984
+Anambakkam	12.702,79.846
+Anambattu	13.470,79.567
+Anambi	13.182,75.437
+Anamel	18.513,82.385
+Anamini Parbat	19.852,83.684
+Anampalli	18.788,80.529
+Anampatla	17.470,78.836
+Anampatti	10.553,78.431
+Anamudi	10.170,77.062
+Anamudi Peak	10.167,77.067
+Anamukra	10.851,76.684
+Anamunda	20.665,84.179
+Anamundakolam	11.252,76.289
+Anamvaripalli	14.887,78.999
+Ananandal	12.074,79.176
+Ananapuri Colony	30.657,76.829
+Anand	22.559,72.963;26.873,81.670
+Anand Barai Pura	27.326,81.943
+Anand Chak	24.618,85.087
+Anand Dih	25.467,82.342
+Anand Garhi	27.403,78.290
+Anand Jagir	28.545,79.652
+Anand Khanda	25.299,85.049
+Anand Kunwar Khera	26.469,81.191
+Anand Mahal	16.826,75.720
+Anand Nagar	18.967,72.812;19.266,72.968;18.842,76.725;18.655,75.685;20.925,77.740;27.201,77.524;27.103,83.275;26.224,90.227
+Anand Nagar Tanda	17.532,75.931
+Anand Nagla	27.772,79.429
+Anand Pally	22.762,88.391
+Anand Parbat	28.660,77.170
+Anand Purwa	27.045,81.941
+Anand Vihar	28.641,77.313
+Anand Wadi	20.281,76.169
+Anand nagar	23.011,72.514
+Anand wadi	18.282,76.229
+Ananda	24.450,76.356;28.105,76.271
+Ananda Abad	22.176,88.676
+Ananda Goundanur	10.872,78.186
+Ananda Nagar	26.158,91.771;13.033,77.590
+Ananda Pally	22.491,88.371
+Anandadhi Nagar	11.766,79.767
+Anandagal	16.082,76.695
+Anandagiri Gudda	13.700,75.258
+Anandagirir	11.209,77.211
+Anandagoundampalayam	11.522,78.105
+Anandagudi	11.454,79.331
+Anandakavundanur	10.872,78.185
+Anandal	12.389,79.223
+Anandalai	12.942,79.380
+Anandamangalam	11.049,79.831
+Anandamayee Ghat	25.293,83.007
+Anandampuliyur	10.937,79.556
+Anandamunda	20.928,84.745
+Anandanagar	18.596,77.866;23.862,87.306;24.141,87.954;23.809,91.313
+Anandanagara	13.139,77.320
+Anandanagaram	17.079,82.274
+Anandanahalli	13.402,76.245
+Anandanallur	10.878,79.793
+Anandanarayanapuram Ambalam	9.488,76.341
+Anandanendal	9.588,78.808
+Anandanur	10.913,78.781;10.550,78.458
+Anandapadu	19.353,83.345
+Anandapalli	20.076,85.204
+Anandapalyam	13.833,77.437
+Anandaper Lachhman Narain	28.546,79.666
+Anandappally	9.175,76.741
+Anandappanaikkanpatti	9.368,77.646
+Anandapur	19.142,79.711;18.322,79.963;24.477,87.744;26.760,88.690;26.369,89.859;21.210,86.110;16.485,76.790;20.686,84.499;20.828,84.653
+Anandapur Lekhraj	28.431,79.701
+Anandapur Tea Garden	26.758,88.667
+Anandapura	14.077,75.212;26.830,78.044;12.251,75.868
+Anandapuram	14.022,77.481;16.545,80.888;16.455,81.434;15.963,80.767;15.845,78.447;15.176,79.931;12.989,78.515;17.795,80.846;17.643,82.829;17.566,80.730;18.506,84.083;18.369,83.754;18.444,83.929;17.957,83.053;17.992,83.052;17.904,83.370;18.694,84.367;18.236,83.429;10.380,76.262;10.923,78.895;19.062,78.734;16.540,81.143;19.327,83.394;15.487,79.264;11.121,77.234;11.918,79.716
+Anandapuram Hill	17.898,83.370
+Anandaraopeta	14.876,77.733;16.508,81.200
+Anandari	13.317,79.903
+Anandashram	14.735,78.709
+Anandaswamipuram	8.128,77.424
+Anandatandavapuram	11.143,79.661
+Anandavadi	12.256,78.658;18.039,77.161;17.990,76.926;11.186,79.177
+Anandavalleeswaram	8.894,76.573
+Anandavilai	8.349,77.900
+Anandawadi	17.969,76.917
+Anandban	20.258,79.021
+Anandbhavan	18.176,77.066
+Ananddih	22.778,85.799
+Ananderi	13.323,79.901
+Anandevanahalli	15.165,76.219
+Anandgaon	19.319,76.231;18.663,76.160;19.043,75.472;19.100,76.269;21.504,81.568
+Anandgarh	23.691,75.495;24.370,81.259;26.511,76.960;28.763,72.981;28.517,72.289;29.189,76.471;26.292,83.437
+Anandgarhi	27.452,77.761
+Anandgram	19.731,79.906
+Anandguda	19.549,79.218
+Anandhapuram	16.540,81.143
+Anandharaopeta	16.508,81.200
+Anandhawadi	10.960,78.975
+Anandi	23.486,85.488
+Anandi Chak	25.130,85.017
+Anandi Chapra	26.308,84.976
+Anandi Khedi	23.315,76.946
+Anandi Malai	9.738,76.963
+Anandi Purwa	26.935,79.825;27.669,81.902;27.187,81.827;26.860,82.055
+Anandi khedi	23.759,76.263
+Anandiganj	26.960,84.762
+Anandikheri	23.759,76.262;23.594,76.335
+Anandimedu	10.856,78.853
+Anandipur	29.264,78.718;27.874,78.725;25.024,83.055;26.806,81.052;28.074,78.771;26.520,83.428;28.611,79.502;28.502,79.531
+Anandipur Karkauli	27.070,78.430
+Anandipura	22.996,76.757;24.278,75.447
+Anandjot	25.945,83.657
+Anandkheri	23.001,74.810
+Anandlapalli	18.305,79.363
+Anandnagar	18.711,73.302;19.717,76.124;19.838,77.849;19.082,76.446;17.906,74.988;18.478,73.824;22.479,76.179;27.101,83.272;28.674,77.168;20.734,78.608;20.925,77.746
+Anandnagar Tanda	18.000,76.368
+Anandpar	23.256,69.353;23.818,70.768;22.322,70.846
+Anandpur	19.807,79.780;21.403,70.517;21.214,86.123;23.626,76.173;22.468,85.171;24.574,77.364;24.169,77.440;25.101,77.645;25.748,77.457;25.926,78.595;28.103,76.363;29.168,79.459;31.239,76.503;22.417,70.722;22.225,71.168;27.840,79.396;27.123,79.317;23.401,82.608;28.046,76.531;28.915,76.940;26.983,76.852;29.542,77.201;28.527,77.611;27.388,78.487;27.258,78.298;27.707,78.790;19.785,78.667;27.909,79.617;24.470,77.197;27.375,78.762;27.973,78.333;26.511,79.527;24.030,83.438;27.441,81.632;25.262,81.025;28.413,78.586;27.300,82.134;26.729,82.416;32.644,75.066;32.272,75.452;32.090,75.480;32.279,75.646;28.502,78.131;28.957,78.805;25.154,84.677;25.619,84.867;28.249,79.272;28.596,79.294;28.008,79.457;26.017,84.692;25.083,80.529;25.435,86.135;25.188,86.186;25.711,86.920;26.960,79.294;24.676,84.436;26.103,87.038;25.177,87.038;25.047,87.004;22.069,85.637;23.497,84.652;21.877,85.244;20.003,85.062;20.855,84.185;20.884,84.119
+Anandpur Dungeria	23.002,76.142
+Anandpur Kalu	26.363,73.988
+Anandpur Kota	27.843,79.395
+Anandpur Sahib	31.235,76.497
+Anandpur Udaibhanpur	28.364,79.150
+Anandpura	23.383,72.426;22.226,73.530;23.410,74.534;23.464,77.540;25.908,74.728;24.867,76.721;24.287,76.355;24.372,75.788;24.456,75.963;24.839,76.175;24.615,73.866;24.763,77.002;24.889,75.202;26.726,76.178;26.794,76.239;27.205,74.834;26.523,76.058;28.273,75.259;27.238,75.679;26.286,78.457;25.178,79.570;24.166,79.936;23.664,73.698;27.124,75.756;24.904,85.563;24.709,84.407
+Anandpuri	23.380,74.024;28.826,77.564
+Anandrampura	26.532,75.852
+Anandsar	23.311,69.358
+Anandsar (Bhuj)	23.226,69.426
+Anandsingh Ki Dhani	27.551,72.621
+Anandsingh Pura	28.587,74.986
+Anandur	9.730,78.777;12.413,76.536;12.390,76.621;12.562,76.889;12.262,78.375
+Anandur Koppal	12.398,76.478
+Ananduru	12.581,76.136;12.389,76.622;12.413,76.535
+Ananduru Koppalu	12.399,76.477
+Anandvhal	16.056,73.512
+Anandwadi	16.320,73.721;19.559,76.219;18.784,77.151;18.628,77.032;18.752,76.930;18.529,77.022;18.574,76.875;18.171,77.011;18.267,76.708;18.138,76.699;18.753,76.721;18.735,76.577;19.163,76.618;19.155,75.513;18.555,75.499;20.215,77.670;21.122,78.168;18.166,76.618;18.021,76.710;18.936,76.764;18.942,76.854;18.449,76.802;18.344,76.819;17.990,76.925;18.982,76.679
+Anandwadi AB	18.188,76.875
+Anandwadi Av	17.994,76.692
+Anandwadi Hadoli	18.021,76.710
+Anandwadi Sumthana	18.779,76.927
+Anandwali	20.013,73.740
+Anandwasi	28.274,74.520
+Anandwasti	19.106,76.266
+Anandyachapada	21.074,74.032
+Ananga Krupamayapur	19.211,84.491
+Anangadi	11.111,75.836
+Anangadu	11.349,78.284
+Anangam Padi	9.604,76.848
+Ananganellur	12.892,78.870
+Anangoor	11.395,77.829
+Anangoor Ad Street	11.395,77.827
+Anangoor Nadar Street	11.390,77.832
+Anangore	10.842,79.695
+Anangpur	28.463,77.269
+Anangur	11.119,77.893;12.286,79.493;8.928,76.934;11.395,77.829;10.851,79.690
+Anangurampm	11.401,77.965
+Anangurrampalayam	11.403,77.972
+Ananianpur	27.212,79.777
+Ananipalle	13.490,79.289
+Ananjanur	10.876,78.543
+Ananjiyur	9.863,78.237
+Ananka	32.435,76.361
+Anankadu	11.341,78.288
+Anankharak	30.136,79.149
+Ananpur	26.487,82.371
+Anant Bigha	25.011,84.695
+Anant Jot	27.020,82.912
+Ananta Padmanabhapuram	8.228,77.480
+Anantabati	22.637,88.146
+Anantabatlavarikandrika	14.763,79.921
+Anantabhotlakhandrika	14.625,80.067
+Anantadi	12.810,75.107
+Anantagaripalle	14.445,78.779
+Anantagiri	15.847,75.831;18.234,83.007;18.706,84.154;18.891,83.825;18.729,84.378;17.054,79.984;18.737,78.057;18.259,78.911;17.569,82.142
+Anantagiripalli	17.999,78.748;17.809,78.533
+Anantaguruvayyagaripalle	13.585,79.273
+Anantaiahgaripalle	14.160,79.199
+Anantakallu	12.799,75.110
+Anantakrishnapuram	8.763,77.742
+Anantamadugu	14.141,79.725
+Anantamangalam	12.324,79.672
+Anantammaguda	17.464,78.466
+Anantampalaiyam	11.259,77.751;11.209,77.799
+Anantampalle	14.093,79.228
+Anantampalli	14.095,79.225
+Anantanadankudiyiruppu	8.151,77.384
+Anantanahalli	14.766,75.949
+Anantanallur	11.025,79.622
+Anantanayudukandriga	13.321,79.616
+Anantapadmanabhapuram	17.534,82.513
+Anantapali	21.097,83.580;20.681,84.618
+Anantapalle	14.239,79.233;16.977,81.444;17.864,81.581
+Anantapalli	17.868,81.583;18.549,78.803;18.548,78.922;18.543,79.324;17.801,78.307
+Anantapet	19.001,78.525
+Anantapur	14.678,77.607;22.324,87.964;22.584,88.559;28.435,81.094;14.076,75.213;22.103,88.114;26.829,79.533;21.233,86.764;17.112,77.743;16.782,77.799;26.285,79.855;25.280,82.167;24.216,87.763;24.227,87.902;24.246,87.968
+Anantapur Parbat	21.023,85.511
+Anantapura	13.131,77.378;13.159,78.333;17.074,77.472;13.116,77.565;13.026,78.242;13.269,78.523
+Anantapuram	14.680,78.643;13.355,79.108;12.688,79.124;13.673,78.102;13.723,79.833;15.855,78.643;18.875,84.536;16.313,78.250;17.855,79.157;18.244,83.548;17.959,83.052;14.353,80.131;14.404,77.303;14.421,77.916;13.948,77.340;15.534,77.553;14.761,78.161;13.197,78.569;14.183,78.728;13.202,79.171;13.168,79.211;13.021,79.748;12.119,79.382;8.304,77.478;8.485,77.684;9.005,77.324
+Anantapuramdaddi	13.151,79.172
+Anantapuramdoddi	13.151,79.173
+Anantarajupeta	14.003,79.329
+Anantarajupuram	14.769,79.071;13.325,79.385
+Anantaram	16.617,81.157;18.307,78.931;17.515,78.845;17.030,79.205;17.451,79.416;17.809,79.656;17.969,79.746;17.688,78.393;16.532,78.496;18.848,78.983;17.383,82.337;17.685,78.664
+Anantaraopalli	17.889,78.706
+Anantaraopet	17.816,78.338
+Anantarayadupeta	18.648,83.396
+Anantarayaswami	14.197,77.559
+Anantarazupeta	14.001,79.332
+Anantarazupuram	14.200,79.159;14.163,79.158
+Anantasagaram	14.570,79.407;17.685,82.458;15.227,79.856
+Anantasamudramchennamambapuram	14.076,79.170
+Anantasayanagudi	15.278,76.407
+Anantasena Gudi	14.837,75.712
+Anantashayanagudi	15.277,76.408
+Anantatakere	13.120,74.941
+Anantavaram	15.780,79.365;16.792,80.599;16.048,80.867;16.234,80.771;16.513,80.434;17.968,83.294;16.546,80.094;16.028,80.162;17.360,81.196;15.341,80.076;14.712,79.978
+Anantavarappadu	16.234,80.452
+Anantavur	10.906,75.984
+Anantawadi	14.144,74.501
+Anantawaram	17.562,79.180;17.032,79.649
+Anantayyagaripalli	14.160,79.199
+Anantganj	25.564,75.611
+Anantha Giri	17.053,79.984
+Anantha Kaadai	11.683,79.744
+Anantha Kanama	14.676,79.116
+Anantha Sagar	17.844,78.792
+Anantha Sagaram	15.227,79.856
+Ananthagiri	17.569,82.143
+Ananthagiripalle	17.808,78.533
+Ananthagopalapuram	10.461,79.219
+Ananthaigudem	17.858,78.836
+Ananthakrishnarayasamudram	11.412,78.162
+Ananthalai	12.940,79.377
+Ananthamadugu	14.141,79.725
+Ananthampalla	12.252,75.109
+Ananthampalle	16.016,77.593
+Ananthanayudukhandigai	13.321,79.617
+Ananthanur	10.546,78.459
+Ananthapalli	16.975,81.445;18.548,78.923
+Ananthapally	18.550,78.803
+Ananthapur	17.112,77.743;19.426,78.607;19.505,78.431
+Ananthapuram	13.167,79.213;16.313,78.250;14.768,79.787;14.177,78.728;14.353,80.132;16.177,77.869;8.501,77.937
+Ananthapuram north	14.772,79.786
+Anantharam	17.168,80.252;17.514,78.843;17.685,78.664;17.971,79.750;17.809,79.656;18.043,80.492;17.360,81.195;17.032,79.649
+Anantharamu	17.578,80.041
+Anantharaopalle	17.889,78.706
+Anantharayupeta	18.648,83.396
+Ananthasagar	16.944,77.912;17.683,77.765;17.563,77.949;18.185,79.001;18.075,79.459;17.979,78.486;17.855,78.068
+Ananthasagar Thanda	17.554,77.941
+Ananthasagaram	14.557,77.757;16.702,80.857;14.572,79.408
+Ananthasamudram	14.067,79.169
+Ananthatamudramchennamdnthapuram	14.076,79.170
+Ananthavaram	16.607,82.057;16.313,78.556;14.712,79.978;16.546,80.095;16.028,80.162;15.341,80.075
+Ananthavarappadu	16.235,80.453
+Anantheeswarapuram	10.410,79.229
+Ananthogu	17.859,80.411;17.795,80.489
+Ananthpet	19.001,78.525
+Ananthpur	13.114,77.566
+Ananthreddypally	17.066,77.795
+Ananti Kamtaul	25.994,85.317
+Ananti Sim	21.200,75.045
+Anantirapuram	8.296,77.426
+Anantkhedi	23.248,76.089
+Anantkheri	23.248,76.089
+Anantmau	29.764,77.408
+Anantnag	33.737,75.146
+Anantour	25.336,84.562
+Anantpet	19.114,78.378
+Anantpeth	25.954,78.274
+Anantpur	21.075,76.450;20.007,78.793;24.466,77.684;25.113,82.539;21.230,86.761;20.319,86.521;26.950,79.645;16.889,75.015;26.554,79.655;26.961,79.847;25.753,82.992;25.220,83.468;25.283,83.601;25.163,83.575;24.561,81.320;25.332,82.893;25.195,82.762;25.022,82.776;27.157,80.919;27.318,81.931;26.201,82.362;26.304,82.879;26.028,83.074;26.748,83.633;22.025,81.553;25.476,84.965;24.400,84.633;13.131,77.378;25.003,86.373;24.744,84.773;25.293,85.153;23.649,85.965;19.933,75.012
+Anantpura	23.520,79.110;24.787,78.834;25.120,79.054;27.954,76.205;27.036,75.341;27.124,75.755;26.752,75.373;27.188,76.499;27.090,76.600;26.012,76.851;26.091,76.546;25.032,83.934
+Anantraisami Royil	12.579,77.924
+Anantram	26.948,82.411
+Anantram Purwa	26.266,79.983
+Anantrampatti	25.154,82.621
+Anantrampur	27.473,78.679
+Anantsagar	17.686,78.624;18.005,77.815;17.683,77.765;17.562,77.951;16.436,78.404;18.075,79.460;17.979,78.486
+Anantwadi	18.221,76.950;19.827,77.846
+Anantwar	18.011,77.789
+Anantwaram	16.312,78.557
+Ananwan	34.349,74.320;26.470,82.482
+Anaon	25.412,82.212
+Anap Bk	16.182,74.042
+Anapa Konda	17.565,81.770
+Anapadi	12.324,75.223;10.445,76.813;11.851,77.495
+Anapadi Chal	12.299,75.209
+Anapakatti	16.170,76.195
+Anapakayaguda	18.734,83.844
+Anapakayalaguda	18.734,83.844
+Anapakunta	13.600,80.033
+Anapalamma Bodu	14.318,79.051
+Anapanahalli	13.693,77.712
+Anapaneniwarigudem	16.778,80.995
+Anapanthan	10.380,76.512
+Anapanthi	12.025,75.735
+Anapara	12.447,75.374;11.836,76.044
+Anaparakkal	11.427,75.872
+Anaparthy	16.934,81.955
+Anaparti	16.932,81.956
+Anaparti Savaram	16.922,81.964
+Anapattur	12.633,79.584
+Anapkatti	16.170,76.195
+Anapolle	13.375,78.379
+Anappaara	8.980,76.637
+Anappara	8.693,77.106;9.267,76.795
+Anappara Mudi	9.087,76.984
+Anappara Todu	9.078,76.959
+Anappetty	8.658,77.062
+Anappuzha	10.207,76.214
+Anapur	24.482,87.750;16.749,77.414;24.994,83.441;25.916,82.162;25.856,82.313;25.841,82.746;25.281,82.419;25.685,82.448;26.144,80.930;26.075,82.265;25.621,81.688;26.243,81.702;10.772,76.897
+Anapur Chhotka	25.631,81.708
+Anapur Saraiyan	26.585,82.414
+Anapura	16.750,77.414;24.746,72.450;24.773,76.914
+Anapuram	12.115,77.247
+Anapurandan	12.221,79.027
+Anapurgarh	24.574,72.190
+Anapuvaripalle	13.683,78.242
+Anapuzhakal Kadavu	8.905,76.897
+Anar Chak	24.636,85.111;24.666,85.211
+Anara	23.486,86.559
+Anaraba	18.079,82.509
+Anarad	21.469,74.497;22.688,75.309;24.942,76.918
+Anarakudiyiruppu	8.277,77.814
+Anarampundi	12.574,79.778
+Anarban	24.550,84.399
+Anarban Khata	29.863,79.544
+Anardagarhi	27.906,77.555
+Anari ki Dahar	27.292,71.718
+Anarivayal	11.667,76.075
+Anarju	32.782,76.431
+Anarka	13.082,74.955
+Anarkali	31.004,74.774;26.165,87.822
+Anarkhera	26.126,74.197
+Anarkol	25.460,87.505
+Anarnath	33.803,74.261
+Anaroa	29.460,79.696
+Anarpa	29.460,79.695;29.434,79.871
+Anarpatta	29.981,79.685
+Anarpatti	26.702,81.593
+Anarpur Pakariya	24.890,85.396
+Anarsa	29.904,79.801
+Anarthia	22.813,76.099
+Anarupa	31.849,76.836
+Anarwala	27.823,71.695;30.369,78.063
+Anas	31.373,77.534;22.859,74.560
+Anas Gad	33.365,76.220
+Anas Nadi	21.106,78.933
+Anas River	23.422,74.002
+Anasagar	25.232,77.109;18.185,79.001
+Anasagaram	16.790,80.274;17.105,80.081
+Anasale	12.430,76.952
+Anasandiram	12.682,78.010
+Anasavadra	18.719,83.220
+Anasbadra	18.728,83.247
+Anaskura	16.782,73.811
+Anasosalu	12.665,76.915
+Anassery Kavala	9.755,76.621
+Anasthiyankulam	10.886,79.500
+Anasur	11.206,76.786
+Anasuyanagar	14.551,79.814
+Anat Basni	25.940,73.478
+Anat Pura	27.641,76.377
+Anatagiripalle	14.446,78.779
+Anatapalli	14.239,79.233
+Anatasamudram	14.067,79.169
+Anatdih	24.417,85.618
+Anathasagar	17.154,80.189
+Anathhalli	12.823,77.043
+Anathi	13.139,76.434
+Anathpet	19.114,78.378
+Anathpur	25.344,85.376
+Anathpura	26.956,75.730
+Anathur	11.816,79.472
+Anati	34.569,76.213
+Anatihalli	12.823,77.043
+Anatikhandrika	14.491,79.792
+Anatira	20.856,84.439
+Anatongre	25.969,94.831
+Anatpur	25.881,81.806;25.229,85.141
+Anatpura	25.366,76.023;26.091,76.547;27.417,75.744;26.390,76.008
+Anattidal	10.007,78.710
+Anattur	12.275,79.457;11.814,79.472
+Anatu	23.601,85.188
+Anaugi	27.059,79.779
+Anaukudi	10.652,79.718
+Anaula	27.983,79.190;25.362,82.983
+Anauli	25.364,82.990;25.317,84.950
+Anauni	25.600,83.147
+Anaunian	28.255,79.712
+Anaura	24.652,78.528;27.507,77.885;25.380,82.890;26.900,81.089;25.984,83.106
+Anaura Khurd	26.903,81.083
+Anauradand	26.363,82.794
+Anauri	27.103,81.540
+Anausa	25.566,80.578
+Anaut	30.625,77.624
+Anavada	23.851,72.091
+Anavala	16.099,75.473
+Anavalapalle	14.887,78.993
+Anavalu	12.546,76.712
+Anavar Nala	20.925,74.817
+Anavara	16.631,76.915;17.409,77.417
+Anavaradanallur	8.688,77.826
+Anavaram	18.538,83.428
+Anavarambil Tekku	9.362,76.492
+Anavarambil Vadakku	9.365,76.492
+Anavarapettai	12.435,79.107
+Anavardikanpettai	13.062,79.558;13.115,79.637
+Anavari	10.211,78.828
+Anavaripadam	10.459,76.593
+Anavaripalle	14.997,78.933
+Anavasanallur	10.838,79.690
+Anavatti	14.564,75.153
+Anavattom	9.416,77.068
+Anavayal	10.335,79.114
+Anaveri	14.059,75.730;15.221,76.297
+Anawal	20.839,73.262;25.877,84.638
+Anawali	17.632,75.379
+Anawar	16.631,76.915
+Anawara	27.299,76.566
+Anawara Ka Bas	27.297,76.556
+Anawas	26.358,73.632
+Anayadi	9.127,76.633
+Anayamkunnu	11.316,76.007
+Anayankunnu	11.321,76.005
+Anayara	8.508,76.916
+Anayarangadi	11.135,75.844
+Anayayle	11.131,76.515
+Anayirankai dam view	10.010,77.201
+Anba	26.091,81.013;26.114,81.068
+Anba Ghat	27.380,80.647
+Anbaha Purwa	27.412,80.957
+Anbanpur	27.403,81.180
+Anbar Singh	26.179,82.186
+Anbarhar	30.997,74.853
+Anbarpur	27.194,80.815;26.952,81.523
+Anbatanr	23.741,85.918
+Anbatoli	22.581,85.082
+Anbatpalle	16.278,78.444
+Anbehta	30.207,77.609
+Anbha	26.982,82.233
+Anbhapur	27.253,81.683
+Anbhari	19.725,77.236;19.695,77.306
+Anbhia Purwa	27.685,80.803
+Anbhipur	27.257,81.676;26.765,81.706
+Anbhola	26.398,81.877
+Anbhora	20.703,77.322
+Anbhula	26.916,82.118
+Anbi	16.853,76.900;25.931,80.894;25.898,81.138
+Anbil	10.868,78.885
+Anbil Padugai	10.856,78.866
+Anbiliha Purwa	25.603,80.838
+Anbipur	27.272,81.021
+Anbola	27.179,79.561
+Anbu Nagar	8.420,77.324;11.235,78.175
+Anbu nagar	11.466,78.165
+Anbunagar	8.700,77.751
+Anbunagaram	8.409,77.973
+Anch	32.984,76.498
+Anchade	20.830,74.929
+Anchade Tanda	20.830,74.932
+Anchakari	33.189,75.593
+Anchal	20.180,76.771;8.929,76.907
+Anchalaguda	19.157,82.385
+Anchalavandiapalle	14.098,78.936
+Anchalgaon	20.147,74.850;20.769,75.219
+Anchalgiri	12.616,77.950
+Anchali	19.890,76.094
+Anchalkhera	22.712,77.868
+Anchalpalaiyam	10.831,77.985
+Anchalpur	18.863,83.157;20.241,82.800
+Anchalpura	23.499,79.376
+Anchaltola	25.274,84.764
+Anchalummood	8.933,76.604
+Anchalvadi	21.021,74.924
+Anchalwadi	21.069,77.562;21.021,74.924
+Anchalwari	21.069,77.562
+Ancham Mile	11.750,76.018
+Ancham Peedika	11.755,75.942
+Ancham peedika	11.532,75.731
+Anchamalai	11.177,79.762
+Anchamayil	11.246,76.289
+Anchan	33.298,75.089
+Anchanad	10.200,77.169
+Anchanahalli	12.594,76.547
+Anchandan	11.375,76.291
+Anchande	20.830,74.931
+Anchanpalle	16.915,77.821
+Anchanur	18.245,78.457
+Anchapalli	18.459,79.601
+Anchar	34.140,74.796
+Anchar Lake	34.147,74.789
+Anchara Khurd	29.301,76.627
+Ancharakandy	11.884,75.485
+Ancharakkandi Puzha	11.777,75.467
+Ancharami	18.464,79.709
+Anchari Narasapura	15.469,76.590
+Ancharkund	22.493,78.996
+Ancharwadi	20.181,76.208
+Anchatageri	15.309,75.095
+Anchatgeri	15.307,75.093
+Anchaulia	27.410,81.594
+Anchaura	28.325,78.225
+Anchawada	26.174,77.490
+Anche	33.908,77.835
+Anche Biranahalli	12.831,76.403
+Anche Muskuru	12.904,77.867
+Anchebhuvanahalli	12.906,76.747
+Anchebuvahalli	12.906,76.746
+Anchedoddi	12.398,77.077
+Anchehra	27.183,81.535
+Anchekodi	12.398,77.077
+Anchekoppal	13.268,76.363
+Anchelavandlapalle	14.098,78.936
+Ancheli	20.847,72.941
+Anchelpetty	9.904,76.517
+Anchemudanahalli	12.588,76.560
+Anchenahundi	12.211,76.821
+Anchesugura	16.468,76.873
+Anchetti	12.355,77.721;12.541,77.839
+Anchetti Durgam	12.593,77.890
+Anchetty	12.354,77.722
+Anchha	25.019,84.359
+Anchhal	30.747,77.189
+Anchhatola	24.949,84.559
+Anchhi	22.032,81.381
+Anchhimar	22.293,82.804
+Anchhipura	27.007,78.037
+Anchi	23.405,84.996
+Anchi Ora	11.940,77.475
+Anchil	30.905,77.193
+Anchimalu Malai	12.450,78.279
+Anchimuskuru	12.904,77.867
+Anchineyar koil	11.872,77.765
+Anchipalya	13.070,77.195
+Anchipur	13.157,77.091;13.128,77.375;13.067,77.371;12.411,77.004;12.770,77.431
+Anchipura	12.770,77.431
+Anchipuradoddi	12.440,77.351
+Anchisugur	16.468,76.874
+Anchla	23.606,80.818
+Anchlapur	27.433,82.164
+Anchleshwar temple	19.946,79.303
+Anchli Purwa	26.953,81.860
+Ancholi	18.894,77.456;26.312,77.524;29.567,80.210;29.271,77.607
+Anchora	29.290,77.601
+Anchra	26.388,87.093
+Anchru Kalan	28.272,77.957
+Anchru Khurd	28.282,77.974
+Anchula	19.243,82.202
+Anchuli	19.502,84.900
+Anchumoola	10.842,76.118
+Anchumukku	9.805,77.127
+Anchur Malai	9.571,77.166
+Anchurli Hill Top	9.778,77.073
+Anchuruli	9.767,77.075
+Anchuruli Thuruthu Island	9.766,77.063
+Anchuruli Tunnel	9.771,77.075
+Anchuruli Waterfalls	9.771,77.075
+Anchuthengu	8.663,76.763
+Anchwara	27.731,77.283
+Ancient Mosque	16.828,75.720
+Ancient horse stable	28.519,77.186
+Ancient wall	33.627,77.762
+And Khera	28.130,79.814;29.030,79.320;28.972,79.271
+And Khera Gul	29.029,79.311
+Anda	21.902,83.048;21.068,81.282;26.696,79.562;25.960,79.184;26.186,82.381;26.774,82.852;21.960,81.976;25.567,85.003
+Anda Guda	19.465,78.882
+Anda Para	27.125,81.991
+Andaballi	14.353,74.618
+Andabodi	19.265,78.059
+Andabodi Tanda	19.272,78.050
+Andachu	30.726,78.138
+Andad	21.942,75.825
+Andada	21.656,73.022
+Andag	23.942,84.502
+Andaga	18.787,77.017
+Andaga Tanda	18.768,77.010
+Andagalore Gate	11.445,78.158
+Andagalur	11.445,78.158
+Andagere	13.626,75.260
+Andagi	14.612,75.013
+Andagove	12.448,75.872
+Andaguda	19.651,78.861
+Andagudi	10.707,79.679
+Andagudithottam	10.943,79.303
+Andagundala	13.627,80.005
+Andah	26.247,86.132
+Andaha	28.319,79.889;25.754,85.789
+Andaha Purwa	25.045,80.156
+Andahka	27.806,76.859
+Andahr	23.144,80.299
+Andai	22.705,81.123
+Andaia Nadi	23.714,84.107
+Andaipada	18.454,82.386
+Andaivettitangal	12.522,79.535
+Andakarai	10.625,79.614
+Andakhodra	18.929,81.488
+Andakhor	26.178,83.248
+Andakkapalaiyam	11.083,77.060
+Andakkottai	10.039,78.960;10.267,79.133
+Andakkudi	10.031,78.965;10.039,78.898;11.111,79.614;10.951,79.305;9.541,78.548;9.878,78.989;9.824,78.801
+Andakkudippatti	10.236,78.721
+Andakkulam	10.527,78.894
+Andakottai	10.039,78.960;10.266,79.132
+Andakudi	9.897,79.108;9.977,78.982
+Andakudippatti	10.236,78.721
+Andakudiyan	10.944,79.432
+Andakudy	10.939,79.678;10.697,79.696
+Andakur	19.126,78.094
+Andal	23.574,87.185
+Andal Aerotropolis	23.605,87.226
+Andala	27.922,77.919
+Andalagi	14.910,75.126;14.912,74.989
+Andalamala	14.023,80.124
+Andalampettai	10.976,79.455
+Andalapalle	17.598,82.988
+Andalapalli	17.595,82.995
+Andalavanipalle	13.370,79.436
+Andale	13.126,75.950
+Andalgaon	18.521,76.467
+Andalgi	14.914,74.989;14.909,75.125
+Andalguda	18.318,81.958
+Andalheda	23.771,77.056
+Andali	10.850,79.031;11.966,79.232
+Andalia Nala	23.282,84.501
+Andaliya	24.479,72.675
+Andalur	10.897,79.450;11.795,75.478;12.573,79.247;12.186,79.223
+Andaluru	16.604,81.621
+Andalvadi	21.140,75.945
+Andalwadi	21.140,75.944
+Andamagru	12.858,75.296
+Andamala Kuppa	14.341,79.089
+Andaman	10.033,78.165
+Andamangalam	10.980,79.473
+Andamaru	12.556,77.633
+Andami	10.518,79.400
+Andampallam	12.089,79.167
+Andamukkam	8.884,76.589
+Andana	29.811,76.038
+Andanahalli	13.546,75.983
+Andanakkurichchi	10.886,79.103
+Andanalagunta	13.833,79.584
+Andanallur	10.873,78.604
+Andanambikurichchi	8.690,77.855
+Andanappettai	10.750,79.823
+Andanayapuram	9.453,78.449
+Andanda	19.024,84.375
+Andangarai	10.629,79.615
+Andangudippatti	10.532,78.723
+Andanigowdanpalya	12.930,77.115
+Andanipura	12.553,75.962
+Andankoil West	10.953,78.040
+Andankoil pudur	10.960,78.050
+Andankovil	10.887,79.410;10.953,78.038
+Andankulam	8.416,77.800
+Andanur	10.500,79.061;14.226,76.089
+Andanuru	14.225,76.089
+Andaoli	26.873,78.847
+Andapalem	17.727,82.642
+Andapattu	12.277,79.085;12.409,79.073;12.137,79.110
+Andapattuchekkadi	12.110,78.839
+Andappattu	12.258,79.760
+Andapura	12.825,77.705
+Andapuram	11.065,78.226
+Andar	25.545,78.087;26.102,84.295;25.574,84.434;13.362,75.045;13.329,75.041
+Andar Chouki	13.319,75.044
+Andar Hole	13.294,74.989
+Andar Khet	23.869,73.684
+Andar Kila	25.685,85.200
+Andar Mal	34.577,74.265;34.630,74.461
+Andar Nar	34.555,74.392
+Andara	31.779,76.396
+Andarahalli	12.187,78.081
+Andaramunda	19.111,82.422
+Andarapalli	18.316,82.316
+Andarappatti	10.964,78.444
+Andarasampatti	10.395,77.820
+Andarasupuram	9.895,78.158
+Andarayanur	11.895,79.315
+Andarbandh	19.768,78.381
+Andarbug	34.450,74.453
+Andarendal	9.807,78.679
+Andargam	34.205,74.526
+Andarhajan Nadi	34.016,75.070
+Andarhem	34.501,74.289
+Andari	18.652,82.351;24.401,73.680;24.518,84.128;25.779,85.245;25.417,85.194
+Andariganj	28.457,79.808
+Andariguda	19.924,83.276
+Andarilima	19.356,83.747
+Andarippatti	12.348,78.471
+Andarivara	18.155,82.581
+Andariya Nala	22.012,76.165
+Andarkhet	23.865,73.688
+Andarkottaram	9.907,78.181
+Andarkulam	9.162,77.456;9.053,77.484
+Andarkuppam	13.306,80.156;13.422,80.236;12.284,79.873
+Andarkut Nadi	34.022,75.144
+Andarla Damtal	32.238,75.662
+Andarlahalli	13.433,77.775
+Andarlai	25.480,73.837
+Andarli Malahn	32.073,76.867
+Andarli Malan	32.074,76.869
+Andarmadam	13.395,80.299
+Andarnal Baihk	34.517,74.361;34.567,74.411
+Andarnar	33.535,75.367
+Andarola	33.265,74.302
+Andarpandi	10.943,79.604
+Andarpanthi	10.942,79.600
+Andarphiogaon	30.254,78.450
+Andarpur	25.940,87.676
+Andarson	29.802,78.842
+Andarsul	20.012,74.573
+Andarun Sar	34.451,74.919
+Andarvara	18.154,82.581
+Andarwan	34.308,74.814
+Andarwara	30.504,79.156
+Andarwari	31.840,76.378
+Andasura	14.059,75.236
+Andathode	10.679,75.968
+Andauli	26.085,86.210;27.593,78.282;25.880,80.814;25.607,84.466;25.086,85.906;25.538,80.814;25.838,86.644;27.381,80.632;26.507,85.812;26.088,86.637
+Andaur	25.208,83.884;25.821,83.991;25.253,84.007;25.831,84.253;25.598,85.687
+Andaura	32.137,75.690
+Andauwan Ka Nagla	26.946,77.313
+Andavakkam	12.573,79.867
+Andavalli	14.365,74.951
+Andavane	13.327,75.506
+Andavani	13.326,75.503
+Andavar Nagar	11.210,78.183
+Andavarayansamudrai	10.277,78.991
+Andavarayapuram	10.352,79.105
+Andavarkovil	10.625,78.435
+Andavayal	13.403,80.181
+Andaveli	19.329,79.517
+Andawa	25.011,81.448;26.570,79.205;27.656,80.049
+Andawa Nadi	26.025,78.595
+Andawan	25.627,81.403
+Andawari	19.714,77.366
+Andayapuram	10.611,79.806
+Andazhi	10.860,76.696
+Andbailu	13.696,75.167
+Andbarwa	24.112,84.129
+Andbhori Chikhali	19.500,78.271
+Andbori	19.500,78.271
+Andebail	14.728,75.003
+Andegaon	18.460,77.448
+Andegaon Tanda	18.459,77.442
+Andegaonwadi	18.454,77.446
+Andekur	19.127,78.093
+Andela	24.780,77.484;24.276,78.500;24.569,78.545
+Andelapalli	18.811,79.829
+Andele	13.125,75.951
+Andeli	24.201,78.137;19.328,79.518
+Andeora	27.006,82.778
+Andeori	27.012,82.779
+Andepalli	14.365,77.222
+Andeparadi	12.452,79.422
+Ander	26.102,84.295
+Ander Hama	34.430,74.233
+Andera Nadi	15.636,74.229
+Anderbaori	21.400,77.753
+Anderikottai	12.098,78.229
+Anderson Island	12.767,92.717;12.798,92.702
+Andersonpet	12.944,78.266
+Anderwan	34.313,74.814
+Andeshe	18.504,73.582
+Andeshnagar	27.681,80.945
+Andeshwar	23.289,74.352
+Andevanapalli	12.462,77.762
+Andewadi	17.374,76.317
+Andewadi Bk	17.370,76.069
+Andewadi Budrukh	17.370,76.069
+Andewadi Kh	17.375,76.063
+Andewadi Khurd	17.375,76.063
+Andey	18.050,78.700
+Andga	18.798,77.008
+Andga Tanda	18.775,77.016
+Andgandpura	23.818,76.983
+Andgi	14.612,75.013
+Andgoli	13.975,75.000
+Andgollapalli	17.906,78.274
+Andgudem	19.486,78.335
+Andh Guda	19.486,78.335
+Andha Guda	19.616,78.823
+Andha Pahar	24.460,81.012
+Andhai	20.411,76.314;26.239,79.191
+Andhakaranazhy	9.748,76.285
+Andhaki	27.889,77.236
+Andhalegaon	18.616,73.563
+Andhalgaon	17.466,75.345;21.358,79.623
+Andhali	17.136,74.481;20.565,80.291;20.608,80.161;29.879,76.248
+Andhalla Nadi	28.809,79.493
+Andhalyachiwadi	18.830,75.907
+Andhana	25.257,85.455
+Andhanan	27.329,80.915
+Andhaner	20.273,75.101
+Andhanwadi	19.873,78.539
+Andhapendha	20.961,77.143
+Andhapuri	19.130,76.333
+Andhapuri Ghat	18.743,75.755
+Andhar Ajor	26.076,84.698
+Andhar Bar	26.080,84.902
+Andhar Purwa	27.387,81.666;27.677,82.105
+Andhar Sangvi	20.309,76.867
+Andhara Chak	27.606,81.581
+Andhara Nala	28.779,79.807
+Andhara Purwa	27.503,81.635
+Andharabawdi Nadi	22.559,78.346
+Andhardadi	20.342,84.490
+Andharela	24.250,77.596
+Andhari	18.582,82.282;20.266,75.490;20.414,74.863;20.326,76.103;21.432,76.428;22.149,85.907;24.148,72.678;22.842,80.481;25.217,84.512;20.506,75.761;21.198,85.002;21.269,85.274;21.161,85.382;24.096,86.079;21.193,84.136;21.397,84.604
+Andhari Nadi	21.285,84.465
+Andhari Pandoravali	23.312,73.810
+Andhari River	19.750,79.800;19.742,79.762
+Andhari Vagadiu	23.300,73.840
+Andharia	22.377,88.407;22.115,88.600;22.226,88.145;27.632,77.817;21.831,76.604
+Andharia Nadi	28.779,79.169
+Andharibanji	21.038,83.674
+Andharibari	26.816,84.036
+Andharikhaman	21.744,85.428;21.855,85.596
+Andharilima	19.483,83.747
+Andharipali	21.347,83.873;21.823,84.415
+Andharipur	25.893,81.414
+Andhariya	21.831,76.604;21.891,78.095
+Andhariyo ki Jhopariyan	25.116,75.072
+Andharjhari	21.796,85.949
+Andharjhiria Nala	22.542,82.876
+Andharkanch	22.230,74.081
+Andharkhani	20.317,84.968
+Andharkoat	20.373,84.833;20.337,84.857
+Andharkola	24.116,85.935;24.460,86.406
+Andharkolwa	24.434,85.924
+Andharkotha	24.795,87.791;24.046,88.696
+Andharmali	21.297,75.815
+Andharmanik	22.375,88.353;22.007,88.302
+Andharpur	24.000,87.534
+Andharpurwa	27.586,81.947
+Andharu	23.952,85.457
+Andharvadi	23.350,73.554
+Andharwadi	19.746,77.140;19.576,76.997;19.873,78.539
+Andharwar	24.757,80.991
+Andharwara	25.676,85.314
+Andharwari	19.746,77.140;22.345,76.599
+Andhasur	26.138,87.722
+Andhatoli	22.615,84.439;22.458,84.938
+Andhau	23.716,69.865;23.767,69.839
+Andhaua	27.078,79.678
+Andhaun	25.617,83.575
+Andhaura	25.732,83.802
+Andhauri	26.011,83.082
+Andhaus	28.071,77.757
+Andhavaram	18.329,83.971;18.478,83.956
+Andhawan	25.429,81.277
+Andhawera	20.202,80.808
+Andhbori	20.429,78.394
+Andhegaon	19.376,77.879
+Andhegaon E	19.373,77.867
+Andhegaon W	19.370,77.857
+Andhekhancheruvu	16.663,81.060
+Andheli	28.454,77.652
+Andher	25.324,75.637;20.154,76.248;24.813,78.432
+Andher Majhara	29.981,78.231
+Andhera	20.156,76.248;29.624,77.094;25.541,83.603;27.222,80.103
+Andhera Chauki	25.469,84.898
+Andheraro	28.005,79.393
+Andherbaori	21.400,77.753
+Andheri	30.270,75.813;30.831,76.636;19.131,72.853;30.555,77.184;30.390,77.126;30.714,77.462
+Andheri Block	30.135,78.014
+Andheri Chak	27.473,81.693
+Andheri East	19.116,72.854
+Andheri Gad	29.945,79.948
+Andheri Jot	27.379,82.027
+Andheri Nadi	24.903,76.683
+Andheri Nehti	30.703,77.283
+Andheri Rao	30.228,77.865
+Andheri West	19.117,72.834
+Andheria Nadi	28.384,78.462;28.241,79.320
+Andheritola	24.465,83.460
+Andheriwadi	20.111,75.981
+Andheru	32.242,75.936
+Andherwa	26.373,82.528
+Andhewada	20.202,80.808
+Andhgarh	29.920,77.048
+Andhi	27.056,76.164;25.177,82.177
+Andhi Bigha	25.086,84.657
+Andhi Dehi	27.681,79.398
+Andhi Deori	26.092,74.384
+Andhi Khera	26.196,80.879
+Andhi Pahar	24.478,81.007
+Andhia	26.986,83.533
+Andhiari	22.700,77.677;23.321,78.195;27.097,82.236;24.806,78.349;24.685,78.229;26.822,78.160;25.956,78.876;26.088,82.344;26.164,82.914;21.759,83.582;25.911,86.120
+Andhiari Nala	24.090,80.973
+Andhiariban	21.770,80.554
+Andhiarichhapar	21.514,83.126
+Andhiaripara	22.284,82.297;22.433,82.391
+Andhiariya	24.168,82.212
+Andhiarkhoh	22.902,81.367
+Andhiarkhor	21.945,81.712;22.147,81.367
+Andhiatola	21.371,80.561
+Andhideori	26.091,74.384
+Andhiha	24.740,81.610
+Andhikiari	20.145,84.997
+Andhipur	26.103,82.797
+Andhisil	26.612,76.415
+Andhiya Khera	26.770,76.725
+Andhiyan Kalan	26.267,78.743
+Andhiyan No2	25.955,78.876
+Andhiyankhurd	26.284,78.737
+Andhiyar	27.667,77.747
+Andhiyara	24.571,79.427
+Andhiyari	22.838,79.445;27.092,77.386;30.577,78.236;26.341,78.974;25.610,81.651;24.484,82.506;22.385,79.491
+Andhiyari Bari	25.067,80.060
+Andhiyarkho	22.612,81.006
+Andhiyarkhoh	22.846,81.838
+Andhiyarkhor	21.835,81.597
+Andhiyur	10.608,77.173
+Andhkeshwar	20.824,72.952
+Andhla	25.020,82.585
+Andhli	29.880,76.247
+Andhnia	27.640,79.422
+Andhoi Nadi	27.820,79.564
+Andhokar	25.641,83.366
+Andholi	19.469,78.689;26.086,76.185
+Andhomanjhauliya	24.619,84.659
+Andhop	27.903,77.272
+Andhora	18.278,76.336
+Andhori	18.768,76.825
+Andhpur	27.714,81.223;27.173,80.625
+Andhpura	26.707,77.186
+Andhra	31.272,77.871;26.397,86.338
+Andhra Colony	17.551,78.207
+Andhra Kesari Nagar	14.436,80.134
+Andhra Kesarinagaram	15.864,80.420
+Andhra Khadar	26.668,82.984
+Andhra Lake	18.902,73.528
+Andhra Patti	26.591,83.113
+Andhra Pradesh Forest Department tourist place	13.752,79.467
+Andhra River	18.767,73.655
+Andhra Tharhi	26.377,86.334
+Andhra Tharki Phulparas	26.377,86.331
+Andhrapur	27.131,82.191
+Andhraura	27.116,82.114
+Andhre Ka Pura	26.462,77.842
+Andhre ka Pura	26.462,77.842
+Andhre ki Garhi	27.872,77.674
+Andhri	20.609,80.161;23.839,83.175;26.220,86.023
+Andhri Jot	27.612,82.152
+Andhri ka Pura	25.315,82.436
+Andhrigadar	24.526,86.566
+Andhrikachhar	22.283,81.296
+Andhrola	28.025,77.238
+Andhrud	20.219,76.679
+Andhua	24.766,87.906;23.166,79.865
+Andhua Nadi	29.050,79.330
+Andhuatoli	23.832,85.922
+Andhupura	26.103,77.375
+Andhur	11.253,79.026
+Andhuriya	29.797,79.603
+Andhuwa	23.393,79.928
+Andhwadi	19.819,76.456;19.307,77.693
+Andhwari	27.666,77.007
+Andhwas	25.055,85.313
+Andhyarbari	22.736,78.482
+Andhyaribaoli Pahar	22.464,78.359
+Andi	20.341,81.324;21.902,83.044;20.808,81.043;21.174,80.681;25.246,85.646
+Andi Malai	11.973,78.757
+Andi Odai	10.925,79.073
+Andia	23.018,78.580;23.059,79.762;22.669,79.564;23.772,80.263;22.691,80.136;22.483,80.091;22.328,80.359;22.842,80.725
+Andiadar	22.807,80.618
+Andian Wali	29.796,75.610
+Andiapatti	10.433,78.459
+Andiba	18.090,82.739
+Andibi	18.089,82.739
+Andichcheri	10.863,79.244
+Andichchi Urani	9.861,78.661
+Andichchikulam	9.267,78.667
+Andichchiyendal	9.353,78.585
+Andichettipalaiyam	10.905,77.880
+Andichi Varai	10.248,77.546
+Andidih	24.573,86.441
+Andige	14.375,75.157
+Andigi	14.375,75.157
+Andigonipalle	13.324,78.600
+Andigoundampatty	10.606,78.374
+Andigoundanur	11.866,77.914
+Andihalli	12.211,78.221
+Andika	26.191,82.774
+Andikachhar	22.295,82.486
+Andikadu	11.257,77.926;10.311,79.312;10.252,76.272
+Andikapatti	9.990,78.231
+Andikavundanpatti	10.606,78.374
+Andikavundanpudur	10.805,77.012
+Andikavundanur	11.533,77.680;11.866,77.914;10.531,77.267
+Andikkadu	11.394,77.835;10.310,79.312
+Andikkalam	12.061,75.377
+Andikkarai	11.853,77.881
+Andikkavundanpatti	10.509,78.417
+Andikkonpatti	10.412,78.953
+Andikkuli	11.715,79.411
+Andikkulimedu	11.068,77.509
+Andikkuppam	11.311,79.442;11.786,79.540;11.930,79.692
+Andikottai	11.895,77.821
+Andikovilpatti	10.493,78.094
+Andikulam	10.676,79.438
+Andikulappatti	10.440,79.064
+Andikuppam	12.633,80.115
+Andikura	18.024,82.001
+Andikurumbalur	11.307,79.034
+Andikuttai	11.534,78.370
+Andil	21.961,82.958
+Andila	25.651,83.421
+Andili	18.653,83.885
+Andilpur	22.234,88.474
+Andimadam	11.336,79.375
+Andimara	21.782,85.382
+Andimatam	11.335,79.377
+Andimed Ar	10.368,76.871
+Andimupamkottai	11.723,79.064
+Andinagar	22.033,88.232
+Andinaickanur	10.837,78.399
+Andinatham	10.663,79.290
+Andinayakkanvalasu	10.640,77.496
+Andingbayalu Konda	18.370,82.784
+Andinje	13.057,75.166
+Andipalaiyam	12.718,79.144;12.074,79.154;12.049,79.584;12.046,79.764;11.405,77.287;11.252,77.343;11.183,77.360;11.053,77.454;11.002,77.407;11.524,77.680;11.604,77.916;11.346,77.867;10.801,77.102;11.340,79.496;10.936,78.161;10.869,77.653;10.865,77.519;10.804,77.708;11.878,79.532;11.783,79.607;11.966,79.649;11.930,79.629;11.893,79.760;11.857,79.803
+Andipalaiyampudur	11.520,77.681
+Andipalayam	11.099,77.317;11.102,77.917;11.346,77.867;11.603,77.916;11.542,77.987;10.801,77.101;11.100,78.109;10.936,78.161;10.765,79.685
+Andipalya	11.949,77.252
+Andipandal	10.856,79.649
+Andipara	18.578,81.359
+Andipattakadu	11.015,79.182
+Andipattakkadu	11.015,79.183
+Andipatti	10.691,77.948;8.860,77.459;10.983,77.965;10.411,78.758;26.419,86.104;25.991,87.036;12.043,78.442;12.221,78.739;9.367,78.077;9.971,78.327;11.127,78.379
+Andipatti Jakkampatty	9.999,77.620
+Andipatti pudur	11.213,78.103
+Andipatty	10.690,77.936;10.560,79.096;11.210,78.107;11.544,78.041
+Andipattykottai	10.682,77.928
+Andipillikavu	10.178,76.211
+Andippalaiyam	11.103,77.917;11.814,79.571;11.100,78.109
+Andippatti	11.127,78.379;9.998,77.621;12.145,78.374;12.259,78.522;10.439,77.347;10.560,79.096;10.593,79.176;10.376,78.123;10.493,78.098;10.817,78.484;10.433,78.458;10.278,78.807;10.983,77.965;10.690,77.936;11.519,78.069;11.645,78.092;11.287,78.001;11.210,78.106;11.995,78.676
+Andipudur	10.943,77.490
+Andipur	22.717,86.533;25.788,80.902;25.977,82.423;26.614,81.599;24.349,87.887
+Andira Jor	20.000,83.216
+Andirakanch	19.318,83.015
+Andiramapuram	11.140,79.481
+Andirapatti	11.405,77.938
+Andirappatti	10.898,78.322
+Andisangilipalaiyam	10.999,77.933
+Andisangilipalayam	10.999,77.933
+Anditangal	12.667,79.742
+Anditenparai	10.537,79.493
+Anditheru	10.491,79.436
+Andithoppu	10.909,79.387
+Anditola	22.072,80.684
+Anditoppu	8.261,77.448
+Andittalaippatti	9.452,77.650
+Andittoppu	10.908,79.387
+Andivadanchettiyur	10.318,78.075
+Andivadi	12.715,77.803
+Andivalasu	11.283,77.873
+Andivayal	9.898,78.973;9.815,78.804;9.772,78.927
+Andiya	23.046,78.955;22.981,79.232;22.691,80.136;22.669,79.564;22.483,80.091;22.951,79.668;23.378,77.969
+Andiya Ahmadpur	23.378,77.969
+Andiya Kalan	23.725,77.899
+Andiya Khurd	23.710,77.810
+Andiyampalaiyam	11.465,77.529
+Andiyapatti	10.599,78.465
+Andiyappanur	12.534,78.702
+Andiyendal	9.991,79.127;9.596,78.385
+Andiyon Ka Gurha	24.326,74.227
+Andiyur	12.104,78.605;10.534,77.077;10.876,79.544;11.749,78.420;12.527,78.489;12.354,78.580;11.841,77.982;10.608,77.174;11.780,79.105
+Andiyurani	9.805,78.629
+Andiyurkoppam	11.803,77.946
+Andka	26.831,81.382
+Andkhera	27.634,79.745;28.982,79.132
+Andkil	29.947,78.837
+Andkua	24.791,78.942
+Andla	23.282,72.046;23.019,78.581;27.922,77.919
+Andlagondi	17.739,81.712
+Andlai	23.265,74.309
+Andle	14.586,74.394
+Andlu	30.673,75.685
+Andmau	25.652,81.143;25.777,80.823
+Ando	34.403,76.297;34.544,76.147
+Andobar	26.287,81.175
+Andog	23.147,74.599
+Andoi	32.141,75.654
+Andok	23.146,74.599
+Andol	23.388,77.876;22.461,79.045;17.815,78.077
+Andola	16.952,76.838;30.626,77.661
+Andole	17.815,78.075
+Andoli	29.619,79.879;19.460,78.686
+Andolli	14.667,74.806
+Andona	11.398,75.942
+Andoniyarkoiltheru	10.864,78.612
+Andoo	34.545,76.148;21.604,81.562
+Andoor	9.738,76.622;8.339,77.309;10.672,79.554
+Andoora	33.667,75.286
+Andor	25.025,72.867;32.020,76.546
+Andora	18.524,75.970;18.310,75.506;25.678,78.219;25.936,78.486;31.672,76.096;17.814,76.240;20.464,82.120
+Andori	18.815,82.342;20.532,78.473;21.801,80.641
+Andpa	31.397,76.964
+Andpur	27.790,79.580;29.973,78.917;27.457,80.729
+Andpur Siktia	26.718,80.814
+Andpura	26.620,78.649
+Andra	18.345,83.206;30.600,77.739;24.750,94.048
+Andra Khad	31.231,77.874
+Andra Kumla	30.597,77.739
+Andra La	29.186,95.565;29.150,95.550
+Andra Tal	24.835,78.320
+Andrachhi	33.463,74.646
+Andradobbi	17.899,82.405
+Andragar	25.173,81.558
+Andraha	32.104,75.853
+Andrahal	18.474,82.358
+Andrahalu	15.123,76.932
+Andrail	31.174,77.096
+Andrain	28.697,79.761
+Andrakal	18.474,82.359
+Andrala Nal	32.335,76.050
+Andrala Omkar	29.062,95.617
+Andralahalli	13.433,77.774
+Andralu	15.123,76.932;31.875,76.827
+Andramau	27.270,79.876
+Andrangi	16.790,82.115
+Andrapalle	18.317,82.315
+Andrapatti	10.946,78.511
+Andrapattiyan KV	11.557,77.899
+Andrapatty	11.404,77.938
+Andrar	32.404,76.015
+Andrasipalaiyam	11.830,79.667
+Andrauli	31.907,76.433
+Andrauri	29.297,79.484
+Andravaripalli	13.434,79.065
+Andrawari	30.505,79.063
+Andrayan	30.024,79.270
+Andreli	31.135,77.743
+Andresar	32.717,76.044
+Andreta	32.037,76.572
+Andrews Ganj	28.565,77.228
+Andreya	30.322,78.947
+Andri	18.606,81.121;32.615,76.270
+Andri Nadi	32.347,75.459
+Andri Nar	33.900,74.719
+Andria	21.751,74.357
+Andrin Nar	33.856,74.513
+Andrisa Khas	31.169,75.071
+Andro	24.755,94.047
+Andro Khunou	24.735,94.066
+Androl	31.642,76.904
+Androl Katha	33.846,74.350
+Androla	31.133,76.653
+Androli	29.722,78.979
+Androosa	34.011,74.982
+Andruf	33.092,76.475
+Andruguda	19.272,83.821
+Andrun Bhataor	33.145,76.468
+Andrut	33.242,74.186
+Andu	21.751,81.656;21.608,81.572
+Andu Guda	19.406,78.656
+Andu Thanda	19.513,78.674
+Andua	24.161,78.438;27.620,77.817;24.604,84.152;24.875,87.206
+Anducode	8.358,77.220
+Andudih	24.209,86.268
+Andugali	13.429,75.360
+Anduguda	19.475,78.644
+Andugula	16.759,78.769
+Andugula Bodu	16.134,78.977
+Andugula Guda	19.407,79.794
+Andugula Tanda	16.782,78.769
+Andugulapalle	17.905,78.274;18.345,79.982
+Andugulapalle Thanda	17.907,78.264
+Andugulapalli	18.670,79.404
+Andugulapally	18.670,79.405
+Andukhal	19.389,83.193
+Andukkudi	10.939,79.678
+Andukondan	9.624,78.286
+Anduku Thanda	18.432,79.700
+Andukuru	16.530,80.172
+Andul	22.743,81.937
+Andulberia	22.245,88.514
+Anduldaha Gopalpur	22.010,88.263
+Andulgari	22.478,88.514
+Andumau	26.639,81.382
+Andumpal	18.577,81.710
+Andupur	27.570,81.033;27.050,81.827;26.587,81.362;26.402,81.354;27.182,82.044;26.772,82.631
+Andur	16.626,73.933;11.034,79.791;17.911,77.411;11.596,76.224;8.932,76.828;8.339,77.303;11.252,79.026
+Andura	20.883,76.858;33.663,75.291
+Andurkiya	29.311,79.904
+Andurkonam	8.612,76.872
+Anduru	13.084,75.919
+Andusili	18.634,82.799
+Andusomani	24.720,85.177
+Anduwa	27.185,82.675
+Anduwa Sanichra	27.224,82.592
+Anduwa Tal	25.435,80.258
+Anduwala	29.426,78.524
+Andva	21.887,74.045
+Andwa	25.012,81.449;26.787,82.794
+Andwa Ghat	27.050,82.568
+Andwakol	26.214,87.960
+Andwan	26.264,79.862
+Andwapuraini	26.754,78.094
+Andwara	25.419,79.599
+Andwari	27.268,76.681
+Andwas	32.795,76.102;32.896,76.121;25.056,85.313
+Andyara	28.173,79.942
+Andyuri	25.998,82.231
+Andzamkhola	29.353,96.116
+Ane	19.165,74.233
+Ane Betta	11.893,77.199
+Ane Gudde	13.569,74.704
+Ane La	33.971,78.739
+Anebagilu	12.505,74.993
+Anebidda Halla	13.378,75.519
+Anechaukur	12.250,76.060
+Aned	24.980,75.142
+Anedhi	25.704,81.961
+Anedoddi	12.709,76.996;12.651,77.013
+Aneejara	26.648,77.215
+Aneg Behta	27.416,80.129
+Anegadde	13.854,75.169;14.254,74.642
+Anegalavandlapalle	13.844,78.399
+Anegaon	18.610,76.161
+Anegerasu	13.865,75.229
+Anegere	13.541,76.279
+Anegi	27.267,81.969
+Anegola	12.838,76.397
+Anegottam	13.821,80.032
+Anegpur	25.621,83.005;25.388,82.641;25.392,82.898
+Anegudda	12.739,75.705
+Anegundi	15.351,76.492;14.484,74.513
+Anegundi Fort	15.354,76.482
+Anegundi River	14.740,74.811
+Anegunta	17.598,77.588
+Anehalli	13.082,76.266;13.209,78.434;13.840,75.695
+Anehara Kalan	29.272,76.663
+Anehoshalli	12.624,77.504
+Anehosur	16.158,76.400
+Anehosuru	16.157,76.400
+Anehr	32.150,75.659
+Anekal	12.709,77.699;12.753,74.994
+Anekal Gudde	13.283,75.114
+Anekal Hole	12.734,74.975
+Anekal Tanda	15.035,76.271
+Anekaldoddi	12.504,77.103
+Anekaldurga	12.826,77.207
+Anekallu	15.042,76.271;12.753,74.994
+Anekallu Gudde	12.978,75.478
+Anekannambadi	12.641,76.300
+Anekatte	13.425,76.556
+Anekere	12.911,76.342;13.192,76.622
+Anekesukratola	22.733,85.165
+Aneki Kalan	29.972,78.022
+Aneki Khurd	29.976,78.018
+Anekonda	14.477,75.930
+Anela	23.942,73.493;32.642,76.062
+Anelih	28.517,95.780
+Anemadagu	13.523,77.897;13.543,77.701
+Anemadu	12.100,76.081
+Anemadugu	14.946,80.026
+Anemahal	12.929,75.765
+Anemajelkaya Betta	12.490,75.306
+Anemale	13.158,76.723
+Anempalli	17.469,81.699
+Anenahalli	13.325,76.313
+Anepalli	13.554,78.354;13.507,78.259
+Anepalya	12.860,77.476
+Aneparti	17.126,79.213
+Anepudi	13.828,80.011
+Anepur	26.468,79.479;13.037,78.042
+Anepura	13.037,78.043
+Anepuram	17.411,79.840
+Aner River	21.189,75.013
+Anerada Khad	31.405,76.761
+Aneri	29.623,79.194;12.464,78.577
+Anerigad	29.896,80.108
+Aneriya	29.872,79.873
+Anesariya	27.561,74.564
+Anesidri	13.845,76.722
+Anetar	32.686,75.581
+Anetha	30.209,78.445
+Anewa	25.332,73.567;25.453,83.083
+Ang	34.332,77.020
+Anga	28.873,79.060
+Angabad	22.552,77.843
+Angabira	21.207,84.718
+Angachi	28.826,95.170
+Angad	22.613,76.189
+Angad Dih	27.291,82.299
+Angad Ka Pura	26.690,78.632;26.379,78.231
+Angad Purwa	27.224,80.998
+Angad Singh Purwa	27.099,81.827;27.130,81.658
+Angad ka Pura	26.211,77.534;26.690,78.632
+Angadageri	16.457,75.856
+Angadandlavandlapalle	13.865,78.916
+Angadi	14.894,74.125;13.061,75.650;10.865,76.098
+Angadi Kistapur	17.796,78.741
+Angadi Raichur	17.086,77.540
+Angadibettu	13.097,75.117
+Angadicchari	11.747,76.186
+Angadichittampalle	17.288,78.030
+Angadickal	9.198,76.790
+Angadickal North	9.204,76.783
+Angadigere	13.128,76.810
+Angadihalli	13.118,76.001
+Angadikadavu	12.031,75.744
+Angadikkal	9.321,76.623
+Angadikkal Tekkekara	9.196,76.784
+Angadikkal Vadakkekara	9.199,76.797
+Angadimajalu	12.574,75.503
+Angadimallanahalli	13.607,77.090
+Angadimangalam	9.842,78.246
+Angadimogar	12.634,75.014
+Angadimograr	12.632,75.016
+Angadipet	17.638,78.070
+Angadipeta	16.983,79.035;16.706,79.082
+Angadipeta Tanda	16.710,79.080
+Angadipram	10.976,76.201
+Angadipuram	10.977,76.202
+Angadivandlapalle	13.829,78.268
+Angadivaral Malai	11.539,76.935
+Angadpet	17.638,78.071
+Angadpur	26.940,79.731;26.637,79.866;26.522,79.862;29.102,77.333;27.116,78.516;27.532,79.206;27.475,78.756;26.345,79.802;21.319,77.719;25.956,80.459;26.814,81.500;29.326,78.771;23.820,76.985;28.064,79.364
+Angadpur Johdi	29.101,77.336
+Angadpur Khamaria	28.340,79.667
+Angadu	13.227,80.187
+Angaha	24.695,85.350
+Angahdan	33.806,75.285
+Angai	27.374,77.841;26.604,77.472
+Angai Jhor	20.156,84.989
+Angaia	24.036,86.313
+Angaia Gahgain	27.507,79.059
+Angaikor	34.519,75.186
+Angaikot Pahar	34.506,75.217
+Angajakavandlapalle	13.774,78.289
+Angajalapalem	16.377,81.598
+Angajalapalle	13.774,78.289
+Angajalavandlapalle	13.835,78.564
+Angajalavaripalle	13.581,78.972
+Angajanahalli	13.031,77.130
+Angajanhalli	13.032,77.124
+Angajarivandlapalle	13.905,78.403
+Angakaran Kshetram	10.989,75.971
+Angakheri	29.527,78.174
+Angakonapara	19.852,81.814
+Angal	13.241,75.371;14.348,74.703
+Angala Kodagi	13.650,75.364
+Angalakuduru	16.241,80.607
+Angalakuduru Malepalle	16.251,80.600
+Angalakurichchi	10.528,76.996
+Angalakurichi	10.528,76.994
+Angalamma Kovil	13.374,79.911
+Angalamman kovil	10.515,79.497
+Angalankottai	9.831,78.767
+Angalaputtu	18.533,82.529
+Angalgaon	19.038,76.786;19.706,76.667;19.462,76.329
+Angalgaon Tanda	19.702,76.670
+Angaligundala Tanda	16.998,78.121
+Angalipalaiyam	11.141,77.329
+Angallu	13.629,78.485
+Angalmane	14.696,74.691
+Angalpur	13.069,77.682
+Angaluru	16.385,81.039;16.185,79.781
+Angamali	10.191,76.388
+Angamaly	10.191,76.387
+Angamampattu	12.526,80.097
+Angamangalam	8.592,78.043
+Angambakkam	12.773,79.837
+Angamoozhy	9.358,76.988
+Angampalle	14.921,78.907
+Angampatti	12.344,78.387
+Angamuthu Nagar	11.667,78.328
+Angamuttanpudur	11.347,77.458
+Angan Gali	34.033,75.178
+Angan Pathri	34.110,74.242
+Angana Malai	12.639,78.271
+Anganadavalasai	12.402,78.618
+Anganamalakotturu	12.775,78.354
+Anganapalli	16.372,77.618
+Anganapuram	12.235,77.289
+Anganbal	34.043,75.180
+Angandahalli	12.335,78.100
+Anganewadi	16.143,73.521
+Angangaon	20.042,74.467
+Angangba	26.216,94.696
+Angani	28.207,79.623
+Anganikuppam	12.065,79.581
+Anganj	24.729,84.898
+Anganpalli	18.791,80.536
+Anganpathri	33.936,74.317
+Anganpur	25.990,80.995
+Anganpura	27.225,77.754
+Anganur	11.357,79.161;11.740,79.229
+Anganuti	17.680,78.639
+Anganvidudi	10.539,79.151
+Anganviduthy	10.539,79.151
+Anganwa	26.354,73.086;26.248,82.183
+Angapara	20.930,84.559
+Angappakavundanpudur	11.447,77.600
+Angapur	28.952,78.823
+Angar	17.898,75.575;19.041,82.931;19.207,82.978;25.805,85.907;14.377,74.615;24.680,85.796
+Angara	16.772,81.932;20.457,80.319;23.402,85.510;24.735,78.856;20.806,81.623;20.546,80.980;24.019,85.196;10.694,76.490;24.114,84.801;23.715,84.766
+Angara Kalan	24.121,85.048
+Angara Khurd	24.121,85.050
+Angaragatti	14.666,75.455;14.350,75.520
+Angaraguda	19.027,82.922
+Angaragudde	13.075,74.815
+Angarah	24.210,84.519
+Angarahalli	12.730,77.212;12.765,77.394;12.646,77.405
+Angarai	10.877,78.801
+Angaraipalli	18.806,79.780
+Angarajpalle	18.807,79.779
+Angarakuji	19.593,83.480
+Angaranpatti	10.291,78.927
+Angarapada	21.032,84.367
+Angarasingi	18.750,84.114;19.054,83.967
+Angarayanallur	11.172,79.355;12.229,79.414
+Angarayanallur colony	11.175,79.360
+Angarayanallur old colony	11.171,79.359
+Angarayanattam	12.032,79.299
+Angarba	19.082,83.880
+Angarbaria	22.419,88.243
+Angardiha	22.435,85.873;22.223,85.908
+Angared Nala	32.966,76.159
+Angarekhanahalli	13.446,77.821
+Angarekhanhalli	13.447,77.821
+Angargaria	23.975,87.600;24.282,87.664
+Angargatti	14.667,75.454;14.350,75.519
+Angarh	31.720,75.478;26.096,87.808
+Angarh Balaji	25.607,76.665
+Angarhalli	12.765,77.394
+Angari	24.025,75.770;27.339,76.245;32.496,76.292;33.262,74.440;20.739,81.290;29.878,79.861;25.216,84.760
+Angari Chak	25.218,84.764
+Angari ka Jot	32.986,76.277
+Angari-ka-Jot	32.988,76.277
+Angariya	25.915,82.982
+Angarmani	25.459,87.965
+Angarpada	22.019,85.802
+Angarpalya	12.722,77.474
+Angarpara	21.969,85.837
+Angaru	33.141,76.051
+Angarua	25.505,84.424
+Angasakallu	15.466,77.223
+Angasar	28.115,75.331
+Angashetchihalli	12.988,77.980
+Angaskal	15.466,77.224
+Angat Purwa	26.359,81.160
+Angatahalli	12.290,76.248
+Angatsi	28.318,95.522
+Angatta	13.363,77.704
+Angattatti	13.308,77.817
+Angattibathbetta	11.639,76.461
+Angaur	24.737,79.420
+Angautha	27.161,79.036
+Angbali	24.180,86.931
+Angbrashu	24.393,94.011
+Angdela Ki Marhaiyan	26.386,79.097
+Angdela ki Marhaiyan	26.386,79.098
+Angdibail	14.604,74.528;14.442,74.606
+Angdosh	25.642,73.675
+Angdu Ri	32.187,77.569
+Ange	24.970,85.451
+Ange River	28.867,95.967
+Angela	32.468,75.945;32.445,76.020
+Angels Wing Steel Structure	28.619,77.241
+Angelus	35.849,76.491
+Angelvalley	9.427,76.955
+Angelvalley Junction	9.424,76.966
+Angem	25.063,94.091
+Angericheruvu	13.646,79.761
+Angeripalayam	11.142,77.330
+Angetha	27.666,80.782
+Angewada	21.365,78.948
+Anghad	22.386,73.078
+Anghai Fort	18.612,73.337
+Angharkhar	22.205,82.619
+Anghaura	25.500,79.664
+Anghemau	26.559,80.995
+Angheta	27.577,80.943
+Anghora	23.033,78.616;24.579,76.334;24.840,74.868;26.150,77.312;23.423,79.864;26.180,79.037
+Anghora Diwan	24.927,77.919
+Anghori	22.178,79.012;23.019,78.618;23.302,78.792;24.203,79.462
+Angi Kiri	31.043,75.469
+Angia	26.008,87.852;26.056,87.561
+Angichettippalaiyam	11.774,79.525
+Angila	30.390,78.041
+Anginayanipalli	12.532,78.392
+Anginda	11.187,76.458
+Angirekalavaripalem	16.030,80.778
+Angirekulapadu	15.084,79.809
+Angisettipalli	12.988,77.979
+Angittoluvu	10.742,77.383
+Angiya Mota	23.340,69.308
+Angiya Nana	23.304,69.286
+Angiyam	11.183,78.443
+Angiyanoor	10.996,79.019
+Angiyanur	10.996,79.019
+Angjina Muvada	23.276,72.847
+Anglabazar	24.811,92.523
+Angna Kol	26.311,82.099
+Angnaiya	25.470,82.916
+Angnakhera	25.934,80.507
+Angnao	28.102,72.778
+Angnapara	27.424,81.548
+Angne Purwa	27.696,80.040
+Angneu	28.101,72.778
+Angni	31.944,77.074;29.826,78.805
+Angni Purwa	27.531,81.278
+Angnol	33.043,75.867
+Angnu Ka Pura	26.423,78.470
+Angnu ka Pura	26.423,78.470
+Ango	23.741,85.217;23.934,85.585
+Angod	15.000,74.667
+Angod Ka Pura	26.211,77.534
+Angoda	21.021,77.780
+Angodkop	14.733,74.940
+Angol	15.823,74.503;18.445,77.888
+Angol Tanda	18.445,77.907
+Angola	24.212,72.376;25.506,93.628
+Angolaput	18.476,82.550
+Angolin	28.524,95.841;28.566,95.844
+Angolupeta	18.648,84.399
+Angondahalli	13.067,78.364
+Angondhalli	12.956,77.815
+Angopa	33.896,77.794
+Angor	24.737,79.420;24.886,72.779
+Angora	23.655,87.904;25.716,76.219;24.065,74.706;24.439,74.154;30.893,78.089;25.428,77.174;21.021,77.780
+Angore	24.885,72.780
+Angori Bagh	27.178,78.023
+Angori Nadi	25.559,78.585
+Angoriya	24.700,74.540
+Angorpota	26.325,88.934
+Angoth	30.276,79.121
+Angoth Thanda	17.191,79.621
+Angotha	30.091,79.386
+Angphang	26.499,94.981
+Angpur	23.687,76.592;25.062,85.912
+Angra	25.381,84.299;24.148,84.262;24.871,84.707;24.559,84.905
+Angrabari	23.029,85.197
+Angrada Konda	18.934,83.593
+Angrah	25.849,82.322
+Angrahatti	13.462,76.184
+Angrahi	24.999,84.499
+Angraia Gangain	27.504,79.084
+Angraia Jamnain	27.502,79.083
+Angrakhar Nala	24.808,78.145
+Angrala	33.374,74.885
+Angraon	26.343,81.713
+Angrapara	21.981,84.867
+Angrasi	27.636,80.960;27.579,80.905
+Angrauja Dakhli	27.654,80.969
+Angrauli	26.261,82.804
+Angraura Dubha	27.642,81.330
+Angrawali	27.654,77.243
+Angreh	31.889,76.285
+Angrer	31.790,76.311
+Angrer Kalan	25.296,84.179
+Angrer Khurd	25.282,84.171
+Angrer Nadi	22.584,75.545
+Angria	22.814,85.374
+Angriala	32.897,76.213
+Angrim Valley Village	28.884,95.979
+Angripet	17.903,78.373
+Angsingh	20.281,85.024;20.040,85.113
+Angsoli	26.300,78.575
+Angtangyang	26.484,94.949
+Angthuwa	27.431,81.191
+Angtung	34.109,78.298
+Angtung La	34.061,78.343
+Angu	19.467,84.923;28.061,94.745
+Angu Purwa	27.097,81.123
+Angudi	10.673,79.643;10.627,79.212;21.982,85.556
+Angudobhi	31.960,77.119
+Anguia	28.167,79.214
+Angul	21.097,82.723;20.838,85.097
+Anguldekha	26.334,88.829
+Anguli	12.211,77.611
+Angulin	28.975,95.811;28.797,95.886
+Anguluru	17.281,81.669
+Angunan	12.083,79.184
+Angur	12.730,80.021
+Angur Katwa	25.054,83.276
+Angur Reserved Forest	12.730,80.021
+Anguraguda	18.413,82.343
+Angurakulattupatti	10.582,78.461
+Angurhalli	12.730,77.211
+Anguri	26.565,81.457;26.321,81.130
+Anguri Bagh	27.178,78.023
+Anguri Paohhim	26.568,81.456
+Angurni	21.329,75.265
+Angurpur	25.716,83.426
+Anguru	14.954,75.757;18.760,83.974;18.539,84.061;19.272,83.390
+Anguthi	27.174,77.884
+Anguthia	24.748,87.775;26.532,79.452
+Angutotapalle	13.374,78.646
+Angwal	26.369,82.467
+Angwali	23.732,85.986
+Angwar	22.745,81.083
+Angyar Nala	31.583,78.043
+Anha	22.592,81.141
+Anhai	22.909,78.575
+Anhar	23.871,83.582;25.272,84.273
+Anhara	24.187,81.353;26.850,84.864;26.081,86.365
+Anhari	25.280,83.888
+Anharibagh	25.495,84.422
+Anharipur	25.534,83.605
+Anhawa	25.961,82.120
+Anhawa Tal	25.968,82.111
+Anhech	30.867,77.068
+Anhera	25.899,81.587
+Anheri	29.624,79.194
+Anhida	25.943,81.057
+Anhkupa	24.590,84.256
+Anhoni	22.635,78.352;22.603,78.602
+Anhra Chapra	26.412,84.892
+Ani	27.127,75.960;31.350,77.423;31.433,77.418;31.467,77.408;23.324,85.278
+Ani Gad	31.413,77.388
+Ani Rar	33.514,75.811
+Ania	27.503,78.286
+Ania Koyer	27.812,93.603
+Aniai	25.914,85.067
+Anial	32.287,75.379
+Aniala	26.321,76.416
+Aniali	22.150,71.183
+Anian	30.608,76.254
+Anianeyar Kovil	12.218,78.020
+Aniar Piprahia	26.932,82.606
+Aniari	22.271,69.130;28.925,78.650;26.613,81.563
+Aniashu	26.125,95.078
+Anibagiri	16.287,78.578
+Anibahadur ka Pura	26.469,77.847
+Anibahadurka Pura	26.469,77.847
+Anibaijal	26.170,81.706
+Anibas	28.369,78.213
+Anibhoj	27.152,79.704
+Anibirida	18.110,82.333
+Anichampalayam	11.101,78.020
+Anichankuppam	12.060,79.881
+Anicut	18.572,78.119;17.904,82.812;13.261,80.252;14.722,75.062;9.610,77.668
+Anida	26.075,77.383
+Anidih	23.182,85.335;23.033,85.376;22.811,85.321
+Anigalale	12.896,75.882
+Anigalli	12.180,77.103
+Anigamuttampatti	10.495,77.950
+Aniganahalli	13.015,78.095;13.056,78.161;13.310,75.589
+Aniganattam	11.647,77.410
+Anigandlapadu	16.891,80.287
+Aniganhalli	12.903,75.979
+Aniganidoddi	15.089,77.573
+Aniganivandlapalle	13.729,78.444
+Aniganuru	12.825,78.456
+Anigara	23.034,85.299
+Anigarhi	27.507,78.043
+Anigatta	13.278,77.689
+Anigere	12.660,77.129
+Anigeru	17.480,82.045
+Anighatta	13.278,77.690
+Anigol	15.790,74.876
+Anigola	15.791,74.876
+Aniguddi	16.021,75.375
+Anihar	31.147,75.848
+Anihatti	11.341,76.692
+Anihola	12.037,77.583
+Anija	18.965,83.451
+Anije	12.471,75.038
+Anijigeri	14.588,76.085
+Anijigi	16.849,76.636
+Anikalbetta	11.420,76.632
+Anikalla Palle	15.153,79.283
+Anikalmund	11.410,76.630
+Anikapur	25.813,82.946
+Anikarahalli	12.814,77.998
+Anikarhalli	12.814,77.999
+Anikat	21.073,77.168
+Anikepalle	14.333,79.996;15.153,79.283
+Anikepalli	14.332,79.997
+Anikera	12.918,78.366
+Anikeri	12.918,78.366
+Anikhera	27.388,79.110
+Anikini	10.145,78.917
+Anikkadavu	10.730,77.179
+Anikkadu	9.605,76.701
+Anikkani	9.796,78.793
+Anikkara	12.050,75.253
+Anikkaranchattram	11.331,79.715
+Anikki	9.867,78.916
+Anikkini	10.145,78.917
+Anikkod	10.773,76.580
+Anikkudittan	11.289,79.400
+Anikkurichchi	11.093,79.260
+Anikona	19.301,83.320
+Anikorai	11.459,76.732
+Anikurichi	11.093,79.260
+Anikurundan	9.355,78.618
+Anikuthichan	11.286,79.398
+Anil Kadu	11.434,76.887
+Anil Nagar	26.167,91.773
+Anil Sheola	30.875,77.172
+Anil yetukuri	16.383,80.433
+Anila	12.788,75.576
+Aniladi	12.157,79.489
+Anilagoda	14.233,74.538
+Animal cave	26.953,75.832
+Animala	14.472,78.506
+Animals Pass	32.136,77.444
+Animath	30.532,79.525
+Animavali	9.897,78.530
+Animela	14.472,78.506
+Animiganipalli	12.723,78.351
+Animittanahalli	12.944,78.087
+Animittanhalli	12.945,78.087
+Animoor	11.333,77.873
+Animur	11.332,77.873
+Aninda	24.528,74.012
+Aningo	28.622,95.917
+Anini	28.797,95.904
+Anip	29.340,76.877
+Anipinakatte	15.220,76.344
+Anipur	26.357,77.917;27.242,77.422;25.350,81.099;27.026,80.633
+Anirauli Dan	26.622,84.371
+Anirudpur	27.155,83.175
+Anirudrapur	27.155,83.175
+Anisettipalli	17.577,80.582
+Anison	26.760,79.649
+Anita Nagar	19.198,72.878
+Anivala	13.826,76.170;13.363,76.394
+Anivalu	12.509,76.121
+Aniwas	33.257,74.049
+Aniya	29.449,79.341
+Aniyagal	12.634,79.241
+Aniyala	25.919,76.685;26.320,76.417
+Aniyala kaTpra	25.932,76.669
+Aniyalai	12.434,79.159
+Aniyamalai	11.054,79.450
+Aniyamangalam	10.892,79.356
+Aniyampatti	10.156,78.439
+Aniyan	33.050,74.132
+Aniyantidal	9.968,79.018
+Aniyaparanallur	8.692,77.950
+Aniyappur	10.701,78.132;10.664,78.330
+Aniyapur	10.664,78.330
+Aniyapuram	11.142,78.153
+Aniyapuram pudur	11.140,78.164
+Aniyapurampudur	11.139,78.165
+Aniyar AD Colony	11.290,78.074
+Aniyaram	11.739,75.582
+Aniyari	28.925,78.649
+Aniyarkulandaipalaiyam	11.272,78.059
+Aniyatola	21.487,80.872
+Aniyavayal	9.807,78.680;9.728,78.702
+Aniyeri	12.461,78.443
+Aniyur	13.016,75.444;8.569,76.906
+Aniyur Hole	13.000,75.437
+Aniyuru	13.007,75.446
+Anjad	22.042,75.056
+Anjada	18.362,82.838
+Anjadi	19.964,80.672;13.012,75.426
+Anjadi Mugal	9.046,77.040
+Anjagoundanpatti	10.725,77.960
+Anjaiahnagar	15.947,78.340
+Anjakadu	11.580,78.001
+Anjakavundanpatti	10.726,77.964
+Anjakkaranpatti	10.565,78.346
+Anjakpani	26.450,93.100
+Anjal	16.449,76.868
+Anjala	16.449,76.868;21.094,75.753
+Anjalam	11.078,78.395
+Anjalam Melur	11.086,78.380
+Anjale	21.095,75.752
+Anjali	19.263,83.900
+Anjali Portland Cement Colony	16.768,80.017
+Anjalingi	17.859,82.554
+Anjalkaranpatti	10.568,78.350
+Anjalpur	28.213,78.244
+Anjalsond	21.035,75.904
+Anjamada	8.520,76.973
+Anjamadai	9.531,78.726
+Anjamedu	13.336,80.030
+Anjampatti	9.753,78.718
+Anjamvirutti	10.157,76.254
+Anjan	23.128,84.485;24.553,83.343;24.500,84.681
+Anjan Bihari	21.605,79.714
+Anjan Nadi	20.316,75.553;25.323,80.164
+Anjan Pokhar	25.078,85.767
+Anjan Purwa	27.213,80.077
+Anjan River	22.919,78.358
+Anjan Vihire	21.090,75.390;20.734,75.297
+Anjana	23.534,74.079;25.538,73.960;24.944,74.110;28.025,77.847
+Anjana Bhairon	25.683,80.991
+Anjana Palle	16.764,79.478
+Anjana Para	10.426,76.581
+Anjanadri	13.660,79.384
+Anjanadri Hills	15.352,76.470
+Anjanadri Hills Sunset Point	15.355,76.469
+Anjanageri Bettageri	12.481,75.813
+Anjanaguda	19.055,82.132
+Anjanai	11.650,77.375
+Anjanamukkude	12.458,75.233
+Anjanamukkund	12.457,75.231
+Anjanan	25.379,82.130;26.666,82.218;26.160,83.938
+Anjanan Kabir	25.646,81.173
+Anjanapura	12.860,77.554;14.160,75.388;12.685,77.271;13.640,77.616
+Anjanapuram	15.944,80.797;16.527,79.598;17.218,80.463;17.299,80.382;17.523,80.124;18.053,80.851;12.685,77.271
+Anjanari Ghat	16.955,73.507
+Anjanayaswami	15.483,78.010
+Anjanbara	21.977,74.338
+Anjandhana	22.422,78.579;22.559,78.341;22.482,78.720
+Anjandhav	18.836,76.196
+Anjandoh	18.350,75.096;20.001,75.535
+Anjandoho	20.001,75.535
+Anjane	21.259,73.915
+Anjaneri	19.946,73.587
+Anjaneya Layout	14.451,75.916
+Anjaneya Palem	17.590,80.467
+Anjaneya swami Gudi ( Rayalacheruvu )	13.512,79.378
+Anjaneyah Kovil	17.633,82.878
+Anjaneyan Koyil	12.607,77.602
+Anjaneyanahosahalli	12.626,76.132
+Anjaneyapalli	18.486,80.132
+Anjaneyapura	12.875,76.066;14.230,75.713
+Anjaneyapuram	14.203,79.554;13.892,79.587;13.693,79.502;17.075,80.614;18.725,84.155
+Anjaneyapuram Colony	14.010,78.593
+Anjaneyapuram Ui	14.252,78.505
+Anjaneyaswami Gudi	16.274,80.563
+Anjaneyaswami Kovil	13.088,79.426
+Anjaneyulu Thanda	16.744,79.363
+Anjangaon	18.093,75.611;17.935,75.546;21.164,77.311;21.608,76.222;20.731,78.215;20.804,78.785;21.969,75.972;21.491,78.735;20.528,78.771;20.404,78.929;21.056,76.150;21.641,75.130;21.738,75.812
+Anjangaon Bari	20.823,77.784
+Anjangira	24.050,83.185
+Anjangiri	16.307,78.092
+Anjangiri Thanda	16.317,78.074
+Anjani	18.291,77.731;17.083,74.777;19.789,77.965;17.623,73.403;18.729,77.631;19.143,78.164;20.816,77.635;20.370,77.467;21.885,78.893;24.289,73.122;28.482,79.117;20.290,81.973;27.289,79.038;24.133,79.422;20.983,79.344;25.754,81.582;22.992,81.777;22.753,81.882;25.286,84.941;25.931,85.021
+Anjani Budruk	20.172,76.648
+Anjani Caves & Waterfall.	20.712,73.816
+Anjani Devi Mandir	29.935,78.184
+Anjani Ka Pura	26.488,78.358
+Anjani Khurd	20.067,76.479
+Anjani Konda	16.084,79.160
+Anjani Mahals	20.577,77.161
+Anjani River	21.129,75.318;21.000,75.342
+Anjani Thanda	18.289,77.728
+Anjani ka Pura	26.488,78.358
+Anjania	22.499,80.504;21.525,82.777;28.881,79.497;24.684,84.360;22.569,80.474
+Anjanian	28.025,77.848;24.763,84.195;24.637,84.435
+Anjanipuram	16.534,79.807
+Anjaniya	22.394,79.617;22.498,80.504;22.281,76.659
+Anjaniya Kalan	22.175,76.411
+Anjaniya Khurd	22.202,76.407
+Anjaniyan	22.091,78.999
+Anjanjeri	12.240,79.433
+Anjanjharap Parao	21.588,77.159
+Anjankhed	19.955,77.994;19.838,78.060;20.051,77.134
+Anjankhed Buzruk	19.955,77.994
+Anjankheda	20.050,77.134
+Anjankhera	22.317,74.891
+Anjankhunt	22.538,76.174
+Anjanpara	26.292,82.675
+Anjanpur	18.584,76.294;22.628,79.213;26.485,82.923
+Anjanpura	22.376,76.326
+Anjansar	20.409,78.674
+Anjansingi	20.916,78.140
+Anjansoda	18.608,75.669
+Anjansonde	21.035,75.904
+Anjanthali	29.837,76.887
+Anjantola	20.662,80.193
+Anjantoli	22.833,84.393
+Anjanur	11.344,77.264
+Anjanvati	20.913,78.092
+Anjanvel	17.567,73.157
+Anjanvihari	21.604,79.714
+Anjanvihir	20.151,78.704
+Anjanvihira	20.733,75.297;21.090,75.390;21.241,74.576
+Anjanwa	23.131,73.807;24.636,86.092
+Anjanwa Nadi	24.220,85.298
+Anjanwada	19.580,77.025
+Anjanwada Tanda	19.581,77.029
+Anjanwadi	19.514,76.975;19.011,76.986
+Anjanwale	19.294,73.724
+Anjanwara	19.580,77.024
+Anjanwati	18.769,75.675;20.913,78.092
+Anjanwatola	24.641,84.591
+Anjappura	11.052,75.856
+Anjar	23.137,71.289;23.110,70.028;13.357,74.849
+Anjarakandy	11.881,75.508
+Anjarbaising	19.167,83.843
+Anjargaon	20.041,77.995
+Anjarguda	18.095,82.138;19.055,82.132
+Anjari	27.480,77.217
+Anjari Singh	27.046,81.652
+Anjariaguda	18.384,82.312
+Anjarkandi	11.880,75.509
+Anjarkandi Puzha	11.877,75.518
+Anjarle	17.848,73.090
+Anjaroli	24.299,73.299
+Anjaruvarttalai	11.090,79.566
+Anjattan	9.311,78.516
+Anjedbera	22.494,85.601
+Anjehalli	12.139,77.981
+Anjengo	8.675,76.758
+Anjeri	12.631,75.566
+Anjhara	25.511,82.074
+Anjhari	25.462,87.120
+Anji	19.470,78.671;19.666,78.066;20.846,78.539;20.301,78.586;31.003,77.066;30.964,77.067;30.975,77.106;30.968,77.139;30.923,77.002;30.916,77.033;30.895,77.094;30.771,77.162;30.885,77.027;30.715,77.176;30.742,77.221;30.747,77.124;30.679,77.256;20.081,78.085;20.128,78.286;20.525,78.511;22.528,80.921;27.638,80.025;30.864,76.996;31.037,77.087
+Anji (N)	20.129,78.286
+Anji (na)	20.081,78.086
+Anji Khad	33.079,74.795
+Anji Ki Dhani	25.522,73.713
+Anji Kolam Pod	20.297,78.583
+Anjidiv Island	14.758,74.112
+Anjigerinad	12.014,75.870
+Anjikaru	12.519,75.424
+Anjilaia	24.079,73.648
+Anjilangadi	11.071,76.328
+Anjiligadiguda	18.782,83.996
+Anjilithanam	9.420,76.598
+Anjilya	30.316,78.937
+Anjinahalli	15.361,76.462
+Anjinia	22.306,74.885
+Anjipalaiyam	11.947,79.535
+Anjira	20.826,86.034
+Anjna	25.525,73.962;28.036,77.849;25.035,87.253;27.723,80.227
+Anjni	20.266,81.592;21.207,79.218;19.789,77.965;22.513,80.919;28.437,78.035;25.402,85.106
+Anjnia	22.218,74.977
+Anjnipara	20.263,81.596
+Anjnu	24.288,84.621
+Anjo	25.750,82.270
+Anjoda	18.362,82.838
+Anjodavalasa	18.348,82.826
+Anjola	20.535,75.383
+Anjoli	28.924,77.606
+Anjooran Mandhai	10.313,77.538
+Anjor	19.145,83.113
+Anjora	21.298,80.406;21.272,81.237;20.588,81.853;21.157,81.213
+Anjore	19.145,83.113
+Anjori Karim	26.026,83.080
+Anjoria	26.269,84.018
+Anjoripali	21.972,83.103
+Anjoripur	25.467,82.749
+Anjorpatti	25.429,82.951
+Anjorpur	25.718,84.055;25.678,82.874;26.249,82.824
+Anjorpur Arazi Mafi	25.714,84.076
+Anjra	22.527,81.208
+Anjrada	21.982,74.821
+Anjrud	22.199,76.132
+Anjrut	22.054,76.974
+Anjua	27.082,84.394
+Anjuarampur	26.501,79.843
+Anjubaka	17.854,80.926
+Anjugramam	8.149,77.570
+Anjukal Mottai	9.857,77.552
+Anjukkal Mottai	9.857,77.553
+Anjukottai	9.823,78.941
+Anjukudi	10.948,75.878
+Anjukulippatti	10.244,78.079
+Anjukunnu	11.753,76.037
+Anjumala Colony	9.111,76.808
+Anjuna	15.585,73.742
+Anjuna Hilltop	15.588,73.738
+Anjuna Valley Viewpoint	15.593,73.747
+Anjunem	15.627,74.087
+Anjuni	21.528,80.244
+Anjupaka	17.855,80.923
+Anjupanangadu	11.000,77.579
+Anjupur	29.295,78.389
+Anjur	19.215,73.039;11.068,77.806;10.592,76.154;12.493,78.287;13.654,79.785;12.795,79.748;10.639,76.045
+Anjurampalaiyam	11.185,77.650
+Anjurampalayam	11.186,77.650
+Anjuranikkadu	10.318,79.219
+Anjurenduvayal	9.800,78.964
+Anjurnar	24.947,85.852
+Anjuru	13.655,79.786
+Anjutagi	17.213,75.862
+Anjuttampalaiyam	11.162,78.000
+Anjuvidu	9.862,78.134
+Anjuvilamud	8.932,76.609
+Anjuvittuvilai	8.085,77.542
+Ank Kheda	23.579,76.831
+Anka Jhor	21.349,83.820
+Ankabhupalapuram	15.197,79.690;15.224,79.469;15.671,78.937
+Ankabhupalem	15.671,78.937
+Ankacharidoddi	12.499,77.447
+Ankadakatte	13.603,74.693
+Ankadeli	18.516,82.431
+Ankadi Urf Supari	23.893,75.714
+Ankadidi	18.880,83.253
+Ankadihi	21.692,84.251
+Ankadivandlapalle	13.724,78.191
+Ankahalli	11.720,76.734
+Ankai	20.184,74.455
+Ankaipalli	19.148,79.428
+Ankajosyulapalem	17.956,83.063
+Ankajosyunipalem	17.956,83.063
+Ankakatte	13.227,78.077
+Ankal	17.496,77.067
+Ankal Tanda	17.483,77.045
+Ankala	23.763,73.048
+Ankalaga	17.136,76.497;17.304,76.495
+Ankalagi	16.027,74.694;15.730,74.593;17.119,75.495
+Ankalagudiketra	16.150,74.690
+Ankalakoppa	13.135,76.916
+Ankalamadugu	13.650,78.116
+Ankalamma	16.076,78.968
+Ankalamma Bodu	15.358,79.073
+Ankalamma Gudi	14.312,79.057
+Ankalamma Gudur	14.570,78.175
+Ankalamma Konda	16.066,78.457
+Ankalammaguduru	14.571,78.176
+Ankalammapalle	15.217,78.885
+Ankalampadu	16.988,81.161
+Ankalavadi	22.481,73.082
+Ankale	15.688,74.516;16.274,74.490;17.043,75.024
+Ankalemadugu	13.650,78.116
+Ankalga	17.478,76.928;17.136,76.496
+Ankalgi	17.338,75.966;16.027,74.694;17.304,76.495
+Ankali	16.543,74.673;15.009,75.654;15.125,75.968;16.809,74.571;24.265,75.015
+Ankalin	27.037,92.145
+Ankalkhop	17.001,74.453
+Ankalpada	21.471,85.716
+Ankalpur	22.952,77.633
+Ankamimasatram	14.491,80.105
+Ankamkalari	11.520,76.456
+Ankammagudam	16.054,79.203
+Ankammagunta	16.336,81.002
+Ankammanahalu	14.992,76.509
+Ankamoni Kunta	16.793,78.613
+Ankampalem	16.782,81.775;17.224,81.195;17.401,82.310;17.375,80.964;17.585,82.379;17.146,81.279
+Ankampalle	14.703,77.238;18.121,80.405
+Ankampalli	18.533,79.444;17.383,78.995
+Ankampally	18.533,79.445
+Ankampet	18.187,78.749
+Ankampeta	14.878,77.566
+Ankamvandla Palle	13.960,78.842
+Ankana Halli	12.856,77.358
+Ankanagodugunnuru	14.850,78.994
+Ankanagodugunuru	14.851,78.994
+Ankanagondi	13.451,77.711
+Ankanagudem	16.484,81.054;18.251,80.615;17.305,81.247;17.140,81.432
+Ankanahalli	12.563,76.296;12.330,76.493;12.791,76.434;12.459,77.196;12.861,76.095;12.795,76.177;12.891,76.222;12.627,76.273;12.491,76.234;12.323,76.092;12.396,76.926;12.654,76.150;12.936,76.821;12.830,77.250;12.746,76.269;12.960,76.179;12.889,76.577;12.928,76.460;12.887,76.860;12.722,76.999;12.344,76.761
+Ankanahalli Koppalu	12.316,76.093
+Ankanala	16.151,76.249
+Ankanalli	12.491,76.234
+Ankanamane	14.105,74.910
+Ankananathapura	12.044,76.273
+Ankanathapura	12.750,77.021;12.687,76.042
+Ankanayakanahalli	12.786,76.055
+Ankandoddi	12.707,77.517
+Ankangundi	13.451,77.711
+Ankanhal	16.151,76.249
+Ankanhalli	12.323,76.092;12.459,77.196;12.399,77.090
+Ankanhalli Koppal	12.317,76.092
+Ankannagudem	16.766,81.031;17.304,81.247;18.135,80.082
+Ankannana Doddi	12.647,76.918
+Ankanpalle	17.647,77.904;13.292,79.294
+Ankanpalli	17.647,77.904
+Ankanpet	19.140,79.665
+Ankansettipur	11.857,76.961
+Ankaphutapara	21.866,84.156
+Ankapur	20.188,82.662
+Ankapura	12.867,76.118;26.774,77.588
+Ankapura Colony	12.867,76.125
+Ankapuram	18.766,78.255
+Ankar	26.671,85.774;33.292,73.622
+Ankaragudem	17.141,81.432
+Ankarampalli	16.460,78.723
+Ankaravalli	14.402,74.990
+Ankareddipalli	18.321,78.780
+Ankareli	19.230,83.938
+Ankaripur	25.961,82.260;26.274,81.755;26.251,82.022;26.570,82.391;26.264,82.259
+Ankarpur	26.534,82.072
+Ankasadoddi	16.035,76.608
+Ankasamudram	15.131,76.223
+Ankasandra	13.464,76.542;13.529,76.892
+Ankasapur	14.686,75.708
+Ankasapura	14.686,75.708;12.877,76.735
+Ankasdoddi	16.035,76.608
+Ankata	19.676,78.563
+Ankatattahalli	13.024,78.330
+Ankatatti	13.310,77.816;13.227,78.077
+Ankatattihalli	13.024,78.330
+Ankathadka	12.686,75.316
+Ankatpalli	18.886,79.241
+Ankatpally	18.886,79.240
+Ankauriya	26.350,75.026
+Ankavalli	12.777,76.169
+Ankavaram	18.773,83.582
+Ankawari	22.049,78.005;21.859,77.957
+Ankayapalle	15.278,79.546
+Ankayyapalle	15.278,79.546
+Ankdih	21.987,82.239
+Ankegaudanakoppal	12.549,76.593;12.812,76.771
+Ankegaudandoddi	12.445,77.332
+Ankegowdandoddi	12.522,77.114
+Ankelbira	21.836,83.723
+Ankena	19.190,78.511
+Ankenahalli	13.047,76.335
+Ankepalle	15.489,79.679
+Ankepalli	12.732,77.931
+Ankeshpura	26.598,75.802
+Ankevalia Mota	22.841,71.454
+Ankevamipalle	14.553,78.139
+Ankevanipalle	14.553,78.139
+Ankha	27.033,81.259
+Ankhal	24.050,72.827
+Ankhali	19.494,76.946;23.555,76.258;23.479,76.190
+Ankhalli	11.719,76.735
+Ankhane	15.731,73.943
+Ankhar	19.277,73.250
+Ankhar River	22.082,74.443
+Ankhara	26.367,81.738
+Ankhari	26.362,81.728
+Ankharpada	19.279,73.237
+Ankhasuo	24.569,93.082
+Ankhawari	22.487,78.848
+Ankhedi Kalan	23.712,76.824
+Ankheli	22.846,76.320
+Ankhera	25.746,77.815
+Ankhi	22.136,73.196;21.810,77.308
+Ankhihaararra	20.429,81.586
+Ankhiharra	20.429,81.586
+Ankhikhera	23.565,79.287
+Ankhir	28.423,77.288
+Ankhisar	27.644,73.573
+Ankhiwara	23.041,79.417;21.939,79.820
+Ankhiwaratola	21.945,79.820
+Ankhkheri	23.044,77.608;24.247,76.772;24.458,76.988
+Ankhoda	19.403,79.576;19.707,79.804
+Ankhol	25.064,71.873
+Ankhola	22.816,88.727
+Ankholi	27.366,77.241
+Ankholyan	27.829,74.604
+Ankhombung Kho	25.012,93.945
+Ankhora	29.755,79.385;19.404,79.585;19.707,79.805
+Ankhori	30.129,79.013
+Ankhra Dongar	22.022,81.150
+Ankhudi	30.218,79.299
+Ankhuriya	25.722,81.506
+Anki	24.469,75.889
+Ankia	23.731,77.219;22.015,78.460
+Ankiagudem	18.304,79.296
+Ankihalli	13.025,75.864
+Ankilla	16.741,77.759
+Ankiraopalle	16.147,78.319
+Ankireddi Kottapalli	13.325,78.435
+Ankireddigudem	17.256,78.944
+Ankireddikuntapalem	15.915,80.211
+Ankireddipalem	16.288,80.392;15.906,80.212
+Ankireddipalle	15.317,79.233;13.665,78.208;13.717,78.172;15.027,78.050;15.283,78.899;14.982,79.207;15.397,79.006;17.886,78.612;18.001,78.919
+Ankireddipalli	18.168,79.007;14.982,79.206;14.507,79.075
+Ankireddivaripalle	13.665,78.209
+Ankireddlapalli	12.841,78.464
+Ankireddypalem	15.318,79.676
+Ankireddypalle	14.571,78.425
+Ankireddypally	17.563,78.685
+Ankiredlapalli	12.841,78.464
+Ankisettipalle	13.541,78.485
+Ankisha	18.725,80.142
+Ankit Nakum	22.120,69.276
+Ankita	25.158,87.187
+Ankiya	23.827,76.008;22.731,76.057;22.104,76.732
+Ankkheda	24.307,77.515;25.221,78.075
+Ankkhera	23.984,79.486
+Ankla	17.042,75.024
+Anklachh	20.611,73.269
+Anklagiri Drug	12.674,78.085
+Anklav	22.378,73.002
+Ankleshwar	21.629,72.995
+Anklesvar INA	21.617,73.028
+Ankli	23.906,76.099;24.347,75.142;16.544,74.674;15.141,75.971
+Ankli Math	14.205,76.381
+Anklia	23.310,73.719
+Ankliara	24.003,72.749
+Anklo	24.656,70.975
+Ankmau	22.690,77.950
+Anknathpura	12.047,76.285
+Anko	21.045,80.523
+Ankohra	27.140,81.363
+Ankohri	26.713,81.447;26.694,81.579
+Ankol	34.207,74.632
+Ankola	14.660,74.305;29.226,79.802
+Ankolahi	25.864,83.973
+Ankole	18.447,77.894
+Ankole Thanda	18.445,77.907
+Ankolhi	25.804,83.041;26.183,83.112;25.744,83.528
+Ankoli	18.342,76.453;17.671,75.609;19.605,78.572;21.766,83.630
+Ankolkuti	22.688,85.772
+Ankolni Mubarakpur	26.155,83.604
+Ankonahalli	13.205,77.799
+Ankonhalli	13.353,77.345
+Ankoor	16.442,78.093
+Ankoosapur	18.577,79.950
+Ankopur	25.301,85.178
+Ankora	19.480,79.784
+Ankorha	25.234,84.016;24.983,84.473
+Ankori	21.185,82.888
+Ankoriya	25.393,74.996
+Ankot	29.790,80.243
+Ankpura	26.773,77.588
+Ankra	25.494,82.559;26.522,81.640
+Ankraddipalli	17.563,78.685
+Ankral	17.411,78.763
+Ankreddiguda	17.256,78.944
+Ankreddipalli	18.001,78.920;17.886,78.613
+Ankri Panre Bigha	24.742,85.396
+Anksapur	18.812,78.391;18.576,79.952;18.341,78.835;19.362,79.269;19.352,79.404;18.040,79.004;18.319,79.662
+Anksapuram	18.816,78.392;18.239,79.493;18.375,79.634
+Ankshahpur	18.835,79.674;17.447,78.726
+Anksi	24.375,78.103
+Ankua	22.310,85.258
+Ankua Buru	22.332,85.226
+Ankua Nadi	22.305,85.263
+Ankugudam	17.215,78.203
+Ankula	19.170,82.368
+Ankula padar	19.643,83.586
+Ankulapadar	19.437,83.554
+Ankulapaturu	14.131,79.984
+Ankulapaturuyerur	14.131,79.984
+Ankulayya Krottagudem	17.109,80.922
+Ankulga Rani	18.238,76.852
+Ankulpet	18.247,77.984
+Ankumadugu	14.332,78.863
+Ankun	20.672,84.118
+Ankupa	24.592,84.247
+Ankupalem	17.816,82.928
+Ankupalle	14.392,79.643
+Ankupalli	14.393,79.643
+Ankupur	25.057,84.934;11.851,76.459
+Ankur	16.441,78.093;21.850,85.761
+Ankura	23.367,85.911
+Ankura Bijadiha	21.781,85.962
+Ankura Garhsai	21.763,85.968
+Ankurabali	19.666,83.434
+Ankurabandha	20.381,85.104
+Ankuri	25.332,84.742;25.035,84.618
+Ankuri Bazar	25.028,85.265
+Ankurpur	21.592,86.670
+Ankursi	25.751,77.536;25.515,77.498
+Ankusanahalli	12.573,77.143
+Ankusapur	19.366,79.268;19.352,79.404
+Ankusapur Colony	19.364,79.400
+Ankusapura	12.734,76.782;12.745,76.997;12.715,76.958
+Ankusapuram	18.342,79.488
+Ankusham	19.120,79.442
+Ankushanahalli	12.573,77.143
+Ankushapur	18.041,79.004;17.969,79.161;18.376,79.633;18.319,79.663;18.834,79.669;17.447,78.727
+Ankushapura	12.877,76.735;12.734,76.782
+Ankushapuram	17.969,79.161
+Ankusharayanapura	12.015,76.919
+Ankushnagar	19.393,75.708
+Ankushpur	19.364,84.757
+Ankushvihir	21.572,73.980
+Ankushvihir M	21.581,73.984
+Ankusi	26.440,83.412;26.198,86.309
+Ankuspur	25.562,83.463
+Ankute	20.130,74.470
+Ankutola	24.158,83.389
+Ankwadi	21.035,78.013
+Ankwara	26.682,82.170
+Ankya	22.918,76.145;22.473,76.072
+Ankya Khurd	23.680,75.395
+Anlabadi Colony	18.769,82.938
+Anlabhata	18.902,82.548
+Anladhia	19.897,85.394
+Anlaghati	18.600,82.737
+Anlagiri	18.299,82.605
+Anlaguda	18.452,82.117;18.285,81.944;18.652,82.211
+Anlajodi	18.539,82.070
+Anlajodi2	18.719,82.272
+Anlakata	20.865,85.363
+Anlapadar	18.522,82.198
+Anlapata	20.351,85.049
+Anlebail	14.478,74.773
+Anmagal Hayathnagar	17.320,78.605
+Anmal	19.789,77.894
+Anmangal	17.587,79.920
+Anmarudai	12.600,79.374
+Anmbor	30.869,77.183
+Anmejaras	31.420,78.275
+Anmesharas	31.420,78.272
+Anmlya ka Chak	24.363,77.015
+Anmod	15.436,74.310
+Anmu	33.248,77.073
+Anna	27.287,79.852
+Anna Dongri	18.724,81.552
+Anna Ka Jhonpara	25.968,75.549
+Anna Nagar	13.088,80.207;13.207,80.315;17.431,78.640;11.170,77.351;10.960,77.967;11.395,77.822;11.590,77.847;10.726,78.763;11.214,78.198;9.922,78.148;10.950,78.013;10.413,78.402;10.514,78.449;11.029,79.470;10.892,78.100;11.531,78.404;11.585,78.622;11.638,78.569;11.686,78.223;11.876,78.062;10.763,79.140
+Anna Nagar Colony	11.672,78.312
+Anna Nagar Tower	13.086,80.214
+Anna Nagar West	13.094,80.192
+Anna Sagar	17.384,77.735
+Anna Vagu	18.831,80.442
+Anna Varam	15.622,79.701
+Anna ka Jhonpara	25.968,75.549
+Anna nagar	11.047,77.929;10.913,78.196;11.265,78.016
+Anna nagar colony	11.134,79.511
+Anna nager	11.470,78.462
+Annachchiyur	10.854,79.455
+Annadanakakavakkam	13.251,80.108
+Annadanappatti	11.472,77.905;10.504,78.501;11.645,78.143
+Annadanapura	14.225,77.453
+Annadanapuram	11.000,79.711
+Annadanashastripalya	13.441,77.188
+Annadevam	17.388,80.813
+Annadevarapeta	17.119,81.625
+Annadhasampalayam	11.330,77.029
+Annadpura	23.385,72.445
+Annadur	12.688,79.909
+Annagaripalem	14.845,80.067
+Annagaripalle	14.247,79.111;13.834,78.336
+Annagaripalli	14.247,79.111
+Annagi	15.666,79.990
+Annagounampatty P. Kalathupatty	10.715,78.505
+Annai Nagar	10.655,79.789
+Annai Palam Junction	8.167,77.446
+Annai Sathya Nagar	11.567,78.623;10.751,79.130
+Annai sathya nagar	11.552,78.003
+Annaikadu	10.409,79.345
+Annainagar	12.024,79.803
+Annaitangal	12.838,79.439
+Annaiyampalaiyam	11.173,77.338
+Annaji ki Dhani	26.244,72.069
+Annajigudam	17.066,78.520
+Annakara	10.561,76.111
+Annakarankuppam	11.343,79.382
+Annakaranpettai	11.103,79.390
+Annakattumula	10.003,76.361
+Annakovil	11.068,79.837
+Annakunnu	11.602,76.286
+Annakuppam	13.375,79.450
+Annal Agraharam	10.949,79.368;10.944,79.411
+Annalagraharam	10.949,79.368
+Annallur	10.291,76.284
+Annalur	14.699,78.771
+Annaluru	14.700,78.771
+Annamalahalli	12.023,78.438
+Annamalai Gounder Kadu	11.668,78.224
+Annamalaichcheri	13.458,80.261
+Annamalaicheri	13.457,80.262
+Annamalaihalli	12.348,78.119
+Annamalainagar	11.191,78.188;11.400,79.733
+Annamalainattam	10.689,79.470
+Annamalaipalaiyam	11.486,77.757
+Annamalaipalayam	11.571,77.862
+Annamalaipatti	12.064,78.426
+Annamalaipatty	11.534,78.121
+Annamalaippatti	11.534,78.122
+Annamalaipudur	9.011,77.561;10.532,77.799
+Annamalaiputheri	12.514,80.080
+Annamalaitanda	12.088,78.783
+Annamalampatti	12.169,78.372
+Annamallenahalli	13.310,76.547
+Annamanada	10.240,76.321
+Annamanayakkanpatti	10.512,77.700
+Annamandapam	10.882,79.726
+Annamangalam	11.326,78.795;12.335,79.394
+Annamanuru	15.747,79.972
+Annamarajupalli	14.132,79.636
+Annamarpalaiyam	11.570,77.553
+Annambaka	14.092,79.984
+Annambhatlavaripalem	16.031,80.231
+Annamedu	13.952,79.933
+Annamma Betta	12.918,77.538
+Annammagaripalle	13.917,79.000;13.363,78.808
+Annamnayuduvalasa	18.622,83.438
+Annampakkam	12.298,79.796
+Annampalaiyam	11.126,77.575
+Annampalem	17.608,81.919
+Annampalle	14.968,79.242;14.904,79.226;14.028,78.860
+Annampalli	16.674,82.139;14.904,79.226
+Annampatty	10.554,78.431
+Annampeta	18.522,83.860
+Annamputtur	12.168,79.675
+Annamrajugaripalle	14.027,78.815
+Annamrajupeta	18.020,83.300;18.413,83.044
+Annamrajuvalasa	18.630,83.183
+Annamvayal	11.699,76.149
+Annanad	10.276,76.327
+Annanadana Mandapam for Pilgrims (Now Empty Land)	9.571,76.975
+Annanagar	10.678,77.928;10.969,77.910;10.726,77.892;11.405,77.790;11.822,77.736;11.861,77.757;11.844,77.661;10.482,78.564;11.043,78.472;10.384,79.248;10.782,79.222;10.987,79.285;10.652,79.366;10.603,79.356;11.148,79.073;10.733,78.270;11.371,78.086;11.288,78.113;11.423,78.047;11.534,78.444;11.477,78.195;11.467,78.226;11.319,78.178;11.275,78.163;11.459,78.607
+Annanagar -H	11.028,78.069
+Annanagarcolony	11.279,79.284
+Annanager	11.361,77.793
+Annandale	31.110,77.156
+Annandapatti	12.519,78.579;12.468,78.485
+Annangarakuppam	11.566,79.486;11.695,79.463
+Annangarambettai	11.109,79.410
+Annangarankuppam	11.344,79.382
+Annangi	15.674,79.997
+Annangur	10.888,79.693
+Annankal	12.390,79.703
+Annankaraipatti	10.510,78.305
+Annanperumalkovil	11.190,79.765
+Annantagiri	18.756,84.054
+Annantambi Malai	9.627,76.998
+Annantavur	10.900,75.987
+Annanthhambi Mala	9.628,77.002
+Annantiruchchirai	10.886,79.450
+Annanur	13.119,80.127
+Annapadi	12.513,75.250
+Annapalaiyam	12.424,79.296
+Annapalli	13.542,78.057;13.590,78.009
+Annapan Pettai	11.574,79.755
+Annapanavarigudem	16.980,81.114
+Annapanenivarigudem	16.980,81.114
+Annapara view point	9.044,76.912
+Annapareddipalle	17.374,80.780
+Annaparru	16.093,80.307
+Annapatti	10.491,78.788
+Annapeta Agraharam	18.276,83.787
+Annappa Nayakanahalli	12.489,76.087
+Annappagaripalle	14.069,78.444;13.892,78.730
+Annappampettai	10.837,79.199
+Annappanayakkankuppam	13.359,80.101
+Annappandoddi	12.571,77.226
+Annappanenivarigudem	16.777,81.000
+Annappanpettai	11.092,79.800;11.212,79.822;10.837,79.199
+Annappasastripalle	14.789,78.668
+Annappatti	10.491,78.788
+Annapunayakkanpatti	9.182,78.292
+Annapur	19.074,80.446;26.442,82.917;13.776,76.073
+Annapura	13.776,76.073;14.329,76.072;14.202,75.274;23.658,73.699;13.279,76.476
+Annapuram	18.714,84.252;11.501,78.680
+Annapuranapuram	9.138,77.639
+Annapuranipuram	9.309,77.722;9.269,77.743
+Annapureddipalle	15.193,79.590
+Annapureddipalli	17.374,80.779
+Annapureddivandlapalle	15.193,79.590
+Annapurna Nagar	19.898,74.490
+Annapusastrula Palle	14.789,78.667
+Annara	10.901,75.914
+Annarajugaripalle	14.027,78.814
+Annaram	16.274,78.104;16.778,79.546;16.997,79.646;17.117,77.535;17.633,78.381;18.403,78.459;19.189,79.536;17.692,79.700;18.165,80.383;18.764,79.840;17.559,80.724;18.962,78.200;18.020,78.137;18.652,80.401;17.023,78.180;17.366,78.599;18.907,79.941;18.421,77.823;16.855,79.227;18.236,78.248;19.295,79.320;18.409,79.236;18.345,79.283;17.364,78.523
+Annaram (H)	18.237,78.248
+Annaram Kalan	18.265,77.852
+Annaraopeta	16.886,80.757
+Annareddipalem	14.578,80.096;14.526,79.849
+Annareddipalli	16.863,77.859;18.228,78.173
+Annareddypally	16.863,77.860
+Annarigudem	17.227,79.877
+Annarugudem	17.260,80.432
+Annasagar	16.904,77.516;16.659,78.010;17.228,77.698;18.244,77.972;17.686,78.624;17.843,78.795;16.944,77.912
+Annasagara	12.994,78.414
+Annasagaram	12.117,78.163
+Annasamipalle	13.608,79.482
+Annasamudram	16.041,79.509;10.524,78.298
+Annasamuthiram	10.524,78.297
+Annassheri	11.368,75.771
+Annaswamipalle	13.654,79.493
+Annathanapatti	11.642,78.141
+Annathanappatti	10.504,78.501
+Annathanapuram	11.000,79.711
+Annavaa	11.070,79.709
+Annavahanayanikottalu	12.649,78.398
+Annavalli	13.636,75.154
+Annavaram	14.764,78.634;16.826,80.844;16.908,80.027;16.417,81.123;16.101,80.973;16.572,81.512;16.088,80.267;16.223,79.971;14.877,79.847;15.239,78.167;17.283,82.408;17.836,82.940;17.986,82.413;17.609,82.636;17.772,82.185;17.939,82.043;17.576,81.316;18.588,83.756;17.936,83.495;17.378,82.094;13.333,80.006;15.694,79.652;15.622,79.701
+Annavaram Gouda palem	16.258,80.786
+Annavaram Suravaram	17.346,82.543
+Annavarappadu	16.702,81.777;16.144,79.929
+Annavasal	10.461,78.699;10.733,79.603;10.843,79.500;10.712,79.377;10.711,79.440;9.674,78.414;11.068,79.711
+Annavasanallur	10.838,79.690
+Annavipoosaripatti	10.675,78.188
+Annawan	25.734,81.611
+Annawaram	17.011,79.289;17.380,79.605;17.624,79.950;17.691,79.699;17.125,79.574
+Annay Ar	10.951,76.713
+Annayach	26.299,78.489
+Annayakanahalli	13.267,76.212
+Annayikanhalli	13.267,76.212
+Annayyapeta	17.236,82.510
+Annayyavalasa	18.772,83.623
+Anndevarapeta	17.094,81.580
+Anndrayapuram	18.424,83.750
+Anneboinapalle	15.074,79.795
+Anneboinapalli	16.855,78.758
+Anneboyinapalle	15.072,79.792
+Annechakanahalli	12.731,76.468
+Annechakenahalli	12.727,76.297
+Annechaknahalli	12.727,76.297
+Annehal	14.105,76.335
+Annehalli	13.190,78.201
+Annekoppalu	12.358,77.083
+Annemmagaripalli	13.917,79.001
+Annenahalli	12.987,76.315;13.775,77.415;13.409,77.102;13.268,78.212;13.260,76.351
+Annepalli	13.437,78.152;13.501,78.154
+Anneraopeta	16.886,80.758
+Anneshvara	13.213,77.714
+Annesvara	13.213,77.715
+Annewala	28.260,72.090
+Anni	31.434,77.419;28.082,79.072
+Anniahnapalya	13.409,77.388
+Annie valavu	11.531,75.858
+Anniganahalli	12.960,76.059
+Annigere	13.557,76.154
+Annigeri	15.426,75.433
+Annihalli	12.700,77.384
+Annikkara	10.272,76.212
+Annimangalam	10.929,79.068
+Annindadike	13.266,75.926
+Annipalle	13.424,78.628
+Annipara	10.267,76.758
+Anniyalam	12.551,77.746
+Anniyendal	9.755,78.381
+Anniyur	10.964,79.559;12.067,79.395
+Annmalaguduvaripalle	14.205,79.193
+Annoji Guda	17.434,78.657;17.066,78.519
+Annopura	25.482,73.983
+Annugudi	10.681,79.565
+Annukanatham	10.581,78.318
+Annukkamalai	12.124,79.240
+Annukodagi	13.477,75.285
+Annukudi	10.736,79.617
+Annukudy	10.923,79.280
+Annun	31.297,77.056;31.265,77.054
+Annun ki Khad	31.260,77.063
+Annunni	9.280,78.655
+Annunpar	25.998,83.326
+Annupalle	15.348,77.754
+Annupuram	18.613,84.080;18.602,83.972
+Annur	13.366,79.414;19.530,79.497;11.233,77.104;17.736,76.621;12.129,75.197;12.480,77.046;11.778,76.697;10.640,76.033;8.973,76.746;10.919,77.995
+Annuru	12.480,77.046;12.162,76.274;11.789,76.704;13.302,75.691;13.366,79.414
+Annuru Keri	11.778,76.698
+Annutola	20.798,80.895
+Annvarapu lanka	16.250,80.801
+Ano	26.547,78.347;22.650,77.054;24.688,73.856
+Anoarpur	22.126,88.255
+Anoera	30.593,77.738
+Anog	30.848,77.605
+Anogi	27.334,80.666
+Anogpur	27.642,78.834
+Anoh	33.135,76.407;32.033,75.944;31.805,76.243
+Anoh Bohala	31.810,76.248
+Anoi	20.360,75.685
+Anojiguda	17.434,78.656
+Anokha Purwa	25.080,80.551
+Anokharwal	31.216,75.897
+Anokhe Purwa	27.114,79.949
+Anokhoo	27.501,74.941
+Anol	30.559,78.351
+Anola Ghat	28.881,78.876
+Anoli	29.519,79.995;29.716,79.965
+Anona	28.221,78.045
+Anondara	23.337,72.310
+Anonwa	30.482,78.757
+Anoor	12.580,79.973;11.050,79.393
+Anophura Ka Khera	24.982,74.227
+Anoppur	23.273,73.829
+Anoppura	25.481,73.152;25.482,73.984;24.968,75.037;24.955,74.910;24.708,74.857;24.977,74.221;25.304,75.534;24.962,75.265;26.744,75.537
+Anor	32.754,75.730;31.972,76.106
+Anora	21.046,74.952;27.560,81.191;21.025,75.309
+Anore	21.025,75.309
+Anori	23.522,77.725
+Anori Shahpur	27.714,81.185
+Anose	28.632,96.015
+Anothi	29.460,79.679
+Anoti	29.462,79.681
+Anowa	7.961,93.556
+Anowal	31.095,75.324
+Anpakkam	12.084,79.783
+Anpara	24.206,82.772
+Anparti	18.942,79.129
+Anpatwadi	18.733,75.512
+Anphal	30.608,79.155
+Anpur	26.150,82.118;18.422,78.876
+Anpur Nawar	29.211,79.428
+Anpur Niwar	29.214,79.422
+Anpura	14.002,75.916;14.077,75.901
+Anpurnadih	23.683,84.643
+Anrad	21.469,74.497
+Anradhpur	27.591,78.113
+Anrahi	25.776,86.369
+Anrakongu	18.410,82.459
+Anraurpur	27.096,82.434
+Anredi	17.883,82.746
+Anriatoli	22.918,84.743
+Anrilapar	26.725,83.222
+Anriya Nadi	23.289,84.613;23.162,84.558;23.216,84.687
+Anriyatoli	23.123,84.718
+Anrla Nadi	23.174,85.672
+Anrodhpur	27.246,80.652
+Anrog	30.603,77.720
+Anrori	29.298,79.478
+Anrra	25.775,85.222
+Anrrauli	26.517,83.372
+Anrudhpur	28.395,79.203;25.248,83.407;25.156,83.912;26.192,82.518;26.478,83.185;28.712,79.553
+Anrudpur	23.937,83.516
+Anruwa Nala	24.188,78.412
+Anryakot	29.578,79.690
+Ans	33.447,74.578
+Ans River	33.251,74.831
+Ansadas Ki Dhani	27.282,75.766
+Ansahwa	27.165,82.340
+Ansal shushant City	28.041,73.272
+Ansana	13.091,75.576
+Ansannagar	27.175,82.430
+Ansanpalli	16.915,77.821;18.563,78.319
+Ansanpally	18.563,78.320;18.423,79.810
+Ansapadar	18.281,82.240
+Ansar	31.826,77.145;24.476,75.570;26.029,84.366
+Ansara	25.034,81.332;24.987,84.750
+Ansarganj	25.841,81.375
+Ansari	26.240,74.560;26.594,81.366
+Ansarinagar	28.567,77.214
+Ansarwada	18.095,76.805
+Ansera	21.733,79.940
+Anseratola	21.733,79.953
+Anshi	14.993,74.371
+Anshing	20.041,77.315
+Ansi	15.362,74.110;25.268,83.657
+Ansi Gali	33.406,74.868
+Ansing	19.778,77.440;20.312,77.025;20.040,77.315
+Ansingh Nawar	29.220,79.407
+Ansohi	32.188,76.252
+Ansolem	15.523,74.109
+Ansoli	32.143,76.291
+Ansu	33.229,75.087
+Ansukheri	22.562,75.621
+Ansula	21.331,82.636
+Ansuli	25.969,78.688
+Ansupuri	27.703,78.319
+Ansurda	18.125,76.151
+Ansute	18.915,73.554
+Ansuwala	29.019,78.133
+Ant	22.988,75.936;25.070,75.398;27.087,80.732;27.013,80.718;27.443,80.469;26.462,80.106
+Ant Dih	25.362,83.677
+Ant Kahua	26.840,83.588
+Ant Nagariya	27.585,77.764
+AntPura	25.090,78.862
+Anta	18.866,82.526;25.772,71.093;25.150,76.300;29.415,76.722;27.712,79.753;27.484,79.924;26.778,79.941;25.196,80.291;25.242,80.394;24.187,72.854
+Anta Dhura Pass	30.576,80.176
+Anta Kalan	27.769,79.992;24.321,84.385
+Anta Khurd	27.773,79.985;24.309,84.393
+Anta Ki Marhaiya	27.067,78.393
+Antabari	18.470,82.601;18.406,82.757
+Antabera	22.957,85.772
+Antabongu	18.411,82.460
+Antada	17.704,82.339
+Antadih	25.135,87.450
+Antagarh	20.099,81.158
+Antagarh Circle	25.191,75.858
+Antah	25.156,76.297
+Antahi	25.293,82.012
+Antahia	25.240,81.999
+Antahpura	26.727,77.515
+Antaigarhi	27.389,77.940
+Antaigudam	17.861,78.838
+Antaipalle	17.557,78.577
+Antaipalli	17.557,78.577
+Antaipur	28.286,78.888
+Antajhori	18.879,83.942
+Antakapalle	18.440,83.679;17.815,83.121
+Antakapalli	18.616,84.005;17.815,83.121
+Antakpet	18.067,79.216
+Antala	30.396,76.927
+Antalagondi	17.396,81.987
+Antalavaram	18.517,84.216
+Antalguda	18.865,82.608
+Antali	25.879,74.477;27.680,79.806;25.543,73.846
+Antalira	24.569,78.975
+Antaliya	21.587,71.391;25.214,73.764;24.397,73.232;20.765,72.991
+Antalwasa	23.336,75.227
+Antamada	19.294,83.384
+Antamau	25.785,81.425
+Antamguda	18.486,82.328
+Antammagudam	17.287,78.838
+Antamoda	19.013,83.316
+Antampalle	18.355,78.458
+Antampalli	16.931,77.974;18.217,78.405
+Antampet	17.034,78.887;16.767,78.782
+Antan	26.063,73.202
+Antana	24.843,76.619
+Antanahalli	12.468,76.543;13.000,76.626;12.701,75.947
+Antanda	22.878,85.304
+Antanhalli	12.468,76.543
+Antapali	21.446,83.622;21.626,83.956;21.356,84.007
+Antapanala	17.572,77.020
+Antapara	27.227,76.810
+Antapela	12.643,77.405
+Antappaguda	17.396,78.050
+Antapur	18.594,77.598;18.443,77.598;18.878,75.270;25.587,75.315;20.947,73.406;26.409,79.718;20.906,77.525;20.125,75.100
+Antapur Ka Purwa	26.429,79.731
+Antapur Thanda	18.526,77.900
+Antapura	15.108,76.714;14.145,76.058;13.707,76.856;13.457,76.908;26.787,78.033
+Antapuram	15.108,76.715
+Antar	27.348,79.697;28.115,78.606
+Antar Khuswa	27.159,82.894
+Antar Soona	24.763,77.211
+Antara	19.238,83.303;21.759,79.099
+Antara Bharati Tanda	18.053,77.022
+Antara Ganga Vagu	16.907,80.000
+Antaradi	21.625,83.494
+Antaraganga	14.762,77.425
+Antaragange	13.832,75.746;13.149,78.098
+Antaragangi	15.928,76.598
+Antaragatta	13.729,76.118
+Antaragatte	13.734,76.125
+Antaraguda	18.728,84.424
+Antarahalli	13.355,77.511
+Antarai	22.563,80.030
+Antaraila	24.778,81.471;24.754,81.501
+Antaral	16.459,76.682
+Antaraliya	23.171,76.758
+Antaram	16.955,77.502;17.277,77.600;17.326,78.033;18.532,77.895;17.696,77.811;16.973,77.867;17.123,78.155;16.836,78.349;16.592,78.381
+Antarasante	12.021,76.297
+Antarathana	15.989,76.015
+Antaravalli	14.528,75.628;12.440,77.167;14.402,74.990
+Antarba	19.379,84.176;24.802,83.009
+Antarbari	27.825,80.119;27.927,80.327
+Antarbatia	19.293,84.889
+Antarbed	23.429,80.318
+Antarbedia Kalan	24.464,80.770
+Antarbedia Khurd	24.461,80.755
+Antarbelia	22.870,74.544
+Antarbidia	24.407,80.166
+Antarbidiya	24.407,80.167
+Antarbidiya Majhwaha	24.513,80.310
+Antarda	25.658,76.095;21.048,83.781
+Antardiha	27.111,82.683;27.080,82.774
+Antardipa	24.646,87.913
+Antardoho	20.906,78.220
+Antardol	21.651,83.877
+Antareddiguda	17.212,78.171;17.123,78.220;17.135,78.257
+Antarganga	13.142,78.100
+Antargangi	16.865,76.284
+Antargaon	18.988,77.527;18.396,75.549;19.878,78.369;21.014,77.298;20.986,77.153;20.204,79.904;20.858,78.653;20.614,79.078;20.591,80.596;20.635,80.330;20.342,79.609;20.390,78.599;20.277,78.434;20.537,78.134;18.189,77.753;20.259,77.746;21.304,77.572;20.041,77.995;20.780,79.860;20.059,79.688;18.765,78.888;19.782,79.278;19.542,79.482;18.829,79.432;19.819,79.090;19.342,79.015
+Antargaon (Raiyyat Wari)	20.780,79.873
+Antargaon Bk	19.818,79.091
+Antargaon Kh	19.782,79.278
+Antargaonpod	20.282,78.415
+Antargaontola	20.636,80.343;20.600,80.584
+Antargarhi	21.619,81.585
+Antarhalli	13.354,77.510
+Antarhar	24.443,80.882
+Antari	30.419,77.249;24.615,81.639;24.386,82.379;26.908,83.074;22.974,82.555
+Antari Kalan	25.179,81.854
+Antaria	23.367,80.573;24.175,84.002
+Antariya	24.573,81.264;24.785,81.237
+Antarjal	23.057,70.080
+Antarkhed	20.572,77.470
+Antarkhop	21.494,78.266
+Antarla	17.863,82.345;20.920,83.107;21.238,82.964
+Antarmal	21.527,77.434
+Antarnes	23.698,71.313
+Antarsanhalli	13.378,77.113
+Antarsingha	20.720,84.573
+Antarsuwa	23.798,73.559
+Antarvali	18.600,75.483
+Antarvali Bk	19.313,75.821
+Antarvedi	16.333,81.735
+Antarvedigudem	17.274,81.289
+Antarvedipalem	16.401,81.777
+Antarvediya kalan	24.464,80.770
+Antarvediya khurd	24.462,80.756
+Antarwala (Jalna)	19.771,75.849
+Antarwala Bk	19.581,76.142
+Antarwala Budruk	19.581,76.142
+Antarwala Sindkhed	19.854,76.155
+Antarwalan	19.854,76.155
+Antarwali	19.432,75.094;18.786,76.686
+Antarwali Dai	19.653,76.028
+Antarwali Rathi	19.670,75.972
+Antarwali Rathi Zopadpatti	19.663,75.977
+Antarwali sarati	19.454,75.691
+Antarwani	21.871,79.668
+Antarwara	24.605,76.324
+Antasor	19.237,82.702
+Antatoli	23.345,84.756
+Antaul	26.499,79.391
+Antaur	26.070,86.167
+Antawa	25.430,81.950
+Antawaram	16.955,77.503;16.689,77.611
+Antaweli	18.785,76.687
+Antayagudem	17.017,79.350
+Antela	27.507,76.041
+Antergaon Kha.	20.768,79.878
+Anterheda	26.973,76.805
+Anterjhala	21.215,83.081
+Anterwalli	14.527,75.628
+Anteshwar	19.097,77.101
+Antewali Gauntia	28.745,79.762
+Antha Purwa	27.586,80.161
+Anthaipalle	16.610,78.012
+Anthakkapeta	18.066,79.216
+Anthakudi	10.708,79.679
+Anthali	10.850,79.030
+Anthaman	9.067,76.767
+Anthamguda	17.286,78.838
+Anthampalle	16.931,77.974;18.217,78.407
+Anthanapettai	10.753,79.821
+Anthappa Guda	17.396,78.050
+Anthapur	19.532,79.028;19.582,79.288;27.164,80.901
+Anthara	25.392,75.784
+Antharaba	18.759,84.109
+Antharaganga Hole	12.630,77.541
+Antharam	16.972,77.868;16.592,78.380;16.836,78.349;17.696,77.811;17.250,77.816;17.123,78.155;17.326,78.033;17.857,78.175
+Antharam Thanda	17.288,77.590
+Antharapatty	10.898,78.322
+Antharasante	12.020,76.299
+Anthargoam	18.765,78.889
+Anthari	25.817,78.907
+Antharjoli	19.225,83.777
+Antharni	19.182,77.922
+Antharvadi Gudem	17.274,81.290
+Anthergaon	18.189,77.752
+Anthergaon Thanda	18.200,77.747
+Anthergoam	18.829,79.432
+Antherwan Pimpri	19.019,75.815
+Anthicad	10.458,76.121
+Anthigari Thanda	16.973,77.899
+Anthikkad	10.458,76.122
+Anthinabettu	13.160,74.846
+Anthinad	9.755,76.701
+Anthipada	21.163,73.935
+Anthireddy Guda	17.136,78.257
+Anthireddyguda	17.212,78.171
+Anthiyalam	9.749,76.675
+Anthiyarai	11.444,76.981
+Anthiyur	11.575,77.589
+Anthonyaarpuram	8.358,77.847
+Anthoor	11.986,75.379
+Anthredigudam	17.241,78.419
+Anthri	24.010,73.173
+Anthruthet	30.328,79.435
+Anthua	25.305,80.523
+Anthulvai Thanda	19.292,78.205
+Anthurne	18.085,74.800
+Anthwalgaon	30.441,78.798
+Anthwar	18.010,77.789
+Anthyachiwadi	18.765,75.233
+Anti	25.047,75.402;34.051,75.948;24.687,81.711;25.575,73.938;29.230,77.847;24.884,84.689
+Anti Chak	25.327,87.281
+Anti Naugawan	26.151,81.361
+Anti ka Purwa	25.952,81.952
+Antia	26.278,70.674
+Antiaguda	19.101,82.572
+Antian ka Pura	26.257,79.043
+Antigam	18.867,82.526
+Antijola	18.913,83.753
+Antikonda	18.695,83.747
+Antikonpatti	10.413,78.953
+Antila	22.446,87.974
+Antilova	17.902,81.880;17.967,82.800
+Antimamidijorlu Gadampalem	17.695,82.475
+Antimanguda	19.097,83.624
+Antimatterhorn	33.349,76.788
+Antipeta	18.624,83.373
+Antipur	26.127,81.812;27.124,81.084
+Antirbidia	24.513,80.309
+Antirigan	19.492,84.805
+Antirigunta	16.711,81.695
+Antisar	23.027,73.169
+Antitola	24.916,85.581
+Antivalasa	18.913,83.446;18.660,83.253;18.599,83.199;18.698,83.343
+Antiwade	16.143,74.052
+Antiya	24.702,84.934
+Antiya Tal	25.458,78.567
+Antkadih	24.103,85.735
+Antkariras	18.504,81.618
+Antkoraldoddi	12.467,77.509
+Antla Bodu	14.842,79.150
+Antlapalem	17.727,82.642
+Antlavada	18.323,82.365;23.279,73.732
+Antlavara	18.522,83.509
+Anto	26.358,78.773
+Antoi	19.328,84.727
+Antoli	25.691,75.043;26.389,75.157
+Antolipara	18.788,81.456
+Antop Hill	19.021,72.865
+Antora	21.130,77.808;21.217,78.085;24.569,78.974;27.580,80.132
+Antouwa	26.290,78.569
+Antpur	29.862,79.004;28.353,79.246;27.346,78.845;25.939,82.173;28.129,78.966;26.685,82.097;26.163,82.218;26.608,82.445;25.979,81.566;26.709,83.143;25.806,81.919
+Antpura	25.090,78.862
+Antpuri	27.095,79.264
+Antra	21.926,79.833;24.626,81.665
+Antra Nala	21.629,79.692
+Antragange	13.833,75.746
+Antrahalli	12.440,77.167
+Antraila	24.565,82.186;24.769,81.796;24.793,81.866;24.760,81.990;25.300,81.764
+Antraj	20.629,76.523
+Antrajholi	19.225,83.777
+Antrakanda	24.641,81.662
+Antrakori	22.726,76.170
+Antral	17.170,75.216;22.734,75.371
+Antraliya	23.945,76.214;23.456,75.565;24.434,75.653;24.082,75.701;24.231,76.598;25.044,76.210
+Antralya	22.981,75.918
+Antram ka Purd	26.587,78.087
+Antraoli	30.920,77.560
+Antrari	21.619,83.478
+Antratola	21.928,79.838
+Antrauli	27.323,81.113;27.101,81.343
+Antraura	25.605,82.083;25.312,82.302
+Antravalli	14.473,74.469
+Antre	19.440,75.166
+Antrero	26.973,76.805
+Antri	20.662,76.188;23.735,73.833;24.747,74.513;25.050,73.542;27.481,75.191;26.057,78.211;24.324,75.230;26.302,77.609;26.104,77.866;25.708,82.054;26.284,81.106;25.973,81.399;27.095,83.100;25.005,81.973
+Antri Amilia	25.132,82.164
+Antri Bk	17.023,74.082
+Antri Deshmukh	20.094,76.585
+Antri Kh	17.024,74.072
+Antri Khedekar	20.218,76.293
+Antri Khurd	25.208,81.887
+Antri Koli	20.364,76.188
+Antri Majra	25.138,81.482
+Antri Malkapur	20.829,76.836
+Antribuzurg	24.320,75.225
+Antriguda	18.299,82.799
+Antriteli	20.466,76.226
+Antroli	17.545,75.709;27.872,75.084;23.004,73.014
+Antroli Kalan	26.848,74.191
+Antroli Khurd	26.831,74.178
+Antroli Sanga	26.807,74.439
+Antroli(001)	30.822,77.746
+Antrolli	15.382,74.758
+Antruli	21.094,75.061
+Antruli Bk	20.717,75.340
+Antruli Kh Pr. Pachora	20.707,75.340
+Antu	26.057,81.902;30.745,77.319
+Antu Hill	26.873,88.141
+Antu Purwa	27.290,79.762
+Antuchetlaveedhi	17.902,82.302
+Antuda	17.705,82.341
+Antuiya	27.974,79.099
+Antulia	20.798,84.818
+Antund	32.952,76.162
+Antuparti	18.358,83.077
+Antur	21.398,74.726;32.300,75.426;20.428,75.248;21.130,77.808;15.366,75.469;12.006,75.404
+Antur Fort	20.429,75.235
+Anturibana	23.334,86.836
+Anturlagudem	17.189,81.253
+Anturli	21.197,76.136;21.380,74.721;20.903,74.501;21.094,75.061;21.516,74.203;19.957,79.181
+Anturli Bk Pr. Pachora	20.648,75.306
+Anturli Budrukh	20.717,75.340
+Anturli Kh	20.810,75.330
+Anturli Kh Pr. Lohare	20.650,75.304
+Anturli Khurd	20.810,75.330;20.707,75.340
+Anturli Tambale	16.169,73.986
+Anturu	15.364,75.468
+Anturveli	20.089,74.427
+Antuvalasa	18.698,83.343
+Antwa	27.236,79.934;26.779,79.953;27.273,80.156;27.259,80.247;27.331,80.243
+Antwara	27.038,76.624;29.315,77.788
+Antwaram	17.393,78.740
+Antyodaya Nagar	28.034,73.273
+Anu	29.360,79.555;30.862,77.818;31.703,76.519;31.214,77.733;31.398,77.735;31.262,77.359;31.117,77.481;31.185,77.362;23.849,79.536;30.946,77.558
+Anu Basa	31.103,77.772
+Anu#	23.850,79.534
+Anua	28.480,79.038
+Anua Basa	31.401,77.734
+Anuan	25.498,82.277;25.145,84.744
+Anubavi Malai	11.053,76.852
+Anubroluvaripalem	15.688,80.104
+Anuddapur	26.832,79.365
+Anudi	13.629,77.410
+Anugahalli	12.256,76.540
+Anugalpur	13.291,77.496
+Anuganalu	13.076,76.028
+Anugapaturu	18.205,83.716
+Anugatta	13.079,75.802
+Anugavalli	13.112,76.193
+Anugonda	15.672,77.902;16.359,77.609
+Anugondanahalli	12.958,77.815
+Anuguda	19.317,83.424
+Anuguruthi	19.382,83.837
+Anuhi	32.208,76.042
+Anukkanattam	10.581,78.318
+Anukkanendal	9.968,78.847
+Anukkur	11.332,78.864
+Anukodi	12.419,78.318
+Anukulapalem	17.549,82.022
+Anukunta	19.676,78.564
+Anula Sharif	32.484,74.701
+Anuli	29.506,79.734
+Anuma Nadi	25.173,79.559
+Anumala Atomic Township	21.200,73.410
+Anumalagudem	16.875,79.857
+Anumalavidu	15.458,78.995
+Anumalgudem	16.855,81.258
+Anumalkuduru	16.485,80.664
+Anumampalle	14.340,76.923;14.329,76.954
+Anumanahalli	12.753,77.209
+Anumanali	12.368,76.868
+Anumanallur	10.975,79.288
+Anumanandal	11.581,78.937
+Anumanapalle	15.489,78.969
+Anumanavid	15.458,78.995
+Anumanchipalle	16.932,80.072
+Anumandai	12.130,79.911;12.091,79.896
+Anumandakuppam	12.540,79.893
+Anumanendal	9.764,78.828
+Anumaneri	9.355,78.699
+Anumanerimelappatti	9.354,78.693
+Anumanpalli	11.208,77.679
+Anumantandalam	12.659,79.695
+Anumantapuram	12.051,79.380
+Anumanthai Kuppam	12.121,79.919
+Anumanthankottagam	10.467,79.593
+Anumanthanpatti	10.665,77.915
+Anumanthapuram	10.763,79.444
+Anumapalem	13.719,79.678
+Anumari	17.442,82.309
+Anumarlapudi	16.283,80.600
+Anumarti	17.441,82.308
+Anumasamudram	14.685,79.672
+Anumasamudrampeta	14.691,79.678
+Anumasupalem	16.679,81.703
+Anumayapalle	15.337,79.101
+Anumollanka	16.976,80.543
+Anumoluvaripalem	15.688,80.105
+Anumpalle	14.995,77.513;14.028,78.860
+Anumpalli	15.348,77.753;14.170,79.392
+Anumula	16.784,79.302
+Anumulagudem	16.875,79.857
+Anumulaguduvaripalli	14.203,79.192
+Anumulapalle	15.489,78.969
+Anumulavaripalle	14.163,79.395
+Anumulavaripalli	14.163,79.395
+Anumullanka	16.976,80.544
+Anumurupalem	16.259,80.786
+Anumutu Dompa	13.579,79.719
+Anun	30.874,77.165;30.854,76.975
+Anunahalli	12.611,76.689
+Anung	27.775,93.609
+Anungu	18.516,82.556
+Anup Dhiangarh	30.059,74.866
+Anup Khera	26.720,80.910;26.706,81.082
+Anup Pura	27.030,82.618
+Anupahalli	13.215,77.857
+Anupakhandrika	13.066,79.143
+Anupakhor	26.676,82.869
+Anupalem	16.466,79.955
+Anupalle	13.490,79.290;13.375,78.379
+Anupallipadu	14.294,79.918
+Anupam estate	23.016,72.635
+Anupambattu	13.305,80.230
+Anupanahalli	13.404,77.219;13.771,76.956;13.196,77.125
+Anupanakunte	13.492,76.944
+Anupanhalli	13.404,77.218
+Anupankatte	13.934,75.529
+Anupatti	10.957,77.239
+Anupdanga	24.498,87.788
+Anupganj	26.994,81.375;27.181,81.723
+Anupgarh	29.191,73.211;29.256,76.351;30.154,75.485;23.500,76.120
+Anupia	27.651,77.925
+Anupinakatti	13.923,75.534
+Anupnagar	28.989,77.677;29.570,78.490;29.249,78.866;25.327,87.994;24.689,87.959
+Anuppalle	13.159,79.099
+Anuppalli	13.159,79.099
+Anuppampattu	13.302,80.227
+Anuppanadi	9.905,78.139
+Anuppankulam	9.419,77.843
+Anuppapalaiyam	11.146,77.319
+Anuppapatti	10.723,77.733;10.473,77.659;9.967,77.637
+Anuppappatti	10.278,78.041
+Anupparpalaiyam	11.459,77.276;10.670,77.073
+Anupparpalayam Pudur	11.147,77.320
+Anupparpatti	8.956,77.694
+Anuppuppalaiyam	10.757,77.758
+Anuppur	23.118,81.699;24.171,77.590;11.724,78.332;27.075,79.258;26.839,79.994;27.046,79.032;27.056,79.153;27.191,83.228
+Anuppur Baghia	26.403,83.055
+Anuppura	24.351,75.094;25.298,75.522
+Anupsar	32.255,75.502
+Anupshahar	28.955,75.210
+Anupshahr	28.357,78.268;28.957,75.213
+Anupu	16.505,79.286;13.066,79.143
+Anupulavaripalli	13.448,79.147
+Anupur	15.407,78.375;26.319,82.375;12.541,77.855
+Anupura	23.881,75.709;23.006,74.472
+Anupuru	15.406,78.375
+Anupuvaripalle	13.327,78.717
+Anupwadi	18.481,77.039
+Anur	16.453,74.270;32.060,76.007;14.601,75.468;13.378,77.872;13.344,78.112;12.577,79.974;11.050,79.393
+Anura	14.602,75.469;17.198,76.440
+Anurabad	20.918,76.238
+Anurpalya	13.130,77.143
+Anurpet	13.141,79.612
+Anuru	13.378,77.872;13.344,78.111;17.059,82.045;17.282,82.522
+Anuru (K)	16.587,77.176
+Anuruddhpura	26.686,78.725
+Anurudhapura	26.686,78.725
+Anurudhpur Chak	25.227,82.507
+Anurudhpur Pachhimpatti	25.223,82.507
+Anurudhpur Purabpatti	25.219,82.514
+Anurudhusingh ka Pura	26.643,78.319
+Anurudpur	26.118,81.314
+Anurupgarh	20.543,82.703
+Anusa	26.452,83.506
+Anusar	26.001,82.458
+Anusewadi	17.450,74.863
+Anushakti Nagar	19.040,72.922
+Anuskura	16.782,73.810
+Anusunai	12.572,77.898
+Anusuripalem	16.459,79.954
+Anuvanahalli	13.801,76.028
+Anuvanakatte	12.664,76.501
+Anuvanhalli	13.800,76.029
+Anuve Halla	12.779,75.585
+Anuvijay Township	8.165,77.634
+Anuvinakatte	12.664,76.501
+Anuwa	25.277,84.597
+Anuwan	25.325,84.320
+Anva	20.416,75.784
+Anvalaguda	18.745,82.394
+Anvali	15.028,74.162
+Anvara	16.115,77.371
+Anvarda Budrukh	21.225,75.088
+Anvarda Khurd	21.184,75.164
+Anvardhikhanpettai	13.056,79.566
+Anvariya Nala	22.971,78.702
+Anvel	21.159,75.609
+Anveri	14.061,75.741
+Anvi	19.967,75.775;20.734,77.193;20.360,75.685
+Anviya Pipiya	22.939,76.185
+Anwa	20.416,75.782;25.797,75.604
+Anwaar Mosque	31.815,75.385
+Anwai	23.714,78.110
+Anwak	25.961,83.082
+Anwal	28.822,76.446
+Anwal Hera	24.244,76.759;24.985,74.707
+Anwal Khera	27.333,78.136
+Anwala Mali	19.327,83.151
+Anwala Sultanpur	27.384,77.744
+Anwalabungi	29.716,78.898
+Anwalda	22.688,76.351
+Anwaldi	22.689,76.347
+Anwalhera	25.012,75.069
+Anwali	23.593,76.943;22.649,77.492;29.000,76.755
+Anwali Kalan	24.440,75.912
+Anwali Khurd	24.439,75.949
+Anwalighat	22.642,77.488
+Anwalikheda	23.055,77.312
+Anwaliwala	30.403,77.988
+Anwaliyasar	27.479,73.882
+Anwaliyon Ka Kuan	24.657,73.824
+Anwalkhera	27.334,78.137;24.985,74.707
+Anwallikheda	23.065,77.303
+Anwalya	23.309,75.881
+Anwalya Bhama	23.839,75.536
+Anwan	26.299,79.621;25.568,80.721
+Anwana	26.664,73.145
+Anwaon	25.999,83.304
+Anwar	16.236,76.885;17.409,77.417;16.115,77.370;26.033,84.305
+Anwar Dohar	24.506,84.893
+Anwar Nagar	25.809,76.155
+Anwar Purwa	27.528,81.547
+Anwara	27.177,78.224
+Anwara Tonda	26.835,82.552
+Anwarabhata	19.920,81.643
+Anwaram	17.633,78.380
+Anwarde	21.224,75.088
+Anwarde Khurd	21.183,75.164
+Anwarganj	26.379,81.345;28.687,79.871
+Anwargarh	28.264,77.522
+Anwarha	26.088,81.135
+Anwarhawan	24.800,83.071
+Anwarhera	24.278,76.959
+Anwarhi	25.350,84.160
+Anwarhia	25.191,83.530
+Anwari	16.162,76.744;24.596,77.746;25.153,83.623;27.041,82.903;27.001,81.022;25.009,84.704
+Anwari Khera	23.680,77.255
+Anwaria	23.426,78.273;23.070,78.417
+Anwarid	21.877,82.615
+Anwaripura	24.312,77.211
+Anwariya	21.966,78.139;22.102,78.547;22.856,79.098
+Anwarkhera	25.934,80.509
+Anwarpur	28.711,77.697;29.708,77.666;27.634,77.921;27.573,79.910;26.534,80.886;27.178,80.920;21.095,82.408;23.125,74.176;25.798,85.244;25.703,85.225
+Anwarpur Adil	29.286,78.345
+Anwarpur Barauli	30.125,77.675
+Anwarpura	26.326,75.816
+Anwarwadohar	24.558,84.865
+Anwasa	25.229,75.148
+Anwati	25.497,83.637
+Anwatpura	22.925,76.033
+Anwayan	26.107,83.856
+Anwi	24.633,81.523
+Anwl	20.352,76.319
+Anwla Sultanpur	27.384,77.744
+Anwlabungi	29.716,78.894
+Anwloj	25.452,72.512
+Anwrahi	24.719,82.899
+Anya Kheri	24.195,75.862
+Anyana	33.140,74.255
+Anyar	33.659,75.792;30.734,77.734
+Anyar Khal	30.618,78.583
+Anyartholu	9.763,77.176
+Anyi Kol	34.454,74.245
+Anyisdar	33.743,75.161
+Anyol	33.323,75.723
+Anzawul	33.758,75.177
+Anzong Kong	29.325,96.162
+Anzong Kong Lungpa	29.358,96.169
+Anzuallah	33.757,75.177
+anadeva ka Bariya	25.744,74.179
+anah	33.153,74.400
+anand bhavan	25.459,81.860
+anand nagar society	23.613,72.406
+anand park society	23.592,72.386
+anchar kalan	28.272,77.956
+andalamma colony	18.904,79.430
+andaria	30.431,78.640
+andarwadi	19.274,76.001
+andason	29.802,78.841
+andhrapalle	16.546,81.565
+andigoundanpatti	10.511,78.417
+andkil	29.947,78.836
+andor	32.019,76.546
+andreti	30.301,78.604
+aneriya	29.872,79.872
+aneshiya	23.767,78.496
+angahdan	33.804,75.284
+angami	25.616,94.114
+angari	29.878,79.859
+angni	29.827,78.802
+angriala	32.897,76.213
+anjanisain	30.314,78.588
+ankalwa	23.162,73.632
+anna nagar	10.897,77.793;11.114,79.465
+annai nagar	10.959,77.908
+annamanada	10.238,76.326
+annanagar new	10.872,78.491
+annun	31.265,77.053
+antroli	18.319,73.605
+anubasa	31.105,77.774
+anuli	29.501,79.735
+anuwa	30.499,78.608
+anyana	33.139,74.250

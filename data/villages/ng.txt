@@ -1,0 +1,43 @@
+NGGO Colony	11.245,78.170
+NGO Nagar	11.765,79.775
+NGO Quarters	11.292,75.818
+Ng. Phainom	25.060,94.061
+Ngagla Chatian	27.469,79.107
+Ngahmunphai	24.775,93.155
+Ngairong	24.441,93.757
+Ngalang	22.354,93.207
+Ngalaphu	30.238,80.432
+Ngalsung	25.139,93.204
+Ngamju	25.288,94.225
+Ngampabung	24.416,93.095
+Ngampalli Gardens	17.399,78.504
+Nganching	26.578,94.970
+Ngangkhalawai	24.503,93.758
+Nganglam	26.836,91.252
+Nganting	26.861,95.089
+Nganukon	24.421,93.742
+Nganzha La	29.100,95.500
+Ngaphaipi	22.232,93.223
+Ngarikhunaw	25.342,94.329
+Ngariyan	24.715,94.027
+Ngarumphung	24.896,94.119
+Ngathal	24.324,93.694
+Ngaulong	25.324,93.477
+Ngawar	25.280,94.256
+Ngechang	27.121,95.732
+Ngenpuitlang	22.295,92.778
+Ngente	23.540,93.445
+Nginu	26.843,95.380
+Ngisa	26.811,95.387
+Ngoha	30.242,78.104
+Ngointhong	27.108,95.593
+Ngoju	28.399,93.707
+Ngomdir	28.058,94.829;28.078,94.759
+Ngong Khai King	26.309,95.077
+Ngopa	23.885,93.211
+Ngoromi	25.756,94.721
+Ngoungchung	26.334,94.805
+Ngunlingkhua	22.176,92.640
+Ngur	23.538,93.374
+Ngurte	24.298,93.719
+Ngwalwa	25.661,93.787

@@ -1,0 +1,104 @@
+OKR Nagar	11.038,77.966
+Okalangarh	26.079,81.430
+Okali	17.601,76.963;29.752,79.640
+Okanbera	23.699,85.958
+Okapalem	17.995,82.842
+Okara	22.373,74.711
+Okari	21.497,75.505;28.006,78.436
+Okasi	21.687,80.256
+Okathu	25.696,81.163
+Okba	23.041,84.769
+Okea	23.779,84.895
+Okenar	18.856,81.206
+Okerchuan	24.522,85.379
+Okesarpura Muwara	23.229,73.957
+Okeshwar	22.147,69.047
+Okha	22.471,69.075
+Okha Madhi	22.091,69.102
+Okha Madhi Beach	22.083,69.102
+Okha Station	22.094,69.106
+Okhada	27.033,82.655
+Okhaipata	25.644,77.263
+Okhal	29.851,80.591;30.545,77.220
+Okhaldhar	31.819,77.147;29.904,79.872
+Okhaldhunga	29.241,79.617;29.516,79.210
+Okhali	29.339,79.709;30.091,80.313
+Okhalikhera	24.215,77.454
+Okhalisirod	29.742,79.753
+Okhaliwala	30.402,78.025
+Okhaliya Pura	26.774,77.386
+Okhalsaun	29.895,79.719
+Okhaltu	30.582,77.632
+Okhalyun	29.916,79.045
+Okhamandal	22.306,69.018
+Okhar	21.848,82.231
+Okhargara	24.214,83.786;23.507,85.332
+Okhargaratoli	23.245,85.407
+Okhari	30.826,77.576
+Okhari Kheda	24.936,77.825
+Okharia	24.662,73.837
+Okhariya	24.866,85.837
+Okharkhartoli	23.972,85.729
+Okharpur	26.677,77.454
+Okharpur Sarwan	25.838,85.256
+Okharsal	24.370,86.271
+Okharsila	21.583,85.011
+Okhina	29.560,79.532
+Okhla	22.470,76.097;28.560,77.278;30.457,78.448;32.700,75.496
+Okhla Phase - I	28.527,77.279
+Okhla Phase I	28.526,77.282
+Okhli	30.347,78.839
+Okhli Kheda	24.215,77.453
+Okhlikhera	24.218,77.765
+Okhordung (Oktang)	27.609,88.058
+Okhra	21.306,81.432
+Okhrikberi	24.568,77.334
+Okhriyaji	30.692,78.037
+Okhru	31.205,77.007
+Okhu	31.206,76.739
+Okhutohap	27.015,95.875
+Okkakkudi	10.923,79.131
+Okkakudy	10.922,79.130
+Okkal	10.151,76.458
+Okkalagatti Gumma	11.642,77.505
+Okkalipatti	11.563,77.763
+Okkalnattam	12.022,77.406
+Okkanadu Kilaiyur	10.628,79.332
+Okkanadu Melaiyur	10.642,79.317
+Okkanadu keelaiyur	10.629,79.332
+Okkanadu melaiyur	10.642,79.317
+Okkanam	11.148,79.318
+Okkanatham	11.152,79.319
+Okkandoddi	12.528,77.667
+Okkane Bhavi	14.323,74.743
+Okkarahalli	12.253,77.086
+Okkarai	11.215,78.533
+Okkaraipatti	9.963,77.570
+Okketthuru	12.778,75.097
+Okkilipalaiyam	10.897,77.016;10.718,77.012
+Okkilipalayam	10.897,77.016
+Okkilipatty	11.413,77.911
+Okkiliyampatti	11.621,77.970
+Okkiyampet	12.931,80.232
+Okkukkudi	10.015,79.021
+Okkuppatti	9.951,78.379
+Okkur	10.023,79.011;10.814,79.763;9.941,78.519
+Oklakhal	30.465,78.445
+Oklavu	12.424,75.268
+Okliajiyapura	26.774,77.386
+Okna	29.774,78.790
+Okni	24.000,85.355
+Okoklong	24.784,93.402
+Okotoli	22.585,84.172
+Okpad	19.562,81.077
+Okra	23.045,85.160
+Okrasal Nadi	20.632,84.203
+Oksha	25.372,87.733
+Oksiguri	26.450,89.970
+Oktan	24.924,93.701
+Oku Neodi	28.486,93.306
+Okur	33.774,75.198
+Okurti	17.544,82.126
+okhaldhar	29.903,79.871
+okhina	29.561,79.530
+okhla	30.460,78.444

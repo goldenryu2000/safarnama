@@ -1,0 +1,114 @@
+Ub	24.939,84.396
+Uba	31.675,77.061;26.557,79.830
+Ubabhata	25.508,73.864
+Ubadi	21.900,75.524
+Ubagi	21.251,78.827
+Ubagunta	17.187,78.082
+Ubahayavedantapuram	10.931,79.711
+Ubaidullahganj	22.998,77.586
+Ubalagaruvu	17.996,82.567;17.859,82.591
+Ubalanka	16.779,81.823
+Ubaldini	15.978,74.888
+Ubali	21.267,78.868;23.488,74.010
+Ubalkeshavapuram	17.752,79.076
+Ubalkhed	20.599,76.097
+Uballapalaiyam	11.139,77.622
+Ubani	29.834,78.619
+Ubanna ka Bera	25.456,73.728
+Ubapan	24.372,73.344;24.035,76.268;23.387,74.045;24.658,73.985
+Ubaradkamitturu	12.563,75.442
+Ubarak Kangri	33.417,76.821
+Ubaraka	28.078,76.892
+Ubari	24.638,79.258
+Ubari Dih	27.077,82.368
+Ubaria	23.283,85.334
+Ubaria Kalan	27.462,79.775
+Ubaria Khurd	27.451,79.775
+Ubarkhed	20.938,76.891
+Ubarpur	28.677,77.758;25.851,82.987
+Ubarsepur	25.953,82.893
+Ubasa	14.162,74.856
+Ubasi	27.072,74.212
+Ubat	29.926,78.899
+Ubatan	24.900,75.160
+Ubaura	25.424,78.909
+Ubavalasa	18.506,83.048
+Ubawanro	24.086,78.564
+Ubayavedhanthapuram	10.931,79.711
+Ubbalagandi	15.050,76.654
+Ubbalagundi	15.049,76.655
+Ubbalapuram	17.636,82.171
+Ubbandlahalli	13.181,78.473
+Ubbaravandiapalli	14.228,78.261
+Ubbarayakapalli	12.525,77.714
+Ubbekambe	11.374,76.892
+Ubbenahalli	13.157,76.146
+Ubbhewal	30.214,75.776
+Ubbirollapalli	14.199,78.343
+Ubbukolattur	11.417,77.743
+Ubbur	13.757,75.408
+Ubda	20.586,78.910;27.969,81.345
+Ubdali	20.479,80.382
+Ubdhanpur	26.261,81.766
+Ubdhi	26.035,84.386;25.202,84.018
+Ubegali	14.966,74.763
+Uben River	21.469,70.301
+Uber	25.094,85.074
+Ubera	24.718,72.811
+Ubesarji	24.620,73.562
+Ubgi	21.267,78.851
+Ubha	29.986,75.955;30.108,75.360;24.782,82.619
+Ubhad	21.530,74.319
+Ubhadagar	21.905,74.608
+Ubhai	26.746,82.502;24.782,84.852
+Ubhai Asadnagar	27.407,79.204
+Ubhaka	27.670,77.154
+Ubhand	20.861,74.514;21.016,74.430
+Ubhaon	26.136,83.865;26.591,83.685
+Ubhapan	24.035,76.268
+Ubhapani	23.080,74.039
+Ubharah Nala	32.409,75.958
+Ubharandi	21.130,74.382
+Ubharau	30.608,77.809
+Ubhari	25.313,81.850
+Ubhasili	23.362,79.359
+Ubhawal	30.212,75.775
+Ubhawan	24.950,83.828
+Ubhegaon	21.890,78.999
+Ubhiari	29.717,79.439
+Ubhka Nar	24.298,82.669
+Ubhrau	30.607,77.811
+Ubhri Godam	26.132,82.939
+Ubhwa	26.143,84.897
+Ubhwa Saraunja	26.147,84.893
+Ubhyari	29.715,79.443
+Ubia	24.241,86.795
+Ubicherla	15.187,77.680;13.999,78.129
+Ubka	22.916,85.116
+Ubler	22.411,74.497
+Ubli	23.487,73.995
+Uboke	31.315,74.831
+Ubonka	30.588,77.996
+Uboura	25.424,78.909
+Uboval	15.548,73.973
+Ubra	27.085,79.010;23.936,80.815;21.745,83.834
+Ubra Dih	24.897,82.514
+Ubradiya	23.015,75.363
+Ubrai	18.724,76.293
+Ubrani	13.852,75.916
+Ubrecha	24.026,72.723
+Ubri	26.922,81.171;25.058,81.979
+Ubri Hardo	26.289,84.074
+Ubri Khera	27.677,79.765
+Ubri Pande	26.298,84.083
+Ubri Tiwari	26.293,84.083
+Ubridiha	27.067,82.734
+Ubrikhera Makrand	27.219,79.651
+Ubrikhera Tikhara	27.215,79.646
+Ubru	31.192,77.537
+Ubsandra	13.450,77.485
+Ubsili	24.304,76.429
+Ubthar	30.054,79.817
+Ubti	27.075,78.569
+Uburutoli	23.016,85.412
+ubot	29.926,78.897

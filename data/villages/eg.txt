@@ -1,0 +1,203 @@
+EGP Biogas Plant	12.971,80.125
+EGP Office	12.971,80.126
+Egajanaba	18.054,82.286
+Egakandigai	13.343,80.056
+Egalapadu	15.728,79.591
+Egalkeri	15.341,76.328
+Egana	24.921,84.795
+Eganuru	16.284,77.369
+Egaon	20.736,80.029
+Egapalle	13.059,78.507
+Egapuram	11.611,77.959
+Egaragram	22.352,88.212
+Egarajapuram	10.576,79.764
+Egarkunr	23.751,86.769
+Egarud	18.195,82.787
+Egattur	13.109,79.884
+Egavabommaapalle	13.412,78.407
+Egavaiandrapeta	13.545,78.902
+Egavakalpattada	13.326,79.431
+Egavamittapalli	12.691,78.407
+Egavamuddikuppam	13.341,79.376
+Egavanadurgapuram	13.252,79.400
+Egavanedivadu	13.306,79.334
+Egavapalle	13.887,78.618;14.264,78.389;15.164,79.632
+Egayalasa	17.771,81.749
+Egayapalle	14.159,78.331
+Eggadigudem	17.980,80.845
+Eggarai Boli	11.612,77.420
+Eggireddipeta	18.443,83.593
+Eggiyankuppam	12.183,79.960
+Eggoni	15.163,78.283
+Eghara	25.055,84.172
+Egharia	21.779,75.961
+Eghra	24.303,84.481
+Egilerappakottalu	12.758,78.383
+Egimani Kattava	15.774,78.894
+Eginivayal	10.145,79.149
+Egireddivalasa	18.754,83.343
+Egirimangalam	10.838,78.629
+Eglaspur	18.489,78.659
+Egmore	13.073,80.258
+Egnasettipalle	13.805,77.671
+Egola	24.212,72.376
+Egopalle	13.472,78.385
+Egpalli	18.659,80.646
+Egra	21.905,87.537
+Egrayi Metta	17.452,81.992
+Egrudi	18.190,82.779
+Egulada	18.766,83.671
+Egulavada	18.943,83.642
+Egumadurai	13.538,80.011
+Egumetta	18.050,82.486
+Egupotesu	18.941,83.320
+Egur	12.349,78.599
+Egurapalle	15.104,79.298
+Egurupalle	15.163,79.632
+Eguva Basinagarpalle	14.186,79.159
+Eguva Battinavandlapalle	14.110,78.675
+Eguva Bottnivaripalle	13.922,78.184
+Eguva Boyanapalle	14.798,79.086
+Eguva Budidavedu	13.702,78.721
+Eguva Chavali	13.873,79.849
+Eguva Cherlapalle	13.934,78.009
+Eguva Cherlopalli	13.998,78.071
+Eguva Chinthalakonda	15.327,77.662
+Eguva Dabaru	18.969,83.226
+Eguva Dagarivalasa	18.557,83.137
+Eguva Dagativalasa	18.557,83.137
+Eguva Dinnapalli	13.750,78.117
+Eguva Donabailu	13.500,78.402
+Eguva Gajulavaripalle	13.855,78.534
+Eguva Garigadona	13.449,79.410
+Eguva Gollahattu	13.893,77.215
+Eguva Gummadi	18.759,83.071
+Eguva Gunada	18.954,83.501
+Eguva Kadapalavaripalle	13.915,78.221
+Eguva Kammapalle	13.833,78.619
+Eguva Kasavalasa	18.574,83.104
+Eguva Kommarivandlapalle	14.188,78.788
+Eguva Kothapalli	17.876,82.195
+Eguva Kottasguda	18.917,83.738
+Eguva Kotturu	13.410,78.842
+Eguva Kukkalapalle	13.770,78.131
+Eguva Kuntigam	18.694,83.005
+Eguva Kurapalle	13.495,78.870
+Eguva Kurudingi	18.633,84.032
+Eguva Lingasamudram ( Lingasamudram )	14.075,79.555
+Eguva Madigapalle	13.647,78.932
+Eguva Madigapalli	13.832,79.042
+Eguva Mallelu	18.162,82.965
+Eguva Manda	18.962,83.611
+Eguva Marlapudi	14.198,79.620
+Eguva Medangi	18.760,83.163;18.685,83.107
+Eguva Mula	14.067,78.472
+Eguva Nangivandlapalli	14.208,78.255
+Eguva Pottesu	18.940,83.320
+Eguva Rachapalem	14.052,79.858
+Eguva Rachapalle	14.176,78.864
+Eguva Ramagiri	14.009,77.265
+Eguva Ramapuram	15.150,78.905
+Eguva Rega	18.818,83.149
+Eguva Saba	18.258,83.007
+Eguva Sajja	19.407,83.362
+Eguva Sanala	18.196,82.873
+Eguva Sembi	18.649,83.078
+Eguva Sonaba	18.196,82.870
+Eguva Tanda	14.578,77.441
+Eguva Tarba	18.197,82.367
+Eguva Thadakara	13.267,78.976
+Eguva Thanda	13.772,78.642
+Eguva Totlavandlapalle	13.827,78.620
+Eguva Tottapalle	13.864,78.195
+Eguva Tupalle	14.026,78.387
+Eguva Upparpalle	14.185,78.820
+Eguva vandurgapuram	13.251,79.406
+Eguvabandlacheruvu	13.808,77.793
+Eguvabodanattam	13.261,79.290
+Eguvaburujupalle	13.718,78.645
+Eguvachakkavandlapalle	13.961,78.248
+Eguvachenduvayi	14.472,79.070
+Eguvachennamarri	13.650,78.452
+Eguvacherlopalle	15.895,78.966
+Eguvachinnamarri	13.650,78.452
+Eguvachintapalli	13.525,78.275
+Eguvachorupalli	18.977,83.497
+Eguvachoudepalle	13.414,79.028
+Eguvadunepalle	13.265,79.138
+Eguvagangampalle	14.037,77.810
+Eguvagangampalli	14.038,77.811
+Eguvagollapalle	14.105,78.664;13.561,78.835
+Eguvagolluru	18.391,82.932
+Eguvagopiguttapalle	13.777,78.469
+Eguvagottivedu	14.015,78.584
+Eguvagottiveedu	14.014,78.584
+Eguvaguda	19.400,83.616
+Eguvagullur	13.475,79.528
+Eguvaguntla Kattuva	14.819,79.139
+Eguvaguriti	19.174,83.336
+Eguvakadapalavandlapalle	13.915,78.221
+Eguvakadiyalapalli	14.237,79.168
+Eguvakalava	13.272,79.054
+Eguvakalavakuru	13.844,79.748
+Eguvakammapalle	13.412,78.407
+Eguvakammapalli	14.186,79.160
+Eguvakancherlapalle	14.016,78.633
+Eguvakandiga	13.533,79.512
+Eguvakandigai	13.201,79.163
+Eguvakandriga	13.201,79.164
+EguvakandrigaEguva Kammakandriga	13.235,79.326
+Eguvakantalacheruvu	13.100,78.897
+Eguvakantavarasa	18.225,82.348
+Eguvakapakhandriga	13.466,79.299
+Eguvakonaparti	13.830,79.721
+Eguvakonatanari	13.813,79.727
+Eguvakonataneri	13.813,79.727
+Eguvakorivaripalle	13.636,78.453
+Eguvakukkalupalle	13.770,78.131
+Eguvakurapalle	13.747,78.681
+Eguvakurivaripalle	13.634,78.454
+Eguvakurmayi	13.147,78.657
+Eguvalambavaripalle	13.443,78.390
+Eguvamadalapalle	13.227,79.003
+Eguvamamidi	18.273,83.028
+Eguvamasapalle	13.185,79.154
+Eguvamatyam	13.247,78.945
+Eguvamedivada	13.306,79.334
+Eguvamekalavaripalle	13.871,78.908
+Eguvamelupaka	13.775,79.974
+Eguvamittapalle	13.451,78.629
+Eguvamltta	14.243,80.001
+Eguvamodulapalli	13.227,79.003
+Eguvanampalle Mw	13.423,79.004
+Eguvanelaturu	14.759,78.972
+Eguvapalem	13.754,78.650;13.604,78.434;14.198,78.823
+Eguvapalle	14.857,77.961;14.482,78.036;14.065,78.089;14.159,78.332;14.501,78.699;14.065,78.217;14.238,79.078;13.702,78.193;13.824,78.724;13.441,78.422;13.898,78.687;15.232,79.362;14.278,78.606;14.131,79.336;13.854,79.121;14.198,78.933;14.077,78.792;13.544,78.408
+Eguvapalli	15.152,77.374;14.497,79.059;14.249,79.066;14.187,79.081;14.130,79.336
+Eguvapalli Harijanawada	14.133,79.334
+Eguvapatravandlapalle	14.013,78.200
+Eguvapattapurayi	14.459,79.266
+Eguvapottireddipalle	15.355,78.967
+Eguvapundi	13.573,79.777
+Eguvaputturu	13.445,79.689
+Eguvarajula Kandiga	13.442,79.430
+Eguvarajupalle	14.006,78.788
+Eguvarajuvaripalle	13.910,78.774
+Eguvaratchapalle	14.175,78.864
+Eguvaratsapalli	14.247,79.105
+Eguvareddipalli	14.238,79.078
+Eguvarpalayam	13.436,80.057
+Eguvasettivaripalli	14.528,79.181
+Eguvatageli	13.821,79.822
+Eguvatagelli	13.821,79.822
+Eguvatamballapalle	15.146,78.907
+Eguvatotimakulapalle	13.297,79.297
+Eguvatotlapalle	13.864,78.195
+Eguvavalasapalli	18.018,82.322
+Eguvaveedhi	13.706,79.660
+Eguvavidhi	13.707,79.659
+Eguvavuru	14.824,79.266
+Eguvu Thanda	14.972,77.470
+Eguvvapalle	13.059,78.507
+Egyapalle	13.472,78.385
+Egyapuram	13.169,79.411

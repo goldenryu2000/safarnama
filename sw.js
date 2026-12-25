@@ -1,0 +1,23 @@
+// Fresh files when online, the last seen ones when not. The journal itself is in IndexedDB.
+const CACHE = 'safarnama-1';
+const FILES = ['./', 'css/app.css', 'manifest.webmanifest', 'icons/icon.svg',
+  ...['app', 'facts', 'famous', 'finder', 'journey', 'learn', 'map', 'photos', 'places', 'replay', 'share', 'store', 'story', 'ui', 'util', 'wishes', 'zip'].map((f) => `js/${f}.js`),
+  ...['maplibre-gl.css', 'maplibre-gl.mjs', 'maplibre-gl-shared.mjs', 'maplibre-gl-worker.mjs', 'preact-htm.mjs', 'topojson-client.min.js'].map((f) => `vendor/${f}`),
+  'data/india.topo.json', 'data/world.topo.json', 'data/places.json',
+  ...['baloo-latin', 'baloo-ext', 'baloo-deva', 'mukta-latin', 'mukta-ext', 'mukta-deva', 'mukta600-latin', 'mukta600-deva'].map((f) => `fonts/${f}.woff2`)];
+self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))); });
+self.addEventListener('activate', (e) => e.waitUntil((async () => {
+  for (const k of await caches.keys()) if (k.startsWith('safarnama-') && k !== CACHE) await caches.delete(k);
+  await self.clients.claim();
+})()));
+self.addEventListener('fetch', (e) => {
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  e.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    try {
+      const r = await fetch(e.request, { cache: 'no-cache' }); // never mix old and new files
+      if (r.ok) e.waitUntil(cache.put(e.request, r.clone()));
+      return r;
+    } catch { return (await cache.match(e.request, { ignoreSearch: true })) ?? Response.error(); }
+  })());
+});

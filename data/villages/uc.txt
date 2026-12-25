@@ -1,0 +1,229 @@
+Ucalapani	21.040,73.818
+Ucassaim	15.582,73.842
+Ucchalakunta	15.617,76.253
+Ucchangi	12.736,75.814
+Ucchila	13.187,74.759
+Ucha	31.544,77.624;31.388,75.246;31.269,75.169
+Ucha Bahana	29.806,79.293
+Ucha Jatana	30.822,76.292
+Ucha Kd	18.691,77.545
+Ucha Pind	30.784,76.389;31.183,75.709
+Uchabahali	20.800,83.951
+Uchabsai	22.063,85.766
+Uchad	25.879,78.446;26.268,77.525
+Uchadih	24.981,81.484
+Uchagaon	25.129,86.720;15.885,74.432
+Uchageri	14.823,74.929
+Uchaguntapalem	14.613,79.958
+Uchahera	24.381,80.783;25.007,81.885
+Uchahi	24.337,85.194
+Uchahra	25.023,83.096
+Uchahra Kalan	24.059,84.504
+Uchahra Khurd	24.061,84.506
+Uchahuwan	25.779,83.275
+Uchaila	24.792,84.049
+Uchaipur	20.772,80.833
+Uchaka	24.752,82.921
+Uchaka Dai	24.770,82.950
+Uchaka Purwa	27.487,81.275
+Uchakkada	8.316,77.097
+Uchakot	29.542,79.389
+Uchakpura	24.555,76.728
+Uchala Bodu	16.181,79.251
+Uchalahalli	13.711,77.752;13.649,77.872
+Uchalar	30.905,78.602
+Uchalara	30.910,78.578
+Uchalavaram	14.781,78.745
+Uchale	19.199,73.522
+Uchali	20.645,79.797
+Uchalon	23.036,87.775
+Uchamala Vagu	19.276,79.744
+Uchampatti	10.123,77.715
+Uchan	22.453,76.867
+Uchana	27.110,74.396;29.739,76.969
+Uchana Khurd	29.467,76.123
+Uchanahalli	12.657,77.701;12.653,76.512;12.284,78.220
+Uchanaicken Valava	11.810,77.977
+Uchanar	24.933,83.722
+Uchanda	21.103,76.060
+Uchangi	12.735,75.815
+Uchangi Hole	12.756,75.803
+Uchangi Hude	16.074,74.234
+Uchani	29.732,76.982;10.459,78.862
+Uchanind	32.520,75.489
+Uchankulam	8.716,77.404
+Uchanpalli	12.657,77.701
+Uchanpur	26.287,77.434
+Uchanr	26.269,77.525
+Uchanur	18.338,79.125
+Uchaoli	25.199,80.398;22.392,85.691
+Uchapalem	14.363,79.671
+Uchapalli	14.363,79.670
+Uchapi	22.664,85.687
+Uchapind	32.652,75.447;31.183,75.711;31.337,75.750
+Uchappanpalya	13.204,77.114
+Uchar	29.663,79.166;25.880,78.445
+Uchara	24.405,79.692
+Ucharpi	23.118,73.465
+Uchasia	28.099,79.634;28.370,79.762
+Uchat	16.907,73.925;17.763,73.631;28.392,76.264
+Uchata	27.489,77.847
+Uchatampak	24.296,93.884
+Uchathol	24.779,93.148
+Uchaul	27.566,80.117
+Uchauli	24.892,83.913;24.755,84.553;27.463,80.002
+Uchauli Got	29.109,80.138
+Uchauligot	29.110,80.141
+Uchavade	15.734,74.413
+Uchavaripalem	16.025,80.684
+Uchawad	24.741,76.937
+Uchawada	25.269,77.053;24.332,76.502
+Uchayanur	11.077,76.873
+Uchbahal	21.045,83.447
+Uchbasai	22.161,85.956
+Uchbhatti	22.190,82.259;21.673,83.033
+Uchbhithi	21.929,83.317
+Uchcha	17.992,77.112
+Uchchain	27.093,77.410
+Uchchakot	30.051,78.454
+Uchchamkudi	9.835,78.816
+Uchchananakavundanpudur	11.225,77.593
+Uchchananvalasu	10.721,77.659;10.682,77.614
+Uchchanappalli	12.508,77.775
+Uchchanendal	9.691,78.304
+Uchchangidurga	14.561,76.053
+Uchchangidurgam	14.561,76.054
+Uchchangipura	14.605,76.157
+Uchchani	10.459,78.862;9.689,78.738
+Uchchanna Podur	12.817,78.027
+Uchchappatti	9.859,78.007
+Uchchappuli	9.804,78.484
+Uchchar	30.015,78.494
+Uchcharanganahatti	13.962,77.116
+Uchchatti	25.920,86.254
+Uchchba Bk	18.680,77.539
+Uchchclavaram	14.781,78.743
+Uchche Khali	22.345,88.349
+Uchchen Tibba	30.857,77.481
+Uchchharang Desarwali Delwa	28.486,73.753
+Uchchhawa Gwar	30.495,79.414
+Uchchhil	19.223,73.719
+Uchchi	31.467,77.758
+Uchchilavaripeta	16.659,81.860
+Uchchimansalai	10.730,79.174
+Uchchimedu	11.476,79.290;11.686,79.249;11.780,79.771
+Uchchivinayagar Kovil	10.892,77.522
+Uchchka Malai	12.873,78.945
+Uchchumuchchi	19.893,83.446;19.916,83.515
+Uchchura	29.427,79.629
+Uchdih	23.020,84.433;22.927,84.233
+Uched	24.510,75.034
+Uchehara	24.237,81.255;24.586,81.714
+Uchehara Jamunia	23.366,78.377
+Uchehra	23.197,80.371
+Uchelchannandoddi	12.692,76.977
+Uchen	27.092,77.410
+Uchepur	20.884,80.534
+Uchepur Bilwari	25.845,87.467
+Uchera	23.264,78.337;23.423,80.702
+Ucherichampatti	9.989,78.420
+Ucheriya	27.174,74.677
+Ucherua	24.014,83.502
+Ucheta	25.344,82.577
+Uchethan	17.598,75.511
+Uchgal	29.695,79.573
+Uchgarh	30.812,77.551
+Uchgiri	14.823,74.928
+Uchha Buzurg	18.691,77.545
+Uchhabpali	21.515,84.451
+Uchhad	29.980,79.881
+Uchhahal Bigha	25.013,84.511
+Uchhahitola	25.222,83.925
+Uchhahr	31.862,76.317
+Uchhaiti	30.095,80.276
+Uchhak Singh	26.564,81.374
+Uchhakhali	22.343,88.354
+Uchhal	21.177,73.769;26.535,86.071
+Uchhali	16.000,74.239
+Uchhaltola	26.542,86.059;26.593,86.126
+Uchhand	21.083,76.046
+Uchhanna	22.272,82.192
+Uchhanu	32.777,76.003
+Uchhar	27.266,76.833;34.311,73.996
+Uchhayan	21.901,76.412
+Uchhera	23.588,80.525
+Uchhna	30.408,78.855
+Uchhola	30.471,79.010
+Uchhwa	26.350,80.803
+Uchi Kallu	12.318,77.882
+Uchi Malai	10.342,77.567
+Uchia	24.440,84.809
+Uchikattalai	10.840,79.703
+Uchikulam	8.503,77.583
+Uchil	12.778,74.862
+Uchila	12.778,74.865;25.478,87.388
+Uchilakuth	9.950,77.260
+Uchili	16.844,81.783
+Uchilkattai Borai	12.266,77.316
+Uchimancholai	10.729,79.174
+Uchimedu	10.651,79.519;10.759,79.606;12.970,79.909;11.632,79.106
+Uchinattam	9.156,78.293
+Uchipothai	9.036,77.487
+Uchipottai	9.036,77.488
+Uchipuli	9.312,79.015
+Uchirigatoli	23.594,84.927
+Uchirman	24.623,84.818
+Uchit Bigha	25.052,84.544
+Uchitamangalam	11.176,79.626
+Uchitanavadagi	17.049,76.234
+Uchitdih	23.758,85.877
+Uchitnavadgi	17.049,76.234
+Uchitpur	25.453,83.806;24.977,84.009;25.671,87.559
+Uchivadinattam	10.695,79.581
+Uchiwa	24.582,93.906
+Uchiwa Awang Leikai	24.590,93.904
+Uchiwa Leirak Achouba	24.582,93.908
+Uchiwa Makha Leikai	24.578,93.907
+Uchiwa Mamang Leikai	24.581,93.910
+Uchiwa Mayai Leikai	24.585,93.907
+Uchiyarda ki Dhani	26.247,73.126
+Uchka	32.515,76.264
+Uchkabahal	21.920,84.172
+Uchkabaria	21.566,85.661
+Uchkagaon	26.451,84.286;26.546,84.314
+Uchkaran	23.674,87.874
+Uchkhet	29.940,79.608
+Uchkundha	24.982,84.367
+Uchkundhi	24.979,84.361
+Uchkurum	20.822,84.780
+Uchlenga	22.740,82.691
+Uchmadihi	21.713,85.385
+Uchmat	24.761,72.435
+Uchnar Kalan	24.766,74.348
+Uchnar Khurd	24.792,74.357
+Uchniala	33.116,75.198
+Uchpadra	26.667,71.968
+Uchpinda	21.891,83.126;21.749,83.583
+Uchraon	26.080,83.955
+Uchri	24.173,83.805;24.319,83.789;23.979,83.757
+Uchri Pahar	23.973,83.752
+Uchringa	23.608,85.274
+Uchringa Nadi	23.665,85.445
+Uchta	26.742,81.408;25.149,84.879
+Uchti	26.350,80.404;25.920,86.254
+Uchuan	21.457,73.475
+Uchukapadu	19.917,83.455
+Uchumuchi	19.894,83.440
+Uchung Tobo	33.770,79.017
+Uchuvandlapalle	13.690,78.315
+Uchvalse	12.672,77.553
+Uchwa	26.983,82.107
+Uchwan	30.503,79.432
+Uchwan Garhi	25.470,81.842
+Uchwania	22.828,74.452
+Uchwapur	26.829,81.238
+Uchwatolah	24.533,80.719
+Uchyur	29.568,79.691
+uchawahna	29.805,79.290
+uchhad	29.980,79.880
+uchkot	29.948,78.811

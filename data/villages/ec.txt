@@ -1,0 +1,46 @@
+ECR Beach View point	12.725,80.232
+Ecchur	11.920,75.438
+Echada	11.456,76.806
+Echagalli	12.160,76.655
+Echagundla	12.056,76.640
+Echalaballapuram	13.975,77.562
+Echaladdi	13.939,77.319
+Echalahalli	13.117,75.825
+Echamapara	19.012,81.050
+Echambadi	13.334,79.449
+Echanahalli	12.301,78.221
+Echandha	9.060,77.498
+Echangadu	12.948,80.184
+Echangal Vattam	12.684,78.579
+Echangudi	10.900,79.150
+Echankadu	11.366,79.214;11.682,78.199;12.679,78.584
+Echankudi	10.120,79.094
+Echankuli	8.961,76.974
+Echanviduthi	10.385,79.158
+Echanwara	23.933,78.348
+Echaya	26.370,78.381
+Echchanahalli	12.113,77.986;12.497,78.030
+Echchangi	15.319,75.144
+Echchanguppam	12.110,79.473
+Echcherla	18.278,83.819
+Echcherlavanipeta	18.505,84.013
+Echchur	12.622,80.103;12.559,79.587;12.887,79.895
+Echeri	27.097,76.502
+Echhapur	21.887,75.494
+Echharam Purwa	27.287,82.255
+Echimalai Mottai	9.215,77.292
+Echipara	10.296,76.423
+Echipoil	11.810,75.842
+Echito	28.929,95.975
+Echkeng	22.633,85.861
+Echli	19.272,80.432
+Echo Point	18.957,72.806;18.986,73.261;10.120,77.152;9.956,77.047
+Echo point	18.977,73.271;10.121,77.152
+Echoor	12.622,80.103;12.888,79.894
+Echori	20.360,78.047
+Echoul	24.343,80.730
+Echran Purwa	26.820,82.283
+Echulapalli	18.002,79.255
+Eco Cave Garden	29.392,79.445
+Eco Point Mahdev	22.328,75.401
+Eco Tourisam office	9.579,77.098

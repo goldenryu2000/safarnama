@@ -1,0 +1,3778 @@
+GHADSISAR	27.980,73.333
+GHARWAN	31.761,76.872
+GHUMA	19.638,81.118
+GHatkheri	23.156,77.598
+GHaulwadi	16.769,73.913
+Ghabad	15.661,74.276
+Ghabakwadi	17.051,74.189
+Ghabar	32.057,76.551
+Ghabari	26.881,81.281
+Ghabcharia	26.735,79.436
+Ghabdan	30.268,75.937
+Ghabra	26.037,82.296
+Ghabriyali	32.566,75.402
+Ghabroli	32.021,76.023
+Ghachkot	29.645,79.166
+Ghad	24.129,72.274
+Ghad ka Bagra	30.674,77.118
+Ghada	21.059,77.479
+Ghadabandha	19.133,82.704
+Ghadaghadapalli	19.351,84.942
+Ghadaiguda	19.502,83.496
+Ghadakhota	19.480,82.231
+Ghadangaguda	18.975,82.381;19.084,82.754
+Ghadara	32.778,76.157
+Ghadauli	26.343,82.219
+Ghadawa	28.284,75.673
+Ghade Gauraram	16.839,78.855
+Ghadeibandh	20.087,84.913
+Ghadeiguda	18.970,82.478
+Ghadela	21.728,78.911
+Ghadelapur	26.002,81.810
+Ghaderua	24.710,80.732
+Ghadewadi	17.434,73.277
+Ghadgemala	17.081,74.887
+Ghadghadimal	20.901,83.301
+Ghadhawa	28.846,75.649
+Ghadiado	23.680,69.602
+Ghadichada	24.914,74.837
+Ghadiwada	15.554,73.976
+Ghadiwadi	16.270,73.674;16.319,73.606;15.920,73.574
+Ghadiwadi-Patadewadi	16.282,73.601
+Ghadiyapudi	15.683,79.978
+Ghadkan	23.348,72.829
+Ghadla	31.419,77.016
+Ghadla Khad	31.415,77.000
+Ghadmaru	23.806,73.567
+Ghadoli	19.685,76.768;19.727,79.735;19.686,78.021
+Ghadoli Khurd	19.722,79.719
+Ghador	26.301,77.773
+Ghadsinga	23.106,75.588
+Ghadvel	21.190,75.196
+Ghadwadi	16.325,73.724
+Ghadwal	32.103,76.496
+Ghadwali Khera	29.168,76.344
+Ghadwana Gorara	23.191,73.721
+Ghadwel	21.190,75.196
+Ghaelwaga	22.633,74.188
+Ghafarpur	26.244,81.550
+Ghaffarnagar	27.923,80.370
+Ghafur Mian	26.511,86.279
+Ghafurgarh	29.356,77.486
+Ghafurpur	26.055,81.127
+Ghag	31.418,75.441
+Ghag Nadi	31.563,75.644
+Ghag Semar	28.143,78.501
+Ghaga	24.082,87.677
+Ghagal	29.237,80.102
+Ghagapandi	18.532,82.653
+Ghagar	32.406,76.035;26.953,84.843
+Ghagar Nal	33.776,75.584
+Ghagara	20.669,82.934;24.536,86.466
+Ghagara Adi	27.651,94.713
+Ghagara Nadi	22.558,85.477
+Ghagaragupa	20.336,84.571
+Ghagarauli	25.807,84.198
+Ghagarbeda	22.048,85.752
+Ghagarbera	22.046,85.755
+Ghagarbuda	20.549,73.770
+Ghagarda	21.850,85.836
+Ghagardarwadi	18.762,77.206
+Ghagardarwaid	18.762,77.206
+Ghagaria	25.735,82.375
+Ghagarjori	24.243,86.792
+Ghagarpara	25.982,82.425
+Ghagartalai	22.008,78.744
+Ghagarugura	19.339,79.288
+Ghagarwada	18.851,76.063
+Ghagarwadi	16.182,74.205
+Ghagasa Nadi	29.129,79.226
+Ghagau	27.252,78.617
+Ghagaut	28.205,77.407
+Ghagdarwadi	18.862,77.070
+Ghagga	30.021,76.105;30.245,74.577
+Ghaggar	30.611,76.849
+Ghaggar Sarai	30.453,76.662
+Ghagge	31.484,75.201
+Ghagha	22.704,80.321;25.540,84.542;25.905,86.995
+Ghagha Nadi	24.356,86.454
+Ghagha Tola	22.717,80.319
+Ghaghaida	21.499,76.569
+Ghaghait	31.948,76.476
+Ghaghalti	31.294,77.609
+Ghaghan Bigha	25.125,84.967
+Ghaghar	24.535,84.796;24.007,86.942
+Ghaghar Nadi	24.633,83.220;24.529,83.046;24.969,83.298;26.567,84.032
+Ghaghara	22.963,84.019;24.317,83.492;24.413,83.613;25.602,86.228
+Ghagharaunta	24.020,80.870
+Ghagharawata	24.675,76.435
+Ghaghari	24.215,83.404;22.934,85.252
+Ghaghari Nala	24.730,82.835
+Ghagharpur	25.455,82.671
+Ghagharua	27.029,83.692
+Ghagharua Kharesri	27.038,83.697
+Ghaghas	31.376,76.806;27.948,76.942
+Ghaghat	24.646,85.358
+Ghaghau	27.247,78.611;27.030,78.528
+Ghaghaula	28.429,77.608
+Ghaghauli	25.859,80.859
+Ghaghaura	25.764,80.655
+Ghaghawa Nadi	24.245,82.694;24.518,82.576
+Ghaghbari	20.450,73.766
+Ghaghdih	24.357,85.689
+Ghaghi Nadi	26.707,83.997;26.318,87.502
+Ghaghila	26.087,83.758
+Ghaghitola	24.090,82.153
+Ghaghiya	24.422,83.364
+Ghaghond	30.046,77.347
+Ghaghonya	24.730,76.757
+Ghaghor	27.548,77.200
+Ghaghpur	27.379,80.523
+Ghaghra	22.340,78.249;23.265,84.552;22.884,85.537;23.618,85.338;24.083,85.864;22.725,82.070;26.921,83.001;23.546,83.501;21.982,83.068;23.459,85.737;23.507,84.411;23.285,84.407;23.249,84.669;23.113,84.702;23.919,84.998;23.288,84.930;24.628,85.991
+Ghaghra Khurd	24.055,85.509
+Ghaghra Nadi	23.846,85.212;23.276,84.578;24.757,85.790
+Ghaghra Nala	23.550,84.327
+Ghaghradih	23.257,85.608
+Ghaghratanrtola	24.154,84.948
+Ghaghratoli	23.032,84.362
+Ghaghravta	24.678,76.432
+Ghaghri	24.745,87.464;24.219,84.382;24.538,84.802;26.034,87.414;26.067,87.406;23.670,84.435
+Ghaghri Nadi	23.197,84.384;23.712,84.603;24.036,85.512
+Ghaghsa	24.841,74.560
+Ghaghsara	26.830,83.161
+Ghaghsi	29.849,78.730
+Ghaghtana	25.250,76.002
+Ghaghu Ghar	26.117,81.779
+Ghaghu Khera	26.414,80.400
+Ghaghua	24.198,83.913
+Ghaghupur	26.458,82.480
+Ghaghuwa	27.139,82.938
+Ghaghwa	27.076,83.153;26.889,84.087
+Ghaghwari	27.610,77.139
+Ghagi	32.030,76.845;22.736,85.996;21.851,85.864
+Ghagmundatoli	22.565,84.123
+Ghago Nala	23.383,84.847
+Ghagoi	31.269,77.351
+Ghagon	31.205,76.174
+Ghagon Roranwali	31.213,76.190
+Ghagorjani	24.689,87.732
+Ghagowal	31.899,75.718
+Ghagpur	27.484,80.594
+Ghagpura	27.026,78.222
+Ghagra	19.729,76.537;22.352,86.424;25.072,87.510;26.508,89.511;24.002,83.146;26.922,81.985;21.398,80.718;23.146,85.244;23.006,85.230;22.413,85.216;22.960,84.020;22.681,85.513;22.693,85.664;22.503,85.893;21.382,85.000;21.467,85.499;24.510,86.284;24.332,86.366;21.465,84.875
+Ghagra Bara	24.746,87.556
+Ghagra Chhota	24.732,87.546
+Ghagra Nadi	27.585,81.067;26.583,81.652;26.909,81.947;26.845,82.017
+Ghagra Nala	22.944,79.520
+Ghagramunda	21.132,85.267
+Ghagrar	23.590,80.935
+Ghagratanr	24.148,86.038
+Ghagratola	21.617,80.728;22.963,81.609
+Ghagratoli	23.037,85.336;22.966,84.004
+Ghagrauli	30.191,77.564
+Ghagrauta	32.656,76.203
+Ghagri	22.599,85.804;23.998,83.089;24.164,74.170;22.848,85.375;22.955,85.858
+Ghagri Falls	23.531,84.246
+Ghagri Jharia	22.509,84.285
+Ghagri Nadi	23.030,84.750;23.185,84.894;21.913,84.835
+Ghagria	30.703,79.594
+Ghagrola	22.776,78.818
+Ghagrola Kalan	23.035,78.904
+Ghagrola Khurd	23.048,78.903
+Ghagroti	29.563,79.376
+Ghagru	30.266,76.657
+Ghagsahi	25.046,82.041
+Ghagsi	27.252,81.221
+Ghagtana	25.250,76.002
+Ghagtian	31.936,76.928
+Ghagu	26.794,79.917
+Ghagudimal	19.507,83.336
+Ghagulu	35.141,76.754
+Ghagwa Jagdish	26.695,84.301
+Ghagwa Nadi	27.953,81.345
+Ghagwal	32.513,75.213
+Ghagwana	31.897,76.862
+Ghahar Majra	30.789,76.724
+Ghahigaon	26.829,93.520
+Ghahla	24.752,82.076
+Ghahuwa	23.082,73.215
+Ghaia	33.008,75.022
+Ghaian	32.813,74.287
+Ghaiaspur	26.648,82.208
+Ghaibara	29.691,78.966
+Ghaibipur	29.429,75.927
+Ghaibnath Siva	25.254,86.737
+Ghaigaon	19.904,74.752
+Ghaighat	26.314,87.906
+Ghaighata	25.836,86.005
+Ghaila	26.924,80.885
+Ghaila Ghat	27.283,80.516
+Ghailarh	25.976,86.699
+Ghailav	30.646,77.632
+Ghailewal	30.842,76.221
+Ghailutola	22.988,81.483
+Ghain Bigha	24.786,84.536
+Ghaindwar	26.829,81.165
+Ghainike Bangar	31.861,75.059
+Ghaink	32.871,74.794
+Ghaink Palhwal	32.818,74.826
+Ghainta Gali	33.070,74.977
+Ghair	31.578,77.216
+Ghaira	27.910,79.532
+Ghairari	29.541,79.650
+Ghairatpur	27.692,79.855;28.047,79.957
+Ghairi	24.244,80.331;22.638,78.901
+Ghaisain	30.276,78.185
+Ghaispur	26.099,81.263
+Ghaisra	26.587,83.265
+Ghaisua	26.698,77.644
+Ghaitapara	18.556,81.171;18.726,81.265;18.661,81.355;18.719,81.329
+Ghaiuha	27.106,81.128
+Ghaiwar	27.258,76.441
+Ghajira	29.566,79.173
+Ghajiyari	31.988,77.207
+Ghajlot	32.391,76.378
+Ghajna	33.351,74.962
+Ghajwa	26.077,83.218
+Ghak Zulaikha	26.259,83.187
+Ghakajyapura	26.560,77.356
+Ghakaparu	18.433,82.994
+Ghakhra	25.836,86.395
+Ghakkar	33.111,74.099
+Ghakrauta	32.450,76.405
+Ghal Gad	29.972,78.863
+Ghal Kalan	30.819,75.106
+Ghal Khurd	30.852,74.809
+Ghala	21.297,73.036;30.880,77.627
+Ghala Chauki	32.553,76.084
+Ghalach	31.463,77.379
+Ghalaira	31.122,77.551
+Ghalapuji	14.643,75.271
+Ghalasuddinpur	26.562,82.054
+Ghalatwadi	19.137,76.243
+Ghalauli	29.611,77.675
+Ghalaur	30.085,77.085;31.835,76.279
+Ghalaur Majri	30.076,77.089
+Ghalchara	31.425,76.928
+Ghalenchunal	31.447,77.566
+Ghaleni	32.760,76.291
+Ghaletar	32.813,75.445;32.394,75.941;32.416,75.996
+Ghalgala	27.641,81.077
+Ghalha	21.295,73.037
+Ghalhut	30.934,77.131
+Ghali	26.885,81.653
+Ghalia	27.409,80.994
+Ghalian	31.949,75.572
+Ghalib	31.920,74.785
+Ghalib Bara	28.938,78.340
+Ghalib Kalan	30.837,75.399
+Ghalib Khurd	30.854,75.411
+Ghalib Ran Singh	30.861,75.393
+Ghalib Sahid	26.313,82.104
+Ghalibabad	34.115,74.742
+Ghalibpur	28.529,76.879;27.887,78.440;28.765,78.484;27.364,82.316;26.173,82.691;29.246,77.798;28.194,78.253;28.023,79.113
+Ghalibpur Chugawan	26.375,81.007
+Ghalihalli	13.614,75.965
+Ghalihwal	31.376,75.831
+Ghalijar	31.333,77.310
+Ghalimpur	26.614,83.010;26.580,84.324
+Ghalipuji	13.312,77.497
+Ghalivaripalem	16.006,80.739
+Ghaliwara	22.181,78.839
+Ghaliyad	31.603,77.499
+Ghalja	30.626,77.494
+Ghaljar	31.334,77.311
+Ghaljara	30.662,77.525
+Ghalkiya	23.583,74.366
+Ghalla	25.144,81.499;30.009,78.876
+Ghallu	30.258,74.119
+Ghalor	31.478,77.132;32.145,75.949
+Ghalora	31.832,76.289
+Ghalot	32.087,76.653
+Ghaloti	30.930,75.135;31.216,77.031
+Ghalpuji	14.643,75.271
+Ghalthana	32.437,76.383
+Ghalti	33.030,75.557
+Ghalu Ki Dhar	30.791,77.617
+Ghaludi	21.339,72.924
+Ghaluin	31.448,77.435
+Ghalyana	31.948,77.034
+Gham	32.546,76.142
+Ghamad Pura	25.964,78.278
+Ghamaha	26.090,82.545;27.152,83.609
+Ghamahapur	25.289,82.887;25.016,83.023
+Ghamaichamau	27.049,79.862
+Ghamait	30.910,76.059
+Ghaman	30.783,75.663
+Ghamana	29.264,76.301
+Ghamanda	22.887,76.114
+Ghamandgarh	30.684,76.442
+Ghamandi	19.332,81.078
+Ghamandi Chak	27.167,83.182
+Ghamandi Ka Pura	26.227,78.019
+Ghamandi Pura	26.478,83.131
+Ghamandpur	21.486,76.577;29.760,78.470
+Ghamandpur Block	30.135,78.194
+Ghamandpura	25.963,78.278
+Ghamani	31.396,76.751
+Ghamanpur	27.301,80.607
+Ghamaoti	29.591,77.868
+Ghamapur	23.178,79.940
+Ghamaran Ka Pura	26.541,77.043
+Ghamaria	28.092,79.256
+Ghamarpura	26.685,78.160
+Ghamaru	31.344,76.999
+Ghambar Khad	31.646,76.892
+Ghambari	32.613,76.875
+Ghambashagharan	34.971,76.194
+Ghambharipadar	19.338,83.678
+Ghambhira	22.277,72.977
+Ghambiraopet	18.308,78.573
+Ghambirpur	26.492,82.317
+Ghamdaul	31.727,76.790
+Ghamdhini	32.945,74.447
+Ghamela	23.253,75.067
+Ghameta	31.183,77.573
+Ghamha	24.965,83.530;25.432,82.237;26.111,82.310;26.244,82.758
+Ghamhapar	25.593,82.653
+Ghamhapur	25.015,83.020;25.240,82.445;25.398,82.582;25.294,82.530;25.289,82.642;25.279,82.722;25.156,82.525;25.469,82.786;25.444,82.865;25.295,82.882;25.270,82.945;25.320,82.930;25.384,82.937
+Ghamhi	25.129,82.794
+Ghamiala	31.379,76.064
+Ghamiali	31.650,77.362
+Ghamiana Machhiana	31.864,76.301
+Ghamir	31.705,77.159
+Ghamir Gad	30.072,79.633
+Ghamir Lahr	31.851,76.372
+Ghamira	25.999,76.291;32.466,76.577
+Ghamiru	32.001,76.695
+Ghamlia	22.631,74.767
+Ghamloki	25.987,77.003
+Ghamlun	31.863,76.376
+Ghamman Ahir Pura	26.809,82.186
+Ghammun	32.002,76.412
+Ghamnad	21.947,72.948
+Ghamoiya	27.350,80.044;27.243,80.076
+Ghamolon	30.408,77.790
+Ghamomunda	21.387,84.658
+Ghamoorki	27.591,77.031
+Ghamori	25.969,79.100
+Ghamoria	26.739,79.243
+Ghamorra	27.175,79.041
+Ghampur	19.658,77.950
+Ghamrara	31.302,76.884
+Ghamrauda	30.378,76.224
+Ghamrauti	26.106,82.052
+Ghamroj	28.323,77.058
+Ghamrota	32.149,76.492
+Ghamrotha	32.148,76.491
+Ghamrur	31.964,75.953
+Ghamsira	25.422,81.476
+Ghamubar Zom	36.593,73.342
+Ghamuia	27.157,79.970
+Ghamunwala	30.190,78.228
+Ghamur Kheri	30.005,76.798
+Ghamuri	26.318,78.639
+Ghamurki	27.591,77.031
+Ghamurwala	29.674,73.774
+Ghamurwali	29.674,73.776
+Ghamwas	32.815,76.114
+Ghamyanaik Thanda	18.118,77.857
+Ghan	31.976,76.337
+Ghan Nadi	20.929,76.489
+Ghan Sawangi	19.522,75.989
+Ghana	21.573,77.477;21.802,77.586;22.049,77.824;22.334,77.378;22.990,77.710;23.374,78.217;23.403,78.602;23.086,78.572;22.009,78.433;23.499,78.716;23.379,78.785;23.626,78.628;23.625,79.653;25.755,72.823;25.991,74.783;26.829,74.396;27.661,74.888;31.616,77.071;32.151,76.300;20.892,73.739;23.109,78.307;23.616,78.808;22.585,78.480;23.524,79.857;23.029,79.955;23.105,79.886;23.210,78.077;23.701,80.096;23.461,80.163;23.222,80.054;23.387,80.341;22.098,74.528;22.182,80.541;22.148,82.083;21.678,82.817
+Ghana Baheria	23.062,78.456
+Ghana Baheriya	23.062,78.456
+Ghana Bhandor	27.266,77.465
+Ghana Bigha	25.277,85.172
+Ghana Dhura	29.851,80.311
+Ghana Dongar	19.872,83.006
+Ghana Kalan	23.499,78.526;23.440,79.993;23.119,78.088
+Ghana Khandi	30.065,77.607
+Ghana Khurd	23.488,78.467
+Ghana Ki Garhia	26.566,78.971
+Ghana Magra	26.280,73.609
+Ghana Nagla	27.746,78.097
+Ghana Purwa	26.938,79.609
+Ghanabeda	18.324,82.336
+Ghanadhana	22.168,78.558
+Ghanaghat	22.341,77.390;22.923,81.117;22.330,81.634
+Ghanagirse	27.424,77.272
+Ghanagot	33.264,76.027
+Ghanaguda	18.660,82.953;18.494,82.130
+Ghanaharet	31.137,77.087
+Ghanahera	24.917,76.207
+Ghanai Patti	27.066,81.952
+Ghanaia	26.986,83.774
+Ghanaishi	31.543,77.072
+Ghanakheratalab	23.637,76.128
+Ghanakheritalab	23.637,76.128
+Ghanal Tanda	19.005,76.387
+Ghanala	31.867,76.642
+Ghanamal	21.002,83.212;21.770,83.842
+Ghanamar	22.965,81.189
+Ghanan Dih	27.199,82.368
+Ghanand	17.390,74.769
+Ghananpur	26.032,82.029
+Ghanapara	19.878,81.833
+Ghanapati	21.271,77.174
+Ghanapipar	21.548,82.985
+Ghanapur	16.996,77.840;18.046,78.749;20.397,77.775;16.755,77.312;17.268,78.064;25.189,83.347;25.585,82.509;27.487,81.611
+Ghanapura	26.916,78.193
+Ghanapuram	17.966,80.372;16.996,77.840;17.857,79.375
+Ghanar	31.474,77.462;30.767,74.856
+Ghanara	32.569,75.264
+Ghanaram ka Purwa	25.610,81.662
+Ghanari	31.712,75.993
+Ghanasalia	20.368,85.134
+Ghanasara	18.835,83.848
+Ghanashyampur	22.108,88.289;22.252,88.414
+Ghanasor	19.525,83.104
+Ghanasyambati	22.438,88.207
+Ghanasyampur	22.317,88.223;24.709,87.941;24.094,87.948
+Ghanata	30.647,77.984
+Ghanatarai	21.784,83.399
+Ghanatgaon	30.403,78.980
+Ghanau	28.770,75.284
+Ghanaula	31.024,76.603
+Ghanauli	31.025,76.586;30.409,77.144
+Ghanaulia	26.993,81.904
+Ghanaur	30.331,76.612
+Ghanaur Jattan	30.174,76.020
+Ghanaur Kalan	30.426,75.795
+Ghanaur Khurd	30.420,75.813
+Ghanaur Rajputan	30.126,76.060
+Ghanauri	30.420,75.779
+Ghanauri Khera	30.318,76.605
+Ghanauri Khurd	30.406,75.747
+Ghanawad	21.415,73.518
+Ghanawade	16.579,74.042
+Ghanawadi	17.320,74.523
+Ghanawal	24.952,73.519
+Ghanberia	24.849,86.198
+Ghanbi	17.432,73.825
+Ghancha Bikapur	26.878,82.037
+Ghanchakkar Dogar	19.476,73.759
+Ghanchu	24.958,80.007
+Ghanda Bana	30.416,75.274
+Ghandal	31.162,77.052
+Ghandapara	19.657,81.424
+Ghandawa	28.285,75.671
+Ghandear	32.907,74.925
+Ghandhi Nagar	16.872,79.662
+Ghandhor	34.057,73.934
+Ghandi Anjaneyaswami	14.323,78.488
+Ghandi Gahna	25.811,82.743
+Ghandi Nagar	18.214,77.736
+Ghandi nagar	10.270,76.313
+Ghandial	29.888,78.911;29.894,78.991
+Ghandial Garhi	30.229,78.978
+Ghandigudam	17.561,78.329
+Ghandih	22.899,85.680
+Ghandikovuru	14.272,78.484
+Ghandital	30.426,78.976
+Ghandiyal	29.883,78.899;30.022,78.691;30.031,79.533;30.265,79.003;30.279,78.847
+Ghandiyal Dhar	30.655,78.288
+Ghandiyal Gaon	30.586,78.469
+Ghandiyal Khal	30.099,79.296
+Ghandiyala	30.172,79.256
+Ghandiyalsain	29.974,79.064
+Ghandiyalsen	29.974,79.052
+Ghandni	30.583,77.527
+Ghandoa	31.756,77.158
+Ghandrabhanpur	25.965,83.574
+Ghandran	32.134,75.607;32.114,75.723
+Ghandur	17.913,76.216
+Ghandus	34.964,76.209
+Ghanduwa	25.457,80.138
+Ghandwal	32.279,75.776
+Ghandwar	31.887,76.333
+Ghanegadwadi	16.427,73.781
+Ghanegaon	19.435,76.103;18.106,75.795;21.064,74.499;20.612,75.992;20.741,76.443
+Ghanehr	31.805,76.473
+Ghanela	29.689,80.034
+Ghaneli	29.641,79.647
+Ghanepada	21.068,74.009
+Ghaner	31.474,77.460
+Ghanera	25.951,74.755
+Ghanerao	25.235,73.536
+Ghaneri	31.221,76.723
+Ghanesar	26.046,81.757
+Ghaneswa	23.500,74.148
+Ghanesyampur	24.666,87.980
+Ghanetiya Palnapa	29.759,79.230
+Ghanewa	23.422,74.119;23.495,74.146
+Ghanewa Bara	23.404,74.147
+Ghanewadi	19.901,75.863
+Ghang	33.014,74.472
+Ghanga Kalan	30.574,74.340
+Ghanga Khurd	30.562,74.331
+Ghangaha	26.903,84.454
+Ghangalgaon	29.835,80.152
+Ghangan	32.320,76.091
+Ghangara	29.725,79.787;26.329,87.800
+Ghangarh Chak	30.182,78.896
+Ghangaria	30.701,79.594;22.264,80.123
+Ghangarpur	26.648,79.380
+Ghangarukot	29.421,79.915
+Ghangauli	27.941,77.617
+Ghangh	25.425,85.601
+Ghanghala	28.798,75.591
+Ghanghanuwan	25.788,82.705
+Ghanghar	25.669,84.626
+Ghanghari	23.546,80.847
+Ghangharitola	22.968,80.856
+Ghanghas Sot	29.704,78.573
+Ghanghata	26.555,83.007
+Ghanghati	21.482,83.666
+Ghanghatitoli	23.550,85.678
+Ghanghaul	25.803,80.840
+Ghanghauli	27.940,77.616;24.888,85.505
+Ghanghaura	25.115,79.449
+Ghanghola	28.430,77.607
+Ghanghoo	28.332,75.112
+Ghanghor	28.480,79.426
+Ghanghora	28.218,79.876;28.481,79.422
+Ghanghora Piparia	28.469,79.431
+Ghanghrajaratoli	23.496,85.779
+Ghanghri	23.693,79.602;24.374,85.582;24.361,84.805;24.173,85.695;24.031,85.950
+Ghanghri Kura	24.556,85.946
+Ghanghria	22.256,80.125
+Ghanghu	28.332,75.112
+Ghangipur	25.100,87.563
+Ghangla	32.607,75.363
+Ghangli	29.684,79.206;29.799,78.775
+Ghangli Gadhera	29.928,79.602
+Ghangngurha	19.019,82.484
+Ghangnun	31.496,76.825
+Ghangola	28.262,77.200
+Ghangosi	28.173,78.976
+Ghangot	30.639,77.347;32.345,76.065
+Ghangrala	31.710,75.923
+Ghangrauli	28.562,78.170
+Ghangret	31.859,76.022
+Ghangretki Khad	31.873,75.954
+Ghangri	32.874,75.505;25.438,78.971;23.692,79.602;23.936,80.363;24.186,85.563
+Ghangriali Chil	32.446,76.077
+Ghangrok	32.905,76.153
+Ghangurla	20.779,75.093
+Ghani	26.590,70.741;26.552,84.144
+Ghani Chak	26.351,83.218;25.687,83.537;25.647,83.693;25.490,85.380
+Ghani Chil	32.593,76.033
+Ghani Khedi	23.617,76.142
+Ghani Khurd	26.073,82.931
+Ghani Phulsara	26.284,87.672
+Ghania	30.418,75.033;23.792,79.980
+Ghaniad	31.644,77.354
+Ghanial	32.937,74.621
+Ghanialing	30.612,79.585
+Ghanias	31.621,77.180
+Ghanidih Kalan	21.832,81.520
+Ghanidih Khurd	21.829,81.524
+Ghanienke	31.462,74.609
+Ghaniewal	30.489,76.124
+Ghaniewala	30.634,74.939
+Ghanighagar	20.785,75.082
+Ghanikheri	23.616,76.140
+Ghanikhuta	21.361,81.012
+Ghanindiyan	26.379,77.639
+Ghanipur	27.431,79.408;25.665,83.092;27.247,80.824;26.110,82.044;26.897,82.406;26.388,82.412;26.462,82.765;25.898,85.590;27.113,80.035
+Ghanipur Bejha	25.928,85.555
+Ghanithal	23.450,70.838
+Ghanitri	19.163,83.862
+Ghaniyal	29.908,79.182;29.899,79.131;29.854,79.243;29.630,79.174
+Ghaniyan	23.919,80.165
+Ghaniyar	28.114,76.328
+Ghaniyasar	28.821,74.124
+Ghaniysar	28.822,74.124
+Ghankhed	20.879,76.104;20.232,75.930
+Ghankheda	20.232,75.929
+Ghanmachiwadi	19.182,73.596
+Ghanmod	20.365,76.401;20.002,78.593
+Ghanmod Nala	20.070,78.932
+Ghanmori	20.058,77.119
+Ghanmukh	19.693,77.750
+Ghanni Khera	30.487,76.936
+Ghannod	19.987,78.589;21.160,79.967
+Ghannoti	31.328,77.181
+Ghanod	21.163,79.967
+Ghanodi	19.685,76.768
+Ghanoli	24.629,73.903
+Ghanopura	26.916,78.193
+Ghanor	21.557,79.821;31.220,76.635
+Ghanor Tuyapar	21.577,79.828
+Ghanora	22.811,76.107
+Ghanoria	22.811,76.107
+Ghanota	31.973,76.289
+Ghanoti	31.328,77.182;19.864,79.573
+Ghanoti Tukum	19.864,79.573
+Ghanpitaranoa	22.585,77.755
+Ghanpur	17.609,77.784;18.573,77.931;18.242,77.709;17.852,79.377;18.333,78.517;17.806,78.503;19.038,79.627;18.048,79.064;17.430,78.688;17.627,78.535;18.310,79.873;17.498,78.223;19.444,78.271;19.347,78.829;19.830,79.753;17.972,78.161;16.501,78.948;18.400,78.422;18.086,78.263;18.046,78.749;19.764,79.577;18.186,79.299;20.904,84.610
+Ghanpur (R)	18.400,78.422
+Ghanpur Cheruvu	18.305,79.857
+Ghanpura	24.910,83.819;26.521,82.673
+Ghanrahta	26.737,82.806
+Ghanraj Chapra	25.422,84.789
+Ghanrajpalli	18.729,79.832
+Ghanrajpur Kurhet	27.402,78.969
+Ghans	26.062,75.866
+Ghansa	21.404,80.484
+Ghansahi	26.602,83.416
+Ghansali	29.978,78.543;30.432,78.672
+Ghansalia	23.712,85.319
+Ghansara	22.918,85.276
+Ghansargaon	18.559,76.605
+Ghansari	31.447,77.039
+Ghansatola	21.399,80.491
+Ghansauli	28.200,78.825
+Ghansaur	22.346,79.793
+Ghansawangi	19.520,75.988
+Ghansawangi Tanda	19.570,75.974
+Ghanser	31.293,76.865
+Ghansera	27.769,77.071
+Ghansgarh	30.973,75.936
+Ghansham Bigha	25.104,85.038
+Ghanshampur	25.384,83.197;25.730,83.463;27.043,82.542;25.560,84.928;25.489,84.284;26.060,86.326;25.100,85.172
+Ghanshampura	31.667,75.184
+Ghanshiam	26.848,82.192;28.187,78.058
+Ghanshiamnagar	25.223,80.397
+Ghanshiampur	25.992,80.815;25.283,82.389;25.882,81.103;26.108,82.025;26.761,83.120;28.109,78.015
+Ghanshiyal	29.820,79.036
+Ghanshiyali	29.820,79.037
+Ghanshyam Nagar	22.247,68.967
+Ghanshyam Nagla	27.839,79.260
+Ghanshyampur	26.047,86.545;26.060,86.326;22.960,71.205;26.951,78.895;25.939,82.525;25.806,82.650;25.520,82.579;28.143,79.895;28.243,79.963;28.673,78.927;28.678,78.984
+Ghanshyampura	21.275,76.385;25.023,74.924;24.109,79.380;25.933,78.838;29.278,77.642
+Ghansi	30.050,79.979
+Ghansiam Pura	27.041,82.583
+Ghansimiaguda	17.224,78.349
+Ghansitoli	22.821,84.275;22.517,84.314;22.623,84.341;22.656,84.429
+Ghansoda	23.317,76.408;23.523,76.602
+Ghansoli	19.119,73.000
+Ghanson Nadi	24.901,83.856
+Ghansor	22.659,79.950;22.345,79.792;22.932,80.015
+Ghansot	31.059,76.720
+Ghanspam Mathia	26.249,84.151
+Ghanspura	26.979,77.775
+Ghansri	26.062,75.858
+Ghansura	24.979,85.277
+Ghansurpur	25.884,80.744;29.163,78.225;28.927,78.321;28.849,78.453;28.698,78.282;28.705,78.448;26.468,82.974;28.662,78.068;25.481,85.472
+Ghansurpur Amrauli	29.422,78.439
+Ghansurpur Bamania	28.917,78.601
+Ghansurpur Milak	28.708,78.437
+Ghanta	24.805,85.601
+Ghanta Chowki	19.997,79.413
+Ghanta Dehri	25.296,83.996
+Ghanta Ghar	30.404,74.024
+Ghanta Kheri	23.993,76.588
+Ghantabahali	20.390,83.023;19.900,83.027
+Ghantai	24.846,79.933
+Ghantakaranna Vagu	16.030,78.045
+Ghantal	32.544,76.979
+Ghantali	23.768,74.649
+Ghantamvarapalli	13.785,77.776
+Ghantamvaripalli	13.784,77.773
+Ghantao	23.101,73.628
+Ghantapada	20.482,85.040;20.935,85.188
+Ghantapali	20.665,84.419;20.628,84.541
+Ghantapara	22.343,82.394
+Ghantapura	14.248,75.721
+Ghantapuram	14.500,77.778
+Ghantasahi	20.188,85.126
+Ghantasala	16.170,80.946;16.150,80.267
+Ghantasalapalem	16.182,80.925
+Ghantashila Hill	19.517,85.118
+Ghantashila Island	19.517,85.135
+Ghantavandlapalle	14.147,78.767
+Ghantavanipalle	15.915,79.036
+Ghantavari Kottagodem	17.627,82.459
+Ghantavaripalem	16.130,79.865
+Ghantavaripalli	13.408,79.239
+Ghantavaripuram	16.520,81.004
+Ghantawara	23.218,73.865
+Ghantawaria	23.155,74.100
+Ghantawaripalem	16.129,79.865
+Ghantehosahalli	13.159,77.251
+Ghantel	28.358,74.907
+Ghantel Bas	28.363,74.891
+Ghanteli	19.309,83.554
+Ghanteritoli	24.240,85.066
+Ghanteshvar	22.336,70.753
+Ghanteshwar	20.933,86.797;26.177,76.714
+Ghanti	23.789,73.207
+Ghantia Muwara	23.155,73.986
+Ghantiali	27.450,71.483
+Ghantiara	23.241,73.673
+Ghantigala	23.464,73.832
+Ghantikhal	19.557,83.513
+Ghantila	23.124,71.025
+Ghantiposi	21.649,84.989
+Ghantitola	24.680,85.049
+Ghantiya	20.925,70.602
+Ghantiyal Bari	27.787,74.256
+Ghantiyala	26.387,72.771
+Ghantiyali	27.457,71.474;27.337,72.847;27.758,70.403
+Ghantmal	21.691,84.195;21.826,84.257
+Ghanto	24.954,84.666
+Ghantodabar	24.501,85.353
+Ghantodadar	20.900,84.033
+Ghantodi	24.054,72.913
+Ghantoli	21.297,73.316
+Ghantopali	20.953,84.070
+Ghantulibania	20.350,84.796
+Ghantwar	20.928,70.756
+Ghantyapura	14.248,75.721
+Ghanu Nagla	27.599,79.703
+Ghanudih	24.380,84.253
+Ghanun	32.025,76.441
+Ghanurki	30.326,76.096
+Ghanuwala	29.415,78.129
+Ghanuwantoli	22.896,84.954
+Ghanvi	22.041,74.652
+Ghanwa	21.978,82.514
+Ghanwaltola	21.181,80.183
+Ghanwara	22.670,82.191
+Ghanya Thanda	17.771,78.302
+Ghanyar	31.611,77.281
+Ghanyeke	31.412,75.253
+Ghanyewala	30.633,74.940
+Ghaoretola	20.939,80.553
+Ghapai Purwa	26.370,81.364
+Ghapargund	34.260,74.796
+Ghar	25.866,75.684;32.632,76.048;32.571,76.186;32.045,76.543;32.000,76.645;32.993,74.592;26.247,79.983;32.183,75.973;32.091,76.168;32.086,76.060;32.336,76.582;32.295,76.670;31.827,76.222
+Ghar Bag	33.197,74.275
+Ghar Behr	31.937,76.405
+Ghar Ganga Nadi	24.377,76.501
+Ghar Karar	21.483,76.068
+Ghar Khaikhera	24.515,79.159
+Ghar Kunian	26.634,81.366
+Ghar Kyark	30.589,78.267
+Ghar Lahr	31.979,76.371;31.919,76.397;31.872,76.281
+Ghar Nadi	24.514,76.534
+Ghara	30.898,77.245;27.795,78.998;21.058,77.480;24.552,80.937;24.020,74.044;24.150,74.194
+Ghara Chak	25.668,82.754
+Ghara Purwa	26.357,81.284
+Gharab	26.464,73.126
+Gharach	30.869,77.560
+Gharach Dogri	30.876,77.609
+Gharachon	30.215,75.962
+Gharad	33.426,74.383
+Gharad Kas	33.384,74.365
+Gharadgaon	21.687,74.696
+Gharadhanpur	25.022,82.328
+Gharadsi	29.906,76.703
+Gharaghati	21.509,83.135
+Gharahiya	25.950,82.317
+Gharahna	31.954,76.439
+Gharahra	27.244,82.930
+Gharai	24.387,80.671
+Gharain	31.414,76.978
+Gharakar	31.961,77.120
+Gharal	31.336,77.464
+Gharal Gad	29.506,79.458
+Gharalan da Tera	32.574,75.297
+Gharam Khera	26.499,80.373
+Gharamabera	21.894,85.850
+Gharampur	28.450,79.003;27.372,79.584;26.263,80.385;28.210,79.510
+Gharana	23.338,70.527;31.952,76.428;32.543,74.692
+Gharanewal	30.908,77.742
+Gharanganpur	25.309,82.107
+Gharangna	29.939,75.348
+Gharani	18.487,76.810;32.461,76.418
+Gharani Den	32.038,77.152
+Gharania	30.609,77.407
+Gharaniki	17.390,74.722
+Gharanu	32.016,76.420;32.376,76.169
+Gharanun	31.940,76.859
+Gharaon	25.349,82.491
+Gharapur	19.435,77.833
+Gharapuri	18.966,72.937
+Gharara	30.387,78.875;30.614,78.107;26.312,81.863
+Gharari	25.374,83.863;26.495,83.310;26.624,85.797;25.756,87.257;25.803,87.384
+Ghararsi	29.906,76.704
+Ghararu	28.302,75.709
+Gharat	24.741,73.112;31.517,77.801;31.946,76.203
+Gharat Behi	32.553,76.049;32.518,76.062
+Gharat Gad	31.318,77.545
+Gharat Got	32.472,76.539
+Gharat Khad	31.332,77.706
+Gharat Khedi	23.226,76.382
+Gharat Ropa	31.613,77.057
+Gharati	30.528,78.795
+Gharatkheri	23.225,76.382
+Gharatu	32.125,75.844
+Gharatwada	21.229,78.608
+Gharatwadi	18.367,74.918
+Gharau	32.288,76.625
+Gharaula	30.021,77.016;27.260,82.407
+Gharauli	30.408,77.000;24.661,79.323;26.070,81.973;25.807,84.203
+Gharaun	31.725,77.018;31.794,77.071;31.874,77.015
+Gharaunda	29.536,76.970;25.319,82.538
+Gharaundpur	25.537,81.770
+Gharaupur	25.624,82.812
+Gharaur	26.301,77.773
+Gharaura	25.908,81.852
+Gharaut	28.787,78.364
+Gharauta	32.608,76.104
+Gharawa	25.597,78.534
+Gharawal	26.437,83.350
+Gharawali	24.298,76.718
+Gharawari	22.052,77.998
+Gharbair	24.885,83.975
+Gharbandha	26.036,87.223
+Gharbapur	26.085,82.338
+Gharbara	28.411,77.510;28.064,77.516
+Gharbardipada	21.513,75.027
+Gharbari	26.652,84.786
+Gharbariabar	24.494,85.708
+Gharbaspur	26.460,82.937
+Gharbasra	31.559,76.837;31.595,76.779
+Gharberh	31.484,76.899
+Gharbhar	26.140,81.954
+Gharbhara	24.139,81.823
+Gharbharia	27.051,83.247;26.091,86.355
+Gharbhasan	24.549,86.498
+Gharbochong village	35.147,76.326
+Gharborli Nadi	21.414,76.278
+Gharchinti	15.801,75.931
+Gharchirua	23.920,85.794
+Gharchit	25.327,83.248
+Gharchra	25.477,81.996
+Ghardana Kalan	28.129,75.705
+Ghardana Khurad	28.108,75.701
+Ghardekhwa Pahar	24.458,83.262
+Ghardhara	20.357,82.677
+Ghardi	17.907,73.281;21.155,75.482
+Ghardu	28.303,75.709
+Gharduba	23.859,83.100
+Ghare	31.364,77.253
+Gharefal Beda	20.474,77.729
+Ghareful	20.460,77.734
+Gharegaon	19.749,75.578
+Gharehra Chakia	25.470,81.992
+Gharehra Nakdilpur	27.442,81.423
+Gharel Nadi	32.802,76.422
+Gharel-ka-Sira	32.802,76.391
+Gharena	30.341,78.918
+Gharenda	31.607,74.663
+Gharendi	31.597,74.653
+Ghareni Wal	32.302,76.073
+Gharenia	23.295,73.767
+Ghareot	31.295,77.441
+Gharephal	20.459,77.733
+Gharer	32.622,76.026;30.973,76.883
+Gharera	32.829,74.200
+Ghareri	31.398,76.959
+Gharesa Peak	36.249,74.892
+Gharethar	32.634,76.046
+Gharfal	20.656,78.208
+Ghargaon	19.323,74.171;18.749,74.637;18.746,75.671;18.305,75.549;18.480,75.293;20.010,79.813;18.547,76.234;21.004,75.730
+Ghargaraon	32.629,76.139
+Gharghara	24.446,86.137
+Ghargharia	24.793,87.657
+Ghargharimal	20.901,83.301
+Gharghira Purwa	26.133,81.319
+Gharghoda	22.167,83.349
+Ghargoha	24.545,85.327
+Ghargpur	25.291,80.696
+Ghargrabera	23.220,85.534
+Gharha	21.875,81.771
+Gharha Kalan	26.254,82.079
+Gharha Khurd	26.259,82.078
+Gharhai	24.959,82.178
+Gharhar	24.826,81.427
+Gharhechi	31.169,77.140
+Gharhi Sawairam	27.215,76.811
+Gharholi Khurd	24.405,78.832
+Ghari	19.414,75.340;18.291,75.820;31.588,75.053;31.190,77.202;31.428,76.878;32.706,76.016;25.139,83.755;27.438,82.317;32.892,76.139;25.022,84.272;25.036,85.944;26.151,87.940
+Ghari Gad	31.301,78.213
+Ghari Gaya Brahman	27.452,82.033
+Ghari Ghat	27.011,82.497
+Ghari Ghata	26.870,82.818
+Ghari Khal	30.488,78.536
+Ghari Marai Brahman	27.454,82.035
+Ghari Multan	29.512,76.987
+Ghari Nadi	24.546,84.798
+Ghari Negi	29.283,78.949
+Ghari Patsugia	24.459,84.817
+Gharia	26.881,79.202;27.104,71.034;23.146,73.139
+Gharia Dih	26.833,81.930
+Gharia Majra	30.125,77.235
+Gharial	27.760,72.587
+Ghariamau	25.913,81.874
+Ghariana	31.243,77.109;30.984,77.001;30.704,77.090
+Ghariaritola	25.310,85.722
+Gharib Chak	26.361,84.160
+Gharib Khera	26.408,81.085
+Gharib Nagri	30.834,75.916
+Gharib Purwa	26.388,81.285
+Ghariba Nadi	22.419,81.583
+Gharibnagar	27.304,82.396;25.248,86.260
+Gharibpatti	25.841,83.356
+Gharibpur	26.100,82.353;28.801,79.558;25.180,85.485
+Gharibwal	31.493,75.266
+Ghariha	25.861,83.617;24.943,86.474
+Gharika	27.784,76.830
+Gharikal	33.882,75.046
+Gharim	33.256,76.189
+Gharim Nadi	33.250,76.145
+Gharinarain	32.539,76.180
+Gharinda	31.606,74.661
+Gharipakhna	22.523,82.568
+Gharipur	27.150,82.397
+Gharira	20.437,78.001
+Gharirian	30.765,77.546
+Gharisil Pathar	20.525,82.510
+Ghariura	29.317,79.856
+Gharivali	19.180,73.083
+Ghariyala Pera Pass	32.602,75.280
+Gharjara	30.613,77.374;21.510,82.925
+Gharjurl	25.574,83.836
+Gharka	31.250,75.062
+Gharkauli	30.022,77.664
+Gharkhan	30.805,76.230
+Gharkhana	30.805,76.229
+Gharkhet	29.628,79.227
+Gharkheton	29.627,79.226
+Gharkian	31.900,74.945
+Gharkidih	27.085,82.248
+Gharkohia	26.734,82.527
+Gharkul	19.854,77.617
+Gharkulwadi khandvi	19.524,76.258
+Gharkun	35.077,76.972
+Gharkun Purwa	26.940,82.058;26.886,82.040;26.874,82.115
+Gharkuti	30.276,79.300
+Gharl	33.215,75.360
+Gharlana	30.912,77.010
+Gharloh	31.485,76.993
+Gharlol	31.331,77.303
+Gharmala	23.806,73.567
+Gharmod	20.002,78.593
+Gharmora Nadi	24.101,87.759
+Gharmot	31.977,77.104
+Gharmun	31.928,76.388
+Gharn	31.876,76.410
+Gharnala	32.058,76.714
+Gharnampur	27.215,83.214
+Gharnaoti	28.817,76.564
+Gharnat	32.350,76.006
+Gharni	18.485,76.811
+Gharni Project Colony	18.380,76.813
+Gharniki	17.550,75.391
+Gharnudhar	31.439,76.968
+Gharod	20.532,76.588;24.517,75.550
+Gharog	31.182,77.216;32.921,76.149;31.156,77.080
+Gharoh	32.211,76.284
+Gharoh Khas	32.211,76.285
+Gharoi Soda	26.005,72.574
+Gharol	32.439,76.463;33.323,76.299
+Gharola	18.498,76.792;31.493,77.707
+Gharoli	28.617,77.332;31.031,77.553;31.369,77.514;32.175,75.854
+Gharoli Khad	31.000,77.581
+Gharon	31.966,76.822;32.590,76.194;30.661,77.135
+Gharon Ka Khera	24.457,74.256
+Gharonda	29.271,76.328
+Gharonda Neemka Bangar	28.616,77.288
+Gharopra	32.163,76.336
+Gharora	28.354,77.459
+Gharorwan	32.830,74.813
+Gharot	31.439,77.065
+Gharota	32.148,75.577;32.276,75.329
+Gharotha	32.396,76.147
+Gharoti	32.330,76.075;31.142,76.627
+Gharotu	32.604,76.300
+Gharpa	31.777,76.985
+Gharphal	20.656,78.208;20.752,77.700
+Gharra	23.348,79.761;23.083,79.498;28.172,79.358
+Gharroli	28.617,77.332
+Gharrot	28.074,77.210
+Gharsana	29.023,73.074
+Gharsandi	24.137,82.801
+Gharsari	24.502,85.300
+Gharsatoli	22.437,84.266
+Gharshal	31.292,77.806
+Gharshi	31.145,77.237
+Gharsi	30.870,77.142
+Gharsi Ka Bara	25.959,72.451
+Gharsisar	28.417,74.199
+Gharsondhi	25.926,78.144
+Gharsondi	25.926,78.144
+Gharta	25.717,74.786;29.339,79.713
+Gharta Nal	31.421,77.457
+Ghartanwadi	16.285,73.717
+Ghartara	23.136,74.483
+Ghartauli	26.257,83.235
+Ghartehar	31.466,77.268
+Ghartehr	32.180,76.265
+Gharter	32.762,76.447
+Gharthapura	27.794,81.355
+Gharthara	32.307,75.801
+Gharthari Kalan	27.460,81.176
+Gharthari Khurd	27.462,81.175
+Ghartharia	27.487,81.836;27.320,81.300
+Gharthaulia	26.207,84.404
+Gharthol	31.784,76.496
+Ghartholi	32.144,76.404;32.060,76.451;32.061,76.387
+Ghartholia Kalan	26.234,81.779
+Ghartholia Khurd	26.224,81.780
+Gharthun	32.108,76.464;31.909,76.455
+Gharti Gad	31.595,77.745;31.094,77.742
+Ghartiya	24.277,83.981
+Ghartola	20.823,79.787
+Ghartolah	31.280,77.553
+Ghartoli	31.481,76.952
+Ghartora	20.823,79.787
+Ghartthun	32.109,76.463
+Gharu Put	32.995,76.537
+Gharuala	20.137,85.131
+Gharuan	30.772,76.558
+Gharuk Purwa	27.212,81.855;27.013,81.957;27.195,81.914;27.002,81.846;27.139,81.601;26.787,82.334
+Gharukan Purwa	27.179,81.909;27.178,81.761;27.000,81.865;26.939,81.984
+Gharukpur	26.779,81.989
+Gharul	18.498,76.792
+Gharulia	22.304,88.194
+Gharumi	30.373,73.945
+Gharun	31.917,76.272
+Gharuni	31.716,77.165
+Gharuwan	30.773,76.560
+Gharvara	28.065,77.515
+Gharvas	14.932,74.669
+Gharwa	27.367,81.567;27.173,80.740
+Gharwa Kalan	25.245,82.005
+Gharwah	25.154,83.105
+Gharwal	32.456,75.294
+Gharwan	32.890,76.127
+Gharwandi Tanda	19.982,75.903
+Gharwani	27.096,75.212
+Gharwansipur	25.790,80.906
+Gharwanspur	26.451,82.399
+Gharwar Jot	26.707,82.824
+Gharwari	27.416,77.369
+Gharwas Jot	27.118,82.069
+Gharwas Khera	26.173,80.873
+Gharwas Para Kalan	27.412,80.537
+Gharwas Para Khurd	27.421,80.537
+Gharwasdih	25.105,84.361
+Gharwasipur	25.557,81.139
+Gharwaspur	25.825,82.401;25.130,82.991;26.109,82.275
+Gharwaspur Chaube	26.433,82.424
+Gharwatanr Baludih	23.739,85.850
+Gharyach	31.204,76.734
+Gharyala	31.228,74.734
+Gharyalipur	25.733,81.308
+Ghas	31.747,75.300
+Ghas Khana	30.961,75.641
+Ghas Nagla	27.771,79.219
+Ghasa	24.756,73.829;27.613,79.720;25.204,83.981
+Ghasa Bainakaguda	18.464,82.888
+Ghasa Ka Purwa	26.606,79.613
+Ghasa Kalianpur	27.934,79.500
+Ghasadeipur Sasan	20.009,85.013
+Ghasaida	28.212,75.979
+Ghasaira	27.988,77.431
+Ghasan	31.317,77.466;30.667,77.733
+Ghasan Pat	32.089,76.467
+Ghasanpat	32.089,76.466
+Ghasar	24.714,73.641
+Ghasara	26.716,79.350
+Ghasarda	18.820,82.486
+Ghasari	25.426,77.718
+Ghasaria	26.592,83.231
+Ghasaula	27.171,77.544
+Ghasauli	29.133,77.103;29.029,77.628
+Ghasaura	27.667,77.821
+Ghasauti	29.836,77.461
+Ghasera	27.988,77.432;28.211,75.980;30.234,78.366;28.133,77.068
+Ghaseri	25.015,72.377
+Ghaseta	26.841,81.391
+Ghaseti	32.562,76.242
+Ghasgari	31.301,77.670
+Ghasghari	31.300,77.642
+Ghasi	31.129,77.540
+Ghasi Chak	26.445,84.230
+Ghasi Khera	26.737,81.100
+Ghasi Nagla	26.994,79.534
+Ghasi Pura	27.728,75.993
+Ghasi Purwa	27.076,79.787;27.011,81.746;26.915,81.928;26.710,82.818;27.445,80.227
+Ghasi dangaraguda	19.141,82.487
+Ghasi ka Purwa	25.390,81.332;25.936,81.860
+Ghasia	25.286,82.436;24.766,73.826;24.971,87.121
+Ghasia Nadi	25.365,87.771
+Ghasiala Colony	29.405,78.087
+Ghasiana	27.881,80.999
+Ghasiara	22.441,88.446
+Ghasiaran Purwa	27.599,81.590
+Ghasiari Mandi	27.113,81.929
+Ghasiari Purwa	27.575,81.608
+Ghasiatoli	22.357,84.299
+Ghasiawan	26.063,81.767
+Ghasibari	23.161,85.222
+Ghasidapura	26.659,77.345
+Ghasiganj	26.248,82.064
+Ghasigara	23.607,84.343
+Ghasihara	23.348,85.492
+Ghasikala	27.640,76.324
+Ghasikawali Dhani	27.788,75.748
+Ghasila ka Purwa	25.892,80.561
+Ghasilu	33.005,75.782
+Ghasing	35.091,75.985
+Ghasing Valley	35.091,75.982
+Ghasinghpur	26.902,79.731
+Ghasipara	20.108,80.977;21.197,83.707;25.866,87.850;25.797,87.866
+Ghasipur	31.594,75.873;25.070,82.994;27.423,81.538;28.434,78.585;25.381,81.263;26.225,82.075;22.315,82.154;27.842,80.875
+Ghasipura	21.215,86.111;26.718,76.087;26.263,75.573;26.130,75.906;27.341,75.950;29.369,77.705;26.908,79.190;28.953,78.213
+Ghasipurwa	25.814,80.966
+Ghasiram Ka Bas	28.287,75.302
+Ghasiram Purwa	25.407,81.534
+Ghasiram Tanda	16.765,78.914
+Ghasiram ka Bas	28.287,75.303
+Ghasiramtoli	23.129,85.174
+Ghasisahi	18.896,82.983;18.991,83.127;19.513,83.505
+Ghasit Pur	32.252,75.347
+Ghasita	27.596,81.508
+Ghasitola	23.645,84.368;20.937,80.420;20.682,80.843;25.474,87.583
+Ghasitoli	22.452,84.594;23.276,85.455;22.886,85.040;23.048,84.568;22.863,84.412;22.751,84.459;22.987,85.819
+Ghasitpur	31.457,75.054;32.716,74.792;30.310,76.859;30.259,76.951;31.790,75.139;31.976,75.628
+Ghasitpur Awan	32.980,73.813
+Ghasitpura	31.927,74.987
+Ghasiwala	29.407,78.092;29.436,78.782
+Ghasiya Para	19.412,82.089
+Ghasiyadih	24.646,85.490
+Ghasiyar	24.714,73.641
+Ghaskaridih	24.510,86.204
+Ghaskata	26.830,77.497
+Ghaskatoli	23.637,84.741
+Ghaskhera	23.951,74.851;26.172,76.968
+Ghasko	24.414,86.714
+Ghaskoritoli	24.272,85.616
+Ghasku	29.970,80.686
+Ghasla Agoona	28.755,75.159
+Ghasla Athoona	28.761,75.129
+Ghaslon Ka Khera	24.762,74.303
+Ghaslwala	30.100,75.756
+Ghasmau	26.379,79.646
+Ghasmiyaguda	17.224,78.349
+Ghasna Khera	26.496,80.764
+Ghasni Titaria	24.686,86.061
+Ghasnu	31.462,77.039
+Ghaso	31.499,77.720;30.353,75.339
+Ghaso Kalan	29.522,76.152
+Ghaso Khana	30.110,75.133
+Ghaso Khurd	29.528,76.160
+Ghasoi	24.066,75.725
+Ghasola	28.553,76.260;27.172,77.544
+Ghasoli	27.742,76.745
+Ghasoni	24.361,76.955
+Ghaspani	25.761,93.883
+Ghasra	21.384,81.265
+Ghasrarah	31.610,76.909
+Ghasrauri	25.129,83.075
+Ghassu	27.772,75.056
+Ghasti Bigha	25.023,85.040
+Ghastipur Rajgan	33.045,73.785
+Ghastoli	30.859,79.470
+Ghastolli	15.522,74.684
+Ghasuada	23.330,73.786
+Ghasuli	29.029,77.627
+Ghasundi	24.532,74.800
+Ghasundjagir	24.262,74.814
+Ghasupur	26.178,81.726
+Ghasvith Ka Khera	24.863,74.666
+Ghaswa	29.684,75.676;27.475,81.432
+Ghaswan Ki Dhani	26.710,74.873
+Ghat	27.656,76.401;27.464,76.799;29.500,80.126;31.118,77.073;31.669,77.446;31.700,77.245;31.641,77.147;31.579,77.227;31.347,77.621;31.659,77.306;31.583,77.290;31.021,77.337;31.181,77.026;31.780,77.262;30.258,79.448;32.253,76.163;32.025,76.250;32.011,77.156;26.829,76.838;34.191,74.571;31.535,77.195;30.925,77.498;28.945,77.619;30.611,79.569;26.912,78.621;22.858,77.826;32.708,75.570;32.422,76.360;32.022,76.682;31.153,76.737;30.952,76.901;30.904,76.956
+Ghat Amgaon	23.050,80.540
+Ghat Bakshila	24.654,85.372
+Ghat Balia	24.907,87.223
+Ghat Bamuriya	24.248,77.948
+Ghat Behti	28.150,79.274
+Ghat Biroli	21.739,78.394
+Ghat Bojh	28.081,79.921
+Ghat Borul	17.901,77.078
+Ghat Gad	29.927,78.725;29.808,78.729;29.951,79.025;29.607,79.520;29.291,79.703;29.397,79.731;29.381,79.620;29.696,79.875;29.657,79.962;29.269,79.921;29.376,79.967;29.230,80.141
+Ghat Goan	29.991,80.237
+Ghat Gopal	34.203,74.579
+Ghat Jangaon	19.438,79.272
+Ghat Javla	19.017,75.959
+Ghat Ka Barana	25.491,76.172
+Ghat Ka Bas	27.467,76.804
+Ghat Ka Pura	26.941,78.464
+Ghat Kamti	22.674,78.686
+Ghat Kharparia	22.314,80.078
+Ghat Kheda	20.941,77.850
+Ghat Khedi	23.624,75.608;23.397,76.985
+Ghat Khiria	25.768,78.065
+Ghat Ki Dhani	27.207,75.047
+Ghat Kohka	21.878,79.403
+Ghat Kusumbha	25.186,85.923
+Ghat Ladki	21.345,77.809
+Ghat Nandura	18.734,76.555
+Ghat Nistara	24.897,87.237
+Ghat Palasi	23.450,77.042
+Ghat Pindhri	21.641,79.149
+Ghat Pipaliya	23.427,77.845
+Ghat Piparia	22.888,78.855;23.034,79.822;23.092,79.261
+Ghat Pirarai	22.976,79.289
+Ghat Purwa	27.543,81.153
+Ghat Salempur	25.127,87.763
+Ghat Sawali	18.988,75.941
+Ghat Simaria	23.446,80.088
+Ghat Simariya	24.371,80.228
+Ghat Umri	20.870,79.600
+Ghat Viewpoint	19.239,73.673
+Ghat Virapuram	18.529,80.389
+Ghat ka Pani	21.410,76.047
+GhatTABAGAR	29.829,80.368
+Ghata	20.164,76.897;25.125,73.700;25.777,74.197;24.362,73.339;26.885,76.001;27.581,77.289;27.014,77.533;26.461,77.004;24.698,73.266;28.430,77.000;30.621,77.160;26.683,76.429;26.424,76.264;26.825,76.831;24.709,73.519;32.651,75.736;22.700,81.221;22.857,81.437;23.783,73.681;23.298,74.420;27.088,75.995;23.329,84.690
+Ghata Bilod	22.666,75.522
+Ghata Chauki	32.553,76.083
+Ghata Dubara	23.743,73.737
+Ghata Gutwar	27.590,75.840
+Ghata Hipparga	17.754,76.896
+Ghata Jaldhari	27.088,75.995
+Ghata Kanda	31.684,77.790
+Ghata Khedi	24.201,76.425;24.171,76.658;24.250,77.127
+Ghata Kheri	23.899,75.745;24.560,76.859;23.831,76.581
+Ghata Nainwari	26.424,76.258
+Ghata Pimpri	19.005,75.089
+Ghata Shamsabad	27.756,77.008
+Ghatabagar	29.859,79.117
+Ghataboral	17.901,77.079
+Ghatada	23.268,73.505
+Ghatadhar	31.511,77.368;31.545,77.216
+Ghatadih	24.047,86.275
+Ghataduwari	22.164,82.729
+Ghatagad	29.793,79.747
+Ghatage Mala	16.940,74.376
+Ghatage Wadi	17.071,74.060
+Ghataguda	18.722,82.952;19.177,82.714;18.760,82.819;18.909,82.891
+Ghataguli Gad	31.387,77.716
+Ghatahala ki Dhani	26.308,76.040
+Ghatahan Purwa	27.176,81.811;27.153,81.893
+Ghatahari	25.333,80.091
+Ghatahri	25.333,80.091
+Ghatahua Kalan	24.431,83.773
+Ghatai	25.453,77.391;28.234,76.836
+Ghataila	26.133,84.219
+Ghatain Ghat	24.557,83.130
+Ghatain Janubi	29.231,77.872
+Ghatain Shimali	29.233,77.873
+Ghataipur	25.515,81.244
+Ghatak Pukur	22.497,88.620
+Ghatakanakere	13.353,76.458
+Ghatakanuru	15.941,75.329
+Ghatakhedi	23.996,76.587;23.831,76.581
+Ghatakheri	21.612,76.201;24.177,75.854;24.200,76.425;24.560,76.859;24.304,76.980;24.250,77.127
+Ghatakinakere	13.353,76.457
+Ghataknur	15.940,75.329
+Ghatakpur	22.171,88.291;24.173,87.678
+Ghatal	22.665,87.734;25.040,76.183;28.148,77.932
+Ghatal Mahaniawas	28.221,76.841
+Ghatali	26.331,77.227
+Ghataliya	23.284,74.809
+Ghatam	27.263,79.550
+Ghatam Kheri	26.740,76.994
+Ghatam Malahi	25.829,85.266
+Ghatam Patti	26.472,82.386
+Ghatam Purwa	26.259,81.032
+Ghatamali	22.354,78.822
+Ghatamali Nadi	22.230,78.834
+Ghatambri	20.509,75.593
+Ghatamdaswali	27.477,75.697
+Ghatampatti	25.328,83.216
+Ghatampur	25.090,83.030;26.155,80.167;22.903,88.159;23.730,78.891;29.853,77.289;25.810,78.125;27.461,77.954;25.811,82.905;25.476,83.789;25.854,82.016;25.783,82.179;25.360,82.440;25.300,82.911;25.421,82.205;25.587,82.416;25.679,82.771;26.231,81.848;26.134,81.769;26.754,82.068;26.582,82.248;26.390,82.207;26.136,82.212;26.831,82.486;26.134,82.255;26.198,82.666;26.154,82.815;27.515,80.874;26.131,81.478;28.486,79.358;28.042,79.369;25.731,80.850;25.847,81.936
+Ghatampur Kalan	27.327,78.963
+Ghatampur Khas	25.527,83.565
+Ghatamri	20.509,75.594
+Ghatamwala	28.494,78.008
+Ghatana	19.176,83.879;20.234,78.129
+Ghatanatti	16.738,75.211;16.664,75.102
+Ghatane	17.839,75.672
+Ghatang	21.451,77.438
+Ghatangra	18.852,76.825
+Ghatangri	18.212,75.988
+Ghatangri Tanda 1	18.223,76.001
+Ghatanji	20.143,78.314
+Ghataoda	24.505,77.488
+Ghataon	25.094,83.729
+Ghatapani	22.280,81.565
+Ghatapara	26.322,79.571
+Ghataparti	14.472,76.766
+Ghataprabha	16.239,74.762
+Ghatar Maha	27.033,82.993
+Ghatara	26.812,76.897
+Ghataraddihala	15.244,75.924
+Ghatarang Sira	31.729,77.862
+Ghatargi	17.092,76.410
+Ghatari	24.527,80.221;24.422,80.072
+Ghatarma	26.755,83.013
+Ghataro	24.956,84.334;26.102,87.761
+Ghataro Chaturbhuj	25.815,85.186
+Ghataron	25.774,83.316
+Ghatarpura	24.873,76.352
+Ghatarwala	28.279,75.510
+Ghatasani	31.945,76.866;32.479,75.926
+Ghatasari	29.734,78.802
+Ghatashi HQ	25.852,94.330
+Ghatatoli	25.547,85.717
+Ghatau	23.888,73.837
+Ghataua	25.121,81.914
+Ghatauli	28.923,77.436
+Ghataunda Nadi	21.684,80.996
+Ghataur	30.791,76.620
+Ghataura	27.605,78.522
+Ghatauri	22.263,79.100
+Ghatauriya Nala	25.403,78.972
+Ghatausa	27.514,79.702
+Ghatawada	24.087,74.967;24.505,77.488;24.833,77.702
+Ghatawan	25.097,83.727
+Ghatawari	22.003,78.392
+Ghatawari Khurd	21.995,78.381
+Ghatayabhana	22.949,76.375
+Ghatayan	29.232,77.872
+Ghatbagar	30.262,79.645;29.994,79.348
+Ghatbagra	18.906,82.465
+Ghatbahara	22.676,82.106
+Ghatbakultala	22.019,88.375
+Ghatbaljori	21.558,85.997
+Ghatbamori	23.800,79.673
+Ghatbamuriya	24.248,77.948
+Ghatbara	25.252,78.251;22.823,82.790
+Ghatbasti	26.035,87.424
+Ghatbelwa	24.680,81.111
+Ghatbodi	21.129,80.127
+Ghatboditola	21.124,80.139
+Ghatbori	20.316,76.698
+Ghatbori Kohri	21.129,80.127
+Ghatbori Teli	21.124,80.139
+Ghatchura	19.131,82.192
+Ghatdhari	24.287,84.743
+Ghate Nal	32.459,76.063
+Ghategaon	21.175,80.124
+Ghateh kala	24.515,80.630
+Ghateha khurd	24.513,80.638
+Ghatehl	31.485,77.444
+Ghateli	32.939,76.493
+Ghatera	23.808,78.124;23.531,78.109;23.829,79.669;24.514,74.685;23.395,79.773;25.327,79.507;24.734,84.745
+Ghateri	22.471,80.058;22.437,80.250
+Ghateritola	22.440,80.258
+Ghatesar	27.960,78.689
+Ghateshwar	22.079,88.330
+Ghateswar	22.106,88.335
+Ghatet	32.522,76.103
+Ghatetbagra	32.516,76.117
+Ghatewadi	18.847,76.872;18.850,75.973;18.857,75.589;17.777,76.077
+Ghateyan	25.114,83.717
+Ghatgad	29.980,79.400;29.378,79.665;29.792,79.748
+Ghatgad Khata	29.978,79.399
+Ghatgam	19.544,73.645
+Ghatgan	21.396,85.894
+Ghatgaon	21.396,85.896;22.243,74.899;28.629,79.379;23.012,84.025
+Ghatgar	29.774,79.940;31.671,77.338;29.328,79.379
+Ghatgara	22.974,75.255;22.989,75.663
+Ghatgarh	19.546,73.649
+Ghatgewadi	17.253,74.582
+Ghatghar	19.282,73.696
+Ghatgopalpur	23.864,87.344
+Ghatguda	18.861,82.884;18.760,82.820
+Ghatgummar	18.835,82.616
+Ghatha Purwa	26.904,82.045
+Ghathao	31.389,77.268
+Ghathashi	25.853,94.330
+Ghathera	30.064,77.509
+Ghathula	21.605,83.174
+Ghathula Khurd	21.713,83.122
+Ghati	20.555,80.164;23.934,75.901;23.968,73.467;25.555,73.976;25.095,73.999;24.865,74.900;27.083,76.055;26.266,75.453;30.633,77.717;30.958,77.157;30.709,77.089;24.757,76.034;21.172,80.151;26.883,75.873;25.598,75.366;22.557,74.945;26.401,84.000;24.240,74.025
+Ghati Bhanji Nadi	26.488,89.789
+Ghati Bilwari	31.940,75.938
+Ghati Harania	22.326,88.302
+Ghati Karolan	26.850,75.864
+Ghati Khad	31.267,77.548
+Ghati Mukundapuram	19.051,84.543
+Ghati Mukundhapuram Colony	19.054,84.543
+Ghati Sibora	24.250,74.054
+Ghati ki Dochi	30.734,77.549
+Ghatia	27.926,78.656;22.315,78.499;25.119,81.498;25.854,83.186;22.487,80.417;23.375,74.148;23.321,74.285;22.764,74.462;22.878,76.320;23.021,85.898
+Ghatia Bhana	22.949,76.375
+Ghatia Fala	23.468,73.662
+Ghatia Kalan	23.184,76.444;21.419,81.460
+Ghatia Khurd	21.412,81.478;23.306,76.434
+Ghatiabera	21.734,85.660
+Ghatiadeo	22.429,74.747
+Ghatiaguda	18.508,82.744
+Ghatiali	25.789,75.267
+Ghatiani	25.056,87.244
+Ghatiaoli	24.812,74.685
+Ghatiari	25.183,87.538;24.850,87.676;27.909,78.996;27.951,78.712;25.753,79.373;24.057,86.183
+Ghatigad	29.849,80.160
+Ghatigam	18.990,84.488
+Ghatigaon	26.053,77.936;20.530,84.370
+Ghatigaon (Barai)	26.054,77.940
+Ghatighur	16.075,76.124
+Ghatigua	18.440,82.786
+Ghatiguda	19.333,83.123;20.151,84.309;20.265,84.527
+Ghatiharani	22.026,88.532
+Ghatihata	24.527,82.964
+Ghatika	27.784,76.830
+Ghatikachala Hill	13.099,79.429
+Ghatikallu	13.164,75.398
+Ghatikona	19.988,83.030
+Ghatimane	14.938,74.640
+Ghatiniya	24.894,81.001
+Ghatipalasgaon	20.757,79.992
+Ghatipatti	25.989,83.094
+Ghatisana	23.292,72.189
+Ghatiwala	31.227,76.505;30.813,76.927
+Ghatiya	23.378,75.864;23.379,74.146;23.322,74.285;23.200,74.555;23.748,74.517;22.315,78.503;23.705,76.555
+Ghatiya Khurd	23.306,76.433
+Ghatiyabardi	22.321,75.816
+Ghatiyagayasur	22.877,76.319
+Ghatiyajassa	23.585,75.822
+Ghatiyakhedi	24.199,75.401
+Ghatiyali	25.789,75.267;26.505,75.365
+Ghatiyari	24.125,78.253
+Ghatiyasaindas	23.695,75.653
+Ghatiyavali Ka Khera	24.809,74.697
+Ghatiyawali	24.811,74.686
+Ghatkachhar	21.303,83.237
+Ghatkai	14.529,74.851
+Ghatkali Nadi	20.308,75.560
+Ghatkamtha	21.685,79.098
+Ghatkan	24.956,83.928
+Ghatkana	26.369,82.512;27.284,79.935;25.609,80.178
+Ghatkar	16.052,74.074
+Ghatkarwadi	16.051,74.074
+Ghatkaur	26.124,81.922;26.202,81.945
+Ghatkesar	17.451,78.684
+Ghatkhamariya	23.107,77.904
+Ghatkharpariya	22.314,80.079
+Ghatkhed	20.941,77.850;20.905,77.486
+Ghatkheda	20.905,77.485;20.319,75.503
+Ghatkhedi	23.377,78.011
+Ghatkheri	23.182,78.450;23.281,78.767;23.377,78.011
+Ghatkhirwa	23.874,80.414
+Ghatkinhi	20.365,77.750
+Ghatkopar	19.084,72.919
+Ghatkopar East	19.083,72.912
+Ghatkopar West	19.090,72.905
+Ghatkosimi	19.123,82.227
+Ghatkukda	21.600,79.080
+Ghatkul	19.803,79.726
+Ghatkunda	18.107,82.022
+Ghatkuri	22.303,85.393
+Ghatkuroda	21.269,79.749;21.379,79.809
+Ghatkurola Tola	21.382,79.816
+Ghatkurora	21.379,79.809
+Ghatla	23.369,75.084;27.736,76.620
+Ghatla Kahanpur Thanda	16.485,78.005
+Ghatla Mallepalli	16.850,78.994
+Ghatlabanda	17.696,81.271
+Ghatli	22.596,77.806;30.986,77.344;26.331,77.226
+Ghatlipada	21.556,74.764
+Ghatlodiya	23.076,72.550
+Ghatlu	31.640,77.040
+Ghatmakher	25.956,80.462
+Ghatmal	20.614,82.588;20.121,82.446;21.949,83.931
+Ghatmali	23.804,77.810
+Ghatmanpur	25.152,83.232;25.054,83.226;25.032,83.322;25.465,82.329;26.717,81.477
+Ghatmapur	25.087,83.364;25.015,83.388;25.265,82.518;25.269,82.619;26.758,82.558;27.136,80.688;28.545,79.491;24.950,84.051
+Ghatmatha	17.397,73.679
+Ghatmatoli	23.064,84.181
+Ghatmeeka	27.771,77.081
+Ghatmika	27.770,77.081
+Ghatmila Dhura	30.714,80.241
+Ghatmurwa	21.711,82.603
+Ghatna	30.557,79.080;30.555,79.169
+Ghatnandra	20.365,76.609;20.447,75.421
+Ghatnandre	17.174,74.865
+Ghatnandur	18.582,75.622
+Ghatne	18.060,75.441
+Ghato	23.790,85.557
+Ghatoba Dongari	19.912,79.559
+Ghatoba Dongri	19.912,79.561
+Ghatod	25.763,76.425;24.474,75.928;20.394,82.228
+Ghatoda	23.007,75.583;22.697,75.120
+Ghatodi	19.987,77.574
+Ghatodkhera	24.491,75.924
+Ghatoi Nadi	21.733,83.106
+Ghatokhar	24.377,81.462
+Ghatol	23.757,74.412;30.686,77.642
+Ghatoli	24.306,76.533;24.864,75.870;26.972,77.667;26.781,76.691;29.189,76.382;21.821,81.599;21.857,81.634;28.467,76.704;22.658,82.034;22.252,81.554;22.028,81.935
+Ghatoli Gad	29.847,79.750
+Ghatoli Kalan	21.865,81.332
+Ghatoli Khurd	21.858,81.306
+Ghatolidabri	22.014,82.679
+Ghatoliya	25.026,76.226
+Ghaton	30.688,77.493
+Ghatonlani	30.736,77.545
+Ghator	27.416,72.224;32.401,76.379;24.239,73.937
+Ghatora	21.429,83.116
+Ghatota	32.075,75.625
+Ghatpalle	17.167,77.981
+Ghatpalli	17.102,78.395
+Ghatpally	17.102,78.394
+Ghatpar	24.561,86.223
+Ghatpepalya	23.658,75.624
+Ghatpimpri	18.592,75.660
+Ghatpindrai	22.976,79.289
+Ghatpipalia	22.885,78.289
+Ghatpipaliya	23.101,77.936;22.885,78.289
+Ghatpiparia	22.573,79.751
+Ghatpipariya	21.883,78.518;23.034,79.822;23.092,79.261;23.526,79.107;23.672,79.192;23.871,79.698;22.573,79.751;22.196,79.598
+Ghatprabha River	16.337,75.814
+Ghatpuri	20.716,76.539;28.119,79.206
+Ghatra	23.879,74.130;25.166,80.190;27.137,76.403
+Ghatra Sherpur	26.813,76.897
+Ghatrai Gutta	19.676,78.922
+Ghatraiguda	19.618,79.172
+Ghatrain	24.663,84.557
+Ghatrer	32.584,76.185
+Ghatri	26.984,77.065
+Ghatri amanganj	24.421,80.073
+Ghatriguda	19.664,83.288
+Ghatru	31.196,77.025
+Ghats	23.185,75.763
+Ghatsargipal	19.200,81.870
+Ghatsavli	20.483,78.798
+Ghatsawali	20.493,78.783
+Ghatseri	31.801,77.321
+Ghatshendra	20.414,75.349
+Ghatshilpargaon	19.121,75.374
+Ghatsila	22.585,86.477;23.021,85.893
+Ghatt	32.649,75.617
+Ghatta	25.002,76.851;24.660,76.927;28.421,77.110;31.913,76.378;31.612,76.950;32.033,76.678;32.617,76.008;32.258,76.245
+Ghattadahalli	13.213,76.038
+Ghattagaon	23.071,84.486
+Ghattakai	14.528,74.851
+Ghattamaranahalli	13.269,77.844
+Ghattaragi	17.094,76.409
+Ghatte Bagar	29.928,80.665
+Ghattemani	21.529,80.361
+Ghattepally	17.321,77.745
+Ghattepally Thanda	17.316,77.748
+Ghattewadi	17.778,76.077
+Ghattewali Jattan	30.392,74.204
+Ghatti	19.477,78.756;21.753,74.396;25.020,76.792;24.647,76.940;29.607,79.264;32.948,75.912;21.719,75.667;26.133,81.465
+Ghatti Hosahalli	13.995,76.286
+Ghatti Kalanjar	31.064,74.602
+Ghatti Mukhtyarpur	23.394,76.895
+Ghattia	23.705,76.554
+Ghattian Wali	30.395,74.205
+Ghattiganura	16.074,76.125
+Ghattihosahalli	13.995,76.286
+Ghattijharia Falls	23.031,84.033
+Ghattikal	17.688,79.657
+Ghattikhola	30.373,78.042
+Ghattiya	23.994,75.556
+Ghattola	21.239,80.437
+Ghattoli	23.197,84.987
+Ghattoo	27.640,73.525
+Ghattu	16.120,77.572;13.660,78.333
+Ghattu Budkur	18.499,79.015
+Ghattu Khala	30.452,78.396
+Ghattu Konda	13.653,78.317
+Ghattu ghat	30.087,78.380
+Ghattudaggan Thanda	17.264,77.778
+Ghattudhar	30.482,78.058
+Ghattuippalpalli	16.800,78.443
+Ghattupal	17.073,78.924
+Ghattusingarom	17.185,79.958
+Ghatu	22.249,88.231;31.462,77.514;31.448,77.550;32.998,75.703
+Ghatu Khera	26.348,80.305;26.308,80.427
+Ghatualguda	19.158,82.731
+Ghatubasili	19.129,82.181
+Ghatugad	30.550,78.287
+Ghatul	28.122,79.899
+Ghatula	20.280,81.929
+Ghatumba	20.173,78.463
+Ghatun	32.372,76.053
+Ghatupur	25.444,82.156
+Ghatura	30.340,79.118
+Ghaturi	29.522,79.948
+Ghatutar	32.004,76.144
+Ghatwa	27.302,75.143;25.275,81.909
+Ghatwaa	25.422,78.690
+Ghatwada	27.170,75.883
+Ghatwadi	19.987,77.575
+Ghatwaha	25.422,78.690
+Ghatwala	26.741,84.229
+Ghatwali	23.568,85.133
+Ghatwani	22.335,74.491
+Ghatwanpur	25.575,82.478
+Ghatwapur	27.216,81.220
+Ghatwar	24.093,77.890;24.630,78.434
+Ghatwara	25.254,78.249
+Ghatwaran Purwa	27.686,81.911
+Ghatwaratola	25.395,86.068
+Ghatwari	27.275,76.734;27.259,76.019;24.857,86.179
+Ghatwari Husainpur	25.211,86.385
+Ghatwas	23.482,75.113
+Ghatwasa	27.280,79.817
+Ghatwasan	27.842,77.058
+Ghatwasini	26.106,77.885
+Ghatya	24.284,75.658;24.179,75.439
+Ghatyaguda	18.807,82.457
+Ghatyari	24.125,78.253
+Ghatyura	29.419,79.679
+Ghatyuri	29.520,79.946
+Ghau	27.582,79.023
+Ghauki	33.163,74.196
+Ghaulian	32.996,74.419
+Ghaunkri	33.162,75.046
+Ghaunspur	31.881,75.632
+Ghauntipura	28.860,78.385
+Ghaur	31.478,76.829
+Ghaura	24.506,79.078
+Ghaurala	30.695,76.104
+Ghauran Purwa	27.205,81.696
+Ghauraut	28.014,77.922
+Ghauri	33.063,75.046
+Ghauri Khera	26.206,80.910
+Ghauripur	27.339,81.016
+Ghaurutola	20.570,80.804;20.572,80.873;20.638,80.868
+Ghaus Chak Milki	24.888,85.485
+Ghaus Manjhia	25.880,85.367
+Ghausabad	31.663,74.793
+Ghausapur	25.076,80.398
+Ghausganj	27.084,80.288;26.167,79.983;25.083,80.290;28.541,79.293;28.719,79.472;28.206,79.394
+Ghausganj Sarai	28.220,79.527
+Ghausganj Tarain	28.179,79.462
+Ghausgarh	29.600,77.446;28.353,76.841;29.733,77.178;30.954,76.235
+Ghaushalpur	25.757,83.932
+Ghaushipur	25.774,80.553
+Ghausi Khan	25.960,85.339
+Ghausnagar	24.880,85.481;26.329,86.156;25.312,85.739
+Ghausnagar Mazra	28.130,78.856
+Ghauspur	31.219,75.801;25.615,83.699;26.984,79.176;29.641,78.139;30.939,75.691;28.979,77.351;28.231,77.843;27.272,79.622;27.842,78.483;27.900,78.561;27.313,78.636;25.015,83.058;25.243,83.164;25.382,83.336;25.672,81.340;27.437,81.083;27.723,81.726;27.179,81.623;25.950,81.372;26.039,82.251;26.649,82.639;26.455,82.543;26.317,82.697;26.070,82.620;26.324,82.869;26.135,82.833;26.756,83.060;26.069,83.027;26.030,83.023;25.644,83.503;27.119,80.580;27.162,81.091;28.092,79.217;24.743,84.502;24.798,84.684;25.050,85.676;25.691,85.751;25.674,85.842;25.640,85.930;25.706,86.583;25.228,85.314;25.727,85.590
+Ghauspur Anjani	25.794,85.295
+Ghauspur Chak Majahid	25.797,85.398
+Ghauspur Dubhara	25.391,85.114
+Ghauspur Kalan	26.368,82.742;26.259,81.598
+Ghauspur Ljra	25.735,85.214
+Ghauspur Sarsauna	25.869,85.641
+Ghauspur Targahna	25.797,83.027
+Ghausundar	27.339,79.547
+Ghausupur	26.588,81.401;27.007,81.549
+Ghausuwal	30.985,75.465
+Ghauti	29.489,79.584
+Ghautipalem	16.099,80.028
+Ghavar	18.272,73.729
+Ghavis	34.885,76.256
+Ghavla Wari	17.378,73.394
+Ghavra	31.288,77.190
+Ghawaddi	30.781,75.891
+Ghawadi	30.781,75.890
+Ghawaiyatoli	23.645,85.133;24.124,85.806
+Ghawan	18.512,76.553
+Ghawarewadi	16.269,74.127
+Ghawari	35.183,76.057
+Ghawaron Ki Dhani	27.751,75.595
+Ghawewadi Tanda	18.144,76.518
+Ghawind	31.390,74.572
+Ghawindi	31.413,74.583
+Ghayala	30.650,77.627
+Ghayasari	28.998,77.280
+Ghayaspur	28.368,77.870;25.915,82.919;25.079,83.063;25.962,80.901;25.673,82.777;26.566,81.609;26.423,82.723;26.109,83.140;26.059,84.989;28.281,79.798
+Ghayaspur Nunari	25.917,82.708
+Ghayasuddinpur	25.454,81.760
+Ghazafarpur	26.460,81.155
+Ghazaffarpur	25.843,83.361
+Ghazanipur	26.392,81.378
+Ghazi Ahir Purwa	26.052,81.372
+Ghazi Barwan	32.270,75.401
+Ghazi Benipur	28.505,77.734
+Ghazi Bhatoli	31.858,75.734
+Ghazi Bigha	25.231,85.144
+Ghazi Chak	25.059,87.157
+Ghazi Girana	31.494,75.363
+Ghazi Karma	24.768,84.611
+Ghazi Khera	26.644,81.222;26.491,80.408
+Ghazi Mian	25.831,80.904
+Ghazi Nangal	31.954,75.057
+Ghazi Nar	33.549,75.164
+Ghazi Purwa	27.223,81.525
+Ghazi Thang	35.151,76.466
+Ghazia	32.629,74.819
+Ghaziabad	28.671,77.412
+Ghaziana	30.544,75.252
+Ghaziapur	25.978,83.936;26.072,83.768
+Ghazigarh	25.789,77.459
+Ghazigarha	26.378,83.378
+Ghazikot	32.031,75.477
+Ghazinagar	24.686,87.943
+Ghazinpur Pahor	27.533,78.636
+Ghazipakar	26.047,84.012
+Ghazipur	25.801,80.751;25.587,83.590;28.630,77.320;30.442,76.560;30.206,76.154;25.687,84.639;22.547,88.004;22.597,88.564;30.709,76.118;32.632,74.768;30.649,76.844;26.974,76.947;30.482,76.925;17.340,76.842;27.279,79.406;27.463,79.661;27.954,78.306;27.125,78.421;26.432,79.564;25.539,81.071;21.217,77.096;20.974,77.333;20.226,77.959;25.896,80.404;25.146,82.391;27.277,81.212;26.872,81.473;26.475,81.053;27.010,80.930;27.102,80.939;26.121,81.948;26.050,81.929;27.083,82.450;26.842,82.474;25.786,83.174;26.570,82.610;26.922,82.834;26.228,83.012;26.634,83.498;26.189,83.770;25.734,83.644;25.828,81.868;31.230,75.203;31.331,75.488;27.264,80.877;31.125,76.592;29.047,77.880;26.296,81.679;26.054,81.533;25.197,84.706;25.120,84.729;26.672,84.180;28.146,79.352;28.116,79.664;28.509,79.813;28.467,79.792;25.106,84.929;25.461,85.945;25.109,85.591;24.794,85.571;24.830,85.618;25.098,86.660;27.294,80.591;26.920,79.418;24.748,84.947;25.269,87.235;25.250,85.151;24.619,87.988;25.693,85.418;25.297,85.663;27.678,80.036
+Ghazipur Bazar	25.095,86.667
+Ghazipur Bhainsahi	26.485,83.572
+Ghazipur Bharatpur	27.835,79.529
+Ghazipur Bhawani Parshad	26.563,79.345
+Ghazipur Chakatla	27.702,79.571
+Ghazipur Khurd	25.960,81.089;25.922,81.195
+Ghazipur Kondri	27.347,81.695
+Ghazipur Purwa	25.874,80.409
+Ghazipur Takli	20.744,77.285
+Ghazipura	29.477,77.251;26.036,74.237
+Ghaziuddin Kalan	27.680,81.491
+Ghaziwal	31.583,75.325
+Ghaziwal-Miani	31.571,75.356
+Ghaznipur	27.819,78.135;27.814,78.096;32.028,75.319;27.563,80.977;27.209,81.152
+Ghaznipur Bazar	27.572,80.980
+Ghebe	32.171,75.649
+Ghebra	33.013,75.581
+Ghech	31.124,77.032
+Gheekaka	27.998,76.717
+Gheensari	25.103,76.601
+Gheerawali Dhani	28.220,75.518
+Gheerdoda Khara	27.486,74.584
+Gheerdoda Meetha	27.485,74.600
+Gheesaira	27.769,77.071
+Gheetoth	28.043,76.403
+Ghegava	21.938,75.360
+Gheghara	28.823,73.252
+Gheghata	25.730,85.120
+Gheghaulia	27.288,84.556
+Gheghia	25.171,83.641
+Ghegholi	27.560,76.692;26.014,77.855
+Gheghta	25.641,84.631;25.766,84.786
+Ghehandi	30.946,77.400
+Ghehari	27.073,77.512
+Ghehu Khedi	23.772,76.877
+Ghehun Khedi	22.888,75.630
+Ghejan	25.067,84.890
+Ghejira	29.571,79.168
+Ghejna	24.968,84.568
+Ghekandhar	29.998,78.937
+Ghel	30.660,76.518;30.388,76.732
+Ghelghaniwasti	18.273,73.571
+Gheli	32.150,76.063
+Ghelri	30.243,76.998
+Ghelu	32.674,76.153
+Ghena	30.375,78.196
+Ghena Jhor	21.625,83.742
+Ghena Purwa	26.888,82.060
+Ghenacha	21.662,83.724
+Ghenai	25.685,81.083
+Ghenargaon	30.449,78.785
+Ghenari	25.463,73.551
+Ghenchali	24.005,75.607
+Ghenchuwa	26.886,83.113
+Ghendo	30.762,77.265
+Ghengar	30.314,78.932
+Ghengi	22.987,76.881
+Ghenhupadar	18.890,82.037
+Ghenoli	25.202,75.131
+Ghenri	25.468,73.553
+Ghens	21.191,83.287
+Ghens Zamindari	21.197,83.249
+Ghensnali Jhor	21.117,83.314
+Ghenspali	21.370,83.118
+Ghent Kangri	35.518,76.800
+Ghent Kangri 2	35.528,76.809
+Ghentiwala Sot	29.675,78.703
+Ghenupali	21.403,84.120
+Ghenwra	25.267,83.890
+Gheona	28.515,79.906
+Gheonara	22.207,82.914
+Gheonra	27.465,81.236
+Gheora	28.694,77.002;25.210,83.959;21.752,82.807;21.367,81.976
+Gheori	22.600,80.983
+Gheota	27.321,76.097
+Gher	26.669,77.963;29.710,79.960;32.005,76.600;33.197,74.388
+Gher Gadaria	26.835,78.037;26.906,78.195
+Gher Godaria	26.906,78.195
+Gher Mangarh	31.928,76.208
+Gher Nar	33.956,75.613
+Ghera	29.861,78.832;31.677,76.911;30.200,78.260;32.262,76.287;26.635,79.530;25.941,80.457;26.386,81.268;26.787,83.839;31.930,76.215;31.819,76.363;28.759,79.853;28.821,79.897;28.627,79.899;25.346,85.668
+Ghera Kenjal	18.022,73.740
+Gheradhar	30.185,78.457
+Gheragaon	25.284,87.787
+Gheran Ka Purwa	25.029,79.732
+Gherauli	26.944,76.806
+Gherbasai	27.968,76.863
+Gherdi	17.280,75.281
+Gheri	27.275,77.226;32.602,75.410;27.083,81.153
+Gheri Ka Nagla	27.270,77.177
+Gheri Nadi	29.812,78.930
+Gherkarma	30.089,77.816
+Gherna	32.447,76.029
+Gherna Pukhar	32.443,76.027
+Ghersalhai	29.944,77.421
+Gherua	26.578,82.627
+Gherua Malla	29.859,78.833
+Gherua Talla	29.864,78.831
+Gherun	32.084,76.321
+Gherwa	26.147,82.683;26.423,82.833
+Ghes	30.129,79.704;30.130,79.747
+Ghesa Khera	26.550,81.083
+Ghesal	32.144,75.530
+Ghespur	30.014,77.143
+Ghesra	21.072,82.972;25.527,87.798
+Ghesua	25.120,77.115
+Ghesura	28.813,73.866
+Gheta	33.822,74.241;32.191,75.862
+Gheta Nadi	22.761,79.104
+Ghetarua	25.103,84.142
+Gheti	29.967,79.608;31.302,77.423;22.814,77.315
+Ghetibhandar	29.956,79.610
+Ghetra	24.871,84.448
+Ghetu	31.859,76.331
+Ghetuli	19.677,76.179
+Gheu	29.024,74.974
+Gheura	24.666,84.283
+Gheuri	24.775,82.964
+Gheuriaguda	18.878,82.335
+Gheuriguda	18.885,82.326
+Ghevanda	19.644,76.749
+Ghevra	26.595,72.791;28.694,76.999
+Ghewa	30.941,77.224
+Ghewal	24.715,83.235
+Ghewanda	19.642,76.749
+Ghewar	27.258,76.441
+Ghewariya	25.436,75.047
+Gheya	32.743,76.240
+Ghghar	21.245,81.661
+Ghhannan Dullewala	31.967,74.825
+Ghhannan Nabi Bakhsh	31.973,74.830
+Ghharjothi Gad	31.258,78.000
+Ghhauni	26.193,81.786
+Ghhichhila	22.585,81.009
+Ghhichhor Karandi	25.998,83.743
+Ghi	33.025,75.887
+Ghi River	22.300,69.588
+Ghi ka Nagla	29.018,78.541
+Ghiaha	26.109,82.858
+Ghiahi	24.221,84.520
+Ghiakheri	23.769,76.918
+Ghiakoti	30.544,78.301
+Ghial	31.252,76.862
+Ghiala	32.160,75.652
+Ghiana	31.150,77.008;29.737,77.621
+Ghianan	31.274,76.815
+Ghiano	31.149,77.007
+Ghiantu	31.150,77.024
+Ghiar	29.781,77.108
+Ghiarh	32.487,75.940
+Ghiaspur	30.871,75.899;29.521,78.482;27.331,81.222;25.840,86.262
+Ghiatari	24.769,86.183
+Ghibar	31.007,76.639
+Ghichamura	21.745,84.085
+Ghichapali	21.196,83.849;21.195,84.154;20.980,84.084
+Ghichlal	23.133,76.499
+Ghichna	31.032,77.543
+Ghichorwa	24.312,83.305
+Ghichuri	25.529,82.942
+Ghidha	31.690,77.188
+Ghidi	31.478,76.997;29.808,78.825
+Ghigari	29.655,79.355;29.590,79.475
+Ghighaiya	27.158,80.121
+Ghighakheri	22.879,76.517
+Ghighanai Nala	24.490,82.003
+Ghighaun	30.638,77.944
+Ghigrani	29.291,79.721
+Ghiha	25.176,87.125
+Ghihwaha Nala	24.710,82.785
+Ghijar Pari	30.229,77.611
+Ghikaka	27.998,76.716
+Ghikara	28.630,76.252
+Ghikhali	22.452,88.676;21.914,85.808
+Ghikhli	20.220,79.947
+Ghikian	28.684,76.482
+Ghikot	34.016,73.980
+Ghikuria	20.645,81.992;21.949,81.246;21.404,81.420;21.304,80.810
+Ghil	30.875,77.283;30.682,77.371
+Ghilaguri	27.183,95.256
+Ghilatiguda	19.546,78.581
+Ghilaua	26.299,79.333;27.542,78.647
+Ghilaur	28.000,79.354
+Ghilaur Kalan	29.035,76.659
+Ghilaur Khera	29.032,76.649
+Ghilauwa	26.584,78.558
+Ghildialgaon	29.784,78.670
+Ghildyalgaon	30.223,78.761
+Ghiliari	32.132,75.973
+Ghillan	30.316,75.990
+Ghillu	30.257,74.119
+Ghiloi	27.132,77.609
+Ghilondra	25.068,77.925
+Ghilor	27.170,79.456;26.119,79.057
+Ghilora	28.226,79.383
+Ghilot	28.044,76.404
+Ghilzian	31.725,75.586
+Ghimali	29.830,80.223
+Ghimana	29.263,76.301
+Ghimawas	28.267,76.681
+Ghimithari	25.226,93.869
+Ghimuhani	20.669,84.449
+Ghina	20.894,81.178;25.991,86.610
+Ghina Bigha	25.043,84.944
+Ghina Khera	26.346,80.768
+Ghinahua	26.954,83.817
+Ghinai Khera	26.447,80.956
+Ghinamahal	24.247,86.967
+Ghinana	32.725,75.553
+Ghinapani	30.145,79.487
+Ghinauchi	23.816,77.802;24.548,80.925;24.033,81.087
+Ghinauna	27.866,78.567
+Ghinaura	30.213,79.492
+Ghinauwa	25.342,82.979
+Ghincha Nala	22.389,82.816
+Ghindi	31.526,77.148
+Ghindoli	26.995,76.958
+Ghingar	29.557,79.847;29.662,79.901;29.732,79.930
+Ghingarani	29.460,79.756
+Ghingarchaura	30.325,79.242
+Ghingari	29.589,79.475
+Ghingartola	29.833,79.849
+Ghinghari Khal	29.664,79.464
+Ghingrani	29.373,79.568
+Ghinhagaon	24.268,82.506
+Ghinhal Nala	25.083,80.696
+Ghinhapur	25.825,83.180
+Ghinhu Chhapra	26.363,84.248
+Ghinhupatti	25.284,83.529
+Ghini	30.733,77.141
+Ghiniwala	30.906,74.586
+Ghinkundia	22.052,81.478
+Ghinna ka Khala	30.816,77.446
+Ghinnar River	12.742,77.888
+Ghinochi	24.622,79.314;26.730,78.653;23.810,80.310
+Ghinochipurwa	24.979,79.960
+Ghinoda	23.490,75.284
+Ghinoi	27.152,75.559
+Ghinpur	25.738,82.005
+Ghinsu	31.150,77.007
+Ghioga	32.669,76.017
+Ghiora	30.126,76.271
+Ghipana	21.363,84.189
+Ghipir	27.120,83.151
+Ghira	27.877,77.233
+Ghirae	29.239,75.890
+Ghiraheri	29.512,77.869
+Ghirai	29.239,75.888
+Ghiranya Bara	27.643,74.833
+Ghiranya Chhota	27.633,74.829
+Ghirao	27.527,81.401
+Ghirao Dih	27.366,82.307;27.303,82.348
+Ghirao Pura	27.265,81.934;27.327,81.890;27.336,81.941
+Ghirasgaon	21.368,74.155
+Ghirasta	27.161,81.039
+Ghirauli	27.302,78.290
+Ghirawan Dih	27.203,82.470
+Ghirdharpur	27.939,78.209
+Ghirelalingayapalem	16.109,80.442
+Ghireti	21.987,79.319
+Ghirghol	21.527,82.114;21.507,82.296
+Ghirgholi	21.571,81.033
+Ghirghosa	21.969,81.395
+Ghiri	31.478,77.000;30.739,77.548;30.039,78.799
+Ghiri Khal	30.202,78.839
+Ghirigam	18.858,82.476
+Ghirij	31.460,77.355
+Ghirisindi Kalan	24.530,84.923
+Ghirisindi Khurd	24.538,84.928
+Ghirka Nadi	25.467,80.951
+Ghirma	31.332,77.711
+Ghirna	30.505,78.234
+Ghirni	20.846,76.238;26.112,74.124
+Ghiroil Nala	29.555,79.357
+Ghiroli	30.258,79.079;29.813,78.909;29.546,79.357
+Ghirongi	26.363,78.270
+Ghiror	27.189,78.793
+Ghirot	31.970,75.907
+Ghirsil	33.153,75.893
+Ghirsindi	24.683,84.097
+Ghirsiri	25.041,84.787;24.238,84.385
+Ghirthara	32.313,75.806
+Ghirtoli	29.905,79.559
+Ghirwa	27.423,80.897
+Ghirwaberatoli	23.669,85.789
+Ghirwari	21.536,80.194
+Ghirwaspatti	25.165,82.336
+Ghirwaspur	25.142,82.293
+Ghis	31.747,75.300
+Ghis Purwa	26.769,82.319
+Ghisa Jot	27.184,83.208
+Ghisa Pande	27.024,82.474
+Ghisa Purwa	26.992,82.060
+Ghisal	32.984,76.481
+Ghisal Purwa	27.093,81.941
+Ghisalli Nala	25.078,78.792
+Ghisalni	25.041,79.389;25.573,78.570
+Ghisapur	25.664,82.045;26.324,81.434;27.027,83.239
+Ghisar	18.293,73.558
+Ghisarpari	29.656,77.519;29.854,77.047;30.092,77.007;30.317,77.417;30.160,78.126
+Ghisarpur	30.177,77.730
+Ghisatpuri	29.612,78.363
+Ghisauli	24.920,78.317;25.174,78.462
+Ghisauna Kalan	27.363,81.699
+Ghisauna Khurd	27.360,81.700
+Ghisawan	26.761,81.964
+Ghisawan Purwa	26.819,81.357
+Ghisi	22.089,77.720;21.980,78.175;22.015,79.826
+Ghisiawanpur	27.032,83.013
+Ghisingbeda	17.997,81.942
+Ghisingibeda	18.381,82.276
+Ghislagarhi	27.916,77.730
+Ghislan Pahar	25.163,79.425
+Ghislani	25.573,78.570
+Ghisor	22.101,76.648
+Ghisra	25.580,87.721
+Ghisri	26.492,83.486
+Ghisri River	21.629,80.215
+Ghissugarh	29.400,77.248
+Ghissupura	29.846,78.106
+Ghisua Khurd	25.665,82.379
+Ghisukhera	29.575,77.604
+Ghiswa	23.149,74.260
+Ghitar	27.798,74.296
+Ghitauli	27.158,79.001
+Ghitaura	28.804,77.309
+Ghithiaitola	23.991,83.722
+Ghitiguda	19.207,83.561
+Ghitorni	28.493,77.142
+Ghitrari	32.447,76.376
+Ghiuadhar	26.589,84.679
+Ghiugarhtola	24.184,82.181
+Ghiui	32.442,75.963
+Ghiumra Muwara	23.143,73.982
+Ghiuni	25.684,83.735
+Ghiura	21.890,83.102
+Ghiuria	25.445,83.929
+Ghivoli	19.839,72.663
+Ghiwaha	26.159,87.008
+Ghiwahi	26.835,83.741;26.390,86.188;25.880,86.067
+Ghiwak	26.149,86.579
+Ghiwana Nadi	24.144,83.796
+Ghiwanpuri	21.698,81.848
+Ghiwar Asadullahpur	27.515,79.244
+Ghiwari	21.536,80.188
+Ghiwba	26.128,87.149;26.229,87.195
+Ghiya Khedi	23.769,76.919
+Ghiyakhedi	23.448,75.583
+Ghiyakoti	30.622,78.107
+Ghiyanu	31.010,77.555
+Ghiyaspur	28.005,78.265
+Ghiyaspur Khas	25.695,81.525
+Ghiyasuddinpur	30.147,77.433
+Ghluhi	24.256,83.345
+Gho	30.926,77.390
+Gho Brahmanan	32.554,74.954
+Gho Brahmanan de	32.556,74.954
+Gho Manhasan	32.722,74.734
+Gho Rukwalen de	32.554,74.948
+Ghoas	24.740,82.658
+Ghobewala	31.683,75.996
+Ghoch	32.323,75.640
+Ghochang La	33.654,77.801
+Ghochapur	22.837,82.508
+Ghochki Dongar	20.740,82.565
+Ghochotoli	23.075,84.631
+Ghod	31.643,76.861;19.047,73.839
+Ghod River	18.509,74.547
+Ghoda	19.583,77.426;19.035,76.921;20.333,81.209
+Ghoda Gaon	19.377,81.758
+Ghoda Kheda	23.875,76.662;23.265,75.016
+Ghoda Khurd	22.387,75.784
+Ghoda Lotnu	32.113,76.942
+Ghoda tikiri	18.968,83.108
+Ghodabadi	19.225,83.478
+Ghodabag	23.523,75.863
+Ghodabangiri IAC	19.527,83.603
+Ghodabeda	18.575,82.493
+Ghodabondri	19.533,83.601
+Ghodabttar	20.271,81.074
+Ghodach	24.799,73.668
+Ghodada	21.026,74.205
+Ghodadar	21.339,69.987
+Ghodade	21.027,74.205
+Ghodadian	21.255,84.391
+Ghodadongri	22.124,78.000
+Ghodadora	18.908,82.693
+Ghodaganj	26.286,87.931
+Ghodagaon	19.985,80.663
+Ghodaghar	20.104,81.465
+Ghodaghat	18.912,82.234;19.824,80.655
+Ghodaghati	19.720,83.456
+Ghodaghuda Nadi	19.300,83.433
+Ghodaj	18.859,77.155
+Ghodakhunti	19.243,83.757
+Ghodakyachi Pimpri	19.512,76.431
+Ghodambe	20.508,73.744
+Ghodamguda	19.730,79.143
+Ghodampalli	17.820,77.511
+Ghodangguda	19.083,82.267
+Ghodapath Nadi	20.703,84.856
+Ghodapokhari	19.700,83.298
+Ghodapur	19.202,77.887
+Ghodaran	27.445,73.677
+Ghodari	21.167,82.025
+Ghodasar	24.451,71.851
+Ghodasgaon	21.060,77.419;21.022,76.146;21.207,75.038;20.563,75.513
+Ghodasivadi	19.638,73.967
+Ghodawa Nala	22.416,83.001
+Ghodawat	26.496,73.760
+Ghodazari	20.546,79.602
+Ghodbar	21.420,73.305
+Ghodbunder	19.288,72.896
+Ghodchandi	20.957,77.219
+Ghodchapad	21.358,75.435
+Ghodda	20.671,75.256
+Ghoddara	20.124,78.705;20.124,78.544
+Ghoddeo Kh	21.424,78.047
+Ghodedurg	15.698,74.436
+Ghodegaon	19.350,74.881;19.047,73.839;19.743,76.126;19.802,75.048;21.035,76.881;20.350,74.885;20.010,75.267;20.648,78.303;20.430,74.519
+Ghodeghat	20.874,78.894
+Ghodekar Vasahat	16.424,74.252
+Ghodewadi	19.363,73.865
+Ghodewahi	20.071,79.834
+Ghodezari	20.940,79.894;20.875,79.786
+Ghodgaon	21.237,75.109;21.270,77.577
+Ghodgavhan	21.177,77.901
+Ghodha Ka Golta	24.692,71.641
+Ghodi	20.935,76.173
+Ghodi Buzurg	21.704,75.856
+Ghodi Dogri	31.242,77.939
+Ghodi Khurd	21.716,75.845
+Ghodial	23.291,73.829
+Ghodiavad Pada	21.445,74.128
+Ghodiya	23.346,74.204
+Ghodiyal	24.110,72.590
+Ghodkamal	14.999,74.081
+Ghodke Tanda	17.779,76.228
+Ghodke Vasti	19.044,76.364
+Ghodke Wasti	19.115,75.366
+Ghodkhal	18.339,73.497
+Ghodkhindi	20.302,78.164
+Ghodkhindi Kolampod	20.300,78.170
+Ghodki	18.544,75.851
+Ghodla	21.592,74.666
+Ghodlya	21.628,74.954
+Ghodmal	19.619,73.009;18.933,73.079
+Ghodna	31.041,77.480
+Ghodnal	23.221,73.103
+Ghodnal Muwara	23.224,73.107
+Ghodpaka	21.323,84.903
+Ghodpend	21.427,78.003
+Ghodpeth	20.064,79.172
+Ghodsera	19.198,77.957
+Ghodsodapara	19.830,81.565
+Ghodvad	21.243,75.806
+Ghodyachadoh	18.577,73.258
+Ghodyawad	21.445,74.128
+Ghog	31.023,77.469;29.898,76.278
+Ghoga	23.746,87.497;28.831,77.049;30.708,76.555;25.217,87.157;26.303,91.431
+Ghoga Kheri	30.720,76.553
+Ghoga Nadi	25.229,87.204;24.503,87.695
+Ghogain	32.373,75.409
+Ghogal	21.294,74.090;21.543,77.503
+Ghogal Pada	21.271,74.203
+Ghogalgaon	22.169,76.228
+Ghogali	21.242,78.868
+Ghogalpada	21.272,74.203
+Ghogalpur	23.817,77.238;22.187,74.277
+Ghogaltoli	23.365,84.777
+Ghogama	21.636,77.682
+Ghogaon	17.121,74.378;21.916,75.747
+Ghogapadar	19.593,83.644
+Ghogapur	20.401,78.709
+Ghogar Nala	22.550,82.135
+Ghogara	21.370,79.818;20.797,80.249
+Ghogara Nala	24.814,77.004
+Ghogara Tola	26.870,83.611
+Ghogara mahadev	21.391,79.171
+Ghogardiha	26.280,86.470
+Ghogare	17.846,73.468
+Ghogarewadi	18.392,76.189
+Ghogargaon	19.631,74.831
+Ghogargoan	18.809,74.897
+Ghogarh	21.633,84.180
+Ghogari	22.602,77.921;30.990,77.135;23.384,80.676
+Ghogarwadi	19.637,78.287
+Ghogarwal	31.034,76.695
+Ghogas Pargaon	19.201,75.425
+Ghogawa Nala	25.187,81.939
+Ghogha	21.687,72.276;25.219,82.156;26.946,84.611;26.912,84.600
+Ghogha Port	21.675,72.283
+Ghoghadi Khurd	24.022,76.832
+Ghoghaha	25.047,84.283
+Ghoghai	25.244,81.619
+Ghoghaili	25.574,87.278
+Ghogham	24.651,82.118
+Ghoghamba	22.571,73.646
+Ghoghapur	25.324,81.872
+Ghoghar	24.514,77.266
+Ghoghara	24.003,79.175;24.229,79.148;24.020,77.783;24.527,82.019;24.048,82.193;26.861,83.620;21.420,83.381
+Ghoghara Nala	23.273,78.914
+Ghogharai	22.624,79.750
+Ghoghardiha	26.284,86.470
+Ghoghari	23.521,78.484;23.320,78.698;22.141,79.258;23.589,78.605;24.217,79.162;23.917,79.225;22.417,79.551
+Ghogharia	24.677,85.040
+Ghoghartola	22.301,80.332
+Ghoghatar	31.728,76.829
+Ghoghatola	22.095,80.855
+Ghoghavada	23.299,73.663
+Ghoghchi	21.297,81.538
+Ghoghedabri	21.283,80.917
+Ghoghi	24.447,86.519;25.202,86.311
+Ghoghi Mathtola	24.865,84.737
+Ghoghia	26.112,84.779
+Ghoghla	20.726,70.988
+Ghoghli	21.074,79.097
+Ghoghor	27.548,77.200
+Ghoghpur	25.851,86.378
+Ghoghra	21.810,77.480;22.025,79.049;22.771,79.511;23.832,79.164;22.559,79.901;24.367,79.618;21.855,78.560;22.089,82.861;21.853,82.110;25.310,77.215;22.434,77.849;22.075,79.174;22.628,82.528;22.558,82.704;21.623,82.846;22.408,81.272;22.252,81.320;22.003,81.599;22.261,81.755;20.923,82.051;20.870,82.322;24.694,84.274;25.593,87.661;23.309,85.746
+Ghoghra Falls	22.585,78.398
+Ghoghra Nadi	22.990,78.214;22.455,77.922;22.480,78.253;22.427,81.056;21.760,81.824;21.610,83.154
+Ghoghra Nala	24.854,76.565;24.500,79.502
+Ghoghraha	26.338,84.768
+Ghoghrali	21.819,81.703
+Ghoghraria	26.381,86.262
+Ghoghre	21.020,80.633
+Ghoghri	21.755,78.609;21.757,78.781;21.844,78.832;21.903,79.344;21.788,83.004;22.324,79.089;22.552,79.864;22.493,79.771;22.677,78.357;22.572,78.497;22.711,79.190;22.789,79.654;22.025,79.049;22.580,79.375;22.141,79.258;22.720,79.708;21.614,82.841;22.292,79.311;22.486,79.364
+Ghoghri Chhapra	26.409,84.103
+Ghoghri Nadi	26.041,84.867
+Ghoghri Nala	22.734,78.334
+Ghoghrimatta	22.677,78.357;22.704,78.443
+Ghoghritola	22.296,79.310
+Ghoghsa	24.985,86.041
+Ghoghsam	25.777,86.446
+Ghoghuatola	24.724,85.121
+Ghoghura	26.257,82.000
+Ghoghwa Kalan	27.793,82.116
+Ghoghwalia	25.891,84.660
+Ghogi	25.149,87.713;25.226,87.659;32.030,76.847
+Ghogitola	24.917,84.611
+Ghogkaria	26.204,86.532
+Ghogli	20.844,78.908;21.267,79.070
+Ghogna	25.759,86.200
+Ghogodo	20.218,84.789
+Ghogoi	31.270,77.352
+Ghogopuri	20.718,81.385
+Ghogra	21.285,78.414;21.990,78.979;22.620,77.439;23.842,79.175;23.825,79.748;23.132,77.906;22.371,77.649;22.558,79.902;21.366,79.820;27.165,82.312;31.874,75.694;22.578,82.357;22.574,82.446;21.509,80.937;20.797,80.249;21.151,82.445
+Ghogra Kalan	22.182,77.063
+Ghogra Khurd	22.182,77.063
+Ghogra Nadi	23.236,78.941;21.326,82.222;22.039,77.673;21.805,77.544;22.423,78.175;22.324,78.965;23.205,79.295;22.852,84.207
+Ghogra Nala	23.164,78.894;22.162,78.775;21.963,78.946;21.531,79.364;22.190,77.048;21.943,77.554;21.738,78.669
+Ghogra Tola	21.364,79.820
+Ghograghat	22.048,76.963
+Ghograha	26.437,85.735
+Ghograpar	26.452,91.529
+Ghograpara	22.717,82.418
+Ghogratola	22.812,78.907;21.972,79.779;22.895,80.657
+Ghogri	19.304,77.645;21.735,77.943;21.524,77.660;22.586,78.121;22.188,78.115;22.098,78.138;22.173,78.696;21.540,78.678;22.551,79.864;23.561,80.692
+Ghogria	23.919,76.779
+Ghogrian	29.461,76.260
+Ghogrikhapa	21.615,78.746
+Ghogrim Shahani	21.540,78.677
+Ghogripur	29.648,76.944
+Ghoguldara	20.124,78.705
+Ghogurmal	25.707,87.930
+Ghogwa	25.553,83.150;25.177,81.814
+Ghogwal Rampur	26.080,83.565
+Ghogwasa	22.632,77.716
+Ghoh	32.330,75.675
+Ghoina Rao	29.955,77.939
+Ghoion	22.650,84.436
+Ghoipani	21.664,80.769
+Ghoj Nala	32.452,76.619
+Ghojobar	32.987,76.197
+Ghokda	21.693,77.154
+Ghokhowal	31.843,75.192
+Ghokhuvi	25.848,94.553
+Ghoksadanga	26.425,89.277
+Ghokulatola	25.303,84.951
+Ghol	18.320,73.434
+Ghola	22.340,88.576;23.372,88.297;22.691,88.408;27.281,81.058;26.860,83.407
+Ghola Handi	20.348,84.953
+Ghola Noapara	22.240,88.289
+Gholada	23.406,87.783
+Gholakhera	24.329,76.978
+Gholam Chak	24.736,85.125
+Gholandia	22.014,85.153
+Gholanpur	30.135,77.219
+Gholapar	27.160,82.298
+Gholapdara	18.959,75.728
+Gholapwadi	18.713,76.542;18.080,74.693
+Gholasgaon	17.685,76.339
+Gholatar	31.466,76.787
+Gholav	22.705,73.808
+Gholawewadi	18.291,75.908
+Gholei	21.709,87.188
+Gholen Nadi	32.442,76.754
+Gholeshwar	17.146,75.311
+Gholi	31.015,77.088
+Gholia	27.783,82.156
+Gholia Kalan	30.672,75.179
+Gholia Khurd	30.666,75.202
+Gholia Nadi	27.747,82.001
+Gholiarheta	29.289,79.882
+Gholin	22.902,84.194
+Gholjor Bara	23.945,87.100
+Gholna Block	30.034,78.049
+Gholni	30.146,77.168
+Gholowal	31.167,76.613
+Gholpura	29.825,76.789
+Gholsara	24.409,76.412
+Gholsavde	16.956,73.833
+Gholti	32.578,76.124
+Gholtir	30.298,79.092
+Gholu Mazra	30.534,76.823
+Gholvad	20.087,72.729
+Gholwa	19.634,77.374;26.937,82.329;26.590,82.968
+Ghoman	31.690,75.381
+Ghomanhasan	32.722,74.735
+Ghomhapur	25.625,82.634
+Ghomo	35.627,75.185
+Ghomotguda	19.791,83.508
+Ghon	30.550,78.305
+Ghona	24.225,80.354
+Ghona Khanapalli	18.249,79.187
+Ghona Semra	23.746,78.539
+Ghonad	20.013,79.117
+Ghonadehi	22.652,78.242
+Ghonadi	20.909,80.287
+Ghonari	20.908,80.286
+Ghonartola	20.865,80.045
+Ghonasagi	16.960,75.479
+Ghonaspur	17.845,73.610
+Ghonch	21.171,82.459
+Ghoncha	28.012,79.132
+Ghond Kheda	19.462,78.222
+Ghond Lheda	19.493,78.154
+Ghond Mahagaon	19.302,78.048
+Ghonda	28.689,77.271;28.702,78.910
+Ghondi	21.930,80.434
+Ghonditola	21.490,80.181;21.967,80.482
+Ghondwa Sot	30.185,77.844
+Ghonewala	32.011,74.929
+Ghonga	20.609,77.306
+Ghongadewadi	18.828,74.957
+Ghongai Nadi	22.166,77.068
+Ghongali	25.464,82.908
+Ghongardi	20.936,76.248
+Ghongari	25.475,82.921
+Ghongdikop	15.475,75.089
+Ghongha	26.003,78.411;22.134,81.203
+Ghonghadih	22.197,82.007
+Ghonghaha	24.901,84.140
+Ghonghat	21.616,74.105
+Ghonghawa	24.595,84.963
+Ghonghi	24.218,81.489
+Ghonghi Nadi	27.047,83.201
+Ghonghi River	27.335,83.292
+Ghonghi Rotapur	26.487,80.435
+Ghonghia	26.086,86.140
+Ghonghsa	22.020,74.573
+Ghonghsatoli	23.470,85.626
+Ghongli Nadi	20.064,80.950
+Ghongna Nadi	21.994,81.992
+Ghongrali	30.723,76.109
+Ghoniwala	30.808,74.660
+Ghonja	22.943,88.685
+Ghonkharia	27.023,81.383
+Ghonpankhri	24.341,73.118
+Ghonpitaronge	22.585,77.755
+Ghonra	23.620,79.031
+Ghonrgan	32.246,78.129
+Ghonsa	19.968,78.819
+Ghonsa Coal mine	19.968,78.819
+Ghonsala	23.822,76.444
+Ghonsali	23.627,76.181
+Ghonsar	19.954,76.810
+Ghonsara	19.961,77.901;19.950,77.779;25.410,81.333
+Ghonsara Tanda	19.945,77.779
+Ghonsarwadi	19.955,76.810
+Ghonshet	18.821,73.586
+Ghonshi Bk	19.480,76.098
+Ghonshi Tanda	19.489,76.100
+Ghonsi	18.508,77.160;20.025,78.524
+Ghonsi Buzurg	19.480,76.098
+Ghonsi Tanda	19.489,76.101
+Ghonsla	27.999,76.890;26.842,77.012;23.823,76.445;22.144,76.112
+Ghonsli	23.627,76.180
+Ghonsli Anurud	28.149,78.568
+Ghonsli Bahan	28.144,78.567
+Ghonsli Mohkam	28.151,78.561
+Ghonsli Raja	28.153,78.561
+Ghonsli Ramsahay	28.148,78.563
+Ghonsra	22.900,82.555
+Ghont	21.008,81.871;23.018,78.129;22.464,80.567;21.310,81.981
+Ghonta	22.971,80.152;22.430,80.856;24.896,84.609
+Ghontha	22.241,81.315
+Ghonti	22.171,79.483
+Ghontkhera	22.842,80.121
+Ghontmar	22.325,82.987
+Ghooghra	23.859,73.634;26.506,74.693
+Ghoom	27.008,88.259
+Ghoomana	26.848,76.656
+Ghoor	25.163,80.135
+Ghoora Purwa	25.059,80.250
+Ghopalpur	25.907,82.259
+Ghopari	24.587,82.190
+Ghopatia	27.042,81.740
+Ghopatpur	27.391,82.409;27.252,82.067;25.579,85.134
+Ghopha Purwa	26.977,81.964
+Ghopi	24.743,81.581
+Ghopla	28.919,77.678
+Ghoplapur	27.374,82.461
+Ghor	32.744,76.073;22.508,74.825;28.547,79.440
+Ghor Diha	25.090,83.924
+Ghor Kallar	32.238,75.971
+Ghor Pakri	27.184,84.384
+Ghor Palan Nal	32.765,76.897
+Ghor Pith	32.082,76.607
+Ghor Purwa	27.472,81.986
+Ghor Sumb	32.362,76.091
+Ghora	23.398,74.534;32.065,76.352;24.894,82.528;19.583,77.426;32.165,76.579;23.227,74.240;23.967,73.682;22.335,74.646
+Ghora Aditya	29.526,79.877
+Ghora Dih	25.859,83.423
+Ghora Dihri	24.671,84.495
+Ghora Dungi	30.419,78.991
+Ghora Gali	33.309,74.917
+Ghora Ghaguri	21.786,85.966
+Ghora Ghat	24.463,84.868
+Ghora Hatamukandapur	22.339,88.237
+Ghora Katora	25.025,85.525
+Ghora Khera	23.271,75.022;24.660,74.377;23.875,76.662
+Ghora Mari	24.303,73.366
+Ghora Muwara	23.060,73.477
+Ghora Pachhar Nadi	24.044,76.978
+Ghora Sot	23.524,83.843
+Ghoraaipara	24.811,87.896
+Ghorabad	24.193,86.207
+Ghorabali	24.691,87.397
+Ghorabanda	22.037,85.860
+Ghorabandha	22.027,85.863;22.772,86.271
+Ghorabandhuni	21.660,84.343
+Ghorabar	23.684,84.592
+Ghorabatar	20.254,81.078
+Ghorabir	24.919,87.821
+Ghorachauk	23.400,77.598
+Ghorachuan Nala	24.802,82.735
+Ghorad	21.403,78.368;21.251,78.882;21.639,79.112;20.850,78.712
+Ghoradal	22.054,88.355
+Ghoradamunda	20.462,84.620
+Ghoradara	23.208,74.485
+Ghorade	25.920,77.285
+Ghoradehi	22.246,80.289
+Ghoradei	25.598,84.566
+Ghoradeor	26.868,83.519;26.839,83.572
+Ghoradeshwar	18.692,73.706
+Ghoradia	20.427,85.080
+Ghoradian Jhor	20.889,85.285
+Ghoradih	22.656,80.270
+Ghoradipa	21.776,82.838
+Ghoradongri	22.124,78.000
+Ghoradra Muwara	23.136,73.310
+Ghoraduba	22.537,85.375
+Ghoragadi	20.841,84.355
+Ghoragadu	20.426,84.259
+Ghoragaon	20.416,80.881;20.314,82.092
+Ghoragaontola	20.417,80.867
+Ghoraghar	24.529,83.108
+Ghoraghat	26.440,87.045;22.203,82.844;26.270,87.361
+Ghoraghat Khaira	27.298,84.319
+Ghoraghati Chhota	24.881,87.741
+Ghorah	26.149,81.603
+Ghoraha	25.413,82.433;25.433,82.632;25.374,82.939;25.067,81.858;24.845,84.283;24.920,84.747
+Ghorahat	25.880,84.539;25.257,84.928
+Ghorahi	26.691,83.030;25.044,85.530;24.876,85.709
+Ghorahia	27.146,83.113
+Ghorahuwan	25.401,85.009
+Ghorai Janpah	25.913,84.213
+Ghoraila	24.769,87.006
+Ghorait	32.454,76.404
+Ghorajhari	20.546,79.602
+Ghorajori	24.167,86.442
+Ghorakar	23.787,73.640
+Ghorakaram	23.840,84.156
+Ghorakhai	20.763,84.076
+Ghorakhal	29.379,79.545
+Ghorakhand	22.837,80.370
+Ghorakhera Ka Pura	24.229,76.905
+Ghorakhor	25.209,86.518;25.190,86.565
+Ghorakoni	23.406,80.020
+Ghorakund	22.478,77.125
+Ghoral	32.772,75.998;32.635,75.734
+Ghoralang	22.766,85.915
+Ghoralotan	26.372,83.346
+Ghoramar	22.252,81.940
+Ghoramara	21.914,88.129;26.236,88.200;26.589,91.486;26.863,88.414;24.240,85.945
+Ghoramara Chariali	26.121,91.779
+Ghoramara Island	21.913,88.130
+Ghoramara Nadi	26.429,89.761
+Ghoramari	24.215,73.158
+Ghoramaridwar	20.333,85.163
+Ghoramundia Nadi	21.642,85.266
+Ghoran Khurd	24.680,73.577
+Ghoranab	29.960,75.879
+Ghorandi	24.666,84.375
+Ghorandi Parbat	20.233,84.579
+Ghoranga	21.583,77.866
+Ghoranji	24.521,86.146;24.560,86.136
+Ghoranjo	24.280,86.233
+Ghoranpura	25.443,85.282
+Ghorap	31.186,77.031
+Ghorapachhar Nadi	22.015,76.683;22.362,76.222
+Ghorapali	25.987,84.464
+Ghorapara	23.742,87.451
+Ghorapathar	20.386,84.309
+Ghorapathartoli	23.299,84.421
+Ghorapdeo	18.967,72.833
+Ghorapokhar	24.691,87.576
+Ghorapurwa	24.981,79.960
+Ghorarel	25.848,74.133
+Ghorarhia	20.068,85.699
+Ghorari	20.959,81.480;21.163,82.024
+Ghoraria	30.014,79.971;23.125,73.573
+Ghoras	25.387,74.467
+Ghoras Ka Khera	25.401,74.457
+Ghorasahan	26.825,85.133;26.966,84.928
+Ghorasan	28.346,77.473
+Ghorasar	23.987,73.837;22.900,72.838
+Ghorasil	29.745,79.949
+Ghorasottola	23.535,83.865
+Ghorasum Nadi	23.817,84.119
+Ghorat	24.035,78.293
+Ghoratakan	23.264,80.369
+Ghoratangar	23.238,84.578
+Ghoratankri	24.368,72.854
+Ghoratap	25.501,84.782
+Ghorath	26.052,83.155;26.785,84.092;26.494,84.141
+Ghoratoli	23.137,84.764
+Ghoratopa	21.691,85.742
+Ghoratori	23.782,87.445
+Ghorauli	27.096,77.521;24.099,82.627
+Ghorauna	26.436,81.216
+Ghoraunja	24.320,85.727
+Ghorawa	26.160,82.001
+Ghorawad	24.181,74.833
+Ghorawadi	17.931,77.103;22.045,79.378
+Ghorawal	24.753,82.780
+Ghorawala	29.892,77.981
+Ghorawar	26.281,74.015;20.238,81.791
+Ghorawari	22.065,79.373;22.415,78.961
+Ghorawari Kalan	22.188,78.507
+Ghorawari Khurd	22.193,78.502
+Ghorbachwa	24.334,83.339
+Ghorbad	21.189,78.789;24.097,86.240
+Ghorbadeo	20.229,79.287
+Ghorbal	24.082,80.702
+Ghorbandha	22.271,81.643;24.201,85.740
+Ghorbanki	26.570,86.048
+Ghorbhatti	21.381,82.021;21.087,81.878
+Ghorchanchi	24.094,86.246
+Ghorcharhi	27.261,82.041;27.003,84.591
+Ghorchhan Gala	32.648,76.298
+Ghorchhatar Nala	23.443,81.010
+Ghorda	20.519,81.108;20.333,81.237;21.022,80.452;21.043,80.948;20.735,80.721;20.783,80.973;22.197,74.114
+Ghorda Dhar	25.652,87.956
+Ghordag	24.402,83.734
+Ghordagi Nadi	20.629,81.686
+Ghordah	25.571,87.778
+Ghordaha	24.053,86.937
+Ghordaha Nadi	26.402,86.690
+Ghordai	25.918,77.286
+Ghordand	24.250,81.679
+Ghordar	20.113,78.749;24.397,82.326
+Ghordara	20.124,78.544
+Ghordari	19.848,76.700
+Ghordas Tola	26.705,83.645
+Ghordauli	26.015,87.044
+Ghordaur	25.561,82.984;24.901,84.481;24.370,84.679;25.709,86.612;25.462,85.137;24.142,86.828;25.771,86.280
+Ghordaura Chak	25.266,82.664
+Ghordauria	27.836,82.041
+Ghordauriya	27.887,81.851
+Ghordawa	25.116,86.518
+Ghordega	23.087,83.594
+Ghordelia	22.463,74.756
+Ghordeor Nadi	22.820,81.546
+Ghordewatola	22.855,82.027
+Ghordha	25.899,87.930
+Ghordhappa	26.137,87.985;26.024,87.940
+Ghordhar Jot	32.854,76.682
+Ghordhar Nadi	32.826,76.744
+Ghordraur	32.103,77.153
+Ghordyo Nala	21.160,78.832
+Ghore	26.241,82.244
+Ghore Gali	33.168,75.394
+Ghore Nar	34.319,73.944
+Ghore-ka-Tibba	32.278,76.507
+Ghoredhunga	29.709,80.401
+Ghoreghat	22.649,80.899;21.914,81.482
+Ghorejhari	20.875,79.786;20.940,79.895;20.086,80.312;20.157,80.487
+Ghorela	22.013,78.410
+Ghoreta	24.237,78.759
+Ghoretal Baihk	34.193,74.039
+Ghoretanpur	25.142,80.725
+Ghoretia	22.049,78.374
+Ghoretola	20.717,80.778
+Ghorewaha	31.616,75.700
+Ghorewahi	20.071,79.833
+Ghorewal	31.834,75.474
+Ghorewali	31.520,75.660
+Ghorewara	21.974,81.390
+Ghorga Khurd	22.181,77.058
+Ghorgahiya	26.196,84.440
+Ghorgaon	21.270,77.577;19.545,78.779
+Ghorgar	31.155,77.280;29.805,79.978
+Ghorgari	29.921,80.167
+Ghorghat	24.966,83.926;25.242,86.652;25.698,87.549
+Ghorgohan	21.177,77.900
+Ghorgrikhapa	21.615,78.746
+Ghorha	25.111,87.052
+Ghorhaghat	26.439,87.046
+Ghorhat	25.201,82.042;26.586,82.945;24.666,84.578
+Ghorhatti	23.242,84.248
+Ghorho Patti	26.250,83.183
+Ghorhupur	26.206,82.337
+Ghori	23.652,74.660;28.150,77.450;34.445,73.503;24.886,82.523;25.429,81.544;32.658,75.694;25.080,81.832;26.899,81.724;22.154,74.010;25.156,87.322
+Ghori Bachhera	28.479,77.573
+Ghori Chak	25.136,87.359
+Ghori Dih	25.270,81.996
+Ghori Kachh	26.030,76.837
+Ghori Khal	30.089,78.785
+Ghori Mari	24.302,73.368
+Ghori Nadi	21.620,78.850;24.887,82.345;26.077,84.124
+Ghori Tola	22.436,79.982
+Ghoria	24.738,82.621
+Ghoria Khedi	24.333,77.004
+Ghoriabad	26.330,81.581
+Ghoriajor	22.050,84.150
+Ghorialaungtoli	23.668,84.916
+Ghorian	33.243,75.689;23.077,74.262
+Ghoribar	27.109,82.990
+Ghoribara Kalan	27.985,75.246
+Ghoribara Khurd	27.967,75.238
+Ghorida	21.743,77.276
+Ghorigaon	25.269,76.348
+Ghorighat	22.611,76.892;21.261,80.050;24.373,84.535
+Ghorijara	24.615,84.874
+Ghorila	22.184,80.653
+Ghoripur	27.530,81.006;26.081,82.271;27.472,80.893;27.462,80.947
+Ghorisanr	26.874,83.105
+Ghorithar	27.431,79.773
+Ghoritoli	22.510,84.487
+Ghoriya	23.332,74.219;29.438,79.738;29.522,79.341;24.599,82.864
+Ghoriya Halson	29.543,79.346
+Ghoriyn	29.522,79.342
+Ghoriyon Ka Khera	24.855,74.681
+Ghorja	23.344,74.196
+Ghorjara	24.624,84.856
+Ghorjhar Nadi	20.233,81.524
+Ghorka	25.886,82.087
+Ghorka Mufrad	25.882,82.093
+Ghorkat	24.751,81.012
+Ghorkatal	30.026,78.346
+Ghorkati	24.742,81.011
+Ghorkawas	28.253,76.629
+Ghorkhand	29.655,78.992
+Ghorkidhana	21.889,77.631;21.795,77.569
+Ghorkun Pari	35.023,76.137
+Ghorkund	20.540,75.357
+Ghorlatinu Galu	32.111,76.980
+Ghorli	31.699,77.295
+Ghorli Jhor	21.992,84.080
+Ghormaha	26.081,86.757
+Ghormando	24.600,85.849
+Ghormar Pass	23.127,80.927
+Ghormara	24.098,86.964;24.446,86.868;26.084,87.531;24.720,86.457
+Ghormarni	24.163,86.980
+Ghormarwa	26.824,84.886;24.576,86.128
+Ghormo	24.559,86.419
+Ghorna	31.445,76.828;33.406,76.375
+Ghornagar	25.984,85.785
+Ghornala	32.059,76.714
+Ghornor	27.210,83.733
+Ghoro	35.316,75.867
+Ghorol Nadi	23.947,73.722
+Ghoron	30.099,77.420
+Ghoron ka Khera	24.419,74.276
+Ghoroth	28.014,77.921
+Ghorpad	21.353,79.527;20.615,79.085
+Ghorpadi	17.185,74.987
+Ghorpadwadi	18.039,74.863
+Ghorpakri	27.162,84.655
+Ghorpala	29.813,78.955
+Ghorpanrar	24.925,86.341
+Ghorpar	21.985,77.392;21.352,79.527
+Ghorpara	24.257,86.927
+Ghorpendri	22.108,81.432
+Ghorpinda	23.088,85.130
+Ghorpith	32.084,76.609
+Ghorpokhar	25.519,84.689
+Ghorpur	30.576,78.487;21.189,79.199
+Ghorpura	21.993,81.684
+Ghorpuri	18.527,73.900
+Ghorpurwa	27.290,82.148
+Ghorsahna	25.764,82.959
+Ghorsai	25.897,86.255
+Ghorsar	20.532,82.667;25.289,83.211;25.000,81.547
+Ghorsara	18.965,78.100
+Ghorsari	25.118,83.325;26.596,83.188;25.375,84.156
+Ghorsil	29.746,79.950
+Ghortalao	21.092,80.553
+Ghortha	26.398,84.166
+Ghorti	15.617,74.059
+Ghoru	33.176,75.358;33.065,75.777
+Ghoru Jot	27.098,82.486
+Ghoruda	20.729,84.394
+Ghorwa Nadi	21.738,76.256
+Ghorwadih	24.592,84.888
+Ghorwai	24.083,80.704
+Ghorwanchh	25.282,84.118
+Ghorwara	23.130,74.285;26.125,81.101
+Ghos	24.954,86.102;25.903,87.806
+Ghosa	24.965,83.665;21.730,84.377
+Ghosa Tal	26.155,83.821
+Ghosadh	25.516,81.015
+Ghosadhar falls	21.202,83.136
+Ghosai	25.556,87.030
+Ghosain	26.466,83.674
+Ghosala	20.523,75.438
+Ghosalgad	18.364,73.091
+Ghosali	20.752,78.090
+Ghosalwapur	26.814,79.887
+Ghosan Purwa	27.482,81.436
+Ghosaon	26.438,83.391
+Ghosapuri	19.057,75.771
+Ghosar	29.777,80.142;20.953,84.485;27.340,80.149
+Ghosar Jhor	20.857,84.440
+Ghosara	22.158,81.596
+Ghosaragoda	21.499,84.145
+Ghosarakhol	20.851,84.508
+Ghosari	19.919,79.726;20.280,79.280;24.721,86.262
+Ghosarwad	16.613,74.555
+Ghosasingha	24.187,86.154
+Ghosawai	25.468,83.745
+Ghosda	21.830,85.824
+Ghose	24.506,86.190;15.679,74.292
+Ghoseenga	27.800,77.172
+Ghosemalpur	25.630,81.222
+Ghoser Chak	22.119,88.481
+Ghoset	25.220,86.316
+Ghosh Para	22.629,88.478
+Ghoshgaon	25.139,90.481
+Ghoshgram	24.055,87.879
+Ghoshi	25.173,85.102
+Ghoshipura	29.581,78.352
+Ghoshkura	24.418,87.857
+Ghoshpara	22.940,88.656
+Ghoshpur	22.389,88.480
+Ghoshpur Baora	22.393,88.477
+Ghosi	26.123,83.546;25.558,81.191;26.355,83.548;25.178,84.918;25.168,85.103;25.352,85.268
+Ghosi Dera	25.864,80.359
+Ghosi Khatta	29.744,78.495
+Ghosi Khurd	19.496,76.066
+Ghosi Purwa	27.593,81.620;27.525,81.608;27.133,81.708;26.868,82.152;26.129,82.023
+Ghosia	25.272,82.544;27.207,82.684;25.380,81.500;26.352,84.249
+Ghosia Nadi	22.313,78.028
+Ghosian	26.726,83.435
+Ghosiana	25.280,79.586;27.539,81.610;26.322,82.775;27.960,80.790;26.222,81.253
+Ghosianapura	24.686,78.409
+Ghosiapur	26.644,82.609
+Ghosiatola	24.967,83.662
+Ghosiawala	29.771,78.225
+Ghosidhana	24.619,78.105
+Ghosikhera	22.563,75.936
+Ghosikundi	25.146,86.112
+Ghosila	25.357,82.750
+Ghosipatti	23.543,78.908
+Ghosipur	28.928,77.741;25.155,82.326;26.205,81.798;26.810,83.804
+Ghosipura	28.771,78.390;28.932,78.778;28.794,78.844;29.847,78.098;29.994,77.473;29.752,77.929;28.961,79.125;24.644,77.319;25.460,78.125;28.279,78.260;28.499,78.629;23.727,76.021;28.842,78.173;29.154,79.051;29.118,79.029;29.024,79.020
+Ghosipura Babupura	29.013,78.852
+Ghosiwala	29.321,78.609
+Ghosko	23.857,85.963;24.023,86.059
+Ghoskodih	24.442,85.923;24.321,85.874
+Ghosla	23.441,75.876;20.524,75.438;20.972,75.519
+Ghoslahatanr	24.115,86.065
+Ghosli	22.159,76.129
+Ghosondi	25.008,74.743
+Ghospadu	19.438,83.510
+Ghospokhar	24.298,87.737
+Ghospukur	26.595,88.286
+Ghospur	29.154,78.525;25.127,86.570
+Ghosragora	21.554,84.451
+Ghosrama	25.983,85.903
+Ghosran	24.900,83.412
+Ghosrana	27.209,76.942
+Ghosrawan	25.091,85.578
+Ghosri	20.262,79.288;19.919,79.726
+Ghosrichak	19.926,79.661
+Ghosta	24.736,84.538
+Ghostawan	24.905,85.601
+Ghosti	26.496,79.756
+Ghostola	25.932,87.942
+Ghostpur	26.048,82.231
+Ghosua	23.671,77.965;24.264,78.034
+Ghosuatal	24.050,77.899
+Ghosundi	25.268,73.961;25.008,74.743
+Ghosuria	26.329,81.822
+Ghosuwa Tal	24.050,77.899
+Ghoswa	25.309,83.394
+Ghoswala	31.440,75.313
+Ghoswar	25.738,85.240
+Ghoswari	25.359,85.892;25.469,85.496
+Ghot	19.820,79.986;20.247,79.740;20.090,79.175;30.639,77.621;20.658,77.886;32.441,76.607
+Ghota	19.991,76.879;19.992,77.278;19.764,77.040;21.516,77.010;20.568,77.328;20.390,77.360;20.971,78.047;20.265,81.113;21.426,81.231;21.926,81.578;21.474,77.056;21.663,80.834
+Ghota Malla	29.849,78.587
+Ghotad	23.626,74.003
+Ghotadoo	27.317,70.043
+Ghotagali	15.474,74.575
+Ghotai	28.215,76.867
+Ghotajam	22.376,77.984
+Ghotaka Tanda	18.784,77.053
+Ghotala	17.864,76.786;20.197,79.061
+Ghotalgaon	22.009,80.029
+Ghotamba	20.173,78.464
+Ghotan	19.400,75.289;19.735,75.794
+Ghotana	19.687,83.615;21.342,74.427
+Ghotanbeda	19.925,80.425
+Ghotane	21.342,74.427
+Ghotaori	18.993,73.654
+Ghotarala Guda Para	19.373,82.004
+Ghotari	24.165,80.886;30.944,77.433
+Ghotarna	32.009,76.252
+Ghotarsi	24.046,74.886
+Ghotaru	27.317,70.042
+Ghotaudeo	18.550,73.671
+Ghotavde	18.593,72.963
+Ghotawade	18.550,73.663
+Ghotawari	19.770,77.063
+Ghotesur	19.851,80.421
+Ghotevihir	20.172,80.132
+Ghotgaon	20.392,81.829
+Ghotge	15.746,74.031
+Ghotgevadi	15.763,74.050
+Ghotguda	20.201,82.587
+Ghotgura	20.208,82.581;20.097,82.700
+Ghotha	20.265,81.106
+Ghotha Dongar	20.269,81.083
+Ghothai	27.138,83.615
+Ghothia	21.304,80.799;21.323,80.965
+Ghothiawahi	20.340,81.769
+Ghoti	19.717,73.624;18.242,75.288;17.916,75.238;19.661,78.190;21.554,79.278;21.359,79.428;21.493,79.423;21.171,80.151;21.339,80.207;20.896,79.054;20.015,78.204;21.638,78.878;21.515,80.601;21.564,80.061;21.974,80.079;24.499,80.863;20.428,78.291;21.694,77.138;20.412,77.540;21.358,80.050;21.519,80.475
+Ghoti Bahra	23.224,78.141
+Ghoti Bk	17.235,74.637
+Ghoti Budrukh	19.716,73.628
+Ghoti Kachhar	21.529,80.608
+Ghoti Kh	17.253,74.652
+Ghoti Nala	19.651,78.178
+Ghoti Paj Khet	31.271,77.666
+Ghotia	20.589,81.177;21.510,82.147;20.234,81.041;21.986,81.236;22.738,80.006;20.223,81.449;20.850,80.581;20.489,80.800;20.331,80.751;20.103,80.782
+Ghotia Tarai	20.388,80.937
+Ghotiakanhar	20.164,80.410
+Ghotind	30.648,76.173
+Ghotitola	21.558,79.267
+Ghotiya	20.233,81.041;21.927,77.506
+Ghotiyawahi	20.340,81.761
+Ghotka	18.775,77.067
+Ghotkala	20.100,79.138
+Ghotkhera	22.626,80.026
+Ghotkuri	19.733,78.508
+Ghotla	29.825,78.797
+Ghotli	30.772,77.454
+Ghotmara	21.674,81.431
+Ghotmundhari	21.235,79.519
+Ghotni	21.671,78.965
+Ghotnimbal	20.092,79.167
+Ghotona	19.475,83.637
+Ghotpal	19.065,81.106;19.013,81.397
+Ghotpalli	19.530,78.752
+Ghotra	27.809,74.603
+Ghotratata Bhadra	28.951,74.967
+Ghotringa	21.123,85.581
+Ghotru	29.597,75.640
+Ghotsur	19.851,80.422
+Ghotta	19.594,79.361
+Ghotti	20.428,78.291
+Ghotu	22.842,70.899
+Ghotul Para	19.724,81.396;19.617,81.582
+Ghotulbeda	20.008,81.157
+Ghotulmunda	20.372,80.933;20.681,80.753;20.490,80.770
+Ghotulpar	20.197,81.037
+Ghotulpara	19.706,81.388;20.114,81.340
+Ghoturli	20.879,79.294
+Ghotvade	16.781,73.999
+Ghotwa	26.701,83.129
+Ghotwade	16.526,74.093
+Ghotwani	21.426,81.188;21.673,81.364
+Ghousakala	19.987,81.240
+Ghouse Nagar	17.476,78.967
+Ghouskunda	17.376,78.836
+Ghousnagar	17.477,78.967
+Ghovel	33.246,75.344
+Ghowari	35.175,76.090
+Ghoyapat	22.032,77.045
+Ghranghel	32.827,74.763
+Ghrit Ganga	30.695,79.515
+Ghrun	32.448,75.966
+Ghuant	31.424,77.454
+Ghuar Mota	23.638,68.541
+Ghuar Moti	23.636,68.539
+Ghuar Nani	23.610,68.535
+Ghuar Nani 2	23.634,68.518
+Ghubad Heti	20.245,78.586
+Ghubadi	19.832,78.476;21.088,78.700;19.913,78.322
+Ghubadwadi	18.736,77.253
+Ghubar Heti	20.245,78.586
+Ghubargondi	21.607,79.939
+Ghubarpur	34.500,74.153
+Ghubaya	30.562,74.140
+Ghubetola	21.299,80.307
+Ghuchai	24.815,78.931
+Ghuchapali Mut	20.980,83.082
+Ghuchapur	22.446,82.495;22.515,82.580;22.992,82.878
+Ghuchiyari	24.763,81.648
+Ghuchwapur	27.023,81.761;27.322,81.875
+Ghudahri	23.814,80.210
+Ghudang	24.600,80.857
+Ghudankhapa	21.632,78.416
+Ghudasi	26.052,76.295
+Ghudawan	23.453,75.281;23.164,75.523
+Ghudda	30.123,74.790
+Ghudduwala	29.811,75.295;30.699,74.555;31.078,74.945
+Ghude Dihra	25.029,83.672
+Ghudewadi	16.479,74.040
+Ghudgipatha Parao	21.332,77.011
+Ghudiyakhedi	23.488,77.878;24.203,77.544
+Ghudot	32.212,75.869
+Ghudsar	24.273,80.326
+Ghudukabari	20.106,84.871
+Ghuduwala	29.798,73.662;30.698,74.553;31.077,74.945
+Ghug	32.579,74.647;31.416,75.323;31.508,75.588
+Ghuga Nadi	28.956,79.129;29.168,79.109
+Ghugaiya	28.252,78.514
+Ghugar	32.112,76.528
+Ghugara Waterfall	21.608,78.754
+Ghugari	24.560,79.717
+Ghugaripara	20.413,84.854
+Ghugashi Para	22.755,74.335
+Ghugawa	20.789,80.543
+Ghugawari	22.871,78.455
+Ghugawind Hinduan	31.659,75.226
+Ghugawind Musalmanan	31.662,75.221
+Ghugewadi	18.862,77.070
+Ghuggar	32.112,76.528
+Ghuggha Nala	25.110,82.822;25.061,82.934
+Ghuggi	22.092,77.957
+Ghugh Chidi	23.826,77.175
+Ghugha	24.472,81.969;24.920,82.172
+Ghughad	23.149,74.791
+Ghughal Patti	26.287,83.101
+Ghughalpir	26.808,79.032
+Ghughanpatti	25.809,86.766
+Ghughara	23.109,79.740
+Ghughara Nala	23.029,79.699
+Ghughari	24.672,81.719;22.586,78.121;23.039,79.688
+Ghughari Nala	23.110,79.584
+Ghugharla Kalan	22.359,79.332
+Ghugharla Khurd	22.378,79.331
+Ghughas	24.147,79.450;26.317,77.847;26.121,77.061
+Ghughatyani Malli	30.141,78.315
+Ghughatyani Talli	30.136,78.317
+Ghughra	23.487,80.192;23.411,79.996;23.755,80.238;23.483,80.272;23.282,80.369;22.565,80.439;22.856,80.587;22.768,76.625
+Ghughra Falls	23.104,79.833
+Ghughra Nadi	21.974,78.031
+Ghughrai	26.871,77.710
+Ghughri	23.146,74.912;23.371,79.056;23.380,80.173;23.417,80.056;23.130,80.060;23.574,79.188;23.062,79.797;24.089,79.498;23.086,79.283;22.623,79.749;22.934,79.926;23.491,80.344;23.485,80.261;22.991,80.128;22.997,80.287;22.913,80.344;21.786,83.005
+Ghughritanr	24.924,85.272;24.436,84.758
+Ghughritoli	23.494,85.091
+Ghughsi	25.722,78.285
+Ghughsi Khas	25.324,78.954
+Ghughsidih	21.070,81.368
+Ghughtigaon	29.903,79.189
+Ghughtiya	29.621,79.989
+Ghughua	21.176,81.613;23.117,80.621;20.785,80.546;21.786,83.239
+Ghughua Nala	22.440,80.403
+Ghughuakhan	29.442,79.417
+Ghughukham	29.439,79.409
+Ghughuli	27.037,83.730
+Ghughuli Khurd	27.045,83.714
+Ghughulia	27.186,83.120;24.040,85.604
+Ghughulpatti	26.289,83.099
+Ghughulpur	25.114,82.910;27.500,82.068
+Ghughulpur Barka	27.378,82.201
+Ghughulpur Chhotka	27.376,82.198
+Ghughurapali	21.601,83.488
+Ghughuri	26.050,82.566;24.582,85.164
+Ghughurikhera	23.564,79.283
+Ghughusa	26.644,82.892
+Ghughuva	25.380,78.758
+Ghughwa	24.179,75.783
+Ghugi	18.263,76.863;18.238,76.270
+Ghugi Nadi	29.127,79.122
+Ghugia	24.868,82.462
+Ghugiana	30.745,74.643
+Ghugiapali	21.599,83.470
+Ghuglasai	20.445,84.397
+Ghugodiri	21.975,85.490
+Ghugoli	29.856,79.373
+Ghugra	23.487,80.192;23.710,80.362;26.506,74.692
+Ghugral	26.871,77.710
+Ghugran Kakralan	31.576,76.327
+Ghugratola	22.978,81.545
+Ghugrehra	32.037,76.554
+Ghugri	22.680,80.690;23.902,79.747;25.361,83.082;23.642,80.238;23.417,80.055;23.379,80.172;23.233,80.200;23.876,80.621;21.942,75.436;22.787,80.892;22.946,81.233
+Ghugri Kalan	22.000,81.281
+Ghugri Khurd	22.008,81.282
+Ghugri River	25.422,87.003
+Ghugri Singhota	23.201,78.930
+Ghugripura	22.481,75.506
+Ghugrutoli	23.299,84.408
+Ghugsa	22.061,81.272
+Ghugsi	25.324,78.954
+Ghugsina	26.675,79.214
+Ghugti	29.548,79.179;29.765,79.317
+Ghugtia	29.622,79.989
+Ghugtial	29.851,79.333
+Ghugtir	27.158,81.001
+Ghugua	25.380,78.758;29.442,79.411
+Ghugua Gadhera	29.349,79.334
+Ghugua Ki Gali	29.442,79.418
+Ghugua ki Gali	29.442,79.418
+Ghugulpur	25.282,82.951
+Ghuguna	19.167,82.920
+Ghugurbahali	19.985,83.321
+Ghugus	19.943,79.120;20.982,78.421
+Ghuguti	20.001,83.266
+Ghugwa	21.132,81.471
+Ghugwadih	21.562,81.329
+Ghugwatola	22.790,81.661
+Ghugyana	30.744,74.645
+Ghuheri Khad	32.160,76.320
+Ghui	20.785,76.765;20.344,78.023;23.645,83.021;20.395,77.986
+Ghui Nala	31.066,77.371
+Ghuichua	22.431,82.402;22.141,82.820
+Ghuidadar	22.812,81.485
+Ghuikhed	20.660,78.018;20.899,77.465
+Ghuinsa	24.375,81.117
+Ghuiriha	24.642,81.493
+Ghuisa	24.377,81.116
+Ghuitola	22.275,80.930
+Ghuja	24.750,84.181
+Ghujadih	24.229,84.727;23.998,85.997
+Ghujharia	22.663,84.277
+Ghuji	24.387,84.623;24.533,84.842;24.382,85.938;24.307,85.909
+Ghujua	25.033,83.573
+Ghukashi	21.417,79.208
+Ghukewali	31.788,74.836
+Ghukiye	25.998,94.448
+Ghukla	31.866,75.481
+Ghukna	28.683,77.418
+Ghuksa Dongar	22.285,82.131
+Ghukshewad	20.994,74.001
+Ghuksi	21.416,79.208
+Ghul	31.644,75.632
+Ghulaita Nadi	30.343,77.953
+Ghulal	30.843,76.128;26.250,81.910
+Ghulam Aligudem	17.387,78.618
+Ghulam Aliwala	28.582,72.294
+Ghulam Bais	27.089,81.649
+Ghulam Das Purwa	26.823,81.569
+Ghulam Husain Purwa	27.638,81.684
+Ghulam Husainwala	30.975,74.573
+Ghulam Kadar	26.757,81.544
+Ghulam Muhammad	25.482,85.057
+Ghulam Muhammad Chak	25.589,83.535
+Ghulam Nabipeta	15.253,78.267
+Ghulam Patra	30.813,74.583
+Ghulam Purwa	27.507,81.593;27.588,81.802;27.060,81.913;26.918,82.515;26.242,81.343;26.889,81.653;26.923,81.677
+Ghulam Rasulwala	30.491,74.058
+Ghulam Singh	26.450,81.242
+Ghulamabad	26.706,81.376;26.628,81.542
+Ghulamaliabad	15.334,78.064
+Ghulamgarh	31.024,75.812
+Ghulami Jot	27.115,82.009;26.931,83.079
+Ghulami Khera	26.707,81.032
+Ghulamipur	25.637,81.388
+Ghulampur	27.462,81.102;28.679,78.238
+Ghulampura	26.305,79.124
+Ghulamsai	22.055,85.775
+Ghulamwali Dhani	28.688,73.168
+Ghulania	21.990,75.337
+Ghulaua	26.585,78.558
+Ghule Wadi	18.626,75.516
+Ghule wasti	18.449,75.792
+Ghulek	30.097,79.114
+Ghulevadi	15.981,74.354
+Ghulewadi	15.981,74.354;19.602,74.193;17.314,74.791
+Ghulewala	31.149,74.838
+Ghulghul	21.625,82.229;21.546,81.840
+Ghuli	21.429,74.254
+Ghulia	26.772,70.682;27.766,82.044
+Ghuliberna	21.601,84.056
+Ghulipali	21.355,83.622
+Ghulla	32.078,75.441
+Ghulmul	22.918,84.259
+Ghulohi	30.693,77.631
+Ghult	31.386,77.464
+Ghulupura	28.181,79.657
+Ghuluwal	31.497,75.354
+Ghulwach	31.546,77.097
+Ghum	27.007,88.258
+Ghum ka Pura	26.479,78.439
+Ghuma	23.030,72.451;24.907,81.676
+Ghumade	16.070,73.495
+Ghumah Kalan	31.911,75.232
+Ghumaita	27.216,83.160
+Ghumali	32.000,75.874
+Ghuman	25.117,81.387;30.782,75.660;31.996,75.051;31.259,75.861
+Ghuman Kalan	30.082,75.281
+Ghuman Khurd	30.095,75.267;31.900,75.245
+Ghumana	30.966,76.148;31.307,77.457
+Ghumanan	30.398,76.527
+Ghumanda	28.095,74.720
+Ghumandeo	19.645,74.802
+Ghumanhera	28.533,76.926
+Ghumani	22.356,79.731
+Ghumanidand	22.709,82.406
+Ghumansar	28.342,75.550
+Ghumansar Kalan	28.342,75.548
+Ghumansar Khurd	28.244,75.484
+Ghumar	18.806,82.462
+Ghumara	18.846,80.933;21.273,80.243;18.971,83.276
+Ghumaran Purwa	26.003,81.426
+Ghumaraput	18.926,83.250
+Ghumarbeda	18.742,82.335
+Ghumardev	22.497,77.614
+Ghumarewasti	18.939,75.736
+Ghumaria	27.451,78.688
+Ghumarnu	32.059,76.574;31.912,76.464
+Ghumarra	21.275,80.243;21.404,81.142;31.968,76.355
+Ghumarta	31.754,76.392
+Ghumarwala	29.966,74.622;30.401,74.320
+Ghumarwin	31.442,76.708
+Ghumasan	23.349,72.443
+Ghumaspur	27.167,79.331
+Ghumatahwa	24.370,82.948
+Ghumaval BK	21.215,75.352
+Ghumaval Budrukh	21.214,75.352
+Ghumaval Khurd	21.216,75.356
+Ghumbur Nar	33.956,75.251
+Ghumchahiya	26.970,83.018
+Ghumchihai	24.621,80.984
+Ghumer	19.763,83.098
+Ghumerguda	19.951,83.157
+Ghumia	22.367,74.756
+Ghumiar Khera	30.184,74.553
+Ghumiara	30.757,74.831
+Ghumiari Wala	31.036,74.809
+Ghumka	21.291,81.096;20.779,81.191
+Ghumkodi	20.573,84.584
+Ghumma Nadi	24.149,81.070
+Ghummoro	18.806,82.462
+Ghummoroguda	18.810,82.474
+Ghummorokundo	18.899,82.244
+Ghumna Khera	27.074,80.605
+Ghumna Matauna	27.683,81.701
+Ghumnahwa	27.581,82.183
+Ghumni	27.585,81.376
+Ghumni Nadi	26.131,80.873
+Ghumnipali	21.224,83.311;21.115,83.298
+Ghumnur Buzurg	19.284,78.967
+Ghumnur Khurd	19.280,78.948
+Ghumohi	23.823,79.995
+Ghumoiya Rasulpur	27.475,79.407
+Ghumra	18.868,80.928
+Ghumra Bar	21.879,83.710
+Ghumra San	21.961,83.793
+Ghumrabhata	21.213,81.944
+Ghumrai	31.986,74.855
+Ghumri	34.387,73.980
+Ghumritoli	22.742,84.239
+Ghumsimunda	20.056,81.197
+Ghumtara	27.412,81.418
+Ghumudisupel	19.401,83.002
+Ghumun	31.440,77.362
+Ghumundimandi	19.191,82.894
+Ghumur	19.101,82.342
+Ghumura	18.971,83.277
+Ghumurkhola	20.384,84.618
+Ghun	31.616,76.849;33.144,76.576
+Ghuna	20.446,83.578;30.066,77.591;30.125,78.909
+Ghunada	22.693,70.634
+Ghunada(Khanpar)	22.693,70.634
+Ghunahi	27.056,82.293
+Ghunai	22.443,79.568
+Ghunaini	26.838,77.294
+Ghunaki	16.888,74.289
+Ghunar Nala	23.471,79.545
+Ghunari	21.815,79.850;22.194,80.070
+Ghunaritola	21.819,79.837
+Ghunas	30.313,75.421
+Ghunawar	26.367,81.212
+Ghuncha	27.362,77.999
+Ghunchamal	21.598,84.031
+Ghunchapali	21.011,82.199;21.252,83.146;21.516,83.256;21.750,84.221
+Ghunchiari	26.456,83.255
+Ghunchoo	24.969,80.016
+Ghunchu	24.969,80.016
+Ghund	31.077,77.430;30.904,78.182;33.494,74.479;30.635,77.282;33.635,74.569
+Ghunda	31.133,77.488;24.428,73.210
+Ghundana	30.580,77.532
+Ghundar	30.534,76.220
+Ghundawaton Ka Khera	24.484,74.298
+Ghundel	32.725,76.144
+Ghundhel	32.811,76.146
+Ghundi	32.145,76.294
+Ghundisarai	23.100,80.711
+Ghundui	21.520,85.619
+Ghundukapa	22.143,81.805
+Ghundwi	30.731,77.638
+Ghune	29.730,79.383
+Ghunes	20.481,82.746
+Ghunetta	32.106,76.431
+Ghungarde Hadgaon	19.431,75.821
+Ghungaregaon	17.393,76.074
+Ghungari	22.483,82.933
+Ghungawali	28.537,78.570
+Ghungchia	28.299,79.918
+Ghungchiai	28.450,80.083
+Ghunger	31.971,76.375
+Ghunghan Wardha	21.747,80.533
+Ghungharuwala	30.529,77.352
+Ghunghawari	22.872,78.454
+Ghunghchihai	24.621,80.983
+Ghunghi	24.598,84.331
+Ghunghi Kalan	25.009,82.156
+Ghunghi Khurd	25.004,82.151
+Ghunghral	18.922,77.509
+Ghunghsa	22.454,79.241
+Ghunghsi	25.529,79.618
+Ghunghti	25.263,82.296
+Ghunghuchi	27.071,82.852
+Ghunghun Kotha	26.761,83.314
+Ghunghunwa	26.627,82.402
+Ghunghuri	24.671,81.718
+Ghunghuri Nala	24.404,81.641
+Ghunghuta	24.320,81.505
+Ghunghuti	23.355,81.193
+Ghunghutipara	22.338,82.193
+Ghunghutpali	21.770,83.544
+Ghunghwar	24.729,80.832
+Ghungi	21.785,83.997
+Ghunginali	20.952,84.316
+Ghungni Jhor	20.916,84.127
+Ghungra	31.929,77.106
+Ghungrala	18.923,77.509;28.667,77.802
+Ghungrali	30.814,76.245;30.723,76.107
+Ghungran	30.377,76.584
+Ghungrana	30.716,75.816
+Ghungraoli	28.335,77.905
+Ghungrara	31.981,76.427
+Ghungre Gaon	17.393,76.074
+Ghungripahari	24.498,77.259
+Ghungsi	20.852,77.240
+Ghungsia	22.467,74.545
+Ghungti	30.123,79.527
+Ghunguan	32.973,74.568
+Ghungurwadi	16.576,74.049
+Ghuni	22.593,88.461;30.305,79.518;26.019,86.843
+Ghuni Number One	29.232,79.477
+Ghuni Number Two	29.226,79.469
+Ghunia	24.973,82.848
+Ghunimeghi	22.505,88.559
+Ghunioli	29.687,79.859
+Ghunioli Gad	29.691,79.866
+Ghunj	22.522,88.920
+Ghunkairi	21.831,79.853
+Ghunna Malla	29.440,79.484
+Ghunna Talla	29.444,79.480
+Ghunnas	30.314,75.422
+Ghunor	23.933,80.641
+Ghunpai	27.158,78.461
+Ghunparti	18.159,79.593
+Ghunram ki Dhani	27.410,72.553
+Ghunsa	23.577,80.354;28.422,79.396
+Ghunsar	20.735,82.834;23.905,80.510
+Ghunsarang Pass	31.933,78.238
+Ghunsari	26.332,81.111
+Ghunsaur	23.106,79.864
+Ghunsera	22.949,84.845
+Ghunsera Nadi	22.965,84.813
+Ghunsha	31.141,77.757
+Ghunsi	23.322,76.419;28.312,79.163;21.319,80.450
+Ghunsi Nadi	24.548,78.385
+Ghunsinghpur	26.275,83.254
+Ghunsor	23.167,79.693
+Ghunsu	23.488,80.960
+Ghunsuli	23.176,85.211
+Ghunt	22.538,74.046
+Ghunta	30.174,78.998
+Ghuntangar	22.800,84.020
+Ghuntaria Muwara	23.195,73.851
+Ghuntbahar	22.488,84.202
+Ghuntbani	21.885,85.842
+Ghunti	30.409,78.613
+Ghuntibera	21.647,85.977
+Ghuntinari	21.706,85.940
+Ghuntitoli	23.047,84.692;23.001,84.673
+Ghuntraguda	18.972,82.857
+Ghuntuposi	21.363,85.377
+Ghunwan	25.209,81.181
+Ghunwara	24.144,80.626
+Ghunyoli	29.685,79.858
+Ghupsal	20.996,80.631;20.863,80.758
+Ghupwa	27.008,84.824
+Ghur	20.394,77.986;25.163,80.135;31.924,76.456
+Ghur Puli	29.962,73.410
+Ghura	26.784,78.396;32.261,76.193;24.768,79.853;24.980,79.141;24.565,74.013;26.722,79.718
+Ghura Bigha	25.110,84.521
+Ghura Dih	26.316,81.380
+Ghura Khas	24.981,79.141
+Ghura Nala	24.665,77.498
+Ghura Pali	26.895,83.206
+Ghura Purandar	24.554,84.148
+Ghura Sagar	24.563,84.142
+Ghura ki Dhar	29.778,78.726
+Ghuradar	23.207,74.484
+Ghuradhung malla	29.738,79.116
+Ghuradhung talla	29.734,79.120
+Ghuradihi	21.184,84.149
+Ghuragam	19.054,82.407
+Ghurahakothia	25.765,85.014
+Ghurahripur	27.400,81.425
+Ghurahu Jot	27.017,82.353
+Ghurahupur	25.119,83.012;25.210,83.188;25.022,83.324;25.658,82.841;26.467,82.320;26.143,82.701
+Ghurai	27.196,78.865
+Ghuraia	27.027,79.587
+Ghurail Dogri	30.835,77.540
+Ghuraila	30.261,75.360;27.626,80.239
+Ghuraipura	25.348,81.911
+Ghuraiwa	26.667,79.668
+Ghuraiya Basai	26.400,77.972
+Ghuraiya Khera	26.699,78.025
+Ghuraiya Nadi	27.416,81.997
+Ghuraiyakhera	26.699,78.025
+Ghurajan Pahar	24.737,79.128
+Ghurakar	26.372,76.887
+Ghurakard	24.901,82.403
+Ghuraki	26.484,77.459
+Ghural	32.803,74.222
+Ghurala	32.024,75.416;31.929,76.414
+Ghuralghat	21.261,77.022
+Ghuraliya Basal	26.402,77.971
+Ghuralni	32.601,76.167
+Ghuram	30.121,76.477;31.155,74.899
+Ghurama Kalan	30.481,76.697
+Ghurama Khurd	30.479,76.699
+Ghuramai	24.090,82.754
+Ghuran	26.156,86.574
+Ghuran Bigha	25.167,85.090
+Ghuran Chak	25.012,83.671
+Ghuran Chhapra	26.496,84.015
+Ghuran ka Purwa	24.952,79.373
+Ghuranand	24.573,84.140
+Ghurang	26.547,83.113
+Ghurangna	29.939,75.350
+Ghurani	29.436,79.431;29.212,79.677;30.727,75.986
+Ghurani Khurd	30.716,76.033
+Ghurania	27.269,95.285
+Ghuranpur	25.049,83.977;25.128,83.973;27.106,81.525;28.032,78.763;26.909,82.422;26.002,81.543
+Ghuranpur Bara	27.976,78.666
+Ghuranpur Chhota	27.968,78.669
+Ghurapara	27.608,80.925
+Ghurara	25.136,78.709
+Ghurari Nadi	25.312,78.600
+Ghurariyadev	23.808,76.148
+Ghurasiya	23.617,76.082
+Ghurat	25.325,78.975;30.821,77.572
+Ghurat Ka Majra	25.330,78.988
+Ghurat Tal	25.321,78.965
+Ghurata	24.101,79.406
+Ghuratar	25.124,81.259
+Ghuratola	25.560,84.978
+Ghurauli	25.790,79.430;27.216,80.046
+Ghuraunda	25.422,80.451
+Ghuraupur	26.399,82.484;25.643,84.286
+Ghurawali	24.103,78.020;24.661,79.323;27.972,77.161
+Ghurawar	26.396,79.056
+Ghurb	32.101,76.382
+Ghurbhit	26.018,81.611
+Ghurchal	21.675,75.168
+Ghurcharhi	27.249,82.324
+Ghurchari	27.271,82.425
+Ghurda	23.643,77.936
+Ghurdaha Nadi	24.108,81.186
+Ghurdauli	25.561,82.175
+Ghurdaur	25.124,86.296
+Ghurdaura Bakhal	29.744,79.133
+Ghurdewa	25.140,83.573
+Ghurdihan	25.088,84.157
+Ghurdihin	25.081,84.158
+Ghurdorsyun	30.063,78.897
+Ghure	23.924,84.640
+Ghure Patti	26.220,81.233
+Ghurehata	24.695,81.889
+Ghurehta	25.267,81.162;27.316,81.473
+Ghurela	22.793,78.406;22.928,78.143
+Ghurela Nagla	27.842,79.293
+Ghureli	30.280,75.357
+Ghurelli	30.279,75.357
+Ghurepur	25.599,83.230;25.402,83.007;25.452,82.108
+Ghureriya	30.014,79.929
+Ghureta	23.822,78.907;27.267,78.757;26.604,82.013;25.270,81.519;32.499,76.164
+Ghurgadi	29.985,78.352
+Ghurgaha	26.233,82.782
+Ghurgal	32.432,75.034
+Ghurghan	26.562,78.164
+Ghurghat	25.713,81.883;25.973,84.409
+Ghurghatia	26.841,84.056
+Ghurghundi	22.437,79.921
+Ghurghura	26.254,87.498
+Ghurghura Nadi	23.093,84.151
+Ghurghurwa	26.938,83.546
+Ghurguru	31.854,77.985
+Ghurha	27.714,79.954;25.756,82.527;26.116,81.940;26.206,81.898;25.965,81.993;28.364,79.345
+Ghurha Nadi	25.250,83.031
+Ghurhai	27.551,79.886
+Ghurhar	24.029,80.865;23.789,80.209
+Ghurhat	25.992,81.365;26.650,82.955;26.147,83.892
+Ghurhaupur	26.333,82.574
+Ghurheta	27.263,81.035
+Ghurhiana	30.296,74.270
+Ghurhu Chak	25.000,83.743
+Ghurhu Purwa	27.093,81.907
+Ghurhua	26.788,84.599
+Ghurhupatti	25.153,82.588
+Ghurhupur	25.382,83.020;26.894,82.658;26.242,82.639;26.916,83.589
+Ghuri	25.402,80.592;25.939,81.024;25.794,81.156;26.107,81.177;25.319,81.654;28.302,79.868
+Ghuri Buzurg	25.912,80.995
+Ghuri Khurd	28.345,79.896
+Ghuri Nadi	21.434,81.569
+Ghuri Patti	28.300,79.872
+Ghuri Pura	25.556,82.447
+Ghuri Purwa	26.977,82.059
+Ghuri Sanghar	30.421,74.702
+Ghuri Tikar	26.620,82.232
+Ghuria	27.936,80.922
+Ghuria Tikur	27.011,78.773
+Ghurial	32.285,75.934
+Ghuriha	24.871,85.435
+Ghurikawa	24.818,86.367
+Ghuripur	25.715,82.021;25.762,82.246;25.397,82.491;25.455,82.484;25.288,82.513;24.880,83.829;26.157,82.620;25.435,81.642
+Ghurital	24.083,82.625
+Ghuriya	22.740,76.301;22.574,76.017
+Ghuriyala	26.442,72.599
+Ghuriyana	29.832,79.055
+Ghuriyapur	29.334,78.114
+Ghurjya	22.740,76.302
+Ghurka	30.510,74.058;31.153,75.738;31.250,75.063;26.054,86.122
+Ghurkadhana	21.919,78.484
+Ghurkal	31.803,76.324
+Ghurkani	29.781,75.381
+Ghurkari	32.127,76.292
+Ghurkata	26.960,83.089
+Ghurkatikra	21.411,83.859
+Ghurkheda	21.144,75.300
+Ghurkhera	27.941,79.866
+Ghurkheri	22.826,78.243
+Ghurki	31.492,74.600;25.210,84.034
+Ghurkoni	28.713,79.680
+Ghurkua	27.119,78.289
+Ghurkun	29.628,79.867
+Ghurkuri	32.128,76.293
+Ghurkuwa	26.853,82.671
+Ghurkwind	31.330,74.770
+Ghurla	30.997,77.613;31.377,77.474;32.973,74.409
+Ghurlatola	22.199,79.979
+Ghurlu	32.219,76.420
+Ghurma	24.603,83.067;27.618,81.791
+Ghurmai	27.175,80.232
+Ghurman	24.688,83.049;25.043,82.325
+Ghurmhati	26.848,84.396
+Ghurmi	25.242,81.715
+Ghurmohna	26.570,86.422
+Ghurmora Pahar	23.487,85.809
+Ghurmunda	24.318,85.722
+Ghurmura Muluk Capari	27.837,95.663
+Ghurmuria	24.908,86.066;24.700,85.817
+Ghurmuti	25.299,81.700
+Ghurna	26.457,87.088;25.985,84.874;26.187,87.939
+Ghurna Bigha	25.306,84.742
+Ghurna Patti	26.531,84.390
+Ghurnadih	24.196,84.831
+Ghurnar	22.518,78.384
+Ghurnawa	24.465,86.448
+Ghurner	23.073,80.442
+Ghurni	32.842,76.232;24.253,87.667
+Ghurnu	32.293,75.999
+Ghuroh	32.243,75.821
+Ghuron	25.238,83.173
+Ghurota	32.874,74.778
+Ghurpathar	24.148,83.363
+Ghurpur	23.264,78.603;22.884,78.820;23.052,79.111;23.329,78.489;25.309,81.817
+Ghurra	26.445,77.832
+Ghurra ka Pura	26.436,77.812
+Ghurraiya	25.547,79.056
+Ghursait Dih	27.497,82.378
+Ghursal	29.173,75.421
+Ghursalgaon	30.304,78.207
+Ghursali	30.236,78.790;29.943,79.344
+Ghursaon	26.788,82.400
+Ghursar	22.401,79.903
+Ghursara	26.672,81.185
+Ghursari	24.522,84.947
+Ghursari Nala	25.586,82.546
+Ghursay	35.219,76.422
+Ghursena	21.808,81.843
+Ghursi	23.059,79.102
+Ghursinghi	29.945,78.619
+Ghurtap Bhiswa	26.764,83.691
+Ghurtoli	23.384,84.482
+Ghurtukhil	30.564,77.726
+Ghuru	22.082,82.116
+Ghuru Ghura Waterfall	21.427,86.734
+Ghurua	24.445,83.827
+Ghurua Khurd	24.326,83.796
+Ghuruadhunga	29.737,79.118
+Ghurucharanpur	24.898,87.830
+Ghurudukhaman	21.545,84.940
+Ghurwa	23.308,79.896;30.619,77.660;22.010,76.024
+Ghurwa Khera	26.365,80.362
+Ghurwa Nadi	22.044,76.095
+Ghurwada	22.586,80.182;22.110,79.731
+Ghurwal	26.540,81.705;32.986,76.532
+Ghurwar Kalan	24.946,77.583
+Ghurwar Khurd	24.945,77.605
+Ghurwara	22.712,79.691;22.003,79.836;22.589,80.181;22.247,80.027
+Ghurwari	32.987,76.530
+Ghurwasalon	24.738,86.185
+Ghurweli	19.349,79.297
+Ghuryana	30.296,74.270
+Ghus Lenda	27.306,78.961
+Ghusai	26.168,77.001
+Ghusai Mat	26.258,81.926
+Ghusakpur	26.754,84.450
+Ghusali	20.753,78.090
+Ghusan Nath	26.009,81.689
+Ghusaon	25.575,82.750
+Ghusapur	26.714,82.679
+Ghusar	20.772,77.057;30.702,77.957
+Ghusar Bk	20.783,76.199
+Ghusar Buzruk	20.783,76.199
+Ghusar Kh	20.784,76.201
+Ghusar Khurd	20.784,76.201
+Ghusardi Bk	20.582,75.173
+Ghusardi Budrukh	20.582,75.173
+Ghusardi Kh	20.631,75.129
+Ghusardi Khurd	20.631,75.128
+Ghusare	21.268,74.695
+Ghusaria	22.983,82.023
+Ghusarra	25.265,81.122
+Ghusarvadi	20.794,77.057
+Ghusarwadi	20.794,77.057
+Ghusarwar	22.849,81.671
+Ghusauli	27.408,80.729
+Ghusauti	25.825,84.072
+Ghusawal	27.491,76.998;26.818,81.601
+Ghusela	29.758,79.419
+Ghuseti	26.687,77.066;29.795,79.799
+Ghusgaman	26.192,78.612
+Ghusgaon	21.815,75.259
+Ghusgawan	27.961,79.864;26.193,78.612;26.582,78.108;24.652,79.501;25.531,78.848
+Ghushmeshwar	26.196,76.035
+Ghushti	32.960,76.446
+Ghusi	26.152,86.090;24.065,86.820
+Ghusia	23.041,80.900;25.962,79.157;26.846,82.168;23.325,80.664
+Ghusia Banjar	23.028,80.908
+Ghusia Deori	23.028,80.897
+Ghusia Dhimaran	23.024,80.886
+Ghusian	26.319,81.720
+Ghusiana	26.956,77.728;27.116,81.951
+Ghusiar	27.431,82.310
+Ghusiari	27.214,77.635;27.717,81.668
+Ghusimarni	24.134,86.958
+Ghusinga	27.799,77.172
+Ghusinga ka Bas	27.811,77.161
+Ghusiya	25.183,84.249;25.101,84.096
+Ghusiya Khurd	25.195,84.242
+Ghusiyana	25.575,81.741
+Ghuskani	28.875,76.159
+Ghuskanl	29.003,76.570
+Ghuskar	26.768,81.184
+Ghuski	25.908,87.596;25.498,87.405;25.706,87.546;25.521,87.529;25.640,87.657
+Ghuskipatti	26.447,86.179;26.063,86.140;26.410,86.423;26.368,86.430
+Ghusko	24.230,85.905
+Ghuskuri	25.890,82.341;25.026,85.785
+Ghusmaniya	24.223,81.742
+Ghusmara	21.512,80.471
+Ghuson	30.319,78.351
+Ghusorla	18.820,82.485
+Ghusra	21.268,74.695;21.619,83.942
+Ghusramal	21.160,84.507
+Ghusramunda	21.902,83.878
+Ghusrana Gail	28.265,78.273
+Ghusrana Harsingh	28.259,78.261
+Ghusrapali	21.616,83.931
+Ghusri	28.961,79.753;23.113,84.388
+Ghusri Mau	26.473,80.321
+Ghusriabahal	21.316,84.282
+Ghusriha	26.735,82.675
+Ghusru Nala	24.201,80.778
+Ghusrum	25.060,81.538
+Ghusrupur	25.675,83.559
+Ghusrutoli	22.680,84.324
+Ghustawan	25.075,85.468
+Ghusuapur	27.145,79.616;27.001,79.710;26.763,79.969
+Ghusukpur	26.694,84.674
+Ghusukpurtola	25.992,85.382
+Ghusukwa	26.495,84.600
+Ghusumpadar	18.309,82.289
+Ghusupur	27.102,79.042
+Ghusur	20.166,75.168
+Ghusura	21.767,84.898
+Ghusuragada	18.972,82.997
+Ghusuraguda	19.018,83.252
+Ghusuri	22.617,88.350
+Ghusurigudi	19.988,83.096
+Ghusuripadar	19.448,83.635
+Ghusuriposh	21.920,84.996;21.845,84.838
+Ghuswal Kalan	26.773,80.987
+Ghuswari	27.927,79.795
+Ghusyari	27.214,77.635
+Ghut	16.117,77.583
+Ghut Konan	24.643,85.311
+Ghutai	25.280,79.413;25.068,78.296
+Ghutake	18.533,73.381
+Ghutam	23.758,84.643;23.863,84.665
+Ghutango	22.873,78.724
+Ghutara Masumpur	27.170,79.258
+Ghutari	25.318,77.655
+Ghutari Nadi	24.578,78.426
+Ghutaria	23.451,79.471
+Ghutariya	24.199,79.828;24.188,79.687
+Ghutarkundi	22.254,81.544
+Ghutaron	31.105,76.071
+Ghutas	22.514,80.808
+Ghutbana	24.666,86.344
+Ghutbia	23.249,85.263
+Ghutbia Nadi	23.223,85.270
+Ghutehi	24.359,80.472;24.011,79.919;23.586,80.111
+Ghutela	28.241,79.084
+Ghuteli	21.997,81.711;21.738,81.661;21.695,81.717;21.925,81.868
+Ghutena	23.129,80.648;23.076,80.806
+Ghutera	22.093,81.695
+Ghuteri	22.438,79.860
+Ghutgaria	21.929,85.726
+Ghutgawan	23.806,79.687
+Ghuthapatti	25.578,83.062
+Ghuthar	31.487,78.157
+Ghuthi	25.063,87.254
+Ghuthia	21.902,82.562;24.624,86.152;24.291,86.366
+Ghuthia Pesra	24.192,85.751
+Ghuthiani	25.166,87.219
+Ghuthiari	24.453,86.384;24.439,86.462
+Ghuthibari	24.060,85.947
+Ghuthiya	24.790,84.951
+Ghuti	20.323,76.562;21.476,76.902
+Ghuti Buzurg	19.655,78.179
+Ghutia	24.765,86.055;22.417,73.850;22.056,82.628;21.902,82.563;21.865,81.910;24.731,84.241;24.927,87.041;24.910,87.208;23.411,85.896
+Ghutiatoli	23.558,85.250
+Ghutipara	20.448,81.243
+Ghutkada	25.044,79.183
+Ghutkan	25.213,85.022
+Ghutkandar	24.161,87.564
+Ghutkara	25.044,79.183
+Ghutkel	20.071,81.895
+Ghutkesari	21.614,85.645
+Ghutkhera	22.392,78.463
+Ghutku	22.175,82.092
+Ghutku Nawapara	20.679,82.064
+Ghutkupali	21.775,83.430
+Ghutla	24.468,86.309
+Ghutlai	27.493,78.713
+Ghutma	25.956,83.369
+Ghutna	23.380,80.125;22.655,80.067
+Ghutnu	32.532,76.163
+Ghutolpara	19.514,81.404
+Ghutperwatoli	23.692,85.929
+Ghutposi	21.873,85.548;21.857,85.727
+Ghutpura	25.227,78.095
+Ghutra	23.347,82.263
+Ghutratoli	23.780,83.628
+Ghutripara	22.237,82.298
+Ghutru	27.028,81.529
+Ghutsali	29.954,79.335
+Ghuttargi	16.933,76.360
+Ghutti	22.209,78.625;23.275,84.467
+Ghuttideo	22.489,78.069
+Ghuttigarh	21.717,77.871
+Ghuttipara	22.849,81.472
+Ghuttitola	22.553,81.044
+Ghuttoli	22.817,84.324;22.787,84.522
+Ghuttu	30.529,78.790;30.312,78.210
+Ghutu	32.080,76.329;23.843,85.093
+Ghutua	24.007,77.566;23.623,85.446;23.968,84.323;23.706,84.543
+Ghutukhil	30.565,77.726
+Ghutulpara	19.688,81.251
+Ghuturwatola	24.496,83.755
+Ghututoli	23.028,85.116
+Ghutuwa	24.007,77.566
+Ghutuwal	31.989,75.682
+Ghutwa	23.529,84.316
+Ghutwai	25.451,79.711;25.271,79.956
+Ghutwani	22.798,77.066
+Ghutwe	24.700,86.291
+Ghuvai River	23.731,73.043
+Ghuwal	23.150,73.574
+Ghuwar	23.746,78.694
+Ghuwara	24.506,79.079
+Ghuwarpur	23.129,78.766
+Ghuwas Kalan	24.701,83.081
+Ghuwas Khurd	24.693,83.082
+Ghweti	29.489,79.585
+Ghyajhon	32.437,77.781
+Ghyalo	31.126,77.268
+Ghyaspur	28.860,77.458
+Ghyugar	30.154,78.487
+ghaisain	30.275,78.188
+ghajliguda	19.115,83.689
+ghal gad	29.957,78.766
+ghalla	30.010,78.874
+ghalti	33.028,75.556
+ghamwas	32.815,76.113
+ghaniyakhal	29.885,78.955
+ghanti	30.475,78.508;30.404,78.600
+ghat	24.581,73.682;30.922,77.499
+ghatli	30.987,77.343
+ghatmundar	19.128,82.824;18.853,82.736
+ghatualguda	19.137,82.742
+ghatudhar	30.482,78.056
+ghebra	33.012,75.580
+ghehandi	30.946,77.398
+ghekandhai	29.998,78.935
+ghendo	30.764,77.264
+gher	33.196,74.384
+gheri	29.808,78.823
+gheria	30.375,78.195
+gherua malla	29.862,78.822
+gherua talla	29.864,78.829
+ghetulgaon	29.785,78.805
+ghil	30.875,77.282
+ghiri	30.040,78.796
+ghiroli	29.811,78.908
+ghogas	30.307,78.607
+gholdipani	30.460,78.542
+ghonshi tanda no. 2	19.484,76.095
+ghonti	30.412,78.609
+ghorgar	29.805,79.977
+ghorkhanda malla	29.888,78.976
+ghorkhanda talla	29.887,78.985
+ghorpala malla	29.812,78.953
+ghorpala talla	29.814,78.959
+ghotari	30.944,77.430
+ghotla	29.824,78.796
+ghotli	30.771,77.452
+ghuant	31.424,77.454
+ghugati	29.766,79.310
+ghugoli	29.854,79.373
+ghugtiyalgaon	29.851,79.332
+ghuna	30.126,78.908
+ghunsha	31.140,77.756
+ghurangaon	30.409,78.694
+ghurar	29.559,79.625
+ghurson	29.623,79.665
+ghuseti	29.795,79.798

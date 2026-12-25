@@ -1,0 +1,273 @@
+ONGC Colony	19.076,72.898
+ONGC Fire Dept	23.569,72.362
+ONGC Nagar	23.567,72.371
+ONGC Workshop	23.605,72.382
+ONGC kalol	23.216,72.520
+On Kalalki	25.961,76.655
+On Meena	25.945,76.654
+On Mina	25.945,76.654
+Ona	30.718,77.808;23.335,85.969
+Onabaru	18.989,83.329
+Onadi	18.190,82.526
+Onadi Jorai	18.233,82.465
+Onagelu	18.491,82.389
+Onai	25.790,83.883
+Onaini Jagir	28.769,79.616
+Onajipeta	18.537,78.386
+Onajuttaipalaiyam	11.349,77.276
+Onakkallur	10.513,77.211
+Onakkoor	9.889,76.503
+Onakkunnu	12.166,75.202
+Onakodlu	13.915,74.683
+Onakona	20.569,81.446
+Onal	30.629,77.512
+Onalgaon	30.566,78.482
+Onamakkulam	8.965,77.857
+Onambakkam	12.383,79.966
+Onampadu	17.967,82.466
+Onampakkam	12.384,79.965
+Onampalle	18.029,82.682
+Onampalli	8.728,76.772
+Onangudi	10.283,78.871
+Onappalayam	11.009,76.867
+Onapparaipatti	10.800,78.274
+Onapparappatti	10.800,78.274
+Onapperi	9.045,77.676
+Onarangi	18.087,82.457
+Onarji Ki Jhonpariyan	25.330,75.449
+Onarpadu	18.420,82.866
+Onarsingh Ji Ki Bhagal	24.549,74.014
+Onauli	24.669,82.932
+Onawal	25.359,83.327
+Onbakkam	13.407,80.255
+Onbalang	18.092,82.355
+Onbathuvelli	10.873,79.264
+Onchalam	18.046,82.428
+Onchan	22.947,88.311
+Onchani Kalan	25.681,82.636
+Onchani Khurd	25.676,82.643
+Onchargundi	18.117,82.578
+Onchi Bhatiya	26.838,84.809
+Onchi Dih	26.922,84.811
+Onchiyam	11.659,75.576
+Onchulu	17.796,82.437
+Ond	17.181,74.115
+Ond Nadi	26.293,76.619
+Onda	23.139,87.203;25.245,85.665;15.556,74.058
+Ondachipuram	8.614,77.558
+Ondada	22.820,85.242
+Ondakapara	20.001,81.739
+Ondalvanipalle	13.371,79.436
+Ondampatti	10.837,78.151;10.824,78.474;10.840,77.960
+Ondanai	11.721,77.572
+Ondanpatti	10.603,78.320
+Ondar Vagu	18.328,82.827
+Ondarguda Para	19.138,82.085
+Ondari	19.190,80.557
+Ondarmundi Para	19.154,81.833
+Ondayangadi	11.824,76.025
+Ondayipadra	18.455,82.386
+Ondekera	21.737,83.393
+Ondela	26.733,77.872
+Onder	24.301,77.930
+Ondguda	19.522,83.032
+Ondharokoto	20.006,84.613
+Ondharulimma	19.474,83.749
+Ondhua	27.626,78.097
+Ondi Mamarathupatty	11.858,78.003
+Ondibommanayakkanur	10.527,77.684
+Ondiguruvarajapalaiyam	12.758,78.867
+Ondikadai	11.566,77.947
+Ondikkaranpalaiyam	11.348,77.663
+Ondikottai	11.991,77.934
+Ondikottalam	12.542,78.094
+Ondikuppam	13.110,79.917
+Ondimamaruttuppatti	11.858,78.004
+Ondingi	19.661,83.841
+Ondippanai	11.564,77.953
+Ondipudur	11.004,77.049
+Ondium	12.190,78.599
+Ondivadanayakkanpatti	10.476,77.808
+Ondiveeranur	11.826,78.002
+Ondiviranur	11.826,78.002
+Ondiyur	12.506,78.160;12.460,78.304;11.482,77.272
+Ondli	19.798,73.548
+Ondra	24.493,73.362;23.114,85.332
+Ondra Fort	36.395,74.860
+Ondra Poygah	36.390,74.862
+Ondrampadu	16.497,80.888
+Ondrangi	18.540,83.079;17.975,82.605
+Ondregula	17.438,82.283
+Ondri	19.794,81.805
+Ondrigodo	20.186,84.537
+Ondriguda	18.815,82.332;19.490,82.211
+Ondrikadu	12.051,78.225
+Ondrus	34.011,74.982
+Onduguda	20.356,84.367
+One	20.077,73.999
+One Mile	27.231,96.172
+One Tree Hill Point	18.961,73.265
+Onegara	23.542,84.531
+Onela	18.061,82.538
+Onelba	18.053,82.521
+Onera	27.390,78.460
+Oneruvupakala	18.312,82.521
+Onesai	22.186,85.966
+Ong River	20.900,83.817;20.983,83.501
+Ongallur	10.803,76.219
+Ongallur-I	10.803,76.219
+Ongallur-II	10.790,76.219
+Ongaon	18.235,82.390
+Ongapadi	12.824,78.946
+Ongarbira Buru	22.574,85.719
+Ongatoli	22.978,85.031;22.725,84.994
+Ongel	18.491,82.397
+Onghni	25.743,83.108
+Ongna	22.426,83.246
+Ongnar Khaspara	19.651,81.391
+Ongole	15.506,80.050
+Ongoramalayil Colony	11.365,75.881
+Ongpangkong	26.336,94.500
+Ongravanpalli	16.388,78.888
+Ongriwala	31.910,75.140
+Ongumma	18.491,82.471
+Ongur	12.328,79.778;12.600,79.771
+Onha	27.045,79.053
+Onhaich	25.884,83.481
+Onharkocha	22.607,85.218
+Onhil	11.548,75.828
+Oni	16.727,73.581;30.151,78.266;18.606,83.631;29.526,79.524
+Oniadka	12.594,75.248
+Onibail	14.614,74.418
+Onija	18.307,83.228
+Onikayi	14.613,74.733
+Onikeri	14.662,74.747;14.578,74.972
+Onikona	19.521,83.178
+Onipenta	14.793,78.779
+Onipula	11.601,75.822
+Onithota	14.450,74.817
+Onivaram	8.682,76.873
+Onivigneshwara	14.561,74.708
+Onjajulu	17.864,82.449
+Onjal	20.842,72.847
+Onjang	18.047,82.649
+Onjangi	18.047,82.649
+Onjaradadi	13.116,75.207
+Onjeri	17.930,82.502
+Onjodu	19.814,83.476
+Onjonjulu	17.864,82.449
+Onkar	33.295,76.943
+Onkaramamidi	18.162,82.651
+Onkarpur	24.223,77.115
+Onkarpura	25.564,74.767;25.464,75.770;25.412,74.274
+Onkhadri	30.608,77.388
+Onkra	21.670,85.860
+Onkur	18.080,82.408
+Onlada	20.537,82.300
+Onlakani	21.754,84.063
+Onnahalli	15.108,76.876
+Onnakarai	12.275,78.440
+Onnakkarasampalaiyam	11.221,77.058
+Onnal	11.546,75.827
+Onnalvadi	12.685,77.860
+Onnam kurish junction	9.331,76.524
+Onnampalli	18.244,79.319;18.142,79.449
+Onnamudi	11.377,76.768
+Onnappakavundanhalli	12.187,78.054
+Onnappanayankottur	12.706,78.214
+Onnaram	18.505,79.108
+Onnas	26.191,73.897
+Onnatti	12.651,77.715;11.450,76.922
+Onnegaundandoddi	12.455,77.599
+Onnemund	11.227,76.590
+Onnenhalli	12.206,78.240
+Onnepuram	12.311,77.807
+Onninmoodu	8.802,76.719
+Onnipalaiyam	11.008,76.867;11.208,77.002
+Onnorai	11.411,76.825
+Onnupalli	12.621,77.799;12.571,77.776
+Onnupuram	12.721,79.181
+Onnurappapalem	14.920,79.573
+Ono Nala	24.621,79.207
+Onpathampalai kadu	11.496,78.375
+Onpatthuveli	10.913,79.712
+Onra	25.232,73.894
+Onra Nala	23.009,78.587;25.414,78.212
+Onredi	17.882,82.746
+Onri Nadi	23.457,77.954;24.324,78.718;24.412,78.692
+Onria	23.680,78.599
+Onriya	23.228,79.883;23.057,79.677
+Onsipada	18.545,82.419
+Onta	24.742,79.810
+Onta Nar	33.847,75.378
+Ontagodi	16.318,75.177
+Ontalayi	18.008,82.616
+Ontalgumma	18.135,82.636
+Ontalgummi	18.135,82.636
+Ontalput	18.507,82.415
+Ontalputtu	18.686,82.809
+Ontamiri	17.751,82.182
+Ontangadi	11.826,76.024
+Ontapadu	18.045,82.370
+Ontara	18.270,82.776
+Ontarda	18.270,82.776
+Ontarpalle	18.068,82.696
+Ontedudinne	15.679,77.638
+Ontelgadda Thanda	17.588,77.580
+Onterpally Thanda	18.248,78.151
+Onthagoundanur	10.755,78.295
+Onthampatti	10.840,77.960;10.837,78.150;10.604,78.320
+Onthampatty	10.824,78.474
+Onti Gudisa Thanda	17.166,79.930
+Onti Mamidi	19.272,79.193
+Onti Mamidi Thanda	17.340,77.587
+Onti Petu	14.291,78.522
+Ontia	22.848,78.324;22.827,78.260
+Ontiangadi	12.203,75.965
+Ontichinta	17.532,77.553
+Ontichintagudem	18.119,80.741
+Ontichinthalagudem	18.124,80.737
+Ontigudasi Thanda	17.538,77.543
+Ontiguddakavalu	12.893,76.291
+Ontigunttavarivuru	13.383,79.234
+Ontigutta Thanda	16.156,78.154
+Ontihalu	14.286,76.051
+Ontijerri Konda	15.785,78.806
+Ontikommar Oddu	12.239,77.769
+Ontikonda	14.301,77.715
+Ontillu	13.701,78.518;13.414,79.218;13.387,79.414;13.870,78.883;13.940,78.988
+Ontimamidi	18.287,83.010
+Ontimamidi Thanda	18.006,79.257
+Ontimamidipalle	17.876,79.546
+Ontimane	12.924,76.083
+Ontimitta	13.464,79.537
+Ontimulai	12.032,77.041
+Ontimur	18.282,82.881
+Ontipaka	18.221,82.798;17.991,82.717
+Ontipalli	12.809,78.273
+Ontippa Thanda	18.432,79.707
+Ontiputtu	18.395,82.512
+Ontitatipalle	14.472,78.927
+Ontiyur	13.158,79.241
+Ontomur	18.282,82.881
+Ontor	30.557,78.175
+Ontour	13.534,77.841
+Ontrivaripalle	13.385,78.987
+Ontur	12.739,78.303;12.775,78.376
+Onturba	18.123,82.893
+Onturu	18.945,84.658
+Onturu Beach	18.943,84.659
+Onuda	22.456,84.960
+Onugudisa Thanda	15.045,78.627
+Onugumma	18.491,82.471
+Onuguputtu	18.372,82.569
+Onukudelli	18.517,82.431
+Onukudili	18.516,82.431
+Onukumbo	18.962,83.984
+Onumal	18.496,82.406
+Onuru	17.999,82.709
+Onwa	20.854,82.166
+Onyx Beach	15.493,73.778
+ondiyur velayuthampalayam ad colony	11.018,77.864
+ongode	10.984,76.341
+onjhari	21.648,80.017

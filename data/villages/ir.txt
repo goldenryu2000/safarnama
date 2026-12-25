@@ -1,0 +1,523 @@
+IRAI DAM	20.119,79.266
+IRI Pani nallah bridge	28.882,95.847
+Ir Gad	30.001,78.817
+Ira	12.815,74.996;29.734,79.346;29.934,79.039;29.819,78.476;30.157,79.425;30.252,79.110;30.092,79.034;21.111,81.156;29.902,78.789;29.996,78.864;29.541,79.512;29.854,79.849;29.646,79.857
+Ira Malla	29.816,78.486
+Ira Talla	29.821,78.477
+Irabanahalli	13.021,77.927;12.978,76.797
+Irabanhalli	13.027,77.921
+Irachiwadi	18.565,75.591
+Iradah	20.185,81.442
+Iradamudayarkulam	8.990,77.501
+Iradapalle	18.084,82.608
+Iradatganj	25.331,81.814
+Iradatnagar	26.969,78.044;28.785,77.094;28.262,79.712
+Iradatpur	28.598,77.560;25.819,81.104;25.830,81.141;28.703,78.369
+Iradatpur Dhami	25.891,81.120
+Iradatpur Pagar	28.215,79.978
+Iradatput Teju	25.826,81.051
+Iraduvalasa	18.680,83.200
+Iragai	18.368,83.056
+Iragamareddikandigai	13.247,79.215
+Iragampalle	14.206,77.745
+Iragampalli	13.538,78.131
+Iragamuttanahalli	13.235,78.477
+Iraganahalli	14.228,75.946
+Iraganhalli	14.232,75.944
+Iragaon	20.380,81.119;19.435,78.029;20.024,81.335;20.393,80.782;20.306,80.926
+Iragaontola	20.392,80.783
+Iragapalli	17.342,77.419
+Iragappagaripalle	14.059,78.581
+Iragappanahalli	13.597,77.873
+Iragasandra	13.163,78.209;13.256,78.061
+Iragavaram	16.692,81.707
+Iragayi	18.368,83.056
+Irage	14.195,74.811
+Iragenhalli	13.339,77.732
+Iragir	24.464,85.144
+Iragudem	16.669,79.626
+Iragurajupalle	14.088,77.709
+Iragurajupalli	14.088,77.708
+Irai Dam Birds View	20.130,79.283
+Iraichchikulam	9.332,78.467
+Iraichinnampatti	9.450,78.204
+Iraichua	20.515,81.313
+Iraigarh	21.720,83.044
+Iraitola	21.971,85.087
+Iraiyankudi	10.669,79.743
+Iraiyur	11.783,79.197;11.371,79.377;10.467,78.811;11.394,79.212;11.362,78.981;11.210,78.929
+Iraiyurpalaiyam	11.794,79.195
+Iraja	12.696,75.506
+Irakal	16.052,76.732
+Irakallagada	15.468,76.221
+Irakam	13.572,80.147
+Irakapolli	19.173,80.681
+Irakaravalli	13.025,75.854
+Irakasandra	13.412,77.247;13.416,76.946
+Irakbhatti	19.647,81.062
+Irakbutta	20.170,80.674
+Irakdumme(m)	19.392,80.458
+Irakkatti	9.995,78.853
+Irakot	29.710,79.233
+Irakpalli	18.108,77.624;17.342,77.419
+Irala	13.386,78.985;20.295,76.015;20.272,76.986
+Irala Konda	18.419,81.942
+Iralachcheri	12.904,79.487
+Iralad	18.998,76.830
+Iralagere	13.327,76.536
+Iralagondi	18.280,81.697
+Iralaguddi	15.916,76.932
+Irale Valamudi	12.395,75.820
+Iralgundi	18.281,81.697
+Irali	15.949,81.033
+Irali Budruk	20.775,79.759
+Irali Dambi	20.696,79.859
+Irali Khurd	20.750,79.757
+Irallapadu	16.819,80.398
+Iralpodu	12.357,77.534
+Iramala	10.084,76.579
+Iramallur	10.062,76.572
+Iramam	10.099,76.314
+Iraman Gad	33.312,75.512
+Iramareddipalle	15.394,79.359
+Iramarmma Devalam	14.452,79.055
+Irambanmalai	11.278,76.475
+Irambaram	12.822,79.477
+Irampalle	13.934,77.334
+Irampalli	13.618,77.515
+Irampalya	14.010,77.192
+Iramun	9.222,76.861
+Iran Muafi	25.304,80.926
+Irana	30.666,77.751
+Iranagaram	17.873,78.610
+Iranakai	14.007,75.048
+Iranatti	16.051,74.728
+Iranbanda	15.689,77.581
+Irandayiravilagam	11.802,79.712
+Irandoddi	12.636,77.009
+Irandumuduku Kal	8.498,77.494
+Iranduru	12.794,75.107
+Irang Khun	24.852,93.497
+Irang River	24.520,93.173
+Irangal	15.905,77.259
+Iranguli	11.274,78.399
+Irani	30.375,79.576
+Iranian	27.403,76.950
+Iraniyam	10.001,78.175
+Iraniyan	25.987,75.026
+Iraniyil	11.241,76.041
+Iraniyur	10.177,78.626
+Irannaguderm	17.661,78.351
+Irannakonda	15.371,77.581
+Irannapalem	17.212,81.286
+Irannapalli	16.756,77.803;16.970,78.096
+Irannapet	17.373,78.229
+Irannaswami Gudi	18.042,79.313
+Irannur	8.958,76.814
+Iranpur	27.738,81.024;27.705,81.060;27.658,81.003
+Iranpur Satauli	27.585,81.132
+Iranthamajalu	12.555,75.360
+Iranthottu	13.068,75.195
+Irapacheruvu	16.629,81.773
+Irapadu	18.714,83.891
+Irapaduguda	18.704,83.888
+Irapagutta	19.133,80.459
+Irapanar	19.399,80.672
+Irapanar (s)	19.400,80.670
+Irapanartola	19.412,80.668
+Irapdhodhri	20.415,80.372
+Irappagaripalli	14.095,77.925
+Irappanahalli	14.641,77.133
+Irappavur	11.458,79.223
+Irappuvari	8.466,77.680
+Iraptola	20.442,80.365
+Irapur	19.677,77.488;20.603,78.299;27.822,80.973;27.598,80.934;15.693,75.951;14.893,74.551
+Irapuram	16.099,77.951
+Irapuray Konda	18.569,81.015
+Irar Ka Pura	26.341,77.248
+Irar ka Pura	26.341,77.248
+Iraram	16.847,77.724
+Irarikhera	25.520,74.629
+Iras	25.652,74.573;25.383,74.509
+Irasakavundanur	11.631,77.689
+Irasalagundam	15.534,79.501
+Irasanayakkanpatti	10.645,78.582
+Irase	14.457,74.857
+Irasera	29.737,79.489
+Irasvadi	12.014,77.041
+Irat Damajan	33.653,75.137
+Irattakkadavu	8.906,76.568
+Irattakulam colony	8.805,76.912
+Irattipalaiyam	11.649,77.302
+Irattiyambatt	11.653,76.183
+Irattunada	9.590,76.575
+Iratturmala	8.903,76.916
+Irauli Guzar	27.704,77.712
+Iravada	17.793,81.902
+Iravancheri	11.027,79.754;10.773,79.713;10.846,79.766
+Iravankara	9.244,76.571
+Iravankudi	11.285,79.427
+Iravaseri	9.950,78.839
+Iravellikammagudem	17.502,79.010
+Iravennu	17.689,79.372
+Iravichira Naduvil	9.076,76.612
+Iravichira Padinjara	9.076,76.593
+Iravikulam Ar	10.186,77.118
+Iravikulam Malai	10.226,77.073
+Iravimangalam	9.740,76.487
+Iravipudur	8.171,77.501
+Iravipuram	8.858,76.618
+Iraviyamangalam	9.824,78.781
+Iravukaripadam	9.502,76.485
+Irayagudem	17.651,81.357
+Irazi Bankat	27.023,82.796
+Irba	23.455,85.440
+Irbadih	23.417,85.652
+Irchik Dakhru	28.010,97.240
+Irchita	24.138,86.425
+Irda	20.684,80.194
+Irdapalle	18.083,82.609
+Irdargadan Nadi	34.617,74.017
+Irdarwa	27.121,84.584
+Irdatnagar	26.969,78.043
+Irde	12.674,75.181
+Iredupalli	17.709,78.439
+Iregaon	19.435,78.029
+Iregappagaripalle	14.059,78.581
+Iregisettivaripalli	13.497,79.205
+Iregodu	13.727,75.365
+Irekepalli	16.607,79.712
+Irela	9.225,76.525
+Irela Vadakku	9.234,76.529
+Iren	26.939,79.197
+Ireng Naga	24.880,93.796
+Ireng waterfall	24.900,93.787
+Irengbam	24.698,93.786
+Irenipuram	8.275,77.201
+Iresapuram	17.003,81.106
+Irfan Alipur	29.418,78.403
+Irga	24.009,85.555
+Irga Nadi	24.186,86.080
+Irgall	12.924,75.774
+Irgaon	30.647,78.389;23.421,84.784
+Irgetoli	22.672,85.134
+Irgobad	24.355,85.658
+Irgohan	20.976,78.228
+Irgu	23.944,84.397
+Iria	29.958,79.592
+Iria Dongri	18.954,82.241
+Iria Gad	29.988,78.847
+Iria Nadi	23.750,83.074
+Iriamazra	19.138,76.011
+Iriap	24.596,84.348
+Iriavidi	18.096,82.736
+Iribis	13.647,75.486
+Iridi	19.107,83.641;19.037,83.648
+Irige	13.766,74.887
+Irigenahalli	13.339,77.733;13.787,77.041
+Irigipalle	17.633,78.047
+Irigireddihalli	13.668,77.747
+Irikepalle	16.606,79.716
+Irikipenta	13.466,78.785
+Irikkoor	11.987,75.549
+Irikkur	11.987,75.550
+Iriknara	23.751,83.112
+Irikpal	19.106,81.689
+Irimba	8.569,76.996
+Irimbalassheri	10.878,76.287
+Irimbiliyam	10.862,76.092
+Irimbranallur	10.508,76.101
+Irimbuzhi	11.086,76.088;11.054,76.091
+Irimkasa	21.701,81.118
+Irinavu	11.960,75.323
+Iringal	11.559,75.611;12.076,75.339
+Iringannur	11.708,75.603
+Iringapadu	18.439,82.976
+Iringappuram	10.610,76.052
+Iringattiri	11.101,76.315
+Iringavur	10.924,75.954
+Iringuttur	10.764,76.185
+Irinjalakuda	10.345,76.216
+Irintanattur	11.796,75.861
+Irio Khetar	33.404,74.259
+Irira	32.641,79.296
+Irisampalaiyam	11.894,79.792
+Irisiganipalli	12.783,78.276
+Iritty	11.988,75.677
+Iriveri	11.856,75.474
+Irivetti	11.202,76.085
+Irivisettivaripalle	13.496,79.205
+Iriya	30.068,78.353
+Iriyakot Malla	29.794,78.918
+Iriyakot Talla	29.711,78.976;29.761,78.969
+Iriyal	12.394,75.161
+Iriyanadka	12.498,75.130
+Iriyapalem	13.340,79.587
+Iriyel	12.439,75.079
+Iriyur	11.600,78.999
+Irjing	19.236,83.946
+Irjui Nadi	22.889,84.113
+Irkal	16.052,76.731
+Irkampeta	17.785,81.174
+Irkapalle	19.163,79.251
+Irkarmadani Wasti	17.059,75.156
+Irkedumme	19.390,80.459
+Irkepalli	19.163,79.251
+Irkhini	27.763,78.274
+Irki	25.192,84.983;24.308,85.164
+Irki Arazi	25.185,84.979
+Irki Kalan	24.717,84.493
+Irki Nadi	24.524,87.558
+Irkia	24.237,86.446
+Irkichedu	16.262,77.522
+Irkichedu Tanda	16.261,77.535
+Irkigadde Halla	13.683,75.004
+Irkod	18.107,78.775
+Irkode	18.108,78.775
+Irkot	29.438,79.939
+Irku	23.249,85.764
+Irku Jira	18.407,82.789
+Irkul	19.861,83.409
+Irkum	33.598,75.296
+Irkuraya	18.152,82.803
+Irla	18.261,76.185;18.070,75.748;19.141,76.004
+Irla Guda Para	19.334,82.040
+Irla Gutta	14.869,79.133
+Irla Konda	16.049,78.617;15.856,78.778
+Irla Majra	19.156,75.999
+Irla Palem	13.253,79.410
+Irla majara	19.151,76.006
+Irlabanda	16.273,77.593
+Irlacheruvu	16.490,81.923
+Irlad	19.391,76.546
+Irladinne	15.869,77.775;16.366,77.680
+Irladinni	16.106,77.976
+Irlaindlu	13.620,79.240;13.589,79.472
+Irlanattam	13.360,79.379
+Irlapadu	16.183,80.112;16.169,79.827;14.708,79.332
+Irlapalle	13.410,78.847;13.458,78.867
+Irlapalli	17.420,81.794;17.516,77.840;16.980,77.608;16.840,78.194;18.476,78.603
+Irlavada	17.793,81.905
+Irle	18.068,75.748
+Irli	24.600,76.457;24.284,75.138;18.730,81.127;19.564,79.645
+Irmadi	13.399,74.809
+Irmana Khera	30.767,77.941
+Irmayanur	12.510,78.896
+Irna Gokulpur	25.926,82.853
+Irnapalli	17.102,77.415;16.870,78.229
+Irni	25.898,82.914
+Irnilamkod Colony	12.441,75.289
+Irnio	26.206,75.168
+Irniya	27.403,76.950;26.715,76.960;27.118,77.130
+Irodott	12.180,75.418
+Iroisemba	24.809,93.894
+Irongmara	24.689,92.742
+Iroopara	8.607,76.915
+Irpa	18.966,81.576;18.933,81.580;18.598,81.651
+Irpa Dongri	18.638,81.864
+Irpaga	14.895,74.305
+Irpagutta	19.133,80.459
+Irpanaar	19.804,80.443
+Irpanar	19.620,81.116;19.803,80.443
+Irpanpalli	19.994,80.401
+Irpiguda	19.905,83.756;20.131,84.195;20.438,84.419
+Irpiputtu	19.231,83.145
+Irpisoru	20.561,84.096
+Irpu	11.974,75.987
+Irpur	21.701,75.980
+Irra	20.855,81.539
+Irra Vagu	18.717,80.152
+Irragura	20.890,81.296
+Irrai	23.183,84.003
+Irranapet	17.870,78.991
+Irrauli Junnardar	27.702,77.790
+Irri	21.464,80.291;23.358,84.995
+Irrigation Garden View Point	25.069,73.899
+Irrigutta Tanda	17.429,78.230
+Irripaka	17.245,82.094
+Irriput	19.245,83.143;19.124,83.250
+Irritola	21.471,80.295
+Irrivandlapalle	13.912,78.382
+Irsametta	18.698,81.034
+Irsamuttu	19.445,83.448
+Irshad Uween Pass	36.878,74.142
+Irshadpur	29.633,77.468
+Irshalgad	18.935,73.233
+Irshalwadi	18.933,73.234
+Irsinghpura	32.581,74.824
+Irsulapuram	17.612,80.136
+Irthal	20.356,77.720
+Irturti	12.297,75.200
+Irubanahalli	12.978,76.797
+Iruchakavundanur	11.706,77.932
+Iruchakkavundanur	11.829,77.962
+Iruchchalur	10.730,78.343
+Iruchiyur	10.707,79.740
+Irud	23.187,85.396
+Irudaiyampattu	12.022,78.986
+Irudalavaripattadai	13.316,79.424
+Irudalu	12.211,77.258
+Irudayakovil	9.427,78.616
+Irudayapuram	11.265,79.430;9.599,78.848
+Irudhayapuram	10.731,78.965
+Irudi Ghati	18.927,83.753
+Irugachedu	16.262,77.521
+Irugachedu Tanda	16.261,77.535
+Irugaiyur	11.083,79.351
+Irugalur	11.370,77.273
+Irugalur Mettuppalaiyam	11.504,77.961
+Irugulam	13.499,79.995
+Irugur	11.018,77.066
+Irugurallapalle	15.880,79.373
+Iruguvai	13.347,79.627
+Iruguvazi	13.345,79.628
+Iruiakkurichchi	11.643,79.385
+Irukadu	11.472,76.774
+Irukaiugudem	18.195,82.761
+Irukalam	13.499,79.996
+Irukallumpara	9.859,76.832
+Irukanaghatta	12.838,76.621
+Irukanni	11.726,76.164
+Irukarai	10.815,79.328
+Irukkai	10.720,79.755
+Irukkal Ar	9.247,77.219
+Irukkankudi	9.334,77.987
+Irukkur	11.146,77.970
+Iruku Sela	15.626,78.433
+Irukugimmi	18.394,82.480
+Irukulagudem	18.195,82.761
+Irukunnattudesam	8.540,76.973
+Irukupalem	16.376,80.134
+Irukuputti	19.452,83.262
+Irukuvalasa	18.182,82.616
+Irul	26.377,82.173;26.418,82.150
+Irulakkudumbanpatti	10.494,77.754
+Irulambattu	11.395,79.255
+Irulan kallu	12.677,78.739
+Irulanguppam	11.753,79.576
+Irulanjeri	13.027,79.816
+Irulankalchan	12.677,78.740
+Irulankudisai	11.099,79.341
+Irulankuppam	11.753,79.575;11.538,79.274
+Irulansandi	11.802,79.730
+Irulapalaiyam	12.046,79.300
+Irulapatty	11.334,78.212
+Irulappatti	11.333,78.212;11.945,78.410
+Irulappattu	13.267,80.160
+Irular Street	11.285,79.449
+Irularkudi	11.572,79.300
+Irulnikki	10.626,79.582
+Irumakkalahalli	13.510,78.194
+Irumanathoor	11.796,75.861
+Irumankulamnattar	9.178,77.494
+Irumantangal	12.706,79.608
+Irumaram	12.710,79.780
+Irumati	9.858,78.827
+Irumati Kil Kudi	9.864,78.835
+Irumattur	12.264,78.300
+Irumbagassheri	10.770,76.192
+Irumbai	12.007,79.787
+Irumbalakkurichchi	11.932,79.089
+Irumbali	10.462,78.746
+Irumbanadu	10.053,78.989
+Irumbanankad	8.997,76.726
+Irumbedu	12.692,79.305;12.951,80.003;12.559,79.706;12.356,79.972
+Irumbhanottil Colony	11.005,76.319
+Irumbili	12.746,79.122;12.380,79.430;12.362,79.571;12.409,79.850
+Irumbilicheri	12.514,80.042
+Irumbilikkurichchi	11.194,79.226
+Irumboonnikkara	9.475,76.882
+Irumboothipatty	10.859,78.385
+Irumboothipatty Sandai	10.859,78.380
+Irumborai	11.347,77.095
+Irumbu Palam	10.028,76.878
+Irumbuduppatti	10.859,78.385
+Irumbulichery	12.515,80.042
+Irumbulikkuruchi	11.194,79.225
+Irumbuliyur	12.912,80.109
+Irumbupalam	11.237,77.969
+Irumbur	9.712,78.577
+Irumbutalai	10.827,79.270
+Irumbuthalai	10.827,79.269
+Irumbuvayal	9.831,78.741
+Irumeni	9.309,79.032
+Irumoolai	11.149,79.513
+Irumpanam	9.969,76.356
+Irumpanangadu	8.990,76.719
+Irumpili	12.618,80.065
+Irumudigudem	17.270,81.369
+Irumulai	11.149,79.513
+Irunangudi	9.722,78.783
+Irunapattu	12.526,78.676
+Irundai	11.798,79.384
+Irundirapatti	10.537,78.640
+Irundirappatti	10.537,78.640
+Irungal	12.621,79.505
+Irungalakkurichchi	11.330,79.223
+Irungalakurichi	11.331,79.223
+Irungalur	10.940,78.762
+Irungattukottai	12.995,79.990
+Irungol	10.106,76.494
+Irungulam	12.941,79.920
+Irungulanvidudi	10.541,79.164
+Irungur	12.694,79.447
+Iruni Malai	10.332,77.777
+Irunjirai	9.635,78.337
+Irunjur	10.707,79.741
+Irunkulam	8.735,76.917
+Irunkunrapalli	12.646,79.952
+Irunnakuzhi	11.232,76.053
+Irunnoor Acre	9.998,76.973
+Irupathekkar	9.744,77.101
+Irupathezhamkulam SC ST colony	11.378,76.275
+Irupdhodari	20.420,80.374
+Iruppaika Todu	9.692,76.782
+Iruppali	11.660,77.844
+Iruppali Kattu valavu	11.664,77.855
+Iruppanpoochi	9.814,78.640
+Iruppukallu	11.412,76.841
+Iruppukuli	10.821,78.322
+Iruptola	20.442,80.366
+Irupu Falls	11.967,75.984
+Irupuputti	19.040,83.223
+Irupururamayyakandriga	13.405,79.683
+Irur	11.129,78.835
+Iruri	24.912,85.714
+Irururamayyakandriga	13.406,79.672
+Irusalakuppam	11.575,79.343
+Irusamanallur	12.517,79.937
+Irusumanda	16.640,81.960
+Irutalam	12.585,77.903
+Iruthayapuram	10.241,78.779;11.265,79.429
+Iruthuly Poya	11.407,75.957
+Iruttanai	11.232,78.027
+Iruttanai Pudur	11.226,78.027
+Iruttanaipudur	11.225,78.027
+Iruttar	10.217,77.622
+Iruttarakonam	8.628,76.852
+Irutupallam	10.945,76.770
+Iruvada	18.571,83.554;17.602,83.044;17.780,83.127
+Iruvail	12.996,74.993
+Iruvallur	11.367,75.828
+Iruvani	9.815,78.762
+Iruvanivayal	10.003,78.832
+Iruvappapuram	8.686,78.055
+Iruvapuzhanambram	11.997,75.469
+Iruvaram	13.195,79.076
+Iruvarampalli	13.401,78.994
+Iruvarkulam	9.615,78.281
+Iruvati	13.784,75.442
+Iruvatturu	13.138,75.034
+Iruveli	9.172,78.437
+Iruvelippattu	11.841,79.434
+Iruvendala	14.873,77.769
+Iruvezhinni Puzha	11.268,75.979
+Iruvutopu	9.734,77.001
+Irva	20.669,79.748
+Irvattur	13.153,74.998;12.961,75.136
+Irvetadka	12.851,75.530
+Irvha	20.655,79.582
+Irwa	26.797,74.266;24.156,74.052
+Irwin	16.790,78.705
+ira	29.543,79.509;29.996,78.861;29.852,79.853;29.901,78.787
+irwin bridge	16.860,74.557

@@ -1,0 +1,72 @@
+Ipa Valsa	18.492,83.009
+Ipaguda	19.480,78.245
+Ipalpadu	17.313,81.271;17.209,81.301
+Ipalpalli	16.791,78.335
+Ipavalsa	18.497,83.010
+Ipdi	14.404,74.422
+Ipenta	18.645,80.624
+Ipi	22.143,85.926
+Ipilin	28.400,95.688
+Ipilsingi	22.373,85.825
+Ipingo	28.599,95.504
+Ippa Konda	17.679,82.010;18.416,83.219;17.931,81.188
+Ippa Manu Guda	18.860,83.769
+Ippachela Toka	15.051,78.761
+Ippachelma	19.298,78.226
+Ippadi	12.905,77.087
+Ippagaruvu	18.009,82.922
+Ippaguda	18.734,83.850
+Ippagudem	17.767,79.375;18.455,80.504;17.883,81.378
+Ippagundam Vagu	16.034,78.883
+Ippagunta	15.227,79.784;13.415,79.568
+Ippaipalle	16.998,77.899
+Ippakanta Vagu	18.622,80.451
+Ippakunta	16.426,78.550
+Ippal Navegaon	19.413,79.283
+Ippala Gadda	18.220,80.156
+Ippala Thanda	17.981,79.918;17.603,80.514
+Ippalachelaka	17.688,80.470
+Ippalachenu	13.970,79.898
+Ippalagadda	17.913,80.346
+Ippalagadda Thanda	17.600,78.167
+Ippalaguda	17.783,78.707;19.329,79.940
+Ippalagudem	17.500,79.175
+Ippalagudivalasa	18.447,83.062
+Ippalapadu	17.208,81.300
+Ippalapalle	16.674,77.969;16.354,79.072;16.981,78.285;16.684,78.203
+Ippalapalli	18.164,79.636;16.684,78.202;16.673,77.969;18.358,79.606;16.354,79.072
+Ippalapalli Tanda	16.697,78.207
+Ippalapally	18.359,79.603;18.634,79.845;18.591,79.659
+Ippalavalasa	18.929,83.494;18.695,83.397;18.342,83.498;18.361,83.245;18.492,83.009;18.314,83.169
+Ippalavanipalem	17.770,83.164
+Ippalavaram	12.807,78.482
+Ippalguda	17.782,78.706
+Ippalgudem	17.188,79.475
+Ippalpalli	18.470,79.521
+Ippalpalli Tanda	16.973,78.281
+Ippalvalasa	18.929,83.494
+Ippamanuguda	18.834,83.838;18.771,83.691;18.839,83.789
+Ippamanupattada	13.582,79.492
+Ippamthangalam	13.415,79.568
+Ippanapadu	16.904,81.923
+Ippapadu	16.760,78.471
+Ippapalli	16.998,77.899;18.671,78.684
+Ippapenta	14.387,78.822
+Ippapudi	14.102,80.022
+Ipparti	17.148,79.027
+Ippatam	16.438,80.615
+Ippatla	14.432,78.179
+Ippatur	16.882,78.088
+Ippavalasa	18.513,83.050;18.398,83.181
+Ippemaradoddi	12.735,77.193
+Ippemaradpalya	12.967,77.238
+Ippepalle	17.640,77.503
+Ipperu	14.777,77.425
+Ippikop	14.826,75.556
+Ippili	18.248,83.962
+Ipppanapalli	17.855,80.462
+Ippugalale	12.800,75.937
+Ippuru	17.500,81.379
+Ipra	15.403,76.552
+Ipuru	16.221,80.786;16.230,79.775;14.249,80.052
+Ipurupalem	15.849,80.387

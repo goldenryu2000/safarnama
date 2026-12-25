@@ -1,0 +1,173 @@
+UGVCL residential colony	23.612,72.400
+Ug Palem	16.879,81.768
+Ugabhad	26.201,80.958
+Ugadechiwadi	18.818,76.832
+Ugadiguda	19.213,83.858
+Ugah	23.434,76.641
+Ugahni	24.856,83.788
+Ugai	25.929,75.137
+Ugai ka Pura	25.420,82.497
+Ugain	25.984,83.010;25.929,75.136
+Ugaini	27.941,79.166
+Ugaipur	26.178,82.060;25.938,81.787;25.816,81.982
+Ugala	19.986,76.168;30.192,76.980
+Ugalan	29.163,76.258
+Ugalawata	15.971,75.542
+Ugalebail	14.936,74.616
+Ugali Kenal Delodar	21.527,69.877
+Ugaliya	29.635,79.280
+Ugaliya Aswal	29.626,79.283
+Ugaliya Bist	29.625,79.275
+Ugalnagaigaripalli	13.772,77.833
+Ugalvat	15.971,75.542
+Ugalwala	30.540,77.214
+Ugamedi	21.999,71.647
+Ugamkheri	22.959,75.854
+Ugamna Para	22.882,74.361
+Ugamnapara	23.242,74.671
+Ugampeta	18.151,82.695;18.859,83.554
+Ugan	31.304,77.670
+Ugan Bigha	25.338,85.241
+Ugan Khera	25.936,75.110
+Ugana	30.520,76.537
+Uganavadi	13.237,77.665
+Uganawadi	13.239,77.657
+Uganda	9.533,76.780
+Ugandanpatti	8.822,77.610
+Ugane	13.068,76.015
+Uganedahundi	11.862,76.848
+Uganekatte	13.933,76.215
+Uganeya	12.023,76.506
+Uganhalli	12.656,77.287
+Ugani	30.539,76.547;13.185,78.570
+Uganikatte	13.933,76.215
+Uganimulai	11.871,77.230
+Uganiya	12.200,77.167
+Uganiyam	12.200,77.167;12.198,77.599
+Uganpalli	16.312,77.504
+Uganpur	28.076,79.423;28.368,79.517;28.235,79.564
+Uganpur Bisalpur	28.493,79.898
+Uganpur Marauri	28.212,79.759
+Uganpura	26.873,78.617
+Uganthanayagankudikadu	11.292,79.192
+Uganur	17.215,77.572
+Uganvadi	13.236,77.666
+Uganwan	25.132,85.656
+Ugaon	20.130,74.129
+Ugapur	25.532,82.193;25.466,83.111;25.701,82.597;25.471,82.644;25.296,82.564;25.768,81.498
+Ugar	24.011,77.809
+Ugar Aulakh	31.797,74.768
+Ugar Bigha	24.972,84.137
+Ugara	30.308,76.802
+Ugara Budruk	16.649,74.796
+Ugara Khurd	16.648,74.818
+Ugaragola	15.748,75.176
+Ugarakhoda	15.629,74.767
+Ugarampalle	14.008,77.819
+Ugargol	15.747,75.175
+Ugariyawas	26.678,76.004
+Ugarkhod	15.628,74.768
+Ugarmal	21.999,83.849
+Ugarpur	27.355,79.532;27.490,79.594;25.159,78.556;27.538,79.478;28.549,78.411;27.254,79.359
+Ugarpur Sultan Patti	27.228,79.450
+Ugarpura	24.332,76.631
+Ugarsain	27.350,81.995
+Ugarsain Park	28.620,76.985
+Ugarsen Chhapra	26.223,84.145
+Ugarsen Park	28.617,76.988
+Ugarsenpatti	25.959,82.454
+Ugarsenpur	25.574,82.175;25.076,83.934;25.265,82.461;26.716,82.671;25.738,84.251
+Ugarvai	18.332,78.386
+Ugativandlapalle	15.054,79.154
+Ugawa	26.650,70.959
+Ugawas	26.817,76.187
+Ugayanur	11.015,77.358
+Ugdevasti	19.613,74.724
+Ugdiwara	22.131,79.977
+Ugedi	23.465,69.139
+Ugen	25.807,75.777
+Ugena	24.365,76.622
+Ugendi Khera	30.873,77.920
+Ugeng	28.609,95.029
+Ugeni	24.369,76.625
+Ugeri	25.973,70.669
+Ugetara	21.108,81.861
+Uggampalli	17.494,79.868
+Uggehalli	13.059,75.664
+Uggi	31.214,75.433
+Uggihalli	13.055,75.661
+Ugginakeri	15.251,75.036;15.019,74.963
+Ugginapalem	17.647,82.897
+Ugginavalasa	17.943,83.062
+Ugginkeri	15.251,75.036
+Uggireddy Palle	14.000,77.926
+Uggoke	30.380,75.422;30.651,75.141
+Uggrawai	18.331,78.387
+Ughai	27.469,78.084
+Ughaiti	28.230,78.809
+Ughanpur	28.594,78.734
+Ughara	26.056,86.001
+Ugharpur	26.585,82.120;26.707,82.172;26.266,82.187;26.354,82.379;26.277,82.363
+Ugharwa	27.742,81.551
+Ughauli	27.749,79.324
+Ughdewadi P	18.818,76.832
+Ughe Ka Par	25.631,70.783
+Ughra	21.682,81.491
+Ughrasi Chak	26.056,78.465
+Ugi	20.847,84.880
+Ugia	19.986,76.168
+Ugilewadi	18.675,76.868
+Uginahalli	12.799,76.387
+Ugini	13.185,78.571
+Ugipur	17.296,77.456
+Ugla Ka Pura	26.155,78.321
+Uglad	29.328,79.755
+Ugli	23.448,76.808;22.260,80.063
+Ugliyasim	29.927,79.210
+Ugliyatanda	29.690,79.028
+Ugmagoyyi	18.050,82.660
+Ugmir	30.980,77.974
+Ugna	25.436,84.464
+Ugnehundi	11.861,76.849
+Ugni Chak	24.929,86.187
+Ugoke	30.013,76.169;30.906,74.752;30.380,75.423
+Ugoke Nawan	30.900,74.751
+Ugoki	30.651,75.141
+Ugoni Dhani	26.301,72.785
+Ugpur	25.228,80.449
+Ugra	24.949,84.185;27.721,81.907;23.636,83.768;23.350,84.662
+Ugra Purwa	27.227,79.893
+Ugrach	30.700,77.513
+Ugrahan	30.050,75.766
+Ugrakheri	29.378,77.009
+Ugrali	30.109,80.258
+Ugran	24.226,74.917;32.599,76.119
+Ugranahalli	13.170,76.347;13.557,77.088
+Ugranampalle	13.322,79.187
+Ugranampalli	13.855,78.034;13.322,79.188
+Ugranibottu	13.431,75.077
+Ugraniguthu	12.848,75.514
+Ugranipeta	18.809,84.498
+Ugrapur	26.296,79.326;27.226,79.625;26.642,80.846
+Ugrapura	24.732,76.689
+Ugrapuram	11.238,76.028
+Ugrarampalli	14.008,77.819
+Ugras	26.967,72.097;26.858,75.403;27.212,75.654
+Ugras Karmani	26.946,72.115
+Ugratara Temple hill	19.395,84.937
+Ugrawala	29.392,78.256
+Ugrech	30.700,77.513
+Ugremane	14.560,74.884
+Ugrepalle	13.953,77.208
+Ugrepalli	13.953,77.208
+Ugrewal	31.909,75.139
+Ugri	27.718,81.907
+Ugriyawas	26.541,76.282
+Ugta	20.498,73.264
+Ugu	26.797,80.322;33.880,77.771
+Uguem	15.231,74.182;15.753,73.836
+Uguluvani	13.568,75.421
+Ugumudi	13.713,79.900
+Uguni Dhani	26.978,75.640
+Ugvcl	23.836,71.609
+Ugwa	20.805,76.989

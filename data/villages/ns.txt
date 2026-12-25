@@ -1,0 +1,10 @@
+NS Hospital	8.879,76.640
+NSIC	23.041,72.568
+NSP camp	17.259,80.148
+NSS Karayogam Building	9.420,76.860
+Nsdirpur	28.048,78.838
+Nsenlwa	25.470,93.463
+Nsong	25.349,93.553
+Nsp Colony	16.800,79.613
+Nsung	25.323,93.556
+Nsunyu	25.980,94.235

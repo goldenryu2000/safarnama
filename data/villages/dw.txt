@@ -1,0 +1,104 @@
+Dwaldhar	30.194,78.322
+Dwali	29.689,80.405;30.177,79.995
+Dwalisera	29.700,80.377
+Dwanari	31.139,77.590
+Dwanpara	21.943,84.126
+Dwar	30.740,77.927;25.225,73.556
+Dwar Ghat	24.293,81.347
+Dwar Nala	25.847,76.567
+Dwara	30.320,79.199;32.863,76.180;30.324,78.136
+Dwaraganahalli	13.536,77.551
+Dwaragudi	19.580,83.440
+Dwarahat	29.776,79.431
+Dwarak Khal	30.654,79.141
+Dwaraka	15.968,81.043;13.729,78.797;18.983,79.107;11.758,76.006
+Dwaraka Nagar	16.438,77.881;14.445,78.628;17.256,80.153;17.729,83.309
+Dwaraka Nala	18.026,76.402
+Dwaraka Tirumala	16.955,81.257
+Dwarakacharla	15.338,78.975
+Dwarakacherla	15.338,78.975
+Dwarakanagaram	15.506,78.544
+Dwarakapadu	15.931,80.045
+Dwarakapet	18.428,79.607
+Dwarakapuram	13.261,79.037;18.640,84.118;15.931,80.045
+Dwarakapuri	16.469,79.368
+Dwarakhal	30.655,79.144
+Dwarakpur	27.426,76.755
+Dwarakrida	19.555,83.445
+Dwaranahalli	13.143,76.719
+Dwaranahalu	13.676,75.836
+Dwaranakunte	14.006,76.862
+Dwarapalli	13.664,78.061
+Dwarapudi	16.930,81.929;18.140,83.371
+Dwarapur	27.433,76.289
+Dwarapura	26.985,76.523
+Dwarapureddipalem	18.083,83.493
+Dwarapusari Vagu	16.208,79.166
+Dwarasuni	18.673,82.931
+Dwarband	24.633,92.710
+Dwarbandh	21.234,85.092
+Dwarch	31.396,77.538
+Dwarekere	12.413,76.164
+Dwarekere Koppal	12.406,76.161
+Dwargaon	20.390,85.103
+Dwargarh	30.530,78.057
+Dwarhata	22.791,88.063
+Dwari	24.480,80.061;29.907,80.023;29.427,79.913;29.697,78.927;31.494,77.666;30.805,78.620;32.728,76.263;24.536,81.623;29.751,79.851
+Dwari Khek	32.950,75.442
+Dwari River	30.626,79.328
+Dwari Soru	20.262,84.048
+Dwariamba Ghat	23.529,83.669
+Dwarika	25.779,81.978
+Dwarika City	29.449,77.728
+Dwarika Jot	27.081,83.044
+Dwarika Purwa	26.239,79.758
+Dwarika ka Dera	25.442,83.958
+Dwarikaganj	26.338,82.113
+Dwarikapur	27.750,78.110;25.985,85.616
+Dwarikapura	27.649,76.033
+Dwarikhal	29.930,78.635;30.346,78.894
+Dwariknagar	21.720,88.264
+Dwarka	19.993,73.803;22.242,68.967;25.297,78.207;28.601,77.043;28.590,75.891
+Dwarka Beach	22.237,68.963
+Dwarka Bigha	25.391,85.538
+Dwarka Chak	26.967,82.673;24.648,84.947
+Dwarka Nadi	23.733,88.181;24.147,88.000
+Dwarka Nagar	17.002,73.373;18.587,77.000
+Dwarka Parshad	27.541,81.449
+Dwarka Patti	26.299,83.496
+Dwarka Purwa	27.029,82.457
+Dwarka Scenic Point	22.235,68.965
+Dwarka Sector-3	28.608,77.040
+Dwarka Singh	26.133,82.171
+Dwarkaganj	26.350,82.100
+Dwarkagarh	26.139,78.379
+Dwarkanath Colony	20.906,77.764
+Dwarkanath Khera	26.484,80.976
+Dwarkapatti	25.265,82.541
+Dwarkapet	17.918,79.898
+Dwarkapur	30.005,76.210;27.753,78.105;27.746,78.827;27.142,79.630;27.208,78.494;27.089,79.132;27.170,79.228;25.892,82.057;25.234,82.637;26.300,81.863;26.011,81.013;26.696,81.612;26.635,82.287;25.885,83.409;26.132,83.242;25.762,85.716
+Dwarkapur Auraiya	26.458,79.476
+Dwarkapur Mafi	27.138,82.899
+Dwarkapur Phaphund	26.584,79.459
+Dwarkapur Suketi	27.498,77.137
+Dwarkapur ki Dhani	27.092,75.687
+Dwarkapuri	26.472,75.487;29.294,78.169;29.532,78.169;29.059,77.688
+Dwarkapurwa	27.804,81.339
+Dwarkeswar River	22.672,87.779
+Dwarkhil	30.091,78.764
+Dwarkholi	29.955,79.605
+Dwarki Purwa	26.976,81.492
+Dwarkpur	27.426,76.755
+Dwarsa	31.405,77.681
+Dwarsu	31.240,77.106
+Dwarsunri	21.505,85.600
+Dwarsyun	29.653,79.531
+Dwartara	20.881,82.125
+Dwaru	31.817,76.922
+Dwasi	31.321,77.151;25.346,79.577
+Dwdiakanagaram	14.756,78.717
+Dwila Malla	29.972,78.943
+Dwila Talla	29.966,78.944
+Dwing	30.489,79.462
+dwara	30.323,78.132
+dwarkhil	30.089,78.763

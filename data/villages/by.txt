@@ -1,0 +1,191 @@
+By Pass	23.859,85.044
+Byaba	12.942,75.980
+Byadabele	13.025,78.151
+Byadagaru	13.339,75.407
+Byadagere	12.843,76.975;13.216,76.871;13.287,76.932
+Byadagi	14.672,75.486
+Byadagihala	17.153,76.275
+Byadagotta	12.510,75.934;12.783,75.899
+Byadamudlu	11.884,76.979
+Byadane	13.009,75.795
+Byadanur	14.078,77.213
+Byadanuru	14.078,77.214
+Byadara Hosahalli	13.981,75.638
+Byadarabilugali	12.474,76.068
+Byadarahalli	12.683,77.122;12.881,76.573;14.013,76.710;13.391,75.921;13.800,77.309;13.515,77.343;12.744,76.212;12.394,77.227;12.514,77.226;12.966,76.587;13.062,76.718;12.867,77.125;12.844,77.164;12.859,76.783;12.586,77.100;12.997,76.354;12.875,76.078;13.148,77.313;13.291,77.608;13.036,76.927;13.511,76.934;13.315,78.479;13.344,76.485;12.504,76.750;14.457,77.156
+Byadarahatti	14.205,76.358
+Byadarakoppa	14.130,75.177
+Byadarbilguli Koppal	12.474,76.068
+Byadarhalli	13.045,77.244;13.306,77.471;13.291,77.608;13.103,75.996;13.171,75.968;12.448,76.349;12.867,77.124;12.788,77.143;12.514,77.224;12.987,77.257
+Byadarkop	15.331,75.008
+Byadatimmana Koppal	12.437,76.647
+Byadehalli	13.152,77.231
+Byaderhalli	13.111,77.374;13.148,77.313;12.682,77.123
+Byadgi	14.673,75.487
+Byadgihal	17.160,76.275
+Byadhkhera	23.284,79.964
+Byadigera	13.770,77.121
+Byadigere	13.444,75.561
+Byadin Halla	12.971,75.767
+Byagadadenahalli	12.743,77.701
+Byagadahalli	13.354,75.739
+Byagadde	14.637,74.909
+Byagadehalli	13.585,76.001
+Byagadihalli	13.586,76.000
+Byagavadi	14.703,75.274
+Byagawata	15.997,76.891
+Byaharmadu	13.755,76.598
+Byahatti	15.447,75.204
+Byakaravalli	12.876,75.775
+Byakarvall	12.876,75.774
+Byakod	16.843,76.255;16.513,76.106
+Byakoda	16.512,76.105
+Byakodi	16.843,76.255
+Byakodu	13.987,74.811
+Byakuda	16.431,74.837
+Byalachinta	15.204,77.076
+Byaladahalli	14.438,75.780
+Byaladahalu	13.437,76.006
+Byaladakere	12.975,76.386;12.745,76.998;13.034,77.227;13.017,76.766;12.661,76.539
+Byaladalu	13.436,76.007
+Byalahalli	12.940,77.816;13.223,76.887;13.146,76.801;13.175,78.192;13.296,78.021;17.891,77.330;17.975,77.127
+Byalahalu	14.330,76.273;15.068,76.206
+Byalahunasi	14.944,75.702
+Byalahunisi	14.944,75.702
+Byalakere	13.438,76.617;13.034,77.226;13.112,77.525;13.245,76.188;12.836,76.888;13.001,76.911
+Byalakundi	15.103,76.405
+Byalakuppe	12.516,76.057
+Byalal	16.437,76.012;15.609,75.184
+Byalala	15.610,75.184
+Byalalu	12.892,77.376;12.599,77.340
+Byalaru	12.116,76.628
+Byalaru Hundi	12.039,76.629
+Byalavadagi	15.199,75.879
+Byalawadgi	15.199,75.879
+Byale	27.736,93.068
+Byalechinta	15.204,77.077
+Byalekere	13.245,76.188
+Byalguppe	11.761,76.815
+Byalhalli	13.101,77.643;12.978,77.908;12.940,77.816
+Byalihal	16.908,76.330
+Byalihala	15.907,76.318;15.756,76.139
+Byalkuppe	12.432,75.993
+Byaluru	12.116,76.628
+Byaluruhundi	12.039,76.629
+Byalya	13.650,77.308
+Byalyala	16.436,76.011
+Byampattiyur	12.306,78.211
+Byanadoddi	15.731,77.730
+Byanalli	14.944,74.980
+Byandaur	13.973,74.624
+Byangi	11.449,76.820
+Byani	24.414,77.696
+Byanimanti	27.035,78.400
+Byanna Devalam	14.523,78.912
+Byansghat	30.064,78.602
+Byansi	29.495,79.462
+Byaparipara	20.065,81.620
+Byappanahalli	13.072,77.720
+Byappanayakkanhalli	12.152,77.987
+Byaradahalli	12.447,76.348
+Byarahalli	13.362,75.650
+Byaram	18.594,79.952;19.134,79.704
+Byaramadu	13.755,76.598
+Byaravad	21.739,74.210
+Byare Hole	13.678,75.218
+Byareddipalle	14.156,78.428;14.103,78.698
+Byari	27.520,77.133
+Byas	30.507,77.551
+Byas Badaura	25.085,80.252
+Byas Bur	30.508,77.562
+Byas Shikhar	30.752,77.869
+Byasanagar	20.959,86.123
+Byasbarna	25.291,81.080
+Byasbavdi	25.344,75.596
+Byasheri	22.818,76.046
+Byasi	27.837,93.544;30.536,77.896;30.028,79.095
+Byasigaderi	15.072,76.160
+Byaskheri	24.778,76.613
+Byaskheria	27.382,78.755
+Byaspur	22.275,88.366
+Byaspura	26.027,79.329;25.277,79.581
+Byata	13.193,77.485;13.318,77.219
+Byata Jangal	25.328,78.800
+Byatagaranahalli	14.594,76.387
+Byatahalli	12.193,76.650
+Byatanala	14.668,75.231
+Byatanur	13.209,78.566
+Byatanuru	13.209,78.565
+ByatarayanaPura	12.952,77.540
+Byatarayanadoddi	12.816,77.551
+Byatarayanahalli	12.997,78.333;12.992,78.025;13.010,78.224;12.880,78.281
+Byatarayanakoppal	12.555,76.617
+Byatarayanapura	13.061,77.593
+Byatarayanpalya	13.356,77.306
+Byate	27.888,93.444
+Byategaranahalli	14.594,76.387
+Byathole	17.613,78.193;18.120,78.294
+Byathole Thanda	17.610,78.189
+Byatnal	14.656,75.219
+Byatrayanhalli	12.992,78.025
+Byauhai	27.759,77.799
+Byawara	22.679,77.750
+Byawara Kalan	23.941,76.529
+Byawra	23.254,77.731
+Byawra Mandu	23.647,76.434
+Bychapura	13.679,77.552;12.965,77.233
+Bychigeri	15.638,77.351
+Byculla	18.967,72.833
+Byculla East	18.974,72.837
+Byculla West	18.975,72.828
+Bydalapuram	18.604,83.992
+Bydarbilguli	12.469,76.076
+Bydrakoppalu	12.621,76.119
+Byduvalli	13.041,75.587
+Byenetivaripalem	14.944,80.013
+Byganhalli	13.414,77.991
+Bygehalli	17.529,76.153
+Bylahalli	13.169,77.681
+Bylakuppe	12.429,75.995
+Bylakuppe Tibetan Settlement	12.422,75.974
+Bylanarasapura	13.177,77.936
+Bylaveedhi	18.018,82.656
+Byllpidi	17.895,82.882
+Byluppala	15.639,77.501
+Bymari	22.107,92.872
+Byndoor	13.867,74.633
+Byodhihar	24.409,82.682
+Byohari	24.432,80.332
+Byoli Islamabad	25.002,80.298
+Byonchi	23.679,77.668
+Bypass Road Starting Road	23.170,81.499
+Byradevar Betta	12.706,77.369
+Byragulapadu	17.871,80.905
+Byrahalli	13.022,75.645
+Byrakkuppa	11.868,76.146
+Byramangala	12.749,77.422
+Byrambada	12.270,75.814
+Byrampalli	17.114,78.074
+Byran Hole	12.386,75.914
+Byranahalli	13.105,77.930;14.065,75.860
+Byranayakanahalli	13.395,77.703;14.518,76.272
+Byranpalya	12.979,77.238
+Byrapura	13.282,75.813;14.782,76.729;13.789,76.306
+Byrapuram	14.135,77.711;15.785,78.333
+Byrasandra	13.224,77.853;12.933,77.600
+Byrikatte	12.746,75.077
+Byrnihat	26.054,91.870
+Byse	13.694,75.113
+Byu Chhu	27.386,88.750
+Byukhi	30.566,79.179
+Byung	30.561,79.065;30.560,79.154
+Byungadh	30.557,79.157
+Byunkhi	30.567,79.092
+Byunthal	31.350,77.630
+Byura	29.248,79.653;29.268,79.544
+Byurar	29.301,79.731
+Byuri	31.317,77.889
+Byusala	27.395,88.776
+Byyannapeta	18.243,83.801
+byadi	31.376,77.158
+byali	29.887,78.769

@@ -1,0 +1,112 @@
+Nya Kangri	34.628,77.757
+Nyado	27.986,93.826
+Nyagal Chhoti	28.818,75.495
+Nyagaon	24.632,77.227
+Nyagzu	34.009,78.905
+Nyagzu (lower)	33.975,78.889
+Nyagzu outpost	33.975,78.879
+Nyahali	21.339,74.461
+Nyahalod	20.992,74.858
+Nyahalode	20.991,74.857
+Nyaharwani	20.992,79.958;20.984,79.839
+Nyaipur	25.495,83.895
+Nyaiyan	33.819,75.064
+Nyajupura	29.480,77.685
+Nyakenahalli	13.300,76.555
+Nyakkanal	9.140,76.525
+Nyakmikle	32.798,79.377
+Nyalabanda Thanda	16.892,77.656
+Nyalakosigi	15.848,77.225
+Nyalapogula	17.634,79.269
+Nyalata	17.350,78.106
+Nyalchami	30.383,78.793
+Nyalkal	17.847,77.661;18.636,78.096
+Nyalsu	30.617,79.007;30.615,79.101
+Nyalta	17.348,78.105
+Nyam Ki Dhani	27.326,75.315
+Nyama	27.810,74.782
+Nyamaddala	14.261,77.585
+Nyamadpur	27.094,77.228
+Nyamanahalli	12.646,76.681;12.859,76.162
+Nyamat Kheri	24.592,75.919
+Nyamathapur	16.980,78.439
+Nyamati	14.149,75.576
+Nyamatpur	27.474,77.108
+Nyamti	14.149,75.576
+Nyana	27.775,76.794;27.536,77.030
+Nyandry	24.206,77.073
+Nyanekatte	11.851,76.646
+Nyangali	28.645,75.307
+Nyanglengrude	27.194,92.004
+Nyantola	24.844,87.873
+Nyapin	27.752,93.395;27.719,93.375
+Nyara	26.180,74.668
+Nyarasar	27.458,73.044
+Nyarasi	14.446,74.977
+Nyare	28.371,93.557
+Nyaregadde	13.810,75.304
+Nyarma	34.040,77.678
+Nyarsi	14.446,74.977
+Nyasa	26.768,95.179
+Nyasargi	14.983,75.061
+Nyasia	26.779,95.203
+Nyati	30.471,78.996
+Nyauli	30.299,79.304
+Nyavanandi	18.607,78.472
+Nyayadagunte	14.140,77.057
+Nyayagere	13.706,76.970
+Nyayampalle	16.848,81.102
+Nyayampudi	17.409,82.691
+Nyayatarpu	12.927,75.265
+Nyazat	22.439,88.852
+Nye	34.275,77.298
+Nyegyi Kansang	27.937,92.666
+Nyemo Ralpa	34.147,77.383
+Nyerak Village Campsite	33.888,76.914
+Nyerak Waterfall	33.892,76.927
+Nyeraks Village Entrance	33.890,76.922
+Nyereng	28.957,94.901;28.936,95.009
+Nyering	28.936,95.010
+Nyerog Phulu	33.884,76.920
+Nyeying	28.491,94.418
+Nyhri Nadi	21.541,74.296
+Nyilung Lingmar Ngo Ri	32.603,79.306
+Nyimaling Kangri	33.845,77.581
+Nyimaling Maed	26.905,89.113
+Nyingri	34.232,79.081
+Nyingshingborang	26.850,91.126
+Nyinyem	26.297,94.931
+Nylesh	22.213,69.171
+Nyobia	27.886,93.291
+Nyoenpalingmaed	26.823,89.225
+Nyokong	28.919,95.027
+Nyokuriang	28.006,93.562
+Nyola	28.307,75.277
+Nyolakhi	29.081,74.444
+Nyoli	29.654,79.938
+Nyoli Kalan	29.186,75.625
+Nyoli Khurd	29.217,75.612
+Nyolo	27.901,93.308
+Nyoma	33.205,78.650
+Nyoma Rap	33.205,78.655
+Nyorak	28.111,94.690
+Nyorana	27.771,75.955
+Nyorang	31.784,78.364
+Nyori	27.848,93.555;31.237,77.365
+Nyoriya Husenpur	28.737,79.893
+Nyotha	27.164,77.161
+Nyoung	27.831,93.642
+Nyoya	27.805,93.540
+Nyug Pass	28.683,94.233
+Nyugalgaon	30.351,78.350
+Nyugaon	30.542,78.522
+Nyukmadong	27.433,92.133
+Nyuksaiu King	26.252,94.994
+Nyul	31.844,77.120
+Nyungstet	34.983,77.381
+Nyuongzung La	32.639,78.755
+Nyuri	27.689,92.204;31.191,77.379;30.693,78.127
+Nyuri Nala	24.839,83.697
+Nyusiri Gongma	33.304,76.840
+Nyusiri Yogma	33.317,76.853
+nyura	30.297,78.704

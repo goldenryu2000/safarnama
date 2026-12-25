@@ -1,0 +1,58 @@
+VYAPAR NAGAR	27.982,73.310
+Vyad	19.985,76.913
+Vyagreawaram	16.639,81.934
+Vyahad	21.129,78.878
+Vyahali	18.127,74.881
+Vyahari	20.505,77.755
+Vyahur	21.458,74.162
+Vyakaranala	15.929,76.422
+Vyakheri	24.611,74.205
+Vyalla	20.674,76.883
+Vyankatpur	19.729,79.684
+Vyankatraopeta M	19.368,79.992
+Vyankuchwadi	16.841,74.803
+Vyapakampalli	16.473,79.728
+Vyapakumpalle	16.473,79.729
+Vyapalapalle	13.842,78.194
+Vyapalapalli	13.528,78.264
+Vyaparla	16.041,78.050
+Vyara	21.112,73.396;23.340,69.419
+Vyas	30.765,77.304
+Vyas Baori	25.344,75.597
+Vyas Ka Pura	26.556,78.296
+Vyas Kheri	24.778,76.613
+Vyas cave	30.774,79.495
+Vyas ka Pura	26.556,78.296;26.648,78.519
+Vyasa Mallapura Tanda	14.876,75.863
+Vyasagondanahalli	14.493,76.253
+Vyasamallapuram	14.868,75.860
+Vyasana Tanda	14.757,75.905
+Vyasanakere	15.195,76.355
+Vyasapura Tanda	15.104,76.306
+Vyasapuram	14.904,77.166;13.104,79.733
+Vyasarajapura	12.257,76.906
+Vyasaramanpalya	12.942,77.230
+Vyasarpadi	13.113,80.259
+Vyasnagar	25.291,83.062
+Vyaspur	25.398,83.041;25.421,83.121
+Vyaspura	26.071,78.714
+Vyath Veth	33.545,75.234
+Vyatigiripalaiyam	13.746,79.962
+Vyaur	21.458,74.162
+Vyaval	21.519,74.319
+Vychannampalaiyam	11.334,76.986
+Vydyam Gundlapalli	14.636,76.934
+Vykuntapuram	16.928,79.693;18.481,83.873
+Vykuntarajupalle	14.034,78.806
+Vylambur	12.413,79.273
+Vylogam	10.403,78.693
+Vylongara	10.974,76.192
+Vyohary	24.432,80.332
+Vypin	9.967,76.250
+Vypin Island	10.083,76.217
+Vysyagondanahalli	14.495,76.273
+Vythiampet	11.208,79.624
+Vythiri	11.556,76.039
+Vyttila	9.967,76.318
+vyas	30.764,77.303
+vyashpur	25.857,81.424

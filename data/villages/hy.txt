@@ -1,0 +1,39 @@
+Hyadala	13.250,77.790
+Hyadalu	13.138,77.411
+Hyakanuru	12.136,76.908
+Hyalya	14.851,76.225
+Hyankhu	27.039,88.298
+Hyarada	14.820,75.779
+Hyaralagatta	13.530,76.178
+Hyaralaghatta	13.529,76.179
+Hyarambi	13.345,75.548
+Hyarane	12.911,76.099
+Hyargudde	13.092,75.589
+Hyat Wala	31.111,75.069
+Hyati	15.269,76.170
+Hybothpally	18.245,79.662
+Hydarpur	24.309,87.973
+Hydel	29.386,79.464
+Hydel Colony	24.526,83.030
+Hyderabad	17.669,77.590;17.361,78.474;35.660,75.501
+Hyderabad West	17.353,78.350
+Hyderguda	17.401,78.480;17.366,78.425
+Hyderpet	15.927,80.512
+Hyderpeta	15.927,80.513;18.847,78.935
+Hyderpora	34.040,74.793
+Hyderpur	17.307,78.818
+Hyderpuram	12.920,78.935
+Hydershahipet	17.389,79.981
+Hydershakote	17.366,78.391
+Hydla Puram	16.853,79.571
+Hydlapoor	17.712,77.867
+Hykonuru	15.701,77.544
+Hymia	33.655,78.008
+Hysodlu	12.060,75.930
+Hytarajpalli	18.511,79.226
+Hythabad Thanda	17.215,78.189
+Hyun	31.362,77.588;31.043,77.365
+Hyuna	30.209,79.320
+Hyundeyali	30.825,78.454
+Hyuni	30.648,77.770
+Hyunlagi	29.958,78.530

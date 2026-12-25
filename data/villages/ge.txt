@@ -1,0 +1,693 @@
+Geah	31.013,77.153
+Gean Khap	24.659,84.934
+Geandobh	25.972,87.745
+Gear	24.768,85.624
+Gebalsa Pir	23.272,70.699
+Gebaran Purwa	26.402,81.477
+Gebbe	32.062,78.370
+Gebbewar	34.228,74.217
+Gebiri	20.332,84.087
+Gebri	24.466,73.094
+Gechang	32.044,77.994
+Geching	28.715,94.295
+Geda	19.686,80.206
+Geda Barra	24.777,77.247;24.523,77.303
+Gedabangu	19.074,83.852
+Gedagera	15.606,76.075
+Gedal Barriya Muwara	23.115,73.320
+Gedaladangu	19.014,83.770
+Gedalandoddi	12.837,78.052
+Gedalapeta	18.406,83.719;18.554,83.628
+Gedalavanipalem	17.985,83.204
+Gedalhalli	13.313,77.108;13.029,77.577
+Gedanpalya	13.002,77.265
+Gedap	27.584,74.139
+Gedapalem	18.020,83.267
+Gedare	13.541,77.477
+Gedari	24.792,82.886
+Gedarikuppam	13.115,79.532
+Gedarlamidapalle	14.145,78.198
+Gedavanpalya	13.427,77.308
+Gedda Dongar	18.737,82.019
+Gedda Kancharam	18.338,83.650
+Gedda Tiruvada	18.781,83.576
+Geddada	16.484,81.888
+Geddadavaripalem	16.727,82.067
+Geddaguda	18.727,83.773;18.593,83.875
+Geddagunta	13.820,79.696
+Geddakindipalle	13.490,79.285
+Geddakola	18.711,83.730
+Geddakrindapalle	13.490,79.285
+Geddalagatti	14.806,76.495
+Geddalahalli	13.180,77.255;13.664,76.131
+Geddalahallipura	13.223,77.916
+Geddalamari	16.327,76.509;16.338,76.083
+Geddalamari Tanda	16.333,76.523
+Geddalapadu	18.989,84.575
+Geddalapadu Beach	18.476,84.256
+Geddalapdu	18.477,84.255
+Geddalapoluru	18.727,84.197
+Geddalehalli	13.184,75.917
+Geddalhalli	13.406,76.080;13.049,77.645
+Geddalpur	11.943,76.413
+Geddaluppi	18.681,83.334
+Geddampalaiyam	12.672,78.076
+Geddamvari Hpeta	16.521,81.944
+Geddamvaripalle	13.786,79.124
+Geddanapalle	16.583,82.174;17.204,82.154
+Geddanapalli	17.204,82.154
+Geddapalem	17.446,82.774
+Geddapalle	17.368,81.513
+Geddapalli	17.368,81.513
+Geddapeta	17.999,83.394;18.253,83.352
+Geddapuvalasa	18.419,83.600;18.292,83.516
+Geddavalasa	18.090,82.790;18.406,83.806;18.301,83.131
+Geddavanipeta	18.456,83.959
+Geddavidhi	18.811,84.435
+Geddayapeta	18.447,84.061
+Geddingia	20.188,84.419
+Gedduru	17.924,82.829
+Gede	23.486,88.783
+Gedelabanda	18.321,82.499
+Gedesal	11.718,77.183
+Gedgaon	20.045,81.334
+Gedhar	27.035,82.772
+Gedi	23.712,70.740;22.619,71.946
+Gedibuda	20.619,84.155
+Gedili Valsa	18.775,83.274
+Gedimakanahalli	12.989,78.458
+Geditanr	24.114,86.448
+Gediya	26.115,75.591
+Gediyaravalaa	18.461,83.120
+Gediyaravalasa	18.461,83.121
+Gedlahalli	13.182,77.267;13.126,77.341;13.302,76.467
+Gedlahallipur	13.216,77.894
+Gedlehalli	13.512,76.049;13.302,76.467
+Gedlihalli	13.511,76.048
+Gedliya	25.245,74.820
+Gedmenhalli	13.380,77.328
+Gedop	27.583,74.139
+Gedpalli	19.141,78.478
+Gedra	20.466,81.829
+Gedraha Maira	25.061,81.330
+Gedraha Majra	25.072,81.327
+Gedrajola	18.978,83.513
+Gedrapara	20.612,81.697
+Gedrapur	27.406,81.040
+Gedri	13.541,77.476;20.351,84.481
+Gedripaju	20.409,84.299
+Gedrisahi	20.538,84.725
+Gedum	22.958,85.021
+Gedupura	26.796,77.041
+Gedura	25.953,88.137
+Gedurha	24.365,81.705
+Gedurhawan	24.989,82.809
+Geduwa Nadi	25.388,81.084
+Geduwajot	27.569,82.755
+Geed Kheda	24.948,77.497
+Geeda Khera	24.668,74.396
+Geedam	18.453,81.677
+Geedawala	27.510,75.714
+Geedgarh	23.494,75.391;23.386,77.562
+Geedimakulapalli	12.830,78.510
+Geegasar	27.850,73.397
+Geegcha	24.883,76.838
+Geegchi	24.865,76.842
+Geejgarh	26.883,76.636
+Geejgarh Vihar	26.903,75.787
+Geela Ki Nangal	26.914,75.970
+Geelund	24.690,74.220
+Geengala	26.884,73.135
+Geeriya	25.196,74.118
+Geesiguda	19.179,79.147
+Geesugonda	17.968,79.697
+Geeta Colony	28.651,77.275
+Gega Ka Khera	25.256,74.915
+Gega ka Khera	25.152,74.371
+Gegal	26.555,74.766
+Gegana	32.683,76.113
+Gegang La	28.307,93.044
+Gegapur	25.217,77.106
+Gegas	25.448,74.452
+Gegason	26.059,80.907
+Gegason Khurd	26.058,80.914
+Gegda	23.619,85.318
+Geggilarallahalli	13.621,77.817
+Gegha	26.825,75.540
+Gegpura	25.063,74.335
+Gegra	21.989,81.420
+Gegua	25.816,74.894
+Gegwa	25.816,74.894
+Gehaipur	23.009,78.109
+Gehal	30.548,75.445
+Gehal Mazari	31.143,75.972
+Gehalgaon	22.032,76.589
+Gehalighat	25.554,87.425
+Gehalpur	23.585,78.634
+Gehani	31.322,77.222
+Gehani Gahi Syedan	33.275,74.024
+Gehanri	23.090,74.828
+Gehari	27.073,77.513
+Gehat	28.201,78.604
+Gehbat	26.488,78.940
+Gehda Kala	26.997,74.515
+Gehda Khurd	27.005,74.515
+Gehla	29.959,75.356;29.742,75.970;32.342,76.045
+Gehlab	28.035,77.279
+Gehlapur	27.417,82.176
+Gehlar	27.610,79.645;31.542,75.681
+Gehle	29.959,75.354
+Gehle Wala	29.853,75.106
+Gehlewal	30.843,76.220;30.946,75.879
+Gehlgaon	22.079,74.868
+Gehli	31.883,76.444
+Gehlon Sarsar	30.771,77.122
+Gehloni	25.596,77.581
+Gehlot Nagar	26.530,76.663
+Gehloton Ka Gurha	24.784,73.454
+Gehlour Ghati	24.879,85.239
+Gehna	29.449,79.674
+Gehnasiwar	20.262,82.007
+Gehnu Kheda	24.278,77.469
+Gehoon	25.789,71.351
+Gehoon Kheri	24.389,76.459
+Gehra	31.628,76.785;31.637,76.913;31.578,76.758;32.445,76.337;31.441,76.766
+Gehrana	27.496,78.480
+Gehri	30.729,77.968;31.509,74.662;31.513,76.800;31.644,76.833
+Gehri Bara Singh	30.127,75.161
+Gehri Buttar	30.096,74.878
+Gehru	33.329,75.099
+Gehtoli	25.916,77.567
+Gehu Khedi	23.483,77.822
+Gehuli	25.413,75.008
+Gehuma	25.971,87.528;25.809,87.717
+Gehumpodoro	18.890,82.037
+Gehun Khedi	23.944,76.641;24.173,77.100
+Gehun Khedi Khurd	23.535,77.085
+Gehun Kheri	24.923,76.403;23.943,76.641
+Gehunbarsa	21.540,78.013
+Gehundi	25.798,83.649
+Gehungaon Kalan	22.248,76.737
+Gehungaon Khurd	22.247,76.741
+Gehuni	24.884,85.283
+Gehunkhera	23.031,77.608;25.092,77.194;24.578,77.392;24.277,77.469
+Gehunkheri	24.681,76.959;24.388,76.460;24.173,77.100;23.482,77.821;24.923,76.404;22.888,75.630
+Gehunras	21.967,77.812;23.396,78.223
+Gehunras Bujurg	23.561,78.631
+Gehunras Khurd	23.639,78.632
+Gehunwapura	26.260,76.532
+Gehurkhedi	23.603,76.739
+Gehuwan Bhari	27.702,82.109
+Gehuwara	23.870,73.930
+Gei	33.287,75.478
+Geia	32.760,76.297
+Geibi	27.579,91.886
+Geinyale	10.567,92.533
+Gej Nadi	22.861,82.559
+Gejagahalli	12.249,76.651
+Gejah Talattulabad	28.524,77.386
+Gejalavaripalli	14.301,79.244
+Gejamunda	21.914,83.315
+Gejapati	15.721,74.624
+Gejeragaon	27.123,94.427
+Gejha	28.920,77.563
+Gejigewadi	17.378,75.156
+Gejinmane	14.620,74.738
+Gejjagalpalya	13.031,77.313
+Gejjaganahalli	12.168,76.840
+Gejjaganhalli	13.321,77.278
+Gejjagaraguppe	12.850,77.200
+Gejjagarakuppe	12.850,77.201
+Gejjagondanahalli	13.759,75.993
+Gejjaina Woddargudi	12.213,76.387
+Gejjalagatta	16.139,76.677
+Gejjalagere	12.570,77.000
+Gejjalampatti	10.699,78.049
+Gejjalanayakkanhalli	12.256,78.162
+Gejjalavandlapalle	13.677,78.171
+Gejjalavaripalle	14.985,79.549
+Gejjalnattam	12.003,77.404
+Gejjayyana Vaddaragudi	12.212,76.387
+Gejje Hosahalli	12.747,76.685
+Gejjebhavi	16.310,77.022
+Gejjegadahalli	13.246,77.499
+Gejjeganahalli	12.673,76.211
+Gejjegaranahalli	12.932,76.338
+Gejjegondanahalli	13.759,75.992
+Gejjehanakodu	12.634,75.860
+Gejjenahalli	13.988,75.541
+Gejjiganahalli	13.383,77.959;12.673,76.212;12.168,76.840
+Gejjiganhalli	13.382,77.959
+Gejjihalli	14.735,75.131;15.577,77.054
+Gejjihanakodu	12.637,75.852
+Gejjli	12.876,77.250
+Gejna	24.416,84.611;24.395,84.703
+Gejra	25.149,74.647
+Gejvi	24.433,73.331
+Gekar	28.735,94.283
+Gekaravalli	13.003,75.983;13.005,76.155
+Geku	28.424,95.088
+Gel	30.859,76.997
+Gel Pur	28.127,77.280
+Gela	16.000,74.031
+Gela Tanda	28.628,79.612
+Gelaguda	18.601,82.914;18.799,82.205
+Gelakhedi	23.577,75.743
+Gelan	23.539,73.775
+Gelana	23.969,76.161;24.230,75.894;24.110,75.723
+Gelani	24.216,75.906
+Gelar	22.828,74.523
+Gelar Bara	22.798,74.545
+Gelasamypalle	13.556,79.077
+Gelasar	27.250,74.681
+Gelashi	13.486,75.169
+Gelawas	25.799,72.819;26.065,72.778
+Gelbung	25.193,93.804
+Gelbungjang	24.141,93.840
+Gelda	22.918,69.605
+Geldhana	21.883,78.505
+Geldhung	30.900,79.797
+Gelealor	22.749,85.681
+Gelei Katni	20.927,85.294
+Geleki	26.804,94.701
+Gelemo	28.472,93.463
+Gelemo Camp	28.457,93.462
+Gelephu	26.870,90.486
+Gelewade	16.853,73.802
+GeleyaraBalaga	13.005,77.535
+Gelha Bigha	25.302,85.034
+Gelha Danri	27.243,83.189
+Gelhabari	26.269,87.456
+Gelhewala	30.079,77.756
+Gelhwa	24.410,83.624
+Geli	22.695,76.130
+Gelia	23.051,87.512
+Gelikal Vanka	12.305,77.735
+Gelikutta	19.735,83.471
+Gelinceniak	28.363,93.477
+Geling	29.146,94.981;27.160,88.274
+Gelingia	20.112,84.142
+Geliput	18.591,82.776
+Geljang	25.345,93.716;24.259,93.659;25.277,93.898
+Gellaguda	18.652,82.523
+Gellamitta	13.463,78.878
+Gellapalledinne	12.842,78.415
+Gellaputti	18.652,82.523
+Gellavada	17.856,81.830
+Gelling	29.135,94.978
+Gelmol	24.481,93.739
+Gelnel	25.214,93.815
+Gelngai	24.168,93.852
+Geloli	27.027,74.075
+Gelon	24.423,77.328
+Gelpur	23.160,77.670;28.061,76.833
+Gelrai Khurd	27.065,78.546
+Gelsamvaripalli	13.556,79.077
+Gelua	29.717,79.147;22.868,85.594
+Gelua Danda	29.716,79.145
+Gelwa Ki Dhani	27.655,72.277
+Gelwani	23.161,78.312
+Gelzang	24.258,93.661
+Gemallavarikatta	13.675,79.986
+Gemili	17.932,82.530
+Gemliawas	26.500,74.041
+Gemliyas	26.499,74.041
+Gemmelibaru	17.909,82.633
+Gemnayak Tanda	16.622,79.163
+Gemur	32.612,77.146
+Gemyanaik Thanda	16.174,78.414
+Gen	31.104,77.755
+Gen Bigha	25.028,84.749
+Gen Thimmaiah Rd	12.968,77.613
+Gena	29.205,79.723
+Genadhana	21.984,77.001
+Genadharpa	21.984,77.002
+Genadih	24.897,86.307
+Genaishakuni	14.062,75.028
+Genakapadu	18.899,84.555
+Genana	27.471,74.359
+Genapara	25.300,90.017
+Genatikatte	14.898,76.490
+Genbapuram	12.276,79.190
+Gencha	31.333,77.662
+Genchapara	18.653,81.337
+Genchwara	24.804,78.401
+Gend Purwa	27.734,81.893;26.900,81.952
+Gend Singh Khera	26.498,80.879
+Genda	21.901,74.266
+Genda Qabula	25.761,79.070
+Gendadih	24.628,85.209
+Gendagachh	26.439,88.466
+Gendagudi	19.611,83.701
+Gendakattedoddi	12.653,77.252
+Gendal Tal	24.672,79.197
+Gendali	20.303,84.575
+Gendalpoda	21.964,85.285
+Gendamau	26.513,79.858
+Gendapali	21.599,82.775
+Gendapura	25.757,76.296
+Gendarampura	26.083,74.400
+Gendatola	20.902,80.643
+Gendaura	24.875,78.604
+Gendawa	27.999,81.760
+Gendbra	29.205,77.440
+Gendegowdara Colony	12.144,76.349
+Gendehalli	13.184,75.758
+Gendehosahalli	12.386,76.811
+Gendekatte Doddi	12.653,77.250
+Gendemulanahundi	12.192,76.669
+Gender & Science Exhibit	19.042,72.928
+Gendhana	22.156,77.835
+Gendidhana	22.590,79.105
+Gendiganapalli	12.521,77.743
+Gendiganur	12.224,78.623
+Gendla	14.503,75.107
+Gendliya	25.247,74.820
+Gendna	32.491,76.173
+Gendoli Kalan	25.541,75.968
+Gendoli Khurd	25.546,75.988
+Gendoli Ki Jhonpariyan	25.541,76.030
+Gendra	24.087,84.565
+Gendra Bara	22.042,74.283
+Gendra Chota	22.031,74.292
+Gendra Khera	26.967,82.644
+Gendtoli	22.878,85.125
+Gendung	22.328,85.204
+Gendurbadi	20.197,84.498
+Genduri	25.779,80.951
+Gendwadih	24.470,85.653
+Gengachinnapalli	12.708,78.397
+Gengadi	11.640,76.322
+Gengaimuttanpatti	10.117,78.067
+Gengaiyadikuppam	13.284,80.200
+Gengalaparutti	12.037,78.106
+Gengampundi	12.396,79.455
+Gengandoddi	13.414,80.117
+Genganellur	12.875,78.991
+Gengankottai	12.129,78.213
+Gengaperampatti	12.307,78.543
+Gengapuram	12.691,77.933;13.128,79.489;12.363,79.400;11.371,77.653
+Gengaria	23.219,73.720
+Gengasamudram	12.922,78.874
+Gengasanikuppam	12.745,78.893
+Gengavaram	12.150,79.331;12.408,78.333
+Gengenda	20.201,84.620
+Gengimottur	13.091,79.525
+Genginayakkampatti	12.305,78.526
+Gengisettihalli	12.225,78.209
+Gengiyal Thanda	18.559,78.554
+Gengma Brodas	35.288,76.172
+Gengta Mafi	27.144,83.073
+Gengtipali	21.466,83.999
+Gengtung	27.315,93.194
+Gengupattu	12.146,79.160
+Gengutia	20.720,85.561;20.998,85.260
+Genharia	27.265,84.575
+Genhukheri	23.603,76.739
+Genhuras	23.534,78.259
+Geni	33.270,74.029
+Genikehal	15.374,76.839
+Genitikatta	14.898,76.490
+Genitola	21.339,80.393
+Geniya	25.000,74.609
+Genjana	24.504,84.610
+Genji	23.716,73.696;20.707,81.095
+Genmer	22.472,84.979
+Gennerahalli	13.015,78.377
+Genokhali	22.274,88.766
+Genoli	25.204,75.130
+Genpura	25.908,74.427
+Genpura Ka Bariya	25.901,74.430
+Genra Dhar	26.260,86.999
+Genre	24.280,84.653
+Gensi	27.843,94.625
+Genta	25.576,76.308
+Gentha	24.014,84.275
+Genthatola	23.713,84.234
+Genur	13.343,77.750
+Genwala	30.751,78.363;30.698,78.291
+Geobun	33.619,75.218
+Geola Bichla	29.625,79.053
+Geola Malla	29.623,79.056
+Geola Talla	29.629,79.053
+Geong	29.813,76.469
+Geongigarh	25.900,81.220
+Geonkhali	22.201,88.047
+Geonra	27.375,81.313
+Geonri	27.808,79.391
+Geonteya	27.826,79.398
+Geonti	27.911,79.285;27.854,79.414
+Geora	25.158,78.518
+Geora Kh	20.251,79.947
+Geora Lakhanpur	25.091,86.691
+Geora Sahroi	25.086,86.688
+Georai	19.263,75.750;19.890,75.667;19.786,75.292;19.506,75.088
+Georai Gungi	20.113,75.605
+Georai Kubri	19.939,75.545
+Georai Paiga	20.131,75.592
+Georai Shemi	20.240,75.567
+George	10.115,76.542
+George Everest House	30.459,78.023
+George Everest Peak	30.456,78.028
+George Town	13.092,80.282;25.451,81.856;14.689,77.592
+Georgegarh	20.911,82.823
+Georgepet	15.952,80.995
+Georgepeta	16.741,82.227;17.015,80.985
+Georgepur	31.267,75.240
+Georgepuram	16.922,81.143
+Geota	31.224,77.618
+Geota-di Khad	33.017,75.077
+Gepang Goh	32.486,77.203
+Gepen	27.931,94.252;27.917,94.138
+Gepiapur	26.827,79.250
+Gepra	26.348,77.766
+Gepri	26.356,77.760
+Ger	31.531,77.060
+Gera	32.326,76.540;31.979,75.777;25.155,84.331
+Gera tola	19.357,79.994
+Gerabara	24.523,77.303
+Geradad	12.598,76.336
+Geradada	12.598,76.336
+Geragi	24.368,85.777
+Geragoratoli	23.693,85.720
+Geragudem	19.328,79.940
+Gerahalli	13.461,77.721;13.420,77.141;12.844,77.246;12.506,77.349
+Gerahallidoddi	12.634,77.312
+Gerai	26.346,76.814;22.754,85.252
+Gerai Ki Guwari	26.358,76.823
+Geraiya	23.273,80.245
+Geraj	20.200,78.931
+Geraja	26.543,70.834
+Gerakoppa	14.391,75.203
+Geral	14.916,74.300;14.779,74.537
+Geramaradi	13.691,75.848
+Geramel	19.961,83.624;19.937,83.876
+Geramtola	20.217,80.456
+Geranga	19.403,83.990
+Gerangelli	19.791,83.493
+Geranja Nala	19.973,83.607
+Gerapaju	20.305,84.801
+Gerapara	22.259,81.627
+Geraput	19.328,83.417
+Gerar	26.647,82.828
+Gerari	26.209,87.596
+Gerasamudra	15.351,76.649
+Gerasanahalli	12.382,76.458
+Gerasbavi	12.752,78.336
+Gerasubari	12.772,78.348
+Gerasury	22.125,92.575
+Gerata	25.526,75.190
+Geratiganabele	12.679,77.735
+Gerbail	13.641,75.528
+Gerbani	21.695,82.783
+Gerda	22.480,84.995
+Gerdapalle	18.226,82.645
+Gere Thanda	16.782,79.596
+Gerebir	23.452,85.818
+Gereddigaripalle	13.844,78.584
+Geredi	20.498,84.818
+Geredih	23.124,85.737;22.798,85.600
+Geredonga	25.907,92.932
+Gerehni	24.274,78.369
+Gereki	26.812,93.170
+Geremai Nadi	20.458,85.249
+Gereman	31.277,77.682
+Gerempeta	16.728,82.296
+Gerenda	22.972,85.141;22.967,85.179
+Gerengapadar	19.448,83.730
+Gerengeli	20.416,84.218
+Gerenja	23.790,84.809
+Gerepanga	19.649,83.760
+Gereri	32.549,75.423
+Geresai	22.537,85.987
+Geresanahalli	12.382,76.458
+Gerethang	27.345,88.257
+Geretoli	22.785,84.932
+Gergal	13.633,75.241
+Gergamma Gudi	12.558,77.911
+Gergur	12.524,77.750
+Gerha	25.108,87.478;24.770,86.469
+Gerhalli	13.420,77.141;13.036,77.391;13.461,77.721;13.125,77.946;12.844,77.247;12.506,77.350
+Gerhatti	12.514,77.756;12.278,77.769
+Gerhewa	26.687,79.741
+Gerhlam	22.971,81.249
+Gerhu Kheda Gird	24.578,77.392
+Geri	30.280,79.566;24.243,80.331
+Geria	25.958,87.633
+Geriama	22.978,81.249
+Geridhana	22.156,77.836
+Gerigalapalle	13.156,79.250
+Gerigapalli	13.379,78.531;12.700,78.076
+Gerigereddipalya	13.717,78.088
+Gerigowdanpalya	12.971,77.023
+Geriguda	18.867,80.361;18.827,80.405;18.771,80.553
+Gerikepenta Gobbu	13.840,79.236
+Gerimardi	13.099,76.004
+Gerimari Chapori	26.428,92.025
+Geripatna	20.153,85.183
+Gerkhedi	23.347,76.739
+Gerkheri	24.334,76.524
+Gerki	25.852,87.599;26.112,87.552
+Gerkuppe	12.705,75.992
+Gerlapalle	13.635,79.057
+Gerlapalli	13.635,79.050
+Gerli	31.317,77.574
+Germalam	11.763,77.232;11.611,77.290
+Gernail Chanan Singh Ki Dhani	29.831,73.790
+Gernipalli	12.911,78.502
+Geroda	20.028,84.693
+Geroli	25.941,75.651
+Geropur Nala	25.356,79.290
+Gerora Tal	24.706,78.867
+Gerota	25.907,75.781;26.859,76.688
+Geroti	25.922,75.749
+Gerpalli	18.231,79.296
+Gerpura	13.075,77.928
+Gerra	21.178,83.115
+Gerrapara	18.864,80.365
+Gerreguda	19.333,79.927
+Gerreguda Kothaa	19.338,79.929
+Gerry	19.210,79.798
+Gersa	13.665,75.243
+Gersar	28.156,73.456
+Gersari	30.203,78.968
+Gersoppa	14.241,74.651
+Gerthi	31.238,77.093
+Gertiganpalli	12.679,77.734
+Geru	20.578,76.449;32.722,75.681
+Geru Khala	27.128,88.626
+Geru Khan	23.075,77.210
+Gerua	22.855,86.254;24.122,83.645;24.204,83.981;25.033,82.547;26.565,83.341;24.712,84.717;24.356,84.663;24.446,84.740;26.037,87.966;26.005,87.691
+Gerua Khurd	23.101,78.578
+Gerua Nadi	26.265,87.681;25.228,87.205;25.431,87.502
+Gerua Nala	22.951,82.773
+Gerua Parsaunan	26.550,83.362
+Gerua Pursanda	25.012,86.124
+Geruahi	24.917,82.505
+Geruani Nadi	23.750,83.553
+Geruari	24.530,81.478;24.726,81.642;25.404,85.613
+Gerudeo	22.496,78.091
+Gerugallu	13.605,75.267
+Gerugambakkam	13.002,80.138
+Gerugaon	20.578,76.449
+Gerughat	20.944,80.555
+Gerughati	21.393,75.346
+Geruha Nala	24.131,80.910
+Gerui	24.735,83.283;24.507,81.461;24.455,82.586
+Gerui Buzurg	27.054,83.201
+Gerui Khurd	27.060,83.205
+Gerukabari	26.486,90.694
+Gerukatte	13.081,74.804;12.953,75.264;12.745,74.903
+Gerukhadan	21.654,80.850
+Gerukoppa	14.391,75.203
+Gerukuppe	12.708,75.984
+Gerumaradahalli	13.649,77.688
+Gerupara	20.295,84.090
+Gerupura	13.075,77.927
+Geruputtu	18.654,82.708;18.574,82.705
+Gerur	30.139,79.518
+Gerurkan Hole	13.977,74.726
+Gerusoppa	14.243,74.653
+Gerusubayikottam	12.772,78.348
+Geruvari Kalan	24.531,81.541
+Geruvari Khurd	24.528,81.535
+Geruwa Nadi	26.573,86.430
+Geruwar	24.824,81.086
+Gervalli	13.704,75.205
+Gerwa	27.000,83.095
+Gerwa Khor	26.401,83.447
+Gerwani	22.299,82.835;21.999,83.376
+Gesar Gala	33.260,74.338
+Geshot Peak	35.146,74.405
+Gesigapalli	12.850,78.317
+Gesinghpur	27.424,79.132
+Geskapadar	20.366,84.083
+Gessada	18.987,83.512
+Gesupur	28.542,77.700;28.963,77.770;28.563,78.134
+Gesupur Bapawat	29.097,77.674
+Gesupur Baphawat	29.097,77.672
+Gesupur Janubi	28.935,78.015
+Gesupur Shimali	28.937,78.015
+Gesura	28.814,73.865
+Gesuwana Wanga	23.621,73.525
+Geswe	23.577,85.194
+Getalsud	23.445,85.546
+Getamunda	20.573,84.392
+Getaru	32.717,75.651
+Getatoli	22.941,85.242
+Getchella	18.976,83.165
+Getelbera	22.929,85.887
+Gethaura	25.688,87.709
+Gethia	29.358,79.489
+Gethiya	29.717,79.130
+Gethwa	26.155,82.577
+Gethyana	30.493,78.921
+Getipada	19.254,83.410;19.446,83.083
+Getlatu	23.421,85.409
+Getnamalli	13.380,80.094
+Getor	26.834,75.815
+Getruan	32.418,75.564
+Gettadakariyanahalli	12.046,78.078
+Gettalrevu	10.786,77.442
+Gettavadi	11.655,76.907
+Gette	28.686,95.009
+Gettibommapuram	8.589,77.895
+Gettichchevur	11.339,77.415
+Gettimallanpudur	10.633,76.964
+Gettuhalli	12.023,78.075
+Gettupatti	12.097,78.012
+Gettur	12.137,77.962;12.323,78.153;12.499,78.305
+Getupani	22.921,84.473
+Getuvalasa	18.273,83.031
+Geunlad	29.876,78.971
+Geura Khurd	20.251,79.947
+Gevande	18.289,73.581
+Gevara Nala	24.869,78.753
+Gevlari	24.288,79.227
+Gevra	22.351,82.546
+Gevra Buzurg	20.256,79.939
+Gevrai	19.628,76.379;19.264,75.750
+Gevraidedri	20.131,75.591
+Gevraisami	20.239,75.567
+Gewa	32.738,76.246
+Gewal Bigha	24.801,84.689
+Gewana	28.979,76.745
+Gewar	27.149,81.774
+Gewara	25.158,78.518;25.535,78.424
+Gewardha	20.628,80.149
+Gewardha Zamindari	20.650,80.455;20.791,80.523
+Gewarsar	27.759,73.927
+Gewas	31.175,77.828
+Geyan Bigha	25.001,85.299
+Geyan Khap	24.542,84.674
+Geyang	28.032,93.472
+Geyanpur	25.590,84.698
+Geyanpura	25.507,84.573
+Geyaspur	26.140,84.046
+Geydol Khurd	25.888,78.368
+Geygargaon	30.431,78.390
+gehunlad	29.874,78.971
+gen	31.105,77.753
+geonli	30.362,78.511
+gersari	30.201,78.968
+gewas	31.175,77.828

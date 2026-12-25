@@ -1,0 +1,202 @@
+VOC nagar	10.937,78.169
+Vobahatti	12.949,78.017
+Vobalapura	13.815,77.395;14.904,76.774;14.179,77.108
+Vobalapuram	14.550,76.167;15.186,78.115
+Vobalayyapalem	18.057,83.159
+Vobanhatti Agrahar	12.912,78.059
+Vobannanahalli	14.335,76.083;14.137,76.383
+Vobatti	13.016,78.090
+Vobavvanagatihalli	14.288,76.233
+Vobbanagunta	13.109,79.069
+Vobbanapalli	13.232,79.087
+Vobdenhalli	13.276,77.577
+Vobhalli	12.907,78.105
+Vobilavandlapalli	13.762,79.080
+Vobisettipalle	13.592,78.268
+Voblapur	18.359,78.910;13.431,77.155
+Voblapuram	18.333,78.777
+Vobulreddigaripalle	13.626,78.552
+Vodad	18.804,78.494
+Vodadara	18.996,83.473
+Vodadka	13.146,75.180
+Vodagallapadu	12.749,78.287
+Vodamale	13.179,75.355
+Voddageri	14.380,75.282
+Voddambal	12.251,76.219
+Voddanakhandriga	13.181,79.258
+Voddanamvaripalem	16.030,80.766
+Voddapalle	14.002,78.502;14.130,78.640;14.151,78.789;14.190,79.345;13.740,78.144;13.841,78.282;13.734,78.442;13.407,78.599;13.335,78.738;14.265,78.462;14.149,78.398;14.104,78.423;14.008,78.327;14.235,78.692;14.026,78.648
+Voddapalli	14.190,79.346;13.708,79.079;13.658,79.170
+Voddavandlapalle	13.967,78.001;13.808,78.284;14.166,78.359
+Voddavaripalle	14.072,78.166
+Voddedu	18.703,78.812
+Voddekhandrika	14.110,80.014;13.503,79.728;13.683,79.905
+Voddepalem	14.318,79.917;15.112,80.000;15.506,79.641;15.320,79.630;15.124,79.896;14.259,79.610;15.132,79.956
+Voddepalle	14.099,78.799;13.658,79.170;14.097,78.591;13.798,79.092;14.092,79.149;14.125,79.159;14.240,78.687;14.238,79.241;13.392,78.970;14.118,78.878;13.782,78.154;13.804,78.249;13.915,78.451;13.861,78.393;13.678,78.452;13.642,78.494;13.436,78.708;14.141,79.513
+Voddepalli	14.123,78.616;13.968,78.999;13.662,79.026;13.636,79.111
+Voddevanipalle	13.446,78.411
+Voddevantcheruvu	13.215,79.025
+Voddi palli	13.579,79.406
+Voddigudiselu	12.833,78.449
+Voddikadapalle	14.113,78.737
+Voddipaalem	13.845,79.818
+Voddipalle	14.111,79.526;14.150,78.845;13.787,78.998;13.593,78.353;14.261,78.623;14.123,78.616
+Voddipalli	13.287,78.464;12.734,78.341
+Voddivaripalle	14.103,78.367
+Voddu Gudem	17.568,80.234
+Voddu Ramavaram	17.546,80.771
+Vodduguda	19.227,79.781;19.368,83.385
+Voddugudem	17.591,80.574
+Vodduguntapalem	15.336,79.736
+Voddukinidi Thanda	16.919,77.661
+Voddumanupalle	14.391,78.392
+Voddupalli	13.589,79.096;13.506,79.141;13.232,79.000
+Vodduru	13.150,78.739
+Vodduvanka Thanda	13.959,78.432
+Voderahally	14.377,75.867
+Vodesalapadu	17.348,81.495
+Vodetamvandlapalli	14.265,79.232
+Vodetivaripalle	14.265,79.232
+Vodha	24.873,71.942
+Vodhar	20.400,78.105
+Vodhipadu	18.412,84.089
+Vodhra	19.417,83.677
+Vodiagunta	19.067,83.117
+Vodigalavandlapalle	13.671,78.302
+Vodilnala	12.958,75.257
+Vodlaguditippa	16.604,81.313
+Vodthala	18.372,79.761
+Vodulapeta	13.389,78.684
+Vodumudrapalle	13.810,78.148
+Vodupalle	14.289,78.132
+Vodurivandlagudem	16.499,81.283
+Voduru	14.065,79.862
+Vodyar	30.716,77.132
+Vogadgadda Thanda	18.387,77.990
+Vogaru Vagu	16.083,80.249;16.164,80.000
+Vogathuru	13.504,79.743
+Vogda	24.377,73.470
+Vogga	12.923,75.100
+Voggurapalle	13.234,79.278
+Vogguvaripalli	13.234,79.274
+Vogili	14.004,79.905
+Vogipalem	17.472,82.270
+Vogu	12.961,78.537
+Vogurti	17.480,82.266
+Voguru	14.458,79.242
+Vogurupadu	14.438,79.931
+Voil Singavaram	17.054,79.937
+Voilakunta Tanda	16.180,77.602
+Voildoruvu	14.093,80.114
+Vojalapalli	13.372,78.347
+Vojangal Gudde	12.978,75.399
+Vojenahalli	15.386,76.147
+Vojenkurki	13.426,77.286
+Vojimane	14.424,74.718
+Vokkalikoppa	14.608,74.399
+Vokra Ghati	18.777,83.065
+Vokyom	14.115,79.672
+Voladama	12.783,75.278
+Volagere Doddi	12.666,77.080
+Volantangal	12.893,79.415
+Volari	13.108,75.082
+Voldeon	15.327,74.162
+Volegerepura	13.112,77.873
+Voler	18.592,81.956
+Voletivaripalem	15.165,79.728
+Vollakolathu	11.049,76.747
+Volmadri	19.464,78.626
+Volsi	18.919,82.980
+Volvoi	15.494,74.014
+Vomaravalli	18.326,84.091
+Vomavayal	10.311,79.252
+Vombatkere	12.810,74.845
+Vommangi	17.259,82.223
+Vommi	18.158,83.556
+Vommopedda	18.763,83.679
+Vompolu	17.656,82.993
+Vondegaon	19.532,76.315
+Vondh	23.287,70.396
+Vondhada	23.341,70.403
+Vondrampadu	16.497,80.887
+Vondrojula	18.744,83.894
+Vondrubhangi	19.053,83.592
+Vondruguda	19.272,83.822;19.122,83.942
+Vongimalla	14.178,78.855
+Vongtsuvong	25.828,95.017
+Vongva	25.849,94.856
+Voni	18.911,77.990;18.606,83.630;18.631,83.765
+Voni Betta	12.392,75.252
+Vonija	18.307,83.228
+Voniker	14.664,74.752
+Vonkrada	18.953,83.860
+Vonnamvaripalem	15.282,79.954
+Vonriyapura	23.941,76.726
+Vontareddipalli	14.351,77.255
+Vonthadpala	18.339,78.971
+Vonti Gudiselu	17.571,80.215
+Vonti Koppal	12.322,76.632
+Vontiangadi	12.203,75.965
+Vontigaripalle	14.597,78.448
+Vontikonda	14.280,77.722
+Vontimamadipalli	17.877,79.546
+Vontimitta	14.396,79.026;13.500,78.574
+Vontimitta Rs	14.393,79.016
+Vontitadi Agraharam	18.087,83.392
+Vontivepamanupalle	15.211,79.022
+Vonvoliem	15.511,74.064
+Voobalu	18.132,82.903
+Vookondi	17.133,79.073
+Voolapadu	13.357,78.449
+Vooramadigapalle	13.869,78.884
+Vooruboyata Indlu	12.775,78.540
+Voosakonda	18.826,83.685
+Vootagedda	18.304,83.149
+Vootupalle	13.631,78.858
+Vopangi	18.790,83.745;18.872,83.640
+Vopari	25.719,73.806
+Vopdepalle	14.003,78.496
+Voppangi	18.290,83.941;18.872,83.640
+Vora Samni	21.790,72.885
+Voralgi	14.819,75.067
+Vorantangalgollalakuppam	13.292,79.633
+Vorata Betta	11.673,76.945
+Vordireddipalle	14.110,78.265
+Voredu	18.484,79.642
+Vorikondapalle	14.174,78.579
+Vorjing	28.342,94.402
+Vorkadi	12.761,74.925
+Vorkadi Kasba	12.766,74.936
+Vorkady	12.761,74.925
+Vorugantivaripalem	15.360,79.658
+Voruguntivandlapalli	13.642,79.110
+Vorupalli	14.280,79.709
+Vorupallirachapalem	14.267,79.709
+Votagada	17.615,83.072
+Votakki	14.185,74.758
+Votanhatti	12.394,77.879
+Votechar	12.872,75.316
+Votekaje	12.717,75.545
+Voteri	13.238,79.815
+Vothalapalli	18.774,79.735
+Votikunta Kottala	15.403,78.411
+Votila Thode	12.998,75.460
+Votinad	13.871,74.993
+Votivaripalli	13.107,79.009
+Votoli	15.674,74.437
+Vottipalli	16.938,78.878
+Vottiyod	8.279,77.272
+Vottuganahalli	13.335,75.633
+Vottuvapalaiyam	11.164,77.945
+Vouttuperiyan	10.308,77.719
+Vovale	18.976,73.063
+Vovar	22.959,69.860;22.931,69.562
+Vovdungi	18.328,72.986
+Vowal thoppur	11.816,77.896
+Vowalodachery	10.764,79.731
+Voyala	12.496,75.172
+Voyalanallur	13.086,80.071
+Voyalur	12.738,79.776
+Voyampalli Kotur	18.754,80.598
+Voyaras	18.527,81.552
+vote peak point	12.750,75.167

@@ -1,0 +1,141 @@
+Sainj|31.7709|77.3085|Himachal Pradesh
+Shangarh|31.7573|77.3771|Himachal Pradesh
+Jibhi|31.5923|77.3526|Himachal Pradesh
+Tosh|32.0144|77.4519|Himachal Pradesh
+Kasol|32.0104|77.3166|Himachal Pradesh
+Malana|32.0618|77.2600|Himachal Pradesh
+Chitkul|31.3518|78.4359|Himachal Pradesh
+Kalpa|31.5332|78.2498|Himachal Pradesh
+Gushaini|31.6373|77.4276|Himachal Pradesh
+Banjar|31.6372|77.3451|Himachal Pradesh
+Kaza|32.2244|78.0723|Himachal Pradesh
+Tabo|32.0940|78.3837|Himachal Pradesh
+Langza|32.2756|78.0858|Himachal Pradesh
+Hikkim|32.2472|78.0999|Himachal Pradesh
+Komic|32.2329|78.1099|Himachal Pradesh
+Sangla|31.4259|78.2637|Himachal Pradesh
+Reckong Peo|31.5399|78.2721|Himachal Pradesh
+Sarahan|31.5093|77.7930|Himachal Pradesh
+Narkanda|31.2548|77.4613|Himachal Pradesh
+Bir|32.0445|76.7255|Himachal Pradesh
+Barot|32.0377|76.8452|Himachal Pradesh
+Pulga|31.9952|77.4403|Himachal Pradesh
+Manikaran|32.0273|77.3464|Himachal Pradesh
+Naggar|32.1132|77.1640|Himachal Pradesh
+Keylong|32.5718|77.0281|Himachal Pradesh
+Sissu|32.4689|77.1323|Himachal Pradesh
+Jispa|32.6354|77.1768|Himachal Pradesh
+Chail|30.9689|77.1982|Himachal Pradesh
+Kasauli|30.8999|76.9620|Himachal Pradesh
+Dalhousie|32.5360|75.9797|Himachal Pradesh
+Khajjiar|32.5486|76.0597|Himachal Pradesh
+Nako|31.8814|78.6270|Himachal Pradesh
+Shoja|31.5600|77.3700|Himachal Pradesh
+Landour|30.4667|78.1000|Uttarakhand
+Chopta|30.4830|79.2010|Uttarakhand
+Munsiyari|30.0940|80.2400|Uttarakhand
+Auli|30.5378|79.5657|Uttarakhand
+Chakrata|30.7013|77.8703|Uttarakhand
+Kanatal|30.4153|78.3212|Uttarakhand
+Mukteshwar|29.4721|79.6480|Uttarakhand
+Binsar|29.6700|79.7099|Uttarakhand
+Kausani|29.3376|79.5048|Uttarakhand
+Lansdowne|29.8378|78.6818|Uttarakhand
+Harsil|31.0369|78.7506|Uttarakhand
+Gangotri|30.9944|78.9399|Uttarakhand
+Yamunotri|30.9992|78.4627|Uttarakhand
+Mana|30.7705|79.4959|Uttarakhand
+Sankri|31.0800|78.1800|Uttarakhand
+Dharali|31.0408|78.7815|Uttarakhand
+Diskit|34.5512|77.5507|Ladakh
+Turtuk|34.8447|76.8280|Ladakh
+Hanle|32.7716|78.9836|Ladakh
+Lamayuru|34.2827|76.7740|Ladakh
+Alchi|34.2236|77.1741|Ladakh
+Padum|33.4691|76.8782|Ladakh
+Sonamarg|34.3024|75.2966|Jammu and Kashmir
+Doodhpathri|33.8614|74.5672|Jammu and Kashmir
+Gurez|34.6346|74.7727|Jammu and Kashmir
+Yusmarg|33.8214|74.6677|Jammu and Kashmir
+Patnitop|33.0908|75.3264|Jammu and Kashmir
+Lachung|27.6897|88.7426|Sikkim
+Lachen|27.7306|88.5495|Sikkim
+Pelling|27.3004|88.2357|Sikkim
+Yuksom|27.3692|88.2185|Sikkim
+Ravangla|27.3051|88.3645|Sikkim
+Kalimpong|27.0703|88.4724|West Bengal
+Lava|27.0860|88.6605|West Bengal
+Sandakphu|27.1048|88.0015|West Bengal
+Mirik|26.8882|88.1888|West Bengal
+Mandarmani|21.6648|87.7053|West Bengal
+Dirang|27.3601|92.2412|Arunachal Pradesh
+Mechuka|28.5987|94.1336|Arunachal Pradesh
+Bomdila|27.2644|92.4207|Arunachal Pradesh
+Anini|28.7969|95.9045|Arunachal Pradesh
+Mawlynnong|25.2020|91.9155|Meghalaya
+Nongriat|25.2510|91.6714|Meghalaya
+Shnongpdeng|25.2076|92.0088|Meghalaya
+Mawphlang|25.4547|91.7588|Meghalaya
+Khonoma|25.6543|94.0220|Nagaland
+Haflong|25.1645|93.0176|Assam
+Kodaikanal|10.2337|77.4920|Tamil Nadu
+Kotagiri|11.4230|76.8658|Tamil Nadu
+Yercaud|11.7852|78.2075|Tamil Nadu
+Valparai|10.3280|76.9557|Tamil Nadu
+Dhanushkodi|9.1827|79.4101|Tamil Nadu
+Rameswaram|9.2845|79.3126|Tamil Nadu
+Tharangambadi|11.0299|79.8522|Tamil Nadu
+Poombarai|10.2571|77.4093|Tamil Nadu
+Vagamon|9.6886|76.9069|Kerala
+Thekkady|9.5805|77.1811|Kerala
+Kumarakom|9.5961|76.4305|Kerala
+Kovalam|8.3903|76.9785|Kerala
+Bekal|12.3957|75.0372|Kerala
+Athirappilly|10.2881|76.5585|Kerala
+Gokarna|14.5440|74.3184|Karnataka
+Agumbe|13.5085|75.0963|Karnataka
+Chikkamagaluru|13.3180|75.7739|Karnataka
+Sakleshpur|12.9434|75.7862|Karnataka
+Dandeli|15.2490|74.6236|Karnataka
+Kudremukh|13.2233|75.2527|Karnataka
+Badami|15.9204|75.6808|Karnataka
+Pattadakal|15.9503|75.8134|Karnataka
+Halebidu|13.2200|75.9900|Karnataka
+Arambol|15.6879|73.7056|Goa
+Anjuna|15.5851|73.7416|Goa
+Agonda|15.0411|73.9882|Goa
+Assagao|15.5981|73.7722|Goa
+Matheran|18.9902|73.2700|Maharashtra
+Tarkarli|16.0068|73.4918|Maharashtra
+Ganpatipule|17.1467|73.2698|Maharashtra
+Bhandardara|19.5551|73.7558|Maharashtra
+Panchgani|17.9240|73.7993|Maharashtra
+Alibag|18.6498|72.8765|Maharashtra
+Pushkar|26.4876|74.5578|Rajasthan
+Bundi|25.4416|75.6376|Rajasthan
+Mandawa|28.0558|75.1484|Rajasthan
+Khimsar|26.9800|73.4000|Rajasthan
+Osian|26.7272|72.9102|Rajasthan
+Dhordo|23.7585|69.5106|Gujarat
+Mandvi|22.8300|69.3500|Gujarat
+Saputara|20.5782|73.7464|Gujarat
+Dwarka|22.2425|68.9671|Gujarat
+Orchha|25.3529|78.6402|Madhya Pradesh
+Mandu|22.3473|75.3973|Madhya Pradesh
+Pachmarhi|22.4737|78.4361|Madhya Pradesh
+Maheshwar|22.1774|75.5874|Madhya Pradesh
+Omkareshwar|22.2430|76.1496|Madhya Pradesh
+Amarkantak|22.6705|81.7588|Madhya Pradesh
+Daringbadi|19.9082|84.1243|Odisha
+Gopalpur|19.2599|84.9052|Odisha
+Lambasingi|17.8182|82.4927|Andhra Pradesh
+Horsley Hills|13.6509|78.3965|Andhra Pradesh
+Lepakshi|13.8032|77.6097|Andhra Pradesh
+Tirthan Valley|31.6400|77.4000|Himachal Pradesh
+Rakchham|31.3900|78.3600|Himachal Pradesh
+Kheerganga|31.9900|77.5100|Himachal Pradesh
+Hunder|34.5800|77.4700|Ladakh
+Marari Beach|9.6000|76.3000|Kerala
+Murudeshwar|14.0940|74.4850|Karnataka
+Kaas Plateau|17.7200|73.8200|Maharashtra
+Malshej Ghat|19.3400|73.7800|Maharashtra

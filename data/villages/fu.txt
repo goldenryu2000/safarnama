@@ -1,0 +1,131 @@
+Fua	27.945,93.264
+Fuba	28.120,93.338
+Fubgaon	20.411,77.772
+Fudam	20.710,70.962
+Fugdipathar	19.707,79.133
+Fuka Girola	19.681,81.814
+Fukchung	32.040,78.042
+Fukemeta	21.325,80.352
+Fukeshwar	20.926,79.140
+Fukewadi	18.857,75.669
+Fukia Thar	25.555,73.905
+Fukimeta	21.325,80.353
+Fukkimeta	21.125,80.434
+Fukta	20.415,78.700
+Ful Amala	20.813,77.608
+Fula Ri Dhar	31.967,76.871
+Fulara	20.377,86.125
+Fularakot	29.442,79.848
+Fulari	25.035,79.828
+Fulay	23.438,68.750
+Fulay (Bhuj)	23.390,69.812
+Fulay (Nakhatrana)	23.529,69.303
+Fulay Attamru (Nakhatrana)	23.562,69.272
+Fulay Mota (Nakhatrana)	23.551,69.271
+Fulay Nana (Nakhatrana)	23.536,69.273
+Fulay Vandh	23.448,68.771;23.168,68.893
+Fulbari	25.949,89.554;21.972,85.007
+Fulbodi	20.075,80.210
+Fulchi	20.091,82.508
+Fulchur	21.435,80.209
+Fulchur Tola	21.440,80.199
+Fulchurpet	21.434,80.197
+Fuldeur	25.096,81.521
+Fulenagar	17.843,74.895;20.123,75.698
+Fulertal	24.790,93.028
+Fulgaondi	22.649,75.013
+Fulgondi	20.744,80.413
+Fulgundam	19.078,80.492
+Fulguntha	21.844,85.886
+Fulihari	21.767,85.161
+Fulimisir Ahirtola	25.661,84.088
+Fulipura	25.692,77.527
+Fuljar River	22.379,69.779
+Fuljhari Pahar	24.241,86.922
+Fulkam	21.999,85.760
+Fulkanda Camp	24.694,92.286
+Fulkumari	23.523,91.505
+Fullapada	20.439,85.097
+Fullu Khera	30.064,74.463
+Fulma	26.007,87.676
+Fulora	19.976,78.834
+Fulpad	18.606,81.406
+Fulpara	23.317,70.800
+Fulpara Attamri	23.319,70.792
+Fulpara Dakshini	23.306,70.797
+Fulpara Ugamru	23.322,70.808
+Fulpat	21.030,75.475
+Fulra	23.708,68.787
+Fulra Timbo	23.257,69.441
+Fulsangvi	19.126,75.568
+Fulsar	21.708,73.590
+Fulsare	21.379,74.154
+Fulsawangi	19.723,77.876
+Fulsewadi	18.591,76.948
+Fulshevra	19.866,75.071
+Fulsing Nagar	17.765,76.443
+Fulsing Tanda	19.335,77.751
+Fulsingnagar	19.877,77.658
+Fulsingnager	19.081,77.649
+Fultux	34.677,75.889
+Fulumari	20.097,77.560
+Fulwadi	17.811,76.204
+Fulwadi Tanda	19.118,77.747
+Fulwadi Tanda 2	17.815,76.193
+Fulwan	26.333,87.860
+Fulwari Bigha	24.639,85.408
+Fulzari	21.550,79.431;21.577,79.251;20.067,79.565
+Funda	20.883,81.360;19.886,83.053
+Fundaguda	19.154,82.933
+Funde	18.891,72.963
+Fundewadi	18.446,75.125
+Fundna Nala	22.734,78.076
+Funk Hill	13.129,75.265
+Funkatala	23.985,88.719
+Funsariya	25.001,75.291
+Funway	12.295,76.683
+Fupanagari	21.071,75.510
+Fupgaon	19.815,81.594
+Furaj	31.655,76.957
+Furak	28.130,93.245
+Furang	28.007,93.214
+Furbah peak	34.334,75.793
+Furdi Heti	19.768,79.728
+Furek	27.914,93.386
+Furfura Sharif	22.748,88.133
+Furkating	26.464,94.003
+Furoi Khera	25.008,80.440
+Furrala	25.114,80.538
+Fursat Purwa	26.165,81.303
+Fursatganj	26.257,81.411
+Fursatpur	25.834,84.969;26.742,84.021
+Fursodih	24.312,86.365
+Fursungi	18.473,73.979
+Fursuril	22.385,92.611
+Furtal	24.528,80.648
+Furtal kala	24.526,80.642
+Furtal khurd	24.523,80.640
+Furus	17.738,73.323
+Fusawali	26.184,78.478
+Futagaon Badni	15.119,75.545
+Futana	20.989,80.405
+Futana Mokasa	19.908,79.713
+Futanchandagaon	19.735,81.410
+Futara	21.414,79.533
+Futaundha	25.155,81.570
+Futbali pod Anji	20.122,78.283
+Futer Chakra-1	24.856,79.186
+Futer Chakra-2	24.860,79.180
+Futera	24.656,77.767
+Futera Alias Nayagaon	24.879,77.962;24.012,78.127
+Futisanko	23.745,87.947
+Futkel	18.543,80.895
+Futkiganj	26.237,81.685
+Futkipur	26.199,81.725
+Futsora	22.142,92.619
+Futtehpoor	25.564,88.340
+Futtepur	24.522,80.489
+Futwari	24.561,79.189
+Fuwara	30.749,77.105
+Fuxiang Shan	35.345,78.150
+fulnar	18.862,81.448

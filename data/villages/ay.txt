@@ -1,0 +1,496 @@
+Aya Nagar	28.472,77.133
+Ayabari rent	26.649,88.138
+Ayabatpalli	18.245,79.662
+Ayachit Mandir	21.147,79.113
+Ayadnagar Shumali	28.661,77.845
+Ayagarpalli	19.244,79.468
+Ayah	25.839,80.700;27.292,82.074
+Ayai	25.437,82.532
+Ayajapura	16.141,77.452
+Ayajpur	16.142,77.451
+Ayakalattur	12.991,79.934
+Ayakaliwadi	17.938,73.698
+Ayakkad	10.609,76.475
+Ayakkadu	10.088,76.609
+Ayakkarambalam	10.374,79.747;10.409,79.762
+Ayakkattur	11.231,77.954
+Ayakkurusshi	10.732,76.496
+Ayakkuttaipalaiyam	11.298,78.032
+Ayakod	8.346,77.299
+Ayakudi	10.450,77.552
+Ayakulam	13.012,79.052
+Ayal	13.045,79.460
+Ayalampedu	13.128,79.477
+Ayalapalem	15.676,79.803
+Ayalapur	18.430,80.223
+Ayalapuram	18.451,80.251
+Ayalcheri	13.093,80.086;13.223,80.105
+Ayali Kalan	30.894,75.760
+Ayali Khurd	30.918,75.772
+Ayalki	29.569,75.493
+Ayalpatti	9.069,77.613;11.542,78.348
+Ayalpatti Ghat	11.510,78.343
+Ayalur	13.162,79.984;11.406,77.402
+Ayalur Mitta	15.447,78.513
+Ayalurivaripalle	15.153,79.174
+Ayaluru	15.444,78.521
+Ayam	10.001,76.705
+Ayamachcheri	12.871,79.860
+Ayamapudur	12.109,79.056
+Ayamarathur	11.627,77.928
+Ayambadi	12.017,78.834
+Ayambare	12.428,75.093
+Ayamkara	10.005,76.691
+Ayamkudi	9.750,76.473
+Ayamkudy	9.748,76.478
+Ayampudur	11.278,78.067
+Ayan	31.012,77.166;22.726,88.142
+Ayan Nachiyarkoil	9.461,77.655
+Ayana	23.620,75.000;25.445,76.440;26.461,79.345
+Ayana Nala	26.482,79.271
+Ayanada	18.045,83.396
+Ayanallur	13.406,80.185
+Ayanallurkandigai	13.412,80.180
+Ayanambakkam	13.079,80.149;13.319,79.651
+Ayanampalaiyam	11.963,79.482
+Ayananura	15.841,77.015
+Ayanarpathu Theru	10.627,79.759
+Ayanathur	11.170,79.171
+Ayanavaram	13.095,80.235
+Ayanavedu	13.192,79.187
+Ayanavelikulangara Kesavapuram	9.036,76.537
+Ayanavelikulangara Tekku	9.038,76.528
+Ayanavelikulangara Vadakku	9.043,76.523
+Ayanayakkanur	11.437,77.593
+Ayancheri	11.626,75.675
+Ayandur	11.966,79.340
+Ayaneri	8.572,77.684
+Ayang Leyak	27.521,92.821
+Ayangudi	11.217,79.538;10.227,79.110;10.238,78.819
+Ayangudipallam	11.307,79.714
+Ayangudippatti	10.528,78.707
+Ayani	25.426,76.395
+Ayanikattukonam	8.824,76.821
+Ayanikkad	10.889,76.120;10.537,76.127
+Ayanikkadu	11.131,75.966
+Ayanikkod	11.144,76.230
+Ayanjikonam	8.723,76.746
+Ayankadavu	12.444,75.095
+Ayankalam	10.842,75.996
+Ayankapura	20.936,77.784
+Ayankollankondan	9.406,77.519
+Ayanllur	13.406,80.186
+Ayannan Kattu Valavu	11.793,78.011
+Ayannoor	12.276,75.352
+Ayanpappakudi	9.879,78.115
+Ayanpuramdoddi	12.472,77.751
+Ayanputhur	10.726,78.739
+Ayansuthamalli	11.009,79.045
+Ayanthathanur	11.334,79.185
+Ayanur	14.010,75.437;14.149,75.704
+Ayanuru	14.011,75.437
+Ayapakkam	13.103,80.133
+Ayaparambu	9.324,76.443
+Ayaparampu	9.318,76.444
+Ayapedu	13.106,79.493
+Ayappa Layout	12.954,77.703
+Ayappadi	11.007,79.806;12.901,79.511
+Ayappadikulam	8.367,77.786
+Ayappagaripalli	13.438,79.071
+Ayappakkam	12.506,80.113
+Ayappanahalli	12.559,76.399
+Ayappankandam	9.106,76.898
+Ayappapalem	17.418,82.742
+Ayapur	26.055,81.595
+Ayapura	26.867,77.860
+Ayapuram	9.089,77.683
+Ayar	27.485,78.850;25.766,82.390;25.440,82.955
+Ayar Kotha	24.976,84.238
+Ayar Mundar	29.392,79.644
+Ayara	25.213,78.925
+Ayara Lohia	26.850,79.125
+Ayarabidu	12.351,76.001
+Ayarahalli	12.403,76.445;12.210,76.734;13.173,76.799;12.914,76.585
+Ayarapalaiyam	11.045,77.357
+Ayari	27.626,80.102
+Ayarkhali	29.997,79.699
+Ayarkkunnam	9.636,76.606
+Ayarkulam	8.515,77.743
+Ayarmoin Nar	33.708,75.646
+Ayarmundan	29.392,79.642
+Ayarppattinatham	9.069,77.613
+Ayartoli	29.932,79.623
+Ayas	24.252,87.781
+Ayatan	20.695,86.725
+Ayatanahalli	12.411,76.122;12.766,76.666
+Ayatapur	19.858,85.182
+Ayathanahalli	12.766,76.666
+Ayathapalle	19.183,79.681
+Ayathapalli	14.670,76.880
+Ayathil	8.893,76.629
+Ayatri	25.297,73.744
+Ayattakuttai	11.397,78.001
+Ayattampatti	10.978,78.461
+Ayattilaseri	8.889,76.628
+Ayattur	13.141,79.992
+Ayatupara	18.924,81.519
+Ayavallam	11.076,79.623
+Ayavana	9.984,76.638
+Ayawarpali	17.117,78.345
+Ayaz Mau	25.582,81.486
+Ayee	15.619,74.015
+Ayeegoundampalayam	11.465,77.775;11.365,77.863
+Ayeegoundampalayam Ar Colony	11.460,77.780
+Ayeekudi	11.281,79.009
+Ayeenkudipatti	10.528,78.707
+Ayeepalayam	11.135,79.415;11.423,78.123
+Ayeepatti	10.695,78.940
+Ayeethakuttai	11.393,78.006
+Ayeethampatty	10.978,78.462
+Ayenapatty	11.001,78.367
+Ayeng	28.145,95.361
+Ayerah	22.876,88.667
+Ayet	34.524,76.421
+Ayethuwarpet	18.625,79.572
+Ayettampatti	10.992,78.553
+Ayi	34.840,77.483
+Ayichanahalli	12.551,76.045
+Ayichanhalli	12.307,76.100
+Ayichchavadi	11.126,79.096
+Ayigavundanur	13.006,79.207
+Ayikavundanpalaiyam	11.294,77.387;11.207,77.306;11.283,77.529
+Ayikkad	10.085,76.597
+Ayikkattuvalasu	11.174,77.745
+Ayikkavundanpalaiyam	10.824,77.854
+Ayikkudi	10.983,78.750;11.281,79.009
+Ayikudai	10.799,79.537
+Ayikudi	10.983,78.750;9.003,77.345
+Ayikudivayal	10.565,78.766
+Ayikudy	9.002,77.345
+Ayikunnam	12.354,79.810
+Ayil Reddipalayam	12.109,79.087
+Ayilakkad	10.769,75.987
+Ayilakkara Colony	11.034,76.265
+Ayilam	8.715,76.863;12.879,79.258
+Ayilampalli	12.311,78.379
+Ayilangudi	9.990,78.220
+Ayilapettai	10.846,78.582
+Ayilappettai	10.846,78.576
+Ayilapur	17.544,78.305
+Ayilattu	8.716,76.866
+Ayilavadi	12.551,79.517
+Ayilpatty	11.543,78.349
+Ayilpatty RF	11.529,78.349
+Ayilpatty katuukuttai	11.524,78.350
+Ayilur	10.477,78.163;11.179,78.887
+Ayinada	17.982,82.831;18.045,83.397
+Ayinadapalem	17.894,82.692
+Ayinahalli	14.809,76.179;14.728,76.455;15.174,76.343;15.088,76.665
+Ayinamukkala	15.904,79.088
+Ayinappatti	11.000,78.367
+Ayinapuram	10.785,78.944;11.108,78.929
+Ayinarpalaiyam	11.501,78.815
+Ayinavalli	16.661,82.012
+Ayinavedu	13.192,79.187
+Ayingmuri	28.368,93.948
+Ayingudi	10.398,78.764;10.239,78.819
+Ayinikkad	11.542,75.605;11.011,76.115
+Ayinippatti	10.132,78.889
+Ayinithara	11.826,76.039
+Ayinumakkal	9.855,76.614
+Ayinur	10.702,76.059
+Ayipalaiyam	11.352,77.463;11.510,78.146;11.423,78.123
+Ayipalli	13.023,78.317
+Ayipatti	10.359,78.959;10.481,79.044;10.432,78.697;10.311,78.905
+Ayippalli	11.008,79.807
+Ayippatti	10.432,78.697
+Ayippettai	11.433,79.607
+Ayippulabhagam	8.927,76.587
+Ayippuzha	11.986,75.539
+Ayipur	11.984,75.545
+Ayipuram	11.465,79.672
+Ayiradharmam	9.676,77.731
+Ayirakkalavan	11.173,79.426
+Ayirala	13.386,78.983
+Ayiram Acre	9.988,76.985
+Ayiram teng	11.830,75.541
+Ayiramtayilbhagam	9.675,76.297
+Ayiranallur	8.982,76.991
+Ayirani	10.931,75.985
+Ayirantenguseri	8.863,76.646
+Ayirapperi	8.934,77.306
+Ayirapuram	10.052,76.495
+Ayiravalli Malai	9.083,77.030
+Ayiroopara	8.606,76.913
+Ayirur	10.698,75.965;10.128,76.615;8.770,76.725
+Ayirur Ar	8.780,76.707
+Ayirurpara	8.603,76.905
+Ayitampadu	14.676,79.830
+Ayitandahalli	13.023,78.205
+Ayitapati	10.926,77.552
+Ayithapatti	10.927,77.552
+Ayithara	11.877,75.604
+Ayithirapakkam	11.937,79.224
+Ayitolalu	14.286,76.350
+Ayittasanur	11.751,77.859
+Ayittipatti	10.072,78.224
+Aykkudi	10.740,79.521;9.515,78.564;9.288,78.647;10.800,79.543
+Aykudivayal	10.565,78.766
+Aykudy	10.741,79.511
+Aylamola	11.629,76.180
+Aylapuram	18.870,78.700
+Aymalai	10.695,79.801
+Aymanam	9.612,76.500
+Aymangala	14.094,76.533;12.213,75.820
+Aymoor	10.547,79.724
+Aymudi Paracheri	8.327,77.768
+Aymur	10.546,79.723
+Ayn	31.355,76.877
+Ayna	21.020,74.494
+Aynahalli	13.882,77.183
+Aynar Kovil	12.141,79.055;12.086,79.048
+Aynimala	11.738,76.138
+Aynode	15.761,74.105
+Ayoddhyanagar	17.114,74.803
+Ayoddippatti	10.712,78.972
+Ayodhaya ka Dera	25.933,80.303
+Ayodhiyapatinam	11.671,78.232
+Ayodhya	15.434,76.599;16.050,80.974;18.883,78.853;26.799,82.205;21.633,86.600;17.602,79.956;15.346,76.405
+Ayodhya Nagar	16.734,78.715;16.530,80.632;23.818,71.620
+Ayodhya Vihar	20.912,77.741
+Ayodhya ka Purwa	25.497,81.583
+Ayodhyanagar	16.866,77.803
+Ayodhyapattanam	11.675,78.241
+Ayodhyapur	25.350,82.916;17.055,78.086;17.797,79.949
+Ayodhyapuram	16.514,81.234
+Ayodi	15.434,76.599
+Ayodya	15.346,76.405
+Ayodyapuram	18.616,84.258;16.514,81.234
+Ayodyaramulu Gutta	18.214,79.378
+Ayog	31.235,77.313
+Ayongo	28.823,95.942
+Ayoor	8.898,76.860
+Ayorkhal	29.818,79.017
+Ayothipatti	10.712,78.972
+Ayothipettai	13.301,80.116
+Ayppatti	10.694,78.940
+Ayra	24.066,87.938
+Ayrahalli	12.793,76.453
+Ayrediboti	11.646,76.275
+Ayritala	21.418,80.281
+Ayroor	9.361,76.730
+Aythandapalli	12.458,78.008
+Aytupara	18.956,81.652
+Ayu	34.125,77.613
+Ayubkhanpuram	8.844,77.651
+Ayubpur	27.053,79.617;26.259,82.208
+Ayun	30.057,79.255;33.866,75.300
+Ayur	8.898,76.861
+Ayur River	10.398,79.857
+Ayyadimangalam	10.700,79.730
+Ayyagala Mallapuram	14.825,76.404
+Ayyaganabail	14.103,75.157
+Ayyagari Palle	16.094,79.550;13.841,79.102
+Ayyagaripalem	14.421,79.747
+Ayyagaripalle	19.246,79.458;14.422,78.415;14.219,78.551
+Ayyagaripalli	17.083,80.126
+Ayyagarlapalle	14.424,76.956
+Ayyagarpalli	17.501,79.985
+Ayyagarpet	17.220,80.834
+Ayyagarupalli	17.671,79.814
+Ayyagoundampatty	10.739,78.557
+Ayyakattupalayam	11.298,78.033
+Ayyakavundanpalaiyam	11.363,77.861
+Ayyakavundanpurur	11.242,77.093
+Ayyakkavundanpatti	10.739,78.556
+Ayyakolathur	12.992,79.934
+Ayyala Krishna Reddipalle	13.416,78.972
+Ayyalapalem	15.676,79.803;17.389,82.720
+Ayyalarajupalle	14.051,79.270
+Ayyalarazupalli	14.051,79.269
+Ayyalavandlapalle	13.945,79.000
+Ayyallapalem	17.389,82.720
+Ayyalur	15.444,78.521;10.485,78.157;11.178,78.887
+Ayyambhatlapalle	16.027,79.360
+Ayyambhotlapalle	16.026,79.361
+Ayyamkulath Michabhoomi colony	9.807,76.394
+Ayyampalaiayam	11.104,78.536
+Ayyampalaiyam	12.693,79.180;10.225,77.748;10.674,76.953;11.066,77.213;11.351,77.287;11.252,77.304;11.195,77.351;11.174,77.455;11.050,77.367;11.440,77.540;11.441,77.653;11.007,77.727;11.471,77.769;11.267,77.923;11.106,77.893;11.004,77.862;11.024,77.932;10.950,77.465;10.688,77.499;10.488,77.391;10.886,78.116;10.706,78.162;10.858,78.328;10.773,78.315;10.826,77.614;10.703,77.715;10.987,78.581;10.923,78.502;10.916,78.647;10.957,78.719;10.845,77.786;10.660,77.801;11.486,78.231;11.062,78.034;11.130,78.109;11.238,78.138;11.064,78.175;11.104,78.536;10.702,77.786
+Ayyampalaiyampudur	10.641,77.281
+Ayyampalayam	11.022,77.956;11.004,77.862;11.588,77.911;10.984,77.223;10.923,78.504;10.706,78.162;10.773,78.316;10.858,78.328;10.957,78.718;10.987,78.581;10.604,78.267;10.886,78.110;10.835,78.185
+Ayyampalayam AD colony	10.880,78.110
+Ayyampalayam Hc	10.833,78.187
+Ayyampalayam K	11.105,77.894
+Ayyampalle	14.324,77.310
+Ayyampalli	14.324,77.310
+Ayyampatti	9.456,77.766;10.065,78.234;10.425,78.865;10.601,79.158;10.776,78.818;10.725,78.717;10.787,77.968;10.430,77.889;9.866,77.354;9.823,77.657;9.780,77.731;9.972,77.746
+Ayyampattinam	9.959,79.180
+Ayyampatty	9.866,77.355
+Ayyampet	10.897,79.194
+Ayyampettai	12.809,79.758;10.896,79.189;10.742,79.356;11.587,79.755;10.678,79.541;10.946,79.613;12.941,79.463;10.779,78.819;11.904,79.291
+Ayyampudur	11.857,77.727;11.355,78.155;11.412,77.475;11.278,78.066
+Ayyamvaripalle	13.387,78.991
+Ayyan Kovil	10.334,78.206
+Ayyan thoppu	10.659,78.628
+Ayyanagiri	13.303,75.560
+Ayyanahalli	14.726,76.456;14.809,76.181;15.174,76.343;13.258,77.387;15.003,75.852;13.884,77.190;14.535,76.265
+Ayyanakallu	15.523,77.385;15.514,77.420
+Ayyanakere	13.443,75.883
+Ayyanakere Hadi	12.234,76.114
+Ayyanakkavundanur	10.704,78.149
+Ayyanakota	15.141,79.580
+Ayyanallur	11.073,79.416
+Ayyanapalem	16.345,79.638;15.339,79.562
+Ayyanapalle	15.513,79.357
+Ayyanapalya	13.321,77.180
+Ayyanapura	11.905,77.034
+Ayyanapuram	10.789,78.940;8.850,78.150;10.985,78.678;9.990,78.133;9.878,78.152;9.827,77.390
+Ayyanar koil	9.511,77.457
+Ayyanar koil theru	10.562,79.380
+Ayyanarallu	15.514,77.420
+Ayyanarkoil colony	10.906,79.160
+Ayyanarkulam	8.890,77.532;9.390,78.261;9.882,78.624
+Ayyanarkulampatti	8.652,77.818
+Ayyanarkulappatti	9.412,78.351
+Ayyanarpalaiyam	11.522,79.106;11.616,78.585
+Ayyanarpalayam	11.501,78.815
+Ayyanarpatti	10.201,78.912
+Ayyanaruthu	8.945,77.701
+Ayyanaruttu	8.946,77.702
+Ayyaneri	10.918,78.386;13.122,79.459
+Ayyangeri	12.353,75.581
+Ayyangudi	10.627,79.213
+Ayyankaavu	12.363,75.169
+Ayyankadu	11.874,77.712;10.731,78.618
+Ayyankanal	9.720,76.621
+Ayyankattuvalavu	11.513,77.879
+Ayyanki	16.269,80.944
+Ayyankoikkal	9.140,76.738
+Ayyankol	11.667,76.300;11.607,76.324
+Ayyankolly	11.556,76.310
+Ayyankovilpatti	10.920,78.544
+Ayyankovilpattu	11.974,79.502
+Ayyankulathupatti	10.955,78.577
+Ayyankulattuppatti	10.955,78.577
+Ayyankunnu Male	12.068,75.770
+Ayyankuttipalaiyam	11.942,79.772
+Ayyanna Agraharam	18.180,83.365
+Ayyannagaripalle	13.551,79.466;13.440,79.333
+Ayyannakota	15.141,79.580
+Ayyannapalem	17.678,82.590;17.847,83.123
+Ayyannapeta	18.114,83.374
+Ayyannarkulam	9.882,78.624
+Ayyannattevanpatti	10.032,77.631
+Ayyanpalaiyam	11.585,77.905
+Ayyanpalli	10.399,77.537
+Ayyanparappu	11.347,77.603
+Ayyanpatti	10.601,79.157
+Ayyanperuvai	10.411,78.487
+Ayyanpettai	12.807,79.762
+Ayyanporuvai	10.411,78.487
+Ayyanpudupati	10.466,78.545
+Ayyanpura	11.905,77.033
+Ayyantangal	13.053,79.474
+Ayyanthol	10.532,76.185
+Ayyanthole	10.533,76.189
+Ayyanthopu	9.267,79.233
+Ayyantoppu	12.261,79.653;10.659,78.628
+Ayyanur	10.990,77.995;11.597,77.984;11.018,77.820;10.866,78.396
+Ayyanur Akkaramangalam	11.382,79.586
+Ayyanur Teppakkuttai	11.596,77.984
+Ayyanur therkku medu	11.590,77.976
+Ayyanuru	15.841,77.015
+Ayyanvalavu	11.777,77.929
+Ayyapalem	13.763,79.982
+Ayyapali	13.022,78.317
+Ayyapally	18.216,78.116
+Ayyapamparmbu Colony	10.894,76.378
+Ayyapanovu	10.902,76.015
+Ayyaparaju Palem	15.367,79.721
+Ayyaparajukhandriga	13.213,79.411
+Ayyaparajupalem	15.366,79.721
+Ayyaparazupalli	14.210,79.119
+Ayyapareddipalem	14.835,79.798;13.961,79.914
+Ayyapareddipalle	16.094,79.382
+Ayyaparsanapalle	14.421,77.261
+Ayyapatti	10.239,78.122;10.208,78.239;10.346,78.263;10.287,78.494;10.190,78.357
+Ayyappa Temple	17.447,78.448
+Ayyappan Malai	9.514,77.241
+Ayyappan Mudi	10.488,76.509
+Ayyappanaidukhandigai	13.079,79.674
+Ayyappanaiudukandriga	13.361,79.817
+Ayyappanayakankhandrika	13.361,79.817
+Ayyappanayakanpettai	11.293,79.464
+Ayyappanayakkanpalaiyam	10.835,77.322
+Ayyappanayakkanpettai	11.294,79.465
+Ayyappancoil	9.716,77.034
+Ayyappankavu	10.981,76.424
+Ayyappankuzhi	8.605,77.051
+Ayyappanthodu	11.858,75.545
+Ayyapparajapuram	8.900,77.827
+Ayyapparajugudem	16.875,81.023
+Ayyappareddipalem	13.961,79.915
+Ayyappasettivandlapalli	13.657,79.086
+Ayyappatti	10.656,78.864;10.303,78.424
+Ayyappavaripalem	15.592,79.775
+Ayyapur	23.497,76.498
+Ayyapuram	9.013,77.456
+Ayyapureddipalli	14.024,79.312
+Ayyar River	10.898,78.582
+Ayyara Halli	12.402,76.444
+Ayyarahalli	12.210,76.733
+Ayyarakalasarabhavaram	17.534,82.519
+Ayyardripalle	14.469,78.683
+Ayyargudem	16.919,80.505
+Ayyarkalpalem	17.792,82.834
+Ayyarkapalem	17.792,82.834
+Ayyarmalai	10.879,78.389
+Ayyarpalayam	11.339,78.713
+Ayyarsalai	11.350,78.127
+Ayyasamipettai	10.741,78.988
+Ayyaswami Malai	10.913,76.880
+Ayyaswami Temple	10.918,76.876
+Ayyaswamipatti	10.741,78.988
+Ayyatanahalli	14.671,76.881
+Ayyavadi	10.956,79.436;12.583,79.643
+Ayyavandlapalle	13.598,79.003
+Ayyavandlapalli	13.598,79.004
+Ayyavaram	16.947,81.308
+Ayyavarappakhandrika	14.317,80.123
+Ayyavari Kanamam	17.882,83.278
+Ayyavari Kodur	15.527,78.535
+Ayyavari Konda	17.458,81.615
+Ayyavari Nagalapuram	15.812,77.975
+Ayyavari Palle	15.655,79.036
+Ayyavari Polavaram	17.148,81.169
+Ayyavarigokulapadu	15.789,77.939
+Ayyavarigollapalle	12.795,78.259
+Ayyavarigudem	16.918,80.506;17.599,81.205
+Ayyavarikambaladinne	14.981,78.332
+Ayyavaripalaiyam	13.665,79.912
+Ayyavaripalem	16.506,81.178;13.666,79.912;15.408,79.734;14.057,79.825;16.635,79.656
+Ayyavaripalle	14.604,77.577;16.126,78.034;15.024,78.004;14.883,78.588;14.916,78.992;13.633,78.263;13.935,79.345;13.673,78.681;13.934,78.654;15.004,79.172;14.833,79.248;15.316,78.998;13.524,78.570;15.265,79.619;13.548,79.098;15.112,79.566;13.659,78.886;14.611,77.966;15.983,78.218;14.702,78.999;14.473,78.682;15.654,79.037;15.146,79.665
+Ayyavaripalli	15.019,77.541;14.422,78.415;15.686,78.541;16.697,77.614;16.715,78.287;13.851,77.846;14.833,79.248;13.548,79.098
+Ayyavaripally	17.116,78.345
+Ayyavaripeta	17.632,81.038;19.082,84.667;18.515,83.854;18.490,80.383
+Ayyavarirudravaram	16.506,81.178
+Ayyavarupalle	14.533,78.492
+Ayyavarupalli	16.842,77.579;16.715,77.763
+Ayyavayal	10.426,78.841
+Ayyawari Guda	17.050,78.615
+Ayyawarigudam	17.050,78.616
+Ayyawarigudem	17.809,79.344
+Ayyawaripalle	16.842,77.579;16.715,78.287;17.084,78.073
+Ayyawaripalli	16.125,78.033
+Ayyawarpalli	16.495,78.695
+Ayyawarupalli	17.012,78.094
+Ayyawaruppalli	17.084,78.073
+Ayyaya	10.965,75.921
+Ayyaya Road	10.956,75.930
+Ayyazhi	10.741,76.348
+Ayyowaripalli	13.851,77.845
+Ayyur	10.611,79.673;11.316,79.313;13.322,75.424;10.070,78.081
+Ayyur Agaram	11.977,79.505
+Ayyursalai	11.319,79.315
+ayun	33.865,75.300
+ayyanarpuram	10.370,78.424

@@ -1,0 +1,78 @@
+Dyagadoddi	16.305,77.635
+Dyagerahalli	13.898,76.746
+Dyakichar	29.775,79.195
+Dyalgarh	30.413,77.374
+Dyalpura	31.306,74.740
+Dyamajipalle	14.308,77.631
+Dyamanakoppa	14.704,75.147
+Dyamanal	16.401,76.492
+Dyamankop	14.704,75.147;14.740,75.118;14.853,75.205
+Dyamapur	15.171,75.117
+Dyamapura	15.171,75.117
+Dyamavvanahalli	14.268,76.490;14.484,76.110;14.294,76.001;14.256,76.272
+Dyamenahalli	14.294,76.001;13.313,76.055
+Dyamhunshi	15.753,75.864
+Dyampura	15.504,75.984;15.573,75.820;13.684,75.817
+Dyane	20.754,74.287;20.567,74.528
+Dyangan	29.845,79.757
+Dyangapur	19.160,78.346
+Dyangoochey	34.469,76.073
+Dyapalapura	13.120,76.121
+Dyapanahalli	14.399,76.193
+Dyapanayakanahalli	14.736,76.049
+Dyapari Thanda	16.862,77.801
+Dyapasandra	12.983,77.954;12.649,76.890
+Dyapegaudanadoddi	12.533,77.435
+Dyapenahalli	13.324,77.289
+Dyapenhalli	13.323,77.290
+Dyaplapura	13.121,76.121
+Dyapuradahatti	14.162,76.321
+Dyar Kholi	29.550,79.951
+Dyara	30.843,78.545
+Dyari	29.659,79.807
+Dyarkhet	30.046,79.775
+Dyaurara	29.870,79.598
+Dyavagondanahalli	14.151,76.999
+Dyavalapura	13.019,76.191;13.049,76.276;12.044,76.378;12.225,76.701;15.423,76.158
+Dyavanahalli	14.498,75.066
+Dyavanakere	14.018,75.399
+Dyavanakonda	15.137,75.013
+Dyavankere	14.019,75.398
+Dyavankond	15.137,75.013
+Dyavanpalya	13.288,77.075
+Dyavanuru	13.034,76.390
+Dyavapatna	12.831,77.081;12.276,77.091;12.578,77.270
+Dyavapattana	12.276,77.092;12.578,77.268
+Dyavarahalli	13.240,77.599;13.558,77.867;13.467,77.529;13.535,77.508;12.341,76.467;12.655,77.157
+Dyavarayapatna	12.588,76.801
+Dyavarhalli	13.240,77.598
+Dyavarhoshalli	12.684,77.208
+Dyavasa	14.501,74.948
+Dyavasandra	13.201,77.841;12.672,77.502;13.474,77.443;13.276,77.360;13.014,77.715;12.979,76.695;12.787,77.100;12.983,77.954
+Dyavayyanahundi	12.267,76.627
+Dyavegaudana Koppal	12.491,76.693
+Dyavegowdandoddi	12.533,77.435
+Dyke	20.336,85.178
+Dyke III	18.210,82.142
+Dymock	9.618,77.088
+Dymock Malai	9.615,77.078
+Dyoda Doongar	26.927,76.041
+Dyodar	24.309,83.865
+Dyodha Chor	26.932,75.949
+Dyodhi	27.002,75.328
+Dyolekh	29.883,80.322
+Dyoli	29.567,79.637
+Dyonain	29.892,79.575
+Dyor	33.848,75.277
+Dyora	25.380,83.062
+Dyori	31.719,77.084
+Dyorukh	30.010,80.241
+Dyot	32.051,76.827
+Dyotar Guth	29.714,79.426
+Dyotara	24.458,83.154
+Dyoti	29.862,80.016
+Dyudali	29.894,78.689
+Dyuri	30.352,78.377
+Dyuu	30.349,78.365
+dyor	33.846,75.278
+dyotiya	29.461,79.504

@@ -1,0 +1,57 @@
+PLRA Junction	9.593,76.516
+Plabar Shong	34.624,75.842
+Placepalaiyam	13.279,79.769
+Placepalayam	13.280,79.770
+Places Garden	13.031,79.808
+Placheri	11.861,76.045
+Placheri Forest Division	9.443,76.938
+Plachery	9.452,76.797
+Plachhman	26.506,81.436
+Plachivellam	10.546,76.407
+Plah	31.023,77.013
+Plai	32.786,75.534;32.544,75.358
+Plakkattampalli Todu	10.820,76.623
+Plammood	9.032,76.839
+Plamoodu	9.744,77.097
+Plangi	32.437,75.827
+Plani	30.717,77.110
+Plankamon	9.381,76.745
+Plankeezh colony	8.771,76.925
+Plansang	30.197,80.135
+Plant Conservatory	27.360,88.627
+Plantation Kavala	9.864,76.698
+Plantodu	9.383,77.050
+Plappally	9.392,76.965
+Plart	22.666,77.368
+Plasgachhi	24.987,87.893
+Plassanal	9.708,76.762
+Plasu	30.885,77.818
+Plat	29.737,75.537;22.659,77.367
+Plat G 6Th Portion	21.615,88.416
+Plat Para	19.709,81.299;19.720,81.783
+Plateau Peak (Saser Kangri V)	34.843,77.741
+Platpara	18.980,80.836;19.770,81.312;19.725,81.894;20.068,81.190
+Platparaq	19.710,81.275
+Plavara	8.918,76.581
+Playground	12.946,79.130
+Pledi	31.184,77.097
+Plingsa	33.639,77.479
+Plitwalmarg	33.774,75.470
+Pllapukondalu	18.047,83.014
+Plongliang	28.294,96.566
+Plongri	28.018,96.627
+Plot 2160	23.810,91.314
+Plot 6Th Portion (Khas)	21.715,88.319
+Plot Five	30.001,76.534
+Plot Four	30.001,76.521
+Plot L Southern Portion	21.664,88.450
+Plot One	30.042,76.472
+Plot Six	30.035,76.528
+Plot Three	30.033,76.501;30.002,76.515
+Plot Two	30.004,76.504;30.038,76.468
+Ploton	28.020,96.623
+Pluto Island	11.546,92.628
+Plyari	25.618,83.427
+Plyas	27.129,83.435
+place	28.353,93.514
+play park	19.291,72.859

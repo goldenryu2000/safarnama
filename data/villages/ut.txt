@@ -1,0 +1,681 @@
+UT Kangri	33.512,77.700
+UTTARAHALLI	12.906,77.542
+Ut Khaner	31.470,77.356
+Uta	24.790,72.694;21.237,74.684
+Uta Kalava	14.259,79.054
+Utabavulapalle	13.752,79.162
+Utaboru	17.544,81.206
+Utachi Muwara	23.066,73.028
+Utad	29.509,79.782
+Utada	16.481,81.764
+Utagi	17.198,75.502
+Utaguda	19.638,83.135
+Utagundam	15.950,81.068
+Utaha	27.801,79.919
+Utai	21.116,81.388;32.885,76.175
+Utai River	20.363,83.401
+Utaigodu	14.128,75.043
+Utailapur	26.303,82.059
+Utaili Nala	25.730,80.235
+Utakabadi	19.488,83.698
+Utakallu	15.216,77.657
+Utakapadu	19.211,83.482
+Utakheda	21.906,75.989
+Utaki	24.189,84.136
+Utakona Bodu	14.361,79.373
+Utakonda	15.262,77.861
+Utakuntapalle	14.179,78.609
+Utakur	13.914,77.496
+Utakuru	13.914,77.497;15.951,78.141
+Utal	30.563,77.896
+Utala	19.090,81.074
+Utalan	30.817,76.198
+Utalapalli	18.586,80.675
+Utali Jhor	21.015,83.422
+Utalupalem	17.933,82.509
+Utam Hill	19.189,80.044
+Utam Wag	19.217,79.975
+Utama	26.453,83.434
+Utamalla	17.612,82.489
+Utamanpur	27.040,79.813
+Utamapur	26.770,79.575
+Utamar	20.246,81.011
+Utambar	26.460,72.702
+Utambi	21.418,76.125
+Utambigha	24.694,84.456
+Utami	26.064,71.963
+Utampalli	19.027,79.434
+Utan	19.269,72.810
+Utanbad	25.566,76.544
+Utang	19.290,83.231
+Utangan River	26.983,78.447
+Utangpokpi	24.278,93.884
+Utani Nadi	22.021,81.214
+Utanwar	25.565,76.547
+Utaoli	22.160,74.248
+Utapalle	18.430,83.447
+Utapalli	18.430,83.447
+Utapeta	18.396,83.978
+Utar	32.602,75.644
+Utar Khera	30.830,77.772
+Utar Pati	26.362,81.848
+Utar di Dhar	32.601,75.647
+Utara	21.320,78.271
+Utarakabatasahi	20.344,84.849
+Utarani	26.043,71.912
+Utarda	27.173,77.122;24.343,73.996;22.262,82.489
+Utardaha	26.324,82.036
+Utardhauna	26.885,81.063
+Utargadi Nadi	22.361,82.047
+Utargaon	26.560,81.744;26.115,81.815;26.435,81.567;26.307,81.667
+Utari	21.786,77.374
+Utari Bari	25.379,83.870
+Utari Chhoti	25.374,83.868
+Utari Nadi	24.831,78.659
+Utaria	28.385,79.384
+Utarijpur	25.764,82.592
+Utariya	21.705,79.467
+Utariyan ki Leheri	32.664,75.372
+Utarkodh	27.072,80.614
+Utarlai	25.813,71.466
+Utarna	27.598,78.957;25.754,75.491;28.064,79.241
+Utarni	26.064,71.963
+Utarpalli	17.548,78.068
+Utarpara	26.325,81.424
+Utarsi	22.741,75.502
+Utartanrtoli	23.873,85.971
+Utarthu	25.268,85.649
+Utarwar	26.092,84.232
+Utarwara	24.363,74.353
+Utarwari	26.143,84.761
+Utarwari Bigha	25.387,85.241
+Utasamudram	17.164,81.000
+Utasani	27.874,78.374
+Utasara	23.653,85.889
+Utaul	30.937,77.667
+Utavali Ki Bhagal	25.011,73.651
+Utavali Nadi	21.355,76.300
+Utavli Nadi	20.477,76.731;20.610,75.030;20.707,75.394;20.640,75.412;20.491,75.079
+Utavli River	22.153,71.947
+Utawa	22.646,74.818
+Utawad	19.771,76.083;22.135,76.446
+Utawada	22.668,75.161
+Utawali	19.714,73.103;21.550,76.957;24.684,79.528
+Utawali Nadi	22.960,77.407;23.520,76.435;23.704,76.731;23.134,76.940
+Utawar	27.978,77.191
+Utayali	24.683,79.528
+Utchimedu	11.781,79.771
+Utchivadi	10.696,79.581
+Utchuru	13.739,79.935
+Utedya	22.467,75.899
+Utehia	26.448,81.365
+Utekata	21.687,78.871;22.288,79.331
+Utekel	21.264,82.658
+Utekhol	18.244,73.287
+Utel	30.563,77.897
+Utelatola	24.269,82.575
+Utenda	19.839,81.935
+Uter	23.871,84.067
+Utera Khera	30.816,77.757
+Uterkota	19.602,83.251
+Utesara	23.273,75.783
+Utesra	25.676,86.575
+Utgan	21.920,82.062
+Utgar Pahar	22.507,81.201
+Utghanian	27.727,81.692
+Utghara	27.072,81.364
+Utgundum	15.950,81.069
+Uthaampally	8.921,76.922
+Uthaghanpur Khurd	26.756,82.690
+Uthagi	25.120,81.733
+Uthaiya	26.978,79.087
+Uthal Peth	19.979,79.627
+Uthali Kai	35.935,74.081
+Uthalsar	19.206,72.975
+Uthamacholapuram	11.613,78.104;10.823,79.778
+Uthamagoundanur	10.650,78.251
+Uthamanellore	14.063,80.081
+Uthamapalayam	9.807,77.333
+Uthamapandiankulam	8.719,77.808
+Uthamaseeri	10.838,78.778
+Uthamasolapuram	11.011,79.501
+Uthamathanapuram	10.919,79.284
+Uthamathani	11.034,79.386
+Uthambar	17.917,73.067
+Uthamund	11.389,76.579
+Uthan	33.069,76.647
+Uthandi	12.869,80.247
+Uthandipalayam	11.429,77.948
+Uthandivalavu	11.810,77.879
+Uthangarai	12.266,78.535
+Uthangudi	10.688,79.333;9.952,78.169
+Uthani	10.931,79.288
+Uthankaraipalayam	10.640,77.863
+Uthankudi	10.751,79.330
+Uthankulam	9.074,77.523
+Uthanur	16.004,77.638
+Uthapallam	11.187,79.437
+Uthapiam	12.067,77.599
+Uthar	32.786,76.156
+Uthara Brahmanapalle	13.268,79.029
+Uthara Garan	32.151,76.389
+Utharagaran	32.150,76.390
+Utharamangalam	10.817,79.184
+Utharangudi	10.651,79.661
+Utharda	24.947,73.900
+Utharna	25.754,75.492;25.481,75.273
+Utharniya	22.374,75.891
+Utharpalle	17.548,78.067
+Uthatoor	17.268,79.167
+Uthatur	17.269,79.167
+Uthavapada	19.676,73.344
+Uthayendram	12.696,78.622
+Uthel	23.629,74.813
+Utherharah	24.527,80.981
+Uthganpur	26.301,82.270
+Uthghanpur Kalan	26.749,82.691
+Uthgi	25.534,81.771
+Uthgi Tarhar	25.289,81.641
+Uthida Gaon	29.672,79.046
+Uthigapalayam	11.251,78.010
+Uthimoodu	9.332,76.795
+Uthind	30.477,79.109
+Uthirai	10.996,79.345
+Uthirakidikaval	11.345,78.257
+Uthirakosamangai	9.316,78.739
+Uthirakudi	11.177,79.368
+Uthirakudicolony	11.166,79.370
+Uthirakulam Colony	11.385,76.281
+Uthiramadankudi	8.393,77.997
+Uthirampattu	12.917,79.515
+Uthirasapatti	10.767,77.951
+Uthiyadi	10.704,76.323
+Uthiyoor	11.937,75.572
+Uthiyur	10.894,77.528
+Uthloor	18.062,77.942
+Uthman	25.027,72.966
+Uthnol	24.908,73.880
+Uthra	32.069,76.142
+Uthralikkavu	10.672,76.263
+Uthru Nadi	32.909,76.465
+Uthukarai	10.836,78.014
+Uthukaraipalayam	10.912,77.835
+Uthukaraipatti	10.904,78.052;10.838,78.016
+Uthukkadu	12.823,79.822;10.883,79.316
+Uthukkottai	13.336,79.890
+Uthukottai	13.334,79.891
+Uthukuli	11.170,77.455;10.518,78.542
+Uthukuzhi	10.781,78.306
+Uthulia	24.052,84.163
+Uthumalai	8.986,77.533
+Uthumedu	11.688,78.540
+Uthungod	10.764,76.630
+Uthupalayam	11.223,77.129
+Uthupatti	10.702,77.941;10.874,77.884;10.492,78.563
+Uthupatty	10.882,78.288
+Uthupulikadu	11.540,78.383
+Uthur	10.842,79.769
+Uthuru	20.636,84.419
+Uthuvari	11.103,78.245
+Uthwali	32.489,75.928
+Uti	16.270,76.796;19.818,76.779;19.774,77.730;20.339,76.588;21.797,77.555;20.957,79.217;25.729,80.596;19.737,77.449;22.525,74.580
+Uti (Purna)	19.788,76.614
+Uti Bk	18.294,76.432;21.019,76.566
+Uti Kh	21.020,76.562
+Uti Ku	18.325,76.441
+Utia	27.172,83.147;27.176,81.164;26.479,81.506
+Utial Nadi	22.687,84.404
+Utiamau	26.999,81.204
+Utikoo Bangil	34.081,74.541
+Utila	26.162,78.334;26.439,78.250
+Utilwa	26.469,81.573
+Utimanu Bodu	14.788,79.166
+Utimpur	25.087,85.153
+Utimtanr	24.225,86.201
+Utinda	29.721,79.090
+Utindagaon	29.675,79.047
+Utinra Malla	29.723,79.093
+Utinra Talla	29.721,79.089
+Utiog	30.672,77.597
+Utircha	29.825,78.526
+Utitala Pahar	22.507,78.073
+Utiyan	25.429,79.944
+Utka	18.167,76.563;23.436,84.843
+Utka-1	18.152,76.566
+Utkapadu	19.058,83.285
+Utkarian	31.985,75.913
+Utkata	22.450,79.485
+Utkatanda	18.160,76.569
+Utkatatola	22.460,79.498
+Utkela	20.104,83.176
+Utkhara	24.938,73.147
+Utkheda	21.237,75.975
+Utki	32.461,75.984
+Utkottai	11.190,79.433
+Utkottai Colony	11.189,79.436
+Utkur	15.952,78.125;16.650,77.515;18.883,79.172;17.284,79.421
+Utkurgudem	17.059,79.523
+Utla	17.379,81.869;17.633,78.309;17.257,81.501
+Utla Konda	17.384,81.875;15.042,78.723
+Utla Vagu	15.103,78.676
+Utlabanda	17.826,81.849
+Utlapalem	14.306,79.658;17.560,82.026
+Utlapalle	13.957,79.652;17.014,78.527
+Utlapalli	17.014,78.527;16.863,79.037;16.633,79.174;18.585,80.676;18.276,80.801;17.290,81.106
+Utlasi	30.378,78.929
+Utlavari Palem	15.123,79.693
+Utli Bara	24.733,85.117
+Utlog	30.683,77.603
+Utmahi Nala	24.251,83.382
+Utmamdesar	27.824,73.752
+Utman	26.099,82.901
+Utmanpur	26.342,81.999
+Utmapur	27.677,81.729
+Utmi	18.124,76.102;26.024,74.441
+Utnal	16.669,76.052
+Utnala	16.719,75.806;16.669,76.052
+Utni	22.985,78.791
+Utni Sot	29.970,78.109
+Utnmapur	27.640,81.807
+Utnoor	18.449,78.198
+Utnur	19.370,78.774;18.449,78.198
+Utonglok	25.012,94.035
+Utoor	18.458,79.321
+Utorda	15.324,73.910
+Utorda Beach	15.320,73.899
+Utpalle	18.079,77.636
+Utpalli	18.079,77.636;18.630,77.940;18.743,78.647;19.394,79.797
+Utpatanahalli	13.151,75.866
+Utpur	31.787,76.611;32.759,76.191
+Utra	27.732,78.140;27.937,78.324;24.940,72.920;27.815,80.874;26.516,85.846;25.313,85.456;27.507,80.171
+Utra Gauri	26.118,80.980
+Utra Prao	21.379,77.154
+Utrad	20.910,75.154
+Utrada	20.377,76.333
+Utradobas	29.015,75.248
+Utrai	26.897,78.942
+Utrain	25.653,82.491;26.138,83.732
+Utraj	24.661,72.786
+Utrala	32.105,76.648
+Utramebail	12.640,75.559
+Utran	21.233,72.867
+Utran Ahir Hadd	20.755,75.379
+Utran Gujarhad	20.754,75.378
+Utrane	20.764,74.288
+Utranwan	26.607,81.042;27.243,81.300;25.065,84.837
+Utraoli	28.275,77.626
+Utraon	30.786,78.444;25.417,82.142;25.730,83.887;26.159,81.053
+Utrapatti	25.094,84.862
+Utrar	25.037,79.253;25.794,81.587
+Utrara	27.170,78.624
+Utras	25.970,82.138
+Utras Jhor	21.086,85.506
+Utrasar Manpura	28.013,75.400
+Utrasot	26.762,83.293
+Utrasu	30.415,78.996
+Utrasualli	17.142,78.070
+Utrathi	23.799,85.039
+Utratola	25.092,84.863
+Utraul	25.503,83.706
+Utraula	27.318,82.420
+Utraula Tahsit	27.185,82.274
+Utrauli	28.421,77.907;26.881,81.385
+Utraulia	25.154,83.296;27.059,81.808;27.209,81.605
+Utraundh	24.893,84.983
+Utraunt	25.129,83.234
+Utraura	26.590,80.898
+Utrawal	26.830,83.093
+Utrawali	28.275,77.625
+Utrehr	32.053,76.508
+Utrehri	27.032,80.687
+Utren	24.897,84.836
+Utrethu	26.596,82.477
+Utri	22.129,76.391;30.655,77.678;12.818,77.494
+Utri Bhawani	26.924,81.836
+Utri Pachhim	27.196,82.096
+Utri Purab	27.196,82.100
+Utrol	31.139,77.784
+Utron	30.686,77.111
+Utru Kalan	25.812,82.524
+Utru Khurd	25.808,82.544
+Utrumilli	16.813,82.032
+Utrung	23.057,85.434
+Utryan	29.659,79.781
+Utsali	16.000,74.238
+Utsana	26.868,78.387
+Utsara	28.586,77.828
+Utta Kona	14.384,79.221
+Uttaguda	18.196,82.948
+Uttakkadu	11.763,78.684
+Uttal	9.314,78.607
+Uttalawadi	19.267,73.857
+Uttaluru	17.637,81.674
+Uttam	21.682,83.612
+Uttam Bigha	24.709,85.384
+Uttam Chapra	25.705,84.269
+Uttam Nagar	20.916,77.776;28.622,77.061
+Uttam Purwa	27.194,79.766;27.188,79.996;27.216,81.790
+Uttam Singh	27.311,79.724
+Uttamacholagan	11.350,79.557
+Uttamacholamangalam	11.410,79.753
+Uttamacholapuram	10.819,79.785;11.614,78.104
+Uttamadanapuram	10.922,79.278
+Uttamadani	11.034,79.387
+Uttamakavundanvalasu	10.826,77.706
+Uttamakhedi	23.726,77.924
+Uttamakheri	23.726,77.924
+Uttamala	12.129,77.769
+Uttamamidi	18.026,82.568
+Uttamanallur	12.412,79.788;10.894,79.151
+Uttamanelluru	14.068,80.084
+Uttamanur	9.670,78.563
+Uttamapalaiyam	9.807,77.327;11.043,77.637;10.901,77.672
+Uttamapuram	9.742,77.290
+Uttamar	20.251,81.004
+Uttamarkovil	10.876,78.704
+Uttamaseri	10.837,78.778
+Uttamatayampalaiyam	10.950,78.157
+Uttamballi	12.142,77.076
+Uttamdera	21.801,78.596
+Uttamdesar	28.352,73.565
+Uttamdhana	24.562,78.383
+Uttamghat	22.652,78.994
+Uttamgir Chakia	25.532,81.888
+Uttamguda	18.486,82.328
+Uttami	26.025,74.441
+Uttamnagar	25.218,75.396;28.624,77.063
+Uttampallil	9.047,76.819
+Uttampandiyankulam	8.718,77.809
+Uttamparai	10.069,77.325
+Uttampatti	10.834,78.417;10.471,78.341;10.319,78.411
+Uttampur	20.753,78.827;27.819,77.842;26.835,79.990;25.683,83.829;25.414,83.907;27.075,79.204;25.665,82.763;27.735,81.627;25.408,81.097;28.166,79.752;23.707,80.257;26.574,79.447
+Uttampur Bahlolpur	28.858,78.672
+Uttampura	24.794,78.875;26.463,77.700
+Uttamsar	20.857,77.663
+Uttamsara	20.857,77.663
+Uttamsingh Ka Pura	26.749,78.497
+Uttamwala	30.527,77.388;30.444,77.330
+Uttan	19.282,72.785
+Uttanahalli	13.165,77.652;12.257,76.686;12.247,76.827
+Uttanampatti	10.373,78.014
+Uttandakumaravalasu	10.947,77.741
+Uttandapuram	9.240,78.233
+Uttandi	12.869,80.243
+Uttandipalaiyam	11.243,77.836
+Uttangal	11.536,79.418
+Uttangalankuppam	11.560,79.470
+Uttangarai	12.267,78.538;11.610,78.431
+Uttangi	14.987,76.039
+Uttangudi	10.751,79.331;9.951,78.169
+Uttani	10.931,79.288
+Uttankarai	12.998,79.621
+Uttankaraivilai	8.522,78.054
+Uttankulam	9.074,77.523
+Uttanur	13.207,78.286;11.946,77.763
+Uttanuru	15.450,77.004;13.207,78.287
+Uttapalli Betta	12.381,75.370
+Uttapankai	9.866,78.704
+Uttapatti	9.931,78.189
+Uttappatti	10.330,79.025
+Uttapuram	9.870,77.717
+Uttar	26.604,84.681
+Uttar Akhraberia	22.114,88.328
+Uttar Amratala	22.319,88.325
+Uttar Angad Baria	22.297,88.624
+Uttar Ariagaon	26.479,88.368
+Uttar Arunnagar	22.263,88.518
+Uttar Atharkhai	26.467,88.428
+Uttar Athiabari	26.523,90.962
+Uttar Badaghat	25.189,91.279
+Uttar Badal	25.170,91.220
+Uttar Bahni Khad	31.351,77.075
+Uttar Ballabhpur	22.144,88.349
+Uttar Bangshikunda	25.164,91.008
+Uttar Bar	22.559,87.834
+Uttar Battala	22.230,88.654
+Uttar Besarbari	26.427,88.380
+Uttar Bhag	22.348,88.494
+Uttar Bhagabanpur	22.128,88.238
+Uttar Bhagalpur	26.414,88.283
+Uttar Bhakuria	25.342,87.795
+Uttar Bharpura	25.965,83.202
+Uttar Bishnupur	22.262,88.304
+Uttar Champamura	23.831,91.340
+Uttar Chandanpiri	21.691,88.280
+Uttar Chandipur	22.150,88.255
+Uttar Chandranagar	21.991,88.182
+Uttar Chengmari	26.727,88.673
+Uttar Daha	23.741,87.376
+Uttar Damodarpur	22.166,88.283
+Uttar Danga	22.188,88.858
+Uttar Dhamorgachh	26.395,88.333
+Uttar Dhauna	27.394,80.576
+Uttar Diarak	22.245,88.249
+Uttar Dih	27.365,82.542
+Uttar Durgapur	21.930,88.311;22.188,88.429;22.144,88.391
+Uttar Ekdala	23.749,87.519
+Uttar Ganga	27.455,81.613
+Uttar Gangadharpur	22.118,88.379
+Uttar Garankati	22.173,88.547
+Uttar Gauripur	22.398,88.298
+Uttar Gazipur	22.604,88.553;22.135,88.280
+Uttar Gobindapur	22.122,88.358
+Uttar Gopalnagar	21.831,88.332
+Uttar Gopinathpur	22.313,88.371
+Uttar Gorasahid	26.448,88.476
+Uttar Hanskhali	26.758,88.652
+Uttar Jagadeishpur	22.154,88.330
+Uttar Janardanpur	22.124,88.378
+Uttar Jaypura	26.442,88.439
+Uttar Jaytara	22.918,88.698
+Uttar Jibhakata	26.462,88.451
+Uttar Joykrishnapur	22.098,88.417
+Uttar Kalas	22.255,88.347
+Uttar Kalikapur	24.376,87.998
+Uttar Kalyanpur	22.367,88.415
+Uttar Kamarpol	22.238,88.175
+Uttar Kashinagar	22.090,88.404
+Uttar Kasiabad	21.905,88.355
+Uttar Kasipur	22.563,88.591
+Uttar Kathalia	22.529,88.607
+Uttar Kazirhat	22.419,88.273
+Uttar Khalpara	26.689,88.690
+Uttar Khamar	22.618,87.517
+Uttar Khojagaon	26.327,88.301
+Uttar Krishnapur	22.283,88.338
+Uttar Krishnapur Part-I	24.791,92.793
+Uttar Krishnapur Pt III	24.776,92.792
+Uttar Kundalpokhar	26.466,88.374
+Uttar Kusum	22.227,88.302
+Uttar Lakshminarayanpur	22.077,88.372
+Uttar Lakshmipur	23.513,88.336
+Uttar Machhipura	34.341,74.196;34.345,74.244
+Uttar Madhusudanpur	22.102,88.387
+Uttar Magura	24.366,92.286
+Uttar Mahendrapur	21.916,88.371
+Uttar Majhgram	26.723,88.684
+Uttar Mitiali	26.692,88.751
+Uttar Mohal	24.697,83.065
+Uttar Mohammadpur	24.640,87.977
+Uttar Mohanpur	22.324,88.355
+Uttar Mokamberia	22.248,88.701
+Uttar Mukundapur	22.144,88.212;22.299,88.412
+Uttar Narayanpur	22.144,88.269
+Uttar Narikel Beria	22.541,88.563
+Uttar Nayabil	26.098,92.944
+Uttar Patti	26.201,82.989
+Uttar Phulbari	26.877,88.607
+Uttar Pirpur	22.491,88.100
+Uttar Pura	25.579,82.486;26.022,82.510
+Uttar Radhanagar	22.264,88.380
+Uttar Raghunathpur	22.275,88.492
+Uttar Rajapur	22.522,88.578
+Uttar Rajarampur	22.139,88.239
+Uttar Ramchandrapur	24.500,87.936
+Uttar Ramdebpur	22.107,88.255
+Uttar Rameshwarpur	22.155,88.283
+Uttar Ramkishorpur	22.134,88.221
+Uttar Ramkrishnapur	22.146,88.226
+Uttar Ramnagar	22.123,88.387
+Uttar Rampur	24.355,87.930
+Uttar Raypur	22.470,88.200;22.107,88.419
+Uttar Redokhali	22.254,88.622
+Uttar Sagaria	22.349,88.157
+Uttar Sal	31.800,77.017
+Uttar Sarasberia	22.012,88.324
+Uttar Saripakuri	26.685,88.727
+Uttar Sarthu	25.275,85.097
+Uttar Sehardaha	22.195,88.259
+Uttar Shibpur	22.131,88.379
+Uttar Shukdebpur	22.150,88.281
+Uttar Shyampur	22.136,88.287
+Uttar Simulberia	22.276,88.100
+Uttar Sissaindi	26.634,80.931
+Uttar Solamana	24.384,92.293
+Uttar Sonakhali	22.239,88.693
+Uttar Sultanpur	22.102,88.303
+Uttar Surendraganj	21.695,88.406
+Uttar Swarup Nagar	22.610,88.588
+Uttar Talsur	25.373,87.853
+Uttar Thok	27.331,80.710
+Uttar Tola	26.857,83.423
+Uttar Tuthipakar	26.256,88.232
+Uttara	20.193,85.861;22.624,88.452;24.941,72.919
+Uttara Jetty	12.313,92.787
+Uttara Kona	12.341,92.806
+Uttara Palem	16.607,81.654
+Uttara Palem ( Kanepalle )	13.999,80.112
+Uttarabad	21.986,88.317
+Uttarabrahmanapalli	13.271,79.024
+Uttarada Bas	29.013,75.248
+Uttaradhona	26.892,81.065
+Uttaragaudapalem	16.007,80.702
+Uttarahalli	12.906,77.546
+Uttarakanchi	17.301,82.210
+Uttarakosamangai	9.316,78.739
+Uttaramalai	14.995,76.411
+Uttaramkhandrika	13.749,79.722
+Uttarapalem	16.111,80.901
+Uttarapalle	15.608,79.511;17.961,83.186
+Uttarasar	28.021,75.437
+Uttaraselli	18.792,84.214
+Uttaraspalle	17.142,78.070
+Uttaravalli	18.458,83.477
+Uttaravilli	18.458,83.477;17.951,83.181
+Uttarba	25.769,70.532
+Uttarbaini	32.647,75.064
+Uttarbar	22.967,87.502
+Uttarbari	27.215,84.510
+Uttarbhag	22.343,88.474
+Uttardaha	25.514,84.374
+Uttardug	29.880,79.972
+Uttargaon	25.924,82.997;21.949,84.431
+Uttargawan	25.732,82.742
+Uttari Birora	25.157,78.807
+Uttarka	26.559,84.032
+Uttarkashi	30.729,78.440
+Uttarnawan	25.247,85.571
+Uttarpara	22.661,88.347;26.505,82.048
+Uttarpara Abad	22.211,88.457
+Uttarpara Kotrung	22.668,88.344
+Uttarparanij	22.204,88.448
+Uttarpatti	25.832,82.546;25.860,82.617;25.522,82.676
+Uttarpet	19.979,79.627
+Uttarposi	21.912,85.813
+Uttarpura	25.961,82.727
+Uttarshibganj	22.134,88.432
+Uttarsu	33.708,75.302
+Uttarvadhona	20.435,77.978
+Uttarwadhona	20.434,77.978
+Uttarwala	26.631,84.021
+Uttarwala Pura	25.665,83.197
+Uttarwan	25.346,80.803
+Uttarwari	27.118,84.306;27.153,84.379;25.929,86.055
+Uttarwaritola	26.369,86.446;25.144,86.670;25.660,86.839;25.408,85.260
+Uttattur	11.073,78.856
+Uttaun	30.316,79.295
+Uttavalli	11.915,76.913
+Uttawali	22.792,76.863
+Uttawar	27.978,77.191
+Uttayakavundanpatti	10.266,77.898
+Uttenahalli	12.268,76.125;12.851,76.471
+Uttenhalli	12.268,76.125
+Utter Gutta	18.783,78.575
+Utteri	11.487,75.733
+Uttesar	25.930,72.744
+Uttha	26.811,79.975
+Utthen Kalan	25.021,75.118
+Utthen Khurd	25.015,75.121
+Utti	20.312,79.582
+Utti Thanda	17.815,79.761
+Uttikulam	9.911,78.577;9.804,78.506
+Uttimpur	25.901,85.000
+Uttimpur Haraha	24.959,83.981
+Uttipalaiyam	11.251,78.010
+Uttirai	10.996,79.344
+Uttirakkudi	11.177,79.371
+Uttiramerur	12.617,79.760
+Uttirampattu	12.920,79.506
+Uttirangudi	11.184,79.577;11.025,79.765;10.820,79.483
+Uttiyani	10.702,79.608
+Uttoo	27.093,77.530
+Uttrad	20.910,75.154
+Uttranihalli	14.390,75.314
+Uttu	27.093,77.530
+Uttu Odai	10.017,77.015
+Uttukadu	10.105,77.463
+Uttukkadu	12.823,79.821;10.883,79.316
+Uttukkarai	10.835,78.016
+Uttukkaraipalaiyam	10.912,77.835
+Uttukkaraipatti	10.838,78.016
+Uttukkaraippatti	10.898,78.053
+Uttukkarapalaiyam	10.640,77.863
+Uttukkuli	11.169,77.454;11.264,77.772;10.929,77.198;10.518,78.542
+Uttukuli	10.652,76.978
+Uttukuru	14.567,80.150
+Uttulalu	13.026,75.777
+Uttulur	18.061,77.943
+Uttumalai	8.985,77.533
+Uttupalaiyam	11.321,77.517
+Uttupallattur	11.911,77.876
+Uttupallatturkottai	11.878,77.832
+Uttuppalaiyam	11.225,77.130;11.086,77.135;11.340,77.362;11.488,77.954;10.679,77.459
+Uttuppatti	10.555,78.343;10.341,77.690;10.874,77.884;10.702,77.942;9.811,77.375
+Uttur	16.241,74.260;13.105,79.658;12.539,79.240;11.866,77.274;11.491,77.296;10.782,77.884
+Uttur Betta	11.846,77.287
+Uttura	16.322,75.223
+Utturu	11.865,77.274;18.459,79.322
+Utua	26.925,81.473
+Utuapura	26.543,77.612
+Utugollapalle	13.373,78.425
+Utukapadu	19.211,83.482
+Utukur	14.176,79.183;18.899,79.207
+Utukuru	14.578,80.142;16.424,81.221;16.568,80.203;14.872,79.514;14.454,78.812;17.019,80.434;14.250,79.750
+Utukuru Pedda Palem	14.615,80.156
+Utukurutsalivendla	14.162,79.223
+Utukuruvandlapalle	14.151,78.758;14.201,78.757
+Utukuruvaripalle	14.151,78.750
+Utukuruvenkatampalli	14.158,79.220
+Utunia	21.277,84.849
+Utuniamunda	21.571,84.795
+Utupalem	13.959,78.747
+Utupalle	13.564,78.775
+Uturivaripalle	14.078,78.356
+Ututua	22.584,85.604
+Utvalli	11.915,76.913
+Utvan	25.775,73.405
+Utvara	27.971,77.900
+Utwad	19.913,73.423;19.770,76.083
+Utwah	25.455,78.254
+Utwal	31.370,75.960
+Utwali	32.492,75.979;32.477,76.075
+Utwaliya	26.753,72.202
+Utwan	25.775,73.404
+Utwandera	22.053,82.968
+Utwapur	26.069,81.232
+Utwara	27.966,77.583;27.972,77.900
+Utyalagunta	14.272,79.992
+uthar	30.376,78.515
+utpur	32.758,76.191
+utrol	31.142,77.785
+uttardug	29.880,79.971

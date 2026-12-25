@@ -1,0 +1,716 @@
+BR Hills Peak	11.892,77.173
+BR stadium	16.291,80.454
+BR1	27.642,92.078
+BRALIPURA	34.163,74.068
+BRANDA	26.692,82.863
+BRARIPURA	34.167,74.072
+BRAZLOO	33.647,75.052
+BRC Chowk	26.352,85.118
+BRO labour camp	28.881,95.847
+Brabimarb	34.216,75.452
+Brachh	30.720,77.045
+Brachhing	34.150,75.954
+Brad	30.891,77.291
+Bradal	31.872,77.313
+Bradigura	20.399,84.426;20.390,84.343
+Bradipathan	33.832,74.710
+Bradipathar	33.832,74.713
+Bragam	33.590,75.219
+Bragama	26.622,78.221
+Bragapur	33.719,75.184
+Braghun	32.673,76.107
+Braginiur Nar	33.750,75.712
+Brah Anatnag	33.742,75.292
+Brahagada	19.657,83.798
+Brahakhol	20.404,84.243
+Braham Sar	34.375,74.936
+Brahama	20.152,77.990
+Brahamajiwadi	18.303,78.278
+Brahaman Para	19.149,81.990
+Brahaman Para 2	19.131,81.961
+Brahaman ki Dhani	29.704,73.912
+Brahamanan ki Dhani	28.674,75.988
+Brahamanathwadi	19.029,76.676
+Brahamaniguda	19.478,83.336
+Brahamanipalli	19.368,84.936
+Brahamaniput	18.618,82.593
+Brahamano ki Dhani	28.005,75.466
+Brahamanon Ka Nagla	27.389,77.164
+Brahamanon ki Dhani	28.288,75.646
+Brahamanpalle	17.174,80.291
+Brahamanpura	26.796,78.626
+Brahamgaon	21.521,73.951
+Brahaminhaluva	19.069,83.440
+Brahamjet	31.556,75.888
+Brahamotar Gachh	26.340,87.866
+Brahampur	31.297,75.022
+Brahampuri	24.703,75.093;26.738,76.031;30.380,78.123
+Brahamsari Nadi	34.283,74.852
+Brahan	29.980,77.012
+Brahanpara	19.167,81.852
+Brahapadar	20.307,84.041
+Brahbeda	19.480,81.326
+Brahima	27.343,81.954
+Brahimabad	27.155,80.890
+Brahimna	32.746,76.220
+Brahimpur	27.156,79.653
+Brahinpura	25.541,82.951
+Brahl Khad	32.228,76.057
+Brahm Chari Purwa	26.943,82.111
+Brahm Charl Purwa	26.949,82.116
+Brahm Kund	25.016,85.416
+Brahma	20.047,77.250;26.364,84.845
+Brahma Dongar	19.913,73.482
+Brahma Ghat	25.316,83.019
+Brahma Ka Chapar	24.771,75.794
+Brahma Kheri	24.425,76.633
+Brahma Kund	24.846,84.972
+Brahma Temple	26.487,74.549
+Brahma ka Dera	25.555,80.280
+Brahma ka Pura	26.321,78.156
+Brahmabad	26.495,76.697
+Brahmabhatlapalem	16.744,80.183
+Brahmabotlapalem	16.745,80.183
+Brahmachari	20.852,84.242
+Brahmadesam	12.118,79.481;12.840,79.517;8.731,77.447;12.199,79.779;11.545,77.580;11.309,78.899
+Brahmadevam	14.344,80.063
+Brahmadevamarri	14.454,77.951
+Brahmadevanamadu	16.756,76.438
+Brahmadevarahalli	13.809,77.169;13.162,76.128;12.753,76.729
+Brahmadevarahalli Kaval	13.819,77.175
+Brahmadevera Gudi	13.157,75.069
+Brahmadhar	22.051,76.789
+Brahmadhar Mal	22.051,76.789
+Brahmagaon	19.119,76.167
+Brahmagiri	12.387,75.491;13.341,74.741;19.796,85.643;11.932,75.994;11.936,76.027
+Brahmagiri Betta	14.800,76.813
+Brahmagiri Eco tourism Center	11.911,76.000
+Brahmagundam	15.556,77.966
+Brahmagyani	25.607,87.150
+Brahmaiahgarimula	15.828,80.897
+Brahmakulam	10.581,76.069
+Brahmakund	27.875,96.363
+Brahmakundam	11.991,78.927
+Brahmalkunta	17.247,80.605
+Brahmalla Kunta	17.249,80.604
+Brahmamgarethanda	17.535,78.012
+Brahmamgari Matam	14.822,78.879;13.724,79.640
+Brahmamwadi	19.884,73.459
+Brahman	27.440,81.227;26.039,82.298;27.892,81.486;26.769,81.678
+Brahman Bairada	26.927,76.602
+Brahman Bedur	14.105,74.994
+Brahman Bheri	20.830,80.775
+Brahman Bheritola	20.839,80.783
+Brahman Bigha	24.540,84.672
+Brahman Chak	26.453,81.917
+Brahman Chichal	19.226,79.772
+Brahman Dhani	24.016,73.770
+Brahman Kheda	23.998,76.401
+Brahman Khedi	22.901,75.824
+Brahman Khedi Kalan	23.303,75.316
+Brahman Khedi Khurd	23.493,75.178
+Brahman Khera	26.410,81.079;26.422,81.151
+Brahman Ki Bas	28.445,75.412
+Brahman Konda	19.013,83.487
+Brahman Koti	32.106,77.159
+Brahman Lanjhia	20.795,80.783
+Brahman Maira	30.310,76.873
+Brahman Majra	30.049,76.090;30.888,76.566;29.950,77.047;29.846,76.824;30.447,77.122;30.288,77.016;30.300,76.308;29.318,76.867
+Brahman Malla	14.113,74.917
+Brahman Mankasale	14.172,75.102
+Brahman Marza	30.839,75.902
+Brahman Mazra	30.621,76.391
+Brahman Patti	26.265,82.652
+Brahman Piplya	22.882,75.902
+Brahman Purwa	27.018,79.764;27.680,81.616
+Brahman Suku	18.879,82.858
+Brahman Taraboi	20.056,85.781
+Brahman Vellumla	17.160,79.138
+Brahman Wada Govindpur	21.117,77.953
+Brahman ka Bas	28.058,75.173
+Brahman ka Jhonpara	25.718,75.647
+Brahman ka Madri	24.562,73.716
+Brahman ka Pura	26.613,78.471
+Brahman ka Varla	24.654,73.608
+Brahman ki Bhagal	24.825,73.519
+Brahmana Cheruvu	16.635,81.663
+Brahmana Erragudi	14.225,78.650
+Brahmana Kodur	16.146,80.516
+Brahmana Nuapada	19.235,84.511
+Brahmana Palle	15.247,79.003;13.275,78.648;17.438,78.819
+Brahmana Pattu	13.577,79.484
+Brahmana Periya Agraharam	11.369,77.706
+Brahmana Sahi	20.171,85.607
+Brahmana Sitapur	18.779,84.130
+Brahmana Taruve	13.864,75.027
+Brahmana Yaleru	14.629,77.507
+Brahmana Yerragudi	14.225,78.650
+Brahmana ka Bas	28.446,75.412
+Brahmanacheruvu	13.640,79.766
+Brahmanadinne Jodi	13.348,78.078
+Brahmanadoddi	15.792,77.747;15.534,77.805
+Brahmanaguda	18.795,83.998
+Brahmanagudem	16.936,81.672
+Brahmanahalli	13.557,78.109
+Brahmanakalva	13.561,79.459
+Brahmanakatteri	12.563,79.329
+Brahmanakeri	14.298,75.052
+Brahmanakotkur	15.815,78.200
+Brahmanakottur	12.908,78.361
+Brahmanakotukuru	15.815,78.200
+Brahmanakraka	14.836,79.897
+Brahmanakunta	17.566,78.303
+Brahmanakurichchi	9.593,78.529
+Brahmanali	21.790,84.955;21.854,84.915
+Brahmanamangalam	12.893,78.923
+Brahmanan	27.099,79.517;31.781,75.988
+Brahmanan di Bari	32.644,74.911
+Brahmanandapuram	16.771,81.347;17.040,82.214
+Brahmanandareddy Colony	16.008,79.494
+Brahmananpalli	14.660,77.061
+Brahmanapalem	16.281,80.766
+Brahmanapalle	14.723,77.506;14.995,77.955;14.145,77.796;13.965,77.574;15.066,77.543;14.986,78.544;13.669,78.451;14.427,79.020;13.615,79.767;13.831,79.535;15.423,78.397;15.065,79.290;15.650,78.246;16.084,79.754;14.589,79.169;14.750,79.243;15.133,78.938;15.075,79.774;15.554,79.400;14.505,79.391;14.175,79.127;16.455,80.045;14.266,77.833;14.660,77.061;16.515,79.832;15.245,78.999;14.423,78.202;15.321,78.930;15.487,79.479;14.972,79.656
+Brahmanapalle (K)	17.034,80.341
+Brahmanapalli	14.266,77.833;16.426,78.733;16.455,80.045;16.515,79.830;18.804,79.383;17.189,80.366;18.356,79.397;13.405,78.339;14.585,79.169;14.427,79.020;14.420,79.183;14.245,79.093;14.175,79.126;13.830,79.535;13.615,79.768
+Brahmanapalli Tanda	14.670,77.087
+Brahmanapalli Thanda	14.145,77.789
+Brahmanapalli sc colony	16.079,79.755
+Brahmanaplle	15.322,78.930
+Brahmanappatti	10.080,78.539
+Brahmanaputtu	18.618,82.596
+Brahmanarahalli	13.659,77.695
+Brahmanatarla	18.746,84.385
+Brahmanath	19.029,76.676
+Brahmanath Tanda	19.695,76.228
+Brahmanavaddepalle	13.636,78.512
+Brahmanavalasa	18.466,83.413
+Brahmanavayal	10.132,79.129
+Brahmanavilai	8.359,77.960
+Brahmanayaleru	14.629,77.508
+Brahmanbaria	24.008,87.763
+Brahmanbasi	29.143,74.748
+Brahmanberia	20.937,85.314
+Brahmanbil	21.060,84.945
+Brahmand Nagar	19.247,72.982
+Brahmandapuram	15.213,79.935
+Brahmandei	21.179,85.055
+Brahmandhara Range	21.023,85.444
+Brahmandih	21.451,84.793
+Brahmandihi	20.963,83.083
+Brahmando	19.500,85.200
+Brahmanduar	21.170,83.170
+Brahmangan	22.044,86.378
+Brahmangaon	18.945,77.980;19.509,77.805;19.238,76.729;18.831,75.224;19.660,74.689;24.164,76.353;22.120,75.285;20.555,74.295;19.477,76.512;20.028,77.411;21.817,84.973;20.658,84.439
+Brahmangaon P P	19.476,76.512
+Brahmangaon Vinchun	20.141,74.248
+Brahmanghati	22.305,75.676
+Brahmangon	19.691,76.560
+Brahmanguda	17.764,78.183;18.806,82.380;19.335,82.066
+Brahmani	19.766,79.512;20.873,82.908;20.834,79.667;20.061,79.011;20.461,83.307;21.248,78.906;20.885,78.701;26.255,81.400;21.903,83.717;20.573,85.111;21.189,84.227
+Brahmani Dongar	19.968,83.051
+Brahmani Jhor	21.163,84.236
+Brahmani Nadi	21.877,83.694;24.159,88.000
+Brahmani Purwa	27.345,80.245
+Brahmani River	24.158,88.015;20.744,86.821
+Brahmani Tarang	22.235,84.781
+Brahmani Turum	21.099,83.846
+Brahmania	30.718,77.274;24.942,86.422
+Brahmanidai	20.877,84.526
+Brahmanidei	21.626,84.915
+Brahmanidih	21.442,82.898
+Brahmanidihi	21.341,83.319
+Brahmanigan	19.651,84.073
+Brahmanigaon	19.656,84.071
+Brahmaniguda	19.353,83.233
+Brahmanigudem	17.594,79.024
+Brahmanikhar Nadi	23.883,84.025
+Brahmanimal	21.554,84.839
+Brahmanimunda	21.913,84.427
+Brahmanipal	21.124,85.924;21.148,84.115
+Brahmanipali	21.136,83.412;21.032,83.647;21.659,83.839;21.095,83.919;21.414,84.042;21.015,84.012;21.291,84.386;21.345,84.786;20.740,84.191;20.963,84.424
+Brahmanipathar	21.147,83.336
+Brahmanipur	12.641,77.239
+Brahmanipura	12.640,77.238
+Brahmanitola	24.346,83.465;24.117,84.910
+Brahmanitoli	24.057,83.888;23.713,84.641
+Brahmaniwali Dahar	27.476,71.695
+Brahmanjharilo	20.324,85.939
+Brahmankhanda	23.587,87.886
+Brahmankhed	20.500,77.508
+Brahmankheda	23.655,75.546;19.826,76.052
+Brahmankhera	22.163,78.124
+Brahmankheri	23.025,76.029;22.893,75.828
+Brahmankota	18.936,82.960
+Brahmanmal	20.959,83.228
+Brahmannagar	28.574,77.816
+Brahmano Ki Bhagal	24.046,73.873
+Brahmano Ki Dhani	28.505,74.846;28.221,75.711
+Brahmano ki Dhani	27.173,75.924
+Brahmano ki Madri	24.904,73.407
+Brahmanon Ka Badiya	26.327,74.693
+Brahmanon Ka Gurha	24.653,73.711
+Brahmanon Ka Kalwana	24.984,73.435
+Brahmanon Ka Khera	25.528,74.424
+Brahmanon Ka Kherwara	24.450,73.480
+Brahmanon Ki Dhani	24.702,71.104
+Brahmanon Ki Jhopariyan	25.589,75.434
+Brahmanon ka Khera	25.170,74.156
+Brahmanon ki Dhani	26.345,72.091;28.164,75.390;28.092,75.536;27.122,75.675;28.393,75.935
+Brahmanon ki Merara	25.238,73.856
+Brahmanpali	21.432,83.502;21.638,84.102
+Brahmanpalle	16.832,78.725;17.824,77.991;18.196,77.896;17.840,78.448;18.072,79.751;19.034,79.759;18.724,79.997;18.670,79.385;18.352,78.278;18.357,78.117;18.146,78.017;18.755,78.307;17.799,78.310
+Brahmanpalli	14.328,79.773;18.278,77.835;18.704,77.957;18.196,77.896;17.824,77.991;17.785,79.987;16.426,78.733;17.533,79.216;18.356,78.119;18.146,78.016;18.755,78.307;18.352,78.278;18.724,80.000;13.855,77.875;18.819,79.208;18.803,79.384;18.668,79.386;17.841,78.448
+Brahmanpally	17.112,77.792
+Brahmanpara	19.274,81.982;19.394,81.535;22.920,88.594;21.445,84.082
+Brahmanpet	18.607,79.957
+Brahmanpipla	21.550,78.838
+Brahmanponga	21.443,85.601
+Brahmanpur	19.163,75.767;26.789,79.700;25.678,83.019;25.686,82.904;25.582,82.962
+Brahmanpur Nawabad	25.845,82.477
+Brahmanpura	26.826,77.161;26.843,78.030;25.511,83.459;25.958,83.133;25.697,84.043
+Brahmanpuri	22.195,74.943;21.385,82.767;21.620,74.520;21.599,75.970
+Brahmanpurwa	25.904,80.933
+Brahmansahi	20.823,84.307
+Brahmanshevge	20.464,74.883
+Brahmantal	20.822,82.768
+Brahmantikra	21.248,83.827
+Brahmantola	21.514,79.882;25.704,85.886;26.500,86.055;25.894,86.673
+Brahmantukra	21.294,83.863
+Brahmanvad	20.548,77.728;20.512,77.950;13.838,75.000
+Brahmanvada	23.662,72.065;21.185,78.125;21.012,78.435;20.954,78.539;20.606,77.538;13.841,75.004
+Brahmanvadi	15.563,74.439
+Brahmanvel	21.153,74.206
+Brahmanver	24.990,73.705
+Brahmanwada	19.570,76.997;20.850,76.563;23.864,72.365;20.145,77.175;20.162,77.026
+Brahmanwada Najik Marsul	20.318,76.973
+Brahmanwade	19.343,74.035;19.925,73.930
+Brahmanwadi	19.067,72.880;19.380,76.273
+Brahmanwala	29.518,78.440
+Brahmanwala Tibba	27.642,71.066
+Brahmanwara	21.908,78.331;22.151,78.516;21.256,79.009;21.033,77.367;21.292,77.764;21.235,77.844
+Brahmanwara Bhagat	21.123,77.803
+Brahmanwara Gobindpur	21.118,77.953
+Brahmanwara Thadi	21.325,77.732
+Brahmanwas	29.109,76.408
+Brahmanwasi	29.143,74.747
+Brahmapalle	13.464,79.301
+Brahmapalli	19.287,84.821
+Brahmapur	19.310,84.797;22.028,88.333;33.082,75.615;17.336,76.824;25.828,80.685
+Brahmapura	14.092,76.300;25.244,87.001;20.432,85.095
+Brahmapuram	10.344,78.863
+Brahmapuri	16.722,82.138;20.241,76.511;26.753,85.327;17.560,75.555;19.080,76.633;28.682,77.269;19.232,76.739;19.791,76.982;21.313,78.958
+Brahmarahalli	13.659,77.617
+Brahmarakotlu	12.876,75.004
+Brahmarapet	17.561,78.399
+Brahmarpur	27.244,81.005;21.748,85.697
+Brahmartola	20.865,80.046
+Brahmasamudra	13.760,77.256;13.532,76.370
+Brahmasamudram	14.002,77.490;14.539,76.947
+Brahmasandra	13.588,76.986;13.918,76.867;13.457,77.082
+Brahmatanr	25.611,85.731
+Brahmaur	32.444,76.539;32.640,76.464;32.532,76.470;32.547,76.598
+Brahmavara	13.434,74.744
+Brahmawad	26.921,77.322
+Brahmawadgaon	19.642,76.242
+Brahmawadi	19.686,76.807
+Brahmawakdi	19.524,76.405
+Brahmawar	13.439,74.747
+Brahmbaba	24.860,82.146
+Brahmbad	26.979,76.780;26.921,77.323;26.495,76.696
+Brahmdewa	25.610,82.562
+Brahmdhora Nala	24.376,83.299
+Brahmenapalle	14.423,78.202
+Brahmeri	13.724,74.737
+Brahmeshwar	18.943,78.050
+Brahmeshwarapalli	13.814,77.641
+Brahmesvara	13.954,75.080
+Brahmeswar	19.281,78.012
+Brahmeswaram	14.851,79.451
+Brahmeswarapalle	13.814,77.641
+Brahmgarhi	28.771,77.999
+Brahmi	19.969,77.668;20.369,77.900;20.840,79.757;20.862,77.938
+Brahmi Khera	26.532,80.767
+Brahmi Tal	24.756,79.032
+Brahmi Tanda	19.973,77.665
+Brahmin Purwa	25.581,82.383
+Brahmin Wadi	20.934,77.743
+Brahminwara	19.889,77.093;19.570,76.999
+Brahmjori	27.608,76.054
+Brahmkhal	30.699,78.302
+Brahmmi	32.099,76.698
+Brahmna ki wadi	24.641,73.826
+Brahmnagar	25.464,78.547
+Brahmnath	20.252,77.680
+Brahmni Nagar	23.598,72.366
+Brahmogram	22.012,76.701
+Brahmon Purwa	25.839,82.739
+Brahmono Sunku	18.879,82.858
+Brahmonogam	18.840,82.560
+Brahmonopodoro	20.312,84.478;20.089,84.541
+Brahmpala	32.416,75.989
+Brahmpur	25.883,86.247;31.265,75.885
+Brahmpura	24.799,75.079;25.314,76.625;25.651,76.699
+Brahmpuri	25.577,74.503;26.739,76.039;24.534,73.725;28.971,77.696;19.338,76.632;27.826,78.726
+Brahmpuri T Lohgaon	19.232,76.739
+Brahmpuri T Pathri	19.101,76.646
+Brahmpuri T Pedgaon	19.338,76.632
+Brahmsabpalya	13.269,76.475
+Brahmthan	26.645,82.723
+Brahmua	25.801,85.017
+Brahmundhara	21.164,85.347
+Brahmwadi	18.508,76.540
+Brahmwal	31.576,75.438
+Brahrhani	32.459,76.484
+Braich	30.755,75.576
+Braihat Bara	29.643,79.041
+Braiwar	34.123,74.792
+Braja Nagar	19.318,84.809
+Brajaballabhpur	20.123,85.131
+Brajaguda	18.515,82.183
+Brajalalchak	22.090,88.041
+Brajamahanbari	24.030,91.502
+Brajanagar	20.936,86.274
+Brajanathpur	21.006,85.167
+Brajapur	23.439,85.874
+Brajarajnagar	21.826,83.919
+Brajarajpur	23.095,86.936
+Brajihamba	18.529,82.443
+Brajpura	24.851,79.659;24.399,76.335
+Brakarthang	34.390,76.319
+Brakchan	34.143,75.953
+Brakk Na Brakk	35.333,76.468
+Brakk Truc	35.335,76.489
+Brakoo	34.300,75.971
+Brakpora	33.713,75.186
+Brakpora Bala	33.718,75.183
+Brakun	34.530,74.815
+Bralan	34.626,74.008
+Bralipura	34.164,74.069
+Bram Kheri	24.702,76.259
+Bram Sar	33.504,74.851
+Bramacarambolim	15.569,74.164
+Bramadesam	8.731,77.447
+Bramah	33.455,76.080
+Bramandihi	20.943,82.765
+Bramangan Nadi	34.011,75.317
+Bramani	33.410,75.742
+Bramar	34.468,74.280
+Bramawakdi	19.524,76.405
+Brameshwar	19.281,78.012
+Bramgar Nadi	33.376,76.058
+Bramha	20.047,77.250
+Bramhabarada	20.743,86.245
+Bramhachari	21.353,83.630
+Bramhadev	29.873,80.573
+Bramhagaon	18.976,75.888;18.647,75.752
+Bramhagiri	19.797,85.644
+Bramhan Chikna	20.028,76.428
+Bramhan Shewage	20.464,74.882
+Bramhanal	16.943,74.511
+Bramhanapalle	14.328,79.773
+Bramhanapalli	14.751,79.243
+Bramhanath	20.252,77.680
+Bramhanath tanda	19.695,76.228
+Bramhandari	20.607,77.106
+Bramhangaon	19.361,76.895;20.555,74.295
+Bramhani	19.380,74.759;20.287,75.146;21.354,79.785;20.884,78.701
+Bramhankheda	19.825,76.053
+Bramhanpuri	21.620,74.521;21.313,78.958
+Bramhantola	21.613,80.187;21.336,80.494
+Bramhanvada	20.160,78.003
+Bramhanwada	21.235,77.844;21.033,77.366;20.606,77.537;20.160,78.003;19.162,77.398
+Bramhanwada (East)	20.512,77.950
+Bramhanwada (p)	20.547,77.728
+Bramhanwada Bhagat	21.123,77.803
+Bramhanwada Bk	20.162,77.028
+Bramhanwada Kh.	20.164,77.022
+Bramhanwada Pathak	21.292,77.764
+Bramhanwadi	16.248,73.720;16.286,73.652
+Bramhanwara	22.149,78.208
+Bramhanwel	21.153,74.205
+Bramhapuri	17.560,75.554;19.791,76.982;20.445,76.265;20.165,76.103;20.608,79.859;26.887,85.590;20.862,77.102;23.793,73.093;23.145,73.662
+Bramharahalli	13.659,77.695
+Bramhasandra	13.457,77.083
+Bramhavara Akashavani	13.440,74.740
+Bramhawadi	19.686,76.807;18.735,77.018
+Bramhawadi Yengewadi	18.550,76.971
+Bramhgaon	19.237,75.597;18.245,75.526
+Bramhi	19.969,77.668
+Bramhi (bai)	20.783,77.432
+Bramhi Bai	20.783,77.432
+Bramhi Bk	20.787,77.433
+Bramhi Buzurg	20.787,77.433
+Bramhi Kh	20.785,77.430
+Bramhi Khurd	20.785,77.430
+Bramhipur	24.998,80.680;26.587,79.575
+Bramhni	20.914,79.358
+Bramhonoli	18.676,73.502
+Bramhpura	24.353,76.267
+Bramhwadi	19.323,77.643;18.826,77.248;18.862,76.512
+Bramini Buru	22.238,85.081
+Bramkheri	24.701,76.260
+Brammadesam	12.119,79.486;11.310,78.900
+Brammah	33.456,76.082;33.455,76.156
+Brammah I	33.503,76.049
+Brammah II	33.455,76.156
+Brammah Parvat	30.275,80.648
+Brammah's Wife	33.514,76.025
+Brammanadoddi	15.535,77.805
+Brammapuram	12.967,79.170;8.241,77.343
+Bramnath Yelamb	19.101,75.481
+Bramon	33.384,75.827
+Brampur	31.759,76.030
+Bran Nar	34.284,74.775;33.903,75.127
+Bran phatta Viewpoint	32.184,77.170
+Branadoddi	15.731,77.730
+Branadub	34.253,74.284
+Brancavara	20.715,70.876
+Branchi Khad	33.222,75.138
+Brand of Dubbani	35.981,74.658
+Brang	31.762,76.759;36.066,74.413
+Brango	28.941,95.817
+Brans ki Dhani	28.187,75.532
+Brantal	33.939,75.109
+Brantiya	25.213,74.650
+Branul	33.515,75.906
+Branwar	33.886,74.671
+Branyan	33.834,75.549
+Brao Bandyun	33.835,75.045
+Braptong	28.131,96.628
+Braqhor	35.204,76.581
+Brar	31.672,74.676;34.384,74.680;33.809,75.290
+Brarbaz	34.486,74.778
+Brarhi	25.395,83.749
+Brari	33.388,75.437
+Brari Gali	33.379,75.441
+Brari Nal	33.420,75.447
+Brari Nar	34.180,74.914
+Brariabar	34.509,74.360
+Brariangan	33.695,75.316;34.058,75.165
+Brarigot	33.428,75.530
+Brarigund	33.931,74.847
+Brarilab Khil	33.343,75.287
+Brarimand Gali	33.797,75.461
+Brarimoj	34.042,75.164
+Braripathri	34.053,75.330
+Braripora	34.409,74.297
+Braripur	33.669,74.918;34.407,74.296
+Braripura	34.167,74.072
+Brariyen	34.106,75.268
+Brarpur	34.467,74.660
+Brarsul	33.362,75.335
+Brartsakul	33.740,75.548
+Bras	30.047,76.059;33.931,74.578
+Brasi	31.386,76.806
+Brasin	26.361,81.968
+Bratal	30.574,77.376
+Bratla	33.344,73.908
+Brau	31.442,77.628
+Brauhokhri Khad	31.407,77.071
+Braylan	29.561,77.176
+Brazul	33.646,75.053
+Brazul Jagir	33.720,75.049
+Bre	32.444,76.302;32.482,76.212
+Breach Candy	18.971,72.805
+Breakfast Island	19.554,85.147
+Breakfast Islet	19.524,85.118
+Bredu Khad	32.542,75.062
+Bree	27.558,93.847
+Brehbeda	19.716,81.209;20.152,80.655
+Brehebeda	19.355,81.071
+Brehi	32.579,76.195
+Brehkatta	20.061,81.108
+Brehn	31.774,77.274
+Brei Dakhru	28.083,96.767
+Brekonaju	20.207,84.345
+Brel	33.990,74.648
+Brelang	25.198,93.028
+Brelangi	31.541,78.263
+Bren	34.107,74.881
+Brenapathar	33.837,74.734
+Brenawan	33.881,74.660
+Brenawar	33.880,74.660
+Brenka	32.445,76.354
+Brent	33.682,75.180
+Brenti Bat Pora	33.678,75.187
+Brephama	20.072,84.021
+Breri	33.804,74.382
+Brerimanop Nadi	33.846,75.501
+Brernak	33.543,75.836
+Bresara	34.113,75.826
+Bresil	34.667,76.110
+Breswana	33.189,75.710
+Brethrens Mission	9.055,77.348
+Breu	32.428,75.966
+Brhamagundam	15.555,77.966
+Brhmanwada	19.031,72.855
+Bri	32.595,75.062
+Bri Balhk	33.377,74.930
+Briapodoro	20.222,84.497
+Bribahlk	33.378,74.927
+Bribati	20.766,86.086
+Brichgunj	11.612,92.745
+Brick Kiln	26.823,83.531
+Bricota	32.758,76.186
+Briddhanagar	23.845,91.351
+Bridge	13.340,74.707;9.363,76.865;9.407,76.985;9.501,76.883;9.398,76.845;9.563,77.078;9.571,76.997;9.600,77.138;9.538,76.901;9.613,77.173
+Bridge 4	32.053,77.262
+Bridge Over Talo River 180 Feet Long	28.611,95.875
+Bridge Point	27.895,93.430
+Bridge of Dreams	15.531,73.841
+Bridge to Mansher	15.446,73.933
+Bridgepeta	17.004,81.740
+Bridgmanganj Bazar	27.198,83.197
+Brielman	34.625,76.192
+Brigade Creek	11.700,92.717
+Briganpur	27.778,76.864
+Brigchiawas	26.259,74.541
+Brige	27.361,88.196
+Brigton	9.572,77.008
+Brihadishwara Temple Thanjavur	10.784,79.131
+Brihambaj	26.984,76.781
+Brihamkhera	29.385,77.302
+Brihampuri	25.995,76.382
+Brihaspatipur	22.281,88.169
+Brij Industrial Area	27.241,77.501
+Brij Ki Doongri	25.479,75.306
+Brijabhari	27.492,77.884
+Brijakhal	22.372,76.335
+Brijakhera	23.415,76.677
+Brijalya	25.038,76.104
+Brijbasi Chak	25.297,82.817
+Brijbhanpura	24.710,79.069
+Brijbokan	27.141,81.960
+Brijgachi	26.414,77.589
+Brijgarhi	26.413,77.589;28.101,78.182
+Brijhmanan	31.038,77.087
+Brijis Nagar	22.946,77.154
+Brijla Nadi	22.380,78.445
+Brijlalpura	26.500,75.923;28.196,75.586
+Brijmanganj	27.199,83.196
+Brijnagar	25.274,76.611;25.066,76.057;32.646,74.817
+Brijnathpur	28.643,77.776
+Brijnathpura	26.669,75.853
+Brijpani	24.384,79.687
+Brijpani Nala	24.292,79.745
+Brijpur	24.813,80.437;27.402,78.305;24.585,79.896;27.175,79.047
+Brijpura	25.086,75.326;24.663,78.835;24.534,79.794;26.650,74.783;26.474,75.033;28.218,76.001;25.148,76.076;24.850,79.658
+Brijrajkhedi	23.098,75.754
+Brijrapali	21.847,83.473
+Brijular	32.414,75.527
+Brijwasin Purwa	27.196,79.793
+Brikham	29.907,79.356
+Brikhu Adwar	32.847,76.106
+Brilpah peak	34.269,75.794
+Brimshan	34.325,74.817
+Brimshan Kol	34.284,74.816
+Brinda	23.939,85.000;23.002,84.587
+Brinda Khali	22.321,88.538
+Brindaban	25.015,87.712;25.904,87.122;25.318,85.373;22.553,85.419
+Brindaban Chak	22.470,87.774
+Brindaband	21.590,85.844
+Brindabanpur	22.375,88.179;22.123,88.320;23.310,87.279;22.509,88.061;21.562,84.830
+Brindabantola	24.649,85.143
+Brindapara	20.083,84.172
+Brindavan	28.095,75.550
+Brindavan Enclave	28.042,73.398
+Brindavan Extension	12.340,76.633
+Brindavanahalli	14.312,76.863
+Brindavanam	15.247,78.476;11.940,79.818;10.800,79.126
+Brindavanpuram	17.103,79.863
+Brindawan	25.157,75.233
+Bring	33.105,77.331
+Bring Khera	29.927,74.645
+Bring River	33.740,75.128
+Bring bun Haveli Kahuta Azad Kashmir	33.923,74.136
+Bringal	32.685,75.270
+Bringbong	27.478,88.521
+Bringkong	28.172,96.650
+Bringti	32.306,76.574
+Brinivasapuram	12.619,79.259
+Brinjan	33.883,74.728
+Brinyal	33.584,75.096
+Brinzongar	35.291,75.928
+Brirwal Lamar Kol	33.637,75.113
+Brisangpura	25.995,78.601;25.669,78.893
+Brishbhanpur	27.828,77.837
+Brishbhanpura	24.710,79.069;25.038,78.690
+Brishme Dehy	13.339,74.754
+Brisingpura	24.474,77.102;24.540,77.137
+Brisyun	33.756,75.335
+Brit Dhari	26.965,81.991
+Brit Purwa	26.936,81.923;26.961,81.968
+British Graveyard	35.923,74.305
+Britjal	26.729,79.643
+Britona	15.521,73.848
+Britz	34.641,76.120
+Briuvalasa	18.668,83.154
+Briyant Nagar	8.794,78.137
+Brizongar	35.295,75.929
+Broad Peak	35.814,76.566
+Broad Peak Central	35.820,76.567
+Broad Peak North	35.832,76.556
+Brock	34.626,76.081
+Brodie Castle	13.016,80.263
+Brodiguda	20.360,84.355;20.198,84.561
+Brodinaju	20.065,84.250;20.113,84.388;20.190,84.348
+Brodipara	20.467,84.152
+Brodipet	16.304,80.436
+Brodipeta	16.525,81.726
+Brog	31.062,77.587
+Broha	26.089,83.600
+Brohar	27.951,76.432
+Brojaballabpur	21.709,88.354
+Brok	34.533,76.727;34.384,76.393;34.657,76.246
+Brok Goma	34.461,77.449
+Brok Gyal	34.344,76.554
+Brok Khar	34.523,76.181
+Brok Longma	34.388,76.394
+Brok Yogma	34.487,77.400
+Brokchan	34.524,76.184
+Brokenthang	27.735,91.724
+Brokhar	34.522,76.182
+Brokpublang	27.185,92.412
+Brol Nadi	32.561,75.596
+Broli	31.100,77.512
+Brolmo	34.638,76.140
+Bronnar	33.644,75.386
+Brookefield	12.966,77.717
+Brookesabad	11.617,92.750
+Brooklands Estate	11.352,76.809
+Brooks Peak	9.599,77.331
+Broq	35.418,76.076
+Broqchat Duro	35.180,75.872
+Broqpa	35.339,76.140
+Bror	33.829,75.409
+Broxer	27.623,91.963
+Brragudikottala	14.701,77.160
+Brroguntapalle	13.634,78.978
+Brua	31.459,78.169
+Brua Gad	31.467,78.183
+Brucepettah	15.137,76.928
+Brudaguda	18.459,82.000
+Brugbrugza	34.219,76.851
+Brughakhal	29.924,78.462
+Bruhadambalpuram	10.350,78.922;10.561,78.804
+Brui	32.301,76.035
+Bruini	29.155,96.149
+Brul	22.380,88.116
+Brundabadi	19.426,83.448
+Brundabadi Nuagan	19.427,83.452
+Brundabanpur	20.822,85.612;20.419,85.349;20.131,85.137;20.161,85.092;20.774,84.917
+Brundamal	21.814,84.023
+Brundavan Puram	17.103,79.863
+Brundavanam	18.563,84.242;18.658,83.804
+Brungijori	20.290,84.077
+Bruni	29.152,96.149
+Bruns Colony	11.023,78.996
+Brushal Hoper	36.222,74.759
+Bryant Park	10.233,77.494
+brad	30.891,77.290
+brahman pokhri	29.715,79.642
+brairpathri	34.052,75.329
+brar	33.808,75.290
+brariyen	34.100,75.263
+brisyun	33.756,75.334
+bror	33.830,75.409

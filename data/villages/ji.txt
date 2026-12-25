@@ -1,0 +1,1292 @@
+Ji nagar	10.718,77.883
+Jia	31.902,77.147;32.158,76.458;30.612,77.115;21.670,81.629
+Jia Baga	30.886,74.605
+Jia Chak	25.966,83.984;24.395,85.306;25.258,85.604
+Jia Chakou	34.701,78.405
+Jia Khas	32.156,76.450
+Jia Khera	26.524,80.799;26.320,80.812;26.505,81.162
+Jia Lal Khera	26.553,81.117
+Jia Nadi	21.663,81.658
+Jia Nagla	28.594,79.343;28.719,79.339
+Jia Natha	31.745,75.640
+Jia Natta	31.773,75.633
+Jia Sahota Kalan	31.740,75.739
+Jia Sahota Khurd	31.728,75.718
+Jia Sarai	28.547,77.188
+Jia Singh	26.250,81.083
+Jiachha Tola	26.902,84.497
+Jiadanga	26.374,89.848
+Jiadargot	22.449,88.338
+Jiaen	26.241,84.335
+Jiagachhi	25.711,87.581;25.900,87.888;25.290,87.924
+Jiaganj	24.237,88.267
+Jiaganj Azimganj	24.238,88.262
+Jiah	33.099,75.816
+Jiaha	27.496,80.071
+Jiajigarh	23.111,76.363
+Jiajori	25.058,87.326;24.017,86.421
+Jiajuri	24.714,87.747
+Jiakata	20.618,84.421
+Jiakhas	32.155,76.448
+Jiakhuri	26.432,88.281
+Jiakhurigachh (CT)	26.433,88.262
+Jialal Purwa	26.441,81.186
+Jialewan He	34.706,78.170
+Jialgara	23.700,86.417
+Jialla	17.857,78.928
+Jiamaran Pathra	24.131,84.182
+Jiamari	25.356,87.769
+Jian	25.646,87.887
+Jian Chak	25.382,85.192
+Jian Khar	24.547,84.075
+Jianan outpost	34.550,78.630
+Jianan rear base	34.562,78.614
+Jiancha	22.261,88.151
+Jiandaspur	25.663,83.898;25.602,83.755
+Jianganj	25.911,87.471;25.855,87.246
+Jianganj Milik	25.848,87.264
+Jianpur	26.154,83.332;25.399,83.335;25.765,83.664;25.612,82.631;25.377,82.381;24.389,86.379;24.194,86.418
+Jianpur Kunwar	26.914,82.412
+Jianshan	33.833,78.850
+Jiantanali	20.919,84.547
+Jiapani	24.139,87.553
+Jiapar	26.482,83.466
+Jiapokhar	26.393,87.948
+Jiapur	25.648,83.136;25.384,82.368;25.305,82.659;25.124,82.598;27.264,81.181;26.300,81.882;26.264,81.833;26.436,82.135;26.578,82.556;25.818,83.335;27.755,80.780;26.478,81.514;24.589,85.241
+Jiapura	24.760,72.962
+Jiar	32.348,76.046;25.181,85.639
+Jiara	31.919,76.355
+Jiaram Purwa	27.916,80.899
+Jiaramau	25.611,82.642
+Jiarampura	25.247,81.727
+Jiaraon Tal	26.245,81.663
+Jiarapa	23.150,85.259
+Jiari Purwa	27.352,81.168
+Jiaripur	27.347,81.173
+Jiarra	25.032,79.796
+Jiasar	25.882,83.157
+Jiatangar	22.834,84.456
+Jiaura	31.145,77.013
+Jiawan	24.326,82.284;26.475,83.690;26.038,81.575
+Jib	32.741,75.515
+Jibala	30.255,78.742
+Jibalgarh	29.709,79.950
+Jibalkhal	29.815,78.701
+Jiban Chak	25.425,85.257
+Jiban Khutahari	25.182,87.466
+Jibanbadi	22.686,85.634
+Jibandadar	21.098,83.639
+Jibannagar	23.422,88.821
+Jibanpur	24.748,87.828
+Jibantala	22.416,88.662
+Jibasai	22.359,85.913
+Jibatpur	26.835,82.729
+Jibdharer Khuti	26.367,89.417
+Jibetla	14.285,77.511
+Jibgaon	20.039,79.855
+Jibhi	31.592,77.353
+Jibhi waterfall	31.586,77.352
+Jibhiaon	26.623,82.800
+Jibhiatoli	23.547,84.549
+Jibi	12.741,77.823;12.602,77.858
+Jibilong	22.903,85.016
+Jibish Dhar	25.844,86.306
+Jibiwala	30.817,75.459
+Jibka Baman	21.843,84.884
+Jibla	33.950,74.308
+Jibla Nala	33.944,74.294
+Jiblak Palle	17.316,78.865
+Jibnalli	14.816,74.921
+Jibnipara	20.266,85.003
+Jibpur	28.458,78.319
+Jibpura	28.982,78.959
+Jibro	25.189,93.032
+Jibta	30.912,77.809
+Jichauli	27.168,78.908
+Jida	30.382,74.974
+Jidaga	17.525,76.495
+Jidamakanahalli	12.995,78.456
+Jidaman	31.893,76.088
+Jidan peak	35.264,78.164
+Jidarahalli	13.301,78.053
+Jidasan	24.001,72.491
+Jidatola	21.349,80.040
+Jidawali Dhani	27.537,76.049
+Jiddamamidi	18.087,82.717
+Jiddi	14.243,74.838
+Jiddigere	13.070,76.922
+Jidepur	26.966,79.716
+Jidera	32.636,76.185
+Jidga	17.527,76.496
+Jidhan Jhora	27.046,88.228
+Jidi	33.033,75.156
+Jidigunta	16.880,81.722
+Jidiguppa	17.502,81.348
+Jidikal	17.959,79.821
+Jidikuppam	12.432,78.451
+Jidimakalahalli	13.599,77.720
+Jidimakalapalli	13.435,78.337;13.496,78.362
+Jidimakulapalle	13.205,78.697
+Jidimanavalasa	18.515,83.073
+Jidimatala	17.427,78.645
+Jidimetla	17.509,78.475
+Jidinagala Konda	14.920,78.722
+Jidipalem	17.447,81.800
+Jidipalli	14.702,77.272;16.665,78.417
+Jidipara	18.569,80.864
+Jidipeta	19.037,83.432
+Jidkal	17.607,79.162
+Jido	28.982,94.905;23.509,84.839
+Jidpalli	18.275,80.936;17.743,78.471;19.376,78.303
+Jidu	23.364,85.602;23.512,85.263;23.520,85.487
+Jidubadi	20.052,84.107
+Jidugumma	17.470,81.486
+Jiduru	12.668,78.408
+Jiehra	32.757,76.205
+Jieluduisong	27.694,91.664
+Jieso Gongma	33.549,78.812
+Jiga Bigha	25.143,84.953
+Jigairapalli	12.496,78.390
+Jigajewani	17.181,75.671
+Jigal	29.665,79.959
+Jigale	12.799,77.761
+Jigalemane	13.582,75.406
+Jigalgod	13.718,75.208
+Jigalhitola	24.858,83.885
+Jigali	14.388,75.736
+Jigalikop	14.741,75.167
+Jigalur	15.132,75.146;15.690,75.780
+Jigaluru	15.690,75.780
+Jigana	24.294,81.217;25.144,83.369
+Jiganaha	26.885,83.790
+Jiganahalli	13.212,76.914;13.616,77.728
+Jiganhawa	24.119,82.395
+Jigani	12.785,77.638
+Jigani Dand	26.598,83.156
+Jigani Khera	27.005,80.700
+Jigania	28.649,78.709
+Jiganian Jaskaran Singh	27.420,81.670
+Jiganivandlapalli	13.849,77.944
+Jiganiya	26.237,78.505
+Jigaon	20.936,76.386;27.171,92.322;26.483,81.156
+Jigaon (new)	20.928,76.389
+Jigarhati	24.031,87.894
+Jigaria	27.036,82.506
+Jigarikoppa	14.575,75.051
+Jigarsandi	25.868,83.257
+Jigatoli	22.967,84.916
+Jigdaha	24.585,80.385
+Jigenahalli	14.945,76.546;13.450,75.996
+Jigeri	15.793,75.988;15.704,75.957
+Jiggadi	19.277,83.884
+Jighna	25.639,78.364
+Jigidi	19.802,83.456
+Jigidiguda	18.469,82.362
+Jigidipadar	19.275,83.987
+Jigidipalle	18.276,81.585;18.231,81.880
+Jigidipalli	18.640,82.109
+Jigilipeta	18.107,83.689
+Jigina	25.008,83.482;25.206,83.583;24.732,83.120;24.982,84.074
+Jiginagam	20.296,84.275
+Jigini	33.246,74.370
+Jiginia	27.973,79.598
+Jiginian	26.684,82.655;27.969,80.976;28.166,79.660
+Jiginian Bhagwantpur	28.544,79.714
+Jiginian Chhatarpal Singh	27.418,81.665
+Jiginian Mahipal Singh	27.417,81.660
+Jiginian Patti Tisua	28.127,79.588
+Jiginian Zamima Indar Kho	28.058,79.931
+Jiginihalli	14.945,76.546
+Jiginihawa	27.473,83.161
+Jiginiya	25.863,78.523;26.237,78.505
+Jiginiyan	26.067,78.632
+Jigiram	18.530,83.180
+Jigiribhata	19.351,83.690
+Jigirsanr	25.935,84.111
+Jigla	18.770,77.580;18.807,77.550
+Jiglur	15.132,75.146
+Jigmeling	26.912,90.390
+Jigna	25.639,78.364;26.463,79.666;25.416,83.075;25.052,83.059;25.412,83.480;25.103,83.316;24.294,81.217;25.159,82.344;24.994,83.879;27.121,82.188;27.479,82.676;26.598,82.557;26.801,82.778;26.957,82.901;26.685,82.823;26.735,82.963;26.632,82.915;27.021,83.024;26.750,83.198;26.656,83.164;26.711,83.144;26.132,83.597;26.807,83.951;25.104,81.665;26.040,81.267;25.799,84.644;25.793,84.845;27.247,84.649;25.402,84.085;25.271,84.077;27.927,80.346
+Jigna Babu	26.594,83.222
+Jigna Bhaon	26.565,83.319
+Jigna Dube	26.486,84.079
+Jigna Pandit	26.491,84.081
+Jigna Panre	26.485,84.085
+Jigna Tiwari	26.592,83.218
+Jignaha	27.655,81.699
+Jignahat	24.540,80.787
+Jignahra	25.915,84.063
+Jignan	27.339,82.280;27.302,82.625;26.807,82.924;26.620,83.094;26.499,83.091
+Jignan Buzurg	27.123,82.893
+Jignan Ghat	27.272,82.496
+Jignan Habibpur Mafi	27.346,82.596
+Jignan Karmanpur	26.171,83.096
+Jignan Khurd	27.086,82.899
+Jignan Mafi	27.397,82.691
+Jignatal	25.387,82.293
+Jignau	24.958,78.473
+Jignaura	25.520,80.211
+Jignauri	25.199,82.615
+Jigni	25.407,77.183;25.068,80.330;26.537,78.063;25.745,79.403;27.191,79.873;25.749,83.056;25.150,83.548;24.959,83.406;25.990,80.542;27.089,82.353;25.823,83.113;26.799,82.785;26.813,83.950;27.069,84.288;25.919,84.043;25.808,84.011;25.914,84.131;25.174,84.178
+Jigni Ahtimali	26.396,83.228
+Jigni Buzurg	26.400,83.267
+Jigni Khurd	26.398,83.260
+Jigni Mustakil	26.399,83.231
+Jigni Purwa	25.136,83.556
+Jignia	25.863,78.523
+Jignis	26.455,79.835
+Jigrawan	26.139,84.551
+Jigriguda	18.637,82.106
+Jigsana	28.649,75.124
+Jigsana Tal	28.657,75.123
+Jigsana Teeba	28.643,75.095
+Jigsanatal	28.657,75.125
+Jigsanatibba	28.643,75.096
+Jigsoli	26.280,78.100
+Jigsuh	32.994,75.907
+Jigthan	19.770,75.152
+Jigulupeta	18.104,83.690
+Jigundipatna	12.587,76.884
+Jigur	12.654,77.681
+Jihan Chak	25.556,83.249
+Jiharwa	25.682,81.045
+Jihi	28.284,79.572
+Jihn	31.780,76.445
+Jihod Ahir	27.112,82.256
+Jihu	24.164,85.368
+Jihua	26.393,81.254
+Jihun	30.945,77.004
+Jihura Mafi	27.450,81.465
+Jija	30.806,77.314
+Jijaa Matha Colony	14.531,75.815
+Jijagang	24.418,79.979
+Jijahat	28.060,78.897
+Jijalwara	22.530,77.530
+Jijaul	27.814,79.123
+Jijaula	29.647,77.181
+Jijauli	26.495,81.508
+Jijaulia	26.053,81.465
+Jijawandi	19.777,80.419
+Jijgaon	22.407,77.154;24.418,79.979
+Jijgaon Khurd	22.222,77.149
+Jijhar	32.961,76.013
+Jiji King	25.935,95.015
+Jijiawan	24.647,78.492
+Jijida	22.894,85.425
+Jijla	30.574,77.743
+Jijol	33.154,75.605
+Jijoli	27.122,78.482;29.891,79.597
+Jijora	25.429,78.663
+Jijot	33.276,74.091
+Jijot Bahraui	33.291,74.103
+Jijwara	22.687,78.233
+Jijwasi	27.339,80.015
+Jikabukcham	24.372,83.722
+Jikadi	23.336,69.807
+Jikanahalli	13.192,76.318
+Jikarpur	28.010,77.600
+Jikavandlapalli	13.867,77.944
+Jikh	31.013,77.425
+Jikhangaon	25.269,78.943;27.515,77.537
+Jikhini	26.458,83.175
+Jikhri	31.299,77.228
+Jiki	23.153,85.396
+Jikilata	23.032,85.361;22.310,85.656
+Jikilota	22.832,85.286
+Jikimiki	19.762,83.469
+Jikkaragudem	17.010,81.128
+Jikli	25.545,75.336
+Jikthan	19.768,75.150
+Jikyas	33.063,75.931
+Jil	30.668,77.515
+Jila Dhak	33.093,74.232
+Jila Dogri	30.995,77.575
+Jilada	18.365,82.881
+Jiladiguda	17.332,78.526
+Jilagalbanda	18.152,82.776
+Jilagulapadu	18.193,83.144
+Jilagulupadu	18.193,83.144
+Jilah	32.718,75.994
+Jilaharighat	23.105,79.674;23.113,79.934
+Jilahta	23.064,80.486
+Jilajirlu	13.835,77.797
+Jilakaragudem	17.008,81.127
+Jilakarapalli	13.768,77.803
+Jilakarapeta	18.649,83.890
+Jilakula Thanda	16.671,79.500
+Jilakunte	13.733,77.592
+Jilalapalli	18.577,79.704
+Jilamcheruvu	16.661,81.731
+Jilanda	32.485,76.207
+Jilandari	31.668,75.975
+Jilang	32.303,77.443;22.892,81.584
+Jilang Palla	29.366,79.616
+Jilanga	23.783,84.875
+Jilanpad	18.265,81.395
+Jilapalli	18.600,80.054
+Jilapaturu	13.846,79.838
+Jilapilli	18.126,82.616
+Jilari	21.705,83.320
+Jilasu	30.291,79.268
+Jilaudipur	26.717,82.160
+Jilauli	27.079,80.719
+Jilaur	30.699,78.126
+Jilavarsha Tanda	17.459,77.583
+Jilavarusha	17.456,77.609
+Jilawahi	20.434,81.192
+Jilawara	26.404,74.824
+Jilbili	19.927,79.475
+Jilcha	32.546,75.253
+Jilda	22.644,82.654;22.709,82.134
+Jildi	21.640,83.093
+Jiledar Ka Pura	26.571,78.392
+Jiledar ka Pura	26.571,78.392
+Jiledarsingh ka Pura	26.624,78.454
+Jilehti	23.083,80.483
+Jileju	20.604,84.165
+Jilera	19.134,79.732
+Jileri	22.142,77.958
+Jilerupadu	18.761,83.654
+Jilgad	29.894,79.232
+Jilgar	18.905,82.379
+Jilgawan	27.377,79.845
+Jilgul	18.469,82.965
+Jilguvalasa	18.447,83.194
+Jilhan	31.953,76.890
+Jilhari	24.763,81.798
+Jilharidev Temple	22.042,78.599
+Jilheri	22.385,79.114
+Jili Neahi	31.758,77.347
+Jilia Jirhitoli	24.018,84.119
+Jiliakunta	17.034,80.657
+Jiliang	28.219,96.537
+Jiliberena	20.354,84.781
+Jilimamidivandlapalle	13.766,78.232
+Jilimili	19.059,82.542
+Jilimtanr	24.642,86.433
+Jilinda	20.524,84.945;20.339,84.951
+Jiling	23.160,85.983;23.619,84.751
+Jiling Adar	23.024,85.825
+Jiling Buru	22.569,85.616;22.741,85.445
+Jiling Pahar	21.967,85.438
+Jiling Sereng	23.151,85.854;23.115,85.759
+Jilinga	23.107,85.347;23.097,84.480;23.525,84.844;22.482,84.423
+Jilingbera	22.931,85.710
+Jilingburu	22.909,85.148;22.874,85.196;22.697,85.878
+Jilingda	22.794,85.798;22.882,85.795
+Jilingdhar	19.769,83.027
+Jilingera	16.110,77.485
+Jilinggutu	22.610,85.185
+Jilingkel	22.976,85.425
+Jilingmanuguda	18.943,83.722
+Jilingsera	23.321,84.429
+Jilingsereng	22.813,85.149
+Jilingtanr	22.894,86.331;23.626,85.646;24.115,86.082;24.304,86.398
+Jilingtanrtoli	23.738,85.790;23.507,85.985
+Jilingtoli	23.160,84.122
+Jiliper	35.314,74.538
+Jiliya	27.243,74.849
+Jilkabad	25.781,84.835
+Jilkadanga	19.222,83.729
+Jilkula	22.562,85.271
+Jillabode	18.078,82.741
+Jilladabanda	16.205,77.743
+Jilladikunta	13.875,77.290
+Jilladipadu	17.265,82.487
+Jillakunta	17.034,80.658
+Jillalpalli	13.917,77.875
+Jillapalle	16.053,80.760
+Jillapalli	16.713,78.807
+Jillarapalli	13.552,78.209
+Jillavandlapalle	13.861,78.404;13.603,78.457
+Jillavaripalle	13.735,78.464
+Jilled	17.079,77.988
+Jilleda	19.241,79.920;19.131,79.733
+Jilledapalli	17.059,77.357
+Jilledikunta	19.107,78.658
+Jilledipadu	18.635,83.852
+Jilledu Chelka	17.248,78.948
+Jilledubudakala	15.558,77.629
+Jilledubudi	17.546,82.569
+Jilledudinne	15.978,77.848
+Jilledupadu	17.265,82.487;18.609,83.847
+Jilledupalle	13.225,78.981
+Jilledupudi	17.671,82.532
+Jilleduvalasa	18.428,84.072;18.616,83.222
+Jilleduvalasa Kurukutti	18.599,83.127
+Jillela	14.885,78.633;15.351,78.470;18.276,78.809;15.124,79.025
+Jillela Bodu	16.033,78.639
+Jillelagadda	18.118,79.279
+Jillelaguda	17.332,78.525
+Jillelamudi	15.288,79.896
+Jillella	15.393,78.322;15.124,79.025;16.713,78.455;15.351,78.470
+Jillellagudem	17.280,81.204
+Jillellaguden	17.281,81.204
+Jillellamanda	13.876,78.999
+Jillellamudi	15.984,80.459
+Jillellapadu	15.357,79.364
+Jillellapally	18.577,79.704
+Jilleragudem	17.244,81.533
+Jilleru	19.429,83.314
+Jilleruguda	18.268,81.571;18.481,81.900
+Jilli	30.313,78.338
+Jillopanayakkanpalaiyam	10.540,77.138
+Jilluba	19.819,84.653
+Jillunda	19.018,84.555;18.861,84.461
+Jilod	22.308,72.999
+Jilola	25.286,74.024
+Jilong Lungpa	29.404,96.144
+Jiloni	24.461,78.544
+Jiloti	30.298,79.270
+Jiltavaripalli	13.576,79.085
+Jilugala	18.137,79.404
+Jilugara	22.833,85.480
+Jilugumadu	16.936,80.353
+Jilugumilli	17.211,81.134
+Jiluguvalasa	18.443,83.193
+Jilupur Sehaur	27.828,78.192
+Jiluwaintoli	22.536,84.216
+Jilwa	26.446,82.150
+Jilwani	22.558,77.784
+Jilwaria	24.959,85.760
+Jim Corbett National Park	29.533,78.935
+Jima	23.537,84.773
+Jimabadi	19.891,83.994
+Jimalrakha	25.449,87.607
+Jiman Bigha	24.851,84.312
+Jimangalam	12.805,77.861
+Jimanur	14.335,75.133
+Jimar	24.817,81.179
+Jimarahalli	12.170,76.816
+Jimarathur	12.534,78.912
+Jimarhalli	12.170,76.816
+Jimatpur	24.601,86.497
+Jimbakanti	19.093,83.544
+Jimbiraguda	19.488,83.467
+Jimdaha	26.090,84.930
+Jimia	30.133,80.211
+Jimiana	33.117,74.328
+Jimidartoli	22.896,85.001
+Jimidi Peta	19.037,83.432
+Jimidipeta	19.045,83.425
+Jimiri	27.168,82.729
+Jimiriajal	29.352,79.440
+Jimjima	32.001,76.803
+Jimlanaik Thanda	18.998,78.539
+Jimledar ka Pura	26.362,78.347
+Jimmakutti	19.091,83.567
+Jimmalgatta S	19.102,80.152
+Jimmandahalli	13.153,78.523
+Jimmepara	18.748,81.323
+Jimmuwa np	29.036,80.134
+Jimraha	25.821,86.347
+Jimrahi	26.400,87.179
+Jimratoli	23.351,85.095
+Jimspur	27.649,78.458
+Jimun	31.230,77.448
+Jimunpanga	20.347,84.186
+Jimya Khedi	24.191,76.236
+Jin	21.949,77.695;31.866,76.280
+Jin Mashid	34.008,75.223
+Jin tanda	20.185,77.768
+Jina	22.655,80.523;32.373,76.528;25.059,84.312;26.928,84.589
+Jinachap	26.876,84.536
+Jinadalakunta	14.119,78.285
+Jinadih	24.572,86.051
+Jinaganahalli	13.085,78.294
+Jinagarh	24.798,79.062
+Jinagarh Khas	24.798,79.062
+Jinagatimmanahalli	12.924,78.057
+Jinagatimmanhalli	12.934,78.050
+Jinagenahalli	13.063,75.952
+Jinaha	24.492,80.998
+Jinahalli	12.319,76.443;14.210,75.536
+Jinakali	26.090,70.872
+Jinakanalli	12.182,77.143
+Jinakerehalli	13.136,76.225
+Jinakhedi	23.831,75.735
+Jinakhola	29.893,79.631
+Jinalaya Jain	22.900,69.414
+Jinalguda	17.938,81.469
+Jinanun	31.300,76.807
+Jinapalli	17.504,78.796
+Jinapur	26.875,82.354
+Jinapura	16.324,77.062
+Jinarala	16.150,74.556
+Jinarayanpur	25.494,83.822
+Jinardi	27.149,83.186
+Jinath	24.697,86.467
+Jinatongu Gutta	17.952,81.187
+Jinaul	27.675,79.150
+Jinauli	27.429,78.458
+Jinaura	28.141,79.054
+Jinawin	28.107,78.090
+Jind	29.315,76.314
+Jind Jn	29.328,76.289
+Jind Ka Garhia	26.564,78.976
+Jinda	23.877,78.790;21.946,81.306
+Jinda Baba	28.245,76.290
+Jinda Bigha	25.066,85.454
+Jindaha	24.342,82.024
+Jindakhera	22.876,75.723
+Jindal	13.055,77.483
+Jindal Tower	29.153,75.712
+Jindalmagar	28.696,77.583
+Jindalpur	30.527,76.289
+Jindana	27.079,80.736
+Jindanwala	31.208,74.905
+Jindapur	26.040,84.122;24.324,85.274;24.664,84.957;25.913,87.574
+Jindapura	26.617,77.468;27.088,77.776
+Jindar	32.631,74.852
+Jindar Melu	32.576,74.798
+Jindas	27.308,73.855
+Jindaspur	26.264,82.680
+Jindatola	21.350,80.040;22.886,81.367
+Jindaura	26.299,79.998
+Jindawala	31.209,74.904
+Jinday	23.360,69.328
+Jindharpur	24.066,87.512
+Jindi	32.000,77.038;27.954,79.375
+Jindiai	32.874,74.874
+Jindlehr	32.601,74.783
+Jindo	33.299,74.224
+Jindoli	27.734,76.561;24.714,73.657
+Jindopur	25.911,82.925
+Jindowal	31.181,76.007
+Jindpur	26.317,77.864;28.793,77.155
+Jindpura	23.851,77.806;27.039,77.514;26.317,77.864;26.850,77.499
+Jindra	30.976,75.319;32.462,75.916
+Jindra Bet	22.567,70.000
+Jindrah	32.814,75.090
+Jindrai	32.354,75.683
+Jindran	28.997,76.575;28.827,76.424
+Jindras	25.499,74.392
+Jindras ka Khera	25.491,74.392
+Jindrasar	27.764,74.532
+Jindrekan	33.244,74.197
+Jindri	32.164,75.652;32.200,75.680
+Jindroli	31.498,76.967
+Jindrota	32.558,75.818
+Jindwani	22.305,76.746
+Jine Ki Basli	25.972,70.511
+Jinedpur	25.471,86.152
+Jineilo	20.865,85.700
+Jinepalle	15.283,78.468
+Jineth	30.675,78.307
+Jing	34.452,73.650
+Jinga	24.005,85.503
+Jingal	29.700,78.996;31.323,77.168;18.557,78.552
+Jingam	18.901,82.371
+Jingan	27.643,78.773;27.400,78.880
+Jinganur	18.896,80.186
+Jinganur Ch No 1	18.899,80.188
+Jingaral	16.583,77.875
+Jingaravally	12.908,75.889
+Jingatoli	22.844,84.984
+Jingauni	30.132,79.307
+Jingaur	27.636,76.008
+Jingchikmo	33.383,77.226
+Jingeda	18.947,83.931
+Jingekhali	22.029,88.541
+Jingel	29.664,79.958
+Jinggarwa	26.886,85.665
+Jinghanu	32.881,75.175
+Jingi	23.489,84.848
+Jingilipalaiyam	13.761,79.665
+Jingillipalem	13.756,79.656
+Jingipur	25.571,87.912
+Jingkieng Nongriat Living Root Bridge	25.226,91.675
+Jingling	32.132,77.042
+Jingmaham cave	25.254,91.656
+Jingor	30.007,79.309
+Jingpura	25.825,74.317
+Jingring	33.771,77.772
+Jingru	32.503,76.264
+Jingu Tang	28.651,93.374
+Jinguikhal	30.048,78.458
+Jingupalli	17.183,80.817
+Jingwadar	24.461,80.523
+Jinhakorta	18.704,81.551
+Jinhara	24.950,86.412
+Jinhauli	26.912,81.162
+Jinhora	24.697,82.920
+Jinhpura	26.142,78.575
+Jini	28.326,75.675
+Jini Soru	20.162,84.321
+Jiniguda	19.332,84.711
+Jinikipadar	19.218,84.739
+Jining	28.215,94.839
+Jinipa	18.628,80.642
+Jinippa	18.628,80.641
+Jinja Ki Dhani	25.981,71.415
+Jinjalipara	20.318,81.280
+Jinjar Nar	34.286,74.007;34.289,73.966
+Jinjaria	25.787,73.863
+Jinjay	23.470,69.194
+Jinjgaon	19.339,80.434
+Jinjhiniali	26.215,70.813
+Jinjiram River	25.887,90.011
+Jinjiribadi	19.275,83.422
+Jinjirpul	22.517,88.300
+Jinjoi Nadi	24.110,84.080
+Jinjra	24.178,83.926
+Jinjrakani	22.488,84.121
+Jink Ki Dhani	26.729,76.764
+Jinka Harijanawada	14.114,78.961
+Jinka Toka	15.274,79.089
+Jinkabera	22.630,85.366
+Jinkala Gudem	17.139,80.336
+Jinkalabeedu Thanda	16.406,78.182
+Jinkaladinna	13.055,78.001
+Jinkalagudem	17.627,80.800
+Jinkalakadirampatti	12.290,78.341
+Jinkalapalem	16.997,80.451
+Jinkalapalle	16.118,77.885
+Jinkalapalli	16.119,77.884
+Jinkalavarapalli	13.726,77.686
+Jinkalavaripalle	13.424,78.393
+Jinkalavaripalli	13.502,78.346
+Jinkapalem	15.806,80.917
+Jinkapalli	13.684,78.012
+Jinkarvalahalli	13.725,77.678
+Jinkata	26.249,89.760
+Jinke Bachahalli	13.247,77.532
+Jinkera	16.692,77.205
+Jinkera Thanda	16.703,77.220
+Jinkhola	29.895,79.634
+Jinkibhadra	18.931,84.586
+Jinkunta	16.424,78.514
+Jinkuram Thanda	17.698,79.519
+Jinmanatham	12.282,77.630
+Jinnagara	13.034,77.822;12.874,76.934
+Jinnagatta	17.640,80.745
+Jinnagutta	17.773,81.049
+Jinnahalli	12.109,76.477
+Jinnalagudem	17.941,81.042
+Jinnam	18.300,83.388
+Jinnam Agraharam	18.300,83.388
+Jinnapani Nala	21.737,77.337
+Jinnapur	12.971,75.790
+Jinnapura	15.993,76.712;15.490,76.257
+Jinnapura Thanda	15.486,76.259
+Jinnaram	16.987,77.767;17.402,77.786;17.632,78.332;16.546,77.735
+Jinnaram Thanda	16.996,77.770
+Jinnathapura	12.866,76.489
+Jinnatogu	17.735,81.244
+Jinnatpur	25.930,88.046
+Jinnatpur Dangibasti	26.152,88.101
+Jinnawaram	17.632,78.333;17.402,77.785;16.986,77.767
+Jinnayachinta	16.831,79.099
+Jinnegattu	17.779,81.043
+Jinnelagudem	17.778,80.493;17.918,80.516;17.481,81.247;17.623,81.265;17.662,81.052;17.892,80.972
+Jinnenahalli	12.985,76.573;12.854,76.470
+Jinnepalle Kottala	15.279,78.460
+Jinner	20.827,74.722
+Jinniguda	18.362,82.397
+Jinnikalagudem	19.226,79.806
+Jinnor	23.416,78.392
+Jinnu Tola	26.880,83.275
+Jinnur	15.158,75.027
+Jinnuru	16.547,81.720
+Jinnurupalem	16.551,81.706
+Jinoli	29.515,79.401;19.705,78.785
+Jinolia Bangar	29.330,79.056
+Jinoll	29.890,79.596
+Jinora	22.802,78.402
+Jinoriya	24.994,84.400
+Jinota	32.641,75.603
+Jinpur	25.515,72.400
+Jinpura	25.236,84.686;25.546,84.886
+Jinpuri	17.961,74.712
+Jinruwa	29.833,79.183
+Jinsal	32.746,75.188
+Jinsale	13.669,74.905
+Jinsi	21.338,75.995;30.479,78.072;25.531,81.934
+Jinsi Nagla	27.888,79.030
+Jinsia	27.656,80.869
+Jinsikhanwar	27.023,81.123
+Jintakesra	21.558,85.397
+Jinti	17.111,74.070;18.066,74.386;18.315,74.882
+Jintla	27.669,75.936
+Jintria	26.068,73.855
+Jintu	23.203,85.673
+Jintudih	23.229,85.828
+Jintugara	22.214,85.657
+Jintur	19.606,76.689
+Jintutoli	23.360,85.712
+Jinuguripalle	15.159,79.170
+Jinuguvaripalle	15.158,79.170;15.218,79.253
+Jinukalavaniguda	16.802,79.161
+Jinulakunta	14.119,78.285
+Jinuriya	25.091,84.204
+Jinwa	27.667,79.147;27.499,82.096
+Jinwalia	26.868,84.463
+Jinwan	26.912,82.725
+Jinwani	22.609,76.518;22.491,76.736;22.262,77.309
+Jinwapur	27.233,83.477
+Jinwaran Purwa	27.490,80.130
+Jinwarheri	29.814,78.006
+Jinwas	33.246,75.810
+Jinweda Gut	33.109,75.242
+Jinzaritola	21.138,80.329
+Jio Chak	32.272,75.294
+Jiod	32.427,75.992;31.801,76.395
+Jiojulahi	32.044,75.185
+Jiol	31.803,76.351
+Jiol Pukur	22.252,88.318
+Jionapur	27.777,80.115
+Jiongming	28.037,96.972
+Jiopur	27.211,82.813
+Jiotol	24.403,86.249
+Jipalaiyam	13.610,79.544
+Jipankere	14.964,74.773
+Jipanpura	25.034,83.108
+Jipia	26.092,74.609
+Jiping	27.678,93.498
+Jipiya	25.414,74.598
+Jipua	23.762,84.886
+Jipura	26.234,79.334;26.125,84.881
+Jiputoli	23.266,85.151
+Jir	32.619,75.269;32.493,75.854;25.708,86.232
+Jir Madapur	15.064,75.582
+Jira	18.394,82.783;21.236,71.088;20.732,78.992;20.172,78.545;25.673,75.249;19.269,83.787;22.487,74.890
+Jira Konda	18.027,82.817
+Jira Rahimpur	27.509,79.670
+Jira River	21.088,83.840
+Jirabanjiri	18.896,84.423
+Jirabar	24.263,84.548;23.494,85.394
+Jirabojhi	27.788,80.239
+Jirad	20.650,84.478;20.746,84.529
+Jiradabri	21.306,82.785
+Jiradei	26.196,84.255
+Jiradgaon	19.561,76.108
+Jiradhana	21.932,78.097
+Jiragala	16.291,75.311
+Jiragam	19.049,82.284;19.600,83.194
+Jiragambhira	21.150,86.428
+Jiraganallur	11.886,77.275
+Jiragaur	27.279,79.606
+Jiragora	22.806,79.072
+Jiraguda	18.942,82.401
+Jiragyala	18.075,77.076
+Jirahaber	22.441,77.360
+Jirahalli	17.561,76.515;13.784,75.372
+Jirahalli Tanda	17.558,76.541
+Jirahera	27.806,77.205
+Jirai	22.788,85.382;22.469,85.998
+Jirai Nadi	22.448,85.972
+Jirain Nadi	25.257,85.653
+Jiraina	26.430,77.904
+Jirajpur	28.211,78.104
+Jirakhantola	25.666,84.943
+Jirakhoh	24.487,78.294
+Jirakonda	18.033,82.848
+Jirakpur	26.618,82.302
+Jirakpur P	22.637,88.881
+Jiral	20.861,85.675
+Jiralakalgudi	15.561,76.528
+Jiralaput	18.571,82.780
+Jiralekoppa	14.345,75.203
+Jirali	20.939,75.006
+Jiralli	14.089,74.901
+Jiram	28.028,94.163
+Jiram ki Dhani	28.584,75.557;28.547,75.510
+Jirampal	18.467,81.562
+Jirampara	18.762,81.844
+Jiramras	18.641,82.041
+Jiramtarai	19.973,80.970
+Jiramtoli	22.888,84.613
+Jiran	24.308,74.892;22.689,78.169;25.434,73.913
+Jiran Gachhi	22.546,88.540
+Jirana	26.265,78.255
+Jirang	25.935,91.579;18.957,84.223;21.336,85.682
+Jirania	23.819,91.446
+Jirankalagi	17.277,75.675
+Jiraon	26.873,79.605
+Jiraothi	28.558,77.772
+Jirapali	21.372,83.318
+Jirapara	20.094,81.731
+Jirapur	23.909,77.676;24.020,76.376
+Jirar	20.665,82.335;20.287,82.285
+Jirat	22.332,75.767
+Jiratara	21.469,83.570
+Jiratitoli	23.899,83.968
+Jiratola	21.560,80.152;21.101,80.228;21.629,81.035
+Jirauha	25.067,81.342
+Jirauhan	24.135,81.184;25.067,81.342
+Jiraul	26.514,85.923
+Jirauli	27.734,78.021;27.308,77.678;27.831,78.294;27.930,78.548
+Jirauli Dor	27.924,77.999
+Jirauli Kalan	27.644,78.421
+Jirauli Khurd	27.625,78.432
+Jiraun	24.088,84.865
+Jiraun Kasba	25.121,78.656
+Jirauni Bhitara	25.129,78.677
+Jirawali	27.266,76.626
+Jirawara	23.066,78.323
+Jirayantanr	25.432,84.841
+Jirayathi Kumaram	18.143,83.134
+Jirayati Chintuva	17.479,82.953
+Jirayatpada	21.378,75.447
+Jirayi	17.984,82.620
+Jirbabari	25.241,87.663
+Jirbari	29.930,76.902
+Jirbiri	29.931,76.902
+Jirdhari Bakhal	29.748,79.102
+Jirdigia	20.202,84.137
+Jire Miku	13.150,93.017
+Jire Miku Panorama View	13.156,93.019
+Jirejira	18.514,82.885
+Jireluputtu	18.620,82.761
+Jirena	26.265,78.255
+Jiretha	28.110,78.668
+Jirewadi	19.026,75.759;18.901,75.359;19.216,75.322
+Jirewara	21.754,79.425
+Jirga	18.145,77.444;18.592,77.338;18.620,77.120
+Jirga Buzurg	18.147,77.448
+Jirga Khurd	18.143,77.465
+Jirgahalli	11.664,76.923
+Jirgahalli Betta	11.639,76.927
+Jirgametta	17.946,82.438
+Jirgauta	32.468,76.469
+Jirgo Nadi	25.204,82.972;25.027,82.927
+Jirgon	25.691,83.571
+Jirguda	19.193,83.582;18.442,81.022
+Jirgum	22.897,84.135
+Jirgyal	16.956,75.107
+Jirhala	15.576,76.517
+Jirhalli	17.560,76.515
+Jirhaulia	26.437,79.519
+Jirhul	23.145,84.872
+Jirhula	24.377,83.523
+Jirhulatoli	23.952,84.852
+Jirhuli	23.382,80.813
+Jirhulia	25.212,83.674;24.491,84.796;24.653,86.365
+Jiri	20.153,74.895;25.267,92.971;27.902,93.395
+Jiri Awang Thana	24.928,93.272
+Jiri Banda	16.177,79.238
+Jiri River	24.712,93.078
+Jiria	27.211,78.440;24.222,80.382;26.992,84.421
+Jiribam	24.810,93.114
+Jiridamali	20.932,85.560
+Jirigam	27.959,96.232
+Jiriganuru	15.319,76.673
+Jirigenahalli	13.908,77.064
+Jirigerrahalli	13.908,77.064
+Jirighat	24.807,93.110
+Jirigivad	15.614,74.944
+Jirik (Kaji)	24.953,87.659
+Jirikavalasa	18.353,83.187;18.360,83.095
+Jirikbita	25.114,87.539
+Jirikindlamalapalle	13.954,78.989
+Jirikivalasa	18.445,83.244
+Jirimukh	24.712,93.078
+Jirina	21.165,86.350
+Jiring	22.903,85.583
+Jiringia	20.259,84.377
+Jiringili	19.792,83.492
+Jiripadar	18.880,82.629
+Jiripara	20.071,85.046
+Jiripoda	20.183,84.689
+Jirkabundi	19.503,83.163
+Jirkatang Camp No. 7	11.836,92.654
+Jirkhapur	27.531,79.388
+Jirlahalli	14.690,75.884
+Jirlapalli	17.739,77.769
+Jirlawadi	18.850,76.499
+Jirlekoppa	14.345,75.203
+Jirli	25.095,87.407;24.652,87.663;24.714,87.648
+Jirlikarharia	25.151,87.518
+Jirmaniatanr	23.679,84.505
+Jirmi	23.152,84.357
+Jirna	26.705,76.676
+Jirnaili	29.683,79.868
+Jiro	23.956,84.401
+Jirod	24.938,76.535
+Jirodih	24.602,86.143
+Jirola	21.658,78.855;22.293,78.526
+Jiroli	27.249,77.558
+Jiron	24.594,78.341
+Jirona	19.391,77.937;19.072,77.688
+Jirond Nadi	24.915,81.328
+Jirota	26.299,76.650;26.788,75.868
+Jirota Kalan	26.891,76.280
+Jirota Khurd	26.890,76.290
+Jiroth	22.046,76.093
+Jirotola	21.647,80.985
+Jirpani	22.141,85.583
+Jirra	25.063,78.705
+Jirrahalli	14.702,77.271
+Jirratola	20.722,80.766;20.632,80.829
+Jirravaripalem	14.837,79.674;14.885,79.770
+Jirrsi Ka Pura	26.922,76.830
+Jirsami	27.608,78.714
+Jirsong Asong	25.860,93.438
+Jirtapur	25.527,82.517
+Jirua	26.638,82.167
+Jirua Khurd	23.994,84.797
+Jirudhana	21.914,77.299
+Jirugumetta	17.945,82.438
+Jirula	21.347,78.840
+Jirulia	24.212,87.194
+Jirupadu	15.593,78.444
+Jirupeta	17.963,83.466;17.922,83.434;18.109,83.654
+Jirutola	21.616,80.234
+Jirvade	20.450,74.013
+Jirwa	26.006,86.860;25.822,86.858
+Jirwa Nadi	25.746,87.301
+Jirwan	21.685,76.501
+Jirwao	23.059,76.253
+Jirwapur	26.031,80.888
+Jirwar	25.021,80.704;33.139,75.944
+Jirwar Bari	24.653,80.696
+Jirwar Chhoti	24.641,80.688
+Jirwar khurd	24.654,80.696
+Jirwatanr	24.131,84.162
+Jirwatari	24.614,85.342
+Jiryathal	21.000,74.269
+Jisagenahalli	12.862,76.080
+Jisakpura	26.504,78.637
+Jisheu	30.615,77.825
+Jiskon	31.242,78.098
+Jisnauli	29.577,79.701
+Jisoyoma	33.561,78.795
+Jispa	32.635,77.177
+Jisukh Ka Bas	28.192,75.389
+Jisukh ka Bas	28.192,75.389
+Jisukhpur	27.386,78.726
+Jisukhpur Sani	27.402,78.686
+Jit	26.728,76.624;27.528,79.167;26.872,81.605
+Jit Bardaha	26.521,84.385
+Jit Garhi	27.036,77.929
+Jit Nagla	28.043,79.492
+Jit Purwa	26.879,82.779;27.314,80.151
+Jit Singh Purwa	26.881,81.943
+Jit Singhwala	30.816,74.840
+Jit ka Purwa	25.501,81.533
+Jit ki Dhani	28.176,75.329
+Jita Bikharia	26.098,81.925
+Jita Chhapra	26.232,84.997
+Jita Ka Bas	28.134,75.686
+Jita Kheri	29.012,75.997
+Jita Purwa	26.643,79.734
+Jita Singhwala	30.578,75.081
+Jita ka Bas	28.134,75.689
+Jita ki Dhani	28.086,75.724
+Jitab	29.824,79.612
+Jitadih	25.148,87.119
+Jitaghati	20.193,84.496
+Jitahala	26.846,75.973
+Jitahala ki Dhani	26.832,75.961
+Jitala	27.668,75.947
+Jitali	22.952,85.561
+Jitalta	31.215,77.866
+Jitam Falls	19.062,80.317
+Jitam Nadi	20.033,80.265
+Jitamati	24.391,83.959
+Jitamau	26.351,79.543;27.629,80.938
+Jitan	26.469,83.707
+Jitan Bigha	25.194,84.618;25.314,85.142
+Jitan Purwa	26.961,81.756
+Jitani	25.882,81.478
+Jitanpur	29.637,78.295;24.658,87.633
+Jitapali	21.229,83.294
+Jitapanga	19.772,83.323
+Jitapur	20.932,77.432;20.770,77.334;25.162,83.714;20.761,77.434;25.464,82.586;25.221,82.854;25.909,86.884;19.882,79.205
+Jitapur (Argaon)	21.165,76.984
+Jitapur Bhil	21.189,76.984
+Jitapura	24.470,76.296;24.372,76.260
+Jitarewadi	16.169,73.973
+Jitarpur	25.315,87.967
+Jitas	28.045,75.204
+Jitatola	21.952,81.170
+Jitauli	28.920,77.786;27.565,78.567
+Jitaunhi	24.433,81.340
+Jitaur	28.336,79.341
+Jitaura	27.128,81.583;25.863,84.245
+Jitaura Bazartola	25.375,84.387
+Jitawas	24.688,74.495;25.054,74.140
+Jite	18.358,73.402
+Jiten Bigha	25.234,85.175
+Jitepur Kunwar	26.893,82.464
+Jitgarh	29.976,75.570;30.448,77.795;29.431,76.906;29.829,76.556;29.366,76.712;29.396,76.319
+Jithana	24.747,76.294
+Jithani	24.877,76.470
+Jithania	28.820,79.138
+Jithania Jagir	28.928,79.144
+Jithania Khurd	28.918,79.129
+Jithanian	28.794,79.762
+Jithans	26.413,83.043
+Jithaso	26.416,78.721
+Jithauli	27.393,79.690
+Jithaulia	26.908,82.264
+Jithi	24.324,72.506
+Jithwara	24.650,80.498
+Jiti	25.411,74.119
+Jitiatoli	23.164,84.135;22.611,84.376;22.783,84.645;22.768,84.858;22.699,84.920
+Jitikar	19.833,85.822
+Jitipara	21.252,85.174
+Jitipur	26.781,82.379
+Jitiya	25.275,74.733
+Jitiyakhera	25.279,74.728
+Jitiyanlheri	25.279,74.728
+Jitiyaya	30.568,77.838
+Jitjora	24.061,86.477
+Jitkiri	25.887,79.604
+Jitko	24.584,87.578
+Jitkora	25.117,79.082
+Jitkundi	24.267,85.922;24.108,86.158
+Jitkundih	24.343,85.966
+Jitlagutta Vanke	12.949,78.611
+Jitlakarampatti	12.195,78.053
+Jitlang	27.186,88.530
+Jitmatra Nadi	20.266,80.012
+Jitnagar	24.942,87.923;24.296,80.769;27.339,82.343;27.241,83.313
+Jitniwala	29.549,78.232
+Jitnu	26.476,83.710
+Jitnul River	24.516,80.546
+Jito Bigha	25.182,84.675
+Jitoli	29.563,79.447;30.136,78.962
+Jiton Bigha	24.905,84.742
+Jitota	33.037,75.858
+Jitpur	20.761,77.434;25.005,87.504;23.733,86.400;29.656,78.197;29.188,77.730;24.404,77.192;27.727,81.147;29.727,78.525;26.597,82.235;26.492,82.476;26.820,82.927;27.045,83.079;27.097,83.195;27.189,83.225;26.866,83.364;26.703,83.332;26.088,83.845;32.005,76.820;29.215,77.959;26.925,81.686;23.101,73.476;24.073,72.910;26.815,84.958;24.663,84.182;24.218,85.480;26.065,86.882;23.351,73.540;24.674,87.638;24.451,87.517;24.074,86.921;24.215,86.217;24.128,86.055;29.179,79.501
+Jitpur Bisa	29.135,79.505
+Jitpur Chak	24.324,86.480
+Jitpur Daya Ram	29.342,79.096
+Jitpur Dayal	25.663,81.793
+Jitpur Istamrar	28.219,76.724
+Jitpur Kalan	26.831,78.693
+Jitpur Khema	29.137,79.513
+Jitpur Nigaltiya	29.230,79.450
+Jitpur Rikwal	29.159,79.609
+Jitpura	25.986,74.387;26.704,76.300;29.289,78.157;24.259,76.795;22.368,77.750;28.601,75.984;23.212,73.072;23.210,73.346
+Jitpura Muwara	23.218,73.366
+Jitpura Palari	29.445,78.390
+Jitra	25.971,73.326
+Jittanahalli	12.625,76.165
+Jittapalli	12.992,78.810
+Jittappanahalli	12.470,78.340
+Jittegudem	17.886,79.264
+Jittekoppa	13.712,75.201
+Jitti	17.363,75.488
+Jittinakatti	14.706,75.984
+Jittiyan	25.272,74.726
+Jittu Chak	25.494,85.018
+Jittuvanipeta	18.648,84.404
+Jitudhana	22.014,77.563
+Jitugaon	29.966,78.604
+Jitupur	24.817,87.877
+Jitutola	20.836,80.820
+Jitutoli	22.850,84.701;22.771,84.930
+Jitwa Dehri	25.395,84.196
+Jitwana Bas	28.705,75.951
+Jitwapur	26.600,82.699;26.968,83.003;26.491,83.080
+Jitwaria	25.986,85.757
+Jitwarpur	26.384,86.075;27.153,79.089;25.856,84.999;26.498,84.629;25.192,85.992;25.837,85.816;25.082,86.577;26.279,87.444;25.692,87.834;25.627,87.915
+Jitwarpur Ahtimali	26.397,83.217
+Jitwarpur Chauth	25.842,85.812
+Jitwarpur Kumhra	25.785,85.704
+Jitwarpur Mustakil	26.406,83.207
+Jitwarpur Nizamat	25.849,85.801
+Jitya	25.220,74.843
+Jityagani Tanda	16.796,79.800
+Jityas	25.319,74.891;25.101,74.687
+Jiu Gad	30.855,77.915
+Jiu Narayanpur	27.539,82.027
+Jiuchhini	26.354,83.393
+Jiud	32.696,76.029
+Jiudhara	26.878,83.035
+Jiudharpur	26.819,82.481;26.485,82.382
+Jiukara	25.760,80.670
+Jiula	24.536,81.383
+Jiulal	26.171,83.062
+Jiuli	27.411,79.049;25.791,82.830;26.954,81.260;29.229,79.956;29.233,80.044
+Jiulledupeta	18.721,84.014
+Jiulongchong	34.718,78.316
+Jiun	32.650,76.135;32.532,76.076;30.965,77.068
+Jiuna	32.748,76.253
+Jiunarayanpur	26.893,82.311;26.911,83.232
+Jiund	32.690,76.031
+Jiundan	30.256,75.328
+Jiundasu	30.417,78.430
+Jiundesar	28.405,74.538
+Jiuni Khera	27.169,80.717
+Jiuni Laihr	32.793,74.960
+Jiunpur	31.247,76.087
+Jiunr	32.417,76.489
+Jiupar	26.206,83.612
+Jiupur	26.641,82.130;26.708,82.501
+Jiura	29.695,79.335
+Jiurakhan	27.389,81.639
+Jiuri	26.996,81.301;23.005,85.383;24.895,85.816
+Jiuri Chandramapur	27.364,79.822
+Jiut Bigha	24.926,84.190
+Jiut Chhapar	26.417,84.092
+Jiut Chhapra	26.489,84.180
+Jiutipalli	18.231,81.880
+Jivagondanahalli	13.747,77.132
+Jivaguntapalem	14.853,79.522
+Jivajikhandrika	14.024,80.045
+Jivan Park	28.619,77.072
+Jivana Maradagi	17.427,77.028
+Jivanagi	17.527,77.029
+Jivanamandoddi	12.549,77.441
+Jivanapur	20.376,79.687;19.043,76.331
+Jivandasuguda	18.866,83.899
+Jivandibba	14.586,80.186
+Jivangadda	19.622,80.230
+Jivangi	17.160,77.000
+Jivangulam	9.677,78.514
+Jivanhalli	13.015,77.612
+Jivanti River	18.751,76.368
+Jivapar	22.821,70.613
+Jivapar Tankara	22.600,70.784
+Jivapur	15.927,75.050
+Jivapur Mahodia	23.064,76.516
+Jivapura	15.927,75.051
+Jivarakha Nadi	20.117,75.984
+Jivaram ki Dhani	28.191,75.466
+Jivda Ki Bhagal	25.083,73.214
+Jivdhan	19.278,73.687
+Jivichettu Tanda	16.687,79.424
+Jivigadda Thanda	16.972,77.924
+Jivipalli	13.221,79.281
+Jivlamari	20.165,81.455
+Jivnapur	20.376,79.687
+Jivnapur Chak	20.378,79.692
+Jivnara	22.156,79.993;22.040,79.774
+Jivopur	25.315,83.980
+Jivpur	25.487,83.574
+Jivraj park	23.006,72.537
+Jivvumanubanda	13.866,79.036
+Jivya	30.669,78.237
+Jiwa	31.787,77.323;27.137,82.943
+Jiwa Bhedi	31.018,74.705
+Jiwa Ka Bas	28.165,75.331
+Jiwa Kalal Muwara	23.236,73.150
+Jiwa ki Dhani	27.552,76.220
+Jiwabigha	24.639,84.376
+Jiwachh Nadi	26.033,86.110
+Jiwachhpur	26.223,86.786;26.028,86.765;25.983,86.702;25.815,86.678;26.312,87.041;26.083,86.709
+Jiwachiwadi	18.849,76.006
+Jiwachpur	25.896,86.801
+Jiwadhara	26.775,82.867
+Jiwadhara Purwa	26.774,82.861
+Jiwadi	18.392,78.160
+Jiwadi Chhan	31.008,76.140
+Jiwadiya	27.118,74.548
+Jiwai	29.945,79.023;28.808,78.594
+Jiwai Jadid	28.784,79.200
+Jiwaijpur	23.572,77.819
+Jiwajipura	23.172,75.977
+Jiwakhera	24.752,74.276;26.733,79.629;25.498,74.074;25.236,74.898
+Jiwal	26.917,81.630
+Jiwala	30.502,78.507
+Jiwala Davi	32.682,76.117
+Jiwali	26.508,76.812
+Jiwan	32.149,76.504;28.096,79.807;25.729,86.050
+Jiwan Arai	30.693,74.323
+Jiwan Bhander	31.661,75.083
+Jiwan Bigha	25.144,84.672
+Jiwan Chak	32.118,75.342
+Jiwan Ka Bas	28.039,75.188
+Jiwan Nagra	28.039,79.644
+Jiwan Patel ki Dhani	26.988,75.723
+Jiwan Purwa	27.233,79.750
+Jiwan Sarai	29.558,78.274
+Jiwan Singhwala	30.058,75.032
+Jiwan ka Bas	28.039,75.188
+Jiwan ka Dera	25.906,76.783
+Jiwana	29.164,77.289;29.092,77.371;25.989,74.415
+Jiwana Guliyan	29.093,77.369
+Jiwanabad	27.465,79.024
+Jiwanandpur	29.745,78.473
+Jiwanapani	23.912,76.290
+Jiwanapur	19.045,76.332
+Jiwanayak ka Khera	25.085,74.645
+Jiwanbas	27.523,77.241
+Jiwand Kalan	25.433,73.493
+Jiwand Khurd	25.396,73.496
+Jiwanganj	25.532,81.547
+Jiwangarh	30.491,77.807;31.297,78.214
+Jiwangarh Grant	30.492,77.807
+Jiwangatta	19.622,80.228
+Jiwangi	17.527,77.029;17.252,77.463
+Jiwanniwas	28.154,75.716
+Jiwanpur	31.326,76.087;28.714,77.285;30.956,76.133;27.279,79.223;25.306,83.184;27.455,81.076;25.796,83.132;29.400,76.383;23.558,73.594;25.401,85.434;26.191,87.715
+Jiwanpura	25.225,74.792;24.445,74.677;26.199,74.993;27.165,75.140;30.967,75.972;21.253,77.524;30.534,76.495;28.466,78.060
+Jiwanpura Muwara	23.039,73.155
+Jiwanpuri	29.391,78.015
+Jiwansingh ki Dhani	28.024,73.155
+Jiwant	28.449,77.913
+Jiwantaritoli	23.739,85.073
+Jiwanwal	32.013,75.379;31.993,75.689
+Jiwanwala	30.656,74.941;30.157,78.159
+Jiwar	25.805,74.393;24.734,82.992;32.197,75.949
+Jiwara	28.354,76.640;23.937,80.572
+Jiwarai	27.250,82.578
+Jiwaram Ka Pura	26.386,78.021
+Jiwaram ka Nagla	28.027,78.507
+Jiwaram ka Pura	26.634,78.450
+Jiwarsingh Ka Pura	26.264,78.598
+Jiwasirsani	26.729,79.633
+Jiwasiya	23.131,75.729
+Jiwat	26.385,76.543;26.351,76.562
+Jiwat Ahir	26.039,83.541
+Jiwat Ki Jhonpri	26.373,76.533
+Jiwat ki Bad	26.384,76.538
+Jiwat ki Jhonpri	26.357,76.535
+Jiwati	19.610,79.067;25.187,82.639
+Jiwatpur	26.409,82.752
+Jiwdand	20.103,81.293
+Jiwdhara	26.578,84.909
+Jiwia Dera	25.867,80.486
+Jiwlapadar	19.611,81.125
+Jiwnapur	20.912,79.612
+Jiya Beri	26.410,72.663
+Jiya Damrara	29.971,78.436
+Jiya Kheri	24.364,74.401
+Jiya Nagla	28.325,78.439
+Jiya Purwa	26.608,82.074
+Jiya ka Pura	25.696,81.546
+Jiyadehi	22.026,78.669
+Jiyagaon	22.673,76.987
+Jiyaheri	25.380,76.233
+Jiyaidih	25.354,84.895
+Jiyajigarh	23.282,75.613;24.419,78.149
+Jiyajipur	26.350,78.403
+Jiyajpur	23.259,76.379
+Jiyakatal	29.942,78.423
+Jiyakeswaram	17.313,78.968
+Jiyalgaon	29.928,78.562
+Jiyani	24.711,83.251
+Jiyannapeta	18.563,84.181
+Jiyanpur	25.310,82.647
+Jiyanpur Makhapur	26.774,82.192
+Jiyapar	23.198,69.364
+Jiyapara	18.964,81.290
+Jiyapota	29.879,78.130
+JiyapuR	26.525,76.703
+Jiyapur	26.524,76.702;24.883,81.939;27.164,81.804
+Jiyapur Kaini	25.553,81.306
+Jiyara	12.004,76.324
+Jiyauddinpur	29.010,78.797
+Jiye ki Nadi	27.265,71.392
+Jiyenapur Bandar	26.884,82.374
+Jiyugara	30.057,80.093
+Jiyuna	29.321,77.668
+Jiyurek Tok	31.075,78.251
+Jiyyamavalasa	18.790,83.601
+Jiyyammavalasa	18.790,83.601
+Jiyyampalem	17.294,81.867
+Jiyyannavalasa	18.155,83.377
+jifalta	29.538,79.693
+jigini	33.246,74.370
+jija	30.806,77.313
+jimi	19.381,85.027
+jimiana	33.117,74.327
+jinsi	30.479,78.070
+jintha	29.788,78.798
+jirasi	29.514,79.526
+jitalta	31.215,77.865
+jitoli	30.135,78.961

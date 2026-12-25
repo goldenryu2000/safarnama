@@ -1,0 +1,70 @@
+Zuarinagar	15.382,73.872
+Zuastan	34.072,75.074
+Zuchhip	23.477,93.153
+Zudur	33.906,74.865
+Zugu Kharyan	33.919,74.584
+Zugur	33.903,77.827
+Zuhom Kandipur	33.926,74.746
+Zuketsa	25.538,94.233
+Zukurah	34.159,74.829
+Zulakallu	16.444,79.787
+Zulapalli	16.857,78.358
+Zulbardi	19.720,79.105
+Zulfgarh	30.954,76.190
+Zulfipur	26.778,81.296;25.237,85.144
+Zulhami	25.825,94.391
+Zuli	19.998,78.437;20.158,78.211
+Zuli Mothapod	19.994,78.430
+Zuli chowki	20.174,78.236
+Zuli lahanPod	19.997,78.432
+Zulidok	34.056,76.327
+Zullar	20.288,78.725
+Zulmat	30.053,76.548
+Zulmgarh	30.281,75.874
+Zulum	21.124,81.617
+Zum	34.231,77.021
+Zumaladinne	15.816,77.202
+Zumchung	34.099,77.579
+Zumerpur	27.129,81.504
+Zumredpur	28.556,77.243
+Zun Nar	34.446,74.349
+Zuna	15.254,74.249
+Zunardan	31.257,74.895
+Zunardar Patti	26.219,82.870
+Zungalpur	33.646,75.062
+Zungki River	25.783,94.756
+Zunheboto	26.015,94.529;25.967,94.517
+Zunheboto HQ	26.022,94.530
+Zunimar	34.123,74.799
+Zunipura	34.367,74.408
+Zunjurupenta	13.904,78.377
+Zunka	20.548,79.058
+Zunkariguda	18.268,82.960
+Zunki	21.267,78.929
+Zunnamar	34.121,74.801
+Zunpha	25.914,94.204
+Zunthpura	25.289,73.999
+Zunzar Machi	18.277,73.627
+Zunzarpur	19.991,78.543
+Zunzunwadi	19.388,77.422
+Zunzurupenta	13.902,78.372
+Zupudi	16.123,80.488
+Zura	23.437,69.610
+Zurahom	34.552,74.159
+Zural Bk	20.805,76.827
+Zural Kh	20.806,76.824
+Zuri	19.857,80.311
+Zurigund	34.003,74.736
+Zurji ka Khera	24.636,74.022
+Zurkheda	21.061,75.394
+Zurmur	22.173,80.061
+Zurri S	19.853,80.297
+Zuti	34.649,76.422
+Zuvari River	15.415,73.921
+Zuvvaguntapalem	14.851,80.038
+Zuvvaladinne	14.808,80.070
+Zuvvalaguntapalli	14.691,79.774
+Zuvvalapalem	13.895,79.903
+Zuvvaleru	15.639,79.613
+Zuvvigunta	15.438,79.723
+Zuzuvadi	12.768,77.791

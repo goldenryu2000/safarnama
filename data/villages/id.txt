@@ -1,0 +1,325 @@
+IDPL Colony	30.078,78.264
+Id	23.486,85.587;23.984,85.174
+Ida	31.196,75.375
+Ida Khera	26.503,80.914
+Ida Pida	18.383,75.549
+Ida Scudder school	12.946,79.134
+Idachchiyurani	9.431,78.329
+Idagali	14.236,79.968
+Idagalisangam	14.258,79.968
+Idagalla	15.944,75.373
+Idagapalle	14.158,78.865
+Idagundi	14.931,74.670
+Idaguru	13.642,77.452;13.115,76.935
+Idaichcheruvay	11.405,79.071
+Idaichchimulai	10.513,79.495
+Idaichchittur	11.608,79.236
+Idaichchiyunani	9.187,78.199
+Idaichivillazhi	8.353,77.890
+Idaikal	8.753,77.465;9.033,77.336
+Idaikattanur	10.542,78.300
+Idaikkadu	10.872,77.789
+Idaikkal	11.660,79.210
+Idaikkattur	10.546,78.291;9.759,78.389;9.722,78.627
+Idaikkudi	11.030,79.679;10.986,79.276;9.909,78.944;9.771,78.852;9.706,78.860;9.683,78.897
+Idaikkulam	9.248,78.481
+Idaikod	8.669,76.846
+Idaikudi Vadapadi	11.206,79.728
+Idaimanal	11.252,79.798
+Idaippalaiyam	11.818,79.611;11.822,79.715
+Idaiseval	9.088,77.809
+Idaitteruvu	10.654,79.306;10.944,79.230
+Idaivakkudi	10.799,79.256
+Idaiyakkurichchi	11.324,79.269
+Idaiyakottai	10.618,77.845
+Idaiyakudi	9.525,78.649
+Idaiyamelur	9.913,78.458
+Idaiyanallur	11.061,79.471
+Idaiyanattam	9.695,78.009
+Idaiyanchavadi	11.995,79.802
+Idaiyankinar	10.844,77.472
+Idaiyankozhambu	10.638,76.750
+Idaiyankudi	9.791,78.241;9.822,78.834
+Idaiyankudikkadu	11.237,79.451
+Idaiyankudiyiruppu	8.314,77.883
+Idaiyankulam	8.582,77.584;9.293,77.504;9.570,78.238;9.341,78.403;9.887,78.762
+Idaiyankundupatti	10.145,78.752
+Idaiyanpalachcheri	11.400,79.607
+Idaiyanur	10.015,78.716;10.686,77.942
+Idaiyanvalasu	10.597,77.739
+Idaiyanvayal	10.351,78.865;10.137,78.945
+Idaiyapalaiyam	11.044,77.229;10.953,76.961;11.286,77.390;10.974,77.029;10.923,77.110;10.977,78.147;10.984,77.180
+Idaiyapatti	10.568,78.509;10.310,78.614;10.889,77.389;10.737,78.441;10.602,78.436;10.935,78.716;10.642,78.596;10.492,78.632;10.366,78.559;10.193,78.553;10.064,78.508;10.427,78.818;9.723,78.214;10.405,77.914;9.972,77.736
+Idaiyapattipudur	10.751,78.025
+Idaiyappatti	10.642,78.596;11.025,78.512;11.680,77.941;11.497,77.916;10.581,78.222;10.070,78.069;10.188,78.222;10.623,78.347;10.530,78.294;10.508,78.475;10.347,78.427;10.416,78.450;10.474,78.370;9.939,78.279;11.380,78.143;11.371,78.213;11.753,78.491
+Idaiyar	10.154,78.971;11.185,79.319;11.892,79.338;11.264,79.594
+Idaiyar Embetti	10.676,79.408
+Idaiyarkudi	8.664,78.064
+Idaiyarnattam	10.622,79.450
+Idaiyarpakkam	12.986,79.792
+Idaiyarpalaiyam	11.039,76.924;11.872,79.799
+Idaiyarsarugani	9.853,78.742
+Idaiyattangudi	10.904,79.743
+Idaiyattankudi	11.057,79.154
+Idaiyatti	10.410,79.169
+Idaiyattimangalam	10.070,79.210
+Idaiyattimangalam north	10.077,79.209
+Idaiyattiyampatti	10.598,78.392
+Idaiyattumangalam	10.853,78.807
+Idaiyattur	10.130,79.134;10.362,78.573;9.564,78.432
+Idaiyiruppu	10.853,79.271;9.585,78.467
+Idaiyur	10.471,79.579;10.041,78.784;11.952,79.106;11.483,79.238
+Idakana Hosakoppa	14.424,75.212
+Idakani	13.222,75.451
+Idakkadam	8.966,76.729
+Idakkattu	9.091,76.668
+Idakkod	8.965,76.715
+Idakkudi	10.821,79.192
+Idakkulangara	9.070,76.546
+Idakshitambam	9.843,78.996
+Idakunnam	9.183,76.619
+Idala Kattava	14.335,78.885
+Idala Konda	15.609,78.848;15.158,78.754
+Idala Kuppa	14.248,79.436
+Idala Sapu	13.976,79.131
+Idalakuntiapalle	14.218,78.334
+Idalakuppam	13.252,79.495
+Idalapalyam	13.180,79.235
+Idalbera	22.864,85.234
+Idaldih	22.950,85.321
+Idalghutu	26.405,89.866
+Idalgondi	18.192,82.659
+Idalhurung	22.904,85.460
+Idalpur	24.959,76.190;26.772,77.915;26.398,82.737
+Idalpura	24.959,76.190
+Idalput	18.192,82.863
+Idamadaka	14.944,78.609
+Idamakallu	15.290,78.993
+Idamala	9.660,76.846
+Idamalaipadai	8.184,77.542
+Idamalaippatti	10.770,78.672
+Idamalaisastan Kovil	8.316,77.523
+Idamaruku	9.757,76.761
+Idamipara	18.503,81.302
+Idammagadda Tanda	16.966,78.125
+Idamulackal	9.050,76.838
+Idamulakal	8.919,76.894
+Idanad	10.074,76.596
+Idanar Baihk	34.216,74.092
+Idangankottai Kilaiyur	10.698,79.384
+Idangankottai Melaiyur	10.701,79.363
+Idanganni	11.101,79.390
+Idangansalai	11.627,77.989
+Idanhalli	14.486,74.719
+Idanpura	25.126,74.518
+Idapalachenipalle	14.092,78.515
+Idapalapatigangannakandigai	13.201,79.245
+Idapanuru	16.006,77.464
+Idaparuttizattam	8.746,76.706
+Idapnur	16.006,77.464
+Idappadi	11.586,77.839
+Idappadi (Edappady)	9.709,76.712
+Idappalaiyam	11.912,79.259;11.965,79.456
+Idappaman	9.223,76.628
+Idappanayara	9.115,76.609
+Idappankonam	8.889,76.693
+Idappukadu	11.368,78.343
+Idapulachenipalle	14.092,78.515
+Idar	23.841,73.000;23.160,73.172
+Idar Nadi	24.322,75.347
+Idara	15.909,79.812
+Idaranarasayagaripalle	15.410,79.410
+Idaratpur	21.938,75.569
+Idaravaripalle	15.412,79.406
+Idarguchi	16.190,74.491
+Idarla	24.731,72.568
+Idarwa	22.350,76.933
+Idatam	17.286,82.534
+Idateruvu	10.039,79.040
+Idatharamukku	9.789,77.222
+Idattara	8.833,76.900
+Idatteruvu	10.165,78.970
+Idavakkal	11.242,78.326
+Idavalasai	9.618,78.631
+Idavattamseri	8.949,76.656
+Idavilagam	8.619,76.844
+Idavullala	9.712,76.415
+Idayanallur	11.056,79.469
+Idayankinaru	10.844,77.472
+Idayankudi	8.313,77.882
+Idayankulam	9.488,77.585
+Idayanvayal	10.351,78.865
+Idayapatti	10.673,78.483
+Idayapudur	10.248,78.520
+Idayar	10.089,76.300
+Idayar Thavanai	8.947,77.424
+Idayarpalayam	10.984,77.180;11.039,76.925
+Idayatu	8.939,76.858
+Idayazham	9.687,76.422
+Iddadka	12.530,75.627
+Iddalagi	16.175,76.051
+Iddalahonda	16.025,74.459;15.699,74.516
+Iddampalli	16.733,78.780
+Iddanavalasa	18.340,83.293
+Iddatu	13.129,75.034
+Iddepudi	16.833,81.775
+Iddevandlapalle	13.984,78.016
+Iddonavalasa	18.341,83.293
+Idehalli	13.975,76.188
+Idenahalli	13.268,76.486
+Idenahallipalya	13.272,76.480
+Iderpur	24.374,77.392
+Idga	24.735,84.028
+Idgab	32.048,75.421
+Idgah	27.587,76.961;30.330,78.032;19.670,77.325;27.381,82.550;21.795,81.334;29.156,79.101;26.903,84.689;28.347,79.526;24.699,84.007;24.608,84.122;33.159,74.234;26.244,87.271
+Idgaiya	25.028,83.496
+Idgal	15.944,75.373
+Idganpalli	16.849,78.212
+Idgaon	20.720,76.431;20.911,79.941;19.085,78.342
+Idgapada	20.941,74.117
+Idgundi	14.918,74.657
+Idhanpur	22.753,88.612
+Idhar	26.800,81.521
+Idhhanpur Husainpur	28.744,78.789
+Idi Betta	11.822,77.472
+Idi Malai	10.429,77.125
+Idian	30.498,78.342
+Idiapur	16.609,76.543
+Idichakkaplamoodu	8.356,77.143
+Idigagarru	16.581,81.980
+Idigagudem	16.466,81.733
+Idigana Hosur	12.782,76.343
+Idiganpalli	16.273,77.740
+Idigapalem	16.655,82.038;16.474,81.716
+Idigapalle	14.558,78.625;14.000,78.837;14.184,78.728;14.145,78.696;13.357,79.415;13.990,78.919;13.976,78.978;16.631,81.972;14.106,79.260;14.103,79.145
+Idigapalli	14.106,79.261
+Idigarai	11.119,76.968
+Idigavaripalle	13.855,77.976
+Idigepalle	13.830,78.905;14.227,79.301;13.469,78.541
+Idigepalli	14.309,79.187;14.227,79.301;13.799,79.059;13.741,79.176
+Idigepeta	13.334,79.475
+Idigirahatti	13.270,76.297
+Idiguda	18.329,82.766
+Idijapalli	13.661,79.139
+Idikonda	17.979,81.736
+Idili Pura.	10.012,76.358
+Idilin	28.669,96.005
+Idilpur	23.773,87.341;23.228,87.821;25.386,82.922;25.986,83.287;26.264,82.883;25.961,81.710
+Idimepalle	14.257,79.955
+Idimepalli	14.257,79.955
+Idimuzhangan Para	8.934,77.128
+Idimuzhikkal	11.164,75.878
+Idindakarai	8.177,77.743
+Idinjamala	9.821,77.076
+Idinjar	8.753,77.071
+Idinjavarai Malai	11.028,76.765
+Idinjavari Malai	11.026,76.765
+Idinjillam	9.417,76.550
+Idinpur	25.062,84.828
+Idinthakarai	8.179,77.745
+Idipalli	12.776,78.134;12.667,78.003
+Idipo	28.505,95.828
+Idivelli	11.015,79.551
+Idivilagi	9.249,78.369
+Idiviludhan Malai	12.726,79.076
+Idivilundan Parai	10.358,77.809
+Idivilundanpudur	11.551,78.483
+Idiya Pendai	12.958,79.259
+Idiyakadavu	9.003,76.633
+Idiyankulam	9.423,77.720
+Idiyilkonam	8.562,76.946
+Idjepal	18.630,81.804
+Idkidu	12.788,75.132
+Idkuda	16.993,79.024
+Idla Vampu	16.253,79.053
+Idlapura	15.817,76.342
+Idlatimmanhalli	13.281,77.844
+Idludu	13.401,77.875
+Idlur	17.243,79.310
+Idluru	16.624,77.445
+Idlya	29.955,79.592
+Idma Gutta	18.670,80.868
+Idmal	24.357,73.573
+Idnar	19.317,81.144
+Idok	34.460,76.263
+Idoli	19.591,76.368;19.777,77.071
+Idoli Buzurg	19.592,76.368
+Idoli Khurd	19.590,76.368
+Idongura	19.299,79.359
+Idora	23.955,73.977
+Idpara	23.540,85.611
+Idpe	24.874,87.739
+Idpl	17.481,78.452
+Idra	24.598,74.260
+Idrahalli	13.636,77.682
+Idrahatola	24.899,81.460
+Idri	23.084,85.247
+Idri Kalan	23.548,83.866
+Idrishpur	29.638,78.016
+Idrispur	29.055,77.272;29.174,77.356;28.992,77.612;27.554,80.805
+Idu	13.143,75.141
+Idu Nala Thanda	17.139,78.825
+Idu Purwa	27.102,82.475
+Idudi	18.862,83.852
+Idugapalem	17.462,82.525
+Idugapalle	14.309,79.187
+Idugongaddai	18.522,80.639
+Idugullapalle	16.176,81.035
+Iduhatti	11.462,76.777
+Iduhatty	11.463,76.777
+Iduia Bodu	15.278,78.736
+Idukallu	14.534,77.066
+Idukina Hosakoppa	14.424,75.211
+Idukki	9.850,76.980
+Idukki Kavala	9.757,77.112
+Idukki Reservoir	9.771,77.061
+Idukki Wildlife Sanctuary	9.779,76.973
+Idukkithodu Junction	9.463,76.959
+Idukore	11.430,76.882
+Idukulakonda	17.566,81.995
+Idukupara	10.348,76.497
+Idukurivandlapalle	13.936,78.318
+Idulacheruvupalle	13.753,78.492
+Idulagaruvu	17.959,82.651;18.149,82.801
+Idulagudem	16.734,79.185
+Idulakonda	17.566,81.995
+Idulakunta	16.645,81.074
+Idulapalem	16.225,80.316
+Idulapalli	14.469,77.989;14.241,79.800;17.128,78.202
+Idulaputtu	18.214,82.633
+Idulavaripalem	14.334,80.057;14.128,80.081
+Idulnagalapalli	17.461,78.238
+Idumai	27.896,79.251
+Idumampalaiyam	11.081,77.311
+Idumbakudumbanpatti	10.535,77.768
+Idumban Malai	10.441,77.527
+Idumbavanam	10.422,79.600
+Idumidi	16.288,81.165
+Idumudi	15.720,80.191
+Idupai	11.774,75.845
+Idupalle	15.982,80.723
+Idupalli	15.983,80.723
+Idupugallu	16.461,80.754
+Idupulapadu	15.903,80.195
+Idupulapaya	14.340,78.496
+Idupur	15.796,79.291
+Idupuram	19.256,83.815
+Idupuru	15.796,79.291
+Idur	13.754,74.781
+Idur Halla	13.741,74.778
+Idurkhi	26.343,78.873
+Idurkunhyadi	13.779,74.786
+Iduru	14.543,74.969;16.645,81.569;13.670,75.114
+Iduru Kunjadi	13.756,74.785
+Iduvanipalem	18.971,84.683
+Iduvaripalle	13.356,79.427
+Iduvay	11.079,77.285
+Idwa	26.797,74.266
+Idwalsyun	30.186,78.767
+Idya	12.989,74.812
+Idyadi	12.760,75.301
+Idyal Gudde	12.963,75.477
+Idyana	29.357,76.756
+Idyankulam	9.160,77.513
+idea showroom	13.048,80.212
+idinjukuzhi	9.066,76.656

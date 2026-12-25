@@ -1,0 +1,812 @@
+UPAR SAHI	20.143,85.512
+Upaddhia Khera	27.083,80.617
+Upadhao Purwa	27.074,81.727
+Upadhay Sagar	25.294,83.760
+Upadhea Bigha	25.142,84.495
+Upadhi	25.754,83.689;24.712,83.131
+Upadhia	25.232,82.669;27.076,81.561;26.194,82.337
+Upadhia Dih	27.038,82.640
+Upadhia Purwa	27.104,81.809;26.497,81.454;27.183,81.613;26.905,82.089;26.222,82.001;26.891,82.419;26.144,81.376
+Upadhiabigha	24.567,84.168
+Upadhiapur	25.956,82.221;25.430,82.578;26.355,81.860;26.408,81.956;26.056,81.871;26.364,82.013;26.269,82.211;26.342,82.427;26.175,82.263;26.022,82.537;26.101,81.624
+Upadhiapur Grant	27.137,82.260;27.101,82.308
+Upadhiapura Mahthapar	26.025,84.101
+Upadhiya	27.854,74.372
+Upadhya Chhapra	26.227,84.157
+Upadhyabigha	24.554,84.041
+Upadhyan Purwa	25.595,80.867
+Upadhyapur	25.993,81.948;25.612,84.067
+Upadhyaypur	25.201,82.862
+Upadi	23.085,76.101
+Upadia	26.522,81.411
+Upadiya	30.003,80.113
+Upadiyanpura	25.638,82.955
+Upadki	14.390,74.858
+Upahal	26.109,77.302
+Upahra	25.086,84.693
+Upailanala	32.875,74.888
+Upaka	18.018,80.717
+Upal	31.495,75.179;30.887,76.109
+Upal Bhupa	31.045,75.629
+Upal Jagir	31.084,75.568
+Upal Khalsa	31.085,75.566
+Upala	18.132,82.906
+Upalai Bk	17.969,75.492
+Upalapura	15.554,76.291
+Upalaputi	19.281,84.911
+Upale	18.121,75.893
+Upale Mayni	17.378,74.350
+Upale Mayniwadi	17.381,74.365
+Upale Wangi	17.386,74.348
+Upale angiwadi	17.389,74.360
+Upalguda	17.410,78.537
+Upalheri	30.522,76.561
+Upalikanhalli	14.240,76.005;14.142,76.374
+Upalkheda	20.537,75.272
+Upalle	18.750,79.048
+Upalli	14.231,75.074
+Upaloon	17.388,76.873
+Upalutalau	24.335,73.433
+Upalvai	18.418,78.328
+Upamman Ka Pura	26.284,78.550
+Upanahalli	12.983,76.317
+Upanala	15.960,75.860
+Upanashi	14.716,75.290
+Upanayakanahalli	14.240,76.005
+Upanaykanahalli	14.963,75.890
+Upani	24.411,81.960
+Upanil Badaria	26.654,77.453
+Upansoli	22.576,86.544
+Upanta Thala	33.223,74.151
+Upapada	18.561,82.505
+Upar Ampadar	19.526,83.135
+Upar Anchalbadi	19.274,83.280
+Upar Anjan	23.119,84.466
+Upar Balalong	23.088,85.603
+Upar Barada	21.686,85.201
+Upar Barangapadar	19.338,83.629
+Upar Baruhatu	22.899,85.703
+Upar Bendi	20.047,81.461
+Upar Bera	20.716,85.097
+Upar Besra	23.781,84.569
+Upar Chancher	19.831,83.189
+Upar Dari	23.912,85.210
+Upar Ganjhari	23.100,85.595
+Upar Genia	21.697,85.106
+Upar Gumma	19.520,83.410
+Upar Hali	26.103,91.509
+Upar Hapad	23.453,84.426
+Upar Jagar	21.648,85.490
+Upar Jori	23.188,84.428
+Upar Jubi	19.515,83.006
+Upar Julu	21.745,85.098
+Upar Karnimal	19.952,83.292
+Upar Khatanga	23.051,84.402
+Upar Konki	23.516,85.272
+Upar Kota	23.110,85.532
+Upar Kurhatoli	23.882,84.880
+Upar Loto	23.776,84.532
+Upar Malial	18.531,78.988
+Upar Maligam	19.306,83.129
+Upar Marwa	23.515,85.228
+Upar Mundaguda	19.834,83.779
+Upar Mundula	20.325,84.517
+Upar Murwend	20.115,81.532
+Upar Nagru	23.493,85.559
+Upar Nar	33.409,74.688
+Upar Nari	23.541,84.667
+Upar Pakhi	19.710,83.197
+Upar Pipli	19.783,83.199
+Upar Rachang	23.518,84.231
+Upar Rambu	19.292,83.292
+Upar Sahi	18.486,82.784
+Upar Sirguni	20.409,84.001
+Upar Tamtingia	20.383,84.022
+Upar Uchalwadi	19.274,83.280
+Upara Dekapadu	18.853,83.168
+Upara Gadla	19.110,82.915
+Uparadeska	19.208,83.081
+Uparahuli	24.830,84.846
+Uparai	21.022,77.526
+Uparakot	29.209,80.147
+Uparala Khera	24.481,73.454
+Uparang	33.464,76.852
+Uparapada	21.357,84.374
+Uparapalli	18.192,78.513;18.560,79.346
+Uparatitijhola	19.151,83.292
+Uparbaghlunda	20.773,85.378
+Uparbahair	24.177,86.789
+Uparbahal	21.797,84.923
+Uparbahtar	24.277,87.075
+Uparbandha	24.714,87.797;24.140,86.911;24.012,86.826
+Uparbandhtoli	23.704,84.905
+Uparbarga	23.471,85.857
+Uparbedi	20.047,81.462
+Uparberna	22.361,85.119
+Uparchandeli	20.070,81.507
+Uparda	21.798,84.966
+Upardaha	23.339,85.198;25.357,82.240;24.693,84.447
+Upardahu	23.240,85.260
+Upardheska	19.208,83.081
+Upardia	21.882,85.831
+Upardih	24.690,85.392
+Upardiha	21.742,85.629
+Upardodshi	19.172,83.216
+Upargam	23.843,73.799
+Upargaon	23.844,73.800
+Uparghat	22.815,84.581
+Upargora	22.968,85.323
+Uparguda	19.004,82.565
+Uparhalli	13.327,77.108
+Uparhar	27.285,81.810
+Upari	17.681,75.203;25.273,83.748;25.344,80.949
+Uparia Muwara	23.039,73.322
+Upariguda	17.495,78.624
+Uparihat	27.140,81.965
+Uparipapalem	14.464,80.110
+Upariya Khirak	25.276,78.966
+Uparjhiri	19.371,83.124
+Uparkapa	22.753,83.802
+Uparkata	20.501,85.019;20.596,84.484
+Uparkhamhan	22.904,84.576
+Uparkocha	23.542,84.635
+Uparla	25.551,71.109;24.440,72.849;24.459,72.942
+Uparla Badgal	32.909,74.657
+Uparla Ban	33.791,74.323
+Uparla Barmana	32.949,74.523
+Uparla Barnog	31.430,77.093
+Uparla Bhajnoa	33.136,74.190
+Uparla Bharda	32.937,74.716
+Uparla Bradhal	32.974,74.661
+Uparla Dhinde	32.642,74.787
+Uparla Garh	31.034,76.522
+Uparla Guwara	27.102,76.452
+Uparla Kalab	32.912,74.492
+Uparla Kayalu	31.254,77.340
+Uparla Khera	24.772,73.180
+Uparla Manda	32.906,74.737
+Uparla Manjha	31.923,76.427
+Uparla ariya	25.755,74.144
+Uparla barnog	31.430,77.093
+Uparlaban	33.790,74.323
+Uparli	30.398,77.020
+Uparli Badaria	26.654,77.452
+Uparli Badhan	33.135,74.437
+Uparli Band	32.555,75.711
+Uparli Basi	32.638,74.903
+Uparli Bhagal	25.030,73.778
+Uparli Karali	33.200,74.086
+Uparli Khadbai	32.280,76.289
+Uparli Khairi	30.361,78.116
+Uparli Kodh	32.085,76.801
+Uparli Nagun	32.075,76.667
+Uparli Neahi	31.759,77.342
+Uparli Neembari	25.727,73.846
+Uparli Pankua	31.483,77.610
+Uparli Shain	31.413,77.530
+Uparli Sharthi	31.399,77.509
+Uparli Sog	31.361,77.327
+Uparli Tarmidhar	31.410,77.556
+Uparli Tarmodhar	31.410,77.551
+Uparli Tiyari	32.343,76.551
+Uparlitanr	24.342,84.347
+Uparmadagu	18.888,78.858
+Uparmanipadar	19.406,83.740
+Uparmunda	21.274,84.518
+Uparmurvend	20.114,81.532
+Uparpal	20.789,85.338
+Uparpalli	17.573,78.587;18.525,79.396;18.187,79.345
+Uparpara	19.011,81.944;19.870,81.496
+Uparpara Kura	24.269,87.696
+Uparpatla	17.386,81.336
+Uparpeta	18.762,83.922
+Uparpind	21.318,74.804
+Uparpita	20.248,82.659
+Uparpura	25.586,85.068
+Uparsira	22.597,85.931
+Uparta Dandasar	33.153,74.311
+Uparti Shilanli	30.903,77.287
+Upartola	24.185,84.941;23.793,84.477
+Upartoli	23.050,85.079;22.567,84.234;23.857,83.861;23.489,85.040;23.253,85.218;23.152,85.204;23.566,85.252;23.216,85.385;23.126,85.366;23.610,85.616;22.990,85.323;23.175,84.276;23.844,84.987;23.535,84.878;23.164,84.785;23.156,84.923;23.073,84.884;22.952,84.553;22.775,84.781;22.827,84.850;22.846,84.915;24.333,85.928;24.396,85.876
+Uparutgoti Kalva	17.461,81.446
+Uparwada	23.589,75.040
+Uparwah	21.247,81.125
+Uparwahi	19.714,79.215;21.218,78.857
+Uparwai	19.715,79.215
+Uparwani	21.217,78.857
+Uparwar	25.353,82.765;25.028,81.354;24.502,84.071
+Uparwar Sonao	25.136,83.490
+Uparwara	21.117,81.767
+Uparwas	25.277,77.389
+Upasa Nala	20.774,79.675
+Upasana	8.888,76.596
+Upasapura	13.434,77.360;12.888,78.133
+Upasasi Junction	9.583,77.118
+Upase Manewasti	18.094,75.378
+Upasha Nadi	19.807,78.791
+Upasi	10.269,76.969
+Upasi Nadi	19.556,79.540
+Upasia Nadi	20.859,79.534;20.548,80.026;20.723,80.106;20.477,80.019
+Upasia Nala	20.074,79.980
+Upasla Nala	20.379,79.462
+Upaspur	13.434,77.359;12.887,78.133
+Upaspura	12.981,77.902
+Upat	29.665,79.467
+Upat Sagar	24.630,79.020
+Upatawade	18.131,75.265
+Upathakmarg	34.145,74.180
+Upatkheda	21.278,77.392
+Upatkhera	21.278,77.392
+Upatla	18.710,79.627
+Upavale	16.980,74.095
+Upavasapalle	15.397,79.415
+Upavasapura	12.982,77.901
+Upavde	16.031,73.922
+Updhauli	26.697,83.409;26.587,83.504
+Updhi	25.618,83.271;27.180,81.516;27.175,82.725;26.884,82.887;25.744,83.690
+Upehra	28.732,77.891
+Upenda	25.797,83.013
+Upendra Nagar	21.782,88.453
+Uper Chak	25.030,86.503
+Uper Duaragudi	19.378,83.565
+Uper Jamuguda	19.004,83.256
+Uper Jongji Havi	26.969,95.704
+Uper Mankidi	18.765,83.098
+Uper Metingi	18.862,83.085
+Uper Para	19.406,82.151;19.181,82.163
+Uper mankidi	18.782,83.106
+Uperapalli	18.016,78.573
+Uperbera	22.855,85.992
+Uperbhata	18.909,83.379
+Uperchampi	18.983,83.046
+Uperdekapadu	18.763,83.094
+Uperdugni	22.781,85.977
+Upergadati	18.805,82.996
+Uperguda	19.013,82.488
+Uperguda1	19.007,82.641
+Uperhi	32.192,76.317
+Uperli Mautalian	32.623,75.076
+Uperpara	18.773,81.992;19.415,81.333
+Uperro	25.599,74.749
+Upet	19.088,81.390
+Upgaon Malla	29.659,78.944
+Upgaon Talla	29.655,78.951
+Uphalda	30.214,78.758
+Uphar	30.848,77.154
+Uphara	26.863,84.530
+Uphardaha	26.147,86.067
+Uphari	24.358,80.888
+Uphill	11.042,76.085
+Uphra	21.385,81.545;21.147,81.572
+Uphradol	24.035,82.238
+Uphrail	26.015,87.294;25.959,87.404;25.678,87.677;26.083,87.709
+Uphrainkhal	29.921,79.121
+Uphrapur	26.402,81.056
+Uphraul	25.262,86.026;25.963,85.276;25.686,85.414;25.306,85.543;25.998,86.309
+Uphrauli	25.284,81.258;27.234,83.301;26.165,83.674
+Uphraulia	25.062,83.568
+Uphri	26.082,82.796;23.503,80.846
+Uphula	20.865,84.047
+Upinahalli	12.968,76.340
+Upinkere	12.555,77.041
+Upka	21.971,80.704;22.486,82.002;22.912,82.981
+Upkachua	22.123,82.904
+Upkalmale	12.554,75.682
+Upkapani Nadi	23.675,84.289
+Upkatola	23.673,84.306
+Upkhede	20.547,74.818
+Upla	20.302,75.060;30.355,78.386;18.252,76.058;18.044,77.296;15.737,76.920;21.851,75.021
+Upla Amda	24.218,73.319
+Upla Bhimana	24.806,73.230
+Upla Chaura	25.841,74.270
+Upla Chotiya	24.468,73.998
+Upla Ghatra	25.263,73.666
+Upla M	18.253,76.057
+Upla Para	23.827,73.981
+Upla Semaliya	24.400,74.104
+Uplagarh	24.443,72.871
+Uplai	17.989,75.529;18.408,75.897;23.582,75.155;17.389,76.874
+Uplai (Th)	18.214,75.609
+Uplai Buzurg	17.969,75.492
+Uplan	30.461,76.130
+Uplana	29.586,76.665;30.341,77.077
+Uplani	29.620,76.672
+Uplarsi	28.559,77.626
+Uplat (Shanwarpada)	20.194,72.916
+Uplathooriya	24.017,73.496
+Uplavi	16.980,74.680
+Uplawas	24.994,73.538
+Uplekop	14.565,74.900
+Upleshwar	14.923,74.761
+Upleshwara	14.926,74.764
+Upleta	21.743,70.282
+Upli	30.212,75.822;30.324,75.613;30.189,76.436;30.330,78.363;29.560,76.956;22.139,78.615;20.314,75.527
+Upli Badi	24.616,73.643
+Upli Beri	33.185,75.453
+Upli Bhagal	25.008,73.779
+Upli Buruj	16.833,75.712
+Upli Khirkhiri	25.981,76.839
+Upli Kiani	32.633,75.168
+Upli Miyari	25.187,73.838
+Upli Odan	24.903,73.811
+Upli Sarevri	25.436,74.039
+Upli Sigari	24.207,73.401
+Upligirigullu	11.975,77.043
+Uplingapalli	17.930,78.363
+Uplithampatty	10.682,78.412
+Uploor	18.870,78.513
+Uplur	18.869,78.512
+Upmaka Agraharam	17.399,82.718
+Upnagar	19.973,73.822
+Upnal	15.073,75.439;15.960,75.860
+Upni	27.950,73.967;21.750,83.086
+Upnotla	16.341,78.927
+Uporokholo	20.254,84.304
+Uppa	18.114,82.824
+Uppacheru	18.254,82.353
+Uppacheruvu	18.255,82.353
+Uppada	17.081,82.334
+Uppadapatti	10.075,78.244
+Uppadapeta	17.992,83.476;18.444,84.197
+Uppadavidi	18.245,82.472
+Uppadihalli	13.880,77.350
+Uppaditangal	13.541,79.919
+Uppagala Hole	12.578,75.647
+Uppaganipallekandriga	13.088,79.171
+Uppahalli	14.407,75.130;12.973,76.041
+Uppakallu	11.775,77.065
+Uppakapadu	16.806,81.486
+Uppakuntahalli	13.665,77.785;13.632,77.857
+Uppal	15.975,77.680;17.403,78.561;18.182,79.488;31.452,74.604;32.005,75.184
+Uppal Camp	15.980,77.692
+Uppal Kalan	17.406,78.559
+Uppal Nowgaon	19.413,79.283
+Uppala	12.685,74.906;15.737,76.920
+Uppala Padu	15.583,79.756
+Uppala River	12.707,74.890
+Uppalada	18.832,84.170
+Uppaladadiya	15.757,78.196
+Uppaladi	13.510,74.723
+Uppaladinni	16.514,75.624;16.504,75.950;15.640,76.221
+Uppaladoddi	15.821,76.612
+Uppalagere	13.955,76.717
+Uppalagere Koppal	12.292,76.993
+Uppalageri	12.167,77.099
+Uppalaguptam	16.548,82.091
+Uppalam	13.363,80.203;18.863,84.572
+Uppalam Melavurkudiyiruppu	8.106,77.468
+Uppalamarti	13.957,79.981
+Uppalancha	17.353,79.317
+Uppalapad	15.388,78.882
+Uppalapadu	14.468,77.915;15.901,79.910;16.077,80.235;16.386,79.998;15.373,79.941;16.193,80.031;16.306,80.516;15.170,78.044;14.621,79.919;15.636,78.114;16.354,79.400;15.989,79.753;14.532,79.360;15.388,78.882;15.168,79.243;17.028,81.215;17.606,80.064;17.163,82.005;17.397,82.027;15.583,79.757;17.491,79.212;15.921,78.201;14.943,78.610;15.161,79.755
+Uppalapalem	15.288,80.083
+Uppalapalle	14.548,78.782;14.434,78.524
+Uppalapally	18.180,79.476
+Uppalavadi	11.765,79.776
+Uppalavalasa	18.172,83.698
+Uppalavallapalem	16.815,82.151
+Uppalavandlapalle	13.891,78.158
+Uppalavaripalem	16.059,80.743
+Uppalavaripalle	14.084,78.232
+Uppaldinni	16.369,76.370
+Uppaleru	17.267,81.436
+Uppalgere	13.955,76.716
+Uppalguda	17.300,78.650
+Uppalgudem	17.264,79.712
+Uppalgutta	17.969,79.616
+Uppaligarahundi	12.139,76.713
+Uppalike	12.651,75.588
+Uppalike Gudde	12.651,75.596
+Uppalkheda Antar	20.537,75.272
+Uppallapalli	14.015,78.938
+Uppallevaripalle	13.579,78.969
+Uppalli	14.406,75.130
+Uppalollavuru	13.111,79.139
+Uppalpahad	17.678,79.713;17.154,79.540
+Uppalpalli	18.290,79.272
+Uppalur	14.596,78.397;14.971,78.500;15.069,78.939
+Uppaluru	16.484,80.776;15.300,78.362;14.971,78.500;15.069,78.939;14.998,78.179
+Uppalwai	18.418,78.328
+Uppamakadu	11.275,79.692
+Uppampalem	17.395,82.352
+Uppanahalli	12.368,77.010
+Uppanampatti	10.604,79.173
+Uppanapalle	17.699,81.225
+Uppanar	10.765,79.854
+Uppanar River	11.437,79.789;11.240,79.846;11.019,79.854
+Uppanasi	14.717,75.290
+Uppanatham	10.713,78.203
+Uppanayakanahalli	14.143,76.375
+Uppaneshinapalle	14.520,77.660
+Uppangala	16.748,82.188
+Uppangarai	10.679,79.234
+Uppangulam	9.377,78.404
+Uppanhalli	12.368,77.010
+Uppanivalasa	18.484,83.867
+Uppankarai	10.679,79.233
+Uppannada	11.741,75.971
+Uppapachalaka	17.258,80.678
+Uppapada	18.565,82.496
+Uppapura	13.497,76.129
+Uppar Colony	9.999,77.068
+Uppar Gudem	16.525,81.404
+Uppar Halla	12.879,75.334
+Uppar Koppal	12.342,76.155
+Uppar Nadi	10.604,76.993
+Uppar Odai	10.936,78.753
+Uppar River	10.579,76.939;11.759,78.496
+Uppara Basavanahalli	13.711,75.830
+Uppara Duralu	18.533,82.392
+Uppara Gudem	16.599,81.512;16.649,81.582
+Upparadoddi	12.542,77.053
+Upparagatta	14.991,76.268
+Upparagudem	16.411,81.175;16.873,81.581;16.490,81.712;17.719,82.829;17.764,82.875;17.217,82.061;17.076,82.223;17.613,82.628;16.879,78.955;16.754,81.466;16.482,81.484;16.384,81.308;16.953,80.665;16.917,80.730
+Upparagudisalu	17.350,82.564
+Upparagudiselu	17.350,82.564
+Upparahal	15.726,77.108
+Upparahalli	13.089,77.781;15.294,76.606;13.480,77.574;14.117,76.827;14.166,77.333;13.461,76.507;12.837,76.759;12.969,77.997;13.684,77.719;13.718,77.432;14.073,76.695;13.565,76.481;13.887,77.306;13.945,77.055;13.781,74.655;13.205,78.556;13.643,77.419;13.543,77.642;14.933,76.511;12.730,76.974;12.640,77.737;13.485,78.072;13.546,78.312;12.355,78.012;12.183,78.089;14.013,77.059
+Upparahalu	14.911,76.996;15.726,77.108
+Upparahatti	16.146,74.902;14.291,76.688;14.416,76.495;13.969,76.596;13.565,76.481;13.954,76.543
+Upparahosahalli	12.986,76.193;15.536,76.930
+Upparajami	18.720,83.836
+Upparajammi	18.707,83.839
+Upparakalanahalli	13.323,76.138
+Upparakanahalli	12.650,76.853
+Upparakeri	14.792,75.976
+Upparakoppal	12.550,76.809
+Upparakoppalu	12.613,76.094
+Upparamaddigatta	17.545,81.224
+Upparanandihala	16.032,76.348
+Upparanayuduvalasa	18.516,83.749
+Upparantangal	12.951,79.467
+Upparapalaiyam	13.208,79.833;13.004,79.831;13.013,79.901;13.231,79.869;12.579,79.702;12.605,79.552
+Upparapalayam	13.157,80.136
+Upparapalem	16.196,80.241;16.081,80.501;15.939,80.651;16.140,79.786;15.192,80.039;15.976,80.425;16.058,80.399;16.055,79.695;14.745,79.244;15.915,80.472
+Upparapalle	13.969,78.160;16.512,78.017;13.906,79.373;13.496,79.146;14.059,79.635;13.938,78.511;13.863,78.535;13.863,78.925;13.374,79.244;15.360,78.889;14.091,78.872;14.069,79.215;14.193,79.146;14.091,79.150;13.632,78.813;13.565,78.687;13.630,78.536;13.600,78.545;14.548,78.782;14.124,79.357;14.302,79.296;13.469,78.916;13.467,78.872;13.430,79.272;17.811,79.628;17.574,78.588;17.876,79.804;17.997,79.324;18.192,78.513;17.450,82.830;14.649,77.640;13.991,77.425;13.829,77.590;13.886,78.283;14.019,78.275;14.426,79.117;13.301,79.360;13.370,79.401
+Upparapalli	13.839,77.986;13.829,77.590;13.421,78.285;13.546,78.312;17.450,82.829;17.997,79.325;16.838,78.894;19.482,83.382;12.974,77.996;14.574,79.169;14.192,79.148;14.116,79.162;14.123,79.357;13.785,79.124;13.422,79.915
+Upparapally	18.524,79.396
+Upparapalya	13.700,77.290
+Upparapara	18.746,81.275
+Upparapatti	11.648,77.919;11.933,78.037;11.759,77.967
+Upparapeta	18.401,83.967;18.743,83.912;18.639,83.940;18.571,83.943
+Upparapete	13.405,78.002
+Upparappatti	12.315,78.533;11.648,77.919;11.933,78.037
+Upparapuram	18.743,83.912
+Upparati	12.975,77.166
+Upparatimmanapalli	12.658,77.880
+Upparavandlakottalu	14.392,77.700
+Upparavandlapalle	13.646,78.182;14.228,78.261
+Upparavandlupalle	13.646,78.182
+Upparavanigudem	17.939,79.119
+Upparavanipalle	15.360,78.885
+Upparavaripalle	13.703,78.266
+Upparavaripalli	14.070,79.215
+Upparavayipalem	15.943,80.653
+Uppardoddi	12.542,77.053
+Upparelu	17.267,81.437
+Upparevandlapalle	14.262,78.498
+Uppargeruput	18.578,82.724
+Upparguda	17.190,78.616;17.727,78.067
+Uppargudem	16.549,81.490;17.727,78.068;17.587,79.582;16.549,81.346;16.525,81.404;17.438,81.175;17.352,81.188
+Upparhalli	13.481,77.574;13.090,77.782;12.857,77.997;12.902,77.985;12.923,78.041
+Uppari Domadugu	17.650,78.370
+Upparigenahalli	14.007,76.364
+Upparigudem	17.128,82.323;18.228,80.643;18.094,80.810;17.450,78.549
+Upparipalle	14.012,78.693
+Upparipeta	18.454,84.153;18.194,83.465;18.894,84.486;18.472,83.957;18.401,83.968
+Upparla Sakreha	32.033,76.273
+Upparlahalli	13.485,78.072
+Upparlapalle	14.474,77.874
+Upparlapalli	15.222,77.618;13.839,77.986
+Upparnandihal	16.033,76.348
+Upparoni Gadda	17.939,79.119
+Upparpallam	10.519,76.907
+Upparpalle	17.111,77.500
+Upparpalli	17.811,79.627;17.877,79.804;17.705,79.919;17.359,78.421;16.445,78.528
+Upparpalli Thanda	17.597,77.538
+Upparpatti	9.954,77.419
+Upparpattoli	23.481,84.599
+Upparpet	12.975,77.575
+Uppartivaripalle	14.686,79.078
+Upparu Hosahalli	15.537,76.930
+Upparuyarupalle	13.703,78.266
+Upparwadi	17.338,76.149
+Uppathupallam	11.023,78.293
+Uppathupatti	10.621,78.325
+Uppativaripalli	14.686,79.078
+Uppatla	18.709,79.626
+Uppatti	11.514,76.355
+Uppattichal	11.514,76.357
+Uppaturaipalaiyam	10.737,77.545
+Uppavanka	14.518,77.089
+Uppavaram	17.597,82.952
+Uppavaripalle	14.830,79.068
+Uppayyapalem	17.252,81.767
+Uppedavidi	18.244,82.472
+Uppedu	18.285,80.575
+Uppenahalli	13.577,76.316;12.081,76.692
+Upper Bara Bhanghal	32.325,76.814
+Upper Barabandha	18.651,82.988
+Upper Basnoor	32.201,76.216
+Upper Domail	34.960,74.476
+Upper Dzang	27.375,92.549
+Upper Dzang Village	27.380,92.554
+Upper Fagu	26.973,88.687
+Upper Gathri	32.263,76.301
+Upper Gojra	34.358,73.445
+Upper Gumandi	18.759,83.071
+Upper Gunehar	32.042,76.743
+Upper Indravati	19.181,82.692
+Upper Jogini Falls	32.277,77.191
+Upper Jonk	20.546,84.190
+Upper Kalapahar	25.122,93.962
+Upper Kaloha	31.767,76.223
+Upper Kauwa	30.173,80.870
+Upper Kharkhuplien	24.509,93.117
+Upper Khetaguda	19.438,83.664
+Upper Kolab	18.747,82.603
+Upper Kolam	26.937,95.599
+Upper Krishna Project Colony	16.457,76.526
+Upper Lichila	27.980,93.202
+Upper Mallong I	27.281,95.770
+Upper Maohing	25.189,93.950
+Upper Nandanvan	30.907,79.153
+Upper Pakhandola	18.793,82.764
+Upper Ratabandha	19.140,82.896
+Upper Renga	18.818,83.150
+Upper Rinchenzore	26.857,91.097
+Upper Shingra	33.916,77.141
+Upper Sileru Project Site Camp	18.058,82.033
+Upper Skoh	32.191,76.317
+Upper Sohra	25.284,91.720
+Upper Tashigang	31.843,78.679
+Upper Thorgu	35.304,75.767
+Upper Tonka	20.200,81.212
+Upper Traflagam 266829	28.350,96.634
+Upper Vellaparai	10.279,77.535
+UpperChindri	18.693,83.052
+Upperalupadi	18.783,83.207
+Upperamallial	18.532,78.987
+Upperapalle	13.709,77.474
+Upperapalli	13.709,77.474
+Upperbambu	19.138,83.444
+Uppergelaguda	18.596,82.919
+Upperjhili	19.371,83.127
+Upperkamta	20.060,81.251
+Upperkanti	18.694,83.005
+Upperkodinga	19.055,83.057
+Upperkutinga	19.061,83.170
+Upperlachha	18.811,83.208
+Upperlapalle	13.969,78.160
+Upperlapalli	14.474,77.873
+Uppermahada	18.527,82.573
+Uppermandijhola	19.313,83.160
+Uppermania	18.719,82.902
+Uppermettingi	18.910,83.060
+Upperpadikhal	19.402,83.110
+Upperpalle	18.016,78.573
+Upperpalli	18.562,79.347
+Upperpally	17.358,78.420
+Upperpara	19.982,81.023
+Upperpet	16.014,76.430
+Upperpoda	19.390,83.151;19.350,83.364
+Upperpodapadar	18.931,83.003
+Upperpur	18.482,82.244
+Uppersupel	19.195,83.165
+Upperu	16.316,77.665;17.581,81.035
+Uppi Thanda	16.257,78.193
+Uppidamangalam	10.903,78.158
+Uppilakkai	12.286,75.119
+Uppilaputtur	12.323,79.473
+Uppiligeri	12.167,77.098
+Uppilikkundu	9.741,78.068
+Uppilipalaiyam	11.188,77.180;11.005,77.018;11.044,77.311;11.613,77.664;11.276,77.830;10.775,77.507
+Uppilipalayam	11.012,77.021;11.174,77.196
+Uppiliyakkudi	10.533,78.803
+Uppiliyanur	11.639,77.721
+Uppiliyapatti	10.618,78.486;10.671,78.066;10.410,78.609
+Uppiliyappatti	10.745,78.349;10.635,78.474
+Uppiliyapuram	11.264,78.514
+Uppiliyavalasu	10.590,77.609
+Uppilliyapatti	10.410,78.609
+Uppilyatterunattam	10.947,78.219
+Uppimilli	16.766,82.145
+Uppina Betageri	15.613,75.007
+Uppina Gudde	13.137,75.317
+Uppina Koti	13.441,74.695
+Uppina Mole	12.116,77.027
+Uppinahalli	12.080,76.692;13.431,76.160
+Uppinakatte	13.569,76.441
+Uppinakere	12.555,77.042
+Uppinakudru	13.659,74.691
+Uppinamalai	12.116,77.027
+Uppinamole	12.046,77.043
+Uppinangadi	12.838,75.249
+Uppinapattana	14.473,74.491
+Uppinavalasa	18.485,83.867
+Uppinayakanahalli	15.130,76.256
+Uppinel	13.380,78.492
+Uppinelle	13.377,78.500
+Uppingadde	14.345,74.600;14.380,74.684
+Uppinmole	12.046,77.043
+Uppinpattan	14.473,74.491
+Uppiripalli	13.373,79.247
+Upplipalayam	11.277,77.833
+Uppliyapatty	10.858,78.325
+Uppliyappatti	10.745,78.349
+Uppliyapuram	11.264,78.514
+Uppodipudur	11.460,78.480
+Uppoki	30.495,75.928
+Upponi	14.237,74.599
+Uppoor	13.399,74.749
+Upporo Godri	18.941,82.872
+Upporochompi	18.999,83.046
+Upprharganda	18.449,82.571
+Uppu Ar	10.014,77.065
+Uppu Konda	14.164,79.281
+Uppu Malai	10.369,77.177
+Uppu Odai	10.980,78.880;10.895,78.940
+Uppu Parai	9.476,77.121
+Uppu Vagu	15.549,78.300
+Uppu Vanka	13.438,79.172
+UppuPallam	11.305,76.925
+Uppuchetti Vagu	16.205,77.925
+Uppuda Kalava	17.293,81.914
+Uppudi	16.003,80.834;16.578,82.137
+Uppugadda Tanda	17.144,78.412
+Uppugal	17.859,79.451
+Uppugala	12.560,75.652
+Uppugala Hole	12.598,75.643
+Uppuguda	17.341,78.484
+Uppugudem	16.755,81.137
+Uppugundalapalli	12.683,78.140
+Uppugunduru	15.670,80.169
+Uppugunta	14.725,80.076
+Uppuguntanattam	12.943,78.803
+Uppuguntapalle	14.730,78.834
+Uppukachchipatti	10.748,78.505
+Uppukaichitheru	10.785,78.563
+Uppukallur	11.732,77.713
+Uppukandam	9.889,76.591;9.789,77.112
+Uppukarai	10.762,77.782
+Uppukaratheru	10.811,78.562
+Uppukatchipatty	10.748,78.505
+Uppukatchipettai	10.879,79.130
+Uppukettu Tavalam	9.385,77.212
+Uppukkachchippettai	10.879,79.130
+Uppukkarai	10.762,77.781
+Uppukkaraipalaiyam	11.012,77.458
+Uppukkinattuppatti	10.591,78.020
+Uppukkottai	9.959,77.411
+Uppukodu	11.810,77.766
+Uppukondan Pottai	8.377,77.552
+Uppukottai	9.959,77.411
+Uppukulam	9.619,76.943;11.414,77.749;9.650,76.822
+Uppukunta	16.606,81.439;12.698,78.378;12.666,78.378;18.152,80.411
+Uppukuntahalli	13.655,77.736;13.632,77.856
+Uppukunte	13.192,78.108;13.246,78.305
+Uppukutta	9.020,76.672
+Uppukuzhi	10.731,79.738
+Uppulashinapalle	14.521,77.660
+Uppulingapur	17.930,78.363
+Uppulolapally	18.332,79.972
+Uppulur	14.947,79.636
+Uppuluru	16.643,81.489;14.955,79.633;16.485,80.776
+Uppumadige	18.889,78.858
+Uppumaguluru	16.076,80.066
+Uppumanpadi	10.705,76.791
+Uppumpaadam	10.736,76.672
+Uppumuttampalaiyam	11.870,79.575
+Uppunayakanahalli	14.963,75.890
+Uppunda	13.831,74.622
+Uppunelvayal	13.457,80.217
+Uppunelvayalmedu	13.467,80.220
+Uppununtala	16.456,78.595
+Uppununthala	16.456,78.595
+Uppunuttu	9.886,77.474
+Uppupalaiyam	11.477,77.913;11.417,77.813;11.301,77.913;11.018,77.959;10.960,77.692
+Uppupalayam	11.018,77.959;11.301,77.913
+Uppupallam	11.887,77.897
+Uppupara	11.591,76.143
+Uppuparai	10.278,77.540
+Uppupattipudur	11.170,78.028
+Uppupettai	12.836,79.293;12.874,79.313
+Uppuppatti	9.386,77.718
+Uppur	9.616,78.929;10.420,79.527;13.394,74.766;11.727,78.650
+Uppur Extension	9.609,78.918
+Uppurani	8.604,77.598
+Uppusaga	17.631,80.756
+Uppusaka	17.631,80.757
+Uppusettipalle	13.204,78.671
+Upputeru River	17.683,83.283;16.347,81.543;15.127,79.914;14.810,80.089;14.247,80.136
+Upputhara	9.700,77.021
+Upputhode	9.886,77.004
+Upputhurai Palayam	10.739,77.546
+Upputur	14.423,79.792;14.598,79.041
+Upputuru	15.952,80.289;14.424,79.792
+Uppuvandlapalle	13.901,78.161
+Uppuvaniyanputtur	8.708,77.493
+Uppuvanka	13.324,78.941;13.454,79.153
+Uppuvaripalli	14.830,79.068
+Uppuviduthi	10.373,79.190
+Uppuviduthi AD Street	10.373,79.193
+Upra	23.229,76.239
+Upradi	29.590,79.468
+Uprahal	16.042,77.367
+Uprahatpur	27.387,80.694
+Uprahaula	27.343,82.411
+Uprai	21.022,77.526
+Uprail	25.752,87.479
+Uprail Bodra	24.051,85.785
+Upraila	24.844,85.820
+Upraila Sewa	24.865,86.327
+Upraili Debo	24.163,85.515
+Upraili Dhanwar	24.416,85.982
+Upraili Kahuai	24.641,85.825
+Upraili Kanhai	24.523,85.925
+Upraili Murgaon	24.005,85.707
+Upraili Pardhandih	24.338,85.956
+Upraili Sewatoli	24.570,85.978
+Uprain	25.769,78.402
+Uprainda	26.914,79.369
+Upraingu	26.707,79.696
+Uprakonamakki	13.889,74.644
+Upramau	26.261,81.264
+Upran	30.697,77.164
+Uprani	21.586,82.532
+Upranwan	25.225,85.558;25.034,85.739
+Uprar	32.495,75.725
+Uprara	29.784,80.124;25.225,79.031;29.803,79.964
+Uprara Khas	25.225,79.032
+Uprari	29.590,79.470
+Uprat	32.412,75.978
+Upratoli	23.352,84.623
+Upraudhi	26.686,82.965;26.716,82.991
+Upraul	25.855,87.832
+Upraula	28.978,78.458
+Uprauli	25.271,83.784;26.936,81.539
+Uprauli Pakri	24.824,86.204
+Upraund	24.308,85.253
+Upraunda	25.257,82.076
+Upraunda Kachhar	25.266,82.082
+Upraura	24.554,81.659;25.204,85.566
+Uprauta	27.159,82.950
+Uprauth	25.278,82.570
+Upraya	25.769,78.402
+Upreda	25.599,74.749;25.071,74.374;24.569,74.935
+Uprehka	25.715,79.768
+Uprehr	32.147,76.388;32.141,76.325;32.040,76.294
+Upreni Nadi	24.795,76.823
+Uprer	32.317,75.874
+Uprera	24.583,74.533;27.126,76.601;27.956,79.158;24.416,73.371;25.070,74.375
+Upreta	24.423,73.374
+Upri	20.055,79.944;23.215,76.234;24.363,77.088;26.479,81.891;22.767,75.979;22.670,75.517;22.959,81.429;23.085,76.101
+Upri Ka Chak	24.375,77.090
+Upri Kalan	24.505,84.019
+Upri Khurd	24.513,84.028
+Upri ka Chak	24.375,77.090
+Upria Karkala	25.835,74.161
+Uprikot	30.827,78.381;30.651,78.247
+Uproli	30.633,77.894
+Uprora Zamindari	22.483,82.478;22.661,82.628
+Uprripada	18.332,82.476
+Upsa Nala	20.033,79.322
+Upsali	24.304,76.430
+Upsaragudem	16.865,81.552
+Upshalwasti	18.305,73.525
+Upshi	33.830,77.814
+Upsil	25.496,77.349
+Uptapar Bansgaon	26.303,82.967
+Uptesarbaba Temple	21.374,83.551
+Upthara	29.640,79.260
+Upthi	26.752,82.660
+Upti	33.490,76.889
+Upuli	29.906,80.182
+Upwanwadi	19.870,77.505
+Upyaliwaadi	19.125,73.573
+uparli shilanli	30.903,77.285
+uparlibadhan	33.135,74.437
+upartadandasar	33.153,74.311
+upper sailli	32.465,76.375
+uprara	29.803,79.963
+uprari	29.907,79.253

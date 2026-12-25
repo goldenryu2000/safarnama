@@ -1,0 +1,83 @@
+Yoba	27.973,93.727
+Yoche	32.629,77.250
+Yochong	35.627,75.317
+Yodamotalapalli	18.690,79.086
+Yodgudan	19.095,79.873
+Yodu Pullagaon	18.956,79.950
+Yogambalpuram	10.196,78.944
+Yoganagipuram	10.520,79.251
+Yoganarasipur	13.706,75.232
+Yogappareddikandriga	13.503,79.417
+Yogapur	16.832,75.753
+Yogesh	22.248,69.037
+Yogeshwar	30.998,79.118
+Yogewadi	17.005,74.719
+Yogi chowk	21.215,72.889
+Yogiara	26.432,85.740
+Yogihalli	13.033,76.210
+Yogikop	14.576,75.390
+Yogikoppa	14.576,75.390
+Yogimalali	13.843,75.323
+Yogimula	11.795,76.190
+Yogiraj Nagar	20.946,77.792
+Yogma	34.560,76.161
+Yogma Kharboo	34.523,76.435
+Yogma Kharbu	34.524,76.433
+Yogma La	34.177,76.678;33.819,77.605;33.606,78.362
+Yogma Mangmore	34.387,76.524
+Yogma Tharu	34.652,77.137
+Yogmagil	34.358,76.160
+Yogmathang	34.658,76.343
+Yogong	28.368,94.864
+Yohan	25.963,81.080
+Yojana Nagara	13.878,74.630
+Yok	27.037,88.517
+Yokma Akchamal	34.560,76.161
+Yokma Damboo	34.388,76.336
+Yokun	27.192,96.092
+Yol	32.182,76.373;34.118,78.107;32.164,76.196
+Yol Cantonment	32.180,76.383
+Yol Jig	12.417,92.900
+Yollampalle	13.541,79.109
+Yoma La	34.306,76.520
+Yomcha	28.132,94.569
+Yomongte	33.569,78.640
+Yomtam	27.924,93.301
+Yonari Chaur	29.718,78.733
+Yongam	26.552,94.849
+Yonggyap La	29.217,95.583
+Yongkhao	26.379,95.045
+Yongkir	29.004,94.821
+Yonglok	26.769,94.742
+Yongphao	26.451,94.863
+Yongshei	26.559,94.779
+Yongya	26.594,94.811
+Yongyap Do campsite	29.240,95.696
+Yopakan	27.274,95.764
+Yor	33.624,74.899
+Yor Khoshpur	33.599,75.138
+Yorda	27.957,93.710
+Yordu	33.706,75.688
+Yorjing Mountains	28.356,94.400
+Yorkodom	28.815,94.256
+Yorlung	28.672,93.970
+Yorni	28.585,94.153
+Yortung	28.894,95.064
+Yorung	27.738,93.343
+Yotarang	31.581,78.034
+Yoto	27.325,93.000
+Yotrang	31.583,78.031
+Yottahalli	12.769,75.701
+Youchung	35.159,76.403
+Yougu village colorful houses	35.185,76.159
+Youljok	34.156,75.951
+Youlkam	34.706,77.577
+Youndo	27.752,93.440
+Youngkhul	24.501,94.345
+Youpi	24.097,93.980
+Yourbaltak	34.577,76.199
+Yourungut	34.945,76.222
+Yousufguda	17.439,78.428
+Yousufnagar	18.865,78.672
+Yousufpet	18.047,78.136
+Yousufpur	17.808,77.735

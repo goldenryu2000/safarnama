@@ -1,0 +1,250 @@
+#!/usr/bin/env python3
+"""End-to-end checks in a real, separate Chrome.  usage: tests/run.py [name ...]   (SHOTS=dir saves screenshots)
+Each check has its own browser and server, and three run at a time."""
+import os, struct, subprocess, sys, tempfile, time, traceback, base64, zipfile
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from chrome import Page
+
+SHOTS = os.environ.get('SHOTS')
+def shot(p, name, settle=0):
+    if SHOTS: time.sleep(settle); p.idle(); p.shot(f'{SHOTS}/{name}.png')
+
+SCENE = '''const c=document.createElement('canvas');c.width=1600;c.height=1200;const g=c.getContext('2d');
+const s=g.createLinearGradient(0,0,0,800);s.addColorStop(0,'hsl(%d 60%% 45%%)');s.addColorStop(1,'#ffd9a0');g.fillStyle=s;g.fillRect(0,0,1600,1200);
+g.fillStyle='#fff3c9';g.beginPath();g.arc(1100,480,110,0,7);g.fill();
+[['#56798f',620,150],['#2f5870',760,110],['#183a4a',930,60]].forEach(([f,y,h],i)=>{g.fillStyle=f;g.beginPath();g.moveTo(0,1200);for(let x=0;x<=1600;x+=10)g.lineTo(x,y+Math.sin(x/(170-i*30)+i*2)*h+Math.sin(x/47)*h/5);g.lineTo(1600,1200);g.fill()});
+return c.toDataURL('image/jpeg',.9).split(',')[1]'''
+
+def exif(lat, lng, date):
+    """A minimal camera header with position and date."""
+    def dms(v):
+        v = abs(v); d = int(v); m = int((v-d)*60); s = round(((v-d)*60-m)*6000)
+        return struct.pack('<6I', d, 1, m, 1, s, 100)
+    e = lambda tag, kind, n, val: struct.pack('<HHI', tag, kind, n) + val
+    I = lambda x: struct.pack('<I', x)
+    # header 8, main ifd 30 -> 38, exif ifd 18 -> 56, gps ifd 54 -> 110, data
+    t = b'II*\0' + I(8)
+    t += struct.pack('<H', 2) + e(0x8769, 4, 1, I(38)) + e(0x8825, 4, 1, I(56)) + I(0)
+    t += struct.pack('<H', 1) + e(0x9003, 2, 20, I(110)) + I(0)
+    t += struct.pack('<H', 4) + e(1, 2, 2, b'N\0\0\0') + e(2, 5, 3, I(130)) + e(3, 2, 2, b'E\0\0\0') + e(4, 5, 3, I(154)) + I(0)
+    t += date.encode() + b'\0' + dms(lat) + dms(lng)
+    body = b'Exif\0\0' + t
+    return b'\xff\xe1' + struct.pack('>H', len(body) + 2) + body
+
+def photo(p, d, name, hue, info=None):
+    raw = base64.b64decode(p.js(SCENE % hue))
+    f = Path(d, name); f.write_bytes(raw[:2] + (exif(*info) if info else b'') + raw[2:]); return f
+
+def start(p, path=''):
+    p.open(path); time.sleep(.3); p.js('return 1'); assert not any('SyntaxError' in l for l in p.log), p.log
+    p.wait("document.querySelector('.list,.detail') && window.safarnamaMap", 30)
+
+def put(p, *rows):
+    """Adds memories straight to storage, then reloads."""
+    p.js('''const {saveMany}=await import('/js/store.js');await saveMany(%s.map(([id,title,lat,lng,state,date])=>({id,title,lat,lng,state,date,place:title,story:'',tips:'',photos:[],created:1})))''' % __import__('json').dumps(rows))
+    p.send('Page.reload'); time.sleep(.3); p.wait("document.querySelector('.cards')", 30)
+
+def stop(p, name):
+    p.click(name, '.stones'); p.wait(f"document.querySelector('.stones [aria-current]').innerText==='{name}'")
+
+def finish(p):
+    """Saves from the last stop and closes the arrival card."""
+    stop(p, 'Tips'); p.click('Finish my safarnama'); p.click('Read my safarnama'); p.wait("document.querySelector('.detail') && !document.querySelector('.arrival')")
+
+text = 'document.body.innerText'
+
+def write_and_reopen(p, d):
+    start(p); p.idle()
+    a = photo(p, d, 'lake.jpg', 210, (24.572, 73.679, '2024:11:03 06:30:00')); b = photo(p, d, 'fort.jpg', 340)
+    p.click('Begin your first safarnama'); p.wait("document.querySelector('.editor')")
+    shot(p, 'stop1'); p.files('#photos', a, b)
+    p.wait("document.querySelector('.chosen')?.innerText.includes('Rajasthan')"); p.wait("document.querySelector('.save .main').innerText==='Next stop'"); shot(p, 'stop1b', 1.3)
+    p.click('Next stop'); p.wait("document.querySelector('#date').value==='2024-11-03'"); shot(p, 'stop2', 1.2)
+    p.click('Next stop'); p.wait("document.querySelectorAll('.shots img').length===2"); shot(p, 'stop3', 1.2)
+    p.click('Next stop'); p.type('#title', 'Sunrise on Lake Pichola'); p.type('#story', 'We took the first boat of the day.\n\nनमस्ते झील!'); p.click('The best thing I ate')
+    p.wait("document.activeElement.id==='story' && document.activeElement.value.includes('झील!\\n\\nThe best thing')"); shot(p, 'stop4', 1.2)
+    p.click('Next stop'); p.type('#tips', 'Go before 7 in the morning. The ghats are quiet then.'); shot(p, 'stop5', 1.2)
+    p.click('Finish my safarnama'); p.wait("document.querySelector('.arrival')?.innerText.includes('Rajasthan is now on your map')"); shot(p, 'arrival', 1.2)
+    p.click('Read my safarnama'); p.wait("document.querySelector('.detail h1')?.innerText==='Sunrise on Lake Pichola'"); shot(p, 'detail', .5)
+    assert p.js("return safarnamaMap.getFeatureState({source:'states',id:'Rajasthan'}).visited")
+    p.click('Open photo 1'); p.wait("document.querySelector('.viewer img')?.naturalWidth===1600"); p.click('Close photo')
+    p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.detail h1')", 30)
+    p.wait("document.querySelectorAll('.plate img[src]').length===2 && document.querySelector('.detail').innerText.includes('नमस्ते')")
+    # edit: change title, drop a photo
+    p.click('Edit', '.detail'); p.wait("document.querySelector('.editor')"); stop(p, 'Story'); p.wait("document.querySelector('#title').value.includes('Pichola')")
+    p.type('#title', '!'); stop(p, 'Photos'); p.click('Remove photo 2'); p.wait("document.querySelectorAll('.shots img').length===1"); p.click('Save changes')
+    p.wait("document.querySelector('.detail h1')?.innerText.includes('!') && document.querySelectorAll('.plate').length===1")
+    n = p.js("const {allMemories}=await import('/js/store.js');const d=await new Promise(r=>{const q=indexedDB.open('safarnama');q.onsuccess=()=>r(q.result)});const c=s=>new Promise(r=>{const q=d.transaction(s).objectStore(s).count();q.onsuccess=()=>r(q.result)});return [(await allMemories()).length,await c('photos'),await c('thumbs')]")
+    assert n == [1, 1, 1], n
+    # delete, undo
+    p.click('Delete', '.detail'); p.click('Delete', '.ask'); p.wait("document.querySelector('.empty')")
+    p.click('Undo'); p.wait("document.querySelector('.card img[src]')")
+
+def search_and_point(p, d):
+    start(p); p.idle(); p.click('Begin your first safarnama'); p.wait("document.querySelector('#place')")
+    for q, want in [('taj', 'Taj Mahal'), ('bangalore', 'Bengaluru'), ('banaras', 'Varanasi'), ('ooty', 'Udhagamandalam'), ('मुंबई', 'Mumbai'), ('pangong', 'Pangong Tso'), ('goa', 'Goa')]:
+        p.js("const i=document.querySelector('#place');i.value='';i.dispatchEvent(new Event('input',{bubbles:true}))"); p.type('#place', q)
+        p.wait(f"document.querySelector('.found')?.innerText.includes('{want}')")
+    p.js("const i=document.querySelector('#place');i.value='';i.dispatchEvent(new Event('input',{bubbles:true}))")
+    p.click('Next stop'); p.wait("document.querySelector('.wrong')")
+    p.type('#place', 'zz'); p.click('Point to it on the map'); p.wait("document.querySelector('.banner')"); shot(p, 'pointing')
+    p.tap_map(68, 20); p.wait(f"{text}.includes('outside India')")
+    p.tap_map(77.58, 34.16); p.wait("document.querySelector('.chosen')?.innerText.includes('Ladakh')")
+    p.click('Change', '.chosen'); p.tap_map(77.58, 34.16); p.wait("document.querySelector('.chosen')?.innerText.includes('Ladakh')")  # no button needed beside the map
+    stop(p, 'Story'); p.type('#title', 'Kept while pointing')
+    # leaving with unsaved writing asks first
+    p.click('Leave', '.editor'); p.wait("document.querySelector('.ask')"); p.click('Keep writing')
+    p.wait("!document.querySelector('.ask')"); assert p.js("return document.querySelector('#title').value") == 'Kept while pointing'
+    p.click('Leave', '.editor'); p.click('Leave', '.ask'); p.wait("document.querySelector('.empty')")
+
+def villages(p, d):
+    start(p); p.wait("document.querySelector('.empty')")
+    find = "const {searchPlaces}=await import('/js/places.js');let r;await searchPlaces(%r,(l)=>r=l,new AbortController().signal);return r.map(x=>x.name+' / '+x.near+' / '+x.state)"
+    for q, want in [('sainj', 'Himachal'), ('Shangarh', 'Himachal'), ('Connour', 'Coonoor'), ('jibhi', 'Himachal'), ('kasol', 'Himachal'), ('malana himachal', 'Himachal'), ('chitkul', 'Himachal'), ('tosh', 'Himachal'), ('landour', 'Uttarakhand')]:
+        got = p.js(find % q); print('  ', q, '->', got[:4]); assert want in got[0], (q, got)
+    p.click('Discover', '.switch'); p.type('#explore', 'shangarh'); p.wait("document.querySelector('.found')?.innerText.includes('Himachal')"); shot(p, 'find', .5); p.click('Shangarh', '.found')
+    p.wait("document.querySelector('.spot h2')?.innerText==='Shangarh'"); time.sleep(1.5); p.js("safarnamaMap.jumpTo({center:[77.37,31.75],zoom:11})"); p.idle(); time.sleep(.5)
+    name, x, y = p.js("const f=safarnamaMap.queryRenderedFeatures({layers:['villages']}).map(f=>[f.properties['name:en']??f.properties['name:latin']??f.properties.name,safarnamaMap.project(f.geometry.coordinates)]).find(([,q])=>q.x>460&&q.x<780&&q.y>90&&q.y<650);const r=safarnamaMap.getContainer().getBoundingClientRect();return [f[0],f[1].x+r.x,f[1].y+r.y]")
+    p.tap(x, y); p.wait(f"document.querySelector('.spot h2')?.innerText==={name!r}")
+
+def places_and_states(p, d):
+    start(p); p.wait("document.querySelector('.empty')", 30)
+    bad = p.js('''const {describe}=await import('/js/places.js');const {FACTS}=await import('/js/facts.js');const d=await(await fetch('/data/places.json')).json();
+      const out=[];for(const s of d.states)if(!FACTS[s])out.push('no facts '+s);if(Object.keys(FACTS).length!==36)out.push('count');
+      for(const [la,ln,s] of [[34.6,73.9,'Jammu and Kashmir'],[35.3,79.5,'Ladakh'],[35.9,74.3,'Ladakh'],[28.6,77.2,'Delhi'],[30.74,76.78,'Chandigarh'],[11.93,79.83,'Puducherry'],[20.42,72.85,'Dadra and Nagar Haveli and Daman and Diu'],[10.57,72.64,'Lakshadweep'],[7.0,93.9,'Andaman and Nicobar Islands'],[27.6,91.9,'Arunachal Pradesh'],[31.55,74.34,null],[23.8,90.4,null],[27.7,85.3,null],[15,68,null]]){const g=describe(la,ln)?.state??null;if(g!==s)out.push([la,ln,s,g].join())}
+      return out''')
+    assert not bad, bad
+    p.idle(); p.tap_map(79.0, 21.0); p.wait("document.querySelector('.spot h2')?.innerText==='Nagpur'")
+    p.click('Begin a safarnama here'); p.wait("document.querySelector('.chosen')?.innerText.includes('Nagpur')")
+
+ROWS = [['a', 'Udaipur', 24.58, 73.71, 'Rajasthan', '2025-02-01'], ['b', 'Jaipur', 26.91, 75.79, 'Rajasthan', '2025-02-05'], ['c', 'Hampi', 15.335, 76.46, 'Karnataka', '2024-01-02'],
+        ['d', 'Leh', 34.15, 77.58, 'Ladakh', '2023-07-07'], ['e', 'Leh again', 34.15, 77.58, 'Ladakh', ''], ['f', 'Ziro', 27.59, 93.83, 'Arunachal Pradesh', '2022-09-25'], ['g', 'Munnar', 10.09, 77.06, 'Kerala', '2022-01-10']]
+
+def pins_and_groups(p, d):
+    start(p); put(p, *ROWS); p.idle(); shot(p, 'journal', .5)
+    assert '5 of 36' in p.js("return document.querySelector('.progress').innerText")
+    x, y = p.js("const q=safarnamaMap.project([77.58,34.15]),r=safarnamaMap.getContainer().getBoundingClientRect();return [q.x+r.x,q.y+r.y-30]")
+    p.tap(x, y); p.wait("document.querySelectorAll('.card').length===2"); p.click('Show all'); p.wait("document.querySelectorAll('.card').length===7")
+    p.type('#find', 'ziro'); p.wait("document.querySelectorAll('.card').length===1")
+    x, y = p.js("const q=safarnamaMap.project([76.46,15.335]),r=safarnamaMap.getContainer().getBoundingClientRect();return [q.x+r.x,q.y+r.y-30]")
+    p.tap(x, y); p.wait("document.querySelector('.detail h1')?.innerText==='Hampi'")
+
+def copy_and_share(p, d):
+    start(p); f = photo(p, d, 'x.jpg', 100)
+    p.click('Begin your first safarnama'); p.type('#place', 'munnar'); p.click('Munnar', '.found'); stop(p, 'Photos'); p.files('#photos', f); p.wait("document.querySelectorAll('.shots img').length===1")
+    stop(p, 'Story'); p.type('#title', 'Tea <img src=x onerror=alert(1)>/..'); p.type('#story', '<script>bad()</script>'); finish(p)
+    p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d)
+    def got(ext):
+        for _ in range(100):
+            r = list(Path(d).glob(f'*.{ext}'))
+            if r: return r[0]
+            time.sleep(.1)
+        raise AssertionError(f'no {ext} file')
+    p.click('Share'); page = got('html').read_text()
+    assert '<script>' not in page and 'onerror=alert(1)>' not in page and '&lt;script&gt;' in page and 'data:image/jpeg' in page and 'About Kerala' in page
+    p.click('Back', '.detail'); p.click('Save a copy'); z = got('zip')
+    with zipfile.ZipFile(z) as f: assert f.testzip() is None and len(f.namelist()) == 3, f.namelist()
+    p.click('Munnar', '.cards'); p.click('Delete', '.detail'); p.click('Delete', '.ask'); p.wait("document.querySelector('.empty')")
+    p.files('#restore', z); p.wait("document.querySelector('.card img[src]')?.naturalWidth===360"); p.files('#restore', z); time.sleep(1)
+    assert p.js("return document.querySelectorAll('.card').length") == 1
+    p.files('#restore', d + '/x.jpg'); p.wait(f"{text}.includes('isn’t a Safarnama copy')")
+
+def phone(p, d):
+    start(p); put(p, *ROWS); p.idle(); shot(p, 'phone-map', .5)
+    p.click('Safarnamas', '.tabs'); p.wait("getComputedStyle(document.querySelector('.panel')).visibility==='visible'"); shot(p, 'phone-list')
+    p.click('Hampi', '.cards'); p.wait("document.querySelector('.detail')"); p.click('Edit', '.detail'); p.wait("document.querySelector('.editor')"); shot(p, 'phone-editor', .6); stop(p, 'Photos'); shot(p, 'phone-photos', 1.2)
+    p.click('Leave', '.editor'); p.click('Back', '.detail'); p.click('Map', '.tabs'); p.idle(); p.js("safarnamaMap.jumpTo({center:[80,22],zoom:3.6})"); p.idle()
+    p.tap_map(82, 21.5); p.wait("document.querySelector('.spot')"); shot(p, 'phone-spot', .8)
+    p.wait("document.querySelector('.maplibregl-marker').getBoundingClientRect().bottom <= document.querySelector('.spot').getBoundingClientRect().top + 2", 5)  # the card never hides the spot
+    p.click('Begin a safarnama here'); p.wait("document.querySelector('.chosen')")
+    assert p.js('return document.documentElement.scrollWidth') <= 390
+
+def discover(p, d):
+    start(p); p.wait("document.querySelector('.empty')")
+    bad = p.js("const {FAMOUS}=await import('/js/famous.js');const {famousPlaces}=await import('/js/places.js');const n=famousPlaces().map(p=>p.name);return [...n.filter(x=>!FAMOUS[x]),...Object.keys(FAMOUS).filter(x=>!n.includes(x))]")
+    assert not bad, bad
+    p.idle(); p.js("safarnamaMap.jumpTo({center:[76.46,15.6],zoom:6.5})"); p.idle(); shot(p, 'discover-map')
+    p.tap_map(76.46, 15.335); p.wait("document.querySelector('.spot h2')?.innerText==='Hampi' && document.querySelector('.spot').innerText.includes('boulders')")
+    p.click('Want to go', '.spot'); p.wait("document.querySelector('.wishbtn').innerText.includes('On your')"); shot(p, 'discover-spot')
+    p.click('Discover', '.switch'); p.wait("document.querySelectorAll('.sign.wish').length===1 && document.querySelectorAll('.sign.idea').length===5"); shot(p, 'discover-list')
+    p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.list') && window.safarnamaMap", 30); p.click('Discover', '.switch'); p.click('Hampi', '.cards')
+    p.click('Begin a safarnama here'); stop(p, 'When'); p.click('Finish here'); p.click('Read my safarnama')
+    p.click('Back', '.detail'); p.click('Discover', '.switch'); p.wait("document.querySelectorAll('.sign.idea').length===5 && !document.querySelector('.sign.wish')")
+
+TRIP = [['a', 'Jaipur', 26.91, 75.79, 'Rajasthan', '2024-02-01'], ['b', 'Agra', 27.18, 78.01, 'Uttar Pradesh', '2024-02-04'], ['c', 'Hampi', 15.335, 76.46, 'Karnataka', '2025-01-10'], ['z', 'Someday', 10.09, 77.06, 'Kerala', '']]
+LIT = "return safarnamaMap.getSource('states')&&%s.filter(s=>safarnamaMap.getFeatureState({source:'states',id:s}).visited).length" % "['Rajasthan','Uttar Pradesh','Karnataka','Kerala']"
+
+def replay(p, d):
+    start(p); put(p, *TRIP); p.idle(); assert p.js(LIT) == 4
+    assert p.js("return (await safarnamaMap.getSource('trips').getData()).features.length") == 1  # Jaipur and Agra are one trip, Hampi is not
+    p.click('Replay my travels'); p.wait("document.querySelector('.halt')?.innerText.includes('Jaipur')"); assert p.js(LIT) == 1
+    p.wait("document.querySelector('.onway')?.innerText.includes('Agra') && document.querySelector('.mapbus')"); time.sleep(1.8); shot(p, 'replay-drive')
+    p.wait("document.querySelector('.halt')?.innerText.includes('Agra')"); assert p.js(LIT) == 2; shot(p, 'replay-stop')
+    p.click('Pause', '.player'); time.sleep(4); assert 'Agra' in p.js("return document.querySelector('.halt').innerText")
+    p.click('Next stop', '.player'); p.click('Carry on', '.player'); p.wait("document.querySelector('.finale')", 15); assert p.js(LIT) == 3
+    got = p.js("return document.querySelector('.finale').innerText"); assert '1,5' in got and '3' in got, got; time.sleep(1.3); shot(p, 'replay-end')
+    p.click('2024', '.years'); p.wait("document.querySelector('.tally')?.innerText.includes('of 2')"); p.click('Next stop', '.player'); p.click('Previous stop', '.player')
+    p.wait("document.querySelector('.halt')?.innerText.includes('Jaipur')"); p.click('Close', '.player')
+    p.wait("!document.querySelector('.replay') && !document.querySelector('.mapbus')"); time.sleep(.3); assert p.js(LIT) == 4
+
+def reading(p, d):
+    start(p); put(p, *TRIP)
+    pics = [str(photo(p, d, f'{h}.jpg', h)) for h in (200, 340, 20, 120)]
+    p.click('Hampi', '.cards'); p.click('Edit', '.detail'); stop(p, 'Photos'); p.files('#photos', *pics); p.wait("document.querySelectorAll('.shots img').length===4")
+    stop(p, 'Story'); p.type('#story', 'The boulders looked as if giants had been playing with them and then gone home for lunch.\n\nWe crossed the river in a round boat, turning slowly the whole way.\n\nAt sunset the whole valley went quiet.')
+    p.click('Save changes'); p.wait("document.querySelectorAll('.plate img[src]').length===4 && document.querySelectorAll('.para').length===3")
+    order = p.js("return [...document.querySelectorAll('.tale>.para,.tale>.plates')].map(e=>e.className[0]+e.className[1]+e.className[2]).join()"); assert order == 'par,pla,par,pla,par,pla', order
+    time.sleep(1.3); shot(p, 'story-top'); p.js("document.querySelector('.panel').scrollTo(0,620)"); shot(p, 'story-mid', .3); p.js("document.querySelector('.panel').scrollTo(0,99999)"); shot(p, 'story-end', .3)
+    p.click('The stop before'); p.wait("document.querySelector('.detail h1').innerText==='Agra' && document.querySelector('.panel').scrollTop===0"); p.click('Next stop', '.stops'); p.wait("document.querySelector('.detail h1').innerText==='Hampi'")
+    p.send('Emulation.setDeviceMetricsOverride', width=390, height=844, deviceScaleFactor=1, mobile=True); time.sleep(.5); shot(p, 'story-phone')
+    assert p.js("return document.querySelector('.panel').scrollWidth") <= 390
+    p.click('Replay my travels'); p.wait("document.querySelector('.halt')"); shot(p, 'replay-phone')
+
+def drafts(p, d):
+    start(p); p.click('Begin your first safarnama'); p.type('#place', 'munnar'); p.click('Munnar', '.found'); stop(p, 'Story'); p.type('#title', 'Half a story'); p.type('#story', 'It began to rain'); time.sleep(.3)
+    # The browser dies: nothing gets a chance to ask or tidy up.
+    p.send('Page.navigate', url='about:blank'); time.sleep(.5)
+    p.open(); p.wait("document.querySelector('.tips')?.innerText.includes('Half a story')", 30); p.click('Continue')
+    p.wait("document.querySelector('#story').value==='It began to rain'"); finish(p)
+    p.wait("document.querySelector('.detail h1')?.innerText==='Half a story'"); p.click('Back', '.detail'); p.wait("document.querySelector('.card') && !document.querySelector('.list .tips')")
+    p.click('Begin a safarnama'); p.type('#place', 'hampi'); p.click('Hampi', '.found'); stop(p, 'Story'); p.wait("document.querySelector('#title').value===''"); p.type('#title', 'x'); p.click('Leave', '.editor'); p.click('Leave', '.ask')
+    p.wait("document.querySelector('.card') && !document.querySelector('.list .tips')")
+
+def offline(p, d):
+    start(p); p.js('await navigator.serviceWorker.ready'); p.wait("(await (await caches.open('safarnama-1')).keys()).length>25")
+    p.server.shutdown(); p.server.server_close()
+    p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.empty') && window.safarnamaMap", 30)
+
+def learn_online(p, d):
+    start(p); p.idle(); p.tap_map(73.71, 24.58); p.click('Show famous places'); p.wait("document.querySelectorAll('.nearby li').length>=3", 25); shot(p, 'learn', 1)
+    p.click('Close', '.spot'); p.js("safarnamaMap.jumpTo({center:[73.69,24.58],zoom:12})"); p.idle(); shot(p, 'city', 1)
+    assert p.js("return safarnamaMap.queryRenderedFeatures({layers:['roads']}).length") > 20
+
+def smooth(p, d):
+    """500 memories: time to redraw and JavaScript cost per frame while the map moves."""
+    import random; r = random.Random(4)
+    start(p); put(p, *[[f'm{i}', f'Place {i}', r.uniform(12, 27), r.uniform(75, 82), 'Karnataka', '2025-01-01'] for i in range(500)]); p.idle()
+    ms = p.js('''const m=safarnamaMap;const t=[];let on=true;const orig=m._render.bind(m);m._render=(...a)=>{const s=performance.now();const r=orig(...a);t.push(performance.now()-s);return r};
+      m.easeTo({center:[80,20],zoom:6.5,duration:2500});await new Promise(r=>m.once('moveend',r));t.sort((a,b)=>a-b);return [t.length,t[t.length>>1],t[Math.floor(t.length*.95)]]''')
+    print(f'   smooth: {ms[0]} frames, script per frame median {ms[1]:.1f} ms, 95% under {ms[2]:.1f} ms (software graphics)')
+    assert ms[1] < 16, ms
+
+ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, drafts, offline, learn_online, smooth]
+def run(t):
+    began = time.time(); p = Page(390, 844, True) if t is phone else Page()
+    with tempfile.TemporaryDirectory() as d:
+        try:
+            t(p, d); bad = [l for l in p.log if 'EXCEPTION' in l]; assert not bad, bad
+            return True, f'ok    {t.__name__} ({time.time()-began:.0f}s)' + ''.join(f'\n      note: {l[:200]}' for l in p.log)
+        except Exception:
+            if SHOTS: p.shot(f'{SHOTS}/FAILED-{t.__name__}.png')
+            return False, f'FAIL  {t.__name__}\n{traceback.format_exc()}\n{p.log}'
+        finally: p.close()
+
+if __name__ == '__main__':
+    todo = [t for t in ALL if not sys.argv[1:] or t.__name__ in sys.argv[1:]]
+    good = True
+    with ThreadPoolExecutor(3) as pool:
+        for ok, line in pool.map(run, todo): good &= ok; print(line, flush=True)
+    sys.exit(not good)

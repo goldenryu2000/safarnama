@@ -1,0 +1,3 @@
+RT Nagar	13.023,77.596
+RTC X Road	17.407,78.497
+RTO Circle	23.069,72.582

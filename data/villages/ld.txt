@@ -1,0 +1,2 @@
+LDA Colony	26.789,80.901
+Ldigapalle	13.741,79.176

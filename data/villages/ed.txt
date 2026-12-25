@@ -1,0 +1,438 @@
+EDAKULPALLY	17.709,77.777
+Eda Kallana	10.216,76.615
+Edaannavasal	10.700,79.377
+Edaccheri	11.677,75.628
+Edachamoolai	10.514,79.493
+Edachattupattu	8.089,77.527
+Edachcheri	12.111,79.792
+Edacheri	11.757,75.995;11.637,76.009
+Edacheri Colony	11.772,75.868
+Edachira	10.017,76.369
+Edachivila	8.354,77.890
+Edachova	11.878,75.387
+Edadumala	9.753,76.864
+Edagali	14.234,79.975
+Edaganapalli	13.541,78.261
+Edaguriki	13.044,78.511
+Edahalli	12.136,77.297
+Edahatti	12.370,77.881
+Edai	20.479,84.766
+Edaicode	8.368,77.199
+Edaikalindu	12.271,80.016
+Edaikattu	11.193,79.430
+Edaikkattu	11.193,79.431
+Edailyur	12.612,80.023
+Edaiyakurichi	11.325,79.269
+Edaiyalam	12.232,79.431;12.165,79.635;12.361,79.767
+Edaiyan	10.497,79.107
+Edaiyangollapatti	10.497,79.107
+Edaiyankadu	10.447,79.198
+Edaiyankattuvalasu	11.342,77.715
+Edaiyankodumantangal	12.741,79.951
+Edaiyankolattur	12.465,79.324
+Edaiyankuppam	12.710,80.173
+Edaiyantangal	12.962,79.444
+Edaiyanvayal	10.103,79.212
+Edaiyapatti	10.366,78.559;10.624,78.348;10.934,78.706;10.673,78.483
+Edaiyar	11.183,79.318
+EdaiyarColony	11.183,79.323
+Edaiyarpalaiyam	11.291,76.947
+Edaiyarteru	10.422,79.159
+Edaiyathangudi	10.899,79.742
+Edaiyathi	10.410,79.182
+Edaiyathi pallar theru	10.394,79.176
+Edaiyeruppu	10.854,79.271
+Edaiyur	12.565,80.178;12.590,80.008;10.474,79.585
+Edakadathy	9.425,76.912
+Edakadu	11.297,76.639
+Edakalattur	10.592,76.123
+Edakanam	11.980,75.639
+Edakanji	11.553,77.389
+Edakattu colony	11.201,79.431
+Edakattuvalasu	11.096,77.709
+Edakeelayur	10.698,79.383
+Edakhandigai	13.055,79.716
+Edakkad	9.105,76.665;11.813,75.441
+Edakkadupudur	8.389,77.663
+Edakkal	12.065,79.015
+Edakkal Caves	11.627,76.235
+Edakkalathur	10.593,76.123
+Edakkalpadi	10.793,77.756
+Edakkanad	10.819,75.917
+Edakkanam	11.981,75.644
+Edakkaparamba	11.085,75.967
+Edakkara	11.357,76.305;11.374,75.783;10.640,75.993
+Edakkattuparamb	11.263,76.064
+Edakkazhiyur	10.636,75.988
+Edakkinaramp Colony	11.332,75.834
+Edakkiyam	11.008,79.583
+Edakkode	8.681,76.852
+Edakkodpavukkonam	10.809,76.317
+Edakkudi	10.985,79.279;8.681,77.474;8.330,77.570;10.900,78.734;8.337,77.859;8.381,77.965;8.489,77.898;8.460,77.864
+Edakkulam	10.610,76.183;11.414,75.725;10.877,75.988
+Edakkunnam	9.549,76.840
+Edakkuppam	11.548,79.401;11.582,79.358
+Edakochi	9.913,76.283
+Edakod	11.842,76.084
+Edakudi	10.821,79.192
+Edakulam	9.352,76.804
+Edakunnu	10.255,76.404
+Edakunram	12.693,80.102
+Edakuppam	13.411,80.209;12.933,79.387
+Edakura	12.241,77.133
+Edakutti	11.307,76.453
+Edakuttimalai	11.290,76.499
+Edal	22.634,86.135
+Edal Ki Thar	27.081,78.249
+Edalabad	21.054,76.056
+Edalacheruvu Palli	13.630,79.149
+Edalakudi	8.167,77.445
+Edalakudy	8.167,77.444
+Edalakudy Junction	8.170,77.440
+Edalapallam	13.180,79.235
+Edalavadi	11.782,79.251
+Edalavandlapalle	13.976,78.319
+Edalayil	11.771,75.853
+Edalbhavihatti	15.910,74.654
+Edaldih	23.015,85.434;23.242,85.755;23.101,85.954
+Edalgarhi	27.907,77.710
+Edalipparakudy	10.199,76.978
+Edalki	26.312,76.336
+Edalli	17.487,81.325
+Edalpur	27.892,77.786;26.869,76.826;26.771,77.915;26.312,76.593;27.180,76.853;27.449,77.991
+Edalwara	22.681,74.068
+Edalyattur	12.528,80.022
+Edamakallu	15.290,78.993
+Edamalai	12.312,79.524
+Edamalaipatti Pudur	10.775,78.671
+Edamalakkudy	10.198,76.961
+Edamalavaripalle	13.313,78.910
+Edamana st colony 2	11.827,75.915
+Edamangala	12.717,75.441
+Edamani	13.411,80.320
+Edamaruku	9.741,76.772
+Edamattom	9.684,76.723
+Edambadi	9.249,78.686
+Edambedu	13.295,79.915
+Edamelaiyur west	10.707,79.362
+Edamichi	12.691,79.873
+Edammabanda Thanda	16.759,78.604
+Edamon	9.003,76.983;9.442,76.814
+Edamulackal	8.904,76.870
+Edamuri	9.408,76.828
+Edamuttam	10.375,76.123
+Edana	24.325,74.076
+Edanad	9.738,76.656;12.104,75.229
+Edanadutheru	10.701,79.362
+Edanattuseri	8.864,76.727
+Edanbagh	30.448,77.754
+Edanganni	11.099,79.387
+Edangundu	9.886,78.213
+Edannur	11.717,75.527
+Edapadi	11.825,76.015
+Edapailatmala	11.325,76.140
+Edapalaiyam	13.391,80.150;12.973,79.319;12.961,79.433;12.787,79.573;12.941,79.616;12.927,79.879
+Edapalle	14.193,78.910
+Edapalli	19.155,80.450;19.042,79.052;12.671,77.814
+Edapally	18.742,79.970
+Edapavoor	9.351,76.761
+Edapettai	12.507,79.506
+Edappadi	11.584,77.835;11.436,78.657
+Edappakkadu	11.368,78.342
+Edappal	10.784,76.008
+Edappalaiyam	12.066,79.711
+Edappalam	11.156,76.219;10.887,76.156;10.554,76.325
+Edappalli	10.022,76.309
+Edappallitekkumbagam	10.001,76.301
+Edappally	10.025,76.311
+Edappally North	10.047,76.296
+Edapparai	12.493,79.072
+Edapparamba	12.552,75.220
+Edappatta	11.085,76.280
+Edappattu	12.420,79.245
+Edappon	9.229,76.627
+Edappookkulam	9.674,77.050
+Edappulinadu	11.375,78.349
+Edappuzha	12.002,75.778
+Edara	16.732,80.753;15.910,79.812;24.730,72.568
+Edarada	16.478,81.922
+Edarikkod	10.995,75.981
+Edarlavaripalem	14.400,80.159
+Edasmeta	18.699,81.036
+Edasseri	8.562,76.981
+Edassery	10.457,76.086
+Edassheri	10.913,76.006
+Edat	12.101,75.231
+Edatam	17.286,82.534
+Edateruvu	11.627,78.570
+Edathala	10.071,76.387
+Edathananthuruthi	10.833,78.935
+Edathanattukara	11.041,76.345
+Edathara	10.789,76.575
+Edatharapanna	8.901,76.831
+Edatheru	10.985,78.588
+Edathikkavu	10.085,76.566;9.413,76.885
+Edathil	11.768,76.071
+Edathingalpadam	10.434,76.390
+Edathitta	9.200,76.767
+Edathode	12.371,75.230
+Edathodi Colony	11.022,76.262
+Edathora	9.114,76.858
+Edathua	9.366,76.477
+Edatilvid	12.062,75.313
+Edatitta	9.199,76.768
+Edatore	12.138,76.304
+Edatori	11.670,76.354
+Edattala	10.056,76.385
+Edattanattukara	11.039,76.346
+Edattanur	12.111,78.919
+Edattar	8.614,76.878
+Edattara	10.931,76.274;8.667,76.940
+Edattaragramam	10.783,76.576
+Edatteru	10.496,79.182
+Edatteruvu	12.514,79.598
+Edattil	11.794,75.907
+Edattirutti	10.364,76.174
+Edattukunnel Thazhe	11.533,75.893
+Edattuva	9.367,76.477
+Edava	8.764,76.698
+Edavaga	11.802,75.970;11.746,75.956
+Edavai	8.764,76.688
+Edavakkalpatty	11.243,78.329
+Edavakudi	10.800,79.255
+Edavali	17.481,81.327
+Edavalli	16.487,81.355;16.099,80.066;15.398,78.995;17.005,81.250;16.965,80.953;15.861,77.025;15.620,77.126;15.255,77.453;15.908,79.068;15.474,79.538
+Edavanacheri	9.049,76.589
+Edavanakad	10.084,76.209
+Edavanakkad	10.085,76.209
+Edavanapalli	12.285,77.605
+Edavanna	11.213,76.139
+Edavannappara	11.246,75.977
+Edavaramba	12.287,75.427
+Edavare	12.505,75.864
+Edavattam	9.000,76.711
+Edavattumalai	12.119,77.053
+Edavelitodu	11.977,75.765
+Edavetty	9.893,76.745
+Edavilangu	10.241,76.170
+Edavula Konda	15.092,78.850
+Edavur	10.170,76.469
+Edayakuppam	13.104,79.263
+Edayampatti	12.564,78.575
+Edayampudur	12.661,79.864
+Edayanchavadi	13.205,80.271;11.994,79.803
+Edayankadu	11.551,77.961;10.447,79.198
+Edayankottayi	12.793,78.874
+Edayankulam	9.488,77.585
+Edayannur	11.929,75.511
+Edayanpet	13.135,79.416
+Edayantanga	12.546,79.469
+Edayanur	11.927,75.510
+Edayanvayal	10.137,78.945
+Edayapalaiyam	12.881,78.919
+Edayapatti	11.364,78.216;10.492,78.632;10.427,78.818;10.581,78.222;10.474,78.371;10.530,78.294
+Edayapattiyanpatty	10.598,78.392
+Edayapatty	11.497,77.917;10.737,78.441;11.381,78.142;11.370,78.213
+Edayappattu	12.049,79.593
+Edayar	10.088,76.303;9.872,76.551
+Edayar street	10.365,79.208
+Edayaranmula	9.325,76.677
+Edayarkadu	10.465,79.575
+Edayarkudiyiruppu	8.305,77.867
+Edayarpakkam	12.990,79.783
+Edayarpalayam	11.407,77.929;10.977,78.147
+Edayathangudi	11.057,79.152
+Edayathur	12.528,80.022;10.362,78.573
+Edayattur	11.074,76.238
+Edayavalasai	10.015,78.409
+Edayikunnam	10.039,76.286
+Edayur	10.935,76.112
+Edbid	19.011,77.995
+Edbid Tanda	19.017,78.019
+Edbid Thanda	19.017,78.019
+Edda Vagur	16.679,79.592
+Eddala Konda	13.480,78.742
+Eddanapalle	13.356,78.478
+Eddanapudi	15.996,80.173
+Eddapalle	13.696,78.356
+Eddelatippenahalli	13.281,77.844
+Eddiyavayal	9.684,78.614
+Eddu Konda	17.746,81.605
+Eddu Vagu	16.586,80.260
+Eddudukombu Konda	17.692,81.595
+Eddukunta	17.983,81.737
+Eddula Konda	15.890,78.939;15.427,79.044;15.293,79.206
+Edduladoddi	15.358,77.591
+Eddulanallayyagaripalle	14.157,78.846
+Eddulapalle	14.944,77.495
+Eddulapalli	12.881,78.385
+Eddulapenta Konda	15.652,78.855
+Eddulatoka Konda	15.866,78.884
+Eddulavandlapalle	13.652,78.241;13.759,78.316;14.161,78.532;14.120,77.986;14.087,77.937;14.139,78.393
+Eddulavandlapalli	14.120,77.986;14.087,77.937
+Eddulavandlapalli Thanda	14.124,77.990
+Eddulavarikota	13.929,78.381
+Eddulavaripalle	13.796,78.481;13.183,78.966
+Eddulawada	18.237,78.799
+Eddulayapalle	14.893,78.893
+Eddumailaram	17.501,78.124
+Eddupenta	15.365,77.758
+Eddupullamma	17.755,82.143
+Edegapalle	13.781,78.484
+Edehalli	13.214,77.255;13.071,75.926
+Edekkara	10.673,75.971
+Edelbera	22.665,85.694;22.618,85.525
+Edeldih	23.126,85.687;23.024,85.692
+Edelhatu	23.183,85.569
+Edem	13.698,79.695
+Eden Beach	11.884,79.825
+Eden Beach - Blue flag Beach	11.881,79.824
+Eden Gardens	15.310,73.911;19.045,72.910
+Eden Gardens (historical)	22.565,88.342
+Eden Vale Grant	27.481,80.516
+Edenallur	12.680,77.807
+Edenar	18.672,81.055
+Edenga	20.135,81.386
+Ederakpur	24.087,87.853
+Ederepalli	12.703,78.135
+Edeti	26.746,93.213
+Edeyuru	12.977,76.861
+Edganpalle	16.850,78.213
+Edgum Valsa	18.867,83.293
+Edhira	18.139,80.730
+Edhira Coloney	18.144,80.727
+Edi Bazar	17.352,78.494
+Edida Savaram	16.884,81.896
+Edidasaripalem	17.915,83.421
+Edierikhandigal	13.186,79.742
+Edigampalle	16.013,77.608
+Ediganahosur	12.782,76.343
+Ediganpalle	16.273,77.740
+Edigapalle	13.469,78.541;13.286,79.087;13.568,79.439;13.799,79.058
+Edigapalli	13.381,78.993
+Edigarahatti	13.192,76.356
+Edigarpalya	12.984,77.086
+Edigavaripalle	13.857,77.965
+Edikkapettai	13.334,79.475
+Edilapur	19.795,78.766
+Edilpur	25.576,83.299;25.210,83.574;26.447,82.789;26.429,83.016;26.403,81.563;25.857,85.120
+Edilpur Khurd	26.400,81.570
+Edira	18.137,80.728
+Ediramaraichchan	9.786,78.201
+Edirampattu	12.056,79.214
+Edirkottai	9.377,77.727
+Ediya	28.964,95.808
+Edla	24.053,85.002;24.138,85.215;23.877,85.607
+Edlabad	20.655,79.099
+Edlabiru	17.349,82.521
+Edlaguda	19.480,79.716
+Edlakatta Vagu	18.204,78.522
+Edlakonda	17.827,81.930
+Edlalanka	16.005,80.902
+Edlapadu	16.169,80.226
+Edlapalli	16.211,80.598
+Edlapur	21.160,76.949;15.981,77.334;18.530,79.571
+Edluru Konda	16.154,79.641
+Edlurupadu	15.223,79.834
+Edmagondi	20.837,80.440
+Edmpalaiyam	13.227,80.121
+Edneer	12.526,75.071
+Ednur	12.624,75.614
+Edolimethal colony	11.326,75.811
+Edoor	13.480,80.068;11.997,75.726
+Edopara	18.444,81.460
+Edorem	15.566,74.142
+Edpulagudem	17.724,80.399
+Edrana	24.013,72.434
+Edrupalle	17.542,82.446
+Edubadu	16.044,80.252
+Edubadu Agraharam	16.044,80.252
+Educhapallli	17.967,82.447
+Educherlapalle	18.365,80.485
+Educherlapally	18.359,80.476
+Eduettula Konda	17.700,82.076
+Edugatlu	13.275,79.540
+Edugummalavalasa	18.867,83.293
+Edugundlapadu	15.562,80.050
+Edugunta	17.101,81.118
+Edugurallapalle	17.719,81.139;14.318,77.346
+Edugurallapalli	14.329,77.337
+Edugurjula Konda	17.338,81.772
+Eduindla Malapalli	15.968,80.511
+Edukaluvalu	17.095,82.259
+Edukupalle	13.662,78.685
+Edula Devarabanda	15.630,77.671
+Edulabad	17.419,78.711
+Edulabalapuram	13.975,77.562
+Edulabandam	18.937,79.922
+Edulabayalu	18.039,82.545
+Edulabhavigudem	17.126,79.453
+Edulaena	14.411,78.260
+Edulagadda Thanda	17.699,79.753
+Edulagodi	18.058,82.661
+Edulagondi	18.192,82.659
+Edulagunta	13.720,79.718
+Edulakunta	16.646,81.074
+Edulakuntlapalli	14.219,78.334
+Edulanagulapalle	17.461,78.238
+Edulapaka Bonangi	17.636,83.095
+Edulapalem	16.239,80.324;17.989,82.777
+Edulapalle	16.098,77.742;17.719,77.728;17.130,78.200;17.950,78.350;14.468,77.990
+Edulapalle Thanda	17.944,78.360
+Edulapalli	17.950,78.349
+Edulapally	18.676,79.353
+Edulapur	17.804,78.381
+Edulapuram	17.263,80.102;18.532,79.572
+Edulaputtu	18.254,82.431
+Edularepaku	17.419,79.000
+Edulavagu Thanda	17.047,79.720
+Edulavalasa	18.386,84.054;18.466,84.024
+Edulavaripalem	14.129,80.081
+Edulbhavi	16.385,78.849
+Edulla	17.940,80.479
+Edullapalem	16.536,81.678
+Edulpad	19.149,79.297
+Edulwada	19.322,79.315
+Edumadakalapalle	13.865,78.272
+Edumalai	11.051,78.723
+Edumotlabhavi	17.448,78.971
+Edumudakalapalle	13.865,78.272
+Edumudi	15.721,80.191
+Edupalli	18.353,79.307
+Edupugallu	16.461,80.754
+Edupuram	19.067,84.703
+Edur	13.479,80.067
+Edurapalle	18.768,84.385
+Edurgudem	17.527,78.035
+Edurla Bodu	16.450,79.030
+Eduru	13.240,78.684;14.391,80.124
+Eduru - I	14.392,80.124
+Eduru Pattapalem	14.366,80.158
+Edurubala	19.147,83.790
+Edurudona	13.990,78.323
+Edurugundlapalle	13.356,79.011
+Edurukettai	12.409,78.307
+Edurukottai	12.503,78.026
+Edurumondi	15.837,80.889
+Edurupadu	15.926,78.478
+Edurupalle	17.542,82.446
+Edurur	15.027,77.602
+Edururu	15.885,77.905
+Eduruvada	18.798,83.820
+Eduttanur	11.963,79.038
+Eduttavaynattam	11.806,78.827
+Eduttukkatti	11.003,79.793
+Eduvadalapalem	17.078,81.401
+Eduvambalu Gedda	18.360,83.357
+Eduvani	14.196,74.846
+Edvalli	19.305,79.372
+Edwara	25.050,77.695
+Edward Samand	23.773,73.674
+Edwardpeta	16.334,79.926
+Edwari	26.187,84.128
+Edyarempathi	10.675,79.409
+Edyarnatham	10.622,79.449
+edala colony	11.771,75.853
+edamunda colony	11.767,75.915
+edappalam	10.891,76.155
+edmana scheduled tribes colony 1	11.826,75.917

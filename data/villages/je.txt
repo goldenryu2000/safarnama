@@ -1,0 +1,704 @@
+JEETENDRA KUMAR VISHWAKARMA	26.524,83.770
+Jealgora	23.708,86.415
+Jeba	18.678,75.755
+Jeba Pimpri	18.684,75.759
+Jebapur	20.996,74.132
+Jebariya	26.228,75.810
+Jebdih	22.982,85.883
+Jebra	26.229,78.100;28.886,78.683
+Jebrakhera	26.516,78.044
+Jebrakhera ka Pura	26.507,78.047
+Jebri	28.892,78.673
+Jedappatti	11.710,77.947
+Jedaput	18.014,82.651
+Jedarla	31.192,77.343
+Jedarpalaiyam	11.094,77.211;11.368,78.083;11.432,78.250
+Jedarpalayam	11.151,77.892;11.369,78.084
+Jedateruvu	11.749,77.884
+Jedcheru Thanda	18.109,78.519
+Jeddihalli	14.511,75.053
+Jedegere	14.353,75.071
+Jedgevasti	17.430,75.017
+Jedhewadi	18.947,75.415
+Jedigadde	13.796,75.321;14.652,74.692
+Jedikatte	13.875,75.662
+Jedikatte Matha	13.868,75.670
+Jedikoppa	13.622,75.556
+Jedikuni	14.215,75.005;13.746,75.170
+Jedimakalapalli	13.435,78.337
+Jedipada	19.475,83.608
+Jedipalli	18.275,78.065
+Jedla Hole	12.499,75.554
+Jedladka	12.961,75.533
+Jeduvagupalle	15.068,77.988
+Jeeboola	23.734,74.077
+Jeeda	30.382,74.974
+Jeedi Palle	19.578,78.478
+Jeedigadda Thanda	17.607,77.578;17.173,77.824;17.239,77.767
+Jeedikal	17.959,79.821;17.606,79.161
+Jeedimakulapalle	13.205,78.697
+Jeedimetla Village	17.510,78.479
+Jeedipagada	18.015,82.652
+Jeedipalle	17.743,78.472
+Jeedipalli	19.376,78.303
+Jeedipeta	18.629,84.179
+Jeediputtuga	18.908,84.542
+Jeeduru	12.653,78.409
+Jeegiram	18.530,83.180
+Jeejardi	25.787,73.863
+Jeejot	27.283,75.102
+Jeelacheruvu	17.235,80.010
+Jeelakunta	18.430,79.475
+Jeelapalle	18.602,80.051
+Jeelgul	18.138,79.405
+Jeeli	27.610,74.219
+Jeellapatur	13.846,79.839
+Jeelo	27.842,75.913
+Jeelola	25.286,74.023
+Jeelota	27.746,76.670
+Jeelugalaloya	18.115,82.470
+Jeelugulavalasa	18.372,83.097
+Jeeluguluputtu	18.284,82.448
+Jeelugumilli	17.211,81.132
+Jeelugupadu	17.959,82.807
+Jeenahalli	14.210,75.535
+Jeenahalli Cross	14.224,75.539
+Jeenapur	25.995,76.333
+Jeendoli	27.734,76.561
+Jeendras	25.498,74.391
+Jeenepalle	15.283,78.468
+Jeeni	28.327,75.674
+Jeenmata	27.444,75.200
+Jeenwar	27.117,75.117
+Jeenwas	27.425,75.179
+Jeep Safari	10.034,77.041
+Jeepable	17.210,81.162
+Jeepalem	13.610,79.544
+Jeera	19.269,83.787;25.669,75.252
+Jeera Gaonpod	20.170,78.545
+Jeera Hera	27.806,77.205
+Jeerabanda	16.287,77.688
+Jeerai	24.682,73.518
+Jeerakot	23.309,74.240
+Jeeram Ka Bas	28.581,75.555
+Jeeran	25.434,73.913
+Jeerapura	24.081,76.705
+Jeerawal	24.672,72.492
+Jeerawata	23.736,74.892
+Jeerikivalasa	18.329,83.181
+Jeerlapalle	17.739,77.768
+Jeerna	26.706,76.675
+Jeerod	24.938,76.535
+Jeerota	26.299,76.649
+Jeerukovvada	18.116,83.687
+Jeerwana	25.988,74.416
+Jeesakpura	26.504,78.636
+Jeeta Singh wala	30.578,75.081
+Jeetapura	25.718,75.272
+Jeetas	28.045,75.204
+Jeetawal	24.807,74.547
+Jeetawala	26.845,75.972
+Jeetawas	25.054,74.140
+Jeetiya	24.860,74.435
+Jeetkipur	26.728,76.625
+Jeetnagar	24.959,87.895
+Jeetnagar khas	24.296,80.769
+Jeetpur	26.701,76.293;29.188,77.728
+Jeetpur Negi	29.176,79.499
+Jeetpur Nigaltia	29.229,79.448
+Jeetpur Rekwal	29.157,79.609
+Jeetpura	24.792,72.460;28.601,75.983
+Jeetya	25.220,74.843
+Jeeva Bhedi	31.017,74.704
+Jeeva Nagar	13.139,80.292;10.962,78.041
+Jeeva Nagar North	13.138,80.293
+Jeeva Nagar South	13.134,80.292
+Jeeva theru	10.735,79.504
+Jeevakhera	25.040,74.124
+Jeevan Bhima Nagar	12.967,77.656
+Jeevan Niwas	28.153,75.715
+Jeevan Singhpura	27.824,76.435
+Jeevanagar	10.730,79.715
+Jeevandept	27.912,93.333
+Jeevangi	17.252,77.464
+Jeevanguda	17.326,78.316
+Jeevankuruchi	10.316,79.194
+Jeevantharaopalle	18.209,79.940
+Jeevappasamuthiram	10.898,79.358
+Jeevula Thanda	17.977,78.507
+Jeewa Khera	25.040,74.124;24.954,73.881
+Jeewad	27.042,77.211;26.351,76.562
+Jeewakhera	25.236,74.898
+Jeewali	26.366,76.058
+Jeewaliya	25.542,74.512
+Jeewan Desar	28.406,74.537
+Jeewana	25.370,72.156
+Jeewanayak Ka Khera	25.084,74.645
+Jeewand Kalan	25.433,73.493
+Jeewand Khurd	25.397,73.496
+Jeewandasar	29.624,73.727
+Jeewanpura	25.631,75.892
+Jeewli	26.508,76.812
+Jeeya Beri	26.393,72.646
+Jeeyapuram	10.874,78.606
+Jegaha	26.160,83.211
+Jeganathapuram	10.923,79.602;10.760,79.835
+Jegannadapuram	12.163,79.947
+Jegarakal	16.308,77.288
+Jegathapattinam	9.968,79.190
+Jeginia	27.976,74.408
+Jegla Panna Daroga	27.711,73.307
+Jegniya Bidawatan	27.957,74.415
+Jegniya Bikan	27.982,74.392
+Jegodakai	23.088,85.724
+Jegol	24.414,72.343
+Jegram	16.647,77.427
+Jegri	21.042,71.798
+Jegri Island	21.043,71.796
+Jegurupadu	16.909,81.855
+Jegya Thanda	17.849,78.269;17.786,78.291
+Jehal	28.740,78.404
+Jehal Bigha	24.724,85.470;24.643,85.398
+Jehal ki Mandaiyan	28.746,78.394
+Jehaldih	24.483,84.907
+Jehan	23.343,84.370
+Jehanabad	25.211,84.987
+Jehangutwa	23.339,84.379
+Jehara	26.827,77.884
+Jehara Ka Pura	26.819,77.883
+Jehara ka Pura	26.819,77.883
+Jehat	24.444,73.130
+Jehatmandpur	25.763,83.015
+Jehda	27.263,82.513
+Jehdipur	27.068,80.091
+Jehli Chak	25.326,85.496
+Jehlipur	27.195,83.209
+Jehlu Patarna	31.493,77.400
+Jehra	29.716,77.237;28.467,77.888;24.098,85.170
+Jehra Nala	25.958,80.160
+Jehrauli	27.652,77.875
+Jehta	26.919,80.840;26.503,81.405
+Jehur	20.212,74.950
+Jehur Tanda	20.220,74.954
+Jehuri	20.698,78.829
+Jei Pahari	28.159,75.494
+Jeichekha	25.577,94.923
+Jeikhan	24.490,93.111
+Jeilippatti	10.506,77.203
+Jeisuo	24.497,93.039
+Jejal	31.809,76.305
+Jejal Jagran	31.812,76.306
+Jejala	18.568,75.475
+Jejam Nadi	22.399,80.795
+Jejga	22.940,82.982
+Jejgi	22.929,82.974
+Jejlo	24.501,84.805
+Jejni	14.343,74.758
+Jejori	20.697,78.829
+Jejudada	27.431,93.079
+Jejur	22.881,88.123
+Jejuri	18.277,74.160
+Jejusar	27.989,75.331
+Jejuva	23.830,73.135
+Jejuwa	23.834,73.509
+Jekal Konda	14.205,78.607
+Jekalodai	11.448,76.854
+Jekampura	26.732,75.189
+Jekenahalli	14.264,75.991
+Jeketa	31.133,77.695
+Jekhar Basa	31.206,77.772
+Jekhri	31.062,77.068
+Jekkahalli	12.049,76.364;12.685,76.000
+Jekkanahalli	13.649,77.448
+Jekkepalle	13.922,77.237
+Jekkeral	16.366,76.234
+Jekkinaikankop	15.839,74.738
+Jekkinayakankor	14.807,75.228
+Jekkinkatti	15.035,75.283;14.975,75.180
+Jekra	24.303,73.535
+Jekran	24.303,73.535
+Jeksandra	12.650,77.439;12.702,77.513
+Jel	31.509,77.077
+Jela	24.874,72.578
+Jelag	30.830,77.368
+Jelagalagadda	17.699,81.911
+Jelagalova	17.815,81.865
+Jelagam Nagar	17.248,80.123
+Jelai Khurd	24.558,73.365
+Jelakunta	18.429,79.474
+Jelakura	19.350,83.172
+Jelam	30.644,79.826
+Jelamtola	24.471,87.649
+Jelani	24.776,73.423
+Jelari Ban	33.281,74.651
+Jelas	25.619,87.690
+Jelchaguda	18.860,82.315
+Jeldi	32.145,77.686
+Jelep Chho	27.358,88.872
+Jelep La	27.367,88.866
+Jelepara	22.250,88.785
+Jelerhat	22.324,88.569
+Jelgupalli	16.309,78.489
+Jelgupalli Tanda	16.297,78.489
+Jelha Purwa	27.033,82.254
+Jeli	29.514,79.820
+Jeliakhali Pashchim Khanda	22.343,88.831
+Jeling Sering	23.351,85.613
+Jelipigarapalli	13.740,78.029
+Jelipinayudupeta	18.318,83.878
+Jeliwali Khad	32.532,75.318
+Jelkarjhar	26.458,90.525
+Jelkhas Nadi	19.543,79.000
+Jella Vagu	19.821,78.418
+Jellalu Kalava	16.814,82.289
+Jellapeta Tanda	16.332,79.872
+Jellapur	14.961,75.401
+Jellayandlapalle	13.968,78.694
+Jelleru	17.297,81.345
+Jelliguda	19.527,83.098
+Jellippatti	10.849,77.277;10.820,78.104
+Jelliyur	12.478,78.508
+Jellupalli	19.364,78.262
+Jelluttu	11.937,78.527
+Jelluvanipeta	18.427,83.971
+Jelu	26.541,72.761;33.125,75.724
+Jelu Gagdi	26.564,72.722
+Jelu Tarala	31.496,77.489
+Jelua	25.789,74.130
+Jelugade	15.862,74.222
+Jelupinayudupeta	18.318,83.878
+Jelwa	25.790,74.131;26.116,73.661
+Jelwalon Ka Khera	24.847,74.352
+Jelwara	23.978,78.606
+Jelyakhedi	23.425,75.831
+Jema	25.194,82.058
+Jema Khera	25.533,73.979
+Jemadarpatti	10.018,78.550
+Jemadeipur	20.479,85.150;20.478,85.067;20.180,85.095
+Jemajori	21.304,84.553
+Jemakhera	25.533,73.979
+Jemalpura	23.843,77.086
+Jemamal	21.555,84.476
+Jemanai	25.973,92.024
+Jemar	30.688,78.290
+Jematpur	26.994,78.669
+Jembai	25.215,93.086
+Jembehalli	14.405,75.042
+Jembulapddu	14.868,78.045
+Jembuttumalai	11.542,78.299
+Jemherwa	24.359,84.678
+Jemla Tanda	18.570,77.365
+Jemla Thanda	18.171,78.333
+Jemli	24.944,73.442
+Jemlog	31.141,77.025
+Jemra	22.510,82.231
+Jemshedpur	17.621,77.761
+Jemu	33.851,75.272
+Jemullapalle	15.198,78.891
+Jen Kallu	12.163,77.686
+Jen ka Pura	25.656,81.860
+Jena	20.168,79.105;22.822,84.714;23.676,86.018
+Jena Niwali	20.168,79.105
+Jenadar	21.335,85.336
+Jenadih	22.984,85.587
+Jenam	25.141,93.245
+Jenamuri	15.037,75.071
+Jenankottal	10.524,77.916
+Jenapada	21.259,85.186
+Jenapal	20.456,85.197
+Jenapanhalli	13.340,77.182
+Jenapara	21.828,84.347;21.809,84.426
+Jenapur	20.862,86.070;26.308,80.929
+Jenasai	22.731,85.725;22.724,85.659
+Jenbagapuram	10.741,79.237
+Jenbylu	13.073,75.652
+Jenbylu Holageri	13.073,75.661
+Jenda Guda	19.436,78.658
+Jenda Gudem	19.315,79.489
+Jenda Mala	10.177,77.222
+Jenda Meta	20.290,80.374
+Jendaguda	19.580,78.556
+Jendamai	27.060,78.491
+Jendana	22.050,74.445
+Jendavenkatapur	18.928,79.256
+Jendhpur	26.349,81.671
+Jendpura	27.590,79.243
+Jendur	24.160,87.759
+Jenesri Buzurg	26.288,83.065
+Jenga Mural	16.311,76.226
+Jengar	25.480,82.874
+Jengara	27.080,77.810
+Jenggaon	26.449,93.212
+Jengging	28.545,95.065
+Jengpata	26.348,93.674
+Jengpathar	27.427,95.979
+Jengraimukh hand-sewing village	27.094,94.276
+Jengtoli	23.557,84.379
+Jenguri	25.157,83.334
+Jenhundi	11.399,76.602
+Jeni	13.968,75.050
+Jenipadu	18.027,82.959
+Jeniwar	17.038,76.719
+Jeniyan	30.861,77.090
+Jeniyo	26.892,69.505
+Jenjeranwali	29.928,73.376
+Jenjra	20.914,82.533
+Jenkal	12.156,77.682
+Jenkal Barai	11.761,77.443
+Jenkal Betta	12.955,75.617;12.345,77.894
+Jenkalu	13.465,75.243
+Jenkalur	12.643,78.161
+Jenkaraguda	18.284,82.752
+Jennapur	13.838,75.687
+Jennavara	13.450,76.289
+Jennivaripalli	15.408,79.144
+Jenora	22.802,78.402
+Jenpur	27.239,81.099
+Jenthri Bor	23.031,73.691
+Jenty	25.824,94.858
+Jenu	32.581,76.167
+Jenu Gudda	13.131,75.519
+Jenugadde	13.341,75.545
+Jenukal	13.102,75.477
+Jeo	27.457,80.165
+Jeobala	31.417,74.826
+Jeodand	22.054,81.301
+Jeodipur	25.251,83.075
+Jeohara	27.435,80.561
+Jeol	31.613,77.222;31.515,76.895
+Jeolamari	20.164,81.456
+Jeoli	27.652,74.794;19.524,78.001;28.515,75.975;27.190,81.271;29.657,79.393;29.329,79.510;19.872,77.447
+Jeoli Tanda	19.531,78.005
+Jeolikot	29.341,79.482
+Jeolikote	29.344,79.483
+Jeon Wala	30.657,74.940
+Jeona	27.476,79.372
+Jeona Tajpur	27.234,79.418
+Jeonala	20.950,79.854
+Jeonar	27.466,82.171
+Jeonara	22.466,80.086;21.465,80.470
+Jeonarayunpur	25.526,81.990
+Jeonathpur	25.242,83.081
+Jeond	30.255,75.327
+Jeondaliyon	29.684,79.100
+Jeoni	27.478,79.373
+Jeoni Mandi	27.200,78.021
+Jeoniha	27.057,83.152
+Jeonta	27.253,79.407
+Jeora	29.324,75.810;31.249,77.094;30.098,79.393;21.257,81.307;21.835,81.619;21.952,81.696;27.092,78.504;27.547,79.784;26.821,78.452;28.887,78.684;23.013,80.264;23.206,80.734;22.913,80.407;22.244,82.415;21.851,82.374;22.035,81.917;21.642,81.618;31.331,76.824;21.178,82.760;21.680,83.169;28.611,78.233
+Jeora Mora	25.100,78.802
+Jeoradih	21.626,82.809
+Jeorampur	25.345,82.775
+Jeoran	21.977,81.199
+Jeorani Purwa	26.231,82.020
+Jeoratarai	21.472,81.160
+Jeori	31.463,76.817;27.520,78.903;27.434,79.715;25.169,82.822;28.892,78.675;21.643,81.541
+Jeoria	25.788,73.225
+Jeoria ki Dhani	25.787,73.200
+Jeoridih	21.732,83.287
+Jeortara	20.975,81.055;20.987,81.101;20.797,81.408
+Jeotara	21.022,82.150
+Jeoti	32.516,76.255;27.380,80.851
+Jepla	23.959,77.004
+Jeppanagudem	18.253,80.509
+Jeppi	19.993,80.352
+Jeppinamogaru	12.847,74.863
+Jepra	20.226,80.063;20.235,80.991;20.471,81.467
+Jepur	21.972,69.498;23.629,72.790;22.868,70.769
+Jer	23.919,79.673;23.296,74.005;23.738,84.430
+Jera	23.625,78.517;22.782,79.480;33.892,74.364;27.365,78.582;25.015,78.070;25.777,78.862;25.227,82.192;26.389,80.878
+Jera Khas	25.185,78.664
+Jerabadi	19.154,83.466
+Jerabamber	15.702,74.021
+Jerabandi	16.428,77.000
+Jerai	23.868,78.609
+Jeraikhansa Dhora	22.810,84.234
+Jeral	23.868,78.609
+Jeraliya	26.206,75.427
+Jeram Dhani	29.875,74.053
+Jerampur	24.376,77.160
+Jeran	25.071,72.123
+Jerang	20.891,84.870
+Jerangdehurisahi	20.896,84.863
+Jerar	30.908,77.925
+Jerara	32.500,74.893
+Jerat	24.009,79.305;26.867,71.079;24.029,79.182;25.788,85.903
+Jeratagi	17.017,76.450
+Jerauli	27.267,76.627
+Jerawan	25.527,77.937
+Jerbhar	22.115,75.813
+Jereidaburu	22.254,85.392
+Jereling	28.753,94.289
+Jerga	23.183,85.088
+Jerh	28.249,79.527
+Jeri	24.073,76.487;34.738,74.430;26.343,80.863;26.307,82.136
+Jerigaon	27.339,92.471
+Jerikuntapalle	14.020,77.986
+Jerikuntapalli	14.021,77.986
+Jerimungra	22.040,85.574
+Jerina	23.701,84.708
+Jeripara	18.703,81.472
+Jeritepalli	13.346,79.087
+Jeriya	27.028,72.724
+Jerjinga	19.920,81.889
+Jerk	31.379,76.840
+Jerka	19.390,83.266
+Jerli	25.866,72.234;29.393,79.939
+Jerli Gad	29.376,79.935
+Jerlia	26.206,75.427
+Jerol	24.913,71.957
+Jeron	25.121,78.656
+Jeropani	26.456,88.346
+Jeropur	26.146,82.875
+Jerpal Thanda	18.312,77.913
+Jerraguda	18.942,82.400
+Jerrareddi	18.480,81.596
+Jerrela	17.942,82.304
+Jerrigondi	17.782,82.113
+Jerrila	17.946,82.303
+Jerrilakothuru	17.943,82.304
+Jerripothulagudem	16.967,79.818
+Jerripotula Tanda	18.105,78.993
+Jerripotuladona Kuppa	14.233,78.197
+Jerripotulapalem	17.768,83.171
+Jerriwala	28.823,72.589
+Jerthi	27.744,75.186
+Jerty	18.882,82.659
+Jeru	28.256,95.202;31.236,77.146
+Jerua	24.167,78.279;23.829,84.297
+Jeruaketta	20.099,84.179
+Jeruka	24.577,81.248
+Jerukuvaripalle	14.106,78.237
+Jerusalempattanam	8.527,78.053
+Jeruwa	24.167,78.279
+Jerwa	25.507,78.136
+Jerwa Ki Dhani	27.928,75.681
+Jerwara	23.978,78.605
+Jesa Ki Dhani	28.483,75.253
+Jesabhatti	29.217,74.198
+Jesalmer	24.325,77.201
+Jesalsar	27.559,73.706;28.062,74.062
+Jesar	21.370,71.668
+Jesarvandh	23.165,69.276
+Jesarvandh Paschim	23.161,69.258
+Jesas Akheraj	26.770,73.982
+Jesas Rohit	26.616,74.173
+Jesawara	22.742,74.198
+Jesda	23.620,70.511
+Jeshta	31.860,77.253;24.324,87.937
+Jeshtha Bhabanipur	24.337,87.947
+Jeshura	29.368,79.967
+Jesing	20.716,77.677
+Jesingdesar	27.831,73.605
+Jesiya	20.724,73.007
+Jeslan	27.506,74.625
+Jesola	23.035,73.545
+Jessami	25.617,94.539
+Jessy	11.852,75.986
+Jestang Rang	31.553,78.324
+Jestika	27.824,76.781
+Jesu Tanda	18.622,77.307
+Jesu ki Dhani	28.214,75.529
+Jesurana	27.057,71.144
+Jesus on the Cross	12.976,77.750
+Jeswa Mota	23.176,73.520
+Jeswan	25.189,76.808;27.657,77.780
+Jet	23.448,74.587;23.091,77.808
+Jet Cars Goa	15.513,73.843
+Jet Sagar	25.457,75.647
+Jeta Kheri	23.957,75.628;24.190,76.028
+Jetabhawda	20.994,80.348
+Jetahwa	26.434,82.904
+Jetal Heri	25.304,76.500
+Jetalpur	22.890,72.597
+Jetalsar	21.709,70.576
+Jetalsar Junction	21.730,70.573
+Jetan Bigha	24.958,85.487
+Jetana	23.987,74.082
+Jetao	28.348,75.234
+Jetao Khurd	28.311,75.241
+Jetapur	25.954,82.196
+Jetaran	25.058,73.512
+Jetasar	28.127,74.044
+Jetawara	24.584,72.306;24.357,73.354
+Jetgarh	25.829,74.362;26.299,74.320
+Jetgi	16.363,76.047
+Jetgi Tanda	16.353,76.039
+Jetha	30.339,79.363;27.015,71.274;22.013,82.882
+Jetha Chandan	27.016,71.272
+Jetha ki Mandaiyan	28.546,78.742
+Jethada	23.327,76.715
+Jethahri	25.917,82.862
+Jethaji Muwara	23.031,73.370
+Jethal	29.797,79.875
+Jethalya	25.991,75.605
+Jethana	23.643,74.061;23.676,75.018;26.284,74.472;24.747,76.295
+Jethani	21.658,82.017
+Jethani Nadi	21.528,81.673
+Jethaniya	26.627,72.190
+Jethano	29.717,78.892
+Jethantari	25.809,72.476
+Jetharam Ki Dhani	27.062,72.522
+Jethasari	23.248,69.185
+Jethauna	25.040,85.251
+Jethegaon	20.133,80.986
+Jethi	30.988,76.950
+Jethia	24.094,87.627
+Jethian	24.933,85.321
+Jethiana	25.203,87.294
+Jethiar	25.164,85.682
+Jethli	24.175,76.223
+Jethmaipur	25.250,83.343
+Jethna	30.950,77.234
+Jethola	23.537,73.645
+Jetholi	23.072,73.353
+Jethongaon	29.742,78.874
+Jethpur	31.363,75.752
+Jethpura	25.835,82.639;25.634,82.692
+Jethra	27.860,81.134;23.327,76.715
+Jethrok (1)	27.264,96.290
+Jethu	26.036,82.315
+Jethu Mawai	26.204,81.730
+Jethu Nangal	31.767,74.927
+Jethubandh	22.438,84.319
+Jethui Nizamat	25.684,85.234
+Jethuiya	26.248,82.589
+Jethukapa	22.039,81.678
+Jethuke	30.290,75.322
+Jethula	24.465,82.231
+Jethuli	25.538,85.284
+Jethupali	20.560,82.668
+Jethupur	25.582,82.645;25.260,82.541;25.164,81.899
+Jethuram Thanda	17.705,79.590
+Jethuwal	31.689,74.991
+Jethwai	26.995,70.952
+Jethwar	25.999,84.048
+Jethwar Bhat	25.260,84.381
+Jethwar Yakubpur	26.007,83.915
+Jethwara	25.823,81.775
+Jethwayi	22.287,75.938
+Jethyar	30.652,77.652
+Jeti	23.372,80.161;26.096,73.660;26.344,80.874
+Jetia	22.262,85.556
+Jetia Sedullapur	28.762,78.812
+Jetiahi	26.478,86.012
+Jetiawara	23.428,74.050
+Jetipura	24.492,80.020
+Jetiwara	24.420,73.330
+Jetiwas	26.095,73.660
+Jetiyas	26.767,73.161
+Jetkapara	24.367,87.545
+Jetkaura	25.117,79.082
+Jetkekumarjori	24.978,87.521
+Jetla	23.573,77.215;24.897,73.878
+Jetli	24.318,75.187
+Jetliya	24.848,75.181
+Jetmal Ki Dhani	27.058,74.364
+Jetpur	21.754,70.619;23.033,77.917;25.886,76.289;25.912,76.446;25.616,75.978;23.002,70.892;22.345,73.841;23.770,78.852;28.431,76.570;26.107,82.218;23.076,74.125;28.051,78.374;23.566,73.591;25.808,73.053;23.899,73.035
+Jetpur Bhitar	26.113,82.215
+Jetpur Pavi	22.346,73.842
+Jetpura	23.972,76.764;23.611,76.041;23.145,75.181;23.849,74.509;22.978,76.103;23.770,78.851;24.664,72.283;25.915,74.947;25.687,74.423;25.396,75.297;25.425,74.897;25.329,76.858;25.186,73.919;24.978,76.808;24.259,76.795;24.490,76.233;24.569,74.383;24.726,74.804;24.964,75.198;24.226,74.963;24.059,76.114;24.047,76.237;24.717,74.456;24.528,74.187;24.463,74.932;24.765,75.064;26.941,75.289;26.180,74.592;26.963,74.122;26.284,79.028;24.024,76.464;24.957,77.001;23.476,77.921;22.871,75.863;22.611,76.099;25.540,73.298;25.986,74.387;21.677,74.741
+Jetpura Khurd	23.925,76.567
+Jetpura ka Dera	23.615,76.038
+Jetpuri	23.018,80.728;22.444,80.898
+Jetra	26.115,74.163
+Jetthahatola	24.253,81.266
+Jetthi Sarai	24.513,81.736
+Jettidoddi	12.625,77.572
+Jettiganur	12.506,78.376
+Jettigaripalle	14.014,78.512
+Jettigudem	17.996,80.851
+Jettigundlapalle	13.315,79.179
+Jettigundlapalli	13.315,79.178
+Jettihalli	12.080,78.119
+Jettihundi	12.294,76.550
+Jettinal	17.007,76.341
+Jettipalem	16.600,79.499
+Jettipalle	13.277,78.996;13.287,79.115
+Jettipalli	13.287,79.115
+Jettipalya	12.752,77.474
+Jettivanivoddu	13.399,79.223
+Jettivarigudem	17.413,81.179
+Jettivaripalle	13.668,78.203
+Jettu Vattam	12.689,78.545
+Jettuvaripalle	14.119,79.338
+Jetu Sarja	31.746,75.197
+Jetua	24.321,72.876
+Jetukiagaon	26.741,94.350
+Jetupura	24.801,79.385
+Jetuwal	31.689,74.990
+Jetwa	27.630,81.943
+Jetwara	24.357,73.354
+Jeudhan Dih	27.205,82.996
+Jeunt Jagir	28.387,79.650
+Jeur	16.057,74.209;18.260,75.164;19.212,74.805;17.481,76.108;18.128,74.159;19.408,75.065;20.404,74.614;20.211,74.949
+Jeuri	18.075,76.684;31.231,76.620
+Jeuriabad	25.277,83.390
+Jeuripatti Anjabirai	25.279,83.391
+Jeuripatti Bakhturai	25.284,83.392
+Jeuripatti Lilarai	25.275,83.390
+Jeurwadi	17.448,76.132
+Jevali	17.900,76.393
+Jevali South	17.867,76.378
+Jevali Tanda East	17.889,76.400
+Jevali Tanda West	17.888,76.370
+Jevar	25.249,79.005
+Jevaragi	17.012,76.775
+Jevargi	17.014,76.773
+Jevargi Halla	17.043,76.820
+Jevari	25.272,83.508
+Jeveli Buzurg	19.902,80.386
+Jeveli Khurd	19.787,80.459
+Jevipalya	12.964,77.237
+Jeviralamola Tanda	15.426,77.502
+Jevli	19.586,80.188;17.892,76.388
+Jevli Laman Tanda	18.000,76.368
+Jevnara	22.274,79.662
+Jevra	19.751,78.953
+Jevura	17.266,75.774
+Jewainian	25.692,84.446
+Jewaja ka Baria	26.049,74.410
+Jewali	18.468,76.490;19.524,78.002
+Jewaliyawas	27.297,74.568
+Jewalwahi	20.311,80.307
+Jewan	27.067,79.830
+Jewan Sahib	34.003,74.996
+Jewana	24.877,74.034
+Jewanala	20.949,79.854
+Jewanpura	23.192,73.027
+Jewant	27.797,77.180
+Jewanu	30.983,78.159
+Jewar	25.249,79.004;26.678,77.092;28.123,77.557
+Jewar Ka Khirak	25.253,78.995
+Jewar Khadar	28.149,77.529
+Jewar Khader	28.150,77.528
+Jewarala	19.583,78.095
+Jewari	18.075,76.684;31.392,77.674
+Jewarwad Atak	26.665,77.070
+Jewel of Navi Mumbai	19.026,73.010
+Jewla (Buzurg)	18.955,77.833
+Jewla (Khurd)	18.989,77.807
+Jewlya ka Bas	26.793,75.372
+Jewra	22.036,81.913;21.794,81.390;24.543,86.012
+Jewri	29.055,77.666
+Jeyalalithanagar	11.361,77.805
+Jeyamangalam	10.093,77.611
+Jeyan	31.042,77.391
+Jeyanthi colony	11.470,78.894
+Jeyaram	18.730,79.333
+Jeyaramapuram	11.179,79.076
+Jeynur	12.614,78.155
+Jeypore	18.859,82.572
+Jeypore Estate	19.924,81.928
+Jeypore LR	18.858,82.560
+Jeyporeguda	18.360,81.902
+Jeypuram	18.780,83.709
+jeerango	19.272,84.262
+jeete di kothi	30.576,75.627
+jekhar basa	31.206,77.770
+jelag	30.829,77.366
+jelam	30.328,78.559
+jemu	33.851,75.269
+jenta	29.875,79.290
+jepara	20.471,81.466
+jethal	29.796,79.875

@@ -1,0 +1,1176 @@
+Ya Sar	33.273,75.725
+Yaarakannapeta	18.499,84.199
+Yaba	27.825,93.619
+Yabab	27.550,91.699
+Yabajiguda	17.130,77.978
+Yabapur	28.263,78.242
+Yabaratti	16.534,74.979
+Yabbalu	15.450,76.608
+Yabuk Gongma	33.303,77.687
+Yachadi	14.597,74.755
+Yachaghatta	12.973,77.012
+Yachagodanahalli	13.493,76.344
+Yachagondanahalli	13.493,76.344
+Yachanagatta	13.088,76.485
+Yachanahalli	12.926,76.920;12.399,76.898
+Yachanakuppe	12.619,76.157
+Yachanapalli	13.398,78.218
+Yacharam	17.456,77.741;17.045,78.665;18.467,78.169;16.843,79.248
+Yachavaram	14.196,79.881;15.705,79.013;14.056,79.661
+Yachchanahalli	13.398,78.218;13.190,78.479
+Yachegundlu	12.056,76.640
+Yachem	26.521,94.724
+Yachenahalli	12.883,76.386;12.399,76.898
+Yachgatta	12.974,77.013
+Yachh Nar	34.295,74.761;33.863,75.271
+Yachhalat Nar	34.542,75.249
+Yachhanar	33.870,75.322
+Yachindak Nadi	33.544,75.969
+Yachkhur Nadi	33.599,75.919
+Yachmanhalli	12.889,78.128
+Yacho	27.640,92.960
+Yachuli	27.464,93.769;27.509,93.781
+Yada Goth	32.227,76.681
+Yadabalavaripalle	15.560,79.447
+Yadaballe	14.193,78.909
+Yadachitta	13.915,75.046
+Yadadal	13.403,75.204
+Yadadalu	13.598,75.489
+Yadaddami	19.580,80.514
+Yadadore	12.248,76.884
+Yadaga	17.227,77.269
+Yadagadde	13.950,75.254
+Yadaganahalli	12.466,76.969
+Yadaganapalli	13.541,78.261
+Yadagere	13.576,77.286
+Yadaghatta	13.642,76.346
+Yadagirigutta	17.584,78.947
+Yadagiripalem	17.578,82.897
+Yadagirivandlapalli	13.472,79.022
+Yadagoda	14.446,75.547;14.316,74.602
+Yadagondanahalli	12.949,77.811
+Yadaguda	16.322,74.606
+Yadagudde	13.712,75.253
+Yadagudisa	13.043,78.511
+Yadahalli	16.397,75.454;16.527,76.545;16.217,75.613;15.660,75.008;12.361,76.889;12.610,76.475;12.423,76.501;12.023,76.539;12.247,76.592;13.385,75.209;13.038,78.446;13.200,78.137;17.215,77.333;16.839,77.148;13.149,78.512
+Yadakeri	12.801,75.815
+Yadaki	18.370,83.561
+Yadakola	12.200,76.818
+Yadakoppa	14.582,75.036
+Yadakuria	12.241,77.133
+Yadal	34.365,74.077
+Yadal Behk	34.367,74.050
+Yadaladaku	13.940,76.929
+Yadalagatte	14.396,76.782
+Yadalanaganahalli	13.862,76.577
+Yadalankapalle	14.316,77.920
+Yadalankapalli	14.316,77.920
+Yadalapur	16.879,77.313
+Yadalapura	17.892,76.981
+Yadalavandlapalle	13.976,78.319
+Yadalavaripalle	13.589,78.802
+Yadali	16.300,75.344
+Yadallapura Tanda	16.870,77.306
+Yadalli	14.582,74.825;14.836,74.805
+Yadalur	16.624,77.445
+Yadamadavendoddi	12.735,77.491
+Yadamale Gudda	13.983,74.664
+Yadamane	13.617,75.196
+Yadamaranahalli	12.427,77.379
+Yadamari	13.160,79.040
+Yadamvdripalle	13.645,79.051
+Yadanavadi	16.534,74.584
+Yadandi	18.946,78.560
+Yadang	28.783,94.280
+Yadani	12.810,76.048
+Yadankodagi	13.372,75.329
+Yadanur	11.466,75.881
+Yadapadavu	12.994,74.963
+Yadapalem	13.723,80.030
+Yadapur	13.509,75.221;11.914,76.907
+Yadapura	13.302,76.216;11.914,76.907
+Yadaralla	15.525,77.983
+Yadaram	17.667,78.578;18.236,78.536
+Yadaram Thanda	17.668,78.575
+Yadarlahalli	13.583,77.700
+Yadarur	13.252,78.274
+Yadaruru	13.253,78.275
+Yadasigalemane	14.131,75.008
+Yadathadigudidoddi	12.268,77.493
+Yadav Colony	25.018,74.020
+Yadav Mala	17.053,74.129
+Yadav Nagar	19.108,72.894
+Yadav Vihar	26.956,75.703
+Yadav-Lavate Vasti	17.360,75.269
+Yadava Nagar/Ratnavaram Colony	17.076,79.917
+Yadava Palem	16.051,80.945
+Yadavada	15.561,74.997;15.119,78.567
+Yadavagiri	12.328,76.639;12.663,76.652
+Yadavakunta	14.475,78.309
+Yadavakynta	14.507,78.298
+Yadavala	14.058,75.502
+Yadavalle	15.620,77.126
+Yadavalli	16.965,80.953;15.474,79.538;15.908,79.068
+Yadavanadu	12.502,75.909
+Yadavanahalli	12.791,76.953;12.790,77.751;13.249,76.884;13.218,76.356;11.962,76.628;12.922,76.860
+Yadavanhalli	12.879,75.988;12.790,77.751;11.962,76.628
+Yadavani	12.816,76.944
+Yadavanne	12.817,76.944
+Yadavapalem	15.938,80.631;16.270,80.766
+Yadavarhalli	12.869,75.805
+Yadavatheru	10.653,79.307
+Yadavnagar	26.669,79.759
+Yadavolu	17.062,81.474
+Yadavpur	25.465,81.783
+Yadavulapalem	16.006,80.731
+Yadavuru	16.191,80.682
+Yadavwadi	17.544,75.364
+Yadawada	16.243,75.181;15.119,78.567
+Yadawaram	17.668,78.577
+Yaddaladoddi	15.809,76.911
+Yaddalagudda	16.011,74.688
+Yaddalli	16.839,77.148
+Yaddanapudi	16.241,80.929;15.996,80.173
+Yaddaravalli	13.636,77.682
+Yaddayya Mora	13.957,79.091
+Yaddoni	15.691,76.236
+Yaddulavemanahgaripalle	13.921,78.386
+Yadegatte	13.642,76.346
+Yadegaudanahalli	12.657,76.314
+Yadehalli	14.068,75.213;13.992,75.765;13.192,76.596;12.922,77.119;13.989,74.926;13.214,77.254;13.461,75.231;12.961,75.876;12.848,75.929
+Yadekumr	12.810,75.697
+Yadepalli	16.770,77.421
+Yadeyur	13.031,76.119
+Yadgarpalli	16.833,79.583
+Yadgarpally	17.547,78.632
+Yadgarpur	18.620,77.802;27.696,78.672;27.768,78.753;26.691,82.185
+Yadgarpur Daulatpur	27.447,78.711
+Yadgir	16.770,77.138
+Yadgir Nala	16.739,77.121
+Yadgiri	16.763,77.138
+Yadgirpalli	17.592,78.955;17.547,78.633
+Yadgod	14.316,74.600
+Yadgondanhalli	12.949,77.810
+Yadgud	16.322,74.605
+Yadhalli	14.581,74.828;14.737,74.705
+Yadhavapuram	10.648,79.837
+Yadigere	13.576,77.287
+Yadihalli	14.665,75.915;16.017,76.025;15.660,75.009;14.910,75.118
+Yadiki	15.050,77.872
+Yadikop	14.774,75.074
+Yadikunta	12.963,78.519
+Yadir	33.831,74.993
+Yadireddipalle	16.558,78.373
+Yadireddipalli	16.558,78.374
+Yadita	12.468,92.720
+Yadivala	15.866,77.024
+Yadiyapura	16.609,76.543;15.510,76.066
+Yadiyur	12.971,76.863
+Yadiyuru	12.691,75.979;13.031,76.119
+Yadlahalli	13.379,77.583
+Yadlapalem	18.198,83.268
+Yadlapur	16.372,77.334;19.689,76.248;17.892,76.981
+Yadlapura	17.855,77.470
+Yadlapuru	16.361,77.356
+Yadmaranhalli	12.427,77.379
+Yadoga	15.649,74.561;15.337,74.729
+Yadramanahalli	15.107,76.155
+Yadrami	16.855,76.531
+Yadrammanahalli	15.106,76.154
+Yadravi	15.739,75.123
+Yadtadi	13.499,74.766
+Yaduchintapalli	18.237,79.311
+Yadukona Konda	18.174,79.293
+Yadukumeri	12.812,75.691
+Yadullah Shahs Tomb	18.500,78.016
+Yadunde	12.602,75.915
+Yadung	27.048,93.370
+Yadur	13.695,75.079;13.671,74.868;13.218,75.404;12.985,76.009
+Yadurabail	14.531,75.028
+Yaduravadi	16.598,74.680
+Yaduru	16.574,74.665;12.985,76.010;12.620,75.820;12.278,75.827
+Yadurulanka	16.727,81.909
+Yadutand	24.416,85.537
+Yaduveer Nagar	24.126,80.606
+Yaduvirnagar	24.126,80.607
+Yadvad	15.561,74.996
+Yadvara Malal	10.084,76.771
+Yadwad	16.243,75.180
+Yadyar	33.808,74.837
+Yagachaguppe	12.559,76.469
+Yagachhia	26.021,87.676
+Yagachi River	12.866,76.024
+Yagachihalli	13.615,76.601
+Yagachikatte	13.313,76.707
+Yagadhakuppe	12.560,76.469
+Yaganayakunipalem	16.833,80.281
+Yaganhalli	13.031,77.214
+Yaganpalli	12.642,77.949
+Yaganti	15.350,78.141
+Yagantipalle	15.328,78.188;15.575,77.893
+Yagantipalli	15.575,77.893
+Yagappanpatti	10.331,77.981
+Yagappudaiyanpatti	10.704,78.603
+Yagapur	16.916,77.114
+Yagapur Tanda	16.923,77.099
+Yagapura	16.916,77.114
+Yagapura Tanda	16.923,77.099
+Yagapuram	10.418,78.420
+Yagarlapalle	16.811,81.509
+Yagasanhalli	16.322,77.348
+Yagati	13.614,76.150;12.729,76.147
+Yagatihalli	12.890,76.798
+Yagatihallikoppal	12.891,76.793
+Yagatupalem	18.195,83.657
+Yagava Biramangla	13.557,77.572
+Yagava Nettikuntapalli	13.714,77.993
+Yagavachintapalli	13.525,78.275
+Yagavakote	13.492,78.157
+Yagavanetiguntapalli	13.714,77.993
+Yagavapalle	14.908,77.587
+Yagavhan	19.653,79.271
+Yagbug	33.944,74.692
+Yagdarpura	26.567,76.031
+Yaggon	15.163,78.281
+Yaghmurpur Pabrai	27.319,78.561
+Yaglung	34.810,77.090
+Yaglura	17.681,76.898
+Yaglura Tanda	17.695,76.915
+Yagna Narayanapuram	17.148,80.484
+Yagnannapalle	15.288,78.913
+Yagnaramapuram	15.295,77.903
+Yagnisheetipalli	13.804,77.671
+Yagnur	16.284,77.369
+Yagrung	28.012,95.230
+Yagulaspuram	18.645,79.689
+Yagumpalem	14.075,79.556
+Yaguvametagiripalle	13.570,79.434
+Yaguvapalle	14.262,77.159
+Yaguvareddipalle	14.059,79.218
+Yah	25.252,93.210
+Yahagaon	19.554,77.438
+Yahia Chet	27.272,81.766
+Yahianagar	28.065,77.432
+Yahiapur	29.691,77.365;29.566,77.171;28.025,79.769;26.048,82.706;26.042,83.065;28.255,79.471;25.462,84.851
+Yahiapur Bara	27.581,78.059
+Yahiapur Bhadaula	29.669,77.954
+Yahiapur Chhota	27.582,78.063
+Yahin-ke-Khara	30.782,77.877
+Yahinkhara	30.781,77.877
+Yahiya Chak	25.873,83.346
+Yahiyaganj	26.856,80.913
+Yahiyapur	29.283,77.775;24.898,84.819
+Yahli	19.771,77.225
+Yahu Khad	33.149,75.034
+Yahyapur	31.682,75.623;27.545,79.323;25.894,82.103;25.758,82.695;25.652,82.398
+Yaichiku	31.637,78.313
+Yaigin	33.901,75.558
+Yaiki	29.605,74.100
+Yaingangpokpi	24.912,94.121
+Yaipharok	24.739,94.000
+Yairepok	24.677,94.047
+Yairgatla	18.910,78.489
+Yairipok	24.678,94.048
+Yaiyekat	12.166,75.184
+Yaja	28.435,93.247
+Yak La	27.405,88.812
+Yak Lakhi	26.488,82.006
+Yakalasapura	14.633,75.735
+Yakamuru	16.359,80.834
+Yakanchi	17.091,76.545
+Yakannagudem	18.126,80.734
+Yakapura	17.381,77.365
+Yakarapalli	14.246,79.000
+Yakarbur	33.480,75.350
+Yakarlahalli	13.718,77.450;13.428,77.442
+Yakarlakuntapalle	14.367,77.907
+Yakarlakuntapalli	14.367,77.907
+Yakarpalle	19.191,78.256
+Yakarpalli	19.190,78.257
+Yakarpally	19.337,78.264
+Yakashipur	13.258,77.514
+Yakasiri	13.934,79.965
+Yakatapura	17.783,77.487
+Yakatpur	18.234,76.555;17.381,77.365
+Yakauna	26.056,87.530
+Yakchinti	16.536,76.956
+Yakeenpur	18.796,78.696
+Yakehalli	16.909,77.143
+Yakesar	21.038,79.705
+Yakghara	28.585,79.839;27.841,80.053;27.835,80.158
+Yakhao	26.153,94.928
+Yaki	27.836,93.494
+Yakinpuram	18.796,78.696
+Yakitato	28.375,94.680
+Yakkade	13.666,75.144
+Yakkadi	13.640,75.290
+Yakkai	35.927,74.171
+Yakkalakatte	13.476,76.778
+Yakkamanakatte	13.431,75.916
+Yakkanahalli	14.299,75.767
+Yakkao	26.194,94.914
+Yakkara	10.754,76.653
+Yakkatilavaripalli	14.453,79.374
+Yakke Gondi	14.224,76.040
+Yakkegondi	14.428,75.777
+Yakko	26.194,94.915
+Yakkopalli	18.181,78.110
+Yakkuli	12.457,77.525
+Yakkundi	16.627,75.523
+Yaklasapura	16.110,76.760;15.305,75.881
+Yaklaspur	16.109,76.760
+Yakli	27.764,93.021
+Yakmanpur	34.159,74.638
+Yakme	35.205,74.676
+Yakoma	31.956,78.456
+Yakona	27.802,79.372
+Yakoob Ganj	26.007,75.858
+Yakore	26.151,94.861
+Yakori	20.490,79.086
+Yakpura	23.146,74.573
+Yakrupal	33.716,77.475
+Yakshi	14.465,75.093
+Yaksir	33.298,78.783
+Yaktai	21.741,77.349
+Yaktapur	16.153,77.926;16.649,76.440
+Yaktapura	16.651,76.447
+Yaktil La	33.964,78.393
+Yakub Khan Purwa	26.404,81.039
+Yakubganj	26.337,81.272;28.734,79.640
+Yakubpur	25.887,80.605;25.832,80.914;29.131,78.623;27.103,81.595;26.047,82.828;26.808,81.730;25.164,84.643;28.530,79.644;25.536,85.024
+Yakubpur Baloch	29.092,78.461
+Yakubpur Nagwan	25.530,85.032
+Yakung	28.200,97.026
+Yakutganj	27.833,78.796;27.327,79.614;26.868,81.338
+Yakutpur	27.624,79.526;20.803,76.150
+Yakutpura	17.359,78.486
+Yakwapalli	16.863,78.317
+Yakyuknamtang	27.718,88.388
+Yakza	34.325,75.873
+Yal	33.209,77.150;34.120,74.517;33.812,75.309;32.486,75.562;11.881,79.022
+Yal Nar	34.461,74.667
+Yalabadagi	14.495,75.616
+Yalaballi	14.358,75.180;17.645,78.885
+Yalaboti Vagu	16.329,79.700
+Yalaburagi	13.010,78.189
+Yalaburgi	13.010,78.188
+Yalachaguppe	12.959,77.422
+Yalachahalli	12.386,76.522
+Yalachamanahalli	13.066,77.910
+Yalachana Halli	12.194,76.409
+Yalachapalli	13.046,78.437
+Yalachavadi	12.606,77.560;12.936,77.121
+Yalachegere	13.103,77.348
+Yalachepalli	13.046,78.437
+Yalachetti	11.647,76.706
+Yalachgeri	13.103,77.348
+Yalachihalli	13.206,76.888
+Yalachikere	12.979,76.771
+Yalachimande	12.867,78.216
+Yalachipura	13.164,78.164
+Yalachkuppi	12.960,77.422
+Yalachkuppi Rampur	12.964,77.428
+Yaladabaagi	13.269,76.750
+Yaladabagi	13.586,76.948
+Yaladadlu	13.522,77.034
+Yaladahalli	12.456,77.005;12.953,76.743;12.769,76.518;12.795,76.460;12.585,76.065
+Yaladanalli	12.953,76.743
+Yaladgandi	17.724,76.844
+Yaladgandi Tanda	17.738,76.856
+Yaladhalli	13.203,77.066;13.192,77.406;12.456,77.006
+Yaladur	13.281,78.293
+Yalaehhalli	13.129,77.912
+Yalagachcha	14.866,75.513
+Yalagaladinni	16.171,76.525
+Yalagalavadi	12.924,77.154
+Yalagalavanka	14.654,77.074;14.651,77.104
+Yalagalhalli	13.566,77.894
+Yalagatavalli	12.708,76.141
+Yalagatta	14.192,76.762
+Yalagatta Gollarahatti	14.194,76.750
+Yalagavaru	17.989,82.927
+Yalagere	14.490,75.252;13.529,77.760
+Yalagi	16.687,76.503
+Yalagod	16.745,76.323
+Yalagoda	16.745,76.323;16.849,76.629
+Yalagondahalli	13.097,78.300
+Yalagondanahalli	13.561,76.095;14.051,76.771;13.075,76.069
+Yalagunda	13.148,76.115
+Yalagura	16.328,75.926;16.234,76.156
+Yalahalli	13.393,77.817
+Yalahanka	13.165,75.960
+Yalajit	13.846,74.707
+Yalakalapeta	18.297,83.605
+Yalakalarallahalli	13.631,77.719
+Yalakallu	12.984,78.556
+Yalakanuru	12.541,75.909
+Yalakapalli	17.430,77.321
+Yalakarallahalli	13.631,77.718
+Yalakkuru	12.030,76.950
+Yalakundli	14.307,74.991
+Yalal	17.213,77.643
+Yalamachi padu Colony	14.607,79.907
+Yalamakuru	15.510,77.525
+Yalamanchipadu	14.609,79.910
+Yalamarahalli	15.055,76.066
+Yalamatturu	12.017,76.343
+Yalamwadi	18.434,76.799
+Yalanadu	13.968,76.705;13.598,76.477
+Yalanahalli	12.974,76.596
+Yalandur	13.196,75.434
+Yalangera	15.465,76.223
+Yalangeri	15.465,76.223
+Yalapenahalli	13.939,77.005
+Yalapi	15.093,77.058
+Yalapikaggallu	15.124,77.057
+Yalappavandlapalle	13.901,78.412
+Yalapur	13.384,77.118
+Yalareddipet	19.154,78.390
+Yalasangi	17.387,76.458
+Yalasatti	16.685,77.362
+Yalasi	14.379,75.046
+Yalavadahalli	14.540,75.473;14.224,75.777
+Yalavadhala	15.108,74.990
+Yalavaguli	12.983,78.050
+Yalavahalli	13.218,78.458;13.007,78.147
+Yalavakunte	13.319,78.122
+Yalavalli	14.359,75.180;14.501,74.464;12.499,77.354;12.971,78.128
+Yalavallikoppa	13.859,75.234
+Yalavandapudur	12.752,78.997
+Yalavantagi	17.648,76.917;17.352,76.700
+Yalavara	13.177,78.168
+Yalavare	13.262,76.231
+Yalavata	14.433,75.138
+Yalavatti	15.256,75.486;14.864,75.137;13.919,75.630;14.406,75.727
+Yalavatti Tanda	13.925,75.628
+Yalavigi	15.037,75.404
+Yalawara	16.694,76.152
+Yalbadigi	14.495,75.615
+Yalbak	18.387,79.343
+Yalburgi Colony	13.941,75.575
+Yalchetti	11.646,76.706
+Yalchigere	13.335,77.317
+Yalchiku	31.637,78.313
+Yaldoda	34.676,76.478
+Yaldor	34.675,76.476;34.623,76.476
+Yalduru	13.281,78.293
+Yalebail	15.827,74.373
+Yalebaila	15.828,74.379
+Yalehoshalli	12.721,77.189
+Yalejagahalli	12.729,76.221
+Yalekadekal	12.783,77.114
+Yalekoppa	12.979,76.771
+Yalekyatanhalli	13.299,77.270
+Yalesandra	12.901,78.156;12.896,78.068
+Yaletotadhalli	12.511,77.192
+Yalgaldinni	16.171,76.525
+Yalgaldinni Halla	16.262,76.493
+Yalgalwadi	12.924,77.153
+Yalgod Tanda	16.754,76.325
+Yalgud	16.593,74.397
+Yali Nawandgi	17.525,76.645
+Yaligere	13.522,77.751
+Yalihole	14.461,75.675
+Yalionke	31.266,78.093
+Yalippatti	10.646,78.417
+Yalisati	16.685,77.362
+Yalivala	14.555,75.284;14.894,75.108;14.409,75.499
+Yaliwala	15.174,75.191
+Yaliyur	13.259,77.765;12.507,76.815;13.005,77.082;12.507,77.199
+Yaliyuru	13.695,76.925;12.990,76.332;12.507,77.199;12.507,76.814;13.006,77.082
+Yaliyuru Hosa Badavane	13.694,76.917
+Yalkodu	14.134,74.845
+Yalkuru	13.783,77.294
+Yalladabagi	13.283,76.803;13.269,76.751
+Yalladagundi	17.724,76.844
+Yalladagundi Tanda	17.738,76.856
+Yalladakere	13.786,76.568
+Yalladakone	13.857,75.166
+Yallaiah Nagar	15.585,79.799
+Yallambalase	13.572,76.108
+Yallamma Tanda	17.070,78.754
+Yallampalle	13.606,78.891;13.649,78.837;13.605,78.784;13.624,78.986
+Yallampalli	13.744,77.842;17.089,78.111;13.549,79.100
+Yallampet	18.403,78.498
+Yallapadi	14.106,80.073
+Yallapalaiyam	11.528,77.797
+Yallapalle	13.957,78.533
+Yallapalli	19.098,78.370
+Yallappa Nayakana Hosakote	14.281,77.174
+Yallappa Nayakanahalli	14.280,77.131
+Yallapudi	14.105,80.073
+Yallapur	16.694,79.355;14.730,75.618;14.657,75.767;15.428,76.153
+Yallapur Tanda	16.686,79.353
+Yallapura	14.987,75.544;14.657,75.767;16.018,74.594;15.325,76.805;14.730,75.618;13.384,77.117;13.342,76.801;14.698,75.174;13.266,77.056;14.521,75.300
+Yallapuram	16.840,80.994;14.801,75.956;15.317,76.797
+Yallareddigaripalle	13.710,78.681
+Yallareddigaripalli	13.529,79.098
+Yallareddiguntalu	13.424,79.329
+Yallarti	15.478,77.126
+Yallati	16.491,75.160
+Yallavari Savaram	16.849,82.151
+Yallayapalli	14.063,79.302
+Yallayapeta	18.354,83.602
+Yallayyapeta	18.351,83.793
+Yallenahalli	12.721,76.111;12.567,76.245
+Yalleri	16.729,77.330
+Yalligutti	16.243,75.706
+Yallodu	13.740,77.686
+Yallupalle	15.423,78.893
+Yallura	14.842,75.136
+Yalluru	15.780,74.521;15.307,78.456
+Yalmamadi	17.558,77.267
+Yalmarhalli	13.419,77.358
+Yalodahalli	14.223,75.778
+Yalong	33.516,76.896
+Yalparatti	16.564,74.946
+Yalpi	15.093,77.059
+Yalpi Kaggallu	15.123,77.058
+Yalpur	13.248,77.561
+Yalreddipalli	16.780,77.724
+Yalsar	27.781,75.126
+Yalse	13.987,74.912
+Yalsingwadi	18.858,77.303
+Yaltur	17.647,78.002
+Yalubenchi	15.254,76.731
+Yalugere	13.705,75.767
+Yaluha	28.019,93.594
+Yalung Kang	27.705,88.138
+Yalung Lake	27.967,88.467
+Yalung Nong	33.069,78.176
+Yalung Nong South	33.059,78.186
+Yalung Nyau La	33.017,78.179
+Yalur	15.757,74.527
+Yaluvaguli	12.983,78.049
+Yaluvahalli	13.369,77.722;13.293,77.823;13.218,78.458
+Yaluvakunte	13.318,78.122
+Yalvalli	13.200,78.543
+Yalvan Jaugai	16.866,73.834
+Yalvar	16.695,76.151
+Yalvigi	15.037,75.405
+Yalwantagi	17.475,76.873
+Yalwar	16.895,76.745
+Yamadinnapalem	14.162,80.109
+Yamadur	12.355,77.024
+Yamaduru	12.355,77.024
+Yamaganipalle	12.794,78.320
+Yamagarawadi	17.877,76.078
+Yamagarni	16.448,74.356
+Yamagarwadi	17.193,74.794
+Yamage	16.401,74.213
+Yamagiripaya	16.377,79.810
+Yamagumba	12.358,76.232
+Yamaikunta	19.511,78.659
+Yamakanamaradi	16.128,74.527
+Yamakara Koppal	12.470,76.717
+Yamal	34.447,74.817
+Yamalapeta	18.547,84.282;18.169,83.736
+Yamalapudi	13.555,79.701
+Yamaliguda	19.342,83.385
+Yamanapalle	17.321,81.906
+Yamanapalli	17.321,81.906
+Yamanapur	15.911,74.523
+Yamanapura	15.910,74.523
+Yamanavandlapalli ( Ramanavandlepalle )	14.066,78.917
+Yamanpalli	19.101,79.845
+Yamanur	13.313,78.344
+Yamanura	15.537,75.312
+Yamapuram	18.940,78.616;13.542,79.508
+Yamaravalli	13.784,75.134
+Yamare	12.873,77.766
+Yamarru	16.185,80.391
+Yamasandhi	13.220,75.822
+Yamasandi	13.219,75.822
+Yamavaram	14.699,78.364
+Yambadi ( Santamambadi )	13.362,78.516
+Yambali	14.600,76.476
+Yambali Vadrahatti	14.600,76.480
+Yambarahalli	13.316,77.701
+Yambatnala	16.747,75.940
+Yambayi	15.559,78.117
+Yamcha	18.856,77.967
+Yamda Thach	31.000,77.886
+Yamdipur	25.578,85.559
+Yame	28.052,93.624
+Yamekond	16.095,74.252
+Yamgalli	14.714,74.992
+Yamgarwadi	19.250,75.939
+Yamgirwadi	18.857,76.906
+Yamgumba	12.358,76.231
+Yamhar	34.204,75.153
+Yamhrahalli	13.316,77.701
+Yaminkatti	15.613,74.755
+Yamjal	17.269,78.577
+Yamjil Patalachi Wadi	17.397,74.990
+Yamkanmardi	16.129,74.527
+Yamkeshwar	29.976,78.418
+Yamki	17.019,77.596;16.452,77.696
+Yamling	32.478,77.131
+Yammanavallapalle	14.066,78.917
+Yammanuru	13.318,78.343
+Yammatti	15.293,74.991
+Yammegar	13.806,75.367
+Yammiganura	14.565,75.234
+Yamne River	28.175,95.216
+Yamnotri	31.014,78.397
+Yamnur	15.537,75.313
+Yamolching	24.551,94.183;24.574,94.269
+Yampada	16.851,77.276
+Yampallivanipeta	18.496,84.253
+Yampung	27.390,88.091
+Yampur	18.206,80.943
+Yamrad	34.384,74.200
+Yamrad Badiyan	34.372,74.200
+Yamri	12.872,77.766
+Yamshatwadi	19.209,77.378
+Yamsonhalli	13.069,77.911
+Yamsonnenhalli	13.039,77.943
+Yamsonnuru	13.025,78.213
+Yamua Khunov	24.491,93.741
+Yamuna	25.423,81.884
+Yamuna Colony	30.427,77.633;30.327,78.035
+Yamuna Nagar	30.128,77.284
+Yamuna Project Colony	30.456,77.734
+Yamuna Pul	30.510,77.984
+Yamuna River	30.299,77.575
+Yamuna Vihar	28.700,77.273
+Yamunanagar	30.123,77.286
+Yamunanupalli	16.594,77.665
+Yamunotri	30.999,78.463
+Yan	14.579,74.556
+Yan Goora	34.238,74.701
+Yan Lin Hpai	24.045,94.252
+Yan Nwan	24.527,94.466
+Yan Nyein Aung	24.126,94.281
+Yan Taing Aung	23.984,94.209
+Yana	14.579,74.560
+Yanabampadu	17.966,82.465
+Yanadahalli	13.156,78.256
+Yanadhicenter Kasaram	13.891,79.692
+Yanadhipuram	12.669,78.446
+Yanadi	13.633,79.945;13.534,79.891;13.760,79.821
+Yanadi Centre	13.742,79.644;13.791,79.663;13.826,79.631;13.691,79.682;13.903,79.612
+Yanadi Colony	13.753,79.166;13.549,79.399;14.712,78.850
+Yanadi Sangam	15.911,80.815;15.887,80.580;14.490,79.338
+Yanadihalli	13.156,78.257
+Yanadikannikapuram	13.397,79.582
+Yanadinattam	13.760,79.834
+Yanadinayudukandriga	13.327,79.620
+Yanadiodutava	13.542,79.566
+Yanadipalem	14.763,79.655;14.171,79.643;15.137,79.898;13.905,79.398;13.555,79.472;14.941,80.025;14.352,80.103;13.880,79.780;13.884,79.878;13.987,79.985
+Yanadipalle	15.369,80.106;15.277,80.052;13.448,79.036;14.293,80.129;15.044,79.151;13.994,79.941
+Yanadipalli	14.171,79.643;14.096,79.852
+Yanadisangam	14.896,79.894;14.672,80.042;15.967,80.519;15.805,80.367;15.045,79.584;15.146,79.928;15.732,80.289
+Yanadisangamu	15.084,80.040;15.175,80.048
+Yanadivada	13.519,78.799
+Yanadivandlapalli	14.017,79.379
+Yanadivettu	13.562,79.945
+Yanagahalli	11.768,76.860
+Yanagumba	11.750,76.860
+Yanagunda	18.239,77.485
+Yanagundi	16.898,77.450
+Yanagunta	17.041,76.906
+Yanagunte	13.156,77.792
+Yanagurti	18.154,78.598
+Yanakandla	15.360,78.208
+Yanakkulattuppatti	10.812,78.246
+Yanalapalle	16.760,81.504
+Yanam	16.739,82.211
+Yanamadala	16.788,80.802;16.847,82.074;14.529,79.515
+Yanamalakuduru	16.485,80.667
+Yanamalamanda	13.361,79.326
+Yanamalapadi	13.610,78.188
+Yanamalapalle	13.576,78.717
+Yanampalle	18.631,78.251
+Yanampalle(T)	18.612,78.260
+Yanampalli	18.631,78.252
+Yanar	33.911,75.279
+Yanaspur	28.528,78.153
+Yanborang	31.576,78.015
+Yandahalli	12.266,76.716
+Yandapalli	13.535,78.082
+Yandapallipalem	17.931,83.021
+Yanddi Genter	13.435,79.738
+Yandigeri	16.130,75.494
+Yandlapalle	13.696,78.356;14.173,78.699
+Yandrapalle	16.113,79.322
+Yandurivaripalem	16.044,79.490
+Yang Sang Chu	28.967,94.885
+Yang Tozing	32.590,76.950
+Yangal	36.252,73.593
+Yangamapalle	13.991,78.901
+Yangamma Cheruvu Thanda	15.565,78.365
+Yangampeta	14.965,77.906
+Yanganar	33.657,74.647
+Yangang	27.295,88.414
+Yanganna Garipalle	13.786,78.991
+Yangara	20.401,80.173
+Yangawain	34.015,75.083
+Yangayapalem	15.922,79.592
+Yangchar Dhura	30.326,80.346
+Yangching	26.447,94.885
+Yangdung	23.981,93.793
+Yangfo	27.735,93.145
+Yanggya Ri	28.679,93.590
+Yangla	32.502,77.022
+Yanglem Leikai	24.680,93.784
+Yangli	26.211,94.656
+Yanglur	18.198,77.867
+Yangmudum	25.934,94.727
+Yangnomphai	24.383,93.721
+Yangoulen	23.966,94.181
+Yangoupokpi	24.456,94.397
+Yangpa	31.607,78.036
+Yangpalli	18.660,80.645
+Yangpe	31.614,78.033
+Yangpi	26.402,94.776
+Yangrang	28.678,94.288;28.712,94.304;32.603,76.952
+Yangring ka Dani	32.664,76.984
+Yangse	27.263,92.891
+Yangte	27.824,93.626
+Yangthang	34.302,77.126;32.649,76.855;27.284,88.239
+Yangtse sector	27.770,92.024
+Yangunta	17.041,76.905
+Yangzitong	25.945,94.651
+Yanigunte	13.157,77.792
+Yanjalagere	13.963,76.892
+Yanka Par	32.419,76.836
+Yankambhavi Tanda	17.175,78.854
+Yankammagudam	17.169,78.227
+Yankampalli	16.719,78.466
+Yankampet	16.247,77.832
+Yankanchi	16.866,76.350;17.090,76.545
+Yankannapalem	17.243,81.317
+Yankapur	20.809,78.696
+Yankapur (Ramana)	20.809,78.697
+Yankataipalli	17.848,78.522
+Yankepalli	17.801,77.808
+Yankkanchi	17.489,76.958
+Yankunta	17.065,78.163
+Yanman	27.058,95.718
+Yannadisangam	14.698,80.006
+Yannakandla	15.683,77.565
+Yannakondla	15.359,78.208
+Yannamvaripalle	15.417,79.256
+Yannangur	13.289,77.857
+Yannanguru	13.290,77.857
+Yannigeri	13.095,77.300
+Yanniwadgeri	16.305,76.320
+Yannyu	26.882,95.200
+Yanodisangam	13.874,79.800
+Yansapur	20.497,79.063
+Yantaganahalli	13.061,77.346
+Yantiganhalli	13.061,77.346
+Yantu Taung	24.788,94.633
+Yanugondavallapalle	14.058,78.911
+Yanukunta	17.489,78.231
+Yanur	9.721,78.923
+Yaoli	21.406,78.040
+Yaong	26.514,94.735
+Yaongyimchen	26.514,94.725
+Yaongyimti New	26.419,94.660
+Yaongyimti Old	26.427,94.668
+Yapa Konda	14.889,78.839
+Yapachettudibba	14.531,80.154
+Yapadinne	15.999,77.769;15.382,77.774
+Yapaguda	19.191,78.684;18.995,83.850
+Yapak 2	27.900,93.380
+Yapal Guda	19.658,78.601;19.376,78.502;19.260,78.414
+Yapala	18.847,80.463
+Yapala Madharam	16.775,79.932
+Yapala Singaram	16.861,79.912
+Yapaladinne	16.293,77.522
+Yapaladinni	16.293,77.522;15.648,76.195
+Yapalagadda	18.098,79.868;18.125,80.014
+Yapalagudem	19.498,79.735;19.658,78.601
+Yapalahalli	13.472,77.624
+Yapalapadu	18.418,83.211
+Yapalapalle	13.836,78.402;13.735,78.505
+Yapaldevipadu	15.995,78.130
+Yapalguda	19.199,78.675;19.260,78.414
+Yapalgudem	17.063,79.471
+Yapalpadu	18.404,83.058
+Yapalparvi	15.910,76.893
+Yaparla	16.054,78.067
+Yaparlapadu	15.651,78.003
+Yapatla	16.245,78.428
+Yapelapalle	13.836,78.402
+Yapik	28.511,94.480
+Yapla	18.848,80.462
+Yappirala	14.499,79.306;14.484,79.251
+Yapral	17.503,78.541
+Yapuik	28.479,94.425
+Yapung Bum	27.142,95.957
+Yaqub Chak	26.046,84.908;25.896,85.293
+Yaqubpur	28.524,77.406;27.707,79.654;26.869,79.576;26.763,79.716;28.486,76.783;30.265,77.420;28.351,77.891;25.650,82.537;25.435,82.543;25.467,82.110;25.567,82.348;27.283,81.186;25.942,83.406;25.640,86.023
+Yaqudpur	25.650,83.510
+Yaqut Pur	28.855,77.557
+Yaqutganj	27.833,78.797
+Yaqutpur	28.471,77.424;27.871,78.125
+Yaqutpur Chhapara	28.828,78.868
+Yaqutpur Mawj	28.854,77.558
+Yar	33.807,74.814
+Yar Barchay	34.577,76.242
+Yar La	33.414,77.615
+Yar Mohammadtola	24.980,87.853
+Yar Pabang	31.351,78.182
+Yar-i-Sutur	33.951,74.678
+Yara	30.141,76.952
+Yarabadu	18.397,84.003
+Yarabaga	17.753,77.055
+Yaraballi	14.658,76.039;13.551,76.830
+Yarabalu	14.696,75.838
+Yarabaz	33.945,75.468
+Yarabaz Nadi	34.089,75.476
+Yarachinnehalli	14.748,76.701
+Yarad	20.336,78.253
+Yarada	17.659,83.276
+Yaradahalli	13.067,76.871
+Yaradakatte	13.984,76.585;13.711,76.743
+Yaradakere	13.647,76.203;13.527,76.126
+Yaradammanahalli	14.964,76.633
+Yaradankalu	13.581,75.851
+Yaradettinahalli	14.828,75.967
+Yaradi Gollahalli	13.182,78.328
+Yaradihala	15.999,76.372
+Yaradona	15.562,76.680;16.224,76.568
+Yaradureddipalaiyam	12.533,77.728
+Yaragala Budruk	16.941,76.313
+Yaragalli	12.760,75.730
+Yaragamballi	12.022,77.061
+Yaraganahal	13.845,75.577
+Yaraganahalli	12.645,77.056;12.481,76.503;12.185,76.883;11.739,76.848;12.309,76.697;12.701,77.065
+Yaraganahallil	12.184,76.883
+Yaraganalu	14.168,75.535;13.104,76.345
+Yaraganavi	16.018,74.998
+Yaraganhalli	12.645,77.057
+Yaragantta	13.099,78.258
+Yaragatipalle	14.016,80.078
+Yaragatti	15.968,75.024;16.451,75.080;16.177,74.592
+Yaragattihalli	14.337,75.936;14.063,76.000
+Yaragera	15.839,76.011
+Yaraghalli	12.755,75.727
+Yaragodi	16.287,76.487
+Yaragol	16.904,77.067
+Yaragola	12.819,78.168
+Yaragondanahalli	12.610,77.693
+Yaragoppa	15.893,75.656;15.812,74.745
+Yaragudda	16.379,76.752
+Yaraguddi	15.851,74.746
+Yaragul	17.128,77.035
+Yaragunte	14.486,75.898;13.762,77.291
+Yaragunti	16.199,76.441
+Yaraguppi	15.309,75.312
+Yarah	30.357,77.434
+Yarahalli	12.069,76.357;13.749,77.725;12.533,76.960;12.516,76.823;12.802,77.254
+Yarajanti	16.318,76.708
+Yarajenahalli	13.542,77.175
+Yarakampeta	17.681,82.576
+Yarakuntehundi	12.367,76.792
+Yaralakatti	14.669,76.246
+Yaramadanahalli	13.615,76.899
+Yaramaladoddi	15.976,77.018
+Yaramale	15.769,74.540
+Yaramallanahalli	13.793,77.309
+Yaramallivandlapalle	13.710,78.565
+Yaramanchanahalli	13.156,77.356
+Yaramanuganahalli	12.529,76.142
+Yaramarasa	16.203,77.024
+Yaramareddihalli	13.534,78.003
+Yaramasala	16.415,76.994
+Yaramukha	15.049,74.565
+Yaranaganahalli	12.977,78.280
+Yaranala	16.615,75.862;16.371,74.383
+Yaranalli	18.046,77.435
+Yarandgaon	20.634,78.229;20.653,78.758
+Yarandi	17.789,76.931
+Yarangaligi	15.256,76.841
+Yarangatta	13.095,78.249
+Yarangeri	12.430,77.542
+Yarangtoli	22.816,85.076
+Yaranvadi	20.541,78.732
+Yarapalli	17.926,78.773;17.760,78.756
+Yarapanahalli	13.436,77.268
+Yarapanhalli	13.218,77.702
+Yarapashettihalli	12.973,77.955
+Yarapota Jogihalli	14.707,76.643
+Yarappanahalli	13.086,77.686
+Yaratanhatti	16.044,74.428
+Yaravarahalli	13.893,76.768
+Yarawaram	17.858,78.020
+Yarazaravi	15.961,74.951
+Yarazari	16.309,76.069
+Yarazupalli	14.337,79.260
+Yarbo Po	27.700,93.755
+Yarchok	34.246,76.045
+Yarchon ward	34.213,77.436
+Yarda	27.757,93.455
+Yardoni	16.224,76.568
+Yards	29.119,79.504
+Yare Shah	30.976,74.726
+Yare Shahwala	30.977,74.727
+Yarechikkanahalli	14.318,75.797
+Yaregattahalli	14.063,75.999
+Yaregaudanahalli	12.602,76.644
+Yarehalli	14.317,75.772;14.243,75.594;13.257,76.237;14.063,76.435;13.484,76.387;12.705,77.429;12.911,76.132;13.996,75.881;13.823,75.734;13.590,76.582;13.749,75.822;13.645,75.980;13.004,76.057;13.253,75.713;13.479,76.001;13.426,76.201
+Yarehallipalya	13.480,76.396
+Yarehanchinala	15.475,75.848
+Yarejenahalli	14.747,76.701
+Yarekatte	13.502,76.535;14.206,75.416
+Yarekoppa	14.018,75.494;14.173,75.290
+Yarekoppal	12.802,76.494
+Yarekuppi	14.597,75.581
+Yarenpalle	16.816,77.884
+Yargal	16.234,76.156
+Yarganhalli	11.739,76.849
+Yargatti	15.969,75.025
+Yargi	13.876,75.043
+Yargodarnahalli	13.528,77.201
+Yargol	12.819,78.168
+Yargulak	34.658,78.199
+Yargunta	16.322,77.460
+Yarhapur	21.445,77.669
+Yari	30.141,76.928;24.718,84.416
+Yari Kalan	33.951,74.790
+Yarigund	34.106,74.653
+Yarihalli	12.702,77.436;12.478,77.532
+Yarikativaripalem	16.050,80.831
+Yarikha	33.578,74.925
+Yarikhah	33.925,74.639
+Yarikollai	12.827,78.991
+Yarikoppa	15.398,75.000
+Yarin Baihk	34.695,74.420
+Yarinarayanapura	15.316,75.296
+Yaripathar	33.504,75.080;33.494,75.431
+Yaripathri	34.430,74.798
+Yaripora	33.722,75.017
+Yaripur	25.916,83.319;26.042,82.803;33.722,75.018
+Yariyur	11.715,76.759
+Yariyuru	12.061,77.044;11.715,76.759
+Yarka	27.192,80.560
+Yarkalpadi	12.546,75.275
+Yarkashing	34.248,76.151
+Yarkawaram Rajnaik Tanda	17.259,79.595
+Yarket	34.556,76.181
+Yarkhore	35.323,76.154
+Yarki	26.513,82.471
+Yarlagadda	16.137,80.895;17.689,81.959
+Yarlagaddavari Gudem	16.421,80.794
+Yarlakatte	14.669,76.245
+Yarlam Palli	13.746,78.879
+Yarlampalle	13.512,78.614
+Yarlapudi	13.855,79.529;13.836,79.609
+Yarlas	34.511,77.824
+Yarlipura	26.678,75.908
+Yarlung Marlung	32.939,78.268
+Yarmal	20.038,78.038
+Yarmal Heti	20.031,78.031
+Yarmanchanhalli	13.156,77.356
+Yarmugam	34.296,74.798
+Yarmuqam	34.304,74.810
+Yarnagar	22.829,77.566
+Yarnagulapeta	18.520,84.190
+Yarnal	16.615,75.863;16.809,76.092
+Yarnali	18.046,77.435
+Yarnam	34.415,76.536;34.491,77.670
+Yarnau Nar	34.619,74.336;34.538,74.437
+Yarod	19.637,77.173
+Yarpu	27.910,93.426
+Yarpur	29.591,77.370;27.824,79.788;25.589,85.120;26.615,82.539;27.464,80.635;25.292,85.235
+Yarra Bodu	14.034,79.390
+Yarra Konda	13.676,79.196
+Yarra Kunta	17.158,78.613
+Yarrabapanahalli	13.597,77.720
+Yarrabotlupalli	14.995,79.525
+Yarrachenupalle	13.800,78.916
+Yarrachi	27.346,88.931
+Yarrachinnayyapeta	14.266,77.734
+Yarrachinnenahalli	13.136,78.460
+Yarradinnelabidiki	13.892,78.773
+Yarraganapalli	13.855,78.020
+Yarragumtlavaripalle	13.577,78.941
+Yarragunta	16.322,77.459
+Yarragunte	13.488,77.482
+Yarrahalli	13.538,77.905
+Yarrakondakkagaripalle	13.868,78.886
+Yarrakote	13.459,78.110
+Yarralakkenahalli	13.686,77.793
+Yarralapalle	13.911,78.769
+Yarralinganahalli	14.754,76.558
+Yarramalapalle	13.607,79.002
+Yarramanugudu	18.710,84.249
+Yarrammanahalli	14.697,76.376;14.215,77.219
+Yarrampalli	16.991,80.962
+Yarramreddigaripalle	13.670,78.651
+Yarramurampalle	13.915,78.861
+Yarramvaripalem	15.921,80.244
+Yarramvaripalli	13.534,78.308
+Yarranaganahalli	12.977,78.281
+Yarranaganpalli	16.494,77.596
+Yarranagenahalli	13.622,77.633;13.601,77.843
+Yarranahatti	13.118,76.866
+Yarranapalli	12.939,78.505
+Yarrannapeta	18.542,84.083
+Yarranpalli	17.150,77.594
+Yarrapalle	13.658,78.812
+Yarrapalli	16.166,77.819;14.996,79.604
+Yarrapalya	14.123,77.228
+Yarrapapireddigaripalli	13.612,79.017
+Yarrappanahalli	13.086,77.686;13.552,77.878
+Yarrasanivaripalle	13.605,78.498
+Yarrasaniyandlapalle	13.903,78.526
+Yarrathivaripalle	13.525,78.916
+Yarrati Varipalle	13.523,78.903
+Yarrativaripalle	13.550,78.591
+Yarravandla Gutta	13.758,79.246
+Yarravandlapalli	13.607,79.002
+Yarravanipalem	17.916,83.000
+Yarravaram	17.689,82.552
+Yarrayyagarahalli	13.518,78.162
+Yarrayyagaripalle	13.833,78.790
+Yarrenahalli	14.705,76.684
+Yarriboguda	18.051,77.676
+Yarrobayyana Hatti	14.836,76.603
+Yarrrirallapalle	13.883,78.838
+Yarsanapalli	16.431,77.513
+Yarta	26.884,82.288
+Yarte	27.832,93.514
+Yartenhatti	16.052,74.435
+Yartiganahalli	13.196,77.675
+Yartiganhalli	13.195,77.676
+Yarub Nagar	12.917,77.568
+Yarugunta	14.731,80.103
+Yarumchun	33.551,77.142
+Yarvaguda	17.410,78.127
+Yarzarvi	15.961,74.950
+Yarzrich	36.736,74.721
+Yasada	18.908,83.293
+Yasagalahalli	13.574,78.113
+Yasalapudi	17.992,83.196
+Yasaluru	12.788,75.860
+Yasaman Thippai	13.383,79.222
+Yasambha	21.297,79.205
+Yasantuvandlapalle	14.125,78.780
+Yasarlapeta	18.535,83.933
+Yaseda	18.908,83.293
+Yash Bungalows	23.588,72.380
+Yashavantapura	13.018,77.899;11.891,76.465
+Yashavantnagar	15.897,74.333
+Yashoda Kund	27.719,77.319;27.701,77.385
+Yashoda Nagar	20.912,77.769;28.035,73.412
+Yashodanagar	20.916,77.774
+Yashodham	19.175,72.866
+Yashodhara Pura	12.313,76.253
+Yashong Camp	27.975,96.969
+Yashvantnagar	20.225,77.607
+Yashvantrav Chavan Nagar	16.414,74.234
+Yashwant Buruj	17.938,73.579
+Yashwant Homes	16.725,74.234
+Yashwant Nagar	17.896,76.672
+Yashwantgarh	23.351,76.140
+Yashwantnagar	23.055,76.040;30.888,77.208
+Yashwantnagar Wapadi Road	17.888,75.372
+Yashwantpura	23.720,75.700;24.217,76.422
+Yashwantwadi	16.264,73.628;18.595,76.670
+Yasin Proper	36.366,73.336
+Yasinnagar	26.884,79.043
+Yasinpur	26.981,79.986;25.450,82.137;26.004,80.898
+Yasle	14.627,74.862
+Yaslur	12.779,75.859
+Yasmbha	21.230,79.287
+Yaso	28.100,93.347
+Yasodgarh	23.041,76.136
+Yasojigudem	17.635,78.996
+Yaspur	25.739,85.681
+Yastar	18.756,76.891
+Yasurna	21.110,77.512
+Yasvantapur	17.059,79.943
+Yaswada	18.418,79.072
+Yaswantnagar	23.366,76.236
+Yat-kirana	8.233,93.233
+Yata Dharmavaram	17.543,82.949
+Yata Konda	17.913,82.070
+Yata Kottapalem	17.441,82.900
+Yatagal	16.144,76.711
+Yataganivalasa	18.410,83.136
+Yatagudem	18.091,83.504
+Yatakallu	15.533,77.440
+Yatakarlapally	18.072,79.270
+Yatakota	18.917,80.011
+Yataluru	13.892,79.647
+Yatambadi	12.458,77.184
+Yatanaram	18.574,80.150
+Yatanguda	18.895,83.795
+Yatanhalli	15.006,75.144;15.250,75.433;14.806,75.424
+Yatanura	17.041,76.453
+Yatapalem	17.489,82.966;17.809,83.067;17.616,83.091;17.658,82.672;18.028,83.286;17.765,83.070
+Yatapeta	17.909,83.334;17.906,83.414;17.874,83.384;18.170,83.760;18.105,83.535;18.091,83.504;18.016,83.477;18.244,83.810;18.186,83.828
+Yatavakili	13.374,78.526
+Yatavakilla	16.812,79.790
+Yatavatala Agraharam bxjrnl	14.162,79.338
+Yatdam	27.129,95.694
+Yathalur	13.893,79.647
+Yathapalem	17.489,82.966
+Yathapeta	18.052,83.382
+Yatir	33.634,75.960
+Yatirajapuram Tanda	16.884,79.994
+Yatkal	16.144,76.711
+Yatmalapur	16.571,78.319
+Yatnal	17.604,76.000;16.854,76.483
+Yatnala	16.997,75.580;16.854,76.483
+Yatnaram	18.574,80.147
+Yatong	28.023,96.634
+Yattagadahalli	12.515,76.917
+Yattakodi	12.921,77.854
+Yattambadi	12.457,77.184
+Yattapurandiapalle	14.119,78.675
+Yattin Hole	12.841,75.683
+Yattinabail	14.510,74.419
+Yattinahalli	15.251,75.433;14.806,75.425;14.726,75.664;14.360,75.463;15.004,75.142;14.699,75.192;14.199,77.204
+Yattinahatti	15.366,76.133
+Yattinakatte	12.998,76.040
+Yattuganahalli	13.577,77.261
+Yatturahalli	13.066,78.504
+Yatvakilla	16.812,79.790
+Yavagal	15.703,75.521
+Yavagala	15.704,75.521
+Yavakapadi	12.232,75.641
+Yaval	21.168,75.698
+Yavalpimpri	19.594,76.082
+Yavapur	17.455,77.968;17.821,78.510
+Yavat	18.477,74.273
+Yavati	16.554,74.162
+Yavatmal	20.390,78.133
+Yavli	18.032,75.720;17.839,75.597;20.541,78.060;20.241,78.218
+Yavluj	16.735,74.129
+Yavriya	24.138,73.116
+Yavti	20.188,78.170;20.114,78.349
+Yawal	21.169,75.699
+Yawal Pimpri Tanda 1	19.588,76.087
+Yawal Pimpri Tanda 2	19.582,76.088
+Yawali	17.840,75.595;21.110,77.847;21.406,78.040;20.541,78.060;20.241,78.218
+Yawalkhed	20.730,77.070
+Yawapur	17.820,78.511
+Yawapur (U.I)	17.601,77.963
+Yawardi	20.534,77.608
+Yawata	20.509,77.585
+Yawli	19.853,77.976
+Yaye La	33.313,78.495
+Yayil	34.012,74.790
+Yaytab	33.326,77.219
+Yaytah	33.326,77.223
+Yayung	27.320,92.689
+Yazali	15.971,80.562;27.403,93.744
+Yazali Bidarudibba	15.969,80.574
+Yazghil Sar	36.333,75.391
+Yazuiwan	33.660,78.743
+yagapuram	10.423,78.429
+yagapuram A.D. Colony	10.412,78.413
+yal	33.811,75.308
+yamuna bridge	25.711,80.606
+yamuna ghat	25.714,80.570
+yanadi Indlu	13.360,79.319
+yanar	33.910,75.278
+yarabalu	14.696,75.839
+yashs farm	30.136,78.368
+yatigadda Thanda	13.867,78.112

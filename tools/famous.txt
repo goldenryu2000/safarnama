@@ -1,0 +1,109 @@
+Taj Mahal|27.1751|78.0421|Agra
+Red Fort|28.6562|77.2410|Lal Qila Delhi
+Qutub Minar|28.5245|77.1855|Delhi
+India Gate|28.6129|77.2295|Delhi
+Gateway of India|18.9220|72.8347|Mumbai
+Golden Temple|31.6200|74.8765|Harmandir Sahib Amritsar
+Hawa Mahal|26.9239|75.8267|Jaipur
+Amber Fort|26.9855|75.8513|Amer Jaipur
+Mehrangarh Fort|26.2978|73.0185|Jodhpur
+Jaisalmer Fort|26.9127|70.9126|Sonar Quila
+Chittorgarh Fort|24.8887|74.6451|Chittor
+Kumbhalgarh Fort|25.1476|73.5872|
+Lake Pichola|24.5720|73.6790|Udaipur
+Ranthambore National Park|26.0173|76.5026|tiger
+Mount Abu|24.5926|72.7156|
+Hampi|15.3350|76.4600|Vijayanagara
+Mysore Palace|12.3052|76.6552|Mysuru
+Coorg|12.4244|75.7382|Kodagu Madikeri
+Jog Falls|14.2290|74.8120|
+Badami Caves|15.9184|75.6843|
+Ajanta Caves|20.5519|75.7033|
+Ellora Caves|20.0268|75.1771|Kailasa temple
+Elephanta Caves|18.9633|72.9315|Mumbai
+Khajuraho|24.8318|79.9199|temples
+Sanchi Stupa|23.4793|77.7398|
+Bhimbetka Rock Shelters|22.9372|77.6125|
+Kanha National Park|22.3345|80.6115|tiger
+Konark Sun Temple|19.8876|86.0945|Puri
+Chilika Lake|19.7165|85.3206|
+Jagannath Temple, Puri|19.8048|85.8179|
+Victoria Memorial|22.5448|88.3426|Kolkata
+Howrah Bridge|22.5851|88.3468|Kolkata
+Sundarbans National Park|21.9497|88.9000|tiger mangrove
+Tiger Hill, Darjeeling|27.0050|88.2850|Kanchenjunga sunrise
+Mahabodhi Temple|24.6959|84.9914|Bodh Gaya
+Nalanda|25.1367|85.4438|university ruins
+Dashashwamedh Ghat|25.3076|83.0107|Varanasi Banaras
+Sarnath|25.3811|83.0214|Varanasi
+Jim Corbett National Park|29.5300|78.7747|tiger
+Valley of Flowers|30.7280|79.6050|
+Kedarnath|30.7346|79.0669|temple
+Badrinath|30.7433|79.4938|temple
+Nanda Devi|30.3759|79.9706|peak
+Rohtang Pass|32.3716|77.2466|Manali
+Spiti Valley|32.2461|78.0349|Kaza Key monastery
+Pangong Tso|33.7595|78.6674|Pangong lake Ladakh
+Nubra Valley|34.6863|77.5673|Diskit Hunder
+Khardung La|34.2787|77.6047|pass Ladakh
+Tso Moriri|32.9000|78.3100|lake Ladakh
+Dal Lake|34.1106|74.8683|Srinagar
+Gulmarg|34.0484|74.3805|
+Pahalgam|34.0161|75.3150|
+Vaishno Devi|33.0308|74.9490|Katra
+Rann of Kutch|23.8327|69.6000|Kachchh white desert Dhordo
+Gir National Park|21.1243|70.8242|lion
+Statue of Unity|21.8380|73.7191|Kevadia
+Somnath Temple|20.8880|70.4012|
+Rani ki Vav|23.8589|72.1018|Patan stepwell
+Dholavira|23.8863|70.2132|Harappan Indus valley
+Charminar|17.3616|78.4747|Hyderabad
+Golconda Fort|17.3833|78.4011|Hyderabad
+Ramappa Temple|18.2592|79.9430|
+Tirumala Venkateswara Temple|13.6833|79.3474|Tirupati Balaji
+Araku Valley|18.3273|82.8775|
+Borra Caves|18.2807|83.0393|
+Gandikota|14.8130|78.2850|grand canyon of india
+Meenakshi Temple|9.9195|78.1193|Madurai
+Brihadeeswara Temple|10.7828|79.1318|Thanjavur Tanjore Big Temple
+Shore Temple, Mahabalipuram|12.6164|80.1993|Mamallapuram
+Kanyakumari|8.0883|77.5385|Cape Comorin
+Auroville|12.0052|79.8069|
+Munnar|10.0889|77.0595|tea
+Alleppey Backwaters|9.4981|76.3388|Alappuzha houseboat
+Varkala Beach|8.7330|76.7060|
+Fort Kochi|9.9658|76.2421|Cochin
+Wayanad|11.6854|76.1320|
+Baga Beach|15.5553|73.7517|Goa
+Palolem Beach|15.0100|74.0232|Goa
+Basilica of Bom Jesus|15.5009|73.9116|Old Goa
+Dudhsagar Falls|15.3144|74.3143|
+Radhanagar Beach|11.9841|92.9509|Havelock Swaraj Dweep
+Cellular Jail|11.6739|92.7480|Kala Pani Port Blair
+Kaziranga National Park|26.5775|93.1711|rhino
+Majuli|26.9500|94.1667|river island
+Nohkalikai Falls|25.2756|91.6860|Cherrapunji Sohra
+Double Decker Living Root Bridge|25.2514|91.6719|Nongriat Meghalaya
+Dawki|25.1845|92.0170|Umngot river
+Dzukou Valley|25.5500|94.0750|
+Loktak Lake|24.5500|93.7830|floating phumdi
+Tawang Monastery|27.5862|91.8590|
+Ziro Valley|27.5950|93.8300|
+Nathu La|27.3866|88.8309|pass Sikkim
+Gurudongmar Lake|28.0250|88.7110|Sikkim
+Unakoti|24.3170|92.0670|
+Neermahal|23.5050|91.3140|
+Chitrakote Falls|19.2065|81.7000|Bastar
+Hundru Falls|23.4510|85.6660|Ranchi
+Mahabaleshwar|17.9237|73.6586|
+Lonavala|18.7546|73.4062|
+Raigad Fort|18.2335|73.4406|Shivaji
+Ayodhya|26.7990|82.2047|Ram Mandir
+Fatehpur Sikri|27.0945|77.6679|
+Agatti Island|10.8480|72.1880|Lakshadweep
+Rock Garden, Chandigarh|30.7525|76.8101|
+Jallianwala Bagh|31.6206|74.8801|Amritsar
+Triund|32.2560|76.3560|trek Dharamshala
+Bara Imambara|26.8690|80.9130|Lucknow
+Gwalior Fort|26.2300|78.1690|
+Mawsynram|25.2970|91.5830|wettest place

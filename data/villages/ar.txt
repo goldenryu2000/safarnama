@@ -1,0 +1,2830 @@
+ARAMPORA	34.130,74.620
+ARENGAPARA	26.506,93.959
+ARIES	29.359,79.458
+ARIPRODE	12.461,75.332
+ARISTRON INSTRUMENTION	21.210,72.845
+Ar	30.874,77.696;34.288,74.887;32.728,75.556
+Ar Dih	26.221,82.033
+Ar Gad	33.355,75.961
+Ar Kol	34.274,74.873;34.269,74.811
+Ar Nadi	21.035,78.186;20.543,76.403;21.614,75.502
+Ara	23.677,74.058;23.350,85.400;23.760,85.541;29.575,79.992;29.503,79.840;30.651,77.815;33.679,74.962;34.495,74.514;25.825,82.768;25.231,83.636;19.544,77.607;33.521,74.937;29.862,79.782;24.093,84.539;19.422,79.226;23.578,85.054;23.577,85.143;23.527,85.441;24.288,84.958;24.219,84.928;23.855,84.456;23.793,84.421;23.417,84.570;23.838,84.940;23.611,84.860;23.545,84.964;22.818,84.274;24.119,85.503;25.869,86.409
+Ara Balla	21.443,77.492
+Ara Chauki	24.151,84.333
+Ara Dongar	20.795,82.667
+Ara Gad	30.641,77.796
+Ara Kalan	25.468,82.151
+Ara Khurd	25.481,82.145
+Ara Konda	17.324,81.391
+Ara Madagam(Vattam)	10.047,79.012
+Ara Mahua	23.763,83.790
+Ara Nadi	34.162,74.863;21.124,76.000
+Ara Purwa	26.294,81.247
+Ara Tal	26.204,82.920
+Arab Ka Pura	26.402,76.930
+Arab Ka Tala	25.559,71.370
+Araba Dudawatan	26.044,72.619
+Arabagatta	13.894,76.140
+Arabagatte	14.192,75.632;13.896,76.139
+Arabaghatta	14.318,76.185
+Arabagonda	14.750,75.495
+Arabaila	14.844,74.645
+Arabaka	20.287,84.315
+Arabakapura	22.434,75.551
+Arabal	20.699,86.247
+Arabala	13.775,76.122
+Arabali	17.820,76.154
+Araballi	14.037,74.868
+Arabandha	21.920,81.522;21.968,81.699
+Arabati	18.044,81.919
+Arabbi	12.844,75.252
+Arabetta	11.258,76.487
+Arabganj	25.703,81.186;27.348,80.535
+Arabgarh	27.453,78.295
+Arabgond	14.750,75.495
+Arabhamvi Devalatti	16.032,74.712
+Arabhavi	16.219,74.821
+Arabhikottanuru	13.123,78.041
+Arabhusai	24.215,85.229
+Arabi	12.061,75.689;13.337,74.796;13.076,75.281
+Arabi Hole	12.714,75.506
+Arabikere	12.155,77.475;11.914,77.267
+Arabikottanuru	13.123,78.041
+Arabilache	13.943,75.752
+Arabilachi	13.943,75.752
+Arabinda Nagar	22.488,88.360
+Arabkasa	21.278,79.977
+Arabo	15.655,73.819
+Araboni	24.145,87.699
+Arabpur	26.531,82.790
+Arabugatte	14.318,76.185
+Arabuni	24.217,87.686
+Arabupalem	17.646,82.982
+Arabyanavadi	16.484,74.616
+Arachalur	11.159,77.698
+Arachamarattur	11.883,77.977
+Arachchalur	11.163,77.701
+Arachchampatti	10.777,78.547
+Arachchikkuppam	11.783,79.753
+Arachikuppam	11.784,79.750
+Arachipattimelanatham	9.075,77.627
+Arachiuttu	9.452,77.467
+Arada	22.203,74.541
+Aradagudem	18.197,82.545
+Aradakatoli	23.888,84.915
+Aradakota	18.255,82.603
+Aradala	18.622,83.723
+Aradalu	13.426,75.352
+Aradamtoli	24.110,86.950
+Aradana nagar	8.571,76.940
+Aradapalli	20.524,86.570
+Aradapattu	12.127,79.100
+Aradavalli	13.425,75.316
+Aradaya	27.169,77.750
+Aradeshanahalli	13.222,77.565
+Aradgaon	17.987,74.207
+Aradhana Enclave	28.619,76.965
+Aradhana Garments	16.755,78.147
+Aradhana Nagar	8.891,76.600
+Aradi	20.812,86.655
+Aradigunta	13.296,78.543
+Aradih	24.832,84.968;23.129,85.464;23.741,85.556;23.164,85.560
+Aradihi	20.669,85.078
+Aradka	26.631,74.725
+Aradkheda	20.211,75.970
+Aradohartoli	23.920,83.817
+Aradongri	22.041,78.456
+Aradotlu	13.943,75.722
+Aradru	24.139,73.264
+Arag	16.791,74.805
+Araga	13.750,75.201;14.770,74.164
+Araga Gate	13.741,75.207
+Aragada	17.675,81.662
+Aragahi	23.757,83.685
+Aragalur	11.561,78.789
+Araganda	19.427,83.364
+Aragaon	26.405,76.116
+Aragara	23.865,84.050
+Aragaro	24.421,85.481;24.602,85.880
+Aragaru	24.517,86.129
+Araghar	30.308,78.056
+Araghar chowk	30.309,78.049
+Aragi	13.497,75.488
+Aragidda	16.116,77.615
+Araginamole	12.733,76.992
+Aragola	25.684,76.384
+Aragonda	13.282,78.956
+Aragtra	18.457,82.504
+Aragudem	19.270,79.538
+Aragulu	19.941,83.463
+Aragundi	23.781,84.610
+Aragyapuram	13.609,78.442
+Arah	30.896,77.754
+Arahal	33.548,75.365;33.821,74.874
+Arahalli	15.776,76.684;13.166,78.121;13.225,78.352;14.138,74.912
+Arahanga	22.896,85.842
+Arahara	23.888,85.224;23.302,85.923;22.954,84.939
+Arahasa	23.428,84.640;22.477,85.447;22.595,85.916
+Arahassa	22.751,85.002
+Arahatolal	13.980,75.738
+Arahatolalu	13.980,75.738
+Arahatti	15.596,75.103
+Arahg	33.331,75.001
+Arahom	34.300,74.816;33.738,74.837
+Arahpur	25.823,81.020
+Arahra	23.833,84.635
+Arahunashi	15.705,75.653
+Arahwa Nala	24.898,83.158
+Arai	13.471,79.724;33.790,74.276;24.933,85.317;25.386,82.227;25.262,82.223;25.175,82.021;26.350,82.758;20.560,74.230;25.085,84.490;24.213,86.757
+Arai Kalan	27.392,81.536
+Arai Khap	24.946,84.444
+Arai Khurd	27.491,81.502
+Arai Sumerpur	25.497,81.508
+Arai Umri	27.176,81.623
+Araia	25.590,85.617;24.509,85.824
+Araianwala	31.093,74.978
+Araianwala Khurd	30.786,74.547
+Araianwali	31.752,75.288
+Araiband	22.112,81.939
+Araidanga	25.123,87.984
+Araidih	26.438,83.405;25.280,84.374
+Araiguri	21.149,83.708
+Araihatti	11.319,76.664
+Araihatty	11.293,76.718
+Araikkadavu	11.359,76.881
+Araikkalapatti	11.231,78.335
+Araikkulam	8.665,77.701;8.917,77.976
+Araikkulam Paracheri	8.924,77.972
+Araikudi	9.264,78.433
+Araikulam	8.676,77.695
+Arail	25.419,81.881;25.128,83.517;26.843,82.793
+Arail Digur Patti	26.742,82.933
+Araila	26.050,82.245;25.962,83.395;25.408,84.627;25.516,84.173;25.501,84.371
+Arain	26.450,75.044;29.857,73.605
+Arainj-laka-punga	12.600,92.719
+Arainyawala	30.720,74.416
+Araipar	26.605,83.743
+Araippalaiyam	10.966,78.698
+Araispur	25.554,81.812
+Araiya Dih	25.873,82.159
+Araiyani	9.872,78.866
+Araiyanur	9.437,78.714
+Araiyapuram	11.017,78.281
+Araiyatti	11.293,76.718
+Araiyur	10.004,78.079
+Arajambaga	17.283,77.128
+Arajgudra	20.566,81.268
+Arajhar	21.932,83.140
+Araji	26.442,79.679
+Araji Guwardi	26.122,74.414
+Araji Sabhra	31.131,74.851
+Araji Salga	27.174,77.540
+Arajkheda	18.476,76.534
+Arajkund	20.684,80.712;20.897,80.973;21.664,81.517
+Arajpur	25.520,87.081
+Arajpuri	20.749,80.955
+Arajunapuram	13.074,79.357
+Arak	20.302,77.276;25.612,84.222
+Arak Talia	25.111,80.359
+Arakabhadra	19.104,84.615
+Arakacheruvupalle	14.075,78.227
+Arakadavu	11.541,76.491;11.164,76.746
+Arakadu Gudda	11.600,76.769
+Arakadupatti	11.577,76.763
+Arakalavadi	11.775,76.869
+Arakalgudem	18.266,79.365
+Arakallu	15.658,77.367
+Arakanahalli	12.815,75.874
+Arakanakere	12.652,76.715
+Arakandanallur	11.975,79.223
+Arakanjarani	8.831,76.834
+Arakaravalli	13.064,75.856
+Arakasipara	20.460,81.253
+Arakatavemula	14.882,78.540
+Arakativemula	14.853,77.907
+Arakattalai	11.009,79.239
+Arakera	16.532,76.506;16.275,76.949;16.764,77.270
+Arakera Buzurg	16.846,77.023
+Arakera Khurd	16.764,77.270
+Arakere	12.413,76.818;13.246,76.706;13.375,76.129;14.278,75.692;13.200,77.539;12.410,76.394;13.951,75.771;13.400,77.121;12.826,76.901;12.936,76.568;12.988,77.014;12.461,77.502;12.623,76.336
+Arakere Vijayapura	14.297,75.716
+Arakeri	16.918,75.695;15.463,76.085;16.275,76.949;16.539,76.802;16.534,76.507;14.278,75.692
+Arakhabadi	20.482,85.107
+Arakhabari	20.481,85.107
+Arakhadra Nadi	24.835,73.201
+Arakhapur	19.584,84.880
+Arakharwar	34.258,74.284
+Arakhera	21.710,76.827
+Arakholo	20.246,84.298
+Arakhpadar	20.598,84.619
+Arakhpal	20.875,85.683
+Arakhpur	19.579,84.893;25.752,83.533;26.815,83.708;25.656,83.598
+Arakka Samastharam	9.881,78.641
+Arakkad Kanikkudi	8.485,77.272
+Arakkadu	11.097,79.548
+Arakkal	11.004,75.941;8.952,76.866
+Arakkal Waterfall	9.655,76.670
+Arakkankottai	11.489,77.344
+Arakkapadi	10.055,76.461
+Arakkattalai	11.009,79.239
+Arakkavundanur	11.885,77.954
+Arakkilad	11.630,75.614
+Arakkod	10.814,76.698
+Arakkodu	11.451,76.977
+Arakkonam	13.084,79.670
+Arakkottai	9.965,78.949
+Arakkunnam	9.887,76.429
+Arakkuparamba	10.987,76.319
+Arakonam	8.852,76.785
+Arakone	13.469,79.748
+Arakot	31.042,77.829;30.365,78.377
+Arakperi	19.650,83.031
+Arakpur	28.897,78.335;26.129,84.197
+Araku	18.338,82.847
+Araku Valley	18.323,82.881
+Arakulam	10.991,77.206
+Arakunda	13.519,77.569
+Arakurisshi	11.004,76.469
+Arakuzha	9.929,76.606
+Aral	17.500,73.822;19.335,76.996;23.325,85.765
+Aral Basti	24.503,87.886
+Aral Moti	23.452,69.294
+Aral Nani	23.428,69.305
+Arala	12.952,75.016;20.949,77.434;28.896,75.121;28.267,74.286
+Aralaba	18.241,82.488
+Aralagodu	14.144,74.818
+Aralagundi	16.933,76.494
+Aralaguppe	13.252,76.617
+Aralahalli	16.789,76.799;16.409,76.713;13.707,76.342
+Aralakeppe	12.565,76.495
+Aralakkar Nala	23.247,77.771
+Aralakuppe	12.459,76.615;12.564,76.496
+Aralalu	12.522,77.430
+Aralalusandra	12.587,77.411
+Aralam	11.961,75.726;12.291,75.251
+Aralam Puzha	11.989,75.680
+Aralapura	12.683,77.078
+Aralasurali	13.810,75.163
+Aralavadi	11.767,76.920;11.927,79.334
+Araldihi	23.077,86.968
+Arale	16.594,74.054;21.422,74.495
+Aralebail	14.108,74.864
+Aralebanda	15.899,77.158
+Araledibba	13.141,77.329
+Aralehalli	14.212,75.523;15.226,76.315;15.439,76.647
+Aralekadu	12.367,75.142
+Araleri	12.985,77.986
+Araleshvara	14.785,75.177
+Araleshwar	14.785,75.177
+Aralgaon	30.312,78.231
+Aralgoria	23.752,86.364
+Aralgundi	16.207,74.183;16.217,74.494
+Aralhalli	16.409,76.713;16.788,76.799
+Arali	17.727,76.160;26.763,78.118;11.163,76.598;11.724,79.294
+Arali Bk	17.886,76.139
+Arali Budrukh	17.884,76.138
+Arali Kh	17.901,76.149
+Arali Khurd	17.900,76.149
+Aralibenchi	16.152,77.325
+Aralichandi	16.620,76.042
+Araliganuru	15.594,76.943
+Aralihalli	13.894,75.748;13.707,76.342;14.948,75.778;15.423,76.632;14.874,75.474;13.786,76.227;14.096,77.208
+Aralihatti	16.869,74.950
+Aralihonda	15.102,75.001
+Aralikatte	16.097,74.621;14.121,76.022;14.066,76.543;11.991,76.760
+Aralikatti	15.209,75.166;16.155,75.366;14.582,75.445;15.789,74.655
+Aralikere	13.444,76.553;13.155,76.687;14.108,76.254
+Aralikkottai	10.025,78.536
+Aralikoppa	13.787,75.684;13.934,75.088;13.822,75.348;13.692,75.452;13.562,75.483
+Aralikumari	12.424,75.970
+Aralikunte	14.117,77.387;14.611,77.220
+Aralimarada Hosahalli	13.214,78.192
+Aralimaradahalli	13.676,77.341
+Aralimaradahosanalli	13.214,78.191
+Aralimatti	16.321,75.094
+Aralippatti	10.176,78.496
+Aralipura	11.908,77.009
+Aralmalgi	13.273,77.508
+Aralu Mallige	13.274,77.510
+Araluguppe	12.459,76.614
+Aralur	11.100,79.520
+Aralvaimozhi	8.251,77.522
+Aralyalam	12.607,79.273
+Aram	27.245,79.241;21.022,80.741
+Aram Nagla	27.644,79.475
+Aramadaka Madigapalle	13.866,78.812
+Aramadakavaripalle	14.022,78.280
+Aramai	13.363,80.013
+Aramakalahalli	13.328,78.149
+Aramalampatti	12.397,78.690
+Aramanaarai	9.665,78.704
+Aramanaikkadu	11.532,77.964;11.804,78.245
+Aramanaikkarai	9.666,78.704
+Aramanaikkurichchi	10.927,79.059
+Aramanaipatti	10.426,78.168
+Aramanaippatti	10.157,78.728;10.189,78.763
+Aramanaippudur	10.756,77.006
+Aramanaivalasu	10.589,77.652
+Aramanaivayal	10.093,78.964
+Aramanaiyur	10.695,78.316;10.609,78.120;10.643,78.107;10.304,78.118
+Aramane	13.021,75.416
+Aramane Bane	12.131,76.058
+Aramanekoppa	13.882,75.000
+Aramanetalagur	13.173,75.457
+Aramangalam	11.590,76.030
+Aramanganam	12.462,75.025
+Aramangi	18.990,80.808
+Aramankadu	10.396,79.539
+Aramannam	8.366,77.277
+Aramanur	11.770,78.306
+Aramativandlapalle	14.026,78.787
+Aramatlvandlapalle	14.026,78.787
+Aramattanpalaiyam	11.482,78.104
+Aramavayal	9.981,78.830
+Aramba	21.610,80.067;27.139,80.903
+Arambagh	22.877,87.791
+Arambakkam	13.543,80.070;12.558,80.141
+Arambakkottai	9.588,78.739
+Aramballa	12.419,75.139
+Aramballi	13.692,75.499
+Arambar	21.448,77.528
+Arambardhana	21.453,77.522
+Arambetta	11.593,76.308
+Arambha	20.559,78.980
+Arambhada	22.432,69.038
+Arambhe Todu	9.145,77.097
+Arambhi	20.152,77.834;21.269,78.348
+Arambodi	13.006,75.082
+Arambol	15.688,73.706
+Arambol Beach	15.687,73.702
+Arambol Beach Mountain	15.693,73.699
+Aramboli	8.250,77.522
+Arambram	11.340,75.890
+Aramda	22.455,69.106;22.430,69.035
+Aramdaki	33.425,75.124
+Aramedu	11.940,79.280
+Arameri	12.233,75.762
+Aramert	12.229,75.772
+Aramgarh	32.054,77.124
+Aramkihin Nar	34.345,74.971
+Aramoda	19.129,83.714
+Aramp	32.791,75.962
+Arampadi	12.666,75.588
+Arampalaiyam	11.141,77.855
+Arampannai	8.662,77.858
+Arampor	33.975,74.734
+Arampora	34.221,74.774;33.975,74.736
+Arampundi	11.772,78.663
+Arampur	22.161,88.809;24.389,77.153;34.130,74.620;34.288,74.459;34.457,74.294;27.367,79.564;20.799,84.605
+Arampura	25.581,75.610;26.274,76.682;26.595,76.643;34.091,74.774
+Aramti	24.125,76.413
+Aramtia	22.790,74.637;22.991,74.786
+Aramul	33.819,74.953
+Aramundampatti	10.734,78.948
+Aramundanpatti	10.730,78.954
+Aramurgotoli	24.334,85.646
+Aramvaripalle	13.615,78.962
+Aramwar	34.069,74.839
+Aran	17.932,75.367;23.693,77.893;31.755,76.996;29.912,79.596;25.929,86.615
+Aran River	19.903,78.210
+Arana	11.804,78.606
+Aranagatta	12.926,77.941
+Aranaiyur	9.660,78.677
+Aranakala	17.496,77.068
+Aranamala	11.515,76.115
+Aranampatti	10.599,78.349
+Aranapalli	18.932,79.098
+Aranapuzha	11.507,76.200
+Aranarai	11.229,78.850
+Aranat Kol	33.709,75.226
+Aranattukara	10.512,76.196
+Arancheri Mudi	10.098,76.919
+Arand	25.999,82.717;21.104,82.183;21.196,82.529
+Arand Khera	25.040,76.040
+Aranda	26.096,84.361;25.059,84.693;25.747,84.229;24.965,84.393;22.922,84.415
+Aranda Jot	26.635,83.396
+Arandai Erendai	21.588,85.937
+Arandanam	8.730,76.911
+Arandapallam	10.714,76.800
+Arandi	22.271,80.739;22.415,80.870;24.787,85.311
+Arandia	22.200,80.013;22.180,80.270;23.213,76.675
+Arandiya	23.213,76.676;23.016,75.360;22.200,80.013;22.382,79.587;22.795,75.939
+Arandka	27.941,76.917
+Arandkhera	25.040,76.040
+Arandu	35.866,75.335
+Arandwal	19.327,81.492
+Arandwala	30.552,77.175
+Araneri	12.924,79.915
+Arang	21.199,81.966;25.049,92.663;26.470,71.547;31.855,77.019;25.163,84.077;33.693,74.404;33.401,75.546
+Arang Gali	33.421,74.826
+Arang Kel	34.810,74.350
+Aranga	22.759,85.575
+Arangakkudi	11.079,79.702
+Arangam	12.199,75.463;12.267,75.478;11.803,78.299
+Aranganur	11.799,78.003;11.831,79.748
+Arangaon	18.674,75.179;19.025,74.718;18.716,75.947;18.354,75.536;18.248,75.766
+Arangapar	22.077,85.614
+Arangapari	20.007,84.635
+Arangapur	26.983,79.847;27.221,80.209
+Arangasar	28.115,75.333
+Arangasivan Kundru	11.328,78.311
+Arangdih	23.123,85.343
+Arangi	18.413,82.613;24.455,83.486;21.448,82.744;25.284,83.485;25.409,83.700;24.175,83.762;24.762,82.957;24.430,82.930;33.499,74.717;24.277,87.811;23.194,84.633
+Aranginampatti	10.291,78.725
+Aranginapatti	10.291,78.725
+Arangipeta	18.240,83.792;18.322,84.068
+Arangloia	23.371,84.335
+Arangoor	11.004,78.358
+Arangottai	11.034,79.311
+Arangottukara	10.757,76.204
+Arangpani	24.067,83.100
+Arangpur	28.461,77.266
+Arangu	12.114,75.564
+Arangudippatti	10.560,78.701
+Arangula	19.812,81.965
+Arangur	11.397,79.025;11.005,78.358
+Aranhalli	13.244,75.715
+Arani	13.009,76.709;12.731,75.703;13.331,80.084;12.668,79.285;23.603,76.079;27.923,78.349;30.121,79.644;25.946,87.949
+Arani Nadi	13.395,80.318
+Arania	23.711,76.531
+Araniganda	20.336,84.637
+Aranighatta	12.926,77.941
+Aranikinar	8.408,78.003
+Aranipatti	10.237,78.655
+Aranippatti	10.500,78.875;10.304,78.512
+Araniya Chauhan	25.875,74.789
+Aranji	21.105,86.428;12.221,79.136
+Arankanal Malai	10.315,77.619
+Arankottai	11.034,79.311
+Arankulai Malai	10.166,77.391
+Aranli	28.683,95.657
+Aranmanai kadu	11.530,77.960
+Aranmanaikurichi	10.927,79.059
+Aranmanaimedu	10.867,78.835
+Aranmanaipatti	10.189,78.763
+Aranmanaithottam pudhur	10.695,77.897
+Aranmanaiyur	10.679,77.989
+Aranmula	9.327,76.686
+Aranmula Boat Race	9.333,76.683
+Aranmula Kshethra Kadavu	9.329,76.688
+Aranmula Parthasarathy Temple	9.333,76.683
+Arann	34.882,77.463
+Aranp	30.013,79.650
+Aranpaj	33.528,75.813
+Aranpur	18.501,81.307;26.776,81.229
+Arantangi	10.172,78.991;11.314,79.513
+Aranthamajlu	12.549,75.360
+Aranthangi	10.169,78.993
+Arantlapalle	13.453,78.506
+Arantodu	12.518,75.470;12.535,75.526
+Aranu	34.876,77.467
+Aranu Gongma	34.882,77.464
+Aranu Yogma	34.869,77.469
+Aranur	11.074,79.139;13.343,75.429
+Aranuru	13.338,75.428
+Aranvayal	13.100,79.955
+Aranvihira	19.073,75.017
+Aranvihira Tanda	19.092,75.008
+Aranvoyal	13.100,79.955
+Aranwadi	18.871,76.081
+Aranya	23.883,75.528;23.805,77.008;23.942,76.920;22.989,76.271;25.830,75.940;25.437,76.502;24.161,76.423;22.702,76.091
+Aranya (Deodungri)	24.306,75.017
+Aranya Charan	24.487,75.673
+Aranya Kalan	23.245,76.743;24.588,76.060;26.644,76.305
+Aranya Khurd	24.632,76.021;26.662,76.310;23.242,76.659
+Aranya Najeek Chivdi	23.605,75.590
+Aranya Najeek Sherpur	23.370,75.694
+Aranya Nijamuddin	24.049,75.137
+Aranyabagda	23.664,75.691
+Aranyabena	23.646,75.616
+Aranyabhau	24.416,75.644
+Aranyadhani	24.366,75.310
+Aranyajatya	24.298,75.263
+Aranyam Khandriga	13.403,79.644
+Aranyamina	24.152,75.139
+Arao	21.430,77.095
+Araon	27.151,78.707;25.355,82.275
+Araon Jagdis	26.479,83.261
+Araon Jhanian Patti	26.219,83.053
+Araon Karan	26.475,83.264
+Araon Khurd	27.019,78.729
+Arap	25.491,84.898
+Arapadar	18.329,82.305
+Arapagar	24.351,85.334
+Arapaju	20.450,84.166;20.386,84.437
+Arapal	34.020,75.071
+Arapal Nadi	33.891,75.012
+Arapalaiyam	10.013,78.242
+Arapalapalle	13.456,79.272
+Arapalli	18.379,78.768;18.285,78.983;18.070,79.070;13.380,78.336
+Arapanch	22.435,88.472
+Arapani Nala	22.791,76.934
+Arapanja	22.433,88.469
+Arapanth	23.245,74.868
+Arapathar	33.566,74.890
+Arapattu	12.226,75.735
+Arapeedika	11.445,75.841
+Arapeta	18.840,78.649
+Arapileswarankovil	11.265,78.390
+Arapilipatti	11.245,78.448
+Arapol	18.757,82.284
+Arappakkam	11.261,79.749;12.372,79.186
+Arappalaiyam	9.937,78.100
+Arappalayam	9.934,78.103
+Arappalippatti	10.889,78.340
+Arappallipatti	11.244,78.448
+Arappar	10.802,79.504
+Arappedu	12.373,79.800
+Arappodu	9.322,78.600
+Arapulipatti	10.889,78.340
+Arapur	19.907,75.034;33.584,74.971;27.264,78.487;24.237,84.035;33.640,75.037
+Araq	30.905,76.147
+Arar	25.121,87.257;32.490,76.291;25.609,83.125;25.380,83.073;25.831,82.100;25.829,83.494;26.871,83.013;26.799,83.077;26.749,83.039;32.434,76.340;23.748,83.989;24.176,85.367
+Arar Ajaib	26.452,83.323
+Arar Gobind	26.442,83.173
+Arar Hithar	31.090,74.796
+Arar Nadi	23.763,84.007
+Arar Ramharkh	26.470,83.106
+Arar Utar	31.087,74.801
+Arara	26.921,84.924;20.003,85.042
+Ararah	25.944,82.927
+Ararbari	26.251,87.536
+Ararh	25.958,80.969
+Ararhi	20.812,86.655
+Arari	24.298,85.978;28.079,77.606;29.621,79.409;25.085,83.289;24.960,83.647;26.603,82.820;25.333,84.904;25.027,85.886;23.598,85.841
+Araria	26.135,87.465;26.149,87.513;26.063,82.959;27.228,84.559;26.003,87.680;25.360,86.693
+Ararka	26.631,74.725
+Ararki	29.100,74.734
+Ararpakar	27.494,82.107
+Araru	26.222,82.020;26.118,81.503
+Ararua	25.129,83.877
+Araruganj	26.507,81.260
+Araruganj Purwa	26.505,81.230
+Ararupur	25.111,82.202
+Aras	30.536,78.639;24.050,87.758
+Aras Kheda	24.412,77.360
+Arasa Agraharam	12.543,77.780
+Arasabalaga	18.463,83.592
+Arasada	18.660,83.502;18.543,83.647
+Arasadi	11.136,79.521;9.665,78.728;9.579,77.438
+Arasadinatham	10.881,79.565
+Arasadipatti	10.393,78.952
+Arasagoundanur	10.674,78.182
+Arasaha	23.600,85.324
+Arasahi	20.310,84.901
+Arasaivandai	9.489,78.719
+Arasajjur	12.436,77.861
+Arasakatte	13.111,75.162
+Arasakkavundanpatti	10.411,78.408
+Arasakkulam	9.737,78.118;9.661,78.356
+Arasakkuli	11.525,79.392
+Arasakudipatti	10.561,78.537
+Arasakudippatti	10.561,78.537
+Arasakulam	8.244,77.188;8.475,77.664;8.231,77.736;8.592,77.842
+Arasakuppam	12.546,77.799
+Arasalangudi	11.011,79.767
+Arasalapuram	12.102,79.446
+Arasalar River	10.914,79.856
+Arasalbande	13.534,77.563
+Arasalpadu	17.130,80.703
+Arasalu	13.998,75.307
+Arasalur	10.984,78.317;11.309,78.784
+Arasamalai	10.349,78.638
+Arasamangalam	10.783,79.448;11.868,79.534
+Arasamarathu kadu	11.646,78.565
+Arasamarathur	11.883,77.977
+Arasamarattupatti	9.376,78.010
+Arasamarattuppatti	10.500,78.221;10.443,77.797
+Arasamarattupudur	10.847,77.464
+Arasamarattur	11.871,78.225
+Arasambattu	11.845,78.744;11.895,78.857
+Arasamedai	11.397,79.769
+Arasampalaiyam	11.057,77.521;11.182,77.867;11.068,77.878;11.008,77.953;10.847,77.043;10.877,77.981;10.826,77.929;11.446,78.081;11.442,78.220
+Arasampalayam	10.847,77.043;11.008,77.953;10.826,77.929;11.185,77.879;11.446,78.082
+Arasampalayam pudur	11.192,77.867
+Arasampathi	10.280,78.756
+Arasampatti	12.285,78.308;10.595,78.622;11.293,78.399;10.464,78.023;10.160,78.123;10.280,78.756
+Arasampattu	12.465,79.405
+Arasampatty	11.293,78.403
+Arasampundi	11.651,79.290
+Arasana	24.814,72.978
+Arasanagatta	14.128,76.201
+Arasanaghatta	14.104,76.191;14.079,75.765
+Arasanahalli	13.394,77.713;12.965,77.888;13.202,77.800;13.237,77.643
+Arasanahalu	14.749,75.827
+Arasanakere	12.171,76.543
+Arasanal	16.271,76.223
+Arasanala	16.271,76.223
+Arasanalu	14.749,75.828
+Arasanampatti	10.411,78.407
+Arasanapalle	13.259,78.707
+Arasanapalli	12.585,78.475
+Arasanatham	11.077,78.196;11.564,78.491
+Arasanattam	11.077,78.196;11.924,78.497;11.772,78.564
+Arasanatti	12.742,77.809
+Arasancheri	10.964,79.188
+Arasandampatti	10.348,78.767
+Arasandapatti	10.348,78.767
+Arasanendal	9.487,78.451
+Arasanendanur	9.668,78.469
+Arasangaripattinam	9.890,79.123
+Arasangudi	10.820,78.818
+Arasanhalli	13.237,77.643;13.202,77.800
+Arasanimangalam	12.566,79.723
+Arasanipalai	12.704,79.732
+Arasanippatti	9.870,78.501
+Arasankadu	10.588,78.444
+Arasankalani	12.878,80.195
+Arasankanni	12.271,78.683
+Arasankattur	11.401,77.494
+Arasankazhani	12.878,80.196
+Arasankudi	8.262,77.439;11.556,78.965
+Arasankulam	8.715,77.554;8.560,77.669;8.926,77.764
+Arasankuppam	13.011,79.580;12.016,79.199;12.818,79.610
+Arasankuttai	11.371,77.506
+Arasanpalaiyam	10.947,78.145
+Arasanur	9.874,78.340
+Arasapadi pannai	10.932,78.700
+Arasapalaiyam	11.200,77.184
+Arasapalayam	11.442,78.220
+Arasapalayam Harijan colony	11.439,78.220
+Arasapatti	9.750,78.007
+Arasapattu	10.723,79.297
+Arasappanchavadi	11.865,79.733
+Arasappanpatti	10.048,78.303;9.959,78.348
+Arasappapillaipatti	10.484,77.717
+Arasappatti	9.656,77.738
+Arasappattu	10.723,79.298
+Arasapura	13.596,77.346;14.543,75.905;14.721,74.841;14.652,76.019
+Arasapuram	14.652,76.018
+Arasar	11.505,78.599
+Arasaripallam	11.939,78.042
+Arasarkoil	12.564,79.963
+Arasarkulam Keelpathi	10.196,79.119
+Arasarkulam Melpathi	10.201,79.091
+Arasattur	9.847,78.962
+Arasavali	12.647,78.922
+Arasavalli	18.288,83.913
+Arasavanangadu	10.826,79.555
+Arasgudem	17.419,78.516
+Arashanagi	16.423,75.805
+Arashangodi	15.789,75.375
+Arashinaghatta	14.113,75.880;14.078,75.765
+Arashinagi	16.410,77.232
+Arashinagodi	15.789,75.376
+Arashinagodu	14.332,74.734
+Arashinagundi	13.721,76.554
+Arashinaguppe	12.588,75.940
+Arashinakeri	15.049,75.058
+Arashinige	16.479,77.003
+Arashti Purwa	27.719,81.601
+Arasi Ammal Malai	10.412,77.189
+Arasi Nadi	25.597,82.498
+Arasia	21.801,82.804;28.584,79.756
+Arasiarpatti	9.475,77.607
+Arasigera	16.247,77.485
+Arasihalli	13.078,76.276
+Arasikere	13.316,76.257;14.084,77.042;14.565,74.843
+Arasikeri	14.670,76.074
+Arasikkadu	10.651,78.705
+Arasina Koppal	12.460,76.336
+Arasinagundi	13.721,76.554;14.462,76.344
+Arasinaguppe	12.587,75.939
+Arasinakatte	13.804,76.120
+Arasinakere	12.171,76.543
+Arasinakeri	15.503,76.295
+Arasinmudu	8.543,76.888
+Arasipalaiyam	10.866,76.975
+Arasipura	25.252,74.859
+Araskhera	24.412,77.360;23.065,78.012
+Araslnamakkl Gudde	13.180,75.364
+Arasmeta	21.955,82.338
+Arasnara	21.311,81.343;21.072,81.513
+Arasringeri	13.661,75.496
+Arassarambattu	11.876,78.978
+Arasu colony	10.982,78.095;10.874,78.171
+Arasudaiyampattu	12.186,79.044
+Arasukarankottai	11.078,79.197
+Arasumoodu	8.368,77.299
+Arasunagar	11.139,79.098
+Arasunilaipalayam	10.673,78.345
+Arasunilaippalaiyam	10.673,78.344
+Arasunilaiyettapuram	11.037,79.208
+Arasuparambu	8.595,76.981
+Arasur	13.382,80.190;10.555,77.029;11.086,77.114;11.453,77.278;10.040,79.012;11.025,79.716;11.267,79.724;11.835,79.428;10.847,79.122;10.573,79.413;10.897,79.690;12.514,79.546;12.602,79.559;12.279,79.864;10.788,77.174;10.834,79.482;9.799,78.876;8.345,77.910;11.925,79.761
+Arasuvayal	10.086,78.884
+Araswa	26.629,84.058
+Arat	30.731,77.501;32.672,76.720;32.752,76.639;34.089,74.659
+Arat ka Khala	30.731,77.494
+Aratal	13.593,75.451
+Aratala	15.009,75.130
+Aratalakota	17.353,82.579
+Aratarobalareddipalle	14.494,78.607
+Arath	26.819,74.703;34.088,74.659;18.087,72.997
+Arath Jhikli	32.095,76.467
+Arath Uparli	32.105,76.471
+Arathala Kannikapuram	13.182,79.191
+Arathani	11.598,76.277
+Arathuparli	32.105,76.469
+Arathutara	11.801,76.024
+Arathwara	25.072,72.969
+Arati	19.628,77.363;19.457,83.674
+Aratil Vayal	12.100,75.263
+Aratitalala Konda	15.985,78.754
+Aratiya	25.946,73.221
+Aratkhed	20.201,75.966
+Aratla	17.629,78.190
+Aratlakatta	16.571,81.678;16.937,82.163
+Aratlakota	17.353,82.581
+Arattakal	8.988,76.529
+Arattampatti	10.811,78.447
+Arattavadi	12.233,78.800
+Arattiagraharam	11.555,78.764
+Arattirivelur	12.739,79.522
+Arattoluvu	10.922,77.568
+Arattondi	20.559,80.019;20.700,80.179;20.850,80.022;20.596,80.135
+Arattondi Kormb	20.715,80.006
+Arattonditola	20.602,80.134
+Arattu Kadavu	9.624,76.532
+Arattukulangara	9.751,76.407
+Arattungalbhagam	9.659,76.298
+Arattupuzha	9.329,76.646
+Arattuthara	11.800,76.028
+Arattuvazhi Beach	8.554,76.850
+Aratu	24.074,84.772
+Arau	34.090,75.263
+Arau Pass	32.980,76.296
+Araud	20.533,81.564;20.428,81.461
+Arauda	27.133,77.218;26.877,77.210
+Araul	26.921,80.020
+Arauli	33.817,74.247;28.421,77.935;27.412,79.748;26.674,78.511;24.649,83.113;29.844,79.763;28.699,79.697
+Araulia	26.990,83.103
+Araun	30.861,76.972
+Araunda	26.283,77.718
+Araunda ka Pura	26.282,77.711
+Araunga	25.115,86.676
+Araura	26.199,78.515;27.065,81.201
+Araut	25.336,85.516
+Arautha	27.415,77.951
+Arav	18.767,73.190;17.726,73.608;14.889,74.140
+Arava	14.889,74.141;21.151,74.644
+Arava Hole	13.059,75.307
+Arava Sariyapalli	18.993,84.575
+Arava Vandlapalle	13.668,78.908
+Aravachal	12.199,75.268
+Aravachenupalle	13.255,79.296
+Aravade	14.142,74.793
+Aravadi	14.142,74.792
+Aravakkad	10.837,76.403
+Aravakkudi	10.754,78.634
+Aravakkurichchi	10.776,77.909;10.731,78.845
+Aravakothuru	13.765,79.684
+Aravakotturu	13.765,79.684
+Aravakurichi	10.777,77.909
+Aravakurichipatti	10.726,78.847
+Aravakuru	14.742,77.462
+Aravalli	16.630,81.606;15.751,74.889
+Aravalli Range	24.877,73.301;28.038,75.777
+Aravallipadu	15.752,79.525
+Aravalmallu	18.054,83.499
+Aravalur	10.733,79.587
+Aravamattarappalli	12.445,78.507
+Aravampatti	10.580,78.999
+Aravanadka	12.518,75.170
+Aravanampettai	10.922,78.209
+Aravancheri	10.906,75.958
+Aravandlapalle	14.016,78.643;13.504,78.551
+Aravandlapalli	13.658,79.107
+Aravanhalli	13.303,77.634
+Aravankadu	11.533,77.975
+Aravankara	11.102,76.070
+Aravankattur	11.580,77.962;11.004,78.111;11.055,78.212;11.080,78.116
+Aravanur	10.836,78.657
+Aravapalaiyam	12.997,79.835
+Aravapalem	13.931,80.039;15.218,79.828;14.542,79.857
+Aravapalem village	13.923,80.036
+Aravapalle	16.009,80.854;16.178,79.991;13.339,78.573
+Aravapalli	18.103,79.596;14.160,79.344
+Aravapeda Gunta	14.233,79.364
+Aravaperimidi	13.880,79.947
+Aravarai Malai	10.295,77.618
+Aravareddivaripalle	13.634,78.972
+Aravasinapalli	13.253,79.287
+Aravatagi	15.449,74.819
+Aravathur	10.791,79.433;10.692,79.476
+Aravatla	12.992,78.691
+Aravatti	9.411,78.468
+Aravattige Koppal	12.383,76.825
+Aravattige Koppalu	12.384,76.825
+Aravattur	10.792,79.428;10.692,79.476
+Aravavandlapalle	13.628,78.978;14.038,78.305;14.016,78.643
+Aravayal	9.996,78.803
+Arave	21.152,74.644
+Aravedu	14.648,78.004;14.718,79.555
+Araveedu	13.992,78.524
+Araveeti Kota	15.578,78.926
+Araveeti Vandla Palli	14.032,78.507
+Aravela	24.510,73.047;24.047,74.549
+Aravelli	18.719,79.026
+Aravellipadu	15.753,79.526
+Aravenu	11.409,76.874
+Araveti	18.048,81.900
+Aravetigudem	18.054,81.891
+Aravetipalle	14.674,78.333;14.739,79.539
+Aravi	18.091,72.999
+Aravitikota	15.578,78.926
+Aravitivandlapalle	14.032,78.507
+Aravli	16.030,77.252
+Aravoor	10.790,79.442
+Aravur	10.790,79.441
+Arawal	31.041,74.761
+Arawan	34.379,74.421;25.200,85.375
+Arawara	25.015,77.587
+Arawela	24.213,74.053
+Araya Ka Khera	23.935,75.999
+Arayampatti	10.143,78.371
+Arayan	34.613,74.052
+Arayangod	11.279,75.964
+Arayanipatti	10.645,79.033
+Arayankavu	9.832,76.424
+Arayankod mukkil	11.283,75.950
+Arayankulam	8.676,77.696
+Arayapakkam	12.549,79.933
+Arayapatti	10.307,78.981
+Arayappatti	10.307,78.981
+Arayapuram	11.077,79.581;10.924,79.257
+Araychchi	11.101,78.467
+Araychi	11.102,78.467
+Arayi	12.302,75.108
+Arazi	27.551,81.794;27.713,81.776
+Arazi Achalpur	27.169,82.429
+Arazi Adhin Tiwari	26.373,83.176
+Arazi Ainchni	27.117,83.067
+Arazi Amani	26.304,83.200
+Arazi Amoni	26.474,83.614
+Arazi Anusar	25.998,82.470
+Arazi Ara	25.226,83.638
+Arazi Bagahi	25.720,83.181
+Arazi Baghat	26.074,83.178
+Arazi Baghi	24.942,83.765
+Arazi Baghmati	26.024,83.146
+Arazi Baghwa	26.340,83.178
+Arazi Baidauli	26.345,83.602
+Arazi Bairagipatti	26.701,84.059
+Arazi Balaha	26.113,84.631
+Arazi Bandobasti	26.698,84.459;26.309,84.983
+Arazi Bankat	26.755,82.713;26.829,83.482
+Arazi Barua	26.848,83.484
+Arazi Barwa	26.089,84.230
+Arazi Basahi	26.041,84.665
+Arazi Basuia	28.254,79.739
+Arazi Baurakh	28.762,79.851
+Arazi Beondhan Buzurg	28.422,79.031
+Arazi Bhagwanpur	26.690,84.283
+Arazi Bharatpur	27.177,82.391
+Arazi Bhatta	27.417,82.162
+Arazi Bhokhari	25.268,83.682
+Arazi Bhonda	25.477,82.711
+Arazi Bichhia	27.123,83.015
+Arazi Birhar	27.430,78.297
+Arazi Bisal	25.224,87.440
+Arazi Bundelgir	26.796,84.093
+Arazi Burantpur	27.539,82.175
+Arazi Chak Burhia	25.102,83.071
+Arazi Chant	28.657,79.846
+Arazi Chauri	26.773,83.473
+Arazi Cheria	26.649,83.404
+Arazi Dahagla	28.680,79.819
+Arazi Dariba	25.689,82.727
+Arazi Debui	25.397,82.670
+Arazi Dewara	26.348,83.109;26.308,83.167
+Arazi Dewara Karkhia	26.298,83.241
+Arazi Dewara Nainijor	26.302,83.274
+Arazi Dewara Nauli	26.270,83.476
+Arazi Dewpur Nankar	26.468,84.888
+Arazi Dhama Chauri	27.615,82.181
+Arazi Dharampur	26.557,84.232
+Arazi Dharphari	26.139,84.953
+Arazi Dhonrpurwa	27.830,82.073
+Arazi Diara	25.460,83.326
+Arazi Dih	25.574,81.956
+Arazi Dingur Jot	27.544,82.034
+Arazi Dinnagar	28.766,79.830
+Arazi Duhi Dharmupur	26.678,82.492
+Arazi Ekwari	26.186,84.122
+Arazi English	24.983,83.768
+Arazi Fateh Bagh	25.257,82.085
+Arazi Gabbapur	27.838,82.068
+Arazi Gadaipatti	26.696,84.240
+Arazi Gaddopur	25.869,82.349
+Arazi Ganeshpur	27.185,82.404
+Arazi Gangapur	27.599,82.060;26.351,83.171
+Arazi Ganjhera	29.111,78.883
+Arazi Ghulam Rasul	26.341,83.174
+Arazi Gopal Jat	29.292,78.435
+Arazi Haraiya	27.671,82.071
+Arazi Harbans Tiwari	26.327,83.211
+Arazi Hariharsir Buzurg	26.432,83.456
+Arazi Hariharsir Khurd	26.438,83.454
+Arazi Hathiagarh	26.354,83.184
+Arazi Hatwa	27.845,82.009
+Arazi Heonra	26.922,78.958
+Arazi Hingwa	27.093,83.095
+Arazi Hukania	26.312,83.173
+Arazi Husepur	26.474,84.156
+Arazi Inglisa	25.917,83.897
+Arazi Inglish	25.671,83.480;26.195,84.131;26.599,84.713
+Arazi Intahia	27.175,82.422
+Arazi Jadaunpur Ihtamali	28.639,79.789
+Arazi Jagdispur	26.275,84.956
+Arazi Jait Narahwa	26.585,84.243
+Arazi Jangal	28.106,78.024
+Arazi Jangal Bansi Jaiswar	26.667,83.365
+Arazi Jangal Bisrampur	26.631,83.371
+Arazi Jankinagar	27.656,82.089
+Arazi Jhunria	27.123,83.029
+Arazi Jhuri	30.257,77.555
+Arazi Kachhuia	26.829,83.901
+Arazi Kalan	25.027,83.304
+Arazi Kalyanpur	25.258,83.506
+Arazi Kanaitha	26.019,82.953
+Arazi Kandla	29.374,78.625
+Arazi Karaundi	25.453,82.672
+Arazi Katahwa	26.366,83.182
+Arazi Katoria	30.876,74.836
+Arazi Khalanga	26.346,83.181
+Arazi Khalsa	25.497,87.111
+Arazi Khap Pachamwa Dube	26.535,84.099
+Arazi Kheru Jot	26.349,83.180
+Arazi Khonkhar Jot	26.349,83.195
+Arazi Khurd	25.028,83.310
+Arazi Komar	27.110,83.099
+Arazi Kondar Chauba	27.465,81.324
+Arazi Kondri	27.484,82.126;28.270,79.766
+Arazi Korea	26.494,84.089
+Arazi Krishnarpan	25.030,83.321
+Arazi Lalia	27.584,82.132
+Arazi Larkahwa	26.365,83.169
+Arazi Lijhri	25.088,83.015
+Arazi Line	25.190,82.856;25.182,82.891
+Arazi Machhrihwa Roshan Bibi	26.356,83.197
+Arazi Madhopur	26.266,84.918
+Arazi Mahasingpur	25.060,87.766
+Arazi Mahua Khera	29.006,79.014
+Arazi Mahuapar	26.579,83.250
+Arazi Majhiawan	25.160,86.208
+Arazi Makruka Sohela	28.253,79.890
+Arazi Mallah Purwa	26.348,83.161
+Arazi Marauti	26.718,82.444
+Arazi Marukpur	25.788,83.231
+Arazi Math Hankar	26.614,84.219
+Arazi Mathu Dandi	28.572,79.777
+Arazi Motipur	27.860,82.019;26.429,84.173
+Arazi Muafi	25.417,82.605
+Arazi Muafi Padri	25.731,83.370
+Arazi Mubarakpur	31.999,74.794
+Arazi Muhammadpur	27.463,82.200
+Arazi Munda Dih	27.485,82.231
+Arazi Mundiari	26.412,83.469
+Arazi Murwa	26.045,84.777
+Arazi Nagwa	26.145,84.686
+Arazi Nakib Ali	26.351,83.185
+Arazi Nand	28.571,79.717
+Arazi Nankar	26.879,84.349;26.791,84.687;26.598,84.703
+Arazi Naubarar	26.171,84.913
+Arazi Naubarar Ajgara Maghrabi	26.321,83.292
+Arazi Naubarar Ajgara Mashriki	26.303,83.318
+Arazi Naubarar Karkhia	26.327,83.271
+Arazi Naubarar Karkhia Number One	26.312,83.253
+Arazi Nawa Nagar	26.276,84.953
+Arazi Nawaz Singh	26.347,83.176
+Arazi Ora Sand	25.701,83.539
+Arazi Pachdeuri	26.578,84.160
+Arazi Pal	25.962,81.047
+Arazi Paltan	26.757,83.384
+Arazi Panasa Kachhar	25.270,82.074
+Arazi Pargas Singh	26.343,83.173
+Arazi Parsauni	26.761,83.929
+Arazi Partabpur	27.541,82.159
+Arazi Patharha	25.046,82.310
+Arazi Phulaiya	27.831,82.107
+Arazi Pipra	27.142,84.362
+Arazi Purainian	26.354,83.175
+Arazi Purkhipur Dihwa	27.609,81.748
+Arazi Raghunath Tiwari	26.352,83.195
+Arazi Raghunathpur	27.547,82.056
+Arazi Rampuria	28.673,79.816
+Arazi Rudarpur	26.617,84.106
+Arazi Sankalp	26.174,82.955
+Arazi Sankhapar	26.717,83.635
+Arazi Sarae	24.925,83.891
+Arazi Sarahwa	25.340,83.223
+Arazi Saraunda	25.876,83.389
+Arazi Sariatpur	26.496,84.920
+Arazi Sawansa	25.848,82.408
+Arazi Shahbazpur	25.774,85.200
+Arazi Shankar Jot	26.343,83.178
+Arazi Sidhawe	26.834,83.838
+Arazi Sirsia Tola Machhaha	26.595,84.986
+Arazi Sumahi Sagarwan	26.710,84.260
+Arazi Takha	25.901,83.947
+Arazi Taliwand Rai	26.699,84.219
+Arazi Taufir	25.882,83.625
+Arazi Thakurapar	26.942,83.235
+Arazi Tikuliya	26.631,84.634
+Arazi Tiwaripur	26.359,83.181
+Arazi Unaula Jungle Number One	26.790,83.476
+Arazi Unaula Jungle Number Two	26.794,83.471
+Arazi Zabti	26.877,79.928;26.730,83.075
+Arazijot Kesho	27.562,81.754
+Arazimakimpur	25.075,87.777
+Arazipur	26.611,84.221
+Arba Chauhanan	26.050,72.610
+Arbahal	21.932,83.542
+Arbai	25.449,80.410
+Arbail	14.845,74.644
+Arbal	31.169,77.590;34.305,74.891
+Arbali	17.819,76.154;17.555,75.614
+Arbalia	22.712,88.776
+Arballi	21.025,76.042
+Arban	15.720,75.379
+Arbana	15.720,75.378
+Arbana Chakla	25.727,87.098
+Arbandh	20.108,85.184
+Arbapur	26.710,82.737
+Arbar ka Purwa	25.636,81.590
+Arbara	24.056,74.374
+Arbaraha	27.229,82.254
+Arbarhawa	27.008,83.370
+Arbaria	24.671,86.312
+Arbarwa	27.291,81.888;27.532,82.162;26.913,82.494
+Arbarwa Nadi	23.666,84.069
+Arbatkhera	25.873,74.383
+Arbeikere	12.155,77.475
+Arbesi Island	22.121,89.011
+Arbi	13.229,75.035
+Arbichapmangaon	21.262,82.716
+Arbira	21.137,80.874
+Arborwa Nadi	24.487,84.917
+Arbujwadi	18.887,76.799
+Arbutapuram	10.264,78.795
+Arch	34.235,74.770
+Arch & Buddhist writtings on stone	34.096,77.602
+Arch Falls	13.588,79.841
+Archaeological Museum	10.530,76.220
+Archai	8.958,76.938
+Archakarahalli	12.713,77.266
+Archakunipalem	17.998,83.335
+Archali	29.594,79.797
+Archalli	13.027,75.708
+Archampatty	10.777,78.547
+Archanderhama	34.113,74.610
+Archar	20.078,85.159
+Archchampalaiyam	11.377,77.627
+Archedabri	21.479,80.876
+Archha Barethi	25.409,81.000
+Archhandi	32.069,77.137
+Archheri	30.368,76.972
+Archhuang	22.632,93.079
+Archikanhalli	12.712,77.267
+Archinagere	12.742,76.893
+Archinakunnu	10.462,76.706
+Archipathar	27.659,94.784
+Archna	23.194,79.831
+Archoo	34.438,76.127
+Archu La	34.418,76.121
+Arcod	10.819,78.950
+Arcot	12.908,79.320;11.097,79.545
+Arcot Kuppam	13.209,79.710
+Arcotnayakkanur	10.784,78.037
+Arcottunayakkanur	10.784,78.037
+Arda	18.795,79.976;21.474,74.100;21.134,83.421;25.074,92.938;32.881,74.986;19.608,76.389;27.040,82.767;32.309,76.577;21.339,83.945;21.908,84.102
+Arda Khari	19.608,76.389
+Arda Tolaji	19.729,76.326
+Ardabahal	21.829,84.370;21.637,84.613
+Ardai	28.454,95.504
+Ardai Nadi	21.311,84.622
+Ardak	13.548,75.426
+Ardakiya	25.029,74.018
+Ardal Malwadi	16.211,74.260
+Ardala Khurd	21.655,76.128
+Ardala Theka	21.651,76.137
+Ardalan	21.713,75.951
+Ardalan Kalan	21.704,76.404
+Ardamala	13.786,79.830
+Ardana	25.461,76.097;24.933,76.610;26.098,87.824
+Ardanaripalaiyam	10.981,77.576
+Ardapal	21.071,85.739;21.546,84.335
+Ardapuram	17.964,82.750
+Ardara	19.092,83.016
+Ardarappatti	10.947,78.511
+Ardarnarlpalalyam	11.291,77.447
+Ardatolaji	19.729,76.326
+Ardauna	25.917,83.672
+Ardauni	26.460,78.193
+Ardav	19.996,76.612
+Ardavidu	15.677,78.960
+Ardawa	19.996,76.612
+Ardawata	28.188,75.629
+Ardawata ki Dhani	28.185,75.626
+Ardaya	27.170,77.750
+Ardeli	19.857,81.789
+Arden Metta	18.748,81.986
+Arderam	19.166,78.248
+Ardeshahalli	13.222,77.565
+Ardevalasa	18.284,83.592
+Ardewa	26.081,84.936
+Ardha	25.707,92.909
+Ardha Nari	17.574,75.562
+Ardhamala	13.785,79.828
+Ardhanaripalaiyam	10.702,76.981;11.170,77.604;11.189,78.000;10.537,77.057
+Ardhannapalem	17.918,83.199
+Ardhapimpri	19.266,75.506
+Ardhapur	19.287,77.375
+Ardhavaram	16.688,81.505
+Ardhe	23.698,84.771
+Ardhi	32.164,76.470
+Ardhial	32.127,75.817
+Ardhpur	25.804,82.592
+Ardi	21.046,74.957;22.718,73.037
+Ardifond	14.996,74.093
+Ardikoppa	13.473,75.332
+Ardirai	19.411,79.360
+Arditara	21.411,74.057
+Ardooka	27.631,77.026
+Ardopchad	34.474,76.252
+Ardophond	14.998,74.095
+Arduka	27.631,77.026
+Ardunamau	26.808,81.004
+Ardusa	25.818,76.545
+Ardver Sar	36.369,75.275
+Ardwan	19.828,78.794
+Ardy	13.523,74.973
+Are	16.635,74.132
+Are Halla	17.027,76.804;16.188,76.269
+Are Halli	12.764,77.766
+Are Hoshalli	12.492,77.332
+Are Khad	31.376,76.810
+Are Mural	16.312,76.219
+Are Telagadde	14.602,75.094
+AreKere	12.889,77.597
+Area	23.416,84.624;22.821,84.802
+Areadih	24.827,85.250
+Areakodu Thanda	17.322,80.065
+Areangadi	14.328,74.491
+Arearjhar Pt I	26.268,90.415
+Arebammanhalli	13.143,77.285
+Arebannimangala	13.154,77.717
+Arebas	22.358,78.331
+Arebasanakoppa	15.270,74.942
+Arebasapura	14.538,75.955
+Arebasapuram	14.538,75.955
+Arebenchi	16.002,75.279
+Arebenchi Thanda	16.007,75.264
+Arebettu	13.220,74.802;12.831,75.088
+Arebinnamangala	13.155,77.717
+Arebommanahalli	13.143,77.285;17.213,77.242
+Arechakanahalli	12.471,77.001
+Arechakanhalli	12.471,77.002
+Aredana	24.143,84.256
+Aredih	23.113,85.558
+Aredotlu	13.943,75.722
+Aredpally	19.151,79.319
+Aredu	16.669,81.469;18.181,77.903
+Areekamala	12.111,75.554
+Areekara	9.803,76.614
+Areekkad	11.213,75.806
+Areekkakunnu	9.739,76.721
+Areekkal Waterfalls	9.918,76.537
+Areekkuzhi	11.457,75.873
+Areekode	11.235,76.049
+Areekulangara	11.304,75.938
+Areepadinjatt Colony	11.349,75.838
+Areeparambu	9.608,76.612
+Areethod	11.070,75.920
+Aregadde	12.775,75.715
+Aregalli	15.310,74.586
+Aregallu	12.578,75.969
+Aregaon	21.257,77.447;20.142,76.714;22.801,78.782;22.865,78.637;20.413,79.426;20.109,79.351;20.468,79.546;21.006,79.585;19.940,77.608
+Aregaon Bk	19.939,77.608
+Aregaon Kh	19.944,77.611
+Aregeda	18.943,83.929
+Aregoppa	14.879,75.101
+Aregorildarti	17.915,78.357
+Areguda	19.364,79.600;19.330,79.516;17.101,78.897
+Aregudam	17.216,78.959;17.558,79.032
+Aregudem	17.681,79.499;17.261,79.086;17.217,79.071;17.101,78.897;17.216,78.958;17.144,80.030;17.557,79.031;17.443,79.253;17.090,79.474;16.912,79.146;17.224,79.611;19.396,79.820;17.325,78.946
+Aregujjanahalli	13.334,77.213
+Areguli	14.994,74.622
+Aregundi	13.753,74.879
+Aregura	19.245,79.250
+Arehada	14.166,74.923
+Arehalla	14.537,74.880
+Arehalli	13.046,75.803;12.936,77.829;13.223,77.948;14.150,75.624;13.796,76.395;13.643,76.093;13.713,76.947;13.445,76.853;14.274,75.865;12.739,76.304;14.036,76.139;12.906,76.723;12.774,77.259;12.910,77.538;13.225,77.130;13.571,75.191;13.638,75.557;14.093,76.183;13.454,76.220;13.167,78.121;12.764,77.767
+Arehalli Cross	12.943,77.837
+Arehalli Guddadahalli	13.271,77.567
+Arehallihatti	14.036,76.139
+Arehama	34.298,74.817
+Arehole	13.833,74.723
+Arehole Navunda	13.754,74.656
+Arehosahalli	12.492,77.332
+Arei	19.216,83.841
+Areigudi	21.149,83.708
+Arej	26.732,76.908
+Arejhar	20.531,81.054;20.705,80.789
+Arekadavu	11.297,76.639
+Arekadu	12.323,75.825
+Arekal	15.660,77.367
+Arekal Hole	12.495,75.565
+Arekal Koppal	12.436,76.354
+Arekalhosahalli	12.879,76.239
+Arekalludoddi	12.694,77.000
+Arekambe	11.444,76.840
+Arekandoddi	12.685,77.010
+Arekarkal	12.658,77.562
+Arekattedoddi	12.483,77.317
+Arekavundanpudur	10.783,77.006
+Arekel	21.268,82.811
+Arekere	12.888,75.779;13.200,77.538;12.409,76.394
+Arekere Koppal	12.407,76.389
+Arekere Koppalu	12.889,75.773;12.406,76.389
+Arekeri	12.888,75.779
+Arekona	20.545,81.472
+Arekop	14.768,75.083;14.879,75.102
+Arekoppa	14.768,75.083;14.352,75.207;12.335,77.481
+Arekurahatti	15.517,75.315
+Arekuratti	15.517,75.314
+Arel	32.433,75.573;32.484,76.172
+Arela	27.288,78.115;28.022,79.896;27.428,80.024
+Arele ka Pura	26.531,78.472
+Arelekapura	26.531,78.471
+Areli	32.392,75.709
+Areli Ismailpur	28.028,79.885
+Arelinganpalya	13.081,77.082
+Arelu Halla	12.993,75.482
+Arem Konda	14.896,78.752
+Aremadanahalli	12.760,76.030
+Aremajigeri	14.762,75.880
+Aremajjigere	14.762,75.880
+Aremakalahalli	13.328,78.149
+Aremallapur	14.639,75.758
+Aremallapura	14.638,75.758
+Aremanda	16.116,80.572
+Aremane	14.296,74.831
+Aremane Gudde	12.855,75.622
+Aremanidova Kattava	14.997,79.084
+Arempudi	17.270,82.375
+Arempula	17.272,80.074
+Aremurala	16.312,76.218
+Aren Dogri	31.585,78.384
+Arena Kalan	24.820,75.480
+Arenahalli	12.662,76.370;12.416,76.177
+Arenakoppa	14.042,75.455
+Arencho Peak	35.968,75.168
+Arenda	18.684,79.806;19.382,80.269;24.211,87.688
+Arendur	14.280,74.878
+Arendur Nadi	14.291,74.896
+Arendura	14.280,74.878
+Arenhalli	12.419,76.178
+Areniya Ka Pura	26.773,77.087
+Arenti	26.058,77.670
+Arenuru	13.280,75.600
+Arepaka	17.798,83.076
+Arepalem	15.065,79.320;15.254,79.320
+Arepalle	16.268,77.863;13.631,79.277;18.001,79.746;17.887,78.650;18.215,78.621;18.071,79.070;18.285,78.983;18.151,79.946;18.313,79.645;18.029,79.620;19.196,78.445;18.812,79.677;18.217,78.347;19.105,78.467;16.250,79.843
+Arepalli	16.029,80.695;16.250,79.843;18.188,77.908;17.988,78.892;18.108,79.064;18.114,79.500;19.147,80.417;18.070,77.906;18.621,78.154;18.058,78.138;18.216,78.348;18.216,78.621;18.617,78.956;18.446,78.911;17.519,81.207;18.469,79.125;18.381,79.118;18.136,79.200;19.065,79.023;18.460,79.497;18.416,79.498;17.887,78.650;19.200,78.449;19.104,78.467
+Arepally	18.070,77.906;18.108,79.739;17.907,78.677;18.380,79.614;18.460,79.497;18.534,79.295;18.351,78.404;18.058,78.138
+Arepalya	12.937,77.039;13.076,77.044;13.071,77.190;11.813,77.243
+Arepani	24.106,77.359
+Arepur	11.964,76.662
+Arepura	11.963,76.663
+Arepureddivandlapalli	13.759,79.063
+Areraj	26.549,84.666
+Aresalavarikhandrika	14.497,80.123
+Areshankar	16.406,76.017;16.277,76.320
+Areshankara	16.278,76.320
+Areshirur	13.829,74.753
+Areshiruru	13.830,74.756
+Aret	25.129,73.572
+Aretalagadde	14.622,75.089
+Aretara	22.600,82.835
+Areth	21.307,73.164
+Areti	26.058,77.669
+Aretippuru	12.510,77.122
+Aretongu	18.044,81.052
+Arevarigudem	17.092,79.497
+Arevenu	11.408,76.874
+Arewada	19.457,80.612
+Arewadi	17.109,74.954
+Areyatti	11.463,76.885
+Areyur	12.567,75.897
+Areyuru	13.268,77.000
+Arga	32.378,76.509
+Argadegavan	19.390,76.031
+Argadegavhan	19.389,76.031
+Argadha	27.191,82.962
+Argahar	13.183,77.579
+Argahara Somarasanahalli	13.074,78.259
+Argaja	25.096,82.463
+Argal	12.570,75.962
+Argali	24.367,85.981
+Argalia	20.595,84.432
+Argalipur	25.511,81.308
+Argam	30.507,79.446;34.376,74.686
+Argampalaiyam	11.367,77.461
+Argan	21.425,84.442
+Argandi	24.934,87.552
+Arganglas	34.591,77.768
+Arganglas Group	34.667,77.783
+Arganglas Kangri	34.606,77.900
+Argaon	21.119,76.941;20.034,73.866;19.566,76.867;21.208,76.186;21.153,77.847;21.104,80.906;27.084,81.017;21.306,83.698;16.784,73.659
+Argaralkal	12.441,77.598
+Argarh	24.514,83.416
+Argarha	27.186,83.023
+Argarsingi	18.857,83.967
+Argarwa	27.958,81.313
+Argaskamni River	30.500,79.216
+Argat	24.288,81.249
+Argatta	18.092,81.457
+Argawan	26.182,81.693
+Arge	14.767,74.160
+Argeni	24.248,74.143
+Arghatiapatna	20.328,84.861
+Arghatmau	25.187,79.627
+Arghaun	31.030,77.155
+Arghawa	26.528,86.026
+Arghudih	24.387,86.265
+Arghupur	26.019,82.740
+Arghupur Kalan	26.156,82.647
+Arghupur Khurd	26.083,82.648
+Argi	33.588,78.019;33.644,78.032;33.298,74.380
+Argo	21.672,75.629
+Argoal	21.969,87.634
+Argonda	18.230,78.281
+Argonri Pahar	24.929,87.559
+Argora	23.350,85.293
+Argori	23.185,85.319
+Argowal	31.749,75.736
+Argu	30.834,77.130
+Arguhal	33.807,75.241
+Argul	18.736,78.275
+Argupur	26.252,82.463
+Argurd	13.984,74.957
+Argurwa	27.997,81.465
+Argusola	19.128,83.545
+Argutti	14.379,74.700
+Argyut	33.456,75.923
+Arha	24.940,85.833;28.415,77.748
+Arhad	20.831,77.824
+Arhadihi	21.722,83.895
+Arhaikatta	20.606,80.623
+Arhaikatta Dandasur	20.612,80.606
+Arhal	31.208,77.702
+Arhala	15.520,76.478;15.480,76.484
+Arhalli	12.700,77.652
+Arhama	33.738,74.837
+Arhan	26.174,79.938
+Arhana	25.896,80.315
+Arhang	33.525,75.117
+Arhanguda ( Kambaguda )	19.002,83.699
+Arhanpur	26.612,79.929;25.761,82.392;25.560,81.890
+Arhanpura	25.032,85.255
+Arhapani	21.088,82.818
+Arhapara	21.678,83.876
+Arhapura	27.658,78.516
+Arhara	26.425,86.280
+Arharia	26.230,82.920
+Arharia Khanumrai	26.240,83.183
+Arharia Nirghin Patak	26.243,83.186
+Arharia Parsan Patak	26.245,83.186
+Arhariamau	26.303,79.819
+Arharpur	26.860,79.186
+Arhatti	15.596,75.104;15.664,75.437
+Arhauli	27.988,79.019;25.452,81.228;28.421,77.813;26.343,80.751;25.492,81.230
+Arhawal	25.831,80.519
+Arhela	26.422,77.820
+Arher Nawargaon	20.658,79.882
+Arhera	27.526,77.622;27.075,77.746
+Arhi Nadi	26.572,81.629
+Arhia	25.364,83.081
+Arhipur	27.580,81.531
+Arhit	25.263,85.168
+Arhmalpur	27.421,81.572;27.007,82.168
+Arhnapur	27.374,80.633
+Arhu	32.584,76.050;26.904,79.518
+Arhum Nadi	23.543,84.540
+Arhupur	27.933,78.696
+Arhupura	27.064,78.877;27.289,79.031
+Arhwal Dongar	21.068,82.895
+Arhwan	24.817,85.262
+Ari	21.940,79.713;22.760,77.880;24.733,77.322;25.057,77.625;26.784,77.770;26.214,78.538;30.647,77.704;18.343,76.797;24.064,77.304;25.190,79.447;26.978,78.027;25.541,78.607;20.991,80.874
+Ari Bahmanhalli	17.214,77.242
+Ari Dih	26.460,81.998
+Ari Dongri	20.410,81.065
+Ari Nadi	26.849,81.764;23.141,84.000
+Ari Nala	28.418,78.960
+Ari Paharpur	25.431,83.493
+Ari Tal	33.449,74.908
+Aria	23.779,72.017;26.481,82.582;26.070,83.117;32.536,75.624;30.965,76.986
+Ariacheri	10.886,79.466
+Ariadda	18.183,82.672
+Ariagaon	26.440,88.355
+Ariakaduva Hole	12.241,75.162
+Ariakottu	11.570,76.451
+Ariali	25.700,76.125
+Ariamau	26.981,81.523
+Arianachikudikadu	11.517,79.096
+Ariankuppam	12.275,79.167
+Arianpara	18.969,80.806
+Arianpur	27.506,78.019
+Arianwala Kalan	30.726,74.705
+Arianwali	29.426,74.273
+Ariapadu	13.802,79.823
+Ariapalli	20.025,84.642
+Ariappapuram	8.874,77.373
+Ariapur	27.500,81.072;24.666,85.392
+Ariari	25.045,85.857;26.703,79.570
+Ariarni	11.587,76.288
+Ariasan	26.092,83.560
+Ariauna	26.459,82.504
+Ariawan	25.521,84.207;26.405,81.518;25.392,85.310
+Ariawn	25.903,84.526
+Ariba	18.862,83.997
+Aribagh Colony	34.016,74.827
+Aribas	26.574,76.990
+Aribi	19.303,83.486
+Aribi Nadi	19.292,83.471
+Aribpur	26.467,82.882
+Arich	32.996,76.425
+Arichap	12.472,75.180
+Arichapuram	10.708,79.478
+Aricharamangalam	11.281,79.751
+Arichchakkavundanur	10.515,77.924
+Arichchapuram	10.711,79.471
+Arichchipalaiyam	11.643,77.905
+Aricheri	10.199,76.305
+Arickayampuzha	11.309,76.455
+Arid	23.644,85.171
+Aridivalasa	18.284,83.592
+Aridpur	28.226,79.585
+Arif Chak	25.130,84.869
+Arifke	31.040,74.739
+Arifpur	27.054,79.420;30.315,77.596;28.849,77.915;27.816,78.422;26.440,81.642
+Arifpur Khajuri	29.587,78.346
+Arifpur Nawada	28.054,79.135
+Arifpurkheri	29.099,77.336
+Arifwadi	19.941,75.232
+Ariga Dev	12.786,75.223
+Arigada	23.648,85.456
+Arigalavaripalle	13.492,79.214
+Arigalavaripalli	13.492,79.214
+Arigam	33.928,74.688;33.935,75.100
+Arigatturai	13.351,80.121
+Arigela	19.045,78.174
+Arigelavandlapalli	13.645,79.141
+Arigelavaripalle	13.644,79.141;13.733,78.586
+Arigepalle	14.003,79.649
+Arigepalli	13.701,77.826;14.003,79.649
+Arigevarigutta	13.819,78.029
+Arigilapadi	13.028,79.687
+Arigilavadi	13.028,79.687
+Arigipalem	18.037,83.143
+Arigiyam	11.698,77.371
+Arigom	33.825,74.886;33.936,75.102;33.639,75.096
+Arigoundanur	11.884,77.958
+Arigudi Katta	12.701,75.519
+Arigundram	13.825,80.003
+Arigutun	33.629,75.018
+Arihal	33.814,74.894
+Arihana	25.580,87.771
+Arihant Nagar	28.675,77.125
+Arijan	33.647,74.866
+Arijan Deosar	33.633,74.928
+Arijanacolony	10.686,78.191
+Arijandeosar	33.631,74.928
+Ariju - Traditional men's dormitory	26.391,94.536
+Arikadi	12.614,74.943
+Arikady	12.611,74.938
+Arikakoridi	18.879,83.696
+Arikara	8.789,76.704
+Arikarai	10.487,79.504
+Arikarankattur	11.187,77.851
+Arikaranpalayam	10.982,77.830
+Arikarevula	16.885,82.052
+Arikatlavaripalem	15.821,80.138
+Arikatota	18.461,83.315
+Arikatti	14.512,75.355
+Arikavundanpalaiyam	11.204,77.217
+Arikavundanpatti	11.445,78.273
+Arikela	13.406,78.494
+Arikera	15.405,77.199
+Arikera Tanda	15.420,77.194
+Arikere	13.302,77.904;13.467,77.712;13.298,78.251;15.405,77.199
+Arikh	22.253,70.009
+Arikhana	23.070,68.870
+Arikhar	33.843,75.258
+Arikhera	28.572,78.790
+Arikirevula	17.052,81.719
+Arikivalasa	18.574,84.226
+Arikkad	10.943,75.934;10.811,76.082;10.703,76.017
+Arikkakunnu	11.517,75.862
+Arikkambedu	13.161,80.129
+Arikkarampalaiyam	10.973,78.060;10.982,77.830
+Arikkaranvalasu	10.798,77.856
+Arikkod	11.235,76.050
+Arikkulam	11.488,75.715
+Arikkulam Mukku	11.486,75.715
+Arikunnu Colony	11.457,75.701
+Arikunte	13.392,78.192
+Arikuntla	18.357,79.329
+Arikyal	16.339,76.356
+Aril	12.013,75.344
+Aril Nadi	27.929,79.409;27.668,79.460;28.406,79.000;28.001,79.368
+Arila	25.403,76.038
+Arila Raghunathpur	25.191,84.132
+Arilova Colony	17.768,83.308
+Arimakulapalle	13.299,79.280;13.121,79.040
+Arimalam	10.255,78.884
+Ariman Chelka	16.267,79.100
+Arimanahalli	12.857,78.228
+Arimanal	11.155,76.326
+Arimanimethaka	14.599,79.244
+Arimanipadu	14.023,79.804
+Arimanipalli	13.207,79.254
+Arimanipenta	12.782,78.571
+Arimannil Thazhe	11.544,75.837
+Arimantapam	9.651,78.418
+Arimantapamrajakkalkudi	9.649,78.408
+Arimanu Bodu	13.549,79.867
+Arimanu Garuvu	18.266,82.993
+Arimanupenta	13.604,78.370
+Arimara	26.044,90.658
+Arimbra	11.120,76.026
+Arimbur	10.494,76.147
+Arimera	18.252,82.582
+Arimula	11.693,76.127
+Arimulai	12.779,78.848
+Arimuttanapalli	12.873,78.404
+Arinaganahalli	13.213,78.153
+Arinam Akkivalasa	18.269,83.779
+Arinattam	11.700,79.366
+Arinayanampettai	10.992,78.383
+Arinayyagapuram	9.108,77.425
+Arinchermala	11.706,76.068
+Arind	28.124,76.395
+Arinda	18.683,79.807
+Aring	27.484,77.528
+Aringaguda	18.460,82.057
+Aringiguda	18.457,82.019
+Aringtoli	23.101,84.613
+Aringula	12.747,74.910
+Arini	12.737,75.681
+Arinjanappatti	10.401,78.636
+Arinji Alias Kantabanjaguda	18.303,82.047
+Arinjinnapatti	10.401,78.636
+Arinkallu	12.425,75.276
+Arinkunam	12.371,79.635
+Arintodu	12.422,79.453
+Aripaka	17.797,83.075
+Aripalapatty	11.238,78.387
+Aripanthan	34.061,74.577
+Aripar	32.519,75.680
+Aripara	22.356,88.197;20.148,84.962
+Ariphpur Bhagta Nagla	28.175,78.708
+Aripirala	16.538,80.982
+Aripireddigaripalle	13.593,78.697
+Arippa Ecotourism Village	8.836,77.029
+Arippambra	12.108,75.365
+Arippara Waterfall	11.438,76.046
+Arippara Waterfalls	11.438,76.047
+Aripra	11.004,76.175
+Ariprode Colony	12.462,75.334
+Aripur	25.694,83.620
+Aripur Sarayan	26.038,83.795
+Aripura	25.064,85.033
+Aripuram	10.148,78.652
+Ariputraghati	18.778,82.951
+Arisakani	19.491,83.434
+Arisakendu	19.543,83.307
+Arisana natham	10.439,78.353
+Arisana street	10.471,78.460
+Arisanatheru	10.936,78.706
+Ariseari Kandriga	14.497,80.123
+Arisepalle	16.209,81.120
+Arishinagere	14.186,75.327
+Arishinagundi	14.462,76.344
+Arishinaguppi	14.663,75.198
+Arishinakunte	13.078,77.423;13.095,77.212
+Arishinkunte	13.094,77.213
+Arishpur	33.713,74.862
+Arisikavundanpalaiyam	11.810,79.592
+Arisikkuludan	9.362,78.362
+Arisina Kallu	12.429,77.700
+Arisinadahalli	13.163,76.692
+Arisipalaiyam	11.659,78.145
+Arisipalayam	11.646,77.906;10.866,76.969;11.666,78.142
+Aritar	27.185,88.665
+Aritar Barbati	27.178,88.665
+Aritha	23.149,73.646
+Arithi	23.151,73.682
+Aritoli	23.342,85.673
+Ariton	14.382,74.496
+Aritoriya	22.577,78.519
+Arittapatti	10.037,78.285
+Ariun Patti	26.030,82.923
+Ariunwadi	17.309,74.819
+Arivalur	11.058,79.657;10.733,79.589
+Arivarikuzhi	8.760,76.931
+Arivelly	10.932,79.409
+Arivemula	15.212,79.242
+Arivi Malai	9.519,77.202
+Arivilanjapoil	12.260,75.481
+Ariviripattanam	10.035,78.424
+Arivitti	9.885,78.969
+Arivizhimangalam	10.867,79.526
+Ariwara	24.390,73.237
+Ariya Gaundan Nad	11.955,78.770
+Ariyachcheri	10.884,79.467
+Ariyad North	9.554,76.350
+Ariyadka	12.671,75.262
+Ariyagondanpatti	10.499,78.390
+Ariyagoshti	11.486,79.733
+Ariyagoundampatti	10.566,78.461
+Ariyagoundanur	10.721,78.166
+Ariyakadu	11.832,77.915
+Ariyakavundanhalli	12.081,78.140
+Ariyakavundanpatti	11.445,78.272;11.635,78.023
+Ariyakavundanpatti Pudur	11.454,78.291
+Ariyakavundanur	11.564,77.651
+Ariyakkattuvalasu	11.217,77.639
+Ariyakkavundanpatti	10.566,78.461;11.668,78.100
+Ariyakkonpatti	10.505,78.578
+Ariyakkudi	10.042,78.787
+Ariyakkurichi	9.849,78.588
+Ariyakonpatti	10.505,78.578
+Ariyakoshtsri	11.569,79.741
+Ariyakudi	10.042,78.786;9.409,78.684
+Ariyakulam	8.510,77.729;8.728,77.802
+Ariyakundu	9.296,79.276
+Ariyakunjur	12.223,78.834
+Ariyakurichchi	9.850,78.588
+Ariyallur	11.083,75.849
+Ariyalur	11.136,79.072;10.495,79.558;10.542,79.650;9.658,78.709;11.890,79.478;11.926,78.998
+Ariyalurtirukkai	12.013,79.383
+Ariyamangalam	10.808,78.725;9.269,78.383;9.695,78.624
+Ariyamangalam Kuvzhalakudi	10.821,78.729
+Ariyamaraikadu	10.143,79.096
+Ariyambakkam	12.911,79.796
+Ariyampalaiyam	11.639,77.870;11.491,77.965;11.615,78.473
+Ariyampalayam	11.530,78.021
+Ariyampatti	10.515,78.432;10.489,78.344;11.717,77.911;10.896,78.470
+Ariyampatti Pallakkudi	10.489,78.344
+Ariyampoosariyur	10.862,78.384
+Ariyampundi	12.436,79.466
+Ariyan	24.868,85.451
+Ariyanachchi	9.875,78.626
+Ariyanachchipalaiyam	10.606,77.377
+Ariyanampettai	10.993,78.382
+Ariyanapalli	12.702,78.203
+Ariyanapuram	9.256,78.474
+Ariyanayagapuram	9.539,77.701
+Ariyanayakipuram	8.721,77.545;9.112,78.252;8.654,77.753;8.584,77.892
+Ariyandi	10.438,79.013
+Ariyandipatti	10.369,78.485;10.286,78.534
+Ariyandipuram	9.620,78.658
+Ariyandivalasu	10.905,77.690
+Ariyanendal	9.510,78.627
+Ariyaneri	10.915,78.385
+Ariyanipatti	10.645,79.033
+Ariyankoothalur	11.016,79.521
+Ariyankottai	9.579,78.794
+Ariyankundal	11.014,79.534
+Ariyankuppam	12.713,79.141;11.895,79.808;12.127,79.671
+Ariyankuppam River	11.906,79.828
+Ariyanllur	10.316,77.914
+Ariyannur	10.609,76.084
+Ariyanpara	19.018,80.923
+Ariyantangal	12.210,79.782
+Ariyanthuthur	11.163,78.126
+Ariyanur	11.596,78.082;12.361,79.485;12.416,79.985;9.639,78.523
+Ariyanvayal	13.280,80.264
+Ariyapadaivedu	10.935,79.358
+Ariyapadaiveedu	10.934,79.356
+Ariyapadi	12.714,79.226;12.491,75.099;12.560,79.442
+Ariyapakkam	13.313,80.032;13.242,79.856
+Ariyaperumanur	11.782,78.949
+Ariyaperumbakkam	12.886,79.657
+Ariyapettanpatti	10.510,77.949
+Ariyappancheri	13.072,80.075
+Ariyappareddipudur	11.245,77.122
+Ariyappatti	10.515,78.433
+Ariyappuvayal	9.789,78.978
+Ariyapusariyur	11.857,77.821
+Ariyaravi	11.416,79.251
+Ariyasaippetta	11.908,79.743
+Ariyassery	10.681,76.458
+Ariyathidal	10.938,79.381
+Ariyathurai	13.350,80.122
+Ariyatla Male	12.505,75.617
+Ariyattur	13.098,79.886;13.239,79.855;12.560,79.228;12.540,79.671
+Ariyavakkam	12.984,79.839
+Ariyavanendal	9.865,78.819
+Ariyavuerpatti	10.757,78.582
+Ariyavur	10.766,78.574
+Ariyavur River	10.794,78.662
+Ariyenbror	33.482,75.453
+Ariyiraksam	8.725,76.717
+Ariyirundamangalam	11.754,79.678
+Ariyl	12.015,75.333
+Ariyululi	30.137,79.416
+Ariyun	13.102,79.472
+Ariyur	12.875,79.102;13.102,79.471;10.909,77.914;11.097,78.132;11.907,79.699;10.422,78.737;10.475,78.901;10.871,78.909;13.268,77.000;12.862,79.478;11.995,76.505;10.976,76.402;11.873,79.170;10.806,77.929;11.963,79.441;9.213,77.467
+Ariyur Kaspa	11.309,78.381
+Ariyur Patty	11.227,78.005
+Ariyur Tekkummuri	10.773,76.389
+Ariyurnadu	11.309,78.381
+Ariyurpatti	11.226,78.005
+Ariyuru	11.995,76.505
+Ariz	33.369,75.817
+Arja	33.972,73.656
+Arjadi	12.797,78.876
+Arjal	20.643,81.121;26.087,84.419;21.787,74.549
+Arjala	23.681,75.306;23.366,75.252
+Arjalkho	21.361,80.712
+Arjalpara	18.782,81.649
+Arjamga	17.283,77.128
+Arjan	27.356,79.587
+Arjan Chak	26.943,81.227;32.478,75.270
+Arjan Lahr	31.881,76.302
+Arjan Manga	31.700,75.210
+Arjan Naga	31.877,76.318
+Arjan Purwa	26.948,81.948
+Arjan Singh	27.088,81.721
+Arjan Singh Ki Dhani	29.817,74.249
+Arjana	27.409,70.921
+Arjanagiri Agraharam	17.911,82.935
+Arjanaipur	26.331,82.396
+Arjanala	17.289,75.838
+Arjanapuram	17.775,82.744
+Arjanbad	24.080,86.488
+Arjangi	17.364,76.434
+Arjangutta	18.869,79.957
+Arjani	23.137,77.889;23.217,78.313
+Arjaniar	27.092,71.471
+Arjanipur	26.056,84.332
+Arjankheri	25.217,74.767
+Arjanpur	28.330,79.776;25.310,78.307;25.000,80.659;25.932,82.656;27.340,82.493;25.600,81.748;31.879,75.313;31.990,75.443;27.283,80.791;29.160,79.516;22.592,85.409
+Arjanpura	27.636,75.727;26.127,77.962;26.090,74.648
+Arjansar	23.906,71.698;28.905,73.944
+Arjapur	18.787,77.747
+Arjar	25.316,78.836
+Arjar Tal	25.316,78.828
+Arjara	25.608,79.141
+Arjari	23.924,85.786
+Arjenahalli	13.390,78.123
+Arjenathpura	29.091,73.497
+Arjerangiahnapalya	13.359,77.092
+Arji	12.183,75.792;30.650,77.320;27.076,83.024
+Arjit Mountain Top	30.987,78.684
+Arjit Valley	30.997,78.663
+Arjit mountain	30.963,78.636
+Arjiya	25.411,74.640
+Arjiyana	25.660,72.484
+Arjkohoda	19.874,78.615
+Arjo Chak	32.085,75.333
+Arjon Majra	30.327,77.391
+Arjonhalli	12.390,77.517
+Arjoni	19.603,78.803
+Arjot	31.336,77.153
+Arju	26.079,82.321
+Arjua	23.677,85.803
+Arjula Xing	23.171,81.508
+Arjumanpura	29.428,74.662
+Arjumpur	26.445,81.250
+Arjun	26.464,83.118
+Arjun Ateru	25.826,81.503
+Arjun Bhiro	26.902,82.638
+Arjun Bigha	24.970,84.248;24.672,84.937
+Arjun Devra	24.167,81.009
+Arjun Gupha	32.214,77.203
+Arjun Kund	24.456,79.207
+Arjun Nadi	25.360,79.706;22.373,79.965
+Arjun Nagar	20.964,77.777;28.731,77.762;29.816,76.385
+Arjun Patti	26.154,82.919
+Arjun Pura	25.739,74.286
+Arjun Purwa	26.994,79.815;27.528,81.591;27.048,81.861
+Arjun Singh	27.067,82.082
+Arjun Singh Purwa	26.882,82.104
+Arjun Tola	22.237,80.274
+Arjun ka Pura	26.543,77.851
+ArjunNagar	18.364,75.281
+Arjuna	33.447,76.192;23.715,78.890;20.322,78.068;24.558,85.081;25.404,87.836
+Arjuna Bettahalli	13.160,77.419
+Arjuna Bijulia	25.919,86.116
+Arjuna Chinnenahalli	14.766,76.547
+Arjuna Nadi	9.404,77.969
+Arjuna Tanda	18.673,77.317
+Arjuna's Penance	12.618,80.193
+ArjunaUdaiyar Kadu	11.669,78.216
+Arjunachinnayyanahalli	14.766,76.548
+Arjunagi	16.603,77.157;17.123,76.172;17.364,76.433
+Arjunagiri Agraharam	17.910,82.935
+Arjunaguda	19.383,83.706;19.155,83.384
+Arjunah	25.344,80.433
+Arjunahalli	12.530,76.384;12.808,76.933;12.390,77.518
+Arjunai Simri	27.552,79.104
+Arjunalli	18.830,80.405
+Arjunally	18.828,80.403
+Arjunalova	17.670,81.788
+Arjunamau	26.669,80.761
+Arjunapar	25.788,86.747
+Arjunapara	20.204,82.598
+Arjunapatla	17.999,79.001
+Arjunapuram	15.228,78.475;19.034,84.577;9.470,77.994;9.625,77.614
+Arjunarpatti	10.692,78.903
+Arjunavalasa	18.197,83.623
+Arjunawada	16.210,74.566
+Arjunbettahalli	13.160,77.419
+Arjunbhita	26.100,87.709
+Arjunbigha	24.619,84.307
+Arjunbila	22.597,85.965;21.895,85.824
+Arjunchua	21.908,85.001
+Arjunda	21.328,83.306;21.645,83.524;21.239,83.829;20.946,81.202;21.269,83.010
+Arjundara	20.913,84.693
+Arjundarha	21.934,83.735
+Arjundeh	23.277,79.173
+Arjundhara	20.807,84.771
+Arjundih	23.354,86.000
+Arjundiha	26.835,82.640;26.669,83.711
+Arjungachi	24.359,87.741
+Arjunganj	26.556,81.177
+Arjungaon	22.801,78.632
+Arjungarh	25.663,74.088;25.479,74.193
+Arjungawan Khurd	25.462,77.760
+Arjunghondi	22.105,77.934
+Arjungi	17.122,76.175
+Arjungi Budrukh	17.123,76.172
+Arjunguda	19.154,83.383
+Arjungutta	18.867,79.955
+Arjunha	26.830,83.942
+Arjuni	19.599,78.803;21.678,79.391;20.299,81.488;21.050,79.611;21.537,79.960;20.389,80.305;20.360,79.214;20.036,78.776;21.744,79.886;23.415,78.681;21.690,82.061;21.511,82.609;21.095,80.153;21.025,80.917;20.817,80.028;20.944,81.207;20.737,81.561;20.399,81.760;21.001,81.319;20.402,79.793;23.803,78.713;20.730,81.339;21.528,80.243;21.998,82.355;21.601,82.721;21.471,82.266;21.270,82.482;20.767,80.949;21.679,81.662;20.253,82.126;21.995,83.008;24.125,87.760
+Arjuni Morgaon	20.819,80.023
+Arjuni River	24.105,72.674
+Arjuni Tukum	20.367,79.222
+Arjunitola	21.751,79.886
+Arjunjhari	21.385,84.729
+Arjunjhir	22.291,79.939
+Arjunkahuwa	24.503,81.708
+Arjunkhedi	23.727,77.594
+Arjunkhiria	24.428,78.633
+Arjunnagar	21.082,83.143;27.636,79.226
+Arjunnala	21.758,79.795
+Arjunnalatola	21.755,79.803
+Arjunnugar	28.562,77.207
+Arjunpatti	25.305,82.544;25.404,82.204
+Arjunpukur	23.378,88.239
+Arjunpur	22.620,88.425;24.998,80.663;24.776,87.722;28.073,77.987;29.162,79.514;27.091,79.409;26.965,79.618;27.579,78.531;27.317,79.291;27.360,79.701;25.579,81.046;25.959,82.209;25.986,82.444;25.486,82.371;25.221,82.367;25.328,82.580;25.319,82.661;25.223,82.538;25.183,82.530;25.155,82.594;25.116,82.630;25.030,82.705;25.134,82.741;25.332,82.766;25.359,81.075;27.051,80.904;28.126,79.873;28.538,78.746;28.410,78.544;26.026,81.882;27.326,82.060;27.020,82.012;26.112,82.084;26.190,82.217;26.094,82.193;26.757,82.330;26.292,82.278;26.495,82.406;25.965,81.617;25.596,81.753;26.163,81.711;28.293,79.718;25.600,84.017;25.674,84.158;27.374,80.734;24.719,87.942;21.786,85.854
+Arjunpur Garhi	27.167,79.212
+Arjunpur Nauabad	27.670,78.788
+Arjunpur Pakan	24.773,82.049
+Arjunpur Qadim	27.677,78.801
+Arjunpur Suklan	24.777,82.040
+Arjunpura	24.408,76.744;24.929,74.759;24.327,73.218;24.102,79.792;27.211,76.052;26.090,74.648;26.606,77.223;27.412,75.138;27.023,77.637;26.123,77.970;26.888,78.416;26.737,78.545;26.299,74.537
+Arjunpura Jageer	26.284,74.542
+Arjunpura Khalsa	26.299,74.537
+Arjunsar Station	28.932,73.868
+Arjunsingh ka Pura	26.519,78.515
+Arjunsondi	17.755,75.730
+Arjuntanr	23.718,85.616
+Arjunti Rith	19.899,79.451
+Arjuntola	21.635,79.735
+Arjuntoli	25.596,86.083;23.200,85.697
+Arjunudupalem	16.678,81.681
+Arjunvari	21.968,78.965
+Arjunvas	23.421,69.682
+Arjunwada	16.473,74.134;16.374,74.283;17.286,79.099
+Arjunwari	21.769,77.995
+Arjunyai	24.731,79.982
+Arjunyai Nadi	24.722,79.990
+Arjurkhedi	23.728,77.595
+Arjuvalsa	18.618,83.075
+Arjya	25.418,74.633
+Arjyal	11.789,75.838
+Arjyapalli Marine	19.317,84.974
+Arka	22.873,78.035;21.084,79.240;24.105,84.308
+Arka Fatehpur	25.460,81.517
+Arka Guda	19.398,79.819
+Arka Muhammadpur	25.450,81.517
+Arkadu	13.212,79.713;12.328,79.948;11.933,79.323
+Arkai Thanda	19.186,78.345
+Arkaikela	21.841,84.940
+Arkalgud	12.763,76.062;12.668,76.053
+Arkalguda	17.590,78.520
+Arkalli	12.779,75.914
+Arkalvadi	11.776,76.870
+Arkam Para	19.307,81.978
+Arkampundi	12.267,79.324;12.390,79.359
+Arkana	12.815,74.951
+Arkanan	26.768,81.926
+Arkanda	24.103,84.314
+Arkandai	29.910,79.026
+Arkandal	29.909,79.025
+Arkandi	24.264,80.728
+Arkapalle	16.820,78.765
+Arkapalli	19.132,80.194;19.135,80.164;16.821,78.765
+Arkapur	19.477,78.655;27.469,81.743
+Arkar	20.852,81.466
+Arkaraj Gutta	18.631,78.610
+Arkatha	21.966,83.990
+Arkathala	17.455,77.953
+Arkati Khala	30.873,77.312
+Arkatong	18.552,81.627
+Arkatvaripalem	15.822,80.138
+Arkavathy Layout	13.067,77.622
+Arkavathy Layout 11th Block	13.063,77.618
+Arkavathy Layout 22nd Block	13.048,77.596
+Arkavathy Layout 9th Block	13.067,77.605
+Arkavati River	12.289,77.433
+Arkbas	29.959,75.811
+Arkela	18.027,78.063
+Arkere	13.467,77.712;13.302,77.904;12.988,77.015
+Arkeri	13.399,77.119;12.461,77.502
+Arkha	25.871,81.311;25.448,81.055;27.247,80.562
+Arkhabari	26.843,82.742
+Arkhai Nadi	21.258,84.561
+Arkhakud	20.998,84.186;20.807,84.656
+Arkhan Dera	25.831,80.408
+Arkhango	24.440,85.870
+Arkhani Dhog	32.111,76.986
+Arkhapadu	19.028,84.517
+Arkhapur	26.678,82.587;26.548,82.644
+Arkhar	31.398,76.824
+Arkhed	20.677,77.377;19.045,76.917
+Arkhet	30.012,80.124
+Arkhola	29.877,79.459
+Arkholi	20.053,82.449
+Arkholi Pahar	20.053,82.430
+Arkhund	30.426,79.055
+Arki	31.152,76.967;32.443,76.475;31.314,77.308;25.456,81.096;23.002,85.530
+Arki alias Erki	23.002,85.530
+Arkia	25.028,74.018
+Arkil	21.189,85.128
+Arkini	29.533,80.311
+Arkkadu	10.840,79.079;10.819,78.950
+Arkkannoor	8.876,76.843
+Arkkavadi	12.016,79.022
+Arko	23.313,84.770
+Arkog	32.744,76.107
+Arkola	29.878,79.461
+Arkole	13.565,74.776
+Arkonamkhandigai	13.089,79.680
+Arkosa	23.430,84.732;24.357,85.845
+Arkot	30.058,79.949
+Arkota	24.837,87.005
+Arkotha	24.978,84.239
+Arktola	21.289,80.291
+Arkudel	13.012,75.176
+Arkula	12.874,74.943
+Arkunda	13.520,77.569
+Arkutal	10.852,76.757
+Arkuya	18.825,83.745
+Arkya Kalan	23.738,75.329
+Arla	15.438,74.009;17.780,82.611;31.999,76.672;17.098,73.907;21.047,81.123;32.669,75.445;32.326,76.046;21.422,74.494;12.952,75.016
+Arla Khas	32.078,76.499
+Arlabanda	15.899,77.159
+Arlachh	33.805,75.217
+Arlada	18.011,82.767;17.777,82.615
+Arlagaddadudem	17.135,79.381
+Arlagudem	16.990,79.901;17.817,80.965;18.475,80.422
+Arlagudi	18.358,83.145
+Arlahalli	14.096,77.208
+Arlahalu	14.733,76.646
+Arlai	24.840,75.830
+Arlalsandra	12.587,77.411
+Arlampalli	18.147,81.384
+Arlaoda	22.826,76.283
+Arlapada	18.393,82.381
+Arlapadavu	12.647,75.171
+Arlapadiya	15.030,79.258
+Arlapadu	13.802,79.824;17.033,80.483
+Arlapenta	18.031,81.053
+Arlapeta	17.952,80.994
+Arlapur	15.349,76.387
+Arlapura	12.917,76.426
+Arlaput	18.562,82.711
+Arlarputtu	18.396,82.433
+Arlasurali	13.815,75.175
+Arlavada	15.396,74.727
+Arlawada	22.827,76.283
+Arlayiput	18.396,82.434
+Arle	16.868,74.132;17.856,83.062
+Arledda	18.188,82.666
+Arledibba	13.141,77.329
+Arlegudem	16.991,79.902
+Arlekoppa	13.787,75.685
+Arleri	12.985,77.986
+Arlesandra	13.127,77.317
+Arli	18.836,77.694;19.519,79.307;19.837,78.373;18.626,84.054;32.988,74.936;17.727,76.160;19.616,78.421;19.699,78.590;18.793,83.969
+Arli (B)	19.699,78.590
+Arli Bhan	31.964,75.136
+Arli Buzarg	19.837,78.374
+Arli Godesra	19.000,78.054
+Arli Khurd	19.838,78.403;19.088,78.107
+Arli(K)	19.616,78.420
+Arlihalli	14.874,75.474;13.894,75.748;15.598,76.828
+Arlihond	14.305,74.896;15.102,75.001
+Arlikatte	14.122,76.022;11.991,76.760
+Arlikatti	15.210,75.166;15.930,75.431;15.789,74.655
+Arlikop	14.999,74.720
+Arlikota	18.795,83.118
+Arlikumri	12.414,75.969
+Arlikumri Kolli	12.428,75.954
+Arlimarad Koppal	12.473,76.107
+Arlimpada	18.380,82.385
+Arliya	25.041,76.020
+Arlot	31.184,77.041
+Arlu	30.706,77.390
+Arly (K)	19.095,78.107
+Arma	18.257,82.748;25.197,86.247
+Arma Konda	18.228,82.723
+Armada	18.969,83.842
+Armadag	23.595,85.415
+Armagondi	20.655,80.946
+Armai	23.038,84.589
+Armala	30.612,76.993
+Armalatdag	23.168,84.974
+Armalpur Parsia	27.765,80.963
+Armalsar	28.374,74.556
+Armalya Ki Dhani	26.982,74.656
+Armanekap	13.983,74.726
+Armanhalli	12.857,78.228
+Armantola	22.861,81.943
+Armapur	26.472,80.264;26.424,82.870
+Armar	25.627,80.829;25.313,85.167
+Armarajat	27.070,78.531
+Armari Kalan	20.837,81.411
+Armari Khurd	20.861,81.411
+Armedag	24.331,85.084
+Armela	20.152,82.520
+Armi	27.719,80.762
+Armiun	34.097,75.335
+Armiun Nar	34.102,75.309
+Armo	23.826,85.853
+Armoor	18.790,78.291
+Armori	20.471,79.979
+Armpalaiyam	11.145,77.837
+Armrutapura	14.137,76.247
+Armu	23.652,84.249
+Armurkasa	20.627,81.081;20.561,80.601
+Army Camp	34.461,75.037
+Army Colony	15.520,79.160
+Army Family Quarters	17.479,78.510
+Arn	31.777,76.959
+Arna	24.569,72.752;26.294,72.890;21.834,82.187;25.878,84.911;27.241,75.979;26.166,84.772
+Arna Nadi	21.301,77.704
+Arnada	18.784,83.617;23.209,75.489
+Arnadi	21.385,77.431
+Arnahwa	27.200,83.571
+Arnahwan	27.619,82.075
+Arnahwan Khurd	27.618,82.074
+Arnaich	29.558,77.546
+Arnakkal Cardamom Curing House	9.541,77.069
+Arnakkal Estate	9.552,77.071
+Arnakkal Junction	9.539,77.068
+Arnakonda	18.616,79.162;18.599,79.119
+Arnala	19.460,72.746;20.417,73.083
+Arnala Beach	19.451,72.749
+Arnala Island	19.465,72.731
+Arnalapada	19.450,72.750
+Arnali	25.810,74.057
+Arnalod	10.684,76.407
+Arnama	25.857,86.858
+Arnamala	18.111,81.872
+Arnameta	22.212,80.120
+Arnapalam	11.385,76.294
+Arnapur	27.056,79.504
+Arnas	33.185,74.823
+Arnaud	23.882,74.811
+Arnauda	24.192,76.535
+Arnaula	25.999,82.729
+Arnauli	30.172,76.413;30.819,76.487;30.225,77.290
+Arnauwa	28.431,81.054
+Arnawa	27.703,81.316
+Arnawan	27.863,81.310
+Arnawan Bank	24.805,86.129
+Arnawli	29.023,77.606
+Arnay	24.866,71.893
+Arnbajhar	22.667,76.251
+Arnbel	31.780,76.147
+Arned	24.554,74.278
+Arnehr	31.784,77.023
+Arnetha	25.379,75.995
+Arnetu	29.959,76.201
+Arni	18.074,76.292;18.309,76.214;20.065,77.952;20.929,74.846;25.585,74.929;25.069,74.307;27.863,77.826;32.438,76.379;12.668,79.285;30.831,77.053;27.153,82.639;26.545,83.410;32.498,75.523;32.489,75.568;23.598,76.083;12.452,79.044
+Arni Khana	27.997,81.112;27.906,80.791
+Arni Pass	29.622,78.917
+Arni Timba	22.600,70.819
+Arni Wala	30.554,74.305
+Arni ka Khera	25.079,74.323
+Arni pass	29.622,78.915
+Arnia	23.125,76.397;25.991,75.882;25.160,75.988;32.520,74.799;26.471,76.657;24.197,77.090;25.875,74.789;23.942,76.919;25.229,74.022;25.134,74.330;22.988,76.271
+Arnia Khurd	28.135,77.919
+Arnia Mansurpur	28.214,77.836
+Arniafa	31.486,76.283
+Arniala	31.626,75.951
+Arniala Khad	31.546,75.865
+Arniala Shahpur	31.612,75.941
+Arnian Talesra	27.701,78.425
+Arniaon	24.394,85.514
+Arniaro	24.429,70.528
+Arniatalai	23.648,76.038
+Arnippatti	10.500,78.875
+Arnivada	24.332,72.430
+Arniwala	30.347,74.258
+Arniwala Wajira	30.068,74.468
+Arniwala Wazira	30.068,74.469
+Arniwali	29.442,75.046
+Arniya	23.597,74.346;25.900,75.255;25.229,74.023;24.261,75.828;24.353,75.925;24.000,74.909;24.839,74.352;25.134,74.329;24.322,74.167;25.302,74.227;24.979,76.401;27.389,75.649;26.471,76.657;26.425,76.126;26.206,75.168;27.241,75.979;27.019,76.513;28.135,77.917;22.855,75.676;24.415,76.486;23.689,76.132;23.710,76.532;25.715,85.545
+Arniya Daud	22.947,76.788
+Arniya Gaji	23.040,76.563
+Arniya Johri	22.913,76.797
+Arniya Joshi	24.715,74.705
+Arniya Ka Kheda	23.935,75.999;23.689,76.131
+Arniya Kalan	26.643,76.298
+Arniya Kankar	26.424,75.604
+Arniya Khurd	26.664,76.316
+Arniya Mali	24.639,74.714;25.024,75.167;24.546,75.045
+Arniya Panth	24.786,74.639
+Arniya Ram	22.940,76.788
+Arniya Rasan	25.560,74.950
+Arniya Sultanpur	23.522,77.118
+Arniyakedar	26.168,75.924
+Arniyakhera	26.469,75.465
+Arniyala	26.666,74.195
+Arniyali Mahechan	25.469,72.015
+Arniyamal	26.058,75.807
+Arniyan	24.161,76.423;27.804,77.945
+Arniyanil	26.047,75.700
+Arnod	23.883,74.811
+Arnoda	24.700,74.755
+Arnodi	31.768,76.867
+Arnodi Khad	31.825,76.839
+Arnoli	30.236,76.550
+Arnon	29.859,76.218
+Arnoo	25.087,72.174
+Arnora	33.150,75.583
+Arnot	24.000,77.974;30.858,77.705
+Arnota	25.304,74.163;26.957,78.370
+Arnoth	27.723,78.348
+Arnra	25.993,75.027
+Arnti	21.046,79.513
+Arnua	32.539,75.336
+Arnya	25.452,76.077;24.972,76.645;24.489,75.204;24.980,76.401;22.848,75.685
+Arnya Gazi	23.040,76.563
+Arnya Gujar	23.558,75.067
+Arnya Kalan	24.588,76.061
+Arnya Khurd	24.632,76.021
+Arnyakhera	24.796,76.564
+Aro	33.093,75.900;32.720,75.998
+Aroali	24.043,87.944
+Aroan	23.739,87.480
+Arod	25.977,77.296;20.810,81.240;20.669,81.639
+Arod Muwara	23.144,73.906
+Aroda	22.213,76.391;26.623,77.336;26.015,77.355;26.267,76.665;22.403,76.021
+Arodapura	26.014,77.345
+Arodba	32.376,76.157
+Arodi	13.485,77.406;14.008,74.818
+Arodri	26.041,76.909
+Aroduchelka Nala	18.851,80.048
+Arog	31.107,77.289
+Arogi	30.359,78.361
+Arogyanagar	14.722,79.004
+Arogyapuram	13.919,79.014;8.119,77.558;10.964,78.933
+Arohi	31.841,76.863
+Arokaldoddi	12.656,77.401
+Arokhar	26.338,78.799
+Arokiapuram	10.965,78.933
+Arol	24.451,73.493;24.448,87.686;24.502,87.886
+Arola	17.753,74.052;21.716,83.039
+Aroli	16.030,77.253;21.326,79.442;25.075,75.233;26.159,78.449;26.614,78.074;22.382,80.435;11.954,75.364;14.298,74.472
+Arolia	23.029,76.530;22.989,76.680
+Arolitola	22.389,80.437
+Aroliya	24.519,76.027;24.055,76.386;23.608,76.231;22.982,76.910
+Aroliya Ashta	22.990,76.680
+Aroliya Jawar	23.030,76.530
+Arolli	14.299,74.471
+Arolya	24.055,76.386
+Arolya Dewda	23.379,75.573
+Arolyajassa	23.267,75.620
+Aron	24.381,77.417;25.953,77.932
+Aronda	15.733,73.721;28.326,77.713
+Arong	9.167,92.717
+Aronj	27.108,78.549
+Aronwa	27.381,81.409
+Aroobika Colony	11.081,76.242
+Arookutty	9.865,76.324
+Aroor	9.878,76.304
+Aroor Bit - 1	13.512,80.033
+Aroor Bit - 2	13.508,80.033
+Aroor Khandrika	13.505,80.041
+Arope	28.631,95.939
+Aropo	28.823,95.940
+Aropu	28.633,95.967
+Aropur	25.474,84.964;24.722,85.142
+Arora	26.247,77.104;26.267,77.184;26.200,78.515;27.766,79.012
+Arora Nagar	15.797,78.044
+Arora Village	23.278,77.486
+Arord	26.260,77.110
+Aros	15.786,73.784
+Aroshi	30.538,79.497
+Arossim	15.333,73.904
+Arossim Beach	15.335,73.893
+Arotoli	23.101,85.069
+Aroud	20.429,81.461
+Arpa	33.881,77.773;21.696,74.091;25.258,85.309
+Arpakkam	12.734,79.762
+Arpalli	19.719,79.883
+Arpana	19.139,83.474
+Arpanpalli	17.720,79.937
+Arpapalli	18.876,78.963
+Arpapur	19.517,79.555
+Arpathar	24.538,86.076
+Arpeti	24.843,86.252
+Arphor	10.802,79.503
+Arpinchala	33.382,75.154
+Arpiral	17.513,79.644
+Arpiral Tanda	17.548,79.647
+Arpisampalaiyam	11.899,79.583
+Arpoli	20.222,80.012
+Arpookara	9.632,76.483
+Arpora	15.563,73.764
+Arppundarkulam	8.532,77.716
+Arpur	33.787,74.929
+Arpura	26.425,76.449
+Arputhapuram	10.264,78.795;10.682,79.070
+Arra	26.401,80.301;26.179,82.095;25.782,86.684;23.491,85.140;23.966,85.249
+Arra Nadi	23.122,85.580
+Arra Nala	27.559,82.749
+Arradul	19.072,83.941
+Arrah	23.524,87.371;25.560,84.663;33.085,73.754;27.340,79.256;25.466,84.602;23.045,84.488
+Arrah Nala	27.433,82.745
+Arrah Paharpur	27.406,79.548
+Arraha	26.604,86.193;25.929,86.697;25.960,86.735;25.866,86.693;25.892,86.837;26.225,87.188
+Arraha Madarganj	26.200,87.313
+Arrahat	26.225,77.663
+Arrahi	25.797,86.173
+Arrai Rai Singh	23.697,77.527
+Arraj Nadi	24.061,83.798;24.095,83.911
+Arrakkarai	10.552,79.679
+Arralang	27.463,88.228
+Arrana	27.932,77.887
+Arrand	24.933,76.610
+Arrapalli	18.224,81.028;18.114,79.501;18.027,79.619
+Arrara	31.708,76.958
+Arrathat	26.225,77.663
+Arratoli	23.345,84.520
+Arrawati	23.555,77.497
+Arre Halla	17.105,76.703
+Arrekandige	13.352,74.921
+Arrha	24.786,81.045
+Arri	24.981,84.463
+Arria	26.303,86.354
+Arrlungtsuk	27.463,88.228
+Arrod	25.977,77.296
+Arroda	26.283,77.717;26.622,77.336
+Arrodari	26.041,76.909
+Arroh	31.754,76.160
+Arroli	26.170,78.367
+Arron	24.587,78.090;26.685,78.455;25.923,81.502
+Arrraboru	17.982,81.438
+Arru	25.907,78.317;23.371,84.633
+Arrua	27.201,79.434;27.622,77.781
+Arrunthavampulam	10.555,79.704
+Arrusi	26.621,78.340
+Arruwa	27.291,77.066
+Arruwa Kalan	24.538,84.288
+Arruwa Khurd	24.541,84.281
+Arsadod	14.542,74.848
+Arsahni	26.171,81.878
+Arsal	33.051,74.236
+Arsali	18.943,80.187;24.375,83.590
+Arsalia Bhur	27.257,80.554
+Arsanda	26.913,81.605;25.071,87.075
+Arsande	23.430,85.351
+Arsandi	25.379,86.957
+Arsangal Betta	12.509,77.553
+Arsanguppe	14.664,75.198
+Arsanhalli	13.394,77.713;12.965,77.888
+Arsani	27.288,79.461
+Arsania	27.138,79.410
+Arsaniya	24.912,85.814
+Arsankeri	14.357,74.466
+Arsapara	20.038,82.708
+Arsapota	22.912,88.302
+Arsapur	14.724,74.846
+Arsapura	14.536,75.898
+Arsar	24.949,86.150
+Arsara	27.067,79.269
+Arsath	26.448,82.191
+Arsaunda	25.591,80.550
+Arsawan	26.536,82.591
+Arsegaudanakoppal	12.850,76.769
+Arsel	24.009,84.834
+Arsena	27.235,77.838;27.240,80.984;22.669,82.857;21.348,81.830
+Arsendi	25.539,87.025
+Arseni	25.233,80.367
+Arsenian	27.260,80.875
+Arsha	23.323,86.167
+Arshadabad	32.891,74.176
+Arshadpur	25.660,83.558
+Arshakunti	13.078,77.422
+Arshala	31.024,77.462
+Arshan Nar	33.604,75.510
+Arshanapalli	18.522,79.461
+Arshankartoli	22.710,84.204
+Arsi	23.211,79.082;27.456,77.115;33.110,76.009;21.376,81.225;22.099,75.875;25.669,86.751
+Arsi Kalan	24.671,84.750
+Arsi Khurd	24.667,84.757
+Arsia	22.736,82.725
+Arsia Bojh	28.842,79.463
+Arsiabojh	28.760,79.658;28.458,79.881
+Arsian	21.875,83.158
+Arsidpur	26.277,81.574
+Arsigaudanakoppal	12.803,76.883
+Arsiger	16.246,77.483
+Arsihwa	27.214,82.358
+Arsikanhar	20.245,82.072
+Arsikera	15.502,76.294
+Arsikere	13.314,76.257
+Arsikeri	14.564,74.843
+Arsilingi	18.920,84.313
+Arsilu	18.870,83.983
+Arsinagere	14.185,75.328
+Arsinamane	13.500,75.060
+Arsindi	30.581,79.209
+Arsinga	27.309,74.260
+Arsingeri	15.047,75.057
+Arsingod	14.330,74.732
+Arsingri	23.115,88.849
+Arsinguda	19.086,83.788
+Arsinkere	12.493,77.025
+Arsinkunti	13.194,77.705
+Arsinmane	14.799,74.736
+Arsipali	21.862,83.210
+Arsipur	14.264,75.509
+Arsipura	25.356,74.352
+Arsisar	28.408,74.127
+Arsitola	20.986,80.737
+Arsiwan	26.141,82.581
+Arsiyaguda	17.187,78.438
+Arsnal	18.322,77.031
+Arsoda	20.482,79.964
+Arsodiya	23.249,72.521
+Arsoli	18.413,75.687
+Arsu	31.479,77.579
+Arsun	26.300,79.546
+Arsur	14.329,74.723
+Arsuthipattu	10.746,79.270
+Arsyun	30.227,78.955
+Arta	24.870,71.133;30.712,77.284;25.269,82.336
+Artagal	15.902,75.172
+Artaha	26.019,87.720
+Artakkal	12.366,77.626
+Artakkal Betta	12.359,77.618
+Artakur	12.519,77.782
+Artal	23.206,74.828;15.008,75.129
+Artam	18.825,83.453
+Artamoru	18.207,83.596
+Artamuru	16.609,81.426;18.207,83.597
+Artanada	18.908,83.945
+Artara	25.716,80.164
+Artasantra Katni	20.779,85.393
+Artauni	27.413,77.864;27.228,77.909
+Arth	32.029,76.503
+Artha	21.401,74.822;31.406,77.399
+Artha Budrukh	21.404,74.821
+Artha Khurd	21.401,74.821
+Arthai	23.976,80.245
+Arthakkal	12.366,77.626
+Arthal	33.265,76.164;28.382,78.466
+Arthala	24.481,74.360;28.675,77.393
+Artham	18.825,83.453
+Arthampatty	10.811,78.447
+Arthamuru	16.337,81.238;16.891,81.942
+ArthanaariPalayam	10.982,77.576
+Arthanaripalayam	10.537,77.057;11.189,78.000
+Arthanda	21.837,85.310
+Arthandi	25.694,72.698
+Arthaneri	11.142,79.361
+Arthapur	27.329,80.605
+Arthara	25.574,80.750
+Artharakhera	27.782,79.381
+Arthat	10.624,76.053
+Arthauli	25.954,85.105
+Arthi	31.988,76.797;31.790,76.854;31.744,76.933;31.625,76.924;31.530,76.863;22.360,74.296
+Arthikodel	12.625,75.198
+Arthingivarayur	13.144,79.254
+Arthisserry	9.389,76.495
+Arthiwal	32.001,75.685
+Arthkheda	23.637,79.472
+Arthkhera	23.639,79.561
+Arthmuru	16.609,81.425
+Arthoona	23.498,74.097
+Arthra	27.562,78.594
+Arthu	25.331,84.149
+Arthu Kalan	30.154,76.631
+Arthu Khurd	30.161,76.633
+Arthua	27.751,79.825;24.747,84.685
+Arthuna	23.500,74.096
+Arthunkal	9.661,76.299
+Arthur Cantol Manos	15.540,73.877
+Arthur Hill Lake	19.527,73.752
+Arthur hill lake viewpoint	19.477,73.760
+Arthur's Seat	17.981,73.637
+Arthuttypara	12.477,75.215
+Arthya	12.529,75.226
+Arti	27.487,78.116;21.844,74.519;24.647,84.262
+Artia	25.946,73.221;26.146,87.615
+Artisan Bazaar	34.585,77.471
+Artist Village	19.032,73.043
+Artiya Kalan	26.543,73.414
+Artiya Khurd	26.552,73.439
+Artizan Colony	18.458,79.455
+Artoka	24.321,86.266
+Artola	29.626,79.826
+Artondi	20.851,80.022;20.559,80.019;20.597,80.136;20.700,80.179
+Artonditola	20.602,80.134
+Artota	13.414,75.213
+Artri	26.104,77.866
+Artrikhurd	24.304,75.225
+Arttuvattala	9.478,76.373;9.438,76.392
+Artunda	21.168,83.132
+Arturla	19.958,79.182
+Aru	34.090,75.262;34.035,74.583;25.907,78.317;29.804,78.973;23.982,84.210
+Aru Gutta	18.203,81.601
+Aru Ka Pura	26.464,77.819
+Aru Kheri	24.160,75.795
+Aru Nadi	25.057,76.173
+Aru Nagla	28.023,77.970
+Aru ka Pura	26.464,77.819
+Arua	26.716,77.752;31.029,77.642;26.394,77.768;27.593,81.019;27.678,80.999
+Arua Khas	27.193,77.725
+Aruan	26.091,84.658
+Aruanwan	25.657,82.463
+Aruaon	25.715,81.759
+Aruapalli	19.277,84.844
+Aruapurwa	24.759,79.658
+Aruara	25.039,85.865
+Aruari	24.971,81.942
+Arubagar	29.760,79.472
+Arubaiwadi	17.479,75.076
+Aruballe	12.402,77.427
+Arubid	12.350,76.001
+Arubote	27.174,88.244
+Arubutala Gutta	13.770,79.234
+Aruchunapuram	10.999,79.113
+Arud	21.625,76.256
+Arudai	9.572,76.996
+Arudakudi	10.134,78.472
+Arudangudi	11.956,79.089
+Aruddirapattu	12.058,79.123
+Arudrala Kona	14.404,79.203
+Arudur	13.581,79.941
+Aruduru Madigawada	13.583,79.941
+Arugali	19.433,83.638
+Arugampalaiyam	11.140,77.067;11.063,77.146;11.125,77.464;10.837,77.208;10.984,78.085
+Arugampalayam	10.983,78.086
+Arugampatti	10.485,77.921
+Arugangadu	11.351,78.420
+Arugangattanur	11.020,78.077
+Arugankalappatti	10.623,78.476
+Arugankattuvalasu	11.453,77.480;10.712,77.782
+Arugankulam	9.329,77.523;8.756,77.734
+Arugaon	26.124,87.757
+Arugara	24.253,85.030
+Arugavur	12.684,79.509;12.297,79.512
+Arugeri	11.437,79.222
+Arugolanu	16.564,80.957
+Arugolanupeta	16.968,80.861
+Arugollu	16.825,81.577
+Arugur	11.910,79.701
+Aruguvali	9.818,77.605
+Aruha	20.738,86.101
+Aruhari	25.849,81.623
+Aruhi	25.027,84.022
+Aruhwa	26.856,84.589
+Aruir Solakkadu	11.306,78.358
+Aruka	28.225,75.670
+Arukanayak Thanda	13.960,78.440
+Arukani	8.483,77.214
+Arukarunchchi	9.961,78.713
+Arukatti	10.392,79.865
+Arukattuthurai	10.391,79.865
+Arukettapalem	16.431,81.970
+Aruki	27.430,77.671
+Arukizhaya	11.101,76.120
+Arukkampatti	10.170,78.295
+Aruko	28.637,96.007
+Arukonam	8.840,76.773
+Arukudi	9.347,78.740
+Arukundam	8.736,76.736
+Arukunnur	8.877,76.838
+Arukutti	9.867,76.350
+Arul	16.884,73.954;21.881,77.949
+Arul Nagar	10.978,78.028;11.413,78.081
+Arulachipatti	9.277,77.428
+Arulambadi	12.007,78.979
+Arulananda Nagar	10.771,79.136
+Arulanthapuram	11.318,79.375
+Arulappatti	10.452,78.548
+Arulaputtur	9.361,77.504
+Arularkudi	11.611,79.273
+Arulavandlapalle	13.825,78.394
+Arulla	16.835,81.636
+Arulla Agraharam	16.824,81.634
+Arulmazhithevan	10.758,79.716
+Arulmolipettai	10.786,79.179
+Arulmolittevan	11.124,79.622
+Arulmozhi	11.062,79.343
+Arulnattam	12.387,77.667
+Arulpuram	13.129,79.122
+Arumadal	11.265,78.936
+Arumaikaran pudur	10.864,78.090
+Arumaikaranpudur	11.040,78.058
+Arumaikkaranpudur	11.339,77.499
+Arumainadanteruvu	10.535,79.338
+Arumakulapalle	13.867,77.677
+Arumalaikkottai	10.727,79.256
+Arumalaipettai	10.727,79.256
+Arumalaivayal	11.779,75.841
+Arumalakuppam	13.097,79.969
+Arumanai	8.368,77.242
+Arumanalloor	8.321,77.408
+Arumanallur	8.322,77.409
+Arumandhai	13.228,80.222
+Arumanoor	9.644,76.590;8.339,77.075
+Arumanthampatti	10.270,78.698
+Arumapara	18.898,81.572
+Arumattapuram	11.923,79.775
+Arumbaka	16.047,80.670
+Arumbakkam	13.074,80.208;13.234,79.967;13.203,79.857;13.240,79.699;13.048,79.596;12.187,79.147;12.818,79.452;11.935,79.200
+Arumbakulam	10.888,79.580
+Arumbalai	10.666,79.154
+Arumbalavadi	11.733,79.206
+Arumbalur	12.530,79.216
+Arumbanur	9.994,78.192
+Arumbarampattu	12.012,79.019
+Arumbattu	11.819,79.390
+Arumbavur	11.380,78.730
+Arumbuli	12.018,79.430
+Arumekalapalli	13.868,77.677
+Arumolittevan	11.124,79.621
+Arumparutti	12.730,79.494
+Arumpuliyur	12.734,79.897
+Arumugacherry	10.724,79.749
+Arumugamangalam	8.648,78.042
+Arumugampatti	8.714,77.408
+Arumuganeri	8.570,78.096;8.516,77.762
+Arumuganeri Sanarkudi	8.434,77.924
+Arumugathan KV	11.934,78.203
+Arumulai	10.587,79.335;11.956,79.263
+Arumuli	11.062,79.344
+Arumulidevan	11.479,79.692
+Arumulittevan	10.904,79.791
+Arumuttampalaiyam	11.056,77.295
+Arun Arekar -residence	22.274,73.197
+Aruna Estate	9.531,77.377
+Aruna Nagar 45 Kothapalle	13.283,79.027
+Arunachal	24.867,92.767
+Arunachal-Pradesh disputed area	28.413,94.329
+Arunachalapperi	8.908,77.554
+Arunachalapuram	9.101,77.424;9.017,77.468;8.907,77.554;10.161,79.110;18.415,80.524;9.461,78.077;9.265,78.000
+Arunachaleshwar	12.242,79.057
+Arunachaleswara	12.232,79.068
+Arunachaleswaranpet	13.132,80.292
+Arunachelapuram	9.099,77.508;9.096,78.003
+Arunaganj	22.473,78.438
+Arunagirimangalam	11.120,79.019;12.435,79.016
+Arunagiripalaiyam	11.260,77.916
+Arunagiripalayam	11.262,77.920
+Arunagula	15.928,79.929
+Arunajholi	19.243,83.819
+Arunakiri	9.681,78.285
+Arunamal	18.111,81.872
+Arunampatty	10.599,78.349
+Arunanaga	13.391,79.729
+Arunappadi	12.388,78.555
+Arunapuram	12.047,79.238
+Arunas	27.482,81.918
+Arunavati Nadi	19.992,78.160
+Arunavati River	21.459,75.001;21.331,74.807
+Arunbaria	22.016,88.236
+Arundadipalaiyam	13.115,79.287
+Arundathipalem	15.022,79.160
+Arundathiwada	13.832,78.738
+Arundathiya Palem	14.332,80.078
+Arundavanpulam	10.554,79.702
+Arundavapuram	10.750,79.321
+Arundelpet	16.305,80.440;16.239,80.037
+Arundhati Guha Cave	30.114,78.431
+Arundhatiwada	14.930,79.678
+Arundhatiyar street	10.915,79.174
+Arundhatiyawada	14.790,79.785;14.602,80.060
+Arundhatiyawada Anantapuram	14.769,79.793
+Arundhatiyawada Kummarakonduru	14.852,79.804
+Arundi	14.178,75.567
+Arungal	11.017,79.111
+Arungnanapuram	8.231,77.429
+Arungolam	13.232,79.676
+Arungpur	27.870,79.589
+Arungulam	13.232,79.675;9.088,78.082;9.562,78.467
+Arungulattu Ar	10.080,77.358
+Arungulattu Kombai	10.111,77.393
+Arungunam	12.155,79.387;12.219,79.749
+Arungurukkai	11.860,79.250
+Arunjas Penance Model	12.615,80.192
+Arunkula Malai	10.166,77.391
+Arunkundram	12.640,80.113
+Arunkunnam	12.735,79.864;12.494,79.914
+Arunkunram	12.645,80.110;12.875,79.256
+Arunli	28.619,95.751
+Arunmozhithevan	10.905,79.791
+Arunnagar	20.710,79.986;22.002,88.221
+Arunotaiyam	12.419,79.357
+Arunsingh Ki Dhani	27.301,71.889
+Arunthathiyar Colony	11.531,78.616
+Arunthathiyar Street	11.266,78.231;11.706,78.234
+Arunthavapuram	10.756,79.314
+Arunuthumalai	11.781,78.347
+Arunuttimangalam	9.229,76.573;9.701,78.887
+Arunuttivayal	9.908,78.979
+Arunuttumalai	11.781,78.347
+Arupadaiveedu Temple Beach	12.989,80.270
+Arupadi	11.107,79.711
+Arupalaiyam	12.815,79.725
+Arupalli	12.600,77.650;12.543,77.668;12.711,78.042
+Arupandakuppam	12.694,78.585
+Arupathamkattalai	10.706,79.685
+Arupchua	21.141,80.443
+Aruperivedu	13.880,79.947
+Arupher	32.405,76.063
+Aruppampatti	10.494,78.019
+Aruppandakuppam	12.693,78.584
+Aruppukkottai	9.507,78.096
+Aruppukkottainayakkarpatti	10.031,77.599
+Arupur	27.618,79.039
+Arupura	26.305,78.337;28.436,79.502
+Arur	13.353,79.657;17.634,77.875;11.233,79.690;11.097,78.211;17.391,79.091;25.822,74.815;13.416,74.796;11.654,75.695;13.577,77.780;12.675,79.421;8.783,76.860;11.884,78.946
+Arur South	11.087,78.214
+Arur pudur	11.100,78.219
+Arurpatti	11.711,77.946
+Aruru	13.578,77.781;13.415,74.801;13.912,80.053
+Arus	33.711,75.254
+Arusa	26.157,82.907
+Arusa Azampur	26.488,82.783
+Arusi	25.890,78.400;26.061,78.852;26.621,78.340
+Arusta	26.096,77.408
+Arusuttippattu	10.746,79.270
+Arusuttividudi	10.511,79.157
+Arusuttiyarteruvu	10.793,79.298
+Aruthagalapadu	16.527,81.252
+Aruthakonendal	9.143,77.553
+Arutholuvu	10.922,77.566
+Arutla	17.137,78.759;17.629,78.190
+Aruvachamkuzhy	9.434,76.900
+Aruvachettipudur	11.143,77.015
+Aruvadai	12.124,79.809
+Aruvakkam	13.353,80.224
+Aruvamparai	11.079,76.448
+Aruvanahalli	12.829,76.509;13.303,77.635;12.514,77.108
+Aruvangadu	11.351,78.420;11.387,78.308;11.883,78.658
+Aruvangalpatti	10.537,78.374
+Aruvangattuppudur	11.081,78.116
+Aruvangkattur	11.433,77.754
+Aruvankaalappatti	10.623,78.476
+Aruvankad	11.363,76.758
+Aruvankadu	11.433,77.753;11.006,78.480;11.387,78.307;12.056,78.839;11.809,78.568
+Aruvankattuppalaiyam	11.224,77.436
+Aruvankattuvalasu	10.548,77.609
+Aruvapalam	9.201,76.867
+Aruvappadi	11.147,79.642
+Aruvappakkam	12.139,79.710
+Aruvappuliyur	11.439,77.797
+Aruvattokkalu	12.173,75.936
+Aruvattoklu	12.360,75.713
+Aruvenayak Thanda	13.950,78.425
+Aruvikka Todu	9.649,76.781
+Aruvikkal Ar	9.723,76.833
+Aruvikkara	8.571,77.016;8.333,77.279
+Aruvikkuzhi Waterfalls	9.603,76.667
+Aruvilakudiyiruppu	8.201,77.428
+Aruvipuram	8.425,77.095
+Aruvitalai Mottai	9.163,77.264
+Aruvitattu Kal	9.499,77.422
+Aruvithura	9.686,76.777
+Aruvizhimangalam	10.847,79.731
+Aruwali	29.976,74.167;33.514,74.417
+Aruwan	24.764,82.888
+Aruwapathar	24.458,82.888
+Arvaipalle	17.519,81.207
+Arval Dongri	18.662,81.853
+Arvalem	15.566,74.047
+Arvandlapalle	14.038,78.305;13.658,79.107
+Arvapalle	18.103,79.596
+Arvapalli	17.332,79.513;17.913,79.805
+Arvapalli Gutta	17.320,79.507
+Arvapally	17.335,79.515
+Arvapuram	17.460,78.737
+Arvar	12.779,75.307
+Arvaripeta	18.356,84.025
+Arvashitta	14.821,74.184
+Arvat	19.919,79.287
+Arvatigepur	12.738,77.715
+Arvavandiapalle	13.806,79.106
+Arve	20.650,75.408
+Arvi	18.453,74.680;19.085,75.520;19.359,76.700;19.637,79.497;19.762,79.328;20.747,74.714;20.999,78.230;20.413,78.955;20.635,79.141;20.503,78.743;18.358,73.816;20.788,78.731
+Arvi (Lahan)	20.788,78.731
+Arvi Chhoti	21.220,78.139
+Arvind Lok Residency	25.588,85.158
+Arvind aircon ltd	22.964,72.651
+Arvindnagar	28.975,79.676
+Arwa	24.891,71.378;28.305,77.464;25.747,82.306;26.941,81.612;25.902,84.740;27.545,80.159
+Arwa Khanpur	27.755,79.729
+Arwa Nala	22.063,76.836
+Arwa Spire	30.826,79.364
+Arwa Tower	30.840,79.377
+Arwadar	33.584,75.204
+Arwade	17.102,74.670
+Arwah	27.272,79.516
+Arwah Cave	25.303,91.727
+Arwaho	24.843,78.404
+Arwakocha	22.374,85.248
+Arwal	25.243,84.663;27.226,79.791;26.449,81.855
+Arwala Solanky	23.691,75.492
+Arwali	30.561,77.372
+Arwan	30.910,77.304;22.758,85.707
+Arwan Ganj	27.553,81.601
+Arwanaru	14.856,79.725
+Arwani	33.782,75.067
+Arwansi	25.603,82.137
+Arwantatola	24.424,85.418
+Arwapur	16.073,76.663
+Arwar	27.062,74.022;26.160,74.935;33.477,75.192;25.718,76.516
+Arwara	25.214,73.838;25.218,81.088;24.115,85.814;24.547,86.297
+Arwari	25.188,81.485;25.676,80.884
+Arwari Tal	27.032,76.253
+Arwariya	23.604,77.713;23.415,77.787
+Arwas	23.790,75.281
+Arwat	19.919,79.287;26.608,82.296
+Arwatan	24.147,83.839
+Arwatand	24.794,83.247
+Arwatanr	24.272,85.980;24.372,85.732;24.308,85.890;24.154,86.109
+Arwawan	26.680,82.126;26.604,82.232
+Arwe	18.542,81.354
+Arwi	19.135,73.945;19.082,75.520;19.637,79.497
+Arwi Kalan	26.755,81.403
+Arwi Khurd	26.751,81.406
+Arwin	33.780,75.069
+Arya	22.922,76.906;22.921,76.943;21.985,77.071;22.731,76.623
+Arya Nagar	26.837,80.918
+Arya nagar	28.676,77.414
+Aryabettu	13.268,75.050
+Aryad	9.531,76.337
+Aryad South	9.517,76.334
+Aryakochi	12.474,75.118
+Aryambavu	10.978,76.405
+Aryamkulam	11.453,75.918
+Aryampalayam	11.639,77.870
+Aryanad	8.580,77.084
+Aryanagar	28.508,75.865;29.870,78.300;30.339,78.065;27.099,79.676;25.985,82.682;28.384,75.821
+Aryanagar Defence Colony	28.676,76.930
+Aryankavu	8.977,77.151
+Aryankavu Pass	8.994,77.168
+Aryans Group of Colleges	29.977,74.215
+Aryanwala	31.323,75.388
+Aryapalli	19.314,84.971
+Aryapu	12.728,75.200
+Aryarah	27.512,79.382
+Aryasi	26.429,82.184
+Aryavatam	16.846,82.159
+Aryilagedda	18.090,82.411
+Aryog	30.734,77.241
+Arzal	33.925,74.595
+Arzanagar	26.858,84.855
+Arzanipur	26.897,82.322;26.185,82.389;26.459,82.517;25.667,83.682
+Arzavaripalem	16.052,80.978
+Arzu	34.085,77.730
+Arzu La	34.085,77.714
+ara	29.862,79.781
+aralgaon	30.311,78.230
+arapet	18.840,78.650
+aravali range	26.090,76.474
+areekara	11.760,75.881
+arikhar	33.842,75.258
+arnora	33.147,75.581
+arota	30.288,78.646
+arsyun	30.226,78.955
+arth	32.028,76.502
+aru	29.802,78.972
+arun anna room	13.059,80.208
+arwan	30.910,77.302

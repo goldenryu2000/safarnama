@@ -1,0 +1,1140 @@
+GIralakoti	18.524,81.739
+Giabong	31.775,78.444
+Giahan	31.573,76.996
+Gial	33.328,74.200
+Gialsakhore	35.660,75.290
+Gian	33.044,77.593
+Gian Purwa	27.756,80.190;27.581,80.040;27.344,80.040
+Giana	29.891,75.007
+Giana Khurd	32.155,76.329
+Giana Mazra	29.586,77.499
+Giana Mazra Kalan	29.578,77.483
+Gianakhurd	32.154,76.329
+Giananpur	26.663,82.271
+Gianawala	30.284,77.249
+Gianbura	29.551,77.004
+Gianchandpur	26.130,81.811
+Gianchari	31.181,77.038
+Giangarh	25.653,74.156
+Giani Chak	25.395,83.925
+Gianpur	28.997,77.816;27.368,79.695;27.609,78.248;25.655,83.901;26.658,80.829;27.068,81.856;27.990,80.767;21.867,81.377;25.887,84.138;26.726,79.234
+Gianpur Janib Rast	26.726,78.918
+Gianpur Partab Singh	26.569,79.269
+Gianpura	25.907,74.427
+Giant Swings	18.623,73.398
+Giant lilly garden	22.559,88.291
+Giar Nadi	33.812,75.561
+Giarpur	27.406,78.939
+Giarwa	27.560,81.478
+Gias	26.306,74.063
+Giaspur	25.627,84.887;25.485,85.458
+Giawal	20.428,77.419
+Giba	27.957,93.866;28.108,94.049
+Gicha Manjeri	18.705,83.046
+Gichamanjore	18.705,83.046
+Gichhpur	34.598,74.243
+Gid	20.205,77.417
+Gid Khoh	24.509,77.287
+Gida Khera	27.323,79.593
+Gida Lower	27.813,93.563
+Gida Pahari	24.504,85.873
+Gida Upper	27.814,93.572
+Gidada Dasanapura	12.916,77.134
+Gidadagalahalli	13.590,77.045
+Gidadasanahalli	12.548,76.752
+Gidadasanakoppal	12.554,76.760
+Gidadkonenhalli	12.967,77.490
+Gidadpalya	13.126,77.062
+Gidaganahalli	13.801,76.976;13.515,77.591
+Gidaganhalli	13.318,77.299
+Gidagospa Nadi	20.439,84.022
+Gidaha	26.740,81.443;27.109,83.573;26.612,83.177;26.873,83.586
+Gidahi	26.765,82.737
+Gidahi Buzurg	26.801,82.772
+Gidahi Khurd	26.803,82.768
+Gidaibir	26.837,89.272
+Gidajam	17.370,82.402
+Gidakol	25.068,87.563
+Gidalpar	21.182,79.986
+Gidam	18.975,81.397;18.712,81.672
+Gidam Bade	18.724,81.674
+Gidamgad	21.034,78.726
+Gidamgarh	21.034,78.726
+Gidan	24.181,79.364
+Gidan Ka Khera	24.875,74.154
+Gidan Mata	25.809,74.220
+Gidanbarai Oddu	12.124,77.558
+Gidandeo Pahar	22.333,78.012
+Gidangal	12.226,79.646
+Gidani	26.723,75.287;26.819,76.671
+Gidappanahalli	13.175,77.816
+Gidar Gali	33.139,74.389
+Gidar Khera	29.820,74.668
+Gidaradinna	13.843,79.016
+Gidarbandi	31.635,75.630
+Gidargali	33.335,74.213
+Gidargalian	32.648,74.844
+Gidarganj	26.321,86.363;26.395,86.371
+Gidarha	26.548,84.794
+Gidariamidipalle	14.145,78.198
+Gidarmara	24.762,86.221
+Gidarmari	25.041,87.775;25.488,87.517
+Gidarpur	27.128,79.218;25.075,85.111
+Gidarpura	29.482,78.081
+Gidarri	20.898,80.903
+Gidarupalem	16.565,81.822
+Gidarwindi	30.932,75.420
+Gidatola	22.401,80.717
+Gidaul	25.502,87.733
+Gidauli	27.741,77.946;26.728,78.337
+Gidaunhi Nadi	25.106,81.509
+Gidaur	25.826,82.908
+Gidaura	27.886,77.873;27.744,77.843;27.071,78.487
+Gidavalpalli	12.878,78.217
+Gidavinahosahalli	12.785,76.612
+Gidavinpatna	12.762,76.853
+Gidawada	23.345,75.425
+Gidawarli	18.896,81.730
+Gidbighwa	23.780,84.375
+Gidda	18.435,78.333
+Gidda Chikkanahalli	13.575,77.356
+Giddabommanahalli	13.835,77.111
+Giddachikkanahalli	13.576,77.356
+Giddadasanpur	12.917,77.135
+Giddahalli	13.200,77.910
+Giddahanumanapalli	13.875,77.290
+Giddahanumannapalem	13.871,77.285
+Giddakaregowniyur	12.866,78.401
+Giddalahalli	13.408,76.077
+Giddalamamidi	18.316,82.459
+Giddalapeta	18.282,83.438
+Giddalaputtu	18.364,82.548
+Giddalur	15.378,78.927;15.086,78.255
+Giddaluru	15.086,78.256
+Giddamadugu	17.340,81.398
+Giddampalaiyam	11.263,76.922;11.148,77.164
+Giddampalli	12.427,78.386
+Giddampatti	12.245,78.055
+Giddamuttaram	18.455,79.659
+Giddamvandlapalli	13.749,79.110
+Giddanagenahalli	14.582,76.070
+Giddanahalli	13.957,76.299;13.728,76.800;13.200,77.910
+Giddanapalya	13.675,77.319
+Giddanapatti	11.971,78.191
+Giddangi	17.487,78.324
+Giddankatte	14.525,76.307
+Giddankipalli	14.312,78.357
+Giddanur	12.105,78.410
+Giddapahar Jharna	26.861,88.291
+Giddappanahalli	13.176,77.814
+Giddappanayimpalli	12.500,78.389
+Giddapur	14.473,76.598
+Giddar	30.351,75.066
+Giddarbaha	30.205,74.664
+Giddarpur	32.205,75.505
+Giddeganipenta	12.781,78.419
+Giddemutharam	18.455,79.660
+Giddenahalli	12.993,77.419
+Giddenhalli	12.993,77.419
+Gidder	30.350,75.065
+Giddesampatti	12.281,78.148
+Giddevari Gudem	17.492,80.281
+Giddewasti	17.556,74.920
+Giddha	25.588,84.747;25.070,86.066;25.627,86.344
+Giddhabari	25.481,87.424
+Giddhe	26.771,88.151
+Giddhi	24.257,83.636;23.777,83.554
+Giddi	23.963,85.003
+Giddimali	18.547,82.401
+Giddnahalli	13.407,77.818;12.415,78.043
+Giddo Swara	32.927,74.460
+Giddobanahalli	14.044,76.573
+Gidemi	25.621,94.384
+Gider One	32.972,74.339
+Gider Three	32.968,74.337
+Gider Two	32.969,74.338
+Gideranwali	30.076,74.004
+Gidganmane	14.799,74.837
+Gidh Nadi	22.473,78.500
+Gidha	21.843,82.611;24.164,78.474;22.894,81.184;24.236,83.841;26.999,83.327;26.714,83.676;22.082,81.734;21.964,83.129;21.646,83.816;27.226,84.358;26.498,84.216;26.912,84.581;25.311,84.297;24.398,84.611;26.051,86.818;25.137,86.315;25.947,86.893
+Gidha Dungri	21.548,83.487
+Gidhabari	26.078,84.886
+Gidhada	21.295,74.818
+Gidhade	21.296,74.818
+Gidhadi	21.300,80.279
+Gidhadih	24.643,86.367
+Gidhadol	24.227,81.574
+Gidhadya Dongar	19.320,73.938
+Gidhahra	25.973,81.987
+Gidhaia Pahar	24.455,86.917
+Gidhaila	24.228,81.126
+Gidhali	20.673,81.088;20.500,81.277;21.035,80.460;20.614,80.873
+Gidhalla	24.238,81.132
+Gidhamal	20.093,82.755;20.945,83.223
+Gidhamunda	21.203,82.910
+Gidhan Nala	26.311,79.123;22.985,78.680
+Gidhani Dongar	19.872,83.071
+Gidhanpur	28.002,78.469
+Gidhantola	22.924,81.576
+Gidhapali	21.299,82.902
+Gidhapatti	26.896,83.723
+Gidhar	25.288,81.630
+Gidhar Gali	33.834,75.706
+Gidhari	21.300,80.279
+Gidharipur	24.657,80.928
+Gidhasand	22.714,84.169
+Gidhasimar	24.514,86.116
+Gidhatanr	24.458,86.276;24.249,85.958
+Gidhatari	24.281,84.738
+Gidhatoli	24.073,83.959
+Gidhauda	24.043,80.324
+Gidhaul	28.004,79.263
+Gidhaula Pahad	24.231,81.144
+Gidhauli	24.238,81.132;25.293,83.104
+Gidhauna	27.858,80.834;26.880,84.218
+Gidhaur	24.178,85.025;24.857,86.301;27.309,82.255;22.754,82.366;28.989,79.872
+Gidhaura	27.137,82.820;26.195,82.545;25.238,81.888
+Gidhauri	21.364,81.724
+Gidhauwan	26.390,83.369
+Gidhawa	20.269,81.890
+Gidhawa Nala	24.185,81.735
+Gidhawadi	18.863,76.994
+Gidhawali Kalan	29.656,78.066
+Gidhawali Khurd	29.652,78.037
+Gidher	24.263,82.381;24.276,82.420
+Gidhera Nadi	23.385,79.278
+Gidhghara	21.839,83.878
+Gidhiatoli	22.668,84.859
+Gidhin Pokhar	25.499,87.952
+Gidhitanrtoli	24.104,85.740
+Gidhitola	23.944,83.221
+Gidhitoli	24.054,83.881
+Gidhiya	24.386,83.328
+Gidhkhota	22.840,84.442
+Gidhli	21.264,82.927
+Gidhlondi	22.876,80.753
+Gidhmal	21.037,83.630;21.193,84.041
+Gidhmuri	22.770,82.759
+Gidhni	22.484,86.855;26.942,82.538;26.930,82.669;20.831,82.167
+Gidhnia	23.988,85.680;23.641,85.623
+Gidhnipani	20.829,82.352
+Gidhori	22.280,82.247;22.231,82.783;22.458,80.999;21.706,82.592
+Gidhosa	26.084,79.293
+Gidhour	24.409,84.858
+Gidhpuri	21.387,82.170;21.834,82.214;21.355,82.504;22.017,81.747
+Gidhra Jhikla	32.376,76.015
+Gidhraiyan	27.463,82.114
+Gidhwa	21.272,81.118;21.733,81.435;21.131,81.943;25.058,83.119;24.436,83.452;26.799,83.360;21.088,80.823;20.983,80.982;21.899,81.459;21.843,81.781
+Gidhwa Bhanwar	20.946,80.596
+Gidhwa Ghat	24.522,83.191
+Gidhwa Khola	24.117,83.041
+Gidhwa Tal	26.155,81.719
+Gidhwabartoli	23.873,84.830
+Gidhwani	22.918,79.114;23.922,78.800
+Gidhwas	26.553,86.273;26.098,87.325
+Gidi	23.691,85.364
+Gidiara	32.123,76.401
+Gidibasang	22.426,85.907
+Gidibash	21.904,85.686;21.809,85.783
+Gidibera	22.883,86.052
+Gidijakhallu	19.013,83.288
+Gidijala	17.894,83.293
+Gidingpur	25.300,93.148
+Gidira	33.295,75.609
+Gidirimal	20.203,84.481
+Gidiya	22.634,76.161
+Gidkhari Nadi	22.183,79.367
+Gidkhera	22.282,77.401
+Gidkhini	25.404,78.808
+Gidkhoi	24.508,77.287
+Gidkul Pahar	24.683,79.016
+Gidla Nadi	21.476,82.247
+Gidlauri	22.872,80.749
+Gidlavaripalem	16.737,82.092
+Gidmal	20.945,83.223
+Gidmali	18.547,82.401
+Gidnaha	24.907,82.595
+Gidnaikanhal	15.890,75.825
+Gidobanhalli	13.476,77.304
+Gidoh	27.743,77.366
+Gidor Mina	23.880,76.995
+Gidora	25.026,77.677
+Gidorapur	27.464,81.139
+Gidori	22.061,82.834;23.805,76.671
+Gidouli	26.728,78.337
+Gidoura	24.045,80.327
+Gidpatta	25.121,76.751
+Gidpuri	28.882,79.477
+Gidra	23.541,79.602
+Gidra Purwa	27.558,81.716
+Gidraha	24.987,81.158
+Gidrahi	25.965,86.938;26.578,85.942;26.174,86.713;26.025,86.628
+Gidrani	29.945,75.726
+Gidranwali	30.077,74.005;29.465,74.867
+Gidrapur	27.003,81.555
+Gidraun	27.045,78.310
+Gidri	30.768,75.953
+Gidri Bhagiari	31.502,74.759
+Gidri Nadi	25.484,87.698
+Gidrigadra	20.216,84.429
+Giduganahalli	13.318,77.299
+Gidurahi	25.171,82.114
+Gidurana	23.390,80.209
+Gidurha	23.647,79.971
+Gidurhat	24.743,82.075
+Giduturu	17.605,82.687
+Gidwa Dih	25.037,82.279
+Gidwaha	24.369,78.875
+Gidwania	23.907,84.102
+Gidwasa	26.112,79.008
+Gigalakheri	23.124,76.564
+Gigalpura	26.228,74.379
+Giganpura	27.330,75.309
+Giganwal	31.571,75.815;31.562,75.682
+Gigaon	20.565,74.631
+Gigapurchit Ki Dhani	27.172,75.521
+Gigarkhi	26.474,78.519
+Gigasaran	21.287,70.953
+Gigcha	24.883,76.839
+Gigiana	28.100,76.430
+Gigidabandha	18.120,82.018
+Gigla	27.373,78.034
+Giglana	28.099,76.432
+Gignau	28.491,75.797
+Gignaw	28.491,75.797
+Gigondoddi	12.380,77.584
+Gigorani	29.304,75.146
+Gigraon	25.237,82.603
+Gigrial	32.796,74.482
+Gigrota	33.113,75.547
+Gihalpura	23.562,79.864
+Gihrawan	25.130,80.178
+Gihrihuli	25.759,82.266
+Gihun	31.617,76.850
+Gijaba	18.806,83.508
+Gijaga	14.035,75.073
+Gijaganahalli	13.348,78.297
+Gijagaru	14.141,74.980
+Gijairi	31.101,77.387
+Gijanakuppam	12.593,77.626
+Gijaniatanr	23.989,83.751
+Gijarati	21.120,70.121
+Gijaraudh	28.540,76.655
+Gijaronwali Dhani	27.480,75.990
+Gijaurra	26.078,78.470;26.389,78.660
+Gijekatte	13.851,76.063
+Gijgar	14.372,74.794
+Gijgarh	26.881,76.635
+Gijgini	14.386,74.691
+Gijhaur	28.590,77.364
+Gijhi	28.811,76.775
+Gijiganahalli	13.348,78.298
+Gijihalli	13.287,76.245
+Gijikatte	13.851,76.063
+Gijna	24.105,83.880;24.874,84.328
+Gijoi Khurd	24.662,85.108
+Gijram	21.483,73.117
+Gijran ka Majra	25.061,79.244
+Gijri	25.681,86.216
+Gijurra	26.514,78.663
+Gijurrah	26.514,78.662
+Gijwahi	24.931,84.076
+Gijwar	24.182,81.767
+Gikahalli	12.115,76.715
+Gikampalli	18.806,78.164
+Gikhu	30.053,80.350
+Gikung	27.564,92.803
+Gil	31.198,75.223;31.692,75.604;30.749,74.895;30.720,75.101;30.184,75.149;30.847,75.864;30.277,74.941;31.702,75.810;31.924,74.751;30.972,74.658;31.922,75.186;31.316,75.488;31.166,75.384
+Gil Kaler	31.495,75.174
+Gil Manj	31.888,75.376
+Gil Pura	28.876,78.872
+Gil Purwa	27.393,82.045
+Gil Sar	34.126,74.815
+Gil Varaich	31.437,74.838
+Gila Khad	30.790,77.731
+Gila Khedi	23.503,77.069
+Giladhari	26.999,93.148
+Gilagicha	18.746,80.600
+Gilagunta	18.384,82.752;18.456,82.934
+Gilaha	24.867,87.544
+Gilakaladindi	16.147,81.162
+Gilakapadu	14.236,79.607
+Gilakasamudram	13.661,79.767
+Gilakor	26.764,72.443
+Gilalegundi	14.072,75.263
+Gilamadingi	17.994,81.929
+Gilamari	25.232,87.522;25.116,87.526
+Gilan ki Dhani	27.323,75.393
+Gilane	20.460,74.626
+Gilanguda	19.613,80.513
+Gilani	25.216,85.702
+Gilani Chak	25.411,85.410
+Gilankupuda	19.549,83.813
+Gilapura	26.667,78.295
+Gilar	30.952,77.638
+Gilarchat	22.070,88.446
+Gilari	26.906,76.632;30.579,78.334;29.365,78.359
+Gilarkoti	18.523,81.739
+Gilaropa	24.327,77.940
+Gilasupeta	18.960,79.958
+Gilat	30.618,77.290
+Gilaula	27.548,81.801
+Gilauli	27.709,78.866;27.644,81.780;27.231,81.994
+Gilauna	26.091,82.564
+Gilauta	26.690,74.974
+Gilauti	32.721,76.284
+Gilawala	29.660,74.536
+Gilawan	25.108,79.881
+Gilbert Hill	19.121,72.840
+Gilbob	31.730,75.490
+Gilding	32.664,76.726
+Gileh	32.664,76.196
+Gilehara	25.559,81.211
+Gilehri	22.665,77.165
+Gilehta	27.807,77.882
+Gileru Nadi	18.317,82.281
+Gilgal	24.700,93.085
+Gilgalmane	13.548,75.121
+Gilgaon	20.259,80.150;20.009,80.044
+Gilgaon Zamindari	20.039,80.104
+Gilgawan	25.181,77.599
+Gilgicha	18.755,80.597
+Gilgiliya Patti	27.086,77.423
+Gilgilli	17.650,76.708
+Gilgit	35.921,74.314
+Gilgitun	33.477,75.274
+Gilgundi	14.510,74.698
+Gilhabari	26.379,87.989
+Gilhari	22.665,77.165;25.174,77.688
+Giligili	17.650,76.708
+Gilihinkar Nadi	34.084,75.441
+Gilikenahalli	14.077,76.226
+Giling	22.979,84.206
+Giliyal	12.625,75.169
+Giliyar	13.528,74.720
+Giljarwatola	24.371,82.776
+Giljewala	30.343,74.590
+Giljianwala	30.343,74.590
+Giljiguru	13.540,78.358
+Gill	30.846,75.863;31.740,75.473;30.721,75.100;30.748,74.894;31.934,74.698
+Gill Kalan	30.272,75.275
+Gill Khurd	30.183,75.148
+Gill Telephone Exchange	30.838,75.864
+Gill Waraich	31.436,74.837
+Gilla Ka Pura	26.483,77.221
+Gilla ka Pura	26.483,77.221
+Gillali	13.448,74.985
+Gillan Kalan	30.272,75.277
+Gillan Wala	30.971,74.657
+Gillankupada	19.549,83.813
+Gillanwali	31.940,74.832;31.924,75.049;31.861,75.241
+Gillar Bhera	32.224,76.270
+Gilledivalasa	18.599,83.127
+Gillespies Monument	30.336,78.073
+Gillesuguru	15.975,77.370
+Gilli	21.719,84.917
+Gillibaddu	18.078,82.742
+Gillidanda	26.984,77.603
+Gillor	22.663,77.194
+Gillu Khoh	25.602,77.214
+Gilmoria Sot	29.547,79.042
+Gilna	30.704,77.512
+Gilni	26.270,87.700
+Gilod Khurd	26.208,75.753
+Giloha	25.108,79.881
+Gilon ka Bas	27.861,75.436
+Gilondpur	27.522,77.899
+Gilori	31.171,77.564
+Gilosan	23.600,72.319
+Gilota	24.793,75.776
+Gilothar	23.438,80.671
+Gilpan	31.409,74.617
+Gilpura	28.871,78.875
+Gilse	14.327,74.757
+Gilsihamau	26.532,80.854
+Giltari	31.110,77.831
+Giltaria	26.520,82.468
+Gilthar Tal	26.650,79.906
+Giltora	23.950,78.293;25.098,77.837;24.301,78.370
+Giltu ka Tibba	30.663,77.488
+Gilund	24.765,74.707;25.025,74.252;24.675,74.206
+Gilvamaguda	19.175,83.304
+Gilvariyon Ki Dhani	26.812,74.507
+Gilwa	27.035,82.223
+Gilwali	31.577,74.880
+Gilwara	26.047,83.144
+Gilyur	30.731,77.722
+Gimald	23.232,74.525
+Gimaregaon	19.687,73.588
+Gimarlaguda	18.526,82.956
+Gimbha	20.347,77.439
+Gimhian	25.265,83.550
+Gimipali	18.016,81.564
+Gimma K	19.783,78.543
+Gimme Khal	30.652,79.385
+Gimmejari	19.209,79.239
+Gimmigela I	27.741,88.158
+Gimmigela II	27.747,88.178
+Gimona	15.661,74.002;20.548,78.145
+Gimuta	25.939,80.090
+Gimvi	17.510,73.324
+Gin	30.687,77.321
+Gin Muhammad Saidpur	29.970,77.799
+Gina Khera	26.492,80.901
+Ginai Bilwal	29.692,79.480
+Ginakikere	13.235,76.572
+Ginali	29.692,79.479
+Ginam Khad	31.602,78.442
+Ginan	27.610,77.919
+Ginaninda	20.675,84.296
+Ginari	28.444,75.018
+Ginasi	13.937,75.266
+Ginauli	27.478,78.597
+Ginauli Kishanpur	27.698,78.331
+Ginaura Nagli	28.563,78.046
+Ginda	30.695,78.492
+Ginda Khali	29.103,80.129
+Gindai	36.305,73.390
+Gindali	18.183,82.399
+Gindan	22.083,74.193
+Gindaura	25.670,81.066;25.312,82.228;28.830,78.636
+Gindauri	29.254,78.394
+Gindeli	18.185,82.397
+Gindharia	27.321,81.912
+Gindharson	25.578,86.829
+Gindhauli	27.245,80.858
+Gindhot	33.287,75.220
+Gindhran	29.620,74.758
+Gindia Nadi	25.686,81.265
+Gindladadar	21.096,83.996
+Gindlamal	21.100,83.891
+Gindoh	27.743,77.366
+Gindoimal	20.977,83.247
+Gindokhar	28.245,76.577
+Gindola	21.631,82.256;21.590,82.640;21.412,83.352
+Gindoli	23.631,76.702
+Gindolmal	20.975,83.250
+Gindora	28.830,78.634;24.553,76.176;25.025,77.678
+Gindorbhat	23.742,76.664
+Gindorhat	23.965,77.064
+Gindori	23.805,76.672;23.359,76.373
+Gindpur	31.849,76.035
+Gindra	21.425,81.054;23.002,84.645
+Gindraban	33.099,76.288
+Ginduriya	29.984,78.696
+Gindwanya	23.483,75.375
+Gindyal	34.434,75.794
+Gine	35.378,74.226
+Ginepalle	18.019,81.566
+Ging	28.373,93.590
+Gingal	34.132,74.097
+Gingaliya	26.964,74.537
+Gingar	29.554,79.851
+Gingariasahi	20.733,84.405
+Gingba	27.980,93.859
+Gingee	12.254,79.416
+Gingee River	11.883,79.786
+GingerBread	13.080,80.174
+Ginghrani	29.372,79.569
+Gingia	26.829,93.243
+Gingla	24.298,74.033
+Ginglapur	25.208,80.492;27.683,81.028
+Ginglo	28.279,94.134
+Gingna	27.331,78.628
+Gingoli	26.896,74.803
+Gingre	29.632,79.150
+Gingri	23.450,80.804
+Gingron	30.435,79.348
+Gingta	26.894,83.317
+Gingtoli	30.262,79.675
+Gingurthy	17.348,77.544
+Gingurthy Thanda	17.353,77.549
+Ginh Jogiana	30.650,77.350
+Ginha	24.606,86.123
+Gini	30.022,80.167
+Ginigera	15.350,76.249
+Ginikallu	13.735,75.073
+Ginikera	22.445,84.692
+Ginitri Mundia	20.261,84.885
+Giniura	31.567,76.972
+Ginivala	14.523,75.260
+Ginivara	15.767,76.919;14.024,75.014
+Giniya	13.590,75.305
+Ginj	25.192,81.740
+Ginja	26.957,78.935;26.555,82.107
+Ginjal	24.334,83.800
+Ginjalapalle	16.150,80.377
+Ginjangi	17.956,82.345
+Ginjar	24.610,80.608
+Ginjara	24.612,80.611
+Ginjarti	17.677,82.434;17.620,82.288;17.520,82.211
+Ginjeru	16.291,81.227;18.170,83.267
+Ginji	25.139,85.128
+Ginjia	26.807,93.251
+Ginjo Thakurgaon	23.518,85.173
+Ginjoi	23.550,83.843
+Ginjulakundavandlapalle	13.899,78.372
+Ginjupalli	16.807,80.113
+Ginjupalli Thanda	16.802,80.114
+Ginjupallivaripalem	16.148,80.364
+Ginnala Hetty	19.513,79.778
+Ginnamane	13.085,75.889
+Ginnedari	19.209,79.239
+Ginnegarru	18.189,82.401
+Ginnegaruvu	18.189,82.401
+Ginnelakota	18.212,82.406
+Ginnelaram	17.467,82.308
+Ginnepalle	17.411,81.752;17.359,81.498
+Ginnera	19.540,78.637
+Ginni Thanda	18.314,77.913
+Ginnikhera	29.182,78.947
+Ginnivanipeta	18.190,83.863
+Ginnor De Mafi	28.807,78.715
+Ginnurgarh	22.845,77.539
+Ginoi	27.152,75.559
+Ginon Khal	30.166,79.140
+Ginri Patta Lohsana	28.420,74.978
+Ginri Patta Losana	28.419,74.979
+Ginruriha	27.168,83.160
+Ginse	14.328,74.758
+Ginshuhan	32.972,75.934
+Ginta	29.584,79.392
+Gintha Ghowari	35.178,76.106
+Ginthali	29.928,78.692;30.048,78.836
+Ginthipakha	29.946,78.657
+Ginthla	29.803,78.535
+Gintigaon	29.386,79.308
+Ginwali	29.852,78.717
+Ginwarpura	25.778,75.314
+Ginyal	34.719,75.755
+Gion	30.598,77.975
+Gionmuturu	16.622,81.407
+Giora	32.262,75.833
+Gipmochi	27.274,88.900
+Gipulin	28.848,95.967
+Gir	24.369,82.444
+Gir Bhakar	26.739,73.178
+Gir Gadhada	20.923,70.919
+Gir Hajoh	34.529,74.273
+Gir Sar	33.564,75.504
+Gira	24.813,71.261;26.138,71.964;30.537,79.450;34.252,77.081;34.251,77.030;21.486,82.112;24.123,82.123;24.903,84.382;26.108,71.909
+Gira River	21.032,73.536
+Gira Waterfall	20.737,73.492
+Gira Waterfalls	20.738,73.492
+Girab	26.023,70.670
+Girad	20.713,75.321;20.660,79.113
+Giradgaon	21.196,75.594
+Giradi Nala	20.262,79.062
+Giradra	25.772,73.231
+Giradra Jageer	25.772,73.230
+Giradra Ki Dhani	25.774,73.246
+Giradra ki Dhani	25.774,73.245
+Giragaon	16.447,74.524;16.450,75.542;21.196,75.595
+Giraghag	22.690,84.448
+Giragichi River	11.272,76.769
+Giraguda	18.891,82.425
+Girahani	24.274,78.369
+Girahu Purwa	27.313,79.795
+Girai Bigha	24.851,85.450
+Girain	25.287,82.417
+Giraini	31.112,77.394
+Giraipalle	17.979,78.820
+Giraipalli	17.979,78.821
+Girajsar	27.728,72.540
+Girajupeta	18.198,83.568
+Girakanapalle	18.076,81.638
+Girakota Nadi	21.473,85.328
+Giraksal	18.221,76.889
+Giral	26.064,71.262
+Girala	26.913,75.969
+Giralgaon	18.621,75.533
+Girali	25.291,73.444
+Giralia	22.285,74.407
+Giramwadi	19.621,77.323
+Giramwari	19.621,77.323
+Giran	33.258,74.144;32.988,74.625;33.205,74.204
+Girana	23.427,76.576
+Girandi	27.791,72.519
+Girandpur	28.330,79.202
+Girang	22.901,84.176;22.595,84.082
+Girangaka	19.956,83.951
+Giranhalli	12.678,77.456
+Girani	31.502,75.389
+Giranji Nadi	20.129,82.017
+Girant	23.557,77.556;24.142,78.603
+Giranwan	26.578,81.518
+Giraoli	30.286,78.906
+Giraon	22.327,82.942
+Girapan	24.471,82.616
+Girar	24.320,78.921;32.526,76.393;20.660,79.114
+Girari	33.282,74.050;22.753,82.010;22.917,81.542;22.968,81.634
+Giraritola	22.758,82.003
+Girasar	27.729,72.541
+Girasingha	20.846,84.252
+Girat	20.192,77.463
+Giratmarg Bar	34.291,75.018
+Giraud	21.337,81.679
+Girauli	24.469,79.618
+Giraunda Dargah	26.830,81.692
+Giraura	27.618,78.647;28.563,78.085
+Girauri	27.615,78.647
+Giravali	19.083,73.856
+Girawar	28.988,76.457
+Girawari	27.756,75.530
+Girayalapeta	18.194,83.608
+Girbangudem	17.559,79.041
+Girbi	22.961,81.670
+Girbir	21.918,85.344
+Girch Bagrote	35.946,74.502
+Gircha	36.649,74.847
+Girchola	29.614,79.773
+Gird Bargaon	25.277,82.660
+Girda	20.529,76.033;20.437,77.496;20.206,77.417;27.820,81.309;22.463,74.859;25.931,87.592;26.116,87.621
+Girdalpara	18.305,81.578
+Girdampur	27.643,78.312
+Girdari Purwa	26.922,81.306
+Girdarpur	27.829,78.559
+Girdaun	26.267,79.902
+Girdawa Sahanpur	29.634,78.324
+Girdawara	19.690,80.567
+Girdawartola	22.828,81.439
+Girdhabasia	20.737,85.163
+Girdhai	29.159,78.946
+Girdhani Pathar	21.431,84.693
+Girdhar Chak	25.789,84.466;24.226,86.246
+Girdhar Chhapra	26.886,83.987
+Girdhar Parsa	26.438,84.236
+Girdhar Purwa	27.789,80.226
+Girdhara	25.218,81.104
+Girdharamau	26.604,82.489
+Girdharatola	24.749,84.829
+Girdharbigha	24.544,84.083
+Girdhari	24.976,83.913;27.611,79.027;26.373,84.072
+Girdhari Bigha	25.343,85.498
+Girdhari Chak	25.342,85.500
+Girdhari Lal	27.036,81.693
+Girdhari Purwa	25.378,80.633;26.263,81.461;26.958,82.117
+Girdharia	24.979,83.913
+Girdhariapur	28.421,79.420
+Girdhariburo	26.463,77.725
+Girdharilalpura	26.559,75.971
+Girdharipura	24.832,74.112;27.468,74.588;26.327,75.837;26.794,75.465;26.922,76.727;26.752,79.229;26.900,75.713;26.787,75.675;25.783,74.216;26.824,75.979
+Girdharisingh ka Was	27.429,75.507
+Girdhariya	25.242,84.046
+Girdharnagar	23.050,72.598
+Girdharpatti	25.094,82.252;26.200,87.077
+Girdharpur	25.831,76.775;25.617,81.844;27.247,77.450;27.144,79.475;27.622,79.728;28.158,76.303;28.683,77.738;28.416,77.627;28.770,79.168;28.370,79.218;28.431,79.160;27.492,77.636;28.097,77.919;27.698,78.514;27.851,79.559;27.690,78.467;27.705,78.286;27.990,78.524;27.909,78.608;26.231,79.761;25.534,81.056;25.532,82.029;25.753,82.984;25.417,83.115;25.921,82.529;25.800,82.712;25.586,81.407;25.324,82.461;25.364,82.493;25.098,82.250;25.342,82.915;28.449,76.558;27.600,81.551;29.188,78.576;26.082,81.103;28.233,78.654;28.176,78.915;28.022,78.965;27.245,82.670;27.106,83.237;27.140,83.296;26.706,83.058;26.031,83.172;25.644,81.773;25.601,81.809;27.320,80.833;27.333,80.906;27.285,80.975;28.007,78.017;27.941,81.489;27.672,81.402;28.083,79.187;28.921,79.438;28.719,79.312;28.713,79.462;25.906,84.036;25.372,84.080;25.046,84.004;25.235,86.000;25.123,86.731;27.491,80.552;27.434,80.567;27.399,80.546;25.204,85.161;27.490,80.232
+Girdharpur Chaube	26.505,83.443
+Girdharpur Dube	26.503,83.446
+Girdharpur Garhi	25.723,81.355
+Girdharpur Jaideo Ram	28.319,79.703
+Girdharpur Nawada	28.574,77.834
+Girdharpur Nawadia	28.315,79.621
+Girdharpur Sanarsi	28.634,77.489
+Girdharpur Seohra	29.369,78.224
+Girdharpur Sulanki	26.496,83.443
+Girdharpur Sunarashi	28.632,77.490;28.096,77.917;28.007,78.013
+Girdharpura	23.909,75.839;25.617,76.505;25.070,76.145;24.914,75.740;24.266,76.577;24.524,76.221;24.831,76.170;25.096,75.267;24.094,76.682;26.949,76.566;27.457,75.948;26.093,76.210;27.065,77.311;27.100,76.586;26.788,76.310;30.009,76.982;26.973,79.227;24.316,76.349
+Girdharpura Shahpura	27.764,75.433
+Girdharsar ka Purwa	25.922,81.754
+Girdharwa	26.242,82.771
+Girdharwadi	18.863,76.994
+Girdhauri	25.107,79.953
+Girdhawalpur	25.427,82.844
+Girdhina	21.585,85.881
+Girdhini Parbat	20.225,84.695
+Girdhiya Munshi	29.256,78.919
+Girdhona	22.077,81.953
+Girdi	27.400,83.383
+Girdiya	25.497,74.907;24.901,75.307
+Girdkot	25.415,82.319
+Girduwala	27.646,70.432
+Gire Bommanahalli	13.503,76.279
+Gire Vasti	18.318,73.917
+Girechhina	29.800,79.705
+Girechhina pass	29.801,79.701
+Giregaudanahalli	13.733,77.301
+Giregondanahalli	15.052,76.068;13.669,77.095
+Girem	28.527,79.607
+Girenahalli	15.013,76.388;13.289,76.757
+Girenayakanapalem	13.812,77.148
+Girenayakanapalyam	13.812,77.148
+Girenj	31.061,77.340
+Gireso	25.542,93.077
+Girewada Basavanakoppa	15.335,74.994
+Girga	30.726,77.377
+Girgachiyo	28.493,74.442
+Girgadde	14.541,74.853
+Girgade Nadi	33.395,75.660
+Girgakandi	11.935,77.498
+Girgaon	16.620,74.228;16.302,74.085;18.954,72.818;17.090,75.658;19.342,77.267;19.718,78.370;20.379,79.606;20.477,79.094;26.372,78.549;30.031,80.169;19.602,76.490;21.021,80.842;30.202,78.752
+Girgaon Bk	19.605,76.491
+Girgaon Kh	19.601,76.489
+Girgatta Nadi	24.769,79.717
+Girgaum	18.950,72.817
+Girgauni	26.463,78.099
+Girgaw	26.284,78.251
+Girgawan	26.284,78.251
+Girgetpalle	17.358,77.884
+Girgi Nala	32.125,75.771;22.623,76.168
+Girgicha	28.049,79.870
+Girgichiya	28.493,74.442
+Girgili	27.968,77.667
+Girgira	21.829,83.186
+Girgita	24.238,80.803;25.246,81.807
+Girgitti	28.000,81.233
+Girgoli	20.041,81.501
+Girgotha	25.026,82.152
+Girguluputtu	18.287,82.449
+Girguma Dongri	18.984,81.557
+Girgur	12.444,75.964
+Girguti	21.320,77.207
+Girhatti	12.107,77.600
+Girhidih	24.392,85.922
+Girhinda	25.137,85.865
+Girhola	21.396,81.436;21.064,81.790;20.491,81.355
+Girhulpali	21.616,83.283
+Giri	26.181,74.161;30.606,79.116;12.634,75.180
+Giri Nala	31.094,77.611
+Giri Parbat	21.921,83.792
+Giri River	30.445,77.674
+GiriNagar	12.940,77.545
+Giria	24.518,88.077;30.720,77.183;24.646,83.272;25.327,82.609;26.665,81.485
+Giria Alampur	25.668,81.172
+Giria Khalsa	25.426,81.615
+Giriaguda	19.509,83.327
+Giriak	25.027,85.525
+Giriakh Pain	34.884,76.117
+Giribhadra	19.217,83.582
+Giriboinagudem	17.559,79.041
+Girichetti	12.542,77.851
+Girida	20.841,84.545
+Giridharinagar	19.437,83.798
+Giridharpur	22.010,85.579
+Giridih	24.186,86.309;24.214,86.398
+Giridipalli	20.030,84.908;20.344,85.100;20.280,85.095
+Giridipatna	20.295,85.174
+Giridipeta	18.551,83.809
+Giridiput	18.657,82.433
+Giridnaripur	24.096,87.921
+Girigam	18.856,82.477
+Girigatla	15.294,77.553
+Girigiria	20.221,85.160
+Girigondanahalli	13.669,77.094
+Girigondenahalli	13.733,77.300
+Girigowdana Doddi	12.745,77.523
+Girigowdanhalli	12.959,77.083
+Girigoyyapalem	17.971,82.504
+Giriguda	18.879,82.335
+Girigudem	18.784,80.262
+Giriguru	12.444,75.964
+Girijamambapuram	14.281,79.268
+Girijampete	13.206,78.045
+Girijampyate	13.204,78.044
+Girijan Colony	16.092,80.190
+Girijanagar	16.694,78.868
+Girijanapalem	14.346,79.951
+Girijanapuram	17.357,82.187
+Girijanasangam	14.369,79.998
+Girijapur	17.184,77.603;16.397,77.256
+Girijapuram	13.430,78.615;12.747,79.708
+Girijor	20.493,82.580;24.086,87.608
+Girijwala	29.550,78.702
+Girik	35.278,74.838
+Giriliguda	18.558,82.944;18.600,82.914
+Giriliput adibasicolony	18.856,82.960
+Giriliputtu	18.512,82.795
+Girima	21.758,85.972
+Girimallainapalya	13.612,76.421
+Girimath Gudde	12.669,75.651
+Girinagar Colony	25.304,82.985
+Girinar	34.069,73.940
+Girinathanahalli	13.733,76.955
+Girinayakanahalli	13.418,76.486
+Girindolapali	21.296,83.933
+Giringiwada	18.396,82.268
+Giringsoru	19.712,83.185
+Girinjal	21.336,83.376
+Girinjikhal	19.013,83.288
+Giripabali	20.003,84.336
+Giripadu	19.201,83.586
+Giripali	21.009,83.783;21.480,84.124
+Giripalli	17.870,78.629;13.691,77.847
+Giripally	17.871,78.629
+Giripani	24.406,87.705
+Giripur	34.452,74.224
+Giripuram	17.381,79.845
+Girirajsar	28.868,74.657
+Girisagara	16.355,75.706
+Girisamudram	12.699,78.639
+Girisandu	11.725,77.471
+Girish Park	22.587,88.364
+Girisinakoppa	14.740,75.135
+Girisola	19.163,84.711
+Girisul Jhor	21.351,83.593
+Girivanapalli	12.465,77.795
+Girivanipalem	18.189,83.619
+Girivaripalem	18.189,83.619
+Giriwasti	18.434,76.173
+Giriya	30.543,79.205
+Giriya Narayanapur	19.489,84.785
+Giriyagaon	30.545,79.122
+Giriyaguda	19.509,83.324
+Giriyajjanahatti	14.712,76.749
+Giriyal	15.269,75.112;15.792,74.678;15.589,74.774
+Giriyala	15.793,74.679;15.271,75.111;15.589,74.775
+Giriyammalpuram	8.708,77.513
+Giriyammanahalli	14.425,76.675
+Giriyampatti	10.414,78.028;10.456,77.950
+Giriyanakoppal	13.156,76.002
+Giriyanampatti	10.593,78.079
+Giriyanapalya	13.648,77.110
+Giriyanhalli	13.489,77.021
+Giriyapalle	14.445,78.670
+Giriyapalli	13.687,77.844
+Giriyapanur	12.313,77.815
+Giriyappanayakkanpatti	10.646,77.975
+Giriyapur	14.323,75.904;14.204,75.936;13.767,76.472
+Giriyapura	14.323,75.904;13.686,76.045;13.762,76.470;14.889,75.760;14.460,76.064;14.214,75.944;14.704,75.851;13.834,76.084
+Giriyapura Tanda	14.710,75.856
+Giriyarahalli	12.464,76.554
+Girja River	20.154,75.803
+Girjai	19.522,78.342
+Girjam	19.407,78.473
+Girjan	33.421,74.369;33.559,74.456
+Girjan Gali	33.586,74.435
+Girjanu	31.364,77.227
+Girjapur	20.907,77.050;17.185,77.602
+Girjatoli	22.455,84.600;23.346,84.990;22.543,84.191;22.596,84.406;22.353,84.296;22.449,84.530;22.427,84.729;22.610,84.824;22.584,84.772;22.702,84.884
+Girjawade	17.089,74.062
+Girkabhavigudem	17.083,79.251
+Girkanpalli	18.065,81.648
+Girkematha	13.527,74.767
+Girkipadar	18.710,82.950
+Girkonda	18.763,78.697
+Girkop	14.544,74.859
+Girla	19.168,82.382;32.784,74.706;22.926,84.375
+Girlavandiapalle	14.010,78.842
+Girli	19.128,82.867;19.003,83.361
+Girli Falls	22.394,80.641
+Girli Mali	19.074,83.046
+Girliguda	19.087,82.298;18.507,82.805;19.130,82.700;18.971,82.431;18.260,83.047;19.873,83.477
+Girligudem	18.227,82.867
+Girliguma	19.126,82.853
+Girling	19.854,83.522
+Girlipadar	19.201,83.586
+Girlipadu	19.204,83.576
+Girliput	18.862,82.977;18.996,82.959;18.887,82.708;18.668,82.431
+Girliputtu	18.887,82.708;18.746,82.626;18.862,82.977
+Girllaguda	18.746,82.626
+Girma	27.461,83.663
+Girma Nadi	22.569,84.305
+Girmajipet	17.992,79.597
+Girmal Watelfall	20.970,73.721
+Girman	27.166,83.729
+Girmapur	17.327,77.594;17.634,78.455;17.599,78.031;17.790,78.587
+Girmapuram	17.633,78.455
+Girmaspalli	17.599,78.031
+Girmatoli	22.599,84.316
+Girmaura	25.351,77.540
+Girmora	25.351,77.540
+Girna	21.184,82.621
+Girna River	21.142,75.317
+Girnahalli	13.119,78.213
+Girnala	20.830,78.566
+Girnar	21.500,70.500
+Girnar Hills	21.528,70.533
+Girnare	20.074,73.661
+Girnaul	30.703,77.709
+Girnbai	17.955,79.796
+Girnera	19.783,75.312
+Girnewadi	19.723,73.559
+Girnia	24.156,86.451
+Girnibavi	17.955,79.795
+Girnl Khad	32.084,76.469
+Girnun	29.742,75.813
+Girnur	19.446,78.396
+Girod	21.612,82.559
+Giroda	24.467,74.945;22.819,75.547
+Girode	15.675,74.000
+Girohla	25.017,82.578
+Girol Budruk	19.974,76.033
+Girola	20.419,76.247;21.159,80.093;21.137,79.673;21.035,79.938;21.180,79.935;21.539,80.165;21.496,80.363;21.290,80.470;21.100,78.908;20.850,78.621;20.207,80.208;20.440,79.169;23.074,75.606;19.328,82.161;20.311,82.276;21.293,83.056
+Girola Kalan	21.539,80.164
+Giroladih	20.607,81.887
+Girolatola	21.509,80.364
+Giroli	16.800,74.187;19.768,77.001;20.651,76.327;20.216,77.480;20.744,78.279;20.547,78.583;23.777,75.924;20.850,78.621;21.871,80.720;29.602,79.052
+Giroli Bavne	18.747,76.469
+Giroli Budruk	19.975,76.028
+Giroli Khurd	19.979,76.049
+Giroli Nala	20.238,77.543
+Girolia	25.770,73.027
+Girolitola	21.863,80.722
+Girolpali	21.813,83.543
+Girona Nala	24.529,79.270
+Giroodi	27.652,76.333
+Giror	27.189,78.800;30.787,77.086
+Girpatia	22.247,88.502
+Girra	19.209,79.800
+Girrabhata	21.303,82.811
+Girraj Colony	27.234,77.488
+Girri	26.180,74.161
+Girria	25.196,74.118
+Girriya ka Khera	25.174,74.116
+Girsa	21.644,82.846;30.300,79.284;21.342,83.072
+Girsapara	19.071,81.248
+Girsavli	20.075,75.551
+Girsawali	20.075,75.551;20.313,78.884
+Girsawli	20.314,78.884
+Girse	27.430,77.274
+Girser	32.882,75.514
+Girsingia	20.138,84.344
+Girsinkop	14.741,75.134
+Girsul	19.956,82.656
+Girtha Pallam	13.060,77.537
+Girthan	25.919,79.325
+Girthi Dobala	30.709,79.985
+Girthi Ganga	30.714,79.902
+Giru	22.693,85.216
+Girupani	22.901,85.654
+Giruti	20.231,84.244
+Giruwan Nala	24.157,79.810
+Girvelli	19.190,79.804
+Girvi	17.884,74.451;17.825,74.775
+Girvo Koti Peak	32.151,77.398
+Girwa	25.311,80.388
+Girwa Dih	27.566,81.015
+Girwaha	27.678,80.977;27.398,80.930
+Girwahi	27.682,80.972
+Girwal	24.332,78.179;27.502,81.579
+Girwali	18.633,75.657;18.747,76.468
+Girwan	25.311,80.388
+Girwani	25.771,77.514;23.854,83.030
+Girwanya	22.249,74.702
+Girwapur	25.953,80.985
+Girwar	23.424,77.761;23.824,78.955;24.499,72.665;25.548,73.176;25.505,79.489;34.103,75.282;22.786,81.910;23.430,76.267
+Girwar Nar	34.109,75.281
+Girwar Pahar	24.221,84.002
+Girwar Rai	26.207,84.784
+Girwar Singh	26.894,81.816
+Girwar Singh Purwa	26.117,81.338;26.103,81.428
+Girwar Tol	25.409,84.895
+Girwar ka Purwa	26.461,79.901;25.775,81.463
+Girwara	24.520,80.425
+Girwarganj	25.648,81.567
+Girwari	25.302,80.358;25.117,81.019
+Girwaro	24.520,80.424
+Girwarpur	27.621,81.116;25.665,81.762;22.801,81.266
+Girwarpura	26.526,76.919
+Girwas	27.847,76.635
+Girwasa	24.223,78.044;26.166,78.820
+Girwelli	19.205,79.806
+Giryapuram	14.889,75.760
+Girzani	17.865,74.979
+Gisada	19.014,83.560
+Gisarpalle	18.087,80.681
+Gisgonda	17.969,79.698
+Gish Nadi	26.800,88.550
+Gishgish	36.470,73.847
+Gishwa Purwa	27.137,81.771
+Gisingibeda	18.382,82.287
+Gispu	27.580,91.689
+Gista	25.818,81.600
+Gistha	25.803,81.571
+Gistikhol	20.232,84.509
+Git Khola	27.000,88.604
+Gita	18.692,76.446
+Gitalavandlapalle	13.948,78.284
+Gitali	19.541,79.890
+Gitalpur	29.873,76.814
+Gitanagar	26.174,91.794
+Gitanand Ashram	28.839,76.038
+Gitanapalle	18.621,83.563
+Gitanapalli	18.621,83.562
+Gitapura	26.180,83.712
+Gitari	22.161,82.655
+Gitbiyong	27.064,88.639
+Gitch	36.102,73.935
+Gitdabling	27.025,88.600;27.024,88.635
+Gite Ripa	28.128,94.333
+Gite Wadi	18.956,75.099
+Gitebage	28.052,94.377
+Gitewadi	18.820,75.463
+Gitgha Purwa	26.753,81.250
+Githana	29.702,78.847
+Githar	22.769,80.625;24.224,84.524
+Githni	26.681,83.055
+Githori	23.419,80.567;22.816,80.641;22.741,80.996
+Githua	26.171,82.661
+Githura	25.366,81.600
+Gitikarahalli	12.224,78.120
+Gitikendu	22.277,85.600
+Gitil Nadi	22.945,85.010
+Gitilata	22.729,85.741
+Gitilbera	23.003,85.584;22.883,85.423;22.942,85.485
+Gitilberatola	22.998,85.593
+Gitildiri	22.905,85.212
+Gitilgarh	23.484,84.891
+Gitilmeretoli	23.224,85.597
+Gitilpi	22.511,85.808;22.544,85.527;22.116,85.610;22.347,85.879
+Gitiluli	22.604,85.115;22.770,85.488
+Gititader	22.444,85.928
+Gitkera	21.556,82.073
+Gitola	24.018,78.041
+Gitoriya	25.248,73.850
+Gitpahar	20.485,81.492
+Gitta	22.463,74.823
+Gittala Konda	13.286,79.408
+Gittampalaiyam	11.671,77.296
+Gittikhadari	21.174,79.055
+Gittonibai	17.329,78.894
+Gittupalle	18.265,83.318
+Gittupalli	18.265,83.318
+Gitwal	32.778,75.944
+Giuali	29.948,78.859
+Giula	31.683,76.989
+Giuni	31.835,76.772;31.774,76.797;32.451,76.071
+Giunkra	31.510,76.990
+Giunoti	30.756,78.274
+Giunr	32.441,76.365
+Giunta	32.654,75.647
+Givanatta	13.100,78.493
+Givha	20.288,77.147;20.110,77.072
+Givni	14.336,74.588
+Givraigangi	20.113,75.605
+Givshi	18.345,73.573
+Giwain Sot	29.753,78.529
+Giwain Tanda	29.489,79.599
+Giwainthal	29.671,79.789
+Giwaipani Palla	29.822,79.116
+Giwaipani Walla	29.829,79.121
+Giwan Kas	33.358,74.631
+Giwana	28.979,76.746
+Giwar Jot	27.170,82.187
+Giwar Palla	29.914,79.503
+Giwar Walla	29.854,79.510
+Giwha	20.110,77.072
+Giwinsar	32.397,75.548
+Giya Kortha	18.703,81.552
+Giya Singh Purwa	27.146,81.732
+Giyagi	31.579,77.362
+Giyakhaja	29.945,78.425
+Giyal Nala	25.276,78.907
+Giyana	29.890,75.008
+Giyanamattanchavadi	12.004,79.079
+Giyanpur	29.517,78.362;29.374,78.404;29.066,80.107
+Giyanpura	29.351,76.025
+Giyawala	24.135,73.716
+Giyod	23.284,72.789
+Giyuri Dogri	31.655,78.496
+gidargali	33.140,74.390
+gidegaon	19.548,75.086
+gilati	33.054,75.546
+gilet	29.897,78.944
+gill village	30.848,75.861
+ginora	28.013,79.073
+ginthali	30.048,78.833
+ginwali	29.948,78.859
+girgaon	30.201,78.749
+gisnauli	29.574,79.690
+giyonli	29.935,78.780

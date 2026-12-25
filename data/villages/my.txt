@@ -1,0 +1,125 @@
+MY ROOM	13.075,80.162
+My Home	12.177,92.789
+My Home Thaniyamangalam	10.031,78.397
+My Lady Garden	13.088,80.272
+My Office	11.658,78.137
+Myabe	28.399,93.850
+Myadakki	13.336,75.407
+Myadanahole	13.950,76.761
+Myadaneri	15.552,76.236
+Myadaradokki	15.854,76.369
+Myadarahalli	12.956,76.050
+Myadarala	15.942,76.595
+Myadatpurwadi	18.985,77.612
+Myadkop	15.370,75.095
+Myageri	16.276,76.030
+Myailar	26.257,70.381
+Myajlar	26.255,70.380
+Myakadona	15.743,77.303
+Myakaguda	17.101,78.281
+Myakaladoddi	16.314,76.787
+Myakalahalli	13.669,77.727
+Myakalapalle	14.021,77.494
+Myakalapalli	13.773,78.068
+Myakalijhari	15.765,76.009
+Myakalurahalli	13.993,76.606
+Myakapothapalli	13.519,78.144
+Myaklurahalli	13.992,76.606
+Myalekot	29.949,79.606
+Myaliganuru	15.840,77.035
+Myan	24.807,80.647
+Myan Ki Dhani	26.914,74.273
+Myana	24.844,77.471
+Myanagara	12.606,76.720
+Myange	15.467,74.153
+Myangonagar	13.475,79.056
+Myapur Alias Dhanwadi	24.928,77.330
+Myar	30.545,78.564
+Myasarahatti	14.444,76.450;14.712,76.691;14.374,76.312
+Mydambanda	18.548,79.602
+Mydavolu	16.180,80.223
+Mydolalu	14.030,75.751
+Mydugolam	13.742,77.626
+Mydukuru	14.726,78.732
+Myeik Wa	22.124,92.753
+Mygeri	15.677,75.923
+Myilparaikadu	11.438,77.986
+Myladi	11.098,76.047;11.302,76.235
+Myladumpara	9.891,77.156
+Mylakkadu	8.870,76.689
+Mylampatti	11.079,77.064;10.734,78.243
+Mylampatti adc	10.735,78.247
+Mylanahalli	13.140,77.356;13.186,77.697
+Mylankattur	11.390,77.928
+Mylapalle	14.178,79.347
+Mylapalli	14.177,79.347
+Mylapatti	10.385,78.753
+Mylapore	13.032,80.270
+Mylappanahalli	13.137,77.535
+Mylappapuram	8.862,77.399;8.768,77.432
+Mylapra	9.287,76.798
+Mylapur	13.255,79.906;10.617,78.345
+Mylapuram	10.551,77.071
+Mylapuzha	9.956,76.903
+Mylaram	17.268,77.792;18.474,77.858;18.138,79.746;17.679,79.606;17.803,78.630;18.303,79.824;17.828,80.470;17.607,79.398
+Mylarangam	10.857,78.790
+Mylargudem	17.597,78.958
+Mylarpalli	12.536,78.445
+Mylasamudram	14.259,77.781
+Mylatti	12.451,75.056
+Mylavaram	16.761,80.642;14.855,78.333
+Mylavaripalle	13.715,79.199
+Mylavaripalli	13.715,79.196
+Mylenhalli	13.287,77.020
+Myleripalayam	10.870,77.023
+Myleripatty	11.650,77.805
+Mylliem	25.500,91.818
+Mylom	9.029,76.784
+Myluvila colony	8.822,76.941
+Mynadhar	24.391,93.090
+Mynagappally	9.040,76.584
+Mynagaram	12.681,77.750
+Mynala Hatty	11.285,76.678
+Mynamon Colony	9.110,76.816
+Mynampadu	15.572,79.953
+Mynenivaripalem	16.029,80.762
+Mynkandam	9.636,76.673
+Mynser	25.916,92.409
+Mynska	25.452,92.444
+Mynsning	25.383,92.550
+Mynso	25.553,92.328
+Mynteng	25.243,91.663
+Myohar	25.423,81.512
+Myohar Khas	25.413,81.505
+Myohariya	25.398,81.501
+Myolti	30.130,79.018
+Myora	27.535,92.964
+Mypadu	14.507,80.165
+Myra Point	19.000,73.278
+Myrada	14.247,78.363
+Myrdon	25.756,91.880
+Mysamma Colony	17.502,78.982
+Mysammakunta Thanda	16.877,79.538
+Mysammavagu Thanda	18.010,79.186
+Mysampalle	18.027,78.991
+Mysampally	18.051,79.802;18.013,79.264
+Mysem Gutta	19.154,78.775
+Mysempet	19.181,78.836
+Mysore Colony	19.032,72.890
+Mysore Mala Nithins place peak	11.285,76.019
+Mysore Palace	12.306,76.657
+Mysore Road Tolgate	12.955,77.553
+Mysore University Layout	12.266,76.604
+Mysore Zoo	12.301,76.669
+Mystery Rooms	28.647,77.127
+Mysurivaripalle	13.932,79.369
+Mysuru	12.305,76.655
+Mytadi	12.264,75.777
+Mythabkhanguda	17.468,78.037
+Myunda	30.701,78.050
+Myungaon	22.487,77.375
+Myur	17.030,76.498
+Myvadi	10.598,77.317
+mypadu beach	14.523,80.180
+myunda	30.383,78.568
+myundi	30.452,78.563

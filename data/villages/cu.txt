@@ -1,0 +1,49 @@
+Cubbon Park	12.977,77.595
+Cubbonpet	12.970,77.584
+Cuchirem	15.606,74.007
+Cudcem	15.526,74.166
+Cuddalore	11.756,79.763
+Cuddalore Old Town	11.716,79.771
+Cuddalore Old Town Harbour	11.715,79.775
+Cudnam	15.545,74.005
+Cudnem	15.545,74.005
+Cuelim	15.358,73.903
+Cuguyguy	15.117,73.933
+Cuksi Udar	31.278,78.005
+Culabgarh Nadi	33.372,74.859
+Culabpura	33.372,74.704
+Cullhavinur	14.983,75.773
+Cumarconda	15.522,74.089
+Cumaroonda	15.523,74.089
+Cumballa Hill	18.969,72.807
+Cumbam Vijaya Ramireddinagar	15.004,79.575
+Cumbampadu	15.867,79.352
+Cumbari	15.172,74.262
+Cumbarjua	15.515,73.947
+Cumbum	15.586,79.115;9.739,77.285
+Cumbummettu	9.747,77.219
+Cumtol	15.516,74.202
+Cunchelim	15.614,73.819
+Cuncoliem	15.460,73.979
+Cuncolim	15.180,73.998
+Cundachibatiachi Noi	15.615,74.213
+Cundaim	15.460,73.981
+Cundipura	24.189,76.619
+Cunjal Pada	21.015,74.065
+Cupa	15.167,74.067
+Curca	15.461,73.878
+Curchirem	15.607,74.005
+Curchorem	15.262,74.108
+Curdi	15.165,74.187
+Curpem	15.125,74.184
+Curtall	32.524,76.267
+Curti	15.417,74.023
+Curtorim	15.290,74.022
+Curved Buddha	34.088,77.608
+Cutlachimal	15.639,74.117
+Cuttack	20.469,85.879
+Cuttamithavaripalli	13.578,78.283
+Cuttavandlapalli	13.756,79.090
+Cuttiyalattur	11.683,77.353
+Cuvvalatirumalayakhandriga	13.437,79.329
+custom	21.202,72.839

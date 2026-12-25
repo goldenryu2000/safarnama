@@ -1,0 +1,638 @@
+El	32.483,75.552
+Ela	22.708,84.922
+Ela Gad	29.921,80.571
+Elabaka	18.390,79.343
+Elabeka	21.902,84.960
+Elabotavaram	18.487,79.169
+Elachagere	12.017,76.657
+Elachavadi	12.658,77.614
+Elachchipalaiyam	11.195,77.201;11.111,77.198
+Elachchiyur	12.379,78.538
+Elacheri	12.707,79.714
+Elachi	22.429,88.388
+Elachikerai	12.050,77.522
+Elachimaganapalli	12.640,78.031
+Elachinta	14.324,77.000
+Elachipalayam	11.386,78.012
+Elachpur	23.345,78.479;22.906,76.288
+Elackadu	9.743,76.592
+Elad	10.891,76.252
+Eladdagiri	12.550,78.295
+Elagalaballu	14.294,78.271
+Elagalapalli	13.758,77.964
+Elagapudi	16.526,80.511
+Elagapuram	18.773,83.679
+Elagatte	14.191,76.761
+Elagavalasa	18.653,83.162;18.788,83.319;18.540,83.397
+Elagi	17.320,75.834
+Elagiri	12.037,78.072
+Elagodu	14.379,76.299
+Elagondan	10.720,79.596
+Elaguvada	18.619,83.774
+Elahanka	13.161,75.965
+Elahi Bagh	25.564,85.190
+Elai	12.072,79.572;9.298,78.614
+Elaikadambur	11.280,79.185
+Elaitripur	12.864,78.817
+Elaiyampalaiyam	11.357,77.562
+Elaiyampalayam	11.364,77.945;11.405,77.738
+Elaiyanayakkan	9.649,78.480
+Elaiyandapattu	12.018,79.608
+Elaiyankanni	12.048,78.938
+Elaiyaperumalnallur	11.224,79.455
+Elaiyaperumalnallurcolony	11.230,79.453
+Elaiyaraman Kovil	12.018,78.714
+Elaiyur	10.835,79.467;11.229,79.308
+Elajangi	22.899,85.524
+Elajinuru	12.765,78.365
+Elaka Konda	15.046,78.703
+Elakadu	9.057,76.894
+Elakaipatti	9.611,77.900
+Elakaladibba	17.429,81.798
+Elakallanka	16.676,82.071
+Elakanurahalli	14.065,76.453
+Elakarivilai	8.320,77.897
+Elakatur	13.376,79.677
+Elaki	27.918,76.874
+Elakkamangalam	12.857,79.899
+Elakkanampettai	10.637,79.455
+Elakkara	11.382,75.781
+Elakkuntla	14.434,77.483
+Elakkurichchi	10.954,79.163
+Elakkuruchi	10.954,79.164
+Elakolanu	17.038,81.948
+Elakolloor	9.238,76.830
+Elakulam	9.038,77.718
+Elakuntla	14.433,77.483
+Elal	17.213,77.642
+Elamadu	8.898,76.835
+Elamadu Ampalam	8.898,76.840
+Elamakkara	10.013,76.293
+Elamala	11.619,76.111
+Elamanakkudi	10.866,78.806
+Elamanam	10.494,78.276
+Elamanchili	16.480,81.782;17.549,82.857;18.530,83.992
+Elamanchilidoddi	17.600,83.140
+Elamanchililanka	16.490,81.809
+Elamangalam	10.704,79.592;11.214,79.312;12.282,79.544
+Elamankudi	10.866,78.807
+Elamannoor	9.130,76.815
+Elamannu	11.516,76.338
+Elamanur	10.879,78.572
+Elamaram	11.259,75.966
+Elamarru	16.370,80.927
+Elamathipatti	11.250,78.383
+Elamattur	9.433,76.717
+Elamayankottur	13.003,79.807
+Elambachi	12.100,75.185
+Elambakkam	12.988,79.831
+Elambaleri	11.513,76.090
+Elambalur	11.266,78.882
+Elambarai	11.925,75.550
+Elambilacheri	11.800,76.106
+Elambilad	11.485,75.632
+Elamblassery Colony	10.087,76.834
+Elambulassheri	10.928,76.465
+Elamkadu	9.634,76.896
+Elamkoripalle	14.598,78.484
+Elamkulam	10.911,76.228;9.969,76.300;8.551,76.911
+Elamkunnapuzha	10.031,76.222
+Elamman Kuttai	12.686,78.517
+Elampa-Mudakkal	8.700,76.874
+Elampakapalli	10.150,76.498
+Elampakkam	12.984,79.819
+Elampal	9.026,76.883
+Elampalle	14.045,78.170;15.837,79.674
+Elampalloor	8.956,76.671
+Elampanka	18.160,82.192
+Elampara	11.927,75.543
+Elampavayal	9.979,79.030
+Elampillai	11.605,78.007
+Elampulavu	10.928,75.941
+Elampuliampalayam	11.369,77.856
+Elampur	27.905,78.038
+Elampura	28.094,77.823
+Elamthengu	8.462,76.966
+Elamturutti	10.488,76.254
+Elamvaripalle	14.396,78.230
+Elana	25.405,72.465
+Elanad	10.620,76.392
+Elanagar	10.527,79.596;11.306,78.045;12.651,79.689
+Elanangampali	11.366,78.437
+Elanappatti	10.162,78.691
+Elandacheri	13.190,80.271
+Elandaikulam Sanarkudi	8.489,77.559
+Elandakkadusakkilivalasu	11.369,77.470
+Elandakkottai	11.198,77.891
+Elandakudam	10.928,79.032
+Elandakulam	9.127,77.598
+Elandakuttai	11.406,77.775
+Elandamadaipudur	10.730,77.659
+Elandamaddipatti	9.933,78.578
+Elandangudi	11.056,79.650
+Elandanguli	11.253,79.290
+Elandankudi	11.056,79.648
+Elandavadi	10.556,78.757
+Elandavetti	10.633,79.273
+Elandayari	11.673,78.719
+Elandurai	10.970,79.480;11.875,79.333
+Elangadu	10.833,78.927;10.447,79.438
+Elangaicheri	11.238,79.185
+Elangaichery	10.736,79.671
+Elangalipalaiyam	11.257,77.433
+Elangargudi	10.927,79.227
+Elangarkudi	10.927,79.227
+Elangi	25.300,87.902
+Elangiyam	11.302,78.401
+Elangiyampatty	11.302,78.401
+Elango Nagar	12.972,80.252
+Elango nagar	11.075,77.980
+Elangoi	9.530,76.735
+Elangudi	10.790,79.573
+Elangulam	9.607,76.730
+Elangunnapuzha	10.014,76.232
+Elangurichi	10.541,78.332
+Elani	25.485,73.549;25.514,73.492
+Elanjavur	10.246,78.774
+Elanjembur	9.302,78.531
+Elanji	14.881,76.913;9.831,76.544;11.648,77.263
+Elanjipra	10.323,76.358
+Elanjivaliseri	8.947,76.665
+Elankada	8.165,77.440
+Elankadai	8.162,77.443
+Elankadu	11.381,78.057;12.467,79.563
+Elankattalai	10.958,79.497
+Elankulam	10.914,76.218;8.422,77.738
+Elankunni	12.137,78.679
+Elankur	11.162,76.183
+Elantampattu	12.672,79.052
+Elantappailakkattuvalasu	11.080,77.569
+Elanthakkadu	11.319,78.082
+Elanthakuttai	11.198,77.890;11.407,77.775
+Elanthakuttai MGR Nagar Ar	11.408,77.782
+Elanthalapatty	11.142,78.691
+Elanthamadaipudur	11.001,78.284
+Elanthankuzhi	11.253,79.290;11.170,79.034
+Elanthapatti	10.703,78.798
+Elanthavadi	10.556,78.757
+Elanthavanacheri	10.838,79.537
+Elanthoor	9.289,76.721
+Elanthoor East	9.299,76.730
+Elantoppu	10.739,77.773
+Elao	21.448,72.799
+Elapakkam	12.559,79.643
+Elapala Konda	13.812,77.676
+Elapallevaripalem	16.691,81.901
+Elapanji Malai	10.124,77.028
+Elapenhalli	13.939,77.005
+Elaphant's mineral lick	11.591,75.920
+Elappakkam	12.698,79.599;12.423,79.737;12.633,79.838
+Elappanayakkanur	10.755,77.552
+Elappara	9.631,76.978
+Elapparpatti	10.497,78.066
+Elappulli	10.751,76.745;10.762,76.779
+Elappully	10.760,76.738
+Elappumkal	9.667,76.657
+Elappunkal	9.563,76.700
+Elaprolu	16.602,80.559
+Elar	29.061,78.868
+Elaramaperi	12.053,78.650
+Elardayadivilakudiyiruppu	8.088,77.514
+Elaru	30.660,78.563
+Elasetti	12.519,77.736
+Elashpur	24.483,87.768
+Elathavetti	10.634,79.268
+Elathur	13.022,79.584;11.344,75.739;11.879,78.068
+Elatteri	11.427,75.726
+Elatthuru	13.221,77.645
+Elattur	11.335,75.736;13.022,79.583;12.430,79.056;11.387,77.308;11.876,78.062;11.703,78.017
+Elattur River	11.350,75.733
+Elatur	11.255,79.655
+Elau	26.914,77.528
+Elavadi	12.159,78.390
+Elavalapakkam	12.201,79.722
+Elavalli	10.566,76.091
+Elavalur	10.604,79.649
+Elavampalayam	11.605,77.938
+Elavampatti	12.445,78.547
+Elavampattu	12.082,79.705
+Elavanasur	11.714,79.181
+Elavanayakanahalli	14.280,77.132
+Elavandi	10.920,77.303
+Elavanelluru	13.370,78.389
+Elavankarkudi	10.783,79.614
+Elavanoor	10.493,79.462
+Elavantangal	12.502,79.446
+Elavanur	10.844,77.904
+Elavated Walkway	8.959,77.068
+Elavathadi	10.663,79.737;12.363,79.281
+Elavathumedu	12.521,78.502
+Elavattom	8.670,77.025
+Elavoor Colony	10.204,76.341
+Elavoor Kavala	10.217,76.378
+Elavumthitta	9.264,76.711
+Elavunkal	9.398,76.992
+Elavupalam	8.779,77.022
+Elavur	13.463,80.113;10.205,76.327;8.890,76.959
+Elavuttur	10.546,76.111
+Elavuvilai	8.278,77.215
+Elayadam	11.656,75.675
+Elayakkavundanvalasu	11.246,77.668
+Elayamadam	11.167,79.794
+Elayamdam	11.165,79.795
+Elayampalaiyam	11.405,77.738;11.199,77.539;11.371,77.857;11.290,77.810
+Elayampalayam	11.365,77.856;11.290,77.810;11.362,78.015;11.362,78.047
+Elayanagaram	12.714,78.615
+Elayanallur	13.026,79.252
+Elayanarkuppam	12.514,80.143;11.981,79.021
+Elayangudi	11.143,79.706
+Elayaperumalpatti	10.774,78.244
+Elayapuram	11.309,78.101
+Elayavur	11.889,75.412
+Elayirampannai	9.270,77.825
+Elayur	11.177,76.065
+Elbak	18.300,80.218
+Elbaka	18.302,80.216
+Elchha	23.589,78.184
+Elchi	23.928,75.068
+Elchil	19.515,80.158
+Elchinagar	26.567,79.360
+Elchuru	16.082,79.924
+Elcium	10.790,79.782
+Eldanepodu	11.926,77.157
+Eldeco Udyan	26.764,80.940
+EleJungle- Jaipur Elephant Ride	26.994,75.878
+Elebiranahundi	12.204,76.672
+Elechakanahalli	12.504,76.792
+Electronic City	12.844,77.669
+Electronic City Phase I	12.855,77.663
+Electronics City	12.846,77.673
+Eledattmadamba	10.850,76.373
+Elefantastic	26.996,75.876
+Elegaon	19.018,77.514;18.513,77.739;19.062,77.919;18.947,77.732;18.854,77.833
+Elegaudana Hundi	12.301,76.824
+Elegavalasa	18.611,83.133
+Elegiriyankottai	12.080,78.114
+Elegondanahalli	14.051,76.771
+Elehalli	13.393,77.817;13.425,75.319
+Elehna	26.441,81.298
+Elehole	14.461,75.675
+Elehosahalli	12.721,77.189
+Elehundi	12.174,76.278
+Elejagahalli	12.729,76.221
+Elekadakalu	12.782,77.114
+Elekal	10.830,79.758
+Elekere	12.468,76.642
+Elema	23.810,87.439
+Elemaddanahalli	12.574,76.307
+Elemane	13.310,75.337
+Elemperam	12.092,75.399
+Elemperam para	12.098,75.405
+Elenadu	13.597,76.476;13.968,76.706
+Elephant Bathing Spot	10.195,76.529
+Elephant Bathing Station	10.194,76.531
+Elephant Falls	25.538,91.822
+Elephant Hill	10.912,76.879
+Elephant Junction	9.618,77.147
+Elephant Lake View Point	27.329,88.839
+Elephant Pond	10.161,76.913
+Elephant Riding	26.987,75.866
+Elephant Rock	8.306,77.080
+Elephant ride	15.338,74.245
+Elephanta Caves	18.963,72.932
+Elephanta Island	18.962,72.934
+Elephants	10.193,76.531
+Elephants Shelter	8.818,76.715
+Elephants Tooth	11.742,78.206
+Elerampura	13.419,77.254
+Eleri	11.038,79.155
+Eleri-East	12.309,75.378
+Eleri-west	12.327,75.320
+Elerithattu	12.337,75.313
+Elesandiram	12.621,77.684
+Elesvaram	17.288,82.105
+Eletipadu	16.686,81.741
+Eletipalem	16.008,80.760
+Eletotadahalli	12.511,77.193
+Elettil	11.399,75.888
+Eleyattur	11.705,78.708
+Elgandal	18.428,79.041;18.406,78.994
+Elgandrara	19.041,80.566
+Elgapadu	17.065,81.147
+Elgapalli	17.003,78.844
+Elgapuram	18.776,83.685
+Elgudari	19.204,78.195
+Elgumula	16.704,78.301
+Elgur	19.528,80.064
+Elgur Navegaon	19.535,80.069
+Elgurtola	19.525,80.082
+Elhera	16.728,77.330
+Eli	14.203,75.041
+Eli Konda	17.540,81.364
+Eliaiammankovilpatti	10.554,78.323
+Elichal	8.303,77.269
+Elichipalli	12.701,77.995
+Elichpur	18.352,78.324;20.890,77.427
+Eligaid	18.555,79.260
+Eligalguda	17.569,78.536
+Eligollapalle	15.486,79.384
+Elihasa	22.854,85.516
+Elikavaripalle	15.490,79.389
+Elikkod	9.143,76.890
+Elikkulam	9.632,76.731;9.744,78.760
+Elikode	10.423,76.399
+Elikotkaya	12.416,75.261
+Elimichampettai	12.426,79.820
+Elimichchagiri	12.584,78.267
+Elimichchampattu	12.565,79.977
+Elimora Konda	14.815,78.931
+Elimukku	9.290,76.672
+Elimullumplackal	9.250,76.900
+Elimunnoli	16.269,74.579
+Elinavadagi	17.524,76.645
+Elinjipra	10.320,76.359
+Elippanam Paddy Fields	9.591,76.359
+Eliramankadu	10.343,79.277
+Elishettipalle	18.399,80.354
+Elishirura	15.275,75.599
+Elival	10.881,76.655
+Elival Malai	10.886,76.621;10.939,76.634
+Elival Malampuzha	10.877,76.657
+Elivala	12.358,76.541
+Elivaly	9.776,76.724
+Eliyambedu	13.337,80.176;13.292,80.216
+Eliyarpadavu	12.837,74.909
+Eliyarpatti	9.796,78.093
+Eliyattur	11.715,78.881
+Elizapatti	11.717,78.270
+Elk Hill	11.398,76.711
+Elkaguda	17.351,78.228
+Elkalapalli	18.701,79.479
+Elkalgudem	17.104,79.045
+Elkalpalle	18.702,79.479
+Elkanur	17.996,81.827
+Elkapalli	19.670,79.371
+Elkapar	21.486,78.780;21.630,79.030
+Elkathurthi	18.101,79.450
+Elkatta	17.077,78.159;17.164,79.103
+Elkeshwaram	18.815,79.706
+Elkeswaram	18.700,80.005
+Elkhi	20.057,77.351
+Elkhill	11.397,76.701
+Elki Cheruvu Thanda	16.936,77.848
+Elkunti	18.804,79.577
+Elkurthy	17.994,79.746
+Ellada	11.479,76.907
+Elladakere	13.787,76.567
+Ellagalagudem	16.826,80.843
+Ellagonda Gutta	17.516,81.038
+Ellagulagudem	17.584,81.004
+Ellahibagh	34.152,74.811
+Ellai Gundu	10.371,77.546
+Ellai Kovilpatty	10.786,78.372
+Ellaiammankovilpatti	10.554,78.333
+Ellaigramam	11.790,79.211
+Ellaigundu Rock	10.373,77.314
+Ellaikalappatti	10.633,78.479
+Ellaikattanur	10.623,78.263
+Ellaikattuppudur	10.974,77.615
+Ellaikattupudur	10.973,77.631
+Ellaikattur	11.091,78.088
+Ellaikattuvalasu	11.018,77.830;10.946,77.774
+Ellaikkadambur	11.281,79.187
+Ellaikkadu	11.128,77.776
+Ellaikkaduvalasu	11.158,77.749
+Ellaikkalappatti	10.633,78.479
+Ellaikkattur	11.091,78.089
+Ellaikkirai	11.250,78.349
+Ellaikovilpatty	10.786,78.494
+Ellaikuttaiyur	11.771,77.923
+Ellaimedu	10.862,77.905;11.098,78.054;11.014,78.104
+Ellainayakkanpatti	8.734,77.922
+Ellaipatti	10.744,77.777
+Ellaipatty	10.395,78.775
+Ellaippalaiyam	11.399,77.375;11.435,77.644;11.318,77.576;11.365,77.675;11.296,77.505;11.162,77.794;10.943,77.465;11.178,78.117
+Ellaippalaiyam Pudur	10.931,77.467
+Ellaippalaiyampudur	11.314,77.577
+Ellaippatti	10.243,78.085;10.660,77.813;10.635,77.974;10.551,77.802;10.429,77.842;10.287,77.951
+Ellaipudur	10.818,77.941
+Ellaisembampalaiyam	11.322,77.943
+Ellaiyammankovilpatti	10.882,78.276
+Ellaiyur	11.054,78.098;11.089,77.882
+Ellajogipalli	12.876,78.423
+Ellakapalle	19.348,79.855
+Ellakattur	11.627,77.810
+Ellakiraipatty	11.304,78.354
+Ellakkadu Ramachandrapuram	10.946,77.774
+Ellakkal	10.000,77.066
+Ellakkalperambur	10.807,79.025
+Ellakkattuppalaiyam	11.284,77.687
+Ellakkudi	10.806,78.750
+Ellakotturu	17.420,82.649
+Ellakunta	13.424,78.672
+Ellakuntla	13.424,78.672
+Ellalapatti	12.595,78.536
+Ellalppalaiyam	11.255,77.386
+Ellamanayakkanur	10.708,78.422
+Ellamanda	13.841,79.041;16.185,80.055
+Ellamarajupalle	13.219,79.156
+Ellamareddiyur	11.705,77.862
+Ellamawadi	18.188,76.967
+Ellamilli	17.117,82.027;16.856,81.462
+Ellammagudem	16.777,79.188
+Ellammanayuduvalasa	18.436,83.608
+Ellammanayusuvalasa	18.436,83.608
+Ellammankovilpatti	10.885,78.277
+Ellammapadu	18.385,83.139
+Ellammapalli	16.381,78.821
+Ellampadu	17.911,82.746;17.552,81.218
+Ellampakal	18.150,82.195
+Ellampalaiyam	11.295,78.051
+Ellampalayam	11.296,78.052
+Ellampalle	13.415,78.493;13.318,79.119;13.675,78.949;13.590,78.771;14.733,78.772;13.441,78.624;13.456,78.691;14.104,78.807;13.975,78.389;13.217,79.555
+Ellampalli	13.830,79.571;18.415,81.244
+Ellampally	18.259,79.030
+Ellampampu	16.765,82.057
+Ellampet	17.683,78.490
+Ellampettai	13.325,79.949
+Ellampudi	16.496,81.484
+Ellamrajupalle	14.273,79.166
+Ellamrazpalem	16.581,79.945
+Ellamrazupalli	14.278,79.174
+Ellamvaripalem	16.167,79.847
+Ellandakunta	18.310,78.953
+Ellandulapadu	16.903,80.378
+Ellankiraipatty	11.250,78.349
+Ellanna Nagar	17.626,80.186
+Ellanthakunta	18.293,79.507
+Ellanur	11.646,77.927
+Ellanuru	14.698,78.075
+Ellapalaiyam	11.190,77.056
+Ellapalayam	11.332,77.927;11.486,78.017;11.189,78.110;11.438,78.141
+Ellapalle	13.168,79.227
+Ellaparai	12.760,78.981
+Ellapatti	10.716,77.880;10.455,78.584;10.128,77.210;9.840,77.353
+Ellapeta	16.329,79.871
+Ellapillaichavadi	11.936,79.807
+Ellappadoddi	14.605,77.012
+Ellappalaiyam	11.377,77.476;10.848,77.727;10.672,77.635
+Ellappalli	12.582,78.526
+Ellappanaickenpudur	10.753,77.868
+Ellappanayakkanpalaiyam	11.717,79.191
+Ellappanayakkanur	10.719,77.222;10.755,77.552
+Ellappapettai	12.808,78.899
+Ellappatti	10.455,78.584;10.395,78.775;10.583,77.989
+Ellappi	17.858,83.138
+Ellappudayanpatti	12.036,78.522
+Ellapuram	17.492,81.924;17.554,82.073;16.840,80.994;13.313,80.039
+Ellapuvandlakota	13.901,78.412
+Ellaram	18.939,79.172;18.358,77.772;17.678,77.912
+Ellareddipalle	16.061,79.256;14.317,78.087
+Ellasenpet	17.021,78.332
+Ellasiri	13.941,80.021
+Ellatramiapalli	18.337,79.660
+Ellaturu	16.714,80.011
+Ellavaram	17.918,82.285;17.428,82.031
+Ellavaramdandapeta	17.594,82.537
+Ellavarti	14.404,76.374
+Ellavathingal Chira	10.647,76.123
+Ellavattula	15.343,78.605
+Ellayapatti	10.449,78.735
+Ellayaur	12.564,77.802
+Ellayur	11.083,77.867
+Ellayyagaripeta	18.351,83.793
+Ellayyapaili	19.406,78.394
+Ellemala	12.085,77.367
+Ellemalam	12.085,77.367
+Ellempalle	13.359,79.118
+Ellenabad	29.452,74.663
+Ellenahalli	13.479,76.512
+Ellenbury Tea Garden	26.862,88.533
+Ellenpur	27.103,82.337
+Ellenpur Grant	27.048,82.331
+Elleri	11.304,79.569
+Elleshapura	12.816,76.208
+Ellgampudi	16.496,81.484
+Ellibadu	18.382,82.493
+Ellichpur	22.224,81.588
+Ellikalliyur	10.775,78.076
+Ellikuppam	13.199,79.585
+Ellimardoddi	12.443,77.511
+Ellinganayakkanpatti	9.630,77.868
+Ellingnar	18.786,81.896
+Elliots Beach	13.001,80.274
+Ellipalaiyam	11.358,77.266
+Ellis Nagar	9.914,78.102
+Ellivada	17.697,81.792
+Ellodu	13.739,77.686
+Ellora	20.023,75.163
+Ellora Caves	20.023,75.178
+Ellora Park	22.319,73.157
+Ellora Tourist Cente	20.021,75.172
+Ellore	13.912,80.111
+Elloti	13.899,77.389
+Elluganvalasu	10.697,77.621
+Ellukkochi	12.452,75.391
+Ellumannam	11.786,75.962
+Ellupillaichavadi	11.932,79.801
+Elluppalli	11.772,78.541
+Ellupura	13.248,77.561
+Ellurivandlur	13.111,78.626
+Ellurivaripalle	13.635,78.597
+Ellutla	14.670,77.906
+Ellutla Bugga	14.662,77.918
+Elma Kotturu	17.350,82.508
+Elmadanipalli	18.508,78.862
+Elmagonda	18.201,81.129
+Elmagudem	18.602,80.318
+Elmakanna	17.263,77.538
+Elmamudi	17.546,77.252
+Elmaramaiah Banjara	17.489,79.793
+Elmattur	11.747,78.004
+Elmidi	18.596,80.691
+Elogiguli	15.252,76.275
+Eloor	10.067,76.299
+Elope	28.366,95.927
+Elora	23.136,86.744
+Elori	20.919,80.150
+Elori Mirzapur	21.058,77.544
+Elphinstone Point	17.964,73.628
+Elpu Gutta	18.990,80.225
+Elrambattu	11.913,79.247
+Elrampatti	12.602,78.555
+Elsanpalli	16.858,77.546
+Elu	10.102,76.332
+Eluari	25.506,88.850
+Elubenchi	15.253,76.731
+Eluchchur	12.816,79.914
+Elugulagondi	17.721,81.268
+Elugur Station	17.861,79.747
+Elugur(Rangampet)	17.879,79.738
+Eluka Konda	17.978,81.792
+Elukapadu	16.503,80.878
+Elukone	9.031,76.692
+Elukuntla	14.313,77.888
+Elukurthy	17.972,79.436
+Elulur	10.536,79.600
+Elumagalur	10.994,79.629
+Elumalai	9.863,77.699
+Elumalaiyan Kovil	10.434,77.222
+Elumanpatti	10.604,78.628
+Elumantavasi Malai	9.736,77.691
+Elumapatti	10.026,78.681
+Elumathiyankadu	11.896,77.900
+Elumathur	11.189,77.771
+Elumattur	11.188,77.771;11.399,79.156
+Elumbulasseri	10.924,76.461
+Elumduramkuppam	11.401,79.378
+Elumedu	11.773,79.617
+Elumekannu Betta	11.838,77.337
+Elumichampatti	11.078,79.676
+Elumichampattu	12.571,79.976
+Elumichchai	11.542,79.438
+Elumichchanahalli	12.343,78.138
+Elummukkal	10.807,79.697
+Elumur	11.291,78.993
+Elunuthimangalam	10.929,78.399
+Elunuttimangalam	10.042,79.027;11.035,77.893;10.929,78.399
+Elupaithoppu	10.523,79.317
+Elupatti	10.699,79.106
+Eluplama Chenu	16.296,78.888
+Eluppaividuthi	10.467,79.216
+Eluppaiyur	11.075,78.606
+Eluppatti	10.697,79.103
+Elur	11.354,78.106;10.067,76.283;16.104,80.209;11.498,77.326;10.842,77.008
+Elurivari palem	15.554,79.886
+Elurkizhakkumbagam	10.068,76.311
+Elurpatti	11.022,78.285
+Elurtekkumbagam	10.074,76.290
+Eluru	16.710,81.115;15.564,79.777;17.263,82.161
+Eluru River	16.956,82.170
+Elurupad	14.458,78.701
+Elurupadu	16.520,81.347;15.017,80.000
+Elurvadakkumbagam	10.089,76.290
+Elurwarigudem	17.313,79.958
+Elusempon	12.059,79.426
+Elushipatti	10.491,78.336
+Eluthanivayal	10.373,79.256
+Eluthiampatty	10.940,78.248
+Eluttur	11.438,79.014
+Eluva Gutta	13.413,79.245
+Eluvakaraiyanpatti	9.937,78.342
+Eluvakkariyur	10.581,78.213
+Eluvambadi	12.510,79.091
+Eluvampatti	10.604,78.628;11.212,78.238
+Eluvani	9.703,78.257
+Eluvankottai	9.948,78.766
+Eluvanpatti	10.414,78.547;9.782,77.370
+Eluvanur	9.502,78.363
+Eluvapalli	12.798,77.851;12.819,77.980
+Eluvaramukki	8.509,77.965
+Eluve	12.561,75.538
+Elvala	14.555,75.283
+Elvi	19.028,77.862
+Elwinpet	18.977,83.663
+Elysium	31.116,77.179
+Elyvalikkara	9.459,76.884
+elephant ferm	15.407,74.023
+ellainagaladi	10.515,79.653

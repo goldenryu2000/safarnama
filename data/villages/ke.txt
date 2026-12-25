@@ -1,0 +1,3268 @@
+KEL Junction	8.962,76.668
+KEZHAPIDAKAI	10.623,79.808
+Ke Ges	35.438,74.298
+Ke La	33.952,77.935;34.000,77.939
+Kea	33.154,74.135
+Keaburla	20.186,82.614
+Keachh	33.923,74.671
+Kead	32.597,77.135
+Keaiya	8.183,93.467
+Keak	28.375,94.686
+Keal	25.122,84.632
+Keam Chak	25.042,85.003
+Keari	24.489,72.888
+Keasrpada	21.448,74.048
+Keata	23.677,78.059
+Keatala	22.289,88.466
+Keawali	25.021,85.239
+Keba	28.149,93.769
+Kebad	21.079,83.526
+Kebadatula	19.708,83.462
+Kebadi	19.484,83.003
+Kebala	25.387,87.579;25.426,87.706
+Kebang	28.176,95.028
+Kebaniya	26.166,74.784;26.446,74.998
+Kebar	21.079,83.526
+Kebar Hole	13.656,75.113
+Kebare	12.509,77.527
+Kebbadoddi	12.704,77.255
+Kebbahalli	12.631,76.884;12.770,77.072;12.615,76.819
+Kebbe Koppalu	12.350,76.357
+Kebbehalli	12.473,77.460;12.615,76.820
+Kebbehundi	12.258,76.910;12.229,76.952
+Kebbekerai	11.768,77.393
+Kebbekere Halla	12.647,77.507
+Kebbepalya	12.971,77.236
+Kebbepur	11.873,76.365;12.000,76.741;11.707,76.702
+Kebbepura	12.084,76.697;11.707,76.702;11.999,76.741
+Kebedaatal	18.682,82.368
+Kebedatulla	19.762,83.536
+Kebedi	18.969,82.612
+Kebetang	22.592,84.947
+Kebetkura	22.560,85.533
+Kebhalli	12.836,77.011;12.770,77.072
+Kebidi	19.120,83.139;18.972,82.608
+Kebiti	18.897,83.298
+Kebla	32.487,75.746
+Keblachha	26.053,87.231
+Kebra	22.569,85.309
+Kebra Jhor	20.645,82.599
+Kebri	32.181,78.285
+Kebri Hole	12.474,77.516
+Kech Matipur	34.072,74.505
+Kechakatti	11.445,76.854
+Kechala	18.742,82.646
+Kechaliganur	12.619,78.333
+Kechana	26.361,88.007
+Kechchala	18.753,82.645;18.743,82.734
+Kechchanipatti	10.502,78.077
+Kechchanippatti	10.465,77.912
+Kechchankinarpudur	11.248,77.028
+Kechchenahalli	14.572,76.306
+Kechchilapuram	9.021,78.200
+Kechchinabandi	15.071,76.245;15.068,76.205
+Kecheri	10.618,76.121
+Kecheripuzha	10.609,76.111
+Kechhaliganur	12.619,78.333
+Kechhobahal	21.916,83.890
+Kechhupani	22.435,84.676
+Kechi Pass	28.304,93.647
+Kechigahatti	11.264,76.634
+Kechigatty	11.263,76.633
+Kechilapuram	9.023,78.199;9.134,77.729
+Kechki	23.926,84.152
+Kechrogarhatoli	22.601,85.022
+Kechua	27.081,83.022;25.174,84.384;25.853,86.851
+Kechua Khor	27.090,83.083
+Kechuha	24.949,81.572
+Kechuhat	25.158,81.479
+Kechui	27.064,83.028
+Kechulwa	26.606,82.333
+Kechunha	25.185,81.948
+Kechupur Paharwa	27.145,81.939
+Kechur	13.393,75.190
+Ked	32.763,75.538;32.617,75.324
+Ked with Gopalpura	27.954,75.575
+Kedachi Medu	12.035,78.615
+Kedaga	12.542,76.226
+Kedaheri	25.024,76.602;25.062,76.615
+Kedaiyurumbu	10.506,77.823
+Kedakaranur	12.303,78.600
+Kedakkarahalli	12.076,78.269
+Kedal	23.925,83.784;24.216,84.467;13.091,75.209;23.605,85.007
+Kedala	24.667,83.611
+Kedalagudde	13.920,75.048
+Kedaljhora	22.975,85.305
+Kedamaha	20.272,84.099
+Kedamalai	11.547,78.272
+Kedamalluru	12.195,75.750
+Kedambadi	12.706,75.259;12.762,74.911
+Kedamullur	12.203,75.757
+Kedan	24.995,73.892
+Kedana Nadi	25.905,85.514
+Kedanitoli	23.153,85.534
+Kedankudi	10.549,78.306
+Kedanura	15.956,74.480
+Kedapati Nadi	22.375,78.255
+Kedappalli	8.972,76.736
+Kedar	12.010,79.406;20.859,76.388;21.570,82.982;26.010,89.787;29.783,79.235;27.566,81.456;29.922,79.341
+Kedar Bigha	24.596,84.996
+Kedar Chak	25.236,85.526
+Kedar Ghat	25.299,83.007
+Kedar Halla	11.574,76.833
+Kedar Kantha	31.021,78.172
+Kedar Khera	26.278,80.822
+Kedar Mahadeo	23.126,73.020
+Kedar Nadi	20.941,76.384
+Kedar Nath Purwa	27.136,83.719
+Kedar Purwa	27.591,81.699;27.619,80.997
+Kedar Tanda	27.727,80.978
+Kedar Wadgaon	18.806,77.419
+Kedara	25.866,75.727;26.338,78.259
+Kedaralankaguda	18.841,83.742
+Kedaram	16.730,81.245
+Kedarbandh	23.843,87.356
+Kedardih	22.953,85.955
+Kedareshwar Cave	19.392,73.780
+Kedarganj	25.292,84.042
+Kedarguda	19.432,77.569
+Kedari	24.203,80.983
+Kedarilanka	16.730,81.901
+Kedario	24.570,74.159
+Kedaripur	27.257,81.378;27.302,81.394
+Kedaripuram	19.155,84.689;18.765,84.388;19.127,83.648
+Kedariya	24.570,74.159
+Kedarkhed	20.149,75.818
+Kedarkheda	20.126,75.800
+Kedarkhera	21.913,78.155
+Kedarkheri	21.668,76.427
+Kedarkui	25.178,76.888;25.200,76.921
+Kedarkund Falls	20.305,74.968
+Kedarkunta	18.465,77.504
+Kedarlingwadi	17.066,73.852
+Kedarnath	29.416,79.879;30.734,79.067;30.797,79.067;25.201,79.146
+Kedarnath Dome	30.810,79.076
+Kedarnath Khera	26.412,80.851;26.493,80.963
+Kedarnath Main	30.798,79.066
+Kedarpur	18.186,76.842;19.815,78.531;21.204,78.557;21.879,88.414;22.710,80.149;30.435,77.594;30.276,78.034;23.054,79.623;26.160,79.853;24.865,81.997;25.259,82.373;26.205,82.948;25.891,84.285
+Kedarpur Kalan	22.150,79.341
+Kedarpur Khurd	22.142,79.341
+Kedarpura	23.964,77.248
+Kedartai	25.459,79.259
+Kedarut	24.252,85.378
+Kedarwadgaon	18.806,77.420
+Kedarwadi	17.098,74.209;17.398,75.178
+Kedarwakdi	19.563,76.393
+Kedarwala	30.439,77.829
+Kedarwapur	26.146,81.379
+Kedarwasti	19.318,76.298
+Kedas	31.453,77.556
+Kedatoli	23.180,85.470
+Kedava	21.894,75.925
+Kedavaram	16.730,81.245
+Kedavur	11.415,75.936
+Kedayapatty	10.452,78.832
+Keddalagudda	14.023,75.291
+Keddamalai	11.547,78.272
+Keddatalankaguda	18.843,83.731
+Kedgaon	18.455,74.378;19.064,74.704;18.273,75.078
+Kedhari	31.243,77.620
+Kedhera	26.263,77.574
+Kedi	30.891,77.668
+Kedia	23.795,85.587
+Kediaguda	18.533,82.833
+Kediamma	20.822,82.073
+Kedigehalli	13.403,76.610
+Kedigemane	13.786,74.725
+Kedigere	13.663,76.058
+Kediha	24.883,81.873
+Kedihalli Ramanapalya	13.337,76.368
+Kedihati	22.651,88.461
+Kedikaval	11.496,77.951
+Kedila	12.805,75.166
+Kedila Halla	12.563,75.501
+Kedilingi	19.082,83.490
+Kedima	25.560,94.178
+Kedimedu	10.622,77.132
+Kedinje	13.173,74.901
+Kedirimuthanapalli	12.860,78.419
+Kedla	12.635,75.610
+Kedlakocha	22.884,85.984
+Kedlatoli	23.196,85.443
+Kedli	27.334,73.478;23.622,85.142;23.242,85.121;23.256,84.362;23.034,84.788
+Kedli Jeeta	28.182,77.176
+Kedli Kalan	24.393,85.308;24.427,84.821
+Kedli Khurd	24.394,85.307;24.436,84.830
+Kedli Nadi	23.676,84.575
+Kedlijharia Nadi	23.522,83.883
+Kedlipatti	26.022,86.468
+Kedlipur	25.885,82.934
+Kedlur	13.510,75.202
+Kedmarra	19.390,80.415
+Kedmarra (s)	19.390,80.414
+Kednur	15.956,74.479
+Kedraka Barangi	18.779,83.164
+Kedrakaborigi	18.795,83.170
+Kedrapet	18.609,79.251
+Kedrupur	26.402,83.020
+Kedsanghvi	18.820,75.102
+Kedu Bigha	25.187,85.387
+Kedu Nayakkanpatti Pudur	11.952,78.234
+Kedua	21.399,83.059
+Keduadih	24.066,83.920
+Keduatoli	23.134,85.302
+Kedula	12.703,75.502
+Kedumbady	12.768,74.906
+Kedunade	13.173,75.155
+Kedur	18.785,74.036
+Kedurabad	27.022,82.438
+Kedurpalle	17.643,82.053
+Keduru	13.553,74.740
+Keduvayi	18.877,83.776
+Kedwadih	23.018,85.956
+Kedwala	30.420,78.174
+Keealuthirangudy	10.828,79.488
+Keecha Thanda	16.681,79.421
+Keechak	27.331,74.704
+Keechankuppam	10.751,79.850
+Keecheri	11.963,75.598
+Keedap	26.145,74.760
+Keekasar	28.482,74.154
+Keekawas	24.654,74.057
+Keekkamkote	12.310,75.132
+Keekozhoor	9.352,76.771
+Keel	36.819,74.547
+Keel Ambur	8.762,77.403
+Keel Eachavari	11.151,78.182
+Keel Kheda	23.988,76.915
+Keel Mudimannarkottai	9.427,78.243
+Keel Oden	11.479,76.875
+Keel Palapatti	11.090,78.074
+Keel Tholur	11.142,78.133
+Keela	24.745,71.691
+Keela Ammachatram	10.985,79.424
+Keela Anaigoundanpatti	10.728,78.189
+Keela Anaipadi	10.971,79.625
+Keela Chettiyapatti	10.421,78.917
+Keela Echampatty	10.533,78.367
+Keela Esanur	10.605,79.754
+Keela H.Colony	10.627,79.563
+Keela Kadamboor	10.753,79.411
+Keela Kadayam	8.833,77.369
+Keela Kuruvadi	10.876,79.733
+Keela Manjakarai	10.457,79.018
+Keela Mayanur	10.948,78.223
+Keela Munaiyanur	10.895,78.247
+Keela Palavai	10.446,79.507
+Keela Pappakudi	8.758,77.510
+Keela Paravathur	10.534,79.375
+Keela Polagam	10.891,79.717
+Keela Poovani	8.832,77.893
+Keela Pulavankadu	10.457,78.999
+Keela Puluthigudi	10.613,79.597
+Keela Sukkampatty	10.857,78.504
+Keela Surandai	8.970,77.431
+Keela Usennagaram	11.150,79.056
+Keela Uthampatti	10.831,78.422
+Keela Vazhuthur	10.907,79.212
+Keela mullakkudi	10.833,78.738
+Keela sembalur	10.486,79.336
+Keela theru	10.859,78.924;10.618,79.715;10.623,79.774
+KeelaAnthanapettai	10.755,79.797
+KeelaKovilpatti	10.850,78.397
+Keelaavarani	10.749,79.781
+Keelachakrapalayam	11.036,78.117
+Keelacheri	10.130,79.041;10.643,79.521
+Keelachery	13.026,79.847;11.254,79.355
+Keelachettichery	10.712,79.815
+Keelacheval	8.680,77.623
+Keelachinthalavadi	10.945,78.329
+Keeladai	10.854,78.236
+Keelaembal	9.948,79.150
+Keelaeruthigoundanpatti	10.578,78.424
+Keelaessanai	11.013,79.150
+Keelagaram	13.415,79.593
+Keelagovindaputur	11.032,79.303
+Keelaiyapatti	10.095,78.667
+Keelaiyur	11.044,79.041;10.050,78.383
+Keelakadu	10.517,78.548;10.391,78.526;10.340,79.300;10.450,79.569
+Keelakadu Turaikkadu'	10.390,79.470
+Keelakakkaraikottai	10.606,79.210
+Keelakalakudi	10.812,79.216
+Keelakalam	10.639,78.473
+Keelakalamalai	10.823,78.745
+Keelakalangal	9.028,77.516
+Keelakanavai	11.201,78.801
+Keelakangianur	11.028,79.176
+Keelakannapur	10.673,79.696
+Keelakannukulam	10.957,78.601
+Keelakarairuppu	10.749,79.786
+Keelakarambayam	10.496,79.306
+Keelakarichankudi	10.729,79.434
+Keelakarrikadu	10.972,78.308
+Keelakarthigaipatty4	10.992,78.319
+Keelakarupadipatti	10.528,78.752
+Keelakattur	11.118,79.488
+Keelakavalakudi	10.707,79.712
+Keelakkarai	11.302,78.833
+Keelakolathur	10.976,79.116
+Keelakorapalayam	10.950,78.393
+Keelakorukkai	10.534,79.706
+Keelakorukkapattu	10.754,79.261
+Keelakottagam	10.687,79.631
+Keelakottai	10.593,79.223
+Keelakottaiyur	10.968,79.358
+Keelakottam	11.042,78.554
+Keelakovilpattu	10.794,79.303
+Keelakudikadu	11.100,79.414;11.390,79.036
+Keelakurichipatti	10.251,78.488
+Keelakurichy	10.545,79.412
+Keelakuruchi	10.032,79.205
+Keelakurukkai	10.929,79.385
+Keelamaikelpatti	11.102,79.353
+Keelamaligai	11.257,79.259
+Keelamanakudi	11.096,79.500
+Keelamanchery	10.994,79.304
+Keelamangavanam	10.784,78.862
+Keelamanjakudi	9.967,79.178
+Keelamarayam	11.050,79.419
+Keelamaruthur	10.625,79.531
+Keelamathur	11.182,79.061
+Keelamedu	10.803,78.567;11.072,78.615;11.119,78.294
+Keelamedu Kavalnagar	10.816,78.576
+Keelamenangudy	10.956,79.685
+Keelamettupatti	10.701,78.186;10.501,79.150
+Keelamettupatti Colony	10.702,78.189
+Keelamoolangudi	10.843,78.602
+Keelamunthal	9.141,78.586
+Keelanalanulllur	10.692,79.491
+Keelanamedu	11.054,79.396
+Keelanammankuruchy	10.420,79.476
+Keelananacheri	10.834,79.529
+Keelanatham	10.989,79.647;10.622,79.461;11.042,79.235
+Keelanedar	10.852,79.155
+Keelaneelithanallur	9.120,77.619
+Keelangai	10.641,79.430
+Keelanilaikkottai	10.175,78.859
+Keelanur	13.196,79.961
+Keelaothiyathur	10.771,79.730
+Keelapachampatti	10.968,78.565
+Keelapachery	10.863,78.636
+Keelapadugai	10.753,79.615
+Keelapaguthi	10.715,78.242
+Keelapakkam	10.856,79.680
+Keelapalaiyur	10.699,79.650;10.819,79.502;10.780,79.815
+Keelapalanjur	10.375,79.371
+Keelapalayarai	10.924,79.362
+Keelapallam	10.996,78.463
+Keelapallichandam	10.585,79.564
+Keelapaluvanji	10.372,78.766;10.469,78.464
+Keelapandy	10.480,79.638
+Keelapappanur	10.027,79.193
+Keelaparattai	11.007,79.363
+Keelaparuthiyur	10.750,79.562
+Keelapasupathipalayam	10.886,78.048
+Keelapathu	10.726,79.383
+Keelapathy	10.688,79.712
+Keelapatla	13.239,78.775
+Keelapatla Hw	13.236,78.771
+Keelapattam	8.772,77.793
+Keelapatti	10.368,78.737;10.597,79.142;11.279,79.298
+Keelapatty	10.498,78.681;10.822,78.471;10.751,78.548
+Keelapavoor	8.922,77.396
+Keelaperambalur	11.360,79.131
+Keelaperumazhai	10.453,79.606
+Keelapillaiyarkulam	8.885,77.687
+Keelapoigainallur	10.675,79.611
+Keelapoigaipatti	10.582,78.428
+Keelapottalpatti	9.474,77.638
+Keelappanaiyur	10.231,78.887
+Keelapudhupalli Vadakku	10.584,79.854
+Keelapudukkudi	9.265,78.840
+Keelaputhanur	10.855,79.726
+Keelaputhupalli therku	10.578,79.847
+Keelaputhupatty	10.753,78.529
+Keelaputhur	10.580,79.527
+Keelarajakularaman	9.397,77.634
+Keelaramanallur	10.962,79.230
+Keelarayampuram	11.216,79.179
+Keelaripatty	10.849,78.421
+Keelasakkakkottai	10.772,78.235
+Keelasannanallur	10.881,79.656
+Keelasavriyarpattinam	10.415,79.107
+Keelasengalmedu	11.203,79.470
+Keelasethi	10.917,79.413;11.000,79.539
+Keelasethurayanatham	10.810,79.443
+Keelasevappur	10.594,78.174
+Keelasinipakkam	12.182,79.011
+Keelasooriamoolai	11.073,79.498
+Keelasrinivasanallur	10.974,78.372
+Keelathanian	10.399,78.605
+Keelathanjavur	10.832,79.723
+Keelathemuthanpatti	10.332,78.787
+Keelatheru	10.504,79.631
+Keelathirubuvanam	10.776,79.273
+Keelathirumathikunnam	10.776,79.557
+Keelathirupalakudi	10.615,79.428
+Keelathiruvzhpatti	10.750,78.888
+Keelathoppu	10.573,79.470
+Keelathottam	10.304,79.362
+Keelathottam Extension	10.302,79.366
+Keelathottikcolony	10.726,79.468
+Keelathukuruchi	11.041,79.391
+Keelathur	10.354,79.038
+Keelaulur	10.698,79.231
+Keelavadiyakadu	10.410,79.600
+Keelavaipar	9.000,78.253
+Keelavalady	10.873,78.767
+Keelavalakarai	10.629,79.753
+Keelavalanchery	10.740,79.503
+Keelavallankottam	10.648,79.738
+Keelavanam	11.022,79.150
+Keelavanathacheri	10.729,79.466
+Keelavangaram	10.967,78.748
+Keelavannipattu	10.622,79.326
+Keelavari	11.660,78.580
+Keelavasthachavadi	10.760,79.170
+Keelavathiyam	10.947,78.397
+Keelaveli	11.141,79.282;10.555,79.571;10.647,79.709;10.802,79.801
+Keelavelikadu	10.993,78.253
+Keelaveliyur	10.740,78.479
+Keelavellakulathupatti	10.529,78.321
+Keelavenmani	10.709,79.735
+Keelaverapankurichi	10.954,79.194
+Keelavetti	9.857,79.080
+Keelavidayal	10.874,79.436
+Keelavijayapuram	10.189,79.138
+Keelavillangudi	11.118,79.207
+Keelbailam	11.377,78.334
+Keelchy	31.000,74.473
+Keeleri	11.357,78.365
+Keelerippatti	11.381,77.875
+Keelkalur	11.369,78.299
+Keelkarai	10.031,79.127
+Keelkattalai	12.955,80.185
+Keelkattayanur	11.834,77.986
+Keelkudi	10.079,79.108;10.145,79.119
+Keelkudy	10.871,79.596
+Keelkulam	8.203,77.623
+Keelkuppam	13.110,79.673
+Keelkuttapatty	10.925,78.405
+Keelmandur	11.122,79.514
+Keelmoolapariyur	11.803,77.730
+Keelmullukudi	11.088,79.540
+Keelpappanam	11.378,78.319
+Keelpathi	10.715,79.500
+Keelpathu	10.852,78.625
+Keelpettai	12.136,79.929
+Keelpoosanikulipatty	11.413,78.363
+Keelpur	27.969,77.718;27.133,76.686
+Keelsathambur	11.158,78.070
+Keelsengadu	11.281,78.404;11.337,78.299
+Keelsolakadu	11.302,78.350
+Keelur	12.741,80.110;12.700,78.605;10.986,78.610;11.530,78.225
+Keelvalpatti	10.408,78.381
+Keelvisharam	12.910,79.297
+Keelyaheri	25.013,76.241
+Keemanur	10.379,78.669
+Keemnayak Thanda	19.189,79.119
+Keemyanaik Thanda	18.418,78.003
+Keepakam Colony	13.714,80.164
+Keer Naik Thanda	19.266,78.034
+Keeraikaaran thattu	8.350,77.850
+Keeraikadu	11.366,78.435
+Keeraikaranur	11.880,77.865
+Keeraikkadu	11.365,78.394
+Keeraipatti	12.021,78.528
+Keeraisathu	13.102,79.281
+Keerakalur	10.593,79.615
+Keerakuttai	11.427,78.331
+Keeralathur	10.642,79.612
+Keeramanda	13.125,78.863
+Keeramangalam	10.286,79.100;10.878,78.727
+Keeramber	10.603,79.702
+Keerambur	11.197,78.088
+Keeramkayil Colony	11.474,75.694
+Keeramkundu	11.028,76.107
+Keerampara	10.100,76.651;10.772,76.879
+Keeranallur	12.929,79.830
+Keeranatham	11.114,76.994
+Keerandakkudi	10.810,79.483
+Keerandhi	10.611,79.631
+Keerangudi	11.078,79.473;10.828,79.580;10.927,79.515;10.661,79.702;10.873,79.669
+Keeranipatti	10.396,78.501
+Keeranippatti	10.206,78.911;10.046,78.705
+Keerankottagam	10.760,79.572
+Keerankudi	10.360,78.677
+Keeranthai	10.664,79.803
+Keeranur	11.078,77.550;10.595,77.502;10.573,78.784;10.055,79.174;10.786,78.281;10.506,78.204;10.891,79.486;11.000,79.662;11.398,78.984;11.533,78.141
+Keerapakkam	12.828,80.129
+Keerapakkum	12.644,80.041
+Keerat	24.367,73.395
+Keeratpura	25.374,74.535;24.442,74.502;26.338,76.397;26.712,75.568;26.498,76.932;26.328,76.734;27.047,76.530
+Keerikalmedu	10.786,78.577
+Keerikkad	9.177,76.486
+Keerikkadu	11.844,77.728
+Keerikkalpatti	10.879,78.217
+Keerikkara	9.612,77.067
+Keerimukku	9.676,77.149
+Keeriparai	8.397,77.412
+Keeripatti	11.538,78.483
+Keerithodu	9.938,76.965
+Keeriyappanaickanur	10.646,77.976
+Keerpura	27.931,75.591;26.205,76.504
+Keerthi Padu	15.644,80.029
+Keerthi Vari Palem	15.807,80.405
+Keerthirayanigudem	16.772,80.690
+Keerukuzhy	9.207,76.729
+Keerwa	25.499,73.261
+Keerya Thanda	17.991,79.984
+Keesara	16.719,80.325;17.525,78.667
+Keesaragutta	17.530,78.689
+Keesarajodu	18.782,83.833
+Keesari	19.117,83.616
+Keeslatapalli	18.449,79.404
+Keesulatapally	18.633,79.286
+Keet Khedi	24.036,76.129
+Keet Kheri	24.002,74.838
+Keeta	26.713,71.022
+Keetalhera	25.023,76.065
+Keethavarigudem	16.920,79.803
+Keetiya	23.883,75.574
+Keetkhedi	23.659,77.437
+Keetla	27.093,76.344
+Keevallur	11.919,75.533
+Keezakazakudi Medu	10.952,79.846
+Keezh Ramaneri	8.475,77.834
+Keezha Pattakuruchi	8.967,77.374
+Keezhachavadi	11.440,79.756
+Keezhaiyur	11.131,79.747
+Keezhakarairuppu	10.862,79.749
+Keezhakavattankuruchi	10.961,79.064
+Keezhakkurichi	10.495,78.727
+Keezhamanali	10.726,79.609
+Keezhaneduvai	11.317,79.411
+Keezhanemmeli	10.622,79.402
+Keezhapalur	11.043,79.069
+Keezhappatti	10.557,78.534
+Keezharamapuram	10.681,79.483
+Keezhariyur	11.499,75.693
+Keezharoor	8.461,77.114
+Keezhattingal	8.692,76.792
+Keezhavasal	10.789,79.142
+Keezhayikonam	8.703,76.904
+Keezhkalathur	13.015,79.589
+Keezhkalpoondi	11.429,78.953
+Keezhkottaiyur	12.838,80.154
+Keezhkulam	8.231,77.186
+Keezhmuri	10.899,76.126
+Keezhoor	9.803,76.481
+Keezhukara	9.349,76.705
+Keezhvaipur	9.431,76.673
+Kefayetkati	22.725,88.868
+Kegaon	17.717,75.849;20.101,82.895;20.040,78.810;20.231,78.838;20.034,78.480;18.896,72.913
+Kegaon Bk	17.433,75.951
+Kegaon Kh	17.436,75.952
+Kegaon Tanda	20.045,78.484
+Kegdichivadi	15.866,74.038
+Kegja	18.963,83.128
+Keglin Tanda	16.490,76.450
+Keh Kud	32.969,76.376
+Kehai	26.072,80.751
+Kehakapri	19.384,80.499
+Kehakawahi	20.288,80.522
+Kehakowahitola	20.271,80.513
+Kehal	19.685,76.726
+Kehaltanda	19.665,76.728
+Kehalwadgaon	19.808,76.370
+Kehanjua Nadi	24.766,82.327
+Kehanla	30.583,77.463
+Kehar ki Dhani	28.621,75.675
+Keharia	24.853,85.417
+Keharia Nagla	27.697,78.112
+Keharipur	29.393,78.801
+Keharpur	21.948,78.332;22.562,80.340;22.088,81.524;21.201,82.805;25.778,84.407
+Keharpura	27.745,76.254;28.722,76.010
+Keharpura Kalan	28.123,75.572
+Keharpura Khurd	28.161,75.561
+Kehduia	24.647,85.342
+Keherwala	29.361,74.582
+Kehka	21.693,81.199
+Kehkabeda	19.976,80.871
+Kehkan Dongri	20.445,81.006
+Kehkawahitola	20.283,80.516
+Kehla	32.598,76.021
+Kehlakot	19.726,81.420
+Kehlu	32.499,75.933
+Kehmali	32.419,76.023
+Kehnal	30.699,77.227
+Kehnchri	31.557,76.980
+Kehndal	31.445,77.341
+Kehnwa	32.701,75.256
+Keholi	24.738,76.784
+Kehora	24.912,84.906
+Kehr	31.596,76.968
+Kehra	32.310,76.103
+Kehra Gajraula	29.019,78.959
+Kehrarpura Khurd	28.161,75.561
+Kehri	27.369,78.872
+Kehri Nagla	27.585,79.442
+Kehribal	33.742,75.217
+Kehrigaon	30.339,77.955
+Kehrola	28.130,77.902
+Kehru	31.346,77.299
+Kehu	31.318,77.320
+Kehunia	25.454,87.702;27.037,84.455
+Kehuniadih	27.258,84.529
+Kehuniya	27.244,84.265
+Kehwa	27.998,80.191
+Keibi Hekakmapal	24.875,94.034
+Keilavilattikulam	9.163,78.234
+Keinou Thongkha	24.675,93.786
+Keipham	24.525,94.307
+Keirao Bitra	24.740,93.981
+Keirap Khullen	24.548,93.730
+Keirap Khuntak	24.586,93.736
+Keithampatti	10.916,78.039
+Keithelmanbi	25.101,93.945
+Keiti	31.364,77.154
+Keitum	23.232,92.911
+Keitumkawn	23.235,92.911
+Keiyyur	12.804,75.035
+Kejang	19.513,81.464
+Kejanglwa	25.587,93.682
+Kejar	24.174,73.846
+Kejawa	25.699,73.997
+Kejiatanr	23.843,84.606
+Kejok	26.274,94.855
+Kejok Jhora	27.035,88.292
+Kejra ki Chauki	25.275,75.926
+Kejrakota	18.620,82.945
+Kejua	21.294,82.969
+Kekadabod	21.620,76.941
+Kekadya Kalan	24.403,77.084
+Kekadya Khurd	24.399,77.076
+Kekai	24.948,83.867
+Kekaji ki Bagal	25.300,73.684
+Kekakheri	25.370,76.443
+Kekale	16.830,74.185
+Kekan Mathi	26.213,79.817
+Kekang Adanggaon	26.569,93.696
+Kekanwadi	18.795,76.249
+Kekapur	20.366,79.125
+Kekar Chaur	26.034,82.509
+Kekar Chaura	24.477,82.620
+Kekara	23.060,78.648;24.797,84.759
+Kekaranpur	25.805,81.305
+Kekarha	25.007,83.922
+Kekarhawa	26.778,84.802
+Kekaria Kalan	21.749,77.099
+Kekariya	21.931,78.418;25.151,75.034
+Kekariya Khurd	21.767,77.174
+Kekariya Nala	22.202,76.459
+Kekarjavla	19.189,76.502
+Kekarjawala	19.190,76.502
+Kekarsar	20.155,82.603
+Kekarwa	25.150,80.496
+Kekarwani	22.026,79.573
+Kekat	20.823,75.717
+Kekat Nimbhora	20.823,75.717
+Kekat Sarni	18.740,76.184
+Kekat Umra	20.022,77.098
+Kekathi	13.979,77.168
+Kekati	13.977,77.174
+Kekati Konda	13.974,77.181
+Kekatpangri	19.267,75.831
+Kekatpur	21.102,77.931
+Kekatsindgi	18.689,77.180
+Kekatumra	20.022,77.099
+Kekatwadi	16.837,74.054;16.634,74.088
+Kekdar Nadi	21.851,81.689;21.804,81.747
+Kekdi	24.960,76.914
+Keke Basaudih	23.798,85.499
+Kekeri	24.433,76.853
+Kekhi ka Baria	25.630,74.217
+Kekia	22.244,78.310
+Kekind	26.450,74.090
+Kekinddara	26.444,74.110
+Kekindra	26.444,74.110
+Kekkan Halla	11.608,76.616
+Kekkanhalla	11.620,76.590
+Kekkar	14.379,74.462
+Kekkara	14.380,74.461
+Kekkarasavalagi	17.096,76.588
+Kekkatti	11.370,76.745
+Kekkatty	11.370,76.745
+Kekke Pole	12.072,75.844
+Kekkod	13.978,74.646
+Kekkoda	13.977,74.646
+Kekod	14.498,74.516
+Kekoi	31.243,77.656
+Kekra	21.853,79.019;22.231,79.275;22.496,79.501;21.427,77.431;22.423,82.021
+Kekra Tola	22.502,79.498
+Kekrabhat	21.901,82.862;21.871,83.128
+Kekradih	22.399,82.017
+Kekradongri	20.316,81.789
+Kekrahi	24.773,83.022
+Kekrahitoli	23.664,84.840
+Kekrai	22.015,79.800;24.572,82.673
+Kekrain	32.050,76.465
+Kekraitola	22.001,79.797
+Kekrajbor	21.388,81.101
+Kekrajhola	21.560,80.798
+Kekralia	29.121,74.461
+Kekranath	22.357,82.488
+Kekrang	23.513,84.589
+Kekrapani	21.813,80.922
+Kekrar	22.057,81.970
+Kekrha	25.088,83.433
+Kekri	25.974,75.155;24.959,76.914;26.205,75.142;25.919,75.155
+Kekria Kalan	24.403,77.084
+Kekria Khurd	24.399,77.076
+Kekrikund	22.606,76.213
+Kekrima	25.581,94.220
+Kekringia	20.346,84.080
+Kekriya	21.901,77.196
+Kekru Naga	24.704,93.401
+Kekta	19.001,83.220
+Kekti	22.182,81.968
+Kektipara	20.399,81.331;20.443,81.135;20.192,81.038
+Kektitola	20.791,80.717
+Kektiyapani	22.557,76.411
+Kekuatoli	23.015,85.120
+Kekunda Thodu	12.090,76.000
+Kekuri Bebejia	27.118,94.309
+Kel	19.081,74.941;34.824,74.352;23.035,73.713;30.982,77.305
+Kel Amori	29.238,80.063
+Kel Kheri	24.631,76.894
+Kel Nar	34.159,75.494;34.097,75.425
+Kela	23.777,79.817
+Kela Bandwari	29.256,79.144
+Kela Bavadi	13.874,74.762
+Kela Bela	25.187,82.877
+Kela Budrukh	21.763,74.136
+Kela Chavadi	13.446,75.068
+Kela Harandur	13.531,75.381
+Kela Ka Bas	27.231,76.107
+Kela Kallandhiri	10.036,78.207
+Kela Kh	21.750,74.144
+Kela Khera	29.090,79.178
+Kela Khurd	21.760,74.143
+Kela Kurichi	10.702,79.809
+Kela Lal Khan	26.473,82.270
+Kela Pitlu	13.123,75.183
+Kela Wanajar	13.431,75.098
+Kelabailu	13.759,74.672
+Kelabari	24.910,87.800;25.695,86.254;26.420,87.540;26.302,87.986;25.574,87.020;25.625,87.577;25.692,87.775;25.488,87.763;26.019,87.586
+Kelabettu	13.269,75.041
+Kelabhaga	13.251,75.427
+Kelachampallam	10.835,76.720
+Kelad	18.206,73.583
+Keladandi	28.455,79.692
+Keladi	14.221,75.017
+Keladipur	14.233,75.030
+Kelaga	12.919,76.717
+Kelagalale	12.989,75.791;12.752,75.945
+Kelaganahalli	12.450,76.165;13.300,75.661
+Kelaganakoppal	12.982,76.113
+Kelagaon	18.189,76.806
+Kelagere	12.728,77.137;13.539,75.371;12.918,76.717
+Kelageri	15.459,74.966
+Kelagina	12.552,75.279
+Kelagina Arasi	13.773,75.464
+Kelagina Besage	13.896,75.080
+Kelagina Golagodu	14.164,74.968
+Kelagina Hadigallu	13.837,75.248
+Kelagina Irabagera	16.363,76.931
+Kelagina Irabageri	16.363,76.931
+Kelagina Juganahalli	13.423,77.521
+Kelagina Kanive	14.949,76.760
+Kelagina Kodagi	13.714,75.356
+Kelagina Kolagi	14.354,74.924
+Kelagina Korse	14.740,74.891
+Kelaginabettangay	12.484,75.355
+Kelaginachakote	12.529,75.283
+Kelaginahatti	14.761,76.726
+Kelaginahulavati	13.480,75.693
+Kelaginakanave	14.949,76.760
+Kelaginakoppalu	12.457,76.134
+Kelaginamalali	14.575,74.772
+Kelaginamane	14.322,74.746;14.152,75.147;13.243,75.054
+Kelagote	14.561,76.291;14.244,76.527
+Kelagul	13.164,75.464
+Kelagur	13.165,75.457;13.236,75.407;13.223,75.676
+Kelaguru	13.223,75.682
+Kelahalli	13.146,75.529
+Kelaholagadde	13.393,75.655
+Kelai	24.171,87.982
+Kelai Dogri	30.857,77.571
+Kelajambe	13.587,75.003
+Kelajeddu	13.475,75.028
+Kelakad	10.114,77.239
+Kelakam	11.896,75.810
+Kelakam colony	11.740,75.858
+Kelakambali	13.851,74.693
+Kelakata	21.034,84.338;20.755,84.341
+Kelakhera	29.090,79.177
+Kelakkudieruppu	9.858,79.075
+Kelakodli	12.822,75.891
+Kelakoppa	13.603,75.555;13.569,75.519
+Kelakri	27.380,76.487
+Kelakuli	13.612,75.392
+Kelakulli	13.605,75.385
+Kelakunti	13.437,75.664
+Kelakur	13.558,75.366
+Kelam	33.654,75.084
+Kelam Gedda	18.011,82.752
+Kelamangalam	12.605,77.855;9.362,76.427;8.563,76.938
+Kelambakkam	12.787,80.220
+Kelambi	13.910,75.173
+Kelamgere	13.283,76.287
+Kelamgere Woddarahatti	13.291,76.275
+Kelan	28.463,73.259
+Kelan Devi	26.337,76.893
+Kelan Ka Par	25.563,70.722
+Kelan ka Par	25.563,70.723
+Kelande	23.301,85.210
+Kelanga	28.870,76.329
+Kelangah	28.871,76.328
+Kelanganahalli	14.917,76.949
+Kelangkania	27.076,93.132
+Kelani	29.913,79.188
+Kelania	28.833,74.304
+Kelanpur	22.280,77.049
+Kelanpura	27.284,76.630
+Kelansar	27.346,72.938
+Kelanwas	27.077,76.037
+Kelapaarai	12.036,78.522
+Kelapandra	12.168,75.864
+Kelapani	30.218,79.281
+Kelapara	20.297,84.094
+Kelapeta	18.260,83.754
+Kelaposi	21.461,85.171
+Kelappuram	10.960,75.908
+Kelapur	19.986,78.169;20.001,78.535;20.721,78.435;20.108,78.377;20.221,78.763;21.911,77.951
+Kelapur Tanda	19.992,78.176
+Kelapuram	8.944,76.655
+Kelar	33.034,75.589
+Kelara	13.416,75.198
+Kelarkalabettu	13.385,74.728
+Kelaro Nala	25.584,79.380
+Kelarpur	21.911,77.951
+Kelasanuvalli	13.517,75.250
+Kelasar	28.464,73.259
+Kelasegaudana Palya	13.406,77.061
+Kelasi	14.841,74.688
+Kelasunka	13.608,75.016
+Kelasuru	11.826,76.741
+Kelasurupura	11.837,76.748
+Kelatoli	22.549,84.328
+Kelauni	26.448,84.232
+Kelaur	18.911,81.740
+Kelavadi Lingapura	16.075,75.710
+Kelavalasa	18.573,84.061
+Kelavarakoppa	14.657,75.275
+Kelavarapalli	12.756,77.872
+Kelavati	13.350,78.693
+Kelavatti	13.137,76.125
+Kelawa	26.902,71.798;24.090,73.354
+Kelawa Kalan	26.627,73.106
+Kelawa Khurd	26.640,73.121
+Kelawadi	16.067,75.709;19.385,73.735
+Kelawaji Nadi	29.215,79.067
+Kelawara	24.055,73.518
+Kelawara Jageer	24.052,73.510
+Kelayapuram	8.361,77.631
+Kelayur	11.829,78.309
+Kelba	22.784,83.865
+Kelbaiwada	15.582,73.930
+Kelbans	23.579,79.007
+Kelbehra	21.397,77.851
+Kelda	23.346,74.801;21.852,84.114;21.705,84.330;21.646,84.890
+Keldare	19.215,73.731
+Keldhar	29.663,79.007;25.082,77.521
+Keldhar Nadi	25.077,77.498
+Keldi	22.007,74.123
+Kele	27.903,93.463;24.230,87.937
+Kele Khurd	31.994,75.299
+Kelehalli	13.234,75.817
+Kelelo	25.135,93.043
+Kelenda	21.100,83.242;21.249,82.986;21.353,83.172
+Kelendamal	21.868,84.117
+Kelendapali	21.493,83.491
+Kelendeh	22.483,85.802
+Kelepur	27.125,79.225
+Keletong	28.123,96.619
+Kelewadi	18.527,75.735
+Kelewasti	18.523,75.725
+Kelga	26.223,79.041;22.844,84.778
+Kelgalale	12.987,75.799
+Kelgalali	12.752,75.945
+Kelgan	20.874,84.150
+Kelganhalli	12.449,76.165
+Kelganhalli Koppal	12.454,76.156
+Kelgani	13.207,75.734
+Kelgaon	18.730,75.934;20.477,75.493
+Kelgawan	24.844,78.757
+Kelgeri	12.728,77.136
+Kelghar	17.855,73.767
+Kelgin Ben	14.752,74.293
+Kelgin Bilekalmane	14.443,74.702
+Kelgin Golgod	14.406,74.847
+Kelgin Kursi	14.739,74.889
+Kelgin Sarkuli	14.509,74.765
+Kelgin Sasi	14.322,74.726
+Kelginjuganhalli	13.424,77.520
+Kelginkeri	14.360,74.449
+Kelgote	14.222,76.412;14.244,76.527
+Kelhanpur	25.513,84.788
+Kelhari	23.413,82.044
+Kelhari Pahar	23.589,84.528
+Kelharua	26.189,84.070
+Kelhaura	24.889,80.665
+Kelhauri	23.187,81.631
+Kelhi	25.838,83.552
+Keli	19.541,76.900;21.492,77.179;21.211,73.992;20.220,76.983;20.811,78.592;20.385,78.829;22.045,77.392;24.647,74.789;31.719,77.262;30.580,77.278;24.521,73.551;24.260,80.499;19.712,77.558;21.927,74.090;21.748,75.351;21.821,74.792
+Keli Badapur	27.887,78.887
+Keli Buzurg	21.463,77.078
+Keli Chota	22.561,74.979
+Keli Mojra	21.771,74.292
+Keli Moti	22.559,74.984
+Keli Pahar	21.884,77.131
+Keli Paunda	15.588,74.267
+Keli Tanda	19.573,76.897
+Keli Veli	20.864,77.054
+Kelia	26.058,79.099
+Kelibali	20.157,84.200
+Keligatta	20.043,80.195
+Keligavhan	19.914,75.776
+Keligeri	13.641,75.381
+Keligotti	19.096,83.615
+Kelikuan Parao	21.647,77.264
+Kelil	15.547,74.302
+Kelimala	15.025,74.323
+Kelin	28.033,93.468
+Kelingon	28.717,96.317
+Kelion Ki Bhagal	25.069,73.781
+Kelipada	20.988,73.911
+Kelipunji	22.307,77.993
+Keliwala	26.677,76.182
+Keliweli	20.861,77.040
+Keliyapara	23.477,74.656
+Keljer	24.965,74.783
+Keljhar	20.847,78.799;22.531,74.671
+Keljhara	20.040,78.014;19.983,78.094
+Kelkachh	23.405,74.650;22.992,78.321
+Kelkang	23.404,93.319
+Kelkere	13.691,75.298
+Kelkheri	24.630,76.894
+Kelkoppa	12.966,78.193
+Kelkua	22.985,74.414
+Kelkuan	23.458,74.118
+Kella	18.210,83.489;32.725,76.078;32.608,76.210
+Kella Bettukere	13.115,74.952
+Kellaguda1	19.092,82.504
+Kellam Palle	15.558,79.686;15.818,79.743
+Kellamballi	11.979,76.912
+Kellampalle	15.818,79.743;15.557,79.687
+Kellangere	13.284,76.287
+Kellanpur	29.873,77.940
+Kellapalem	18.271,83.603
+Kellaputtige	13.123,75.037
+Kellar	13.418,75.194;18.967,82.997
+Kellaro	18.967,82.997
+Kellavanipeta	18.528,84.026
+Kelliguda	19.333,83.414
+Kellodu	13.756,76.313
+Kellupur	11.974,76.555
+Kellupura	11.975,76.555
+Kelluputtu	18.523,82.654
+Kellur	16.949,76.778;11.752,76.009;12.434,76.229
+Kelluru	12.434,76.229;12.763,76.070
+Kelnali	26.006,70.529
+Kelnar	34.153,75.463
+Kelnawadih	24.549,85.194
+Kelnia	29.540,74.979
+Kelniya	28.833,74.306
+Kelnor	25.350,70.731
+Kelo	31.266,77.088;24.004,73.185;22.825,85.099;21.298,84.452;21.751,84.931
+Kelo River	21.725,83.538
+Keloban	31.787,77.286
+Keloberni	21.234,84.648
+Kelod	22.511,75.721;22.835,76.108;21.461,78.876;22.797,75.890;22.903,76.780
+Keloda	22.583,76.747
+Kelodkartal	22.645,75.881
+Keloi	31.080,77.710
+Keloli	15.143,74.318
+Kelon	30.767,77.587
+Kelon ki Heri	24.814,73.328
+Kelong	27.230,92.243;28.156,93.420
+Kelonti	30.861,77.710
+Keloo	26.003,74.525
+Keloo Khera	23.969,75.966
+Kelora	27.637,78.165;22.078,74.239
+Keloshi Kh	16.497,74.009
+Keloth	12.370,75.099;11.893,75.814
+Kelothu Thanda	17.086,78.843
+Kelottor	11.773,76.067
+Kelowa	24.024,73.192
+Kelowali Rao	30.231,78.000
+Kelpada	21.210,73.935
+Kelpani	21.265,76.947;21.188,77.079
+Kelpura	24.747,79.078
+Kelra	25.849,79.184
+Kelram	29.701,76.366
+Kelsa	21.052,80.913
+Kelsapur	20.278,78.618
+Kelshi	17.921,73.063
+Kelsi	17.918,73.064
+Kelsih	23.634,92.721
+Kelsikotte	12.554,75.392
+Kelsula	19.852,76.745;19.850,77.309
+Kelsur	11.837,76.748
+Kelsurpur	11.825,76.741
+Kelta	32.737,76.111
+Kelthara	24.592,73.384
+Kelti	31.363,77.151;31.427,77.220
+Keltotahadlu	13.563,75.418
+Keltron Junction	8.570,76.990
+Kelu	31.351,77.079
+Keluadih	24.589,86.422
+Keluapalli	19.213,84.817
+Kelubadi	18.844,83.233
+Keludal	31.401,77.442
+Keludhar	31.387,77.246
+Keluga	23.025,84.731;22.558,84.833
+Kelugudde	12.515,74.983
+Kelujangtoli	23.904,85.802
+Kelukheda	23.855,75.373;24.606,74.908;24.382,74.942
+Kelukhedi	24.119,75.297
+Kelur	15.978,75.911;18.512,77.605;15.152,75.773;12.597,79.146
+Kelura	15.151,75.773
+Kelutha Chal	12.331,75.201
+Keluvathur	10.547,79.512
+Kelva	19.625,72.789
+Kelvalli	12.877,75.849
+Kelvanpada	21.137,73.768
+Kelvarkop	14.658,75.274
+Kelvona	15.138,74.134
+Kelwa	25.152,73.843;24.309,74.200;24.479,73.087;25.417,83.043;19.568,83.183;24.040,84.531
+Kelwa Adwar	32.855,76.215
+Kelwa Buzurg	22.196,76.240
+Kelwa Kalan	22.175,76.266
+Kelwad	19.689,74.429;20.440,76.227;21.461,78.877;20.750,80.145;25.891,73.889
+Kelwangaon	30.366,78.274
+Kelwara	25.141,76.882;25.117,73.598;24.740,78.256;20.750,80.145
+Kelwardabri	21.447,82.846
+Kelwari	29.931,79.435
+Kelwi	31.067,77.606;31.200,77.369
+Kelwidhar	31.517,77.423
+Kelzar	19.630,79.411;19.982,79.569;20.848,78.798
+Kelzara	19.983,78.094;20.041,78.013
+Kem	18.172,75.276;20.396,79.082;21.093,79.265
+Kem Kheda	25.152,77.897
+Kema	27.325,80.766;25.971,87.612
+Kemaguda	18.546,82.267
+Kemah Ghat	34.428,74.567
+Kemai	25.762,77.411;25.645,87.178
+Kemai Nadi	23.590,79.317
+Kemajolla	19.264,83.731
+Kemal	32.621,76.210
+Kemala	27.561,76.676
+Kemalaya	25.784,76.262
+Keman Deven	13.170,74.929
+Kemana	30.633,78.992
+Kemanagaru	14.207,74.815
+Kemanaik Tanda	17.621,79.761
+Kemang Jhor	21.730,84.918
+Kemanjur	12.879,74.920
+Kemankol	16.168,74.954
+Kemapur	19.541,76.547
+Kemar	24.491,81.194;27.570,78.085;13.114,74.960
+Kemara	19.821,79.615
+Kemara Ghagh	26.250,77.643
+Kemarepalya	13.224,77.107
+Kemari	26.275,77.901;29.387,79.945
+Kemari Gali	33.454,74.353
+Kemaspur	29.002,77.093
+Kembal	12.124,76.585;14.273,74.587
+Kembala	14.273,74.588
+Kembalalu	13.190,77.024
+Kembalhalli	13.190,77.025
+Kembali	16.522,74.185
+Kembali Oda	15.882,74.460
+Kembalpalya	13.190,77.017
+Kembalpur	26.981,82.201
+Kembalu	13.115,76.396;12.125,76.586
+Kembanur	11.243,76.900
+Kembanwala	30.890,76.857
+Kembattanahalli	13.252,78.126
+Kembatti	12.664,77.723
+Kembattinahalli	13.252,78.127
+Kembhavi	16.651,76.533;16.617,76.511
+Kembikal Varai	12.029,77.663
+Kembiyampatti	11.116,78.543
+Kembliganahalli	13.130,77.884
+Kembodi	13.146,78.204
+Kembutagere	12.429,77.111
+Kembutkeri	12.429,77.111
+Kemcha ka Tal	25.840,77.069
+Kemdhana	22.748,78.501;22.746,78.357
+Kemdudadih	21.642,85.172
+Kemhai	24.536,81.702
+Kemi Chak	27.538,81.752
+Kemiaha	25.007,81.553
+Kemili	18.991,82.814
+Kemios	9.133,92.783
+Kemiseela	18.936,83.490
+Kemisila	18.936,83.490
+Kemla	25.687,76.161;26.671,76.864;27.325,76.909;28.335,76.253
+Kemlaha	24.418,81.215
+Kemli	31.131,77.517
+Kemlice	27.799,94.155
+Kemmale	12.441,77.309
+Kemmalipuram	12.189,77.157
+Kemmalu	12.441,77.309
+Kemmampatti	11.741,77.744
+Kemmampatty	11.397,78.191
+Kemmangundi	13.517,75.771
+Kemmanimadai	11.612,77.484
+Kemmanjaddi	14.910,74.713
+Kemmannagadde	13.973,74.595
+Kemmannagundi	13.547,75.753
+Kemmannu	13.401,74.709
+Kemmannugundi	13.551,75.755
+Kemmapalli	12.554,77.881
+Kemmar	12.811,75.301
+Kemmara	12.650,75.321
+Kemmasettidoddi	12.743,77.430
+Kemmavada	18.648,82.380
+Kemmayampatti	11.582,77.641
+Kemminja	12.743,75.230
+Kemminje	12.755,75.224
+Kemo	24.315,85.201;23.852,85.085
+Kemo Ka Thach	30.794,77.542
+Kemokhari	26.371,78.661
+Kemokhri	26.140,76.935
+Kemooniya	25.389,74.159
+Kemp Hole	12.830,75.563
+Kempa Halla	16.868,76.496
+Kempachannanahalli	13.756,77.122
+Kempachannenahalli	13.756,77.122
+Kempachikkanahalli	13.035,77.292
+Kempadahalli	13.526,77.014
+Kempadenahalli	13.376,77.988
+Kempadenhalli	13.376,77.989
+Kempadevanhalli	12.867,77.354
+Kempadi	13.155,75.186
+Kempadyapanahalli	12.867,77.354
+Kempaguddanhalli	12.951,77.341
+Kempaigaudandoddi	12.417,77.403;12.416,77.285
+Kempainadoddi	12.741,77.280
+Kempainpalya	12.720,77.430
+Kempaiyandoddi	12.417,77.270
+Kempakerai	12.273,77.826
+Kempalanatha	12.396,77.535
+Kempalinganahalli	13.047,77.372;13.095,77.374
+Kempalinganhalli	13.047,77.373
+Kempalnatta	12.396,77.535
+Kempalyankunta	13.707,77.888
+Kempammana Hosuru	12.322,76.493
+Kempana Dodderi	13.489,77.058
+Kempanadodderi	13.475,77.054
+Kempanadoddi	12.430,77.564
+Kempanahalli	12.379,76.441;12.955,77.102;14.236,75.927;13.338,75.776;12.768,77.361;13.445,77.862;12.926,77.030;12.844,77.145;13.524,77.845
+Kempanahundi	12.337,76.749
+Kempanakatte	13.082,76.535
+Kempanapura	12.013,76.990;12.307,76.971
+Kempanayakkanpalaiyam	11.209,77.072;11.531,77.301
+Kempanayakkanur	11.677,77.280
+Kempandoddi	12.632,77.411
+Kempandoderi	13.489,77.058
+Kempanepalya	12.132,77.126
+Kempanhalli	13.446,77.862;12.955,77.102;12.926,77.031;12.844,77.145;12.768,77.361;12.720,77.430;12.998,78.064
+Kempanpalaiyam	12.132,77.126
+Kempanur	11.010,76.838
+Kempapur	13.139,77.171;13.155,77.290;13.107,77.262;13.102,77.492;13.047,77.600;13.131,77.801
+Kempapura	13.131,77.802;13.697,77.342;12.867,78.306;13.102,78.310;13.030,77.138;12.084,76.697;13.219,78.478
+Kempapura Agrahara	13.155,77.290;12.971,77.555
+Kempapura Colony	12.872,78.305
+Kempapuram	12.866,78.491
+Kempapure	13.096,77.500
+Kemparajapuram	12.976,79.265
+Kemparapalem	13.419,79.595
+Kempareddigarapalli	13.525,78.299
+Kempasagara	13.075,77.072;12.944,77.179;13.388,76.235
+Kempasamudram	12.920,78.483
+Kempasandiram	12.792,77.882
+Kempasandra	13.016,78.112
+Kempasiddarahundi	12.142,76.696
+Kempathimmanahalli	13.223,77.654
+Kempathipalli	12.530,77.595
+Kempatti	16.462,74.677
+Kempavaderahalli	12.854,77.285;12.740,77.688
+Kempavaderhalli	12.854,77.285;12.740,77.688
+Kempayyana Palya	13.166,77.103
+Kempayyanadoddi	12.740,77.280;12.417,77.270
+Kempayyanahundi	12.300,76.772
+Kempe Gands Pillar	13.012,77.582
+Kempe Gowda Tower	12.968,77.589
+Kempegaudan Koppal	12.493,76.204;12.337,76.924
+Kempegaudana Koppal	12.450,76.458;12.398,76.915
+Kempegaudanadoddi	12.416,77.285
+Kempegaudanahalli	13.249,76.026
+Kempegaudanahundi	12.242,76.849
+Kempegaudanakoppalu	12.407,76.916
+Kempegowda Nagar	13.023,76.132
+Kempegowda Nagara	13.791,75.736
+Kempegowdandoddi	12.529,77.116;12.672,77.313
+Kempegowdanpalya	12.750,77.429
+Kempewada	16.759,74.896
+Kempienhatti	12.035,77.429
+Kempihalli	13.345,76.257
+Kempinakote	12.907,76.499
+Kempinayanipalli	12.601,78.338
+Kempinkote	12.907,76.514
+Kempiranapalli	12.654,77.990
+Kempireddigaripalli	13.526,78.299
+Kemplapur	12.816,77.031
+Kempligamdoddi	12.363,77.724
+Kemplottu	13.067,75.191
+Kempohalli	13.119,77.330;13.328,77.238;13.053,77.199;13.095,77.374
+Kemps Corner	18.964,72.807
+Kempti	30.490,78.044
+Kempty Fall	30.487,78.036
+Kempty waterfall	30.488,78.037
+Kempuhalli	13.255,77.246
+Kempunaje	13.037,75.193
+Kemputimmanahalli	12.938,78.300
+Kemra	26.591,77.881;26.366,77.753;26.348,77.980;25.069,85.879;26.151,79.009
+Kemraho	25.807,86.455
+Kemrai	25.816,77.493
+Kemrakulli	11.631,76.320
+Kemral	13.049,74.833
+Kemrang	25.232,91.813
+Kemrara	25.803,77.501
+Kemri	24.533,73.974;25.365,73.937;25.336,73.862;28.807,79.205;26.711,76.754
+Kemri Ki Dhani	27.762,75.270
+Kemri ka Bad	26.743,76.749
+Kemria	25.825,74.174
+Kemrigaon	30.354,78.355
+Kemriya	25.867,74.172
+Kemsara	21.814,85.194;21.690,85.626
+Kemsari	30.374,78.444
+Kemsur	30.226,78.488
+Kemtatoli	22.868,84.855
+Kemte	23.005,84.335
+Kemthal	27.809,77.916
+Kemuniya	25.388,74.159
+Kemupur	25.957,81.499
+Kemwadi	17.900,75.876
+Kemwaigaon	30.337,78.435
+Kemwari	25.956,77.860
+Ken	30.762,77.257;25.720,81.242
+Ken Gad	29.670,79.624
+Ken River	25.771,80.526
+Ken Todu	10.418,76.857
+Kena	25.384,78.791;21.276,83.054;24.969,85.499
+Kenabhata	22.041,82.749;21.768,83.083;21.643,83.254;21.540,83.352
+Kenabhitha	23.247,84.955
+Kenabitta	21.757,84.910
+Kenabura	20.936,82.804
+Kenadand	22.556,82.150;22.512,82.585
+Kenadhipa	21.938,84.030
+Kenadipatoli	23.095,84.019
+Kenaganahalli	12.842,75.813
+Kenaila	25.796,84.062
+Kenalguda	18.460,82.839
+Kenaloya	22.949,84.993
+Kenamakulapalle	12.879,78.396
+Kenanje	12.561,75.317
+Kenapal	21.699,83.749
+Kenapali	21.897,83.148;21.885,83.350
+Kenar	25.295,85.759
+Kenar Chati	24.767,85.257
+Kenar Fatehpur	24.737,85.261
+Kenar Kalan	24.895,83.870
+Kenar Khurd	24.910,83.870
+Kenar Nala	24.775,78.770
+Kenardih	24.756,85.260
+Kenari	25.240,84.937;24.654,85.038;24.061,86.466
+Kenariatanr	24.578,85.486
+Kenatanr	23.692,83.803
+Kenavade	16.476,74.231
+Kenaveta	21.755,84.911
+Kenawoin	33.635,74.721
+Kenbah	25.308,91.557
+Kenbaid	22.463,85.405
+Kenchaganahalli	14.189,77.278;13.612,76.943
+Kenchagonahalli	12.870,76.676
+Kenchagondankoppa	14.271,75.427
+Kenchaikop	14.352,75.528
+Kenchalagudu	12.235,76.585
+Kenchamallanahalli	14.882,76.109;14.578,76.484
+Kenchamanhalli	14.268,76.693
+Kenchamaranahalli	14.289,76.131
+Kenchamman Hoskota	12.861,75.856
+Kenchammana Gudi	13.816,75.791
+Kenchammanagatihalli	14.581,76.185
+Kenchammanahalli	14.218,77.016;14.411,76.087;14.882,76.109
+Kenchampalle	14.256,77.082
+Kenchanaballa	12.834,78.476
+Kenchanadka	13.021,75.188
+Kenchanadoni	15.448,76.259
+Kenchanagudda	15.614,76.857
+Kenchanahalli	14.589,75.863;13.124,76.873;12.844,77.112;12.532,76.637;12.966,75.956;13.041,76.262;12.604,76.315;12.703,76.791;11.912,76.321;13.119,77.584;13.217,78.297;13.651,75.811;12.787,76.107;14.670,77.049;13.207,78.440
+Kenchanahalu	13.977,76.039
+Kenchanakere	13.072,74.812
+Kenchanakuppe	12.796,77.375
+Kenchanalu	14.019,75.285
+Kenchanapalle	13.754,77.529
+Kenchanapalli	14.671,77.049;13.754,77.529
+Kenchanapura	13.099,77.200;12.942,77.483
+Kenchanguddam	15.614,76.855
+Kenchanhalli	13.011,77.132;12.929,75.959;12.966,75.956;12.844,77.112;11.911,76.320
+Kenchanhallipura	12.974,75.938
+Kenchankuppi	12.795,77.376
+Kenchanpalya	13.462,77.168;13.081,77.100;12.854,77.300
+Kenchanpur	13.241,77.356
+Kenchanur	13.682,74.755
+Kenchappanahalli	13.651,76.887
+Kenchapura	13.923,76.080;13.810,75.949;13.637,75.824;14.528,76.037;13.078,78.177
+Kenchapuram	14.528,76.037
+Kencharlahalli	13.522,78.069
+Kenchatavalli	12.997,76.156;12.945,76.120
+Kenchatnahalli	15.147,76.300
+Kenchattavalli	12.996,76.155
+Kenchavvanagatihalli	14.581,76.186
+Kenchavvanagatihhalli	14.364,76.276
+Kenchayyanadoddi	12.086,77.380
+Kenchayyandoddi	12.087,77.381
+Kenchayyapalem	13.990,77.215
+Kenchayyapalyam	13.990,77.215
+Kenche Viranahalli	14.267,76.693
+Kenchedu	14.300,79.735
+Kenchegaudanakoppal	12.851,76.804;12.520,76.857
+Kenchemaranahalli	13.328,76.403
+Kenchempalli	14.259,77.082
+Kenchenadoddi	15.449,76.264
+Kenchenahalli	13.363,76.149;13.652,75.813;13.804,75.746;12.926,77.517;14.571,76.306;13.305,76.263
+Kenchenhalli	13.119,77.584;13.804,75.746
+Kenchenhatti	15.984,74.596
+Kenchenpur	12.958,77.452
+Kenchenpura	13.099,77.200
+Kenchevadi	15.994,74.250
+Kenchewadi	15.994,74.250
+Kenchigondanakoppa	14.271,75.428
+Kenchikalandoddi	12.517,77.393
+Kenchikoppa	14.192,75.562;14.538,74.959;13.692,75.652
+Kenchjarkop	15.771,75.111
+Kenchni	24.501,76.332
+Kenchugar	14.301,74.536
+Kend	32.704,76.037;32.695,75.700;23.783,84.494
+Kenda	23.196,86.515;22.531,82.072
+Kenda Zamindari	22.546,82.060;22.413,82.070;22.540,81.898
+Kendadih	22.597,86.424
+Kendaenda	23.077,85.991
+Kendagannapura	12.199,76.369
+Kendagara	9.397,76.435
+Kendai	22.733,82.610
+Kendaijor Nadi	21.904,84.813
+Kendaijuri	21.504,84.511
+Kendaiyanpatti	10.444,79.043
+Kendakutti	19.241,83.918
+Kendal BK	19.426,74.721
+Kendalageri	15.044,74.949
+Kendamundi	20.649,83.097
+Kendana Koppal	12.220,76.915
+Kendanahalli	13.349,78.022
+Kendanapara	26.495,89.990
+Kendanda	30.319,78.215
+Kendanmane	12.971,75.844
+Kendar	18.895,82.695
+Kendari	22.422,85.082
+Kendaro	18.897,82.696
+Kendarwadi	18.759,76.263
+Kendasai	20.432,84.308
+Kendatti	13.133,78.036
+Kendatti Betta	13.137,78.044
+Kendawa	24.912,73.246
+Kendayampatti	10.313,77.871
+Kendbahal	21.257,83.383
+Kenddangal	24.065,86.921;24.031,86.958
+Kendera	24.029,87.702
+Kendge	14.814,74.358
+Kendghata	24.081,87.166
+Kendghati	21.454,84.058
+Kendha Khera	28.962,79.774
+Kendhali	19.647,76.324
+Kendhali Tanda	19.643,76.333
+Kendhapani	22.647,84.003
+Kendhubhata	20.911,82.801
+Kendi Pahar	22.707,82.922
+Kendichchampatti	10.275,77.899
+Kendih	24.869,86.221
+Kendihi	21.655,84.078
+Kendirangamanpatty	11.435,78.209
+Kendkasa	22.600,84.248
+Kendmal	21.778,84.114
+Kendmunda	21.060,83.112
+Kendmundi	21.319,83.366;22.607,85.859
+Kendo	22.684,85.634
+Kendoadih	23.454,85.722
+Kendoahari	24.272,87.567
+Kendol Got	33.091,76.419
+Kendola	27.427,77.173;11.328,76.736
+Kendool Got	33.092,76.416
+Kendoposi	22.466,85.798
+Kendora	23.031,84.002
+Kendorai	11.438,76.751
+Kendpahari	24.081,87.583;24.232,87.627
+Kendpali	21.312,83.489;21.425,83.835
+Kendposi	22.295,85.719
+Kendra	19.481,83.963
+Kendra Bk	19.944,76.970
+Kendra Buzurg	19.944,76.970
+Kendra Kh	19.964,76.982
+Kendra Khurd	19.964,76.981
+Kendradangal	23.698,87.643
+Kendrapara	20.504,86.416
+Kendraparha	20.502,86.422
+Kendraposi	21.832,84.994
+Kendrasol	24.235,86.901
+Kendre-budrukh	15.761,74.192
+Kendre-khurd	15.759,74.175
+Kendrewadi	18.732,76.823;18.437,77.102;18.608,76.735;18.759,76.263
+Kendri	21.100,81.738;19.715,83.408
+Kendri Gad	29.197,80.230
+Kendri Kot	29.187,80.209
+Kendriguda	20.409,84.224
+Kendriya Vidyalaya	13.132,77.616
+Kendriya Vidyalaya No. 1 Colony	28.021,73.347
+Kendsaral	24.086,87.528
+Kendtoli	22.928,85.107;23.463,84.628;22.817,84.664
+Kendu	33.295,76.055;23.997,84.897
+Kendua	24.274,85.982;25.043,87.337;25.003,87.211;24.731,87.724;25.036,87.724;25.115,87.663;25.084,87.600;25.166,87.521;24.819,87.736;24.772,87.882;24.265,85.612;25.186,84.929;24.410,84.600;24.483,85.042;24.749,85.009;24.829,85.366;24.690,85.403;24.646,85.463;24.655,85.250;24.373,85.269;24.334,85.317;24.915,85.533;24.291,85.506;25.175,86.601;24.611,84.758;25.113,87.401;24.625,87.745;24.341,84.774;24.165,84.997;22.156,85.621;24.217,86.816;22.757,85.934;21.856,85.655;21.686,85.644;21.985,85.762;24.242,85.709;24.194,85.716;24.362,85.941;24.573,86.108;24.779,86.289
+Kendua Bara	24.454,87.613
+Kendua Chak	24.203,86.911
+Kendua Kalan	24.359,85.202
+Kendua Sohar	24.370,85.073
+Kendua Sokra	23.094,85.451
+Kenduaberatoli	23.892,85.972
+Kenduabida	20.373,84.978
+Kenduadih	23.776,86.376;24.704,85.840;23.736,86.374;24.478,84.854;24.213,86.033
+Kenduahitoli	24.436,85.174
+Kendualbar	24.735,86.392
+Kenduapara	21.677,85.838
+Kenduaposi	22.662,86.596
+Kenduaria	24.574,85.119
+Kenduatanr	24.006,86.702;24.499,85.933;24.044,86.092;24.313,86.405;24.232,86.393;24.124,86.383;24.009,86.401
+Kenduatanrtola	24.012,85.666
+Kenduatanrtoli	23.942,85.885;23.653,84.827;23.806,85.043;23.962,84.813
+Kenduatilha	24.479,84.650
+Kenduatoli	24.039,85.020;23.688,85.462;23.442,85.420;23.735,85.706;23.589,85.666
+Kendubadi	19.693,83.371
+Kendubahara	20.859,82.387
+Kendubania	20.070,84.829;20.172,84.920
+Kendubanwa	24.605,86.431
+Kendubedapadar	19.075,83.106
+Kendubedapodoro	18.816,82.627
+Kenduberini	21.222,85.035
+Kenduberni	21.456,84.184
+Kendubhata	20.626,82.718;21.025,83.093;20.975,83.265
+Kenduda	22.632,84.932
+Kendudhar	21.359,82.987
+Kendudhip	20.083,85.221
+Kendudhipi	20.501,84.815
+Kendudi	19.060,83.977;21.995,85.272;21.762,85.265
+Kendudih	21.758,83.952;21.884,84.967
+Kendudihi	21.991,83.656;21.849,84.222;21.976,84.301
+Kendughat	21.469,84.665
+Kenduguda	18.369,82.431;18.197,82.331;18.279,82.363;18.894,82.640;19.139,82.336;18.541,82.851;18.978,82.542;18.996,82.885;18.677,82.467;18.901,82.390;18.874,82.568;19.099,82.706;18.985,82.439;18.880,82.441;19.052,82.545;18.999,82.614;18.380,82.013;18.467,82.258;18.283,82.191;18.003,81.957;18.294,81.963;18.108,81.907;18.783,83.107;19.474,83.282;19.383,83.897;19.408,83.155;19.297,83.895;20.280,82.648;19.891,83.193;19.793,83.324;19.606,83.272;19.719,83.388;19.484,82.002;19.322,82.212;18.541,82.075;18.594,82.194;18.529,82.185;18.602,82.146;18.937,82.331;18.931,82.405;18.512,82.335;18.419,82.342;19.434,83.314;19.474,83.349;18.782,82.502;18.677,82.923;19.385,83.804;19.208,83.794;17.997,81.503
+Kenduguda 1	18.765,82.412
+Kenduguda 4	18.936,82.335;18.509,81.971
+Kenduguda 5	18.686,82.455
+Kenduguda1	18.764,82.411;18.930,82.405;18.359,81.973
+Kenduguda2	18.961,82.296
+Kenduguda3	18.349,81.939;18.197,82.032
+Kendugudaa	19.289,83.733
+Kendugudari	20.276,84.323
+Kendugudia	21.482,83.467
+Kendugura	20.035,82.723
+Kenduguria	21.473,83.453
+Kendugurigaon	27.583,94.693
+Kendujharan	21.519,83.364
+Kendujhargarh	21.638,85.609
+Kendujura	21.661,85.966;21.582,85.996
+Kendukata	21.037,84.332
+Kendukhol	21.556,84.343
+Kendukhomono	20.175,84.742
+Kendukhunti	21.739,84.537
+Kendukhuntli	20.873,84.970
+Kendukhupli	21.062,84.402
+Kenduki	29.626,77.745
+Kendukund	18.670,82.272
+Kendul	25.215,84.871
+Kendula	23.769,87.391
+Kendumal	20.921,83.191;21.898,84.396
+Kendumara	19.857,83.436
+Kendumora	19.857,83.437
+Kendumula	20.511,85.023
+Kendumunda	21.054,83.462;21.638,83.880;21.154,85.326;21.012,84.311
+Kendumundi	21.683,86.107;21.370,83.028
+Kendumura	20.070,82.572
+Kendunali	20.934,84.542
+Kendupada	18.717,82.429
+Kendupadar	18.816,82.626;19.953,83.209
+Kendupai	19.084,83.144
+Kendupali	21.425,83.835;20.851,84.045;20.906,85.193;21.045,83.646;21.827,84.145;21.140,84.125;20.826,84.312;20.967,84.866
+Kendupalli	20.453,85.101;20.443,84.995;20.084,84.796;20.016,84.830;20.019,84.860;20.435,85.229;20.356,85.072;20.336,85.243;20.119,85.194;20.019,85.041;20.098,84.556
+Kendupara	21.981,84.202
+Kendupasi	21.711,85.533
+Kendupati	20.286,82.682;19.945,82.991
+Kendupoda	18.721,82.431
+Kenduposi	21.683,85.793
+Kenduput	18.714,82.351;18.959,82.297;18.553,82.584;19.206,83.109
+Kenduput1	18.553,82.584
+Kenduputtu	18.692,82.317;18.465,82.493
+Kendur	15.975,75.705
+Kendura	15.975,75.705
+Kendusai	22.645,85.792
+Kendutoli	22.537,84.140
+Kenduwa	24.552,86.132
+Kenduwada	19.075,83.106
+Kenduwadih	24.085,86.194;24.012,86.183;24.235,86.429
+Kenduwakola	24.521,86.277
+Kenduwatola	24.542,86.235
+Kenduyadih	23.732,86.380
+Kendwadih	23.323,85.875;23.325,85.929;23.270,85.963
+Kendwahi	23.710,84.594
+Kendwatari	25.003,86.469
+Keneda	24.764,87.744
+Kenedi	22.071,69.310
+Keneli	19.164,83.471;19.555,83.823
+Kenemakki Gudda	13.911,74.904
+Keneri Mandapam	12.619,80.191
+Kengainatta Golhalli	12.508,77.540
+Kengaki	11.892,76.776
+Kengal	15.679,76.873;13.210,77.227;11.476,76.737
+Kengal Kadpatti	16.182,76.041
+Kengalahalli	14.318,75.816
+Kengalapura	13.475,76.430
+Kengalapurapalya	13.467,76.429
+Kengalkempohalli	13.206,77.261
+Kengamudi	11.452,76.756
+Kenganahalli	13.052,77.412;14.892,76.612;13.287,76.150
+Kenganala	16.975,75.954
+Kenganapalle	13.427,78.626
+Kenganapalya	13.464,77.283
+Kenganhalli	13.052,77.412
+Kenganpalya	13.464,77.283
+Kenganur	15.745,74.871
+Kengapur	15.042,75.261;14.189,75.855
+Kengapura	15.043,75.261
+Kengara Koppalu	12.436,76.681
+Kengarai	11.414,76.928
+Kengatte	14.105,75.669;14.251,75.404
+Kengelahalli	14.318,75.815
+Kengenahalli	13.584,77.558
+Kengeri	12.923,77.484;15.894,74.927
+Kengeri Halla	14.693,74.793
+Kengeri Manavarri Kaval	12.857,77.473
+Kengeri Satellite Town	12.924,77.485
+Kengigom	33.820,74.791
+Kengitola	22.045,80.820
+Kengodumund	11.466,76.634
+Kengond	14.765,75.509
+Kengonda	14.765,75.509
+Kengu	34.721,74.047
+Kengulukandigai	13.269,79.773
+Kengunta	14.845,77.016
+Kengunte	14.048,76.088
+Kenguva	18.268,83.420
+Kenguva Agraharam	18.266,83.420
+Kenguvarpatti	10.168,77.695
+Kengwal	17.969,73.074
+Kenhrar	25.340,78.097
+Kenichira	11.723,76.152
+Keninegaudana Koppal	12.463,76.566
+Kenipalaiyam	11.261,77.502
+Kenipalam	11.028,78.439
+Kenippallam	11.031,78.449
+Kenippattu	12.177,79.609;12.070,79.732
+Kenja Gedda	18.875,83.153
+Kenjada	21.815,81.068
+Kenjal	18.187,73.940
+Kenjala	17.811,73.557
+Kenjalgad	18.025,73.745
+Kenjali	23.989,87.561
+Kenjampatti	9.921,77.334
+Kenjar	12.951,74.867
+Kenjaru	12.963,74.859
+Kenjekhalia	22.432,88.119
+Kenjhariapali	20.970,84.049
+Kenji	13.772,74.714
+Kenjiganhalli	13.192,77.398
+Kenjige	13.150,75.590
+Kenjikalhundi	11.388,76.614
+Kenjong	26.011,95.032
+Kenjora	24.128,86.908
+Kenjra	26.789,78.530;22.413,85.671
+Kenjuar	24.420,82.857
+Kenjur	13.450,74.891
+Kenkamdi Nadi	21.656,83.443
+Kenkara	23.326,78.861
+Kenkater	14.164,79.186
+Kenkati	20.731,78.927
+Kenke	23.558,85.714;22.774,85.665;23.279,85.188
+Kenkera	13.807,77.001
+Kenkeragollarahatti	13.807,77.001
+Kenkere	13.176,76.407;13.922,76.381;13.613,76.535;13.571,77.470;12.819,77.011;13.163,77.136;14.046,76.988;12.706,75.887
+Kenkerehalli	13.387,76.135
+Kenkeri	13.163,77.136
+Kenkerpalya	12.616,77.517
+Kenkipar	31.347,77.746
+Kenkodubetta	11.471,76.626
+Kenkondan	9.471,78.727
+Kenkra	22.762,78.637;22.908,78.817;23.758,79.199
+Kenkra Nadi	23.331,79.352
+Kenkumudi hatty	11.488,76.776
+Kenkurubarahatti	13.507,76.117
+Kenli	25.034,86.696
+Kenmura	21.957,83.210
+Kenmynsaw	25.310,91.560
+Kennalu	12.474,76.675
+Kenni Khad	31.980,76.684
+Kenoli	29.936,78.781
+Kenpur	23.126,73.852
+Kenpura	25.405,73.215;24.416,80.516;25.673,73.424;25.282,73.958
+Kenpuriya	24.978,75.571;24.674,74.846
+Kenri	24.979,79.548;25.113,73.841
+Kenrimoh	24.361,84.911
+Kenru	23.901,84.583;23.715,84.523
+Kens	33.109,75.953
+Kens Nal	33.118,75.943
+Kensar	33.075,75.438
+Kensara	21.797,83.311
+Kenshai	31.470,77.330
+Kensingamalai	11.221,76.678
+Kenta	32.662,75.678;32.420,75.678
+Kentai	22.741,85.348
+Kentarai	23.978,80.410
+Kente	22.827,82.823
+Kenth Lahr	32.077,76.342
+Kentha	33.001,76.043;32.682,75.720
+Kenthala	30.652,77.504
+Kenthlahr	32.077,76.346
+Kenthorai	11.438,76.751
+Kentil	32.639,75.433
+Kentoli	23.191,84.533
+Kentra	22.498,85.362
+Kentubade	18.359,83.004
+Kenua	25.012,86.605
+Kenud	22.078,76.466
+Kenuhat	24.989,86.371
+Kenui	24.920,86.071
+Kenvale	19.786,73.308
+Kenwachi Kalan	24.453,76.580
+Kenwad	20.197,76.809
+Kenwaha	24.558,78.016
+Kenwalpur	27.108,82.170
+Kenwan	25.800,84.386
+Kenwar	24.612,78.907
+Kenwara	24.558,78.015;25.270,77.453
+Kenwara Nala	25.247,78.439
+Kenya	12.692,75.500
+Kenze Mane	27.800,91.750
+Keo Donra	21.522,84.976
+Keoapukuria	22.377,88.375
+Keobahar	22.623,82.856
+Keobarang Pass	31.602,78.843
+Keochi Kalan	24.450,76.570
+Keochi Khurd	24.430,76.565
+Keod	32.321,76.039
+Keodalah	33.972,74.432
+Keofari	22.500,80.469
+Keohan Kalan	25.036,81.931
+Keohan Khurd	25.031,81.927
+Keojariang	28.401,93.832
+Keola	24.338,85.348;24.228,85.312;26.348,87.027;25.853,87.506;24.452,84.828
+Keoladabar	26.657,83.560
+Keolapur	25.464,82.537;25.542,82.254;26.934,81.422;26.070,81.844;26.363,82.159;27.234,83.575
+Keolapur Khurd	27.235,83.494
+Keolapur urf Takminganj	26.529,82.238
+Keolar Nadi	25.282,79.227
+Keolardar	22.898,80.769
+Keolari	21.656,77.719;22.369,79.906;22.701,78.143;23.227,78.982;23.472,80.189;24.564,78.818;23.262,79.985;23.802,79.555;25.724,78.503;21.571,77.522;24.452,78.472;22.102,78.470;23.711,79.583;22.172,79.185;22.676,79.820;22.664,79.967;22.487,79.983;23.773,80.123;23.679,80.145;23.380,80.053;23.081,80.199;23.164,80.135;23.755,80.455;23.493,80.421;23.160,80.377;23.796,80.822;23.096,80.920;22.596,80.061;22.702,80.191;22.945,80.338;22.531,80.707;22.060,80.625;22.926,80.908;22.604,80.913;22.515,80.947;22.470,80.832;22.645,81.211;22.665,81.163;22.721,81.088;22.181,81.393;26.107,79.209;23.351,79.362;23.317,80.023
+Keolari Kalan	23.451,78.702
+Keolari Khurd	22.488,80.823
+Keolari Nadi	25.481,79.507;22.933,78.733;23.034,78.146;23.067,78.196
+Keolari Nala	23.021,79.928
+Keolari Taradehi	23.361,79.366
+Keolari Tola	22.501,80.477
+Keolari Upadhyay	23.588,79.501
+Keolaria	28.454,79.701
+Keolarikhera	22.410,79.832
+Keolatola	24.634,84.506
+Keolepur	26.662,79.845
+Keoli	31.574,77.180;31.258,77.656;31.518,76.978;33.378,74.704;26.693,81.108;23.794,83.517
+Keoli Kalan	28.190,77.850
+Keoli Khurd	28.113,77.915
+Keoli Purwa	26.268,81.051
+Keolpatti	26.438,86.181
+Keolwali	29.362,74.999
+Keon	31.033,77.188
+Keona	23.052,84.430
+Keonah	26.604,80.790
+Keonaiya Nadi	26.560,83.084
+Keonan Shadipur	28.231,79.304
+Keoncha	26.697,82.680
+Keonchi	22.623,81.776
+Keonddih	22.742,84.458
+Keondgaratoli	22.605,85.075
+Keondghati	21.770,85.405
+Keondpani	22.747,84.203
+Keondtoli	22.597,85.077;22.731,84.073;22.695,84.423;22.866,84.866;22.782,84.891
+Keongutu	22.508,85.041
+Keoni	26.602,80.799
+Keonjhargarh	21.632,85.597
+Keonjhi	22.657,84.360
+Keonjhitola	23.900,83.776
+Keonkar	27.275,81.626
+Keonlipur	27.443,81.573
+Keonra Kalan	25.782,82.173
+Keonratanr	24.037,84.706
+Keonta	25.541,86.687
+Keontalia	25.901,84.187
+Keontalia Chaube	25.929,84.202
+Keontapokhartola	23.766,83.626
+Keontara	26.195,79.746
+Keonthal	31.012,77.079;31.042,77.574
+Keonti	20.239,81.093;24.099,82.671
+Keontintola	20.342,81.296
+Keontra	26.391,79.517
+Keor	25.925,94.734
+Keora	24.417,73.768;27.418,81.322;25.856,84.261;25.437,85.073;22.915,85.379
+Keora Kowanra	27.401,81.334
+Keoradanga	22.371,88.317
+Keoradih	20.689,81.773;21.386,81.964
+Keorajpur	26.704,81.509
+Keorak	29.868,76.477
+Keorakhali	22.252,88.762
+Keorha	25.373,85.061
+Keori	32.047,76.710;32.169,76.274;24.210,73.832;26.849,78.403
+Keoriapara	23.379,74.362
+Keoripur	26.030,82.342
+Keota	24.930,81.445;24.682,82.895;26.998,83.609;25.379,84.934;25.644,85.829;26.435,86.051
+Keota Dih	26.098,82.975
+Keota Khor	26.971,82.661
+Keotadih	21.831,82.354;22.057,81.896
+Keotadih Bhutaha	21.773,82.375
+Keotahi	25.295,82.280;25.229,82.166;26.413,82.355;26.173,82.453;26.301,82.569;26.256,82.531;26.272,82.623;26.442,82.664;26.079,82.547;26.612,82.951;26.362,82.806;26.330,82.798;26.365,82.855;26.298,82.836;26.268,82.838;26.369,82.962;26.271,82.954;26.868,83.030;26.814,82.998;26.792,83.159;26.452,83.078
+Keotahi Bastipur	26.280,82.528
+Keotahia	26.658,82.093;26.587,82.221;26.385,82.068;26.384,82.180;26.498,82.241;26.427,82.232;26.367,82.247;26.599,82.346;26.550,82.366;26.444,82.329;26.370,82.552;26.131,82.593;26.554,82.920;26.517,82.957;26.475,82.799;26.408,82.785;26.402,82.835;26.411,82.899;27.015,83.028;27.059,83.344;27.143,83.590;26.986,83.235;26.442,83.024;26.360,83.005;26.382,83.069;26.444,83.073;26.408,83.119;26.350,83.118;26.298,83.165;26.252,83.174;26.198,83.016;26.179,83.057;26.147,83.059;26.098,83.060;26.109,83.145;26.872,83.470
+Keotahiya Muhammadpur	27.003,82.424
+Keotahna	26.872,83.466
+Keotaia	26.987,82.848
+Keotaiya	26.078,82.157;26.242,82.516;26.463,83.335
+Keotal	26.682,83.310
+Keotala	26.535,82.860
+Keotali	25.988,82.339;25.837,82.389;26.697,82.628;26.619,82.962;26.643,83.228;26.440,83.027;26.776,83.591;27.238,81.349
+Keotali Kalan	25.973,82.377
+Keotali Khurd	25.951,82.366
+Keotalia	27.219,83.005;27.177,83.138;27.053,83.357;26.838,83.279;26.950,83.356;26.864,83.440;26.358,83.614
+Keotam	24.618,83.335
+Keotan	25.336,82.729;24.969,82.283;26.908,81.844;26.703,83.341;26.519,83.301;26.424,83.644;26.869,83.764;25.185,81.770
+Keotan Pura	25.737,82.465
+Keotan Purwa	27.606,81.860;26.057,82.296
+Keotan Tola	26.493,83.383
+Keotan ka Pura	25.248,81.764;25.190,81.770
+Keotana	24.949,81.815;27.755,81.127;26.265,82.712;26.185,82.598;26.050,82.630;26.103,82.630;26.068,82.872;27.480,81.285
+Keotana Hardo Patti	27.638,81.106
+Keotania	26.263,83.250
+Keotanposh	21.759,84.830
+Keotanpura	25.044,81.778
+Keotapali	21.516,82.869;21.226,82.837
+Keotapatti	26.206,86.687
+Keotara	21.664,81.264;25.352,81.338;21.838,82.273;21.486,81.903
+Keotauli	27.325,82.447
+Keothali	25.814,82.282
+Keothi	26.422,83.645
+Keoti	24.809,81.463;25.180,83.251;24.728,83.042;25.647,82.810;26.705,83.705;27.361,80.931;22.875,81.107;25.345,85.824;25.234,85.768
+Keoti Badullah	27.477,80.954
+Keoti Falls	24.816,81.453
+Keoti Kalan	27.798,80.758
+Keoti Khurd	27.787,80.753
+Keoti Khwajgipur	27.097,80.148
+Keotia	25.542,87.689
+Keotijhar	20.780,82.271
+Keotilli	24.572,82.641
+Keotipali	21.124,83.867;20.861,84.132
+Keotipara	20.309,81.852
+Keotiranway	26.297,85.950
+Keotiya	25.666,84.564;25.623,84.474;23.296,85.935
+Keotkuchi	26.307,91.053
+Keotli Kalan	25.818,82.577
+Keotli Khurd	25.822,82.577
+Keotra	26.161,79.931
+Keoutaguda	19.304,83.368
+Kepars	30.514,78.651
+Kepati	20.021,84.689
+Kepge	14.638,74.691
+Kephyaklo	27.250,88.800
+Keporpaderi	20.050,84.287
+Keppangadde	14.430,74.505
+Keppanur	9.680,78.451
+Keppige	14.029,74.886
+Kepre	25.430,93.364
+Kepsang	34.257,79.171
+Kepsang La	34.279,79.506
+Keptania	26.466,82.137
+Kepti	20.054,84.869
+Kepu	31.346,77.459;12.716,75.116
+Kepulia	20.140,84.734
+Ker	24.762,72.318;24.746,72.860;31.474,77.628;18.983,76.900;32.593,75.683;15.789,74.024;24.993,84.778
+Ker Khedi	24.090,76.392
+Ker Khera	25.817,73.874
+Ker Vandh	23.298,68.781
+Kera	21.745,82.709;23.078,69.597;31.175,77.431;24.568,72.809;27.758,79.578;21.883,80.275;25.066,84.442;30.112,79.548;28.531,79.343;22.741,85.562
+Kera Dih	25.080,83.240;27.194,82.261
+Kera Ka Khera	25.582,74.095
+Kera Khas	22.736,85.567
+Kera Khera	30.140,74.293
+Kera Ki Dhani	26.729,77.085
+Kera ka Khera	25.582,74.096
+Keraba	19.096,83.989
+Kerabahal	21.637,84.659
+Kerabar	23.190,84.228
+Kerabari	27.091,88.430;26.532,82.370;20.323,84.662
+Kerabhanwar	22.427,81.448
+Kerabir	22.658,85.435
+Kerachakar	21.946,82.808
+Kerada	18.973,83.449;19.381,83.650
+Keradahalla	11.500,76.747
+Keradamattam	11.495,76.900
+Keradanr	22.844,84.444
+Keradi	13.746,74.840
+Keradih	22.821,83.993;23.649,84.541;22.983,84.398
+Keradihi	19.980,81.830;20.011,81.963
+Keradiya	24.377,74.030
+Keragalli	12.283,76.589
+Keragam	19.366,82.173;18.757,82.981
+Keragan	19.544,82.229
+Keraganahalli	12.798,75.892
+Keragaon	18.771,83.005
+Keragara	20.431,84.435
+Keragodi	13.214,76.450
+Keragodu	12.637,76.914;12.551,76.126;12.719,76.179
+Keraha	24.397,81.461
+Kerahari	22.351,85.865
+Kerahassa	22.801,85.281
+Kerahatola	22.957,82.102;22.999,82.115
+Kerai	25.750,85.877
+Kerai Nala	24.302,81.455
+Kerai Serai	28.099,78.592
+Keraihalli	12.015,77.802
+Keraikodahalli	12.106,78.346
+Keraikodihalli	12.286,78.197
+Keraipadu	11.266,76.625
+Keraiya	25.102,87.594
+Kerajhar	21.964,83.303
+Kerajharia Nala	23.305,84.616
+Kerajhiria	22.380,82.304
+Kerajodi	19.025,82.193
+Kerakachar	22.181,82.654
+Kerakachhar	22.389,82.455;22.201,82.867;22.397,82.889;22.598,84.099
+Kerakado	24.821,86.247
+Kerakana ka Baria	25.764,74.183
+Kerakat	25.638,82.916
+Kerakatpur	25.308,82.947
+Kerakhal	19.140,83.305
+Kerakhariatoli	23.859,84.495
+Kerakhera	25.460,74.409;25.759,74.367
+Kerakona	23.077,84.126;22.922,84.090
+Kerakutti	12.758,78.897
+Keral	25.216,72.967;25.437,73.008
+Kerala State Electricity Board	9.574,77.093
+Keraladhiswarapuram	10.954,75.888
+Keraladhithyapuram	8.564,76.934
+Keralalusandra	12.525,77.456
+Keralandan	10.703,79.657
+Keralapani	21.747,74.485
+Keralapura	12.582,76.176
+Keralapuram	8.941,76.657
+Keralasseri	10.830,76.498
+Keralassery	10.832,76.501
+Keralassheri	10.822,76.511
+Keralekoppa	13.657,75.467
+Kerali	22.839,70.644
+Keraliya	26.905,71.503
+Keralnathan	10.704,79.657
+Keraluru	13.060,75.916
+Keram Bori	19.700,78.995
+Keram Ka Khera	24.668,74.010
+Keramai	27.888,78.680
+Keramakki	13.321,75.637
+Keramati	18.672,82.035
+Keramau	26.358,79.790
+Kerambha	21.266,70.554
+Kerambori	19.702,79.002
+Kerameri	19.443,79.051
+Keramul	23.232,73.864
+Keramunda	22.527,82.356;21.149,82.789
+Keramura	21.164,82.325
+Keran	31.512,76.912;34.658,73.939;32.789,74.838;34.050,73.972
+Keran ka Khera	24.661,74.007
+Kerana	27.013,79.432
+Keranaipudchcheri	12.847,80.087
+Kerandi	18.913,84.338;19.027,83.461;19.799,83.508;19.180,83.238;10.664,79.803
+Kerandi Nadi	20.322,84.637
+Kerandiguda	19.551,83.470;19.120,83.654
+Kerandihapur	19.836,83.205
+Kerandikupa	19.456,83.460
+Kerang	28.029,88.767;21.196,85.654
+Kerang La	31.634,78.476
+Kerangajolla Mali	19.204,83.118
+Kerangi	18.382,83.170;23.109,84.434
+Keranichoti	22.458,87.325
+Keranja	19.605,83.671
+Keranji Ka Gura	25.002,73.419
+Keranji ka Gurha	25.389,73.494
+Keranji ki Dhani	25.004,73.420
+Keranti	26.064,74.701
+Kerao	25.624,82.727
+Keraogaon	25.155,83.322
+Keraogarh	27.403,82.321
+Keraon Khas	25.653,81.933
+Kerap	27.298,74.394;24.833,84.614
+Kerapadar	19.725,81.896;20.231,82.571
+Kerapadu	11.266,76.624
+Kerapalli	18.011,82.237
+Kerapauwa	26.350,82.808
+Kerapura	25.221,73.323
+Keraput	18.707,82.424;18.910,82.574;19.050,82.638
+Keraputtu	18.915,82.582
+Kerar	23.011,81.610;21.569,82.973;23.598,84.473
+Kerari	30.859,77.890
+Keraripara	18.635,81.488
+Kerariya Hazari	23.862,78.534
+Kerasamangala	13.219,78.514
+Kerasol	25.232,87.509
+Kerat Hole	13.300,74.803
+Keratagiri	12.590,77.784
+Keratalo	18.760,82.198
+Keratam	18.213,83.388
+Keratola	22.980,81.971
+Keratoli	23.581,83.902;23.167,85.120;23.000,85.013;23.110,84.738;23.490,84.919;22.849,84.496;22.640,84.786
+Keratong	18.602,81.695
+Kerau Amargarh	25.682,77.774
+Keraun	24.317,79.201
+Kerauratoli	22.901,85.096
+Keravada	15.568,74.704;15.353,74.772
+Keravadi	14.643,75.423
+Keravapalli	13.257,79.031
+Keravde	15.959,74.246
+Kerawa	25.891,71.145;26.905,71.994;8.250,93.117
+Kerawadi	14.886,74.258
+Kerayada	11.375,76.715
+Kerbana	24.026,79.197
+Kerbetta	11.428,76.874
+Kerchipalli	17.435,79.049
+Kercombai	11.465,76.873
+Kerdah Nala	25.374,78.166
+Kerdara	26.720,74.961
+Kerdi	21.306,79.247
+Kerdiguda	20.430,84.419
+Kerdke	22.824,85.181
+Kere	13.329,75.141;22.820,84.072
+Kere Guddadahalli	13.079,77.516
+Kere Hakla	13.887,74.748
+Kere Kodlu	13.745,74.749
+Kere Tanda	15.293,76.475
+Kerea	22.462,84.581
+Kerebandipalya	13.347,76.392
+Kerebettu	13.448,74.954
+Kerebilachi	14.149,75.901
+Kerebiranahalli	13.977,75.724
+Kerechikkenahalli	12.919,76.393
+Keredari	23.866,85.093
+Keredih	21.414,80.726
+Keregadde	13.562,75.418;13.460,75.073;13.812,75.357;14.713,74.694
+Keregalapalya	13.619,77.235
+Keregam	18.758,82.981
+Keregaon	21.928,82.995;22.381,80.179;20.548,81.726;21.460,80.447;20.930,80.759
+Keregod	13.935,75.234
+Keregodu	12.719,76.179;12.638,76.914
+Keregondapura	14.882,76.792
+Keregudihalli	14.659,76.083
+Kerehalli	15.074,75.755;15.376,76.313;14.539,75.078;14.030,75.124;14.015,75.259;13.001,75.904;11.992,76.805;13.745,75.305;13.378,75.647;12.735,75.897;12.725,75.785
+Kerehatti	12.187,76.907
+Kerehittalu	14.065,75.260
+Kerehosahalli	13.717,75.838;12.631,76.039
+Kerehosalli	14.905,74.843
+Kerehta	26.284,82.425
+Kerehundi	12.062,76.658
+Kerekalaganahalli	13.711,77.783
+Kerekanu	14.329,74.709
+Kerekatte	13.326,75.144
+Kerekattiganuru	13.175,77.272
+Kerekeri	12.781,75.912
+Kerekodi	12.910,74.914
+Kerekodihalli	13.237,76.052;12.209,78.166;12.055,78.153;11.941,77.849
+Kerekodihatti	13.945,76.558
+Kerekodli	12.798,75.904
+Kerekon	14.328,74.505
+Kerekoni	27.190,94.783
+Kerekop	14.579,74.891;14.606,74.970
+Kerekoppa	14.469,75.056;14.527,74.907;14.285,75.075;14.109,75.058;13.837,75.248;13.589,75.198;13.611,75.550
+Kerekuli	14.345,74.667
+Kerekundapura	14.881,76.792
+Kerelli	17.311,77.828
+Kerem	15.550,73.893
+Keremakki	13.322,75.636
+Keremane	13.511,75.439;14.744,74.706;14.308,74.741
+Keremarkadadoddi	12.638,76.979
+Keremath	14.315,74.826
+Keremegal Koppal	12.405,76.224;12.439,76.881
+Keremegala Koppalu	12.439,76.881
+Keremegalakoppal	12.894,76.809
+Keremegalkoppal	12.568,76.534
+Keremelinapalya	12.964,76.940
+Keremule	12.838,75.278
+Keremundanakoppal	12.993,76.207
+Keremundrahatti	14.415,76.632
+Keren Lines	28.597,77.157
+Kerendari	23.866,85.094
+Kereng	23.204,84.180
+Kerengeli	20.437,84.023
+Kerenja	19.381,83.650
+Kererampura	15.065,76.727
+Kerernane	13.008,75.522
+Keresante	13.476,76.130
+Keresura Gondanahalli	13.587,76.502
+Keretur	13.920,74.671
+Kerevalaganahalli	13.653,77.592
+Kerevalaginahalli	13.704,77.627;13.889,77.046
+Kerevolaginahalli	13.704,77.628
+Kereyagalahalli	14.474,76.648;14.447,76.081;13.473,77.249;14.015,76.376
+Kereyangutta	13.751,75.190
+Kereyuru	12.402,76.350
+Kergal	13.812,74.637
+Kergamangondi	17.621,82.325
+Kergandi	20.979,78.728
+Kerganj	27.065,79.539
+Kergaon	20.647,82.262;19.698,79.039
+Kergarh	24.263,77.288
+Kergodu	13.323,75.438;13.056,75.810
+Kerguda	18.290,81.888
+Kerh	23.837,84.232
+Kerhala	20.275,75.599
+Kerhale Bk	21.271,76.059
+Kerhale Kh	21.271,76.056
+Kerhapara	22.472,81.917
+Kerhawan Purwa	27.706,82.017
+Kerhi Purwa	27.604,81.164
+Kerhlam	25.025,93.181
+Keri	15.457,74.001;15.609,74.065;14.985,74.252;24.353,74.824;31.287,77.455;31.138,77.302;33.283,74.614;21.956,72.148;33.329,74.228;33.265,74.018;32.941,74.550;32.935,74.608;33.171,74.193;33.185,74.472;30.924,75.511;26.377,82.164;32.209,76.168;31.367,76.992;12.838,75.738;23.863,85.194;23.712,85.732;23.773,84.914;21.683,85.715
+Keri Abalaga	17.485,76.759
+Keri Bhosaga	17.395,76.779
+Keri Halla	12.841,75.683
+Keri Nadi	18.614,75.183
+Keri Nala	22.029,78.566
+Keri Purwa	27.187,81.669
+Keri Talli	30.132,79.247
+Keri Tanda	17.040,76.995
+Keria	22.541,78.168;26.354,74.987;26.318,74.917;26.207,74.955;22.162,78.367;22.041,79.115;26.185,74.632
+Keria Purwa	26.761,81.643
+Keriaberonwali Dhani	27.009,74.540
+Keriaguda	18.556,82.114;18.152,81.672
+Keriakhera	25.565,74.086
+Kerian	30.328,73.973
+Keriapadu	16.495,81.163
+Keriba	22.943,80.462
+Keribanda	23.765,85.474
+Keribeda	18.401,82.927
+Keriguda	19.188,79.116;19.735,83.408
+Kerihalli	11.991,76.805
+Kerijhar	21.525,82.682
+Kerijungera	20.698,80.982
+Kerikattiganur	13.175,77.294
+Kerikhallu	19.140,83.305
+Kerikop	14.980,75.634
+Kerikoppa	14.980,75.635
+Kerimahua	23.833,84.358
+Kerimallapura	14.735,75.637
+Kerimati	24.542,82.002
+Kerimattihalli	14.756,75.371
+Kerimeri	19.443,79.050
+Kerimgaon	27.929,95.650
+Kerimiti	18.968,83.175
+Keringji Ka Khera	25.218,73.822
+Keringji ka Khera	25.219,73.822
+Keripur	27.256,78.139
+Keripura	25.157,78.716
+Keriri	20.376,84.243
+Keris	35.234,75.942
+Keriumhapa	27.798,93.579
+Keriya	22.157,78.065;22.062,78.074;22.041,79.116;24.971,71.651;25.579,74.406;26.354,74.987;26.184,74.629;26.385,75.340;21.997,79.170
+Keriya Ka Bas	26.820,75.504
+Keriya Kalan	26.208,74.954
+Keriya Khera	25.756,74.361
+Keriya Khurd	26.319,74.917;26.044,74.899
+Keriya Ki Dhani	26.790,74.750;26.755,74.745
+Keriya Makra	26.588,74.277
+Keriya Rawan	26.742,74.207
+Keriyagalahalli	14.454,76.084
+Keriyagilhalli	13.474,77.249
+Keriyaginadadapuram	14.773,75.982
+Keriyakhera	25.565,74.085
+Keriyalur	11.818,78.716
+Keriyan	32.297,75.519
+Keriyanada	26.267,74.541
+Keriyanagas	21.605,71.283
+Keriyuru	12.402,76.349
+Kerjanga	21.416,85.234
+Kerjebail	13.262,75.026
+Kerjhari	21.629,80.562
+Kerjori	21.116,85.557
+Kerka	28.901,77.398;24.718,84.086
+Kerka Dongar	15.728,74.045
+Kerkalmatti	16.132,75.579
+Kerkambe	11.465,76.873
+Kerkandhy	11.368,76.746
+Kerkandi	11.368,76.746
+Kerkap	24.938,84.218
+Kerkattiganur	13.175,77.273
+Kerkdi Viran	24.433,76.853
+Kerkenda	19.154,82.498
+Kerkera	21.813,85.936
+Kerkhera	25.067,75.375;25.817,73.874
+Kerki	24.011,84.408;24.818,84.750;23.087,84.490
+Kerki Bhur	28.883,78.264
+Kerkkal Mokkai	11.074,76.784
+Kerkul	25.446,77.362
+Kerl	27.712,79.177
+Kerla	25.792,73.172;27.089,72.808
+Kerlai	19.233,83.309
+Kerlakuta	20.270,83.557
+Kerlalpal	18.289,81.554
+Kerlambadi	11.847,78.768
+Kerlapadar	24.865,73.018
+Kerlapal	18.300,81.546
+Kerlapenda	18.349,81.249
+Kerlapura	12.582,76.174
+Kerle	16.772,74.161;16.968,73.827
+Kerli	16.749,74.182;25.428,73.578;26.071,75.499
+Kerlibas	28.417,75.313
+Kerluru	13.141,75.855
+Kerma	32.253,75.886
+Kermarhari	20.418,80.387
+Kermarian	20.418,80.387
+Kermelabahal	20.965,82.969
+Kermeli	20.842,82.601;21.053,83.267;21.267,83.263;21.404,83.269
+Kermin Pass	36.826,74.648
+Kermiti	18.947,82.316
+Kermunda Khal	30.522,78.552
+Kerne ka Nala	30.950,77.282
+Kernio	24.816,73.134
+Kerniya	24.815,73.136
+Kero Ka Fala	24.292,73.143
+Kerobi Halla	13.887,74.748
+Kerod	26.373,75.982
+Kerodi	14.198,75.079;12.814,75.852;14.080,74.924;13.055,75.105;13.460,75.304
+Kerogla Nal	31.329,77.221
+Kerogoda	24.962,87.510
+Kerojori	25.036,87.682
+Kerola	20.085,79.884;28.130,77.903;24.039,78.744
+Keroli	19.859,77.893;26.328,78.681;30.997,77.695
+Kerolli	17.323,77.336
+Keromichomi	26.091,94.466
+Kerongjaba	18.675,82.076
+Keronj	26.062,75.269
+Keroo	26.346,72.871
+Keroor	17.868,77.961;18.512,77.605
+Kerora	26.371,78.674;20.085,79.884
+Kerot	25.888,74.949
+Keroth	27.730,75.702
+Kerowli	24.860,73.757
+Keroyari	23.390,85.913
+Kerpa	24.783,84.053
+Kerpai	19.489,83.181
+Kerpal	19.244,80.633
+Kerpani	21.457,76.628;21.790,77.766;22.764,79.585;23.073,79.164;22.539,81.013
+Kerpe	19.245,80.633
+Kerpur	28.490,79.958
+Kerpura	25.631,74.192;25.286,74.182;25.108,74.900;24.209,73.874;24.396,74.286;25.409,73.944;26.296,74.166;26.244,74.355;27.657,75.572;27.130,74.944;28.424,75.630;25.221,73.323
+Kerpura Charanwas	27.435,75.307
+Kerpuriya	24.393,75.015
+Kerra	23.021,85.498
+Kerriyarpara	18.643,81.491
+Kerrymanad	11.502,76.904
+Kersai	22.528,84.228;22.590,83.964
+Kersane	20.696,74.103
+Kersing	20.114,84.857
+Kerta	32.012,76.300;24.154,83.941;32.200,76.046
+Kertu	29.570,77.154;30.979,77.232
+Keru	31.217,77.015;27.263,71.554;26.346,72.871;26.192,73.044
+Kerua	25.737,78.088;27.695,77.105;24.215,83.550
+Kerua Nadi	23.889,84.172
+Kerugot	22.530,85.943
+Kerukambakkam	13.266,79.928
+Kerul	18.905,75.125
+Kerunjai Nadi	21.656,85.158
+Keruo	26.348,77.980
+Kerur	18.709,77.602;18.670,77.425;17.791,76.160;16.014,75.546;17.418,76.934;16.963,76.385;17.868,77.960;18.048,77.324;17.484,76.391
+Kerura	17.351,75.757;18.048,77.324;17.484,76.392;17.418,76.934
+Keruru	16.012,75.546
+Kerutagi	16.716,76.283
+Kerutagi Tanda	16.718,76.263
+Keruwa	24.477,77.171
+Kervad	15.248,74.642
+Kervadi	14.642,75.423;15.958,74.245;14.889,74.261
+Kervashe	13.254,75.078
+Kervenu	11.405,76.831
+Kerwa	27.958,76.701;27.695,77.105;24.362,83.324;24.272,82.319;22.385,82.883;23.858,83.150;23.881,83.844;26.054,84.845;26.559,85.864
+Kerwa Ghat	24.549,83.088
+Kerwa Jat	27.472,76.673
+Kerwa Nadi	23.820,83.220
+Kerwada	21.909,72.865
+Kerwadi	18.996,76.895
+Kerwakothi	26.077,86.071
+Kerwala	24.972,72.127
+Kerwalbahal	21.731,83.841
+Kerwaliya	24.737,76.590;26.222,75.507
+Kerwaliya Naibasti	26.212,75.505
+Kerwana	23.917,78.851
+Kerwar	24.946,87.216
+Kerwara	24.205,79.313
+Kerwari	25.641,82.654
+Kerwasa	23.557,75.155
+Kerwatanr	24.666,86.495
+Kerwatola	25.016,87.650
+Kerwatoli	24.186,83.805
+Kerwawal	27.424,76.719
+Kesa	22.049,80.410;21.701,80.351;23.323,85.043
+Kesa Patti	26.076,82.094
+Kesa ki Dhani	27.811,75.358
+Kesab Dongri	18.723,81.723
+Kesabe	25.425,86.076
+Kesabguda	19.518,83.339
+Kesabhadra	18.886,83.302
+Kesabpur	22.143,88.077;24.784,87.854;22.968,88.263
+Kesada	19.025,83.474
+Kesadi	31.035,77.858
+Kesadriguntagrammam	16.597,81.791
+Kesaganahalli	12.910,75.744
+Kesage	13.492,75.706
+Kesagod	13.431,75.214;13.039,75.899
+Kesaguli	13.022,75.836
+Kesai Purwa	27.369,82.022
+Kesaibahal	21.915,84.390
+Kesaiguda	18.794,80.496
+Kesaikodi	13.923,74.588
+Kesaipali	21.475,83.520;21.155,83.429
+Kesakhapar	24.992,87.726
+Kesaki Hanchinala	15.522,76.498
+Kesakki	13.689,75.465
+Kesakore	13.395,75.195
+Kesal	20.113,81.087;20.884,80.702;22.891,85.264
+Kesala	26.909,75.563;18.751,83.216
+Kesala bodi	20.530,79.211
+Kesalabanda Tanda	17.542,79.631
+Kesalapur	20.486,79.367
+Kesalapura	15.159,75.953
+Kesalapuri	20.950,79.730
+Kesaldabari	20.801,80.416
+Kesaldabri	20.803,80.415;20.683,80.602
+Kesaldih	21.325,82.224
+Kesalhada	11.392,76.858
+Kesali	18.455,83.103
+Kesaliya Dhar	26.378,87.237
+Kesalmara	22.153,81.455
+Kesalpara	20.115,81.087
+Kesalpur	22.660,82.400;22.710,84.397
+Kesalpura	23.060,74.805
+Kesaltoli	22.629,84.273
+Kesalur	13.559,75.208
+Kesaluru	13.545,75.215;17.763,81.045
+Kesalwada	20.974,79.833;21.184,79.645;21.229,79.808;21.145,79.866;21.058,79.798;20.940,79.744;20.968,80.017;21.329,79.858;21.101,80.168
+Kesalwadatola	21.105,80.172
+Kesalwara	22.954,77.558;21.228,79.808;21.143,79.867;21.058,79.799;20.940,79.744;20.974,79.833;21.184,79.644;21.329,79.858;20.968,80.017
+Kesalwara Tola	21.333,79.859
+Kesamanenipalle	14.436,79.527
+Kesamanenipalli	14.436,79.528
+Kesamballi	12.956,78.348
+Kesampalli	14.710,79.040
+Kesampatti	10.151,78.298
+Kesamudram	17.690,79.897
+Kesamudramgittu	16.701,81.617
+Kesamura	21.342,83.299
+Kesanaguda	19.518,83.339
+Kesanakere	14.825,76.432
+Kesanakurru	16.640,82.166
+Kesanakurrupalem	16.626,82.176
+Kesanambalakkaranpatti	10.504,78.301
+Kesanapalle	16.213,80.081;16.406,81.892
+Kesanapalli	18.531,79.625
+Kesanavaripalem	15.893,80.717
+Kesanda	20.156,84.886
+Kesaneri	10.009,78.081
+Kesangha	24.438,84.645
+Kesangi	19.296,83.316;19.230,83.355
+Kesani	13.933,74.617;9.974,78.934
+Kesanivandlapalem	15.893,80.717
+Kesanivaripalem	16.003,80.709
+Kesanpur	21.486,85.042
+Kesanpuri	20.361,81.284
+Kesanupalle	16.584,79.740
+Kesanupalli	16.582,79.740
+Kesapali	21.734,83.368;21.374,83.996;21.209,84.021
+Kesapanhatti	15.997,74.806
+Kesapara	18.870,81.710
+Kesapatnam	19.450,79.672
+Kesapatnam Vagu	18.383,79.472
+Kesaphuli	24.825,87.492
+Kesapi	24.519,84.911
+Kesapireddiyur	11.849,77.809
+Kesappa Gudem	17.296,81.099
+Kesappagudem	17.305,81.119
+Kesapur	19.738,77.042;18.486,81.340;19.620,85.122;20.431,76.118;31.270,75.398;17.148,76.388;16.240,76.197;20.116,75.091;18.905,81.262;19.478,79.824
+Kesapur Bade	18.958,81.942
+Kesapur Chhote	18.948,81.938
+Kesapura	16.240,76.197;26.314,77.566
+Kesapuram	14.261,77.769;13.897,78.662;19.062,84.712;19.025,84.543;18.677,78.152;18.936,78.314;18.443,79.378;18.309,79.458
+Kesapuri	19.764,75.249;19.037,76.004;19.189,76.190
+Kesar	33.412,78.327;24.985,73.530;24.762,83.302;19.895,83.419
+Kesar Bagh	22.683,75.853
+Kesar Bigha	25.193,84.699
+Kesar Desar Boharana	27.884,73.481
+Kesar Desar Jatan	27.859,73.485
+Kesar Khera	26.556,81.213
+Kesar Nadi	21.383,78.865
+Kesar Nala	21.814,80.548
+Kesar Pada	21.448,74.048
+Kesar Pura	24.715,74.533
+Kesar Singh Wala	30.516,75.123
+Kesar Singhwala	30.517,75.124;30.373,74.800
+Kesara	24.517,81.820
+Kesarabhavi	16.019,76.135
+Kesaragadde	13.118,74.995
+Kesaragere	12.853,77.981
+Kesaraguli	12.329,77.878
+Kesaraguli Halla	12.284,78.014
+Kesarahalli	14.822,76.139
+Kesarahatti	15.506,76.495
+Kesarajawalaga	18.025,77.064
+Kesarakodagi	13.468,75.250
+Kesarakodi	13.926,74.590
+Kesarakone	15.720,76.940
+Kesarakoni	15.715,76.949
+Kesarakoppa	16.392,75.075
+Kesaralli	14.821,76.139;14.914,75.508;18.667,77.670
+Kesaram	17.475,77.835;17.133,78.174;18.632,78.327;17.312,78.160;17.523,78.962;17.764,77.880;17.105,79.620;17.751,81.512;18.704,79.572
+Kesarampally	18.640,79.842
+Kesaranhalli	12.967,78.206
+Kesaraopeta	18.296,83.843
+Kesarapadi	19.683,83.437
+Kesarapadu	17.565,82.544;19.682,83.436
+Kesarapalle	16.522,80.778
+Kesarapenta	16.130,76.199
+Kesarappatti	10.305,78.525
+Kesaratagi	17.278,76.849
+Kesaratti	16.613,76.282;16.174,76.484
+Kesaravaripalem	15.963,80.743
+Kesarbag	26.665,77.820
+Kesarbardi	22.537,75.690
+Kesarbera	23.511,85.399
+Kesarbhavi	16.019,76.135
+Kesarbud	21.837,84.229
+Kesarbudi	21.795,84.397
+Kesardesar	29.199,74.291;27.884,73.481
+Kesardiya	21.928,79.645
+Kesare	12.356,76.670;13.994,75.136;13.870,75.251;13.979,74.720
+Kesargadde	13.113,74.996
+Kesarganj	24.170,78.074
+Kesargaon	20.244,79.951
+Kesargarh	25.384,73.517
+Kesargavalga	17.700,76.466
+Kesargeri	12.853,77.981
+Kesarhatti	17.278,76.849
+Kesari	25.165,83.444;19.117,83.616;26.012,84.592;25.450,84.360
+Kesari Khera	26.657,81.019
+Kesari Nagar	26.809,80.878
+Kesaria	26.966,81.135;26.818,82.376;27.432,80.817;22.884,74.616;27.146,84.540
+Kesaria Kalan	26.232,81.398
+Kesaria Khurd	26.225,81.389
+Kesaribera	23.014,85.543
+Kesariguda	18.724,82.302;19.819,83.742
+Kesariguttahalli	13.714,77.610
+Kesarijodu	18.794,83.848
+Kesarike	13.297,75.706
+Kesarimadavu	13.291,77.137
+Kesarimangalam	11.542,77.725
+Kesaripadu	19.016,84.585
+Kesaripara	20.549,84.374
+Kesaripur	25.528,78.602;25.295,82.929;29.264,78.907;27.054,81.305
+Kesaripura	28.013,75.525;24.870,79.863
+Kesarivayuni Bodu	14.317,79.401
+Kesariya	20.804,70.941;23.530,75.308;26.352,84.871
+Kesariya Buddha Stupa	26.334,84.856
+Kesariya Nagla	27.107,77.702
+Kesariya Tal	25.274,80.471
+Kesariyur	11.052,78.209
+Kesarjhima	21.796,83.704
+Kesarkarwadi	16.822,73.755
+Kesarkere	12.491,76.031
+Kesarkhera	23.862,75.414
+Kesarkonda	13.532,75.098
+Kesarkop	15.736,74.810
+Kesarkoppa	13.708,75.682
+Kesarmane	14.778,74.280
+Kesarmau Kalan	27.108,80.916
+Kesarmau Khurd	27.111,80.915
+Kesaro	23.334,85.171
+Kesarolli	15.299,74.734
+Kesarpal	18.767,82.038
+Kesarpara Muwara	23.148,73.935
+Kesarpenti	16.173,76.077;16.138,76.200
+Kesarphaldia	23.057,74.094
+Kesarpunipanya	23.423,76.066
+Kesarpur	22.724,86.443;28.847,79.066;28.441,79.104;27.457,79.018;27.312,78.903;21.501,77.138;20.274,77.977;27.294,81.699;28.403,78.357;28.574,78.974;28.652,78.956;28.217,78.883;31.270,75.399;29.968,78.774;27.096,81.410;23.475,74.073;26.096,74.193;28.596,79.354;23.765,73.048;28.379,79.566;28.265,79.516;25.762,85.046;20.058,85.138
+Kesarpur Nipania	23.422,76.066
+Kesarpur Sahrai	28.836,79.733
+Kesarpura	23.609,75.383;23.928,76.415;23.065,74.797;23.295,75.765;25.994,74.314;26.000,74.467;25.774,74.317;25.909,74.712;25.546,75.064;25.507,75.869;25.298,75.092;25.515,74.309;24.313,76.015;25.104,75.246;24.027,73.728;25.738,75.434;25.764,74.183;25.731,74.378;24.764,74.615;24.080,74.444;26.058,74.295;26.096,74.193;26.161,74.451;26.254,74.876;25.631,74.192;26.160,74.850;26.068,75.210;26.338,74.319;26.310,74.548;25.093,74.019
+Kesarpuri	19.190,76.190
+Kesarra	26.163,87.686
+Kesarsingh	30.724,74.432
+Kesarsingh Ka Toda	26.328,70.444
+Kesarsingh ka Par	25.990,70.573
+Kesartoli	22.588,84.473
+Kesarua	25.756,83.454;22.099,81.900;25.807,84.094
+Kesarukatte	14.164,75.418
+Kesarukoppa	13.708,75.682
+Kesarumadu	13.291,77.137
+Kesarvale Spring	15.383,73.929
+Kesarwa	25.367,83.659;25.293,80.445;25.974,80.818
+Kesarwahi	20.105,79.814
+Kesarwala	30.328,78.106
+Kesarwara	27.262,81.191
+Kesath	25.421,84.241;24.365,85.310
+Kesauli	26.235,80.893;25.049,86.550
+Kesaur	24.634,84.421
+Kesaura	24.466,81.213;25.158,85.997
+Kesavabotlapalem	15.730,79.615
+Kesavadasapuram	8.530,76.938
+Kesavadasupalem	16.360,81.796
+Kesavagudem	18.914,80.754
+Kesavakuppam	13.387,79.395
+Kesavalalu	13.079,75.621
+Kesavambalakaranur	10.504,78.301
+Kesavanagaram	13.241,79.738
+Kesavanakatte	12.783,76.602
+Kesavanallattur	13.095,79.863
+Kesavanamane	14.135,74.946
+Kesavanankuppam	13.043,79.381
+Kesavanayakkanpalaiyam	12.184,79.896
+Kesavanayanipeta	15.109,77.813
+Kesavaneri	8.403,77.584;8.537,77.571
+Kesavanericheri	8.291,77.453
+Kesavankatte	14.063,75.458
+Kesavanpalli Tanda	16.796,79.077
+Kesavanpudur	8.312,77.438;8.119,77.419
+Kesavapalem	15.289,80.084
+Kesavapalle	18.588,83.300
+Kesavapatnam	17.882,80.913
+Kesavapur	17.588,78.689;16.751,77.860;18.080,79.254
+Kesavapura	14.019,74.772;14.142,76.216;12.782,76.140
+Kesavapuram	14.896,77.542;15.918,77.628;16.777,82.227;17.161,80.429;8.995,77.208;8.343,77.264;18.062,80.844;15.501,77.945;18.112,79.539;15.521,78.010;15.073,78.959;14.931,78.931;14.780,78.805;13.095,79.610;13.241,79.737;12.978,79.346;8.760,76.855
+Kesavapuri	15.924,80.600
+Kesavarajakuppam	13.387,79.395
+Kesavarajapuram Agraharam	13.362,79.355
+Kesavarajukuppam	13.293,79.531
+Kesavarajupuram	13.326,79.447
+Kesavaram	16.681,81.545;14.061,79.961;16.935,81.883;14.918,79.814;13.022,79.749;17.635,78.655;17.529,82.307;17.309,82.585;15.918,77.628
+Kesavarammanahandi	15.102,76.260
+Kesavarao Gutta	19.580,78.383
+Kesavaraopalli	16.991,78.022
+Kesavarappadu	15.847,80.252
+Kesavarayapuram	18.226,83.687
+Kesavarayunipalem	18.205,83.787
+Kesavasamudram	8.669,77.588
+Kesavattur	12.661,76.007
+Kesavatturu	12.661,76.007
+Kesave	13.446,75.647;13.574,75.383;13.660,75.536
+Kesavemane	13.867,75.050
+Kesavinakatte	14.063,75.458
+Kesavinamane	13.492,75.738;13.260,75.742;13.296,75.492
+Kesavinhaklu	13.240,75.604
+Kesavpatnam	19.347,78.494
+Kesavulunayunikottala	14.996,78.921
+Kesawala Nadi	17.388,76.324
+Kesawapur	16.804,79.659;17.235,79.997;17.588,78.690
+Kesawar	16.836,77.433
+Kesawaram	17.338,79.478
+Kesbahi	24.450,82.177
+Keschipri	24.763,87.694
+Kesda	21.963,81.110;21.609,81.814
+Kesdabri	21.718,82.185
+Kesedanga	24.090,87.952
+Kesepalle	14.746,77.796
+Keseri Kalan	27.686,79.619
+Keseri Khurd	27.687,79.628
+Keseruguri	27.639,95.459
+Keseruguri Gaon	27.642,95.462
+Kesganhalli	12.910,75.744
+Kesgara	23.917,85.941
+Kesgaria	25.022,87.403
+Kesgaria Pahar	25.020,87.387
+Kesgemane	13.299,75.553
+Kesgirwadi	18.507,77.068;18.948,77.028
+Kesgod	13.324,75.232
+Kesha	25.184,76.576
+Kesha Bangar	29.339,79.330
+Kesha Patnam	19.348,78.494
+Keshabapur	27.077,79.822
+Keshabchandrapur	21.398,84.896
+Keshabguda	18.819,82.858
+Keshabnagar	22.138,88.231;25.507,86.643
+Keshabopara	18.973,82.039
+Keshabpur	22.284,88.436;22.356,88.128;22.612,88.200
+Keshadhura	29.839,78.614
+Keshagani Tanda	16.736,78.952
+Keshaipally	18.223,78.177
+Keshaipet	18.223,78.177
+Keshakar	19.307,83.193
+Keshal	31.465,77.630
+Keshalaun	23.496,78.583
+Keshalingayapalle	14.761,78.760
+Keshampet	16.362,78.196
+Keshampeta	16.952,78.347
+Keshampur	26.535,79.472
+Keshampura	26.318,77.835
+Keshanaju	20.190,84.332
+Keshanpalle	18.532,79.626
+Keshanpuri	20.412,81.564
+Keshaopura	21.777,75.497
+Keshapanatti	15.997,74.806
+Keshapara	18.449,81.463
+Keshappatti	10.750,78.547
+Keshapur	18.949,81.936;19.498,84.882;18.546,80.098
+Keshapura	23.698,74.944
+Keshapuram	17.342,79.984
+Keshar	24.985,73.530;33.407,78.240
+Keshar Bigha	25.036,84.645
+Keshar Kheri	24.689,74.369;24.903,74.351
+Keshar Nadi	24.785,84.538
+Keshar ki Dhani	27.791,75.941
+Kesharda	22.329,86.690
+Keshardei Parbat	20.404,84.522
+Kesharganj	24.170,78.074
+Keshargarh	25.384,73.517
+Keshargarhi	27.568,77.964
+Keshargaria	22.586,85.934;22.615,85.991
+Keshari tola	20.088,80.283
+Kesharipur	25.296,82.928
+Keshariyabey	23.810,76.824
+Keshariyawad	24.093,74.355
+Kesharpur	21.501,77.139
+Kesharpura	23.771,74.076;23.461,74.062;23.470,73.770;23.273,75.451;25.522,75.153;25.292,74.253;25.259,74.431;24.965,75.336;25.190,74.436;25.009,74.554;24.215,74.804;24.319,74.457;26.018,74.455;26.160,74.850;26.068,75.209;26.310,74.548;26.752,75.998;23.340,74.177;25.382,74.050
+Kesharpura (sathana)	25.962,74.606
+Kesharpura Teli	22.645,75.120
+Kesharsingh	20.234,85.187
+Keshav Housing Society	18.465,73.849
+Keshav Kunj	20.897,77.745
+Keshav Nagar	18.532,73.938;28.742,77.767
+Keshav Shivani	20.043,76.292
+Keshavanagaram	17.957,79.398
+Keshavapalle	17.407,77.949
+Keshavapatnam	19.451,79.672
+Keshavapoor	18.443,79.377
+Keshavapur	17.701,79.500;18.080,79.253;18.257,79.889;18.547,80.095;13.373,77.838
+Keshavapura	14.142,76.216;12.782,76.138;13.821,75.293
+Keshavapuram	14.932,78.931;17.235,79.996;17.605,80.738;18.060,80.843
+Keshavara	13.387,77.823
+Keshavaram	17.306,82.584
+Keshavaraopeta	18.294,83.844
+Keshavarayanabandi	15.101,76.260
+Keshavganj	24.857,73.074
+Keshavgarh	26.233,78.842;25.061,78.673;24.300,78.343
+Keshavgiri	17.323,78.481
+Keshavguda	17.168,78.119
+Keshavnagar	20.084,76.880
+Keshavpalle Thanda	17.411,77.933
+Keshavpatnam	17.432,79.728
+Keshavpur	22.012,69.353;26.292,79.254;26.282,78.317;17.367,79.594;24.692,83.283;25.160,82.929;25.304,81.902
+Keshavpura	25.277,76.628;21.918,75.896
+Keshavpuram	29.462,75.105
+Keshavulunayanikottala	14.996,78.921
+Keshawala	29.173,79.123
+Keshawgarh	25.061,78.673
+Keshawpur	25.034,80.477
+Keshawpura	26.634,76.005
+Keshegaon	18.095,76.159;17.747,76.162
+Keshgawan	22.948,82.951;23.451,82.543
+Keshi	26.341,79.856
+Keshi Dera	21.459,84.109
+Keshiara	23.387,87.085
+Keshiari (community development block)	22.133,87.233
+Keshiary	22.117,87.234
+Keshinaik Thanda	18.248,77.847
+Keshipur	26.489,79.340;26.598,79.865
+Keshireddipalli	17.844,79.088
+Keshki	30.854,76.988
+Keshkund	19.082,81.461
+Keshkutul	18.965,81.048
+Keshla	21.747,82.673
+Keshla Nala	32.365,76.595
+Keshla-ka-Tibba	32.369,76.624
+Keshlaun	23.496,78.582
+Keshlon	24.380,77.771
+Keshloor	19.015,81.916
+Keshmi	23.866,86.178
+Keshna Bhavi	14.138,79.396
+Keshnaik Thanda	18.029,79.184
+Kesho Bas	27.361,78.222
+Kesho Bigha	24.989,84.193;24.941,84.898;24.774,84.922
+Kesho Bilas	25.734,75.299
+Kesho Chak	25.352,85.011;25.343,85.210;24.941,85.757
+Kesho Gaura	26.313,84.712
+Kesho Jot	27.112,81.863
+Kesho Kalal	32.081,75.480
+Kesho Kunda	27.432,81.517
+Kesho Kurha	26.784,83.188
+Kesho Nagalia	29.053,79.135
+Kesho Patti	26.438,83.253
+Keshobari	26.610,83.724
+Keshod	21.301,70.252;22.120,69.584
+Keshodih	25.152,84.211
+Keshoi	25.910,81.202
+Keshokhedi	23.515,77.420
+Keshokol	26.394,83.496
+Kesholi	24.738,76.784
+Keshon Nagla	27.806,77.873
+Keshonagar	19.890,78.976;25.283,75.962
+Keshonagar Abai	19.907,79.001
+Keshonagar Grant	27.027,82.453
+Keshonagri	28.848,79.128
+Keshonarayanpur	25.687,85.596
+Keshonpur	27.540,78.246
+Keshonpur Jofri	27.882,78.002
+Keshonpura	26.501,77.111;27.169,78.524
+Keshopatti	25.270,82.182;26.665,83.574;25.900,85.802
+Keshopharka	24.716,86.291
+Keshopur	23.030,76.591;24.488,77.926;24.078,78.075;25.120,87.189;28.036,76.523;32.080,75.401;27.829,79.216;27.987,79.394;27.883,79.265;27.086,79.373;27.656,79.745;26.900,79.209;24.326,76.993;27.369,78.296;27.578,77.813;27.073,78.779;27.944,79.554;27.861,79.605;27.884,79.727;25.316,83.223;25.201,83.053;25.138,83.139;25.723,83.380;25.407,83.280;25.268,83.255;25.227,83.429;25.255,83.693;25.467,83.782;25.904,80.737;25.887,80.897;25.799,82.363;25.959,82.467;25.759,82.730;25.736,81.441;25.352,82.454;25.496,82.713;25.668,82.787;24.926,83.883;29.229,78.540;26.291,81.797;25.983,81.020;25.904,81.152;27.179,80.774;28.890,78.528;28.366,78.702;26.046,81.799;26.131,81.936;27.698,82.075;27.025,82.018;26.649,82.100;26.667,82.228;26.467,82.089;26.088,82.169;26.836,82.259;26.629,82.312;26.409,82.488;26.792,82.531;26.531,82.556;26.438,82.658;26.059,82.506;26.926,82.917;26.295,82.993;26.400,82.992;26.139,82.975;25.917,81.678;26.762,83.217;26.470,83.199;26.255,83.226;25.649,83.743;25.449,81.674;27.149,80.506;26.070,81.486;25.667,84.719;25.515,84.670;25.474,84.520;25.350,84.510;28.714,79.375;28.456,79.342;28.513,79.854;25.675,84.087;24.843,84.496;26.301,86.055;25.306,86.488;25.604,86.908;24.699,84.787;25.227,87.305;25.955,85.131;25.883,85.119;25.233,85.172;25.960,85.371;25.289,85.337;25.938,85.575;25.421,87.732;25.352,86.529;24.829,86.340
+Keshopur Beni	26.947,79.075
+Keshopur Bhindi	28.550,78.439
+Keshopur Chak	24.490,77.929
+Keshopur Gurela	27.832,80.813
+Keshopur Jadaunpur	26.760,79.073
+Keshopur Kalan	26.787,79.099
+Keshopur Pachpokhra	26.587,82.618
+Keshopur Rahan	26.892,79.098
+Keshopur Sultanpur	26.087,83.696
+Keshopura	25.767,76.129;25.753,76.287;25.513,75.749;25.604,76.399;26.303,78.589;29.448,74.857;29.442,77.118;31.264,74.580
+Keshorai Patan	25.293,75.939
+Keshoraipatan	25.292,75.940
+Keshoraipur	25.391,82.308;25.266,82.328
+Keshoraipur Khewatmai	25.636,81.187
+Keshori (Raiyyatwari)	20.684,79.940
+Keshori Kha.	20.696,79.938
+Keshori-Kaneri	20.740,80.126
+Keshotola	20.962,80.606
+Keshowala	30.312,77.918
+Keshpally	18.686,78.272
+Keshpally Thanda	18.674,78.274
+Keshpur	22.558,87.462
+Keshpura	25.199,74.434;24.555,74.793;24.900,75.826;26.624,77.295;27.315,78.509
+Keshra	26.606,82.529
+Keshrawan	27.062,80.916
+Keshri Singh	27.066,81.767
+Keshri ka Dera	25.943,80.161
+Keshriganj	25.086,78.750
+Keshripali	21.117,83.843
+Keshripura	28.015,75.522
+Keshrisingh Ka Pura	26.614,77.166
+Keshriyabeh	23.810,76.824
+Keshrol	21.711,72.784
+Keshrora	25.794,86.111
+Kesht	29.857,78.432
+Keshta	29.857,78.430
+Keshtara	21.788,81.705
+Keshtopur	22.597,88.434
+Keshu Nagli	28.982,78.929
+Keshuapur	25.240,82.497
+Keshubari	30.029,78.333
+Keshula	26.331,71.814
+Keshupur	31.759,75.761;26.322,81.642;26.361,81.698
+Keshupur Paharwa	27.148,81.931
+Keshupura	31.264,74.583;26.585,76.136
+Keshvalli	14.631,74.514
+Keshvapur	15.362,75.146
+Keshwa	25.416,84.410
+Keshwa Jot	27.272,82.517
+Keshwakhera	26.425,79.811
+Keshwakhor	26.778,83.140
+Keshwan	33.305,75.681
+Keshwan Nadi	33.285,75.683
+Keshwana	25.372,72.495
+Keshwana Gujar	27.818,76.220
+Keshwana Rajput	27.831,76.229
+Keshwapar	26.470,83.327
+Keshwapur	18.051,79.765;18.112,79.538;25.552,81.262;27.497,81.527;27.639,81.758;27.612,81.918;27.286,81.788;27.456,81.992;27.891,81.472
+Keshwapur Kalan	27.946,81.083
+Keshwapur Khurd	27.952,81.075
+Keshwar	18.004,77.672
+Keshwara	16.836,77.433;17.334,77.278
+Keshwara Tanda	16.820,77.420
+Keshwarbigha	24.663,84.382
+Keshwari	24.188,85.841
+Keshwarpur	25.364,84.619
+Keshya Thanda	16.821,79.584
+Kesi La	33.920,76.754
+Kesi Nagla	27.966,77.912
+Kesia	22.668,70.394
+Kesiatoli	24.002,86.144
+Kesidih	22.842,84.617
+Kesili	22.257,88.299
+Kesinayanipalle	15.079,78.170
+Kesinenipalle	15.905,79.334
+Kesinenivaripalem	15.622,80.078
+Kesinga	20.190,83.220
+Kesingadde	14.618,74.698
+Kesingan	11.175,79.583
+Kesingi	19.296,83.316;19.230,83.355
+Kesinmane	13.771,74.979
+Kesipara	23.006,84.633
+Kesipur	26.736,82.061
+Kesipuram	18.758,84.352
+Kesireddigaripalle	13.916,78.443
+Kesireddipalle	16.813,80.444
+Kesiria Salempur	26.282,81.442
+Kesiya	22.051,77.741
+Keskadanga	19.297,83.308
+Keskal	20.083,81.588
+Keskani	23.459,85.128
+Keskapadu	19.129,83.225
+Keskapuri	19.129,83.225
+Keskarwadi	17.736,75.143
+Keskarwasti	18.319,74.889
+Keskata	26.159,86.688
+Keskonga	19.958,81.931
+Kesla	22.475,77.840;22.798,78.491;22.818,78.631;22.079,79.679;22.296,82.628;21.785,82.177;23.054,78.971;22.012,82.865;21.968,82.063;21.585,82.146;21.328,82.104;21.464,82.048;21.804,81.744;19.626,78.664;22.803,82.120;22.409,82.816;21.852,82.397;21.747,82.673;20.799,80.768;20.636,80.914;21.400,81.933;21.831,83.410;21.336,84.981
+Kesla Guda	19.463,78.790;19.500,78.649
+Kesla Khurd	22.644,77.899
+Kesla Nadi	20.678,81.073
+Keslabodi	20.530,79.211
+Keslahala	26.909,75.563
+Keslai	22.067,79.860;22.053,80.380
+Keslaiwara	21.743,80.311
+Keslapar	20.570,79.140
+Keslapur	19.486,78.627;20.691,79.121;20.767,78.695;20.667,78.607;21.151,79.387;20.486,79.366;19.911,78.873;19.358,79.308;19.256,79.585
+Keslapur Khurd	19.503,78.643
+Keslawa	21.255,82.966
+Kesli	23.419,78.806;23.167,78.207;23.059,78.979;23.623,79.297;22.792,79.268;22.941,79.460;23.394,78.205;21.223,80.925;22.259,81.385;22.148,81.452;22.115,81.512;22.015,81.585;21.935,81.413;21.618,81.882;21.653,81.959;26.501,85.958
+Kesloga	20.998,84.049
+Keslon	23.524,78.518;23.570,78.508;24.380,77.774
+Kesmarda	22.449,81.187
+Kesmudarpara	20.119,81.105
+Kesna	22.123,85.830;22.055,85.873
+Kesnand	18.573,74.022
+Kesnir	20.118,80.389
+Keso Chak	32.565,74.923
+Keso Nadi	24.304,85.763
+Kesobati	24.899,87.832
+Kesobilas	25.734,75.299
+Kesoda	24.451,75.879
+Kesodar	20.621,82.097
+Kesodih	24.040,85.681;24.196,86.032
+Kesoli	24.875,76.191
+Kesoni	23.161,75.876
+Kesooli	24.843,73.743
+Kesoori	24.799,71.525
+Kesopur	24.942,77.854;24.077,78.075;26.335,81.765
+Kesorai	27.187,78.805
+Kesori	20.915,80.411;20.975,79.518;21.111,79.341;20.740,80.123
+Kesoringhji ki Bhagal	24.596,74.521
+Kesotanr	24.258,86.264;24.210,86.353
+Kesotola	21.569,80.399
+Kespa	25.040,84.855
+Kespadar	19.897,83.396
+Kespang	21.737,85.582
+Kespania	20.021,85.151
+Kesra	27.186,77.095;27.117,76.925;20.985,81.610;21.567,82.862;28.969,78.218;22.839,84.091;22.848,84.341;21.581,85.424;24.037,85.609
+Kesra Dhani	29.875,74.022
+Kesra Gara	22.490,84.593
+Kesra Pahar	23.623,84.273
+Kesrai	26.897,82.593
+Kesrajpalli	17.044,79.316
+Kesrajpur	20.300,82.613
+Kesrala	14.480,74.713
+Kesrali	18.666,77.671
+Kesrani	13.410,75.063
+Kesranikop	14.495,74.673
+Kesrarhi	25.000,84.358
+Kesrari Gidha	26.768,83.961
+Kesratal	21.265,83.086
+Kesratoli	23.017,84.341;22.848,84.076
+Kesraura Kalan	24.593,83.675
+Kesraura Khurd	24.607,83.695
+Kesrawandih	25.954,85.314
+Kesre	13.950,74.962
+Kesrhalli	14.915,75.508
+Kesri	24.345,87.073;27.104,76.928;30.233,76.906;27.034,78.600;26.852,83.016
+Kesri Bigha	25.076,85.404
+Kesri Khera	26.418,80.946;26.543,81.164;26.537,81.196
+Kesri Purwa	27.745,81.394
+Kesriabad	24.102,74.349
+Kesriatal	18.981,82.902
+Kesrid Ka Phata	22.490,74.393
+Kesrinagar	27.057,82.578
+Kesripahar	24.711,87.521
+Kesripali	21.117,83.843
+Kesripur	28.002,77.730;26.666,79.949;27.003,79.094;27.028,79.234;27.173,80.922;27.217,80.878;27.192,80.691;27.100,80.658;27.083,80.626;27.031,80.656;27.305,81.294;27.458,80.507;27.419,80.563
+Kesripura	22.971,75.821
+Kesrisingh Pura	26.845,75.489
+Kesrisinghpur	29.947,73.620
+Kesritola	20.761,80.780;21.222,82.763;25.949,85.007
+Kesriya Purwa	25.412,80.381
+Kesro	24.850,87.732
+Kesroli	27.549,76.714
+Kesroli Ka Bas	27.551,76.720
+Kesru Dharampur	24.854,84.940
+Kesrua Nala	27.468,79.930
+Kesse Bagang	27.781,93.203
+Kesta	29.694,79.586
+Kestara	24.424,87.865;21.690,81.361;22.057,81.574
+Kestarpur	22.162,81.692
+Kesti	16.319,74.509
+Kestpara	20.080,85.191
+Kestra	21.803,81.717
+Kestur	13.304,77.485;13.685,75.183;12.459,76.301;12.236,77.522
+Kestur Betta	12.260,77.520
+Kestur Koppal	12.466,76.301
+Kesturu	12.692,77.059;13.304,77.485;13.505,77.075;12.095,77.021
+Kesturu Koppalu	12.466,76.302
+Kesuari	25.094,84.326
+Kesubilas	25.204,75.331
+Kesuladapalli	18.633,79.285
+Kesuli	25.386,73.553
+Kesumdih	22.699,85.884
+Kesun	22.001,76.321
+Kesunda	24.459,74.807
+Kesupal	14.330,74.523
+Kesupur	30.305,76.905
+Kesupura	26.875,75.706
+Kesur	22.768,75.413
+Kesura	24.001,85.430
+Kesurbeda	20.050,81.308
+Kesurbera	20.053,81.303
+Kesuri Ka Goliya	24.779,71.515
+Kesurli	20.121,79.092;20.005,78.999
+Kesuru	19.682,83.437
+Kesuvinakatte	12.783,76.602
+Kesuwa	24.711,72.418
+Kesuwon ki Basti	26.944,70.559
+Kesvarayampettai	12.429,79.819
+Keswa	24.671,83.596;21.058,82.156;24.363,84.556
+Keswa Muwara	23.142,73.220
+Keswahi	24.450,83.987
+Keswal	23.474,76.060
+Keswan	21.855,72.715
+Keswapur	17.839,78.934
+Keswapuram	17.701,79.500
+Keswar	27.133,82.762;27.047,82.967
+Keswara	26.874,82.789
+Keswari	23.731,85.887
+Keswvadra	18.886,83.302
+Ket	30.488,78.917
+Ket Ghufam Singh	26.015,81.586
+Ketaganahalli	12.813,77.391;12.899,78.216;13.315,78.228
+Ketaganicheruvu	13.930,77.549
+Ketahalli	12.187,76.904;11.922,76.794
+Ketai Dongar	18.521,73.424
+Ketaki	24.623,84.459
+Ketakipatana	19.893,85.816
+Ketalbera	22.943,85.880
+Ketalugurha	19.074,83.802
+Ketamma Parvatam	18.061,82.722
+Ketampalem	18.132,82.843
+Ketamukkala	16.288,80.043
+Ketamukkala Agraharam	16.289,80.042
+Ketanagiri	17.383,82.243
+Ketanahalli	12.925,76.179
+Ketanapur	11.963,76.798
+Ketanayakanahalli	13.468,77.984
+Ketang	21.507,85.872
+Ketani	24.116,78.147
+Ketanpalli	19.058,79.848
+Ketanpur	26.263,80.891
+Ketapaju	20.535,84.052
+Ketapar	21.185,78.898
+Ketar	24.472,83.555;24.690,83.300
+Ketarajupalle	16.729,81.845;14.107,79.230
+Ketarazupalli	14.107,79.230
+Ketareddipalle	14.046,78.819
+Ketaribai	24.364,84.832
+Ketarivaripalli	13.750,79.058
+Ketat Kalan	24.219,83.910
+Ketat Khurd	24.215,83.911
+Ketauli Ka Pura	26.222,77.580
+Ketavar	9.692,78.940
+Ketavaram	17.058,81.109;17.105,81.371;16.646,79.969;15.741,78.157
+Ketavaripalem	16.583,81.666
+Ketchan kinaru	11.250,77.026
+Ketekbera	24.952,87.692
+Ketela	25.338,73.781
+Ketelpura	26.765,77.574
+Ketemera	19.299,83.970
+Ketenahalli	13.535,77.693
+Ketepalli	13.850,77.432;16.593,79.002;16.856,78.959
+Keterahalli	13.535,77.693
+Ketetong (Singpho Village)	27.340,95.708
+Ketetong Market	27.337,95.702
+Ketganhalli	12.899,78.216
+Keth	28.827,94.244
+Ketha	28.431,94.061
+Kethaganahalli	13.315,78.228
+Kethaganicheruvu	13.930,77.549
+Kethagudipi	15.687,79.282
+Kethagudipipipalem	15.680,79.287
+Kethai	24.589,77.493
+Kethalli	11.923,76.794
+Kethan	32.510,76.112
+Kethan Nadi	24.357,78.145
+Kethanakonda	16.623,80.453
+Kethanur	10.916,77.266;10.824,79.371
+Kethapur	26.073,82.121
+Kethar	32.980,74.387;22.836,84.272
+Ketharimangalam	10.881,79.671
+Kethauli	26.090,82.247
+Kethavaram	15.742,78.157;14.719,78.687
+Kethavaripalem	16.701,81.666
+Kethaveeruni Padu	16.731,80.284
+Kethawan	26.013,81.786
+Kethe Hole	12.757,75.873
+Kethenahalli	13.850,77.432
+Kethepalle	16.198,78.155;17.163,79.507
+Kethepalli	17.163,79.507
+Kethi Reddypally	16.918,78.184
+Kethini	19.460,79.902
+Kethireddygudem	16.844,79.682
+Kethireddypally	17.274,78.224
+Kethlay	23.399,76.540
+Kethoda	25.823,76.530;26.377,78.581
+Kethooda	25.762,76.084;25.250,75.735
+Kethooni	24.760,76.320
+Kethora	24.117,78.119
+Kethorai	11.352,76.746
+Kethori	25.175,76.009
+Kethra Nadi	24.143,86.173
+Kethuda	25.250,75.735
+Kethuli	24.636,75.813
+Kethumaranahalli	13.381,75.976
+Kethumatmaharajapuram	13.384,79.455
+Kethuni	24.760,76.320
+Kethvanahatya	16.471,79.010
+Kethwara	28.682,77.261
+Keti	32.937,74.367;32.517,75.382
+Keti Khad	32.518,75.364
+Ketiganhalli	12.813,77.391
+Ketika Railway colony	23.314,86.370
+Ketireddipalle	13.910,78.942
+Ketireddipalli	16.918,78.184
+Ketireddivaripalle	13.915,78.443
+Ketka	22.783,84.937
+Ketkahni	25.300,83.377
+Ketkawale	18.260,73.938
+Ketki Nadi	22.881,79.130
+Ketkibari	26.235,88.816
+Ketkipada	19.257,72.873
+Ketli Viran	31.919,74.965
+Ketma	24.096,83.503;22.761,82.636
+Ketmaranhalli	13.001,77.552
+Ketni	19.691,79.832;19.609,79.868;19.461,79.902
+Keto-oo-Gal	33.002,75.619
+Ketoghan	22.980,78.420
+Ketohalli	12.908,77.404;12.753,77.337
+Keton	26.006,86.789
+Ketoo Kalan	26.520,72.455
+Ketpah	34.024,75.722
+Ketra	32.906,76.183;24.641,85.255
+Ketreddipalli	17.274,78.224
+Ketri	24.476,83.552
+Ketru Nawada	24.842,86.328
+Ketrusingha	24.358,85.801
+Ketsari	31.178,77.663;31.195,77.773
+Ketta Jhor	20.126,84.101
+Kettampalaiyam	11.138,77.345
+Kettampatti	10.833,77.976
+Kettanamalli	13.379,80.095
+Kettanayakkanur	11.511,77.545
+Kettandapatti	12.620,78.569
+Kettannapalle	14.165,78.157
+Kettanur	10.915,77.265;10.824,79.371
+Kettavalu	12.639,76.129
+Kettavilai	8.364,77.960
+Kettayakavundanpatti	10.272,77.883
+Kettepalli	16.198,78.155
+Ketti	11.400,76.700;11.381,76.733
+Ketti Kerada	11.376,76.715
+Ketti Odayaratty	11.358,76.739
+Ketti Palada	11.355,76.731
+Ketti Shortcut	11.382,76.739
+Ketti Valley	11.380,76.731
+Ketti Valley View	11.388,76.715
+Kettichinampatty	10.753,78.349
+Kettithorai	11.352,76.746
+Kettiyapatti	10.503,78.012
+Kettunayakkanpatti	9.548,78.214
+Kettur	18.288,74.955;12.986,78.211
+Ketu	31.372,77.736
+Ketu Barabas	26.533,72.450
+Ketua	24.311,85.162
+Ketugonahalli	13.423,77.308
+Ketugram	23.701,88.047
+Ketuhalli	13.237,77.165
+Ketuka Bikram	25.966,85.003
+Ketuka Lachchhi	25.956,84.978
+Ketuka Nandan	25.959,84.981
+Ketukhal	29.911,78.663
+Ketuli	29.570,79.484
+Ketulnar	19.038,80.835;18.906,81.158
+Ketumalmaharajupuram	13.384,79.455
+Ketunayakkampatti	12.234,78.600
+Ketupura	12.299,76.889
+Ketur	18.271,74.968
+Ketur Dongri	18.954,81.098
+Ketura	19.066,75.632
+Ketureddippatti	12.021,78.302
+Keturi	24.703,84.776
+Ketvalli	12.753,77.337
+Ketwan	32.139,75.804
+Keu	27.873,74.069
+Keudadar	21.137,82.689
+Keukheri	23.084,76.760
+Keular	13.211,79.776
+Keuling	32.199,78.075
+Keunda	33.120,75.549
+Keunddanr	22.786,84.308
+Keundkhamand	22.777,84.247
+Keundpani	22.762,84.110
+Keunta	24.742,82.800
+Keur	32.278,76.582;25.056,85.182
+Keutaberni	21.282,84.682
+Keutaguda	19.304,83.461
+Keutakhandi	20.576,86.229
+Keutamunda	21.224,85.147
+Keutan Purwa	27.163,82.790
+Keutanaguan	20.854,86.206
+Keutia	22.839,88.422
+Keutibahal	21.108,84.202
+Keutiberni	21.251,84.666
+Keutipali	21.184,83.455;20.763,84.063
+Keutkandia	20.585,86.300
+Keutnibahal	20.975,83.119
+Kev Khedi	23.084,76.760
+Kevadia	21.295,73.147
+Kevadipada	20.929,74.080
+Kevadiya	21.884,73.698
+Kevadua	25.249,75.502
+Kevalari	23.129,78.557;23.956,79.106;23.711,79.583;23.192,79.549
+Kevati	24.807,81.462
+Kevati Kund	24.817,81.453
+Kevati Kund Falls	24.833,81.450
+Kevatiguda	19.296,83.374
+Kevda	21.255,74.550
+Kevdamovhi	21.541,74.052
+Kevdi	20.710,70.917;21.500,73.450;21.613,74.018
+Kevdi Pada	21.257,74.178
+Kevdipada	21.258,74.178;20.883,73.949
+Kevlai	24.533,79.293
+Kevlajhir	22.107,77.862;22.453,77.644
+Kevlari	22.093,77.069;22.324,77.801;22.086,78.039;22.175,79.185;22.645,78.693;23.621,78.697;23.352,79.362;25.725,78.503;22.219,78.647;23.571,79.481;22.617,79.153;25.770,78.779;22.336,79.371
+Kevlari Kalan	23.451,78.702
+Kevlari Khurd	23.455,78.692
+Kevlari Nadi	23.737,78.277
+Kevlarijagannath	22.333,79.275
+Kevnale	17.954,73.555
+Kevra Nadi	24.215,79.639
+Kevtan Nadi	24.042,78.036
+Kevtan ka Purwa	25.229,80.642
+Kevtanatola	23.515,78.774
+Kevtintola	20.342,81.295
+Kevudel	13.171,75.144
+Kevuripatti	9.895,78.558;9.518,78.516
+Kewa	33.135,75.923;25.039,83.536;21.934,82.690
+Kewa Tola	21.966,80.114
+Kewachhi	21.937,82.050
+Kewad	18.029,75.585
+Kewada	20.403,79.500;25.363,74.669
+Kewadigudem	17.252,78.846
+Kewahia Pura	27.035,82.582
+Kewai	25.943,80.553;25.881,80.755;25.114,85.202;25.332,85.353;25.211,85.442
+Kewai Nala	25.229,81.142
+Kewaia	21.967,81.851
+Kewaidih	25.215,85.445
+Kewaitola	25.349,84.208
+Kewak	32.466,77.144
+Kewal	33.360,74.638;29.866,75.045;24.718,83.346;24.390,83.371;24.357,83.331;24.234,83.359;24.277,83.933;24.067,83.933;24.462,84.284;24.395,84.497;25.163,85.599;24.697,85.040;24.687,85.172;24.573,85.296;25.618,86.194;24.328,84.798;24.286,84.772;24.801,86.255;24.652,86.496
+Kewal Bigha	25.145,85.744;24.932,85.652;25.419,85.608
+Kewal Chak	26.671,83.567
+Kewal Chhapra	26.906,83.951
+Kewal Khas	24.271,85.003
+Kewal Kurha	24.608,85.320
+Kewal Purwa	27.595,81.191
+Kewal ki Mandaiyan	28.042,78.657
+Kewala	24.550,85.199
+Kewala Dev Mandir	27.166,77.527
+Kewalajhir	22.963,77.986
+Kewaldah Takia	26.768,83.354
+Kewaldham Colony	25.285,82.999
+Kewaldhari	26.123,84.776
+Kewaldih	24.266,84.520
+Kewalgaon	30.667,78.117
+Kewalgarhi	27.512,78.049
+Kewalhatola	24.548,84.341
+Kewali	22.114,82.978;24.206,83.707;24.753,82.811;25.044,85.916;24.830,84.956;25.382,85.066;25.152,85.103;23.318,85.407;24.857,85.808;24.762,86.288
+Kewalia	27.509,81.257;24.336,84.546;24.343,84.592
+Kewaliatola	24.417,84.893
+Kewalnainpur	25.982,81.272
+Kewalpur	27.520,79.862;25.129,82.273;27.543,81.865;27.648,81.926;28.279,78.383;27.771,82.151;27.390,82.086;27.174,82.011;27.374,82.284;27.426,82.441;27.574,80.952;27.741,81.331;26.010,81.288;26.012,81.349;26.009,81.506;28.697,79.255;25.212,85.609
+Kewalpura	24.958,75.170;24.456,83.894
+Kewalpuri	29.691,78.116
+Kewalpurwa	27.890,80.930
+Kewalrampur Chilauwa	27.590,79.693
+Kewaltanr	23.769,84.095
+Kewaltola	24.451,83.450;24.465,83.682
+Kewaltoli	24.512,84.297
+Kewan	26.411,86.178;25.034,87.183
+Kewan Chak	25.116,87.191
+Kewanchi	21.792,81.523
+Kewandapur	27.203,82.174
+Kewandapur Goshain	27.201,82.175
+Kewandtoli	22.818,84.658;22.801,84.830
+Kewani	25.850,84.853
+Kewani Nadi	27.460,81.190
+Kewantarhi	24.902,83.957
+Kewar	30.113,79.496;32.492,75.334;22.625,81.210
+Kewar ka Dera	25.755,80.242
+Kewara	20.402,79.494
+Kewari	26.909,81.106;25.043,85.182
+Kewari Kalan	25.914,84.897
+Kewari Parmanand	26.532,82.326
+Kewari Sripal	26.533,82.318
+Kewaria	23.639,74.133
+Kewariadahtola	24.366,84.400
+Kewariya	25.249,75.501;24.719,75.083
+Kewarkata	22.637,84.844
+Kewarpet	20.402,79.501
+Kewars	30.113,78.775;30.024,78.788
+Kewas	24.968,73.901
+Kewas Nizamat	25.826,85.861
+Kewat	27.204,83.723;26.444,83.653
+Kewat Dera	25.850,80.407
+Kewat Kachh	26.645,83.372
+Kewat Nawagaon	20.948,81.139
+Kewat Para	19.186,81.977
+Kewat Purwa	25.018,80.238;25.991,80.268;25.566,80.283;25.515,80.321;27.025,82.484;26.907,82.441;26.971,82.858
+Kewata	24.593,83.045
+Kewatar	25.082,84.990
+Kewatbar	23.974,84.172
+Kewatdihi	21.664,84.056
+Kewatgawan	25.968,86.980;25.801,86.323
+Kewathar	25.805,86.209
+Kewatia	26.131,82.907;26.195,82.912;26.158,82.942
+Kewatiya	25.376,84.117;25.336,84.295
+Kewatli Nankar	27.140,82.606
+Kewatmai	25.552,81.245
+Kewatna	26.279,86.406
+Kewatpara	19.115,82.065
+Kewatpur	26.235,82.644
+Kewatpura	25.996,82.567;25.889,82.705;25.976,82.709
+Kewatra	25.469,80.329;25.627,80.637;25.906,80.054;25.999,80.221
+Kewattola	20.589,80.848
+Kewattoli	23.612,85.694;23.062,84.984
+Kewdakhedi	23.435,76.584
+Kewetheza	25.527,94.256
+Kewi	31.369,77.351
+Kewla	31.041,78.057;25.059,85.100
+Kewla Kalan	24.402,84.352
+Kewla Khurd	24.410,84.361
+Kewlapur	27.196,84.595
+Kewlarha	23.782,80.027
+Kewlari	22.153,78.938;22.663,79.965
+Kewra	25.065,76.318;24.603,80.759
+Kewrakheri	23.435,76.584
+Kewrapara	22.284,81.937
+Kewrhi	25.136,83.697;25.087,83.793
+Kewta Nadi	24.206,85.304
+Kewta Para	19.211,82.072
+Kewtabir	25.222,82.670
+Kewtakhaliya Nala	21.723,76.179
+Kewtalia	26.105,84.086
+Kewtan	24.992,81.948
+Kewtan Purwa	26.938,82.016
+Kewtan ka Purwa	25.932,80.523;25.234,81.460
+Kewtapara	19.754,81.217
+Kewtatanr	24.589,86.052
+Kewtehiya	27.014,82.482
+Kewti	19.647,81.632;20.230,81.088
+Kewtia	23.506,85.199
+Kewtra	25.843,80.325;25.982,80.429
+Key	32.292,78.012
+Keya	27.885,93.461
+Keyakona	22.237,88.310
+Keyal	32.626,75.481
+Keyal ki Toparia	25.623,78.475
+Keyang	27.730,93.130;28.161,93.754
+Keyarka	30.531,77.769
+Keyat Khanda	22.274,88.206
+Keylang	32.572,77.028
+Keyttimondimalai	11.479,76.980
+Keyyuru	12.689,75.288
+Kezha Kadambur	11.242,79.535
+Kezhanattam	13.302,79.543
+Kezhariyur	11.490,75.695
+Kezhen Peak	35.926,76.174
+Kezhuvamkulam	9.669,76.646
+Kezo Town	25.643,94.200
+Kezocha	25.601,94.194
+kedrakaborigi	18.841,83.215
+kedwala	30.419,78.173
+keelaathalaiyur	10.878,79.660
+keelacheri	10.565,79.607
+keelaiyur	10.616,79.769
+keelakadu	10.258,79.247;10.300,79.221;10.545,79.848
+keelakudiyiruppu	11.254,79.378
+keelakuruchipatty	10.436,78.560
+keelanarikudi	10.597,79.609
+keelapanangudy	10.859,79.644
+keelasakdamangalam	10.905,79.673
+keelavaliyampatty	10.765,78.530
+keelaveli	10.751,79.810
+keelpathi	11.099,79.523
+keeraiyur	11.030,78.122
+keerankadu	11.477,77.985
+keezhaerunkatur	10.739,79.567
+kel	30.982,77.303
+kelaillupur	10.741,79.724
+kelani	29.898,79.267
+kelasha nager	24.680,71.646
+keluthiyur	11.082,79.506
+kemargaon	30.388,78.385
+kemarsaur	30.495,78.615
+kembanur	11.243,76.900
+kempty	30.490,78.042
+ken	30.762,77.255
+kendanda	30.318,78.214
+kendu.guda	18.563,82.274
+kenduguda	18.592,82.193
+keota	23.677,78.059
+keri	33.185,74.471
+kerwa dam	23.167,77.373
+kesadi	31.035,77.858
+kesara	18.820,83.881
+keshta	29.693,79.585
+kesiya	22.046,77.739
+ketsari	31.195,77.772
+kewars	30.024,78.785;30.112,78.772

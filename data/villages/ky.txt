@@ -1,0 +1,201 @@
+KY III	33.725,77.550
+KY IV South Summit	33.734,77.545
+Kyabdo Rang(Pt 6130)	31.563,78.569
+Kyadagi	14.352,74.760
+Kyadagikoppa	14.714,74.992
+Kyadgepur	13.951,74.969
+Kyadgeri	16.232,76.956
+Kyadgi	14.353,74.760
+Kyadgihotla	14.848,74.777
+Kyadgira	17.252,77.433
+Kyadigakunta	14.374,77.432
+Kyadigehalli	14.198,74.798;13.670,75.949
+Kyadigekoppa	14.366,75.234
+Kyadigere	14.173,76.476;13.755,76.272;13.663,76.058
+Kyadigeri	16.232,76.955;16.011,75.895
+Kyadigibailu	13.707,75.174
+Kyadigihalu	15.407,76.820
+Kyadigunte	14.199,76.977;13.925,76.914;14.155,77.373
+Kyadiguppa	15.899,76.167
+Kyadikop	14.623,74.998
+Kyadikoppa	14.366,75.234;14.180,75.126;14.026,75.300
+Kyaga	33.057,77.120
+Kyagar	34.639,77.614
+Kyagarnin La	33.147,78.292
+Kyalakonda	15.074,75.265
+Kyalanur	13.259,77.983
+Kyalanuru	13.257,77.983
+Kyalasanahalli	13.056,77.659
+Kyalasanhalli	13.057,77.659
+Kyalbok	33.237,77.110
+Kyali Gad	31.450,77.555
+Kyalkond	15.075,75.264
+Kyamanhalli	12.973,75.716
+Kyamar La Pass	33.531,77.896
+Kyamasandra	13.105,76.613
+Kyamayur La	33.136,78.063
+Kyamb	16.210,76.756
+Kyamdo	28.373,93.895
+Kyamenahalli	13.518,77.296
+Kyamipura	26.708,78.758
+Kyampuram	13.904,77.307
+Kyamunda	19.203,83.532
+Kyan	30.679,78.290
+Kyana	30.645,77.595;12.831,75.829
+Kyanahalli	12.899,75.750
+Kyangdom	32.789,78.310
+Kyangnosa La	27.383,88.717
+Kyangsala	27.367,88.713
+Kyangu	18.616,82.129;18.639,82.503
+Kyanhalli	12.886,75.753
+Kyank	30.597,77.600
+Kyanse La	32.881,78.530
+Kyantu	30.561,77.529
+Kyapa	15.322,78.276
+Kyapadu	19.239,83.274
+Kyapanhalli	13.322,77.634
+Kyapsang Tardad	34.338,79.051
+Kyar	31.015,77.585;31.495,77.760;31.016,77.430;31.006,77.469;30.734,77.581;30.979,77.386
+Kyar Charnan	26.022,72.195
+Kyara	24.557,73.188;27.277,76.261;30.626,77.819;30.201,78.453;30.712,77.276;30.406,78.218;31.965,76.430
+Kyara Dogri	31.154,77.769
+Kyarakatti	14.655,76.007
+Kyarakoppa	15.440,74.935
+Kyarapani	22.804,76.652
+Kyard	29.955,78.631
+Kyarda	30.578,78.357;30.525,78.304;30.685,78.338
+Kyarda Kalan	26.786,77.023;26.061,76.698
+Kyarda Ke Tapre	25.865,76.502
+Kyarda Khurd	25.865,76.503;26.774,77.012
+Kyari	24.490,72.883;30.711,77.684;30.663,77.568;30.568,77.574;30.734,77.984;30.591,77.989;31.148,77.550;31.044,77.281;31.174,77.044;30.667,78.245;30.541,78.111;30.469,78.310;30.327,78.486;30.543,78.421;30.579,78.255;24.689,73.152;30.574,77.268
+Kyari Bas	30.817,77.407
+Kyari ka Khala	30.546,77.573
+Kyari(002)	30.495,78.500
+Kyariga	30.653,77.372
+Kyarik	30.599,77.603
+Kyariya	24.550,72.604;24.498,72.741;24.469,73.346;26.109,75.613
+Kyark	29.837,78.478;30.268,79.010;30.485,79.116;30.444,79.044;30.318,79.024;30.209,78.399
+Kyarkatika	30.699,77.763
+Kyarkatika Khala	30.698,77.755
+Kyarki	30.139,78.352
+Kyarki Bichli	29.631,79.076
+Kyarki Gad	30.520,78.438
+Kyarki Khal	30.733,78.719
+Kyarki Malli	29.634,79.069
+Kyarki Talli	29.633,79.079
+Kyaro	33.904,77.807
+Kyarpura	25.855,76.781
+Kyarta	30.713,77.126;30.612,77.489;30.612,77.529
+Kyarti Khad	31.005,77.579
+Kyartu	30.578,77.275;30.603,77.341;30.563,77.526
+Kyasagere	13.530,77.985
+Kyasamballi	12.956,78.348
+Kyasampalle	18.311,78.370
+Kyasanakere	14.134,75.756
+Kyasanakeri	14.825,76.432;14.970,75.015
+Kyasankeri	14.956,75.021
+Kyasanur	14.662,75.086;14.286,75.058
+Kyasanuru	14.286,75.057
+Kyasapanalli	16.836,77.065
+Kyasapur	12.747,77.200
+Kyasapura	14.247,76.305;12.746,77.200
+Kyasara	23.986,75.860
+Kyasaram	17.505,78.167
+Kyasarampally	18.237,78.904
+Kyasavara	13.602,77.305
+Kyasenahalli	14.637,76.340
+Kyashavara	13.603,77.305
+Kyasigere	13.529,77.985
+Kyasnur	14.661,75.086
+Kyaspanahalli	16.836,77.065
+Kyataboyanahalli	12.321,76.680
+Kyataganacherlu	14.311,77.406
+Kyataganahalli	14.156,77.041
+Kyataganakere	14.210,77.334
+Kyataganakere Tanda	14.206,77.327
+Kyataghatta	12.499,77.066
+Kyatagondanahalli	14.389,76.805;13.879,77.236
+Kyatalapura	13.181,75.963
+Kyatampalli	17.951,79.383
+Kyatanadoni	16.360,76.292
+Kyatanagere	13.178,76.037
+Kyatanahalli	14.236,76.063;13.073,75.998;12.457,76.652;13.446,76.316;12.649,76.251;12.219,76.450;12.318,77.033;12.716,76.547;12.677,76.360;12.331,76.734;12.734,76.030;12.864,76.588;13.228,75.952;12.850,76.056;12.821,76.002;12.847,76.190;12.715,75.933
+Kyatanahundi	12.249,76.608
+Kyatanakeri	14.476,75.462;17.052,75.833
+Kyatanal	16.553,76.328
+Kyatanala	16.660,77.011;16.568,77.240
+Kyatanamale	14.097,76.750
+Kyatanamole	14.097,76.750
+Kyatandoni	16.360,76.292
+Kyatangera	15.267,74.728
+Kyatanhalli	12.318,77.033
+Kyatankeri	14.477,75.462
+Kyatanpalle	16.838,77.535
+Kyatanpalli	16.837,77.535
+Kyatasandra	13.314,77.146
+Kyate	12.794,75.877
+Kyate Hole	12.499,75.916
+Kyategaudanadoddi	12.390,77.079
+Kyatgatta	12.499,77.066
+Kyathamaranahalli	12.321,76.681
+Kyathampalle	17.952,79.382;19.668,78.529
+Kyathanabidu	13.338,75.897
+Kyathanahalli	12.846,76.190;13.074,76.000
+Kyathanakoppa	14.019,75.640
+Kyathanayakanahalli	13.480,76.579
+Kyathangere	12.507,76.877
+Kyathaur	29.760,79.139
+Kyatinakoppa	14.019,75.639
+Kyatnalli	14.925,74.935
+Kyatsandra	13.311,77.145
+Kyatur	15.976,78.085
+Kyaturu	15.975,78.085
+Kyawa	30.637,77.907
+Kyawti	28.173,78.771
+Kyd Island	11.956,92.753
+Kyd Monument	22.557,88.291
+Kydganj	25.433,81.852
+Kyelang	32.572,77.024
+Kyema	34.247,77.812
+Kyema La	34.235,77.837
+Kylasapuram	13.088,79.569
+Kymore	24.045,80.592
+Kynrang	25.235,91.420
+Kynrem Falls	25.228,91.717
+Kynshluid	25.282,91.603
+Kyolaha	25.251,80.096
+Kyolaha Nadi	25.251,80.128
+Kyolari Nala	24.341,78.673
+Kyoli Khurd	28.113,77.914
+Kyolinal	31.501,77.210
+Kyolraha Nala	24.247,80.514
+Kyongsa	27.171,88.659
+Kyonli	34.440,76.364
+Kyonon	32.963,77.434
+Kyontakpura	25.602,82.177
+Kyontha	30.652,77.758
+Kyor	31.240,77.384
+Kyotiha	24.241,81.468
+Kyotra	25.597,80.556
+Kyrakunda	13.748,75.008
+Kyrdem	25.694,92.076
+Kyrphei	25.396,91.655
+Kysarahalli	12.705,75.956
+Kyun	31.383,77.503
+Kyun Pin Thar	24.441,94.434
+Kyun Tso	32.921,78.602
+Kyungang La	34.201,79.109
+Kyungling	29.127,94.223
+Kyungyam	33.612,78.170
+Kyungzing La	32.611,78.780
+Kyunja	30.432,79.102
+Kyunur	33.953,74.644
+Kyupka La	33.923,76.885
+Kyuri	30.345,79.071;30.342,79.112
+Kyurik	33.671,77.469
+kyar	30.979,77.386
+kyara	30.406,78.216
+kyara dogri	31.154,77.769
+kyari bas	30.817,77.407
+kyarkhuma	29.631,79.593
+kyuns	30.470,78.592

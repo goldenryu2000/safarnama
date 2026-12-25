@@ -1,0 +1,111 @@
+Gya	33.653,77.735;32.531,78.395
+Gyabgochaggar	34.242,79.591
+Gyabsar	33.994,78.109
+Gyachi	27.826,93.626
+Gyadal Gondi	17.988,81.168
+Gyadaramakalahalli	13.674,77.744
+Gyadarlahalli	13.719,77.729
+Gyadaspura	26.553,77.335
+Gyadhiryala	16.946,77.872
+Gyadigunte	14.156,77.373
+Gyadivandlapalli	13.802,78.024
+Gyajeetpura	25.023,78.709
+Gyajitpura	25.023,78.709
+Gyajuddin Nagar	21.110,76.992
+Gyal	34.371,76.413
+Gyalat	30.984,77.509
+Gyaling	34.220,75.957
+Gyalipura	23.896,78.749
+Gyalkhang	34.372,76.389
+Gyalpo La	34.176,76.879
+Gyalshing	27.290,88.257
+Gyama	33.061,78.141
+Gyama Barma	33.116,78.066
+Gyama Central	32.976,78.116
+Gyama East	32.990,78.136
+Gyama La	33.088,78.003
+Gyama North	32.986,78.113
+Gyama South	32.968,78.120
+Gyama South East	32.969,78.144
+Gyamil Dogri	31.686,78.484
+Gyamshu	33.546,77.675
+Gyan	21.056,83.223
+Gyan Chak	25.550,85.242
+Gyan Kund	32.866,75.448
+Gyan Purwa	27.171,79.921;27.445,79.901
+Gyanapur	27.323,81.710;27.275,82.117
+Gyanapuram	17.599,78.451
+Gyanar	27.732,93.394
+Gyanaram Ki Dhani	28.246,75.273
+Gyanaram ki Dhani	28.246,75.276
+Gyandong	27.536,91.877
+Gyangarh	25.653,74.155
+Gyangkhar	27.557,91.871
+Gyangra Dogri	31.617,78.312
+Gyangrang	31.797,78.342
+Gyani	26.747,79.695
+Gyani Bigha	25.084,84.882
+Gyani Farm	30.031,76.541
+Gyanipur	25.969,81.748
+Gyanipur Ramparshad	27.096,82.214
+Gyanja	30.754,78.414
+Gyankoti	30.970,77.441
+Gyanpur	24.801,77.555;25.333,82.465;28.871,78.678;27.068,79.736;26.466,79.503;25.141,80.340;25.743,81.924;25.695,84.653
+Gyanpur Kunwar	26.819,82.422
+Gyanpur Sisona	28.676,78.429
+Gyanpura	25.906,75.930;25.968,78.919;27.543,76.272;27.398,76.172;27.452,75.503;26.667,78.996;25.986,78.762
+Gyanpura Colony	29.700,76.951
+Gyansingh Ki Dhani	27.528,76.274
+Gyansingh ka Pura	26.652,78.358
+Gyansu	30.733,78.425;30.350,78.458
+Gyapag	33.494,76.846
+Gyapin	28.083,93.671
+Gyapshan	34.345,79.232
+Gyara	26.212,78.732
+Gyaradi	13.411,77.974
+Gyaraganahalli	13.811,77.057
+Gyaragatta	13.329,76.369
+Gyaraghatta	13.329,76.369
+Gyaragondanahalli	13.811,77.057
+Gyarahalli	13.051,76.098;14.229,76.109
+Gyarai	25.841,78.996
+Gyarampalle	13.738,78.829
+Gyaranwadi	16.760,74.755
+Gyarapatti	20.436,80.568
+Gyaraspur	23.669,78.112;21.926,77.986
+Gyaraspura	22.811,76.439
+Gyardi	13.409,77.961
+Gyarehalli	14.228,76.110;13.336,76.604
+Gyari	31.267,77.889;35.229,76.855
+Gyarponga	30.420,79.125
+Gyarspur	21.926,77.986
+Gyarugo	33.369,77.005
+Gyas	26.306,74.063
+Gyasabad	23.387,77.932;22.714,75.506
+Gyasari	23.879,76.022
+Gyasi Ka Pura	26.678,78.199
+Gyasi ka Pura	26.678,78.199
+Gyaspur	24.106,74.613
+Gyasri	23.879,76.022
+Gyate	28.373,94.014
+Gyengu	26.838,89.576
+Gyepanthang	28.017,88.422
+Gyinya Ri	28.687,93.624
+Gyiubang	27.959,88.162
+Gymkhana	13.945,79.580
+Gyobal	31.835,78.420
+Gyondi	25.595,79.965
+Gyong	35.157,76.959
+Gyong Kangri	35.136,77.066
+Gyong La	35.174,77.070
+Gyorang	31.847,78.412
+Gyotyola	29.447,79.904
+Gypsy's House	34.101,75.264
+Gytulapalem	17.633,82.878
+Gyuncho La	33.858,77.628
+Gyundi	32.365,77.779
+Gyungcang	32.880,79.534
+Gyuntha	30.070,78.358
+Gyur	33.903,75.041
+Gyuri ka Nagla	27.801,79.168
+gyankoti	30.970,77.439

@@ -1,0 +1,316 @@
+Ilabas	29.476,77.975
+Ilachchipalaiyam	11.387,78.012
+Ilachinagar	27.572,82.165
+Ilad	18.998,76.833
+Iladoni	13.427,78.330
+Ilagalur	13.911,79.586
+Ilaganur	13.798,79.723
+Ilagewadi	16.006,74.173
+Ilagiri	23.508,77.355
+Ilahabad	27.986,77.440
+Ilahabad Mandaiya	28.828,77.830
+Ilahabas	27.152,79.236;27.232,83.277
+Ilahi	22.879,76.646;26.241,82.199
+Ilahi Gujar	26.142,81.611
+Ilahi Khera	26.702,81.124;27.126,80.611
+Ilahi Purwa	25.587,80.009;27.675,81.533;27.100,82.424;27.060,82.449;27.445,80.701
+Ilahi Tal	26.298,84.061
+Ilahibagh	34.152,74.811
+Ilahibakbali Purwa	27.158,81.052
+Ilahiganj	26.156,81.453
+Ilahipalli	18.761,78.826
+Ilahipur	23.341,75.618
+Ilahipura	23.731,77.175;26.133,75.887
+Ilaichipur	28.762,77.265
+Ilaikadividuthi	10.428,79.096
+Ilaiyalur	11.079,79.715
+Ilaiyampalaiyam	11.369,78.007;11.362,78.048
+Ilaiyampatti	12.153,78.517
+Ilaiyamuttur	10.484,77.297
+Ilaiyanainarkulam	8.411,77.634;8.261,77.724
+Ilaiyangudi	11.143,79.707
+Ilaiyankudi	9.627,78.622;9.880,78.807;9.763,78.940
+Ilaiyankulam	8.508,77.702
+Ilaiyaperumalnallur	11.224,79.455
+Ilaiyaperumalpatti	10.774,78.244
+Ilaiyapuram	11.309,78.101
+Ilaiyarasanendal	9.216,77.786
+Ilaiyattanvayal	9.812,78.989
+Ilaiyur	11.226,79.309;10.834,79.468;10.894,79.673
+Ilaiyur Kilveli	11.228,79.316
+Ilaiyur Melveli	11.229,79.303
+Ilaka	32.282,76.365
+Ilakadividudi	10.428,79.097
+Ilakaman	8.780,76.728
+Ilakhar	28.004,75.956
+Ilaki	24.916,87.523
+Ilakkanivayal	9.961,78.840
+Ilakkudipatti	10.176,78.688
+Ilakollur	9.242,76.826
+Ilala	15.961,75.966
+Ilam	25.392,87.953
+Ilam Bazar	23.627,87.539
+Ilam Chak	25.041,84.532
+Ilama	10.018,76.289
+Ilamad	8.897,76.840
+Ilamakulam	8.491,77.876
+Ilamangalam	11.488,79.302;11.426,79.426;11.214,79.311;11.408,79.106
+Ilamani	9.778,78.899
+Ilamanu	9.900,78.210
+Ilamba	8.709,76.849
+Ilambavayal west	9.980,79.027
+Ilambhuvanam	9.152,77.969
+Ilamdipur	26.191,84.457
+Ilami	24.678,87.880
+Ilamkhedi	23.526,75.911
+Ilamkulamthazham	8.814,76.770
+Ilamkulamthazhatuseri	8.830,76.763
+Ilampal	9.021,76.888
+Ilampalli	11.217,77.877;9.145,76.667
+Ilampazhannur	8.849,76.908
+Ilampillai	11.607,78.007
+Ilampra	10.059,76.610
+Ilampur	25.691,82.689
+Ilana	26.213,81.548
+Ilanangur	11.360,79.676
+Ilandadimedu	11.397,79.786
+Ilandaikkarai	9.718,78.679;9.761,78.772
+Ilandaikkudam	10.928,79.032
+Ilandaikkulam	9.663,77.708;8.803,77.512;8.772,77.552;9.603,78.316;9.321,78.442;9.201,78.413;9.148,78.450;9.575,78.517;9.445,78.645
+Ilandaikkulam Terkuppatti	9.834,78.204
+Ilandaikkulam Vadakkuppatti	9.836,78.209
+Ilandaippatti	10.704,78.801
+Ilandalaippatti	11.138,78.692
+Ilandambattu	11.760,79.493
+Ilandangudi	9.875,78.488;9.833,78.385
+Ilandanguli	11.170,79.034
+Ilandapallinattam	10.655,78.529
+Ilandapuram	10.874,78.726
+Ilandirakondan	9.382,77.529
+Ilaneri	11.306,78.046
+Ilangachakkai	11.430,76.978
+Ilangadu	10.447,79.437;11.937,79.587
+Ilangakkur	9.344,78.630
+Ilangakkurichchi	10.541,78.332
+Ilangamangalam	9.076,76.770
+Ilangambur	11.282,79.624
+Ilanganathapura	8.468,77.990
+Ilanganj Bazar	26.984,83.236
+Ilanganur	11.062,79.471
+Ilangarangudi	11.046,79.558
+Ilangippara	8.831,76.812
+Ilangippatti	9.535,78.146
+Ilangiyanur	11.576,79.199
+Ilangiyendal	9.952,78.232
+Ilangudi	10.072,78.696
+Ilangudipatti	10.231,78.733
+Ilangudippatti	10.231,78.733
+Ilangulam	9.758,78.867
+Ilangundam	9.842,78.900
+Ilanirkunnam	12.647,79.620
+Ilanjavur	10.246,78.774
+Ilanji	8.959,77.278
+Ilanjiyamangalam	9.906,78.993
+Ilankadambanur	10.791,79.801
+Ilankurani	9.844,78.907
+Ilanni	10.169,76.264
+Ilantayadi Paracheri	8.218,77.458
+Ilantayadicheri	8.244,77.491
+Ilantayaditattu	8.124,77.414
+Ilanthaikuttam	9.444,78.898
+Ilanthiraikondan	9.382,77.528
+Ilanthopu	11.674,78.205
+Ilantila	12.844,75.244;12.854,75.277
+Ilantoppu	11.206,79.642;8.501,77.644
+Ilapakurru	16.515,81.831
+Ilapandipeta	18.444,84.159
+Ilaparru	16.562,81.061;16.653,81.810
+Ilapavaluru	15.681,79.917
+Ilapavuluru	15.681,79.916
+Ilaprolu	16.602,80.559
+Ilapur	17.543,78.304
+Ilapur Tanda	17.543,78.322
+Ilapuram	16.883,79.510
+Ilar	29.061,78.869;28.802,78.874
+Ilaram	19.108,79.574
+Ilarhalli	17.044,76.292
+Ilaskhedi	23.189,75.667
+Ilaskheri	23.131,76.015;23.173,76.395
+Ilaspur	27.251,80.208
+Ilathur	9.011,77.289
+Ilatore	13.220,77.643
+Ilattur	9.014,77.289
+Ilav	21.448,72.799
+Ilavadi	11.841,78.208;11.640,78.825
+Ilavadi Malai	9.630,77.067
+Ilavala	12.357,76.541
+Ilavamalai	11.459,77.660
+Ilavampatti	11.684,77.929
+Ilavanattam	11.125,77.738
+Ilavandippatti	10.163,78.447
+Ilavangarkudi	10.792,79.617
+Ilavannur	9.133,76.818
+Ilavanur	10.508,79.484
+Ilavaram	16.080,80.757
+Ilavarasambattu	11.587,79.474
+Ilavarkad	9.031,76.571
+Ilavatadi	11.048,79.534
+Ilaveezha Punchira	9.803,76.782
+Ilaveezhapoonchira Topstation	9.808,76.779
+Ilavelangal	8.948,77.864
+Ilavidudi	10.438,79.103
+Ilaviyathadam	9.706,77.011
+Ilavukad	9.180,76.651
+Ilayampalaiyam	11.365,77.946;11.296,77.888
+Ilayamputtur	8.609,77.660
+Ilayanainarkulam	8.157,77.476
+Ilayanarvelur	12.735,79.805
+Ilayaneri	8.475,77.648
+Ilayattakudi	10.195,78.644
+Ilda	20.684,80.198;21.354,81.960
+Ildarwadi	17.781,76.776
+Ilegaon	18.922,76.832;18.947,77.732
+Ilehalli	14.788,74.772
+Ileng	25.308,93.690
+Ilewa	27.184,79.144
+Ilford Peak	35.345,76.490
+Ilgatta	12.792,78.178
+Ilgondaguda	17.137,78.121
+Ilha de Rachol	15.322,74.005
+Ilhal	15.960,75.966
+Ili	14.204,75.041
+Ili Gara	22.522,85.906
+Ilia	25.075,83.337
+Ilia Tikari Dih	25.081,83.331
+Iliad	31.296,77.136
+Ilias	31.381,77.015;31.278,77.131
+Iliaspur	26.686,81.231
+Ilibilal	13.942,74.834
+Ilichar	13.217,92.867
+Ilichpur	26.758,81.376;26.705,81.286
+Ilidih	22.669,85.653
+Iligara	22.332,85.749;22.505,85.904
+Iliginura	15.525,76.687
+Ilihole	13.333,75.682
+Ilim Kabirpur	25.929,83.654
+Ilimale	13.004,75.499
+Ilimale Halla	13.014,75.474
+Ilimane	14.370,74.740
+Ilimpur	24.427,88.166
+Ilindu Khoti	32.513,76.332
+Ilindu Kothi	32.513,76.332
+Ilisuan	21.438,85.219
+Ilitorai	11.387,76.810
+Ilitorai Aremanehatti	11.387,76.806
+Iliya Dabe	15.375,74.388
+Iliyada	11.480,76.908
+Ilkal	15.960,76.116
+Ilkal River	16.163,76.231
+Ilkapalli	19.269,79.765
+Ilkhi	20.057,77.351
+Ilkru	25.046,87.693
+Illal	17.781,76.894
+Illalur	12.736,80.160
+Illanthakunta	18.310,78.953;18.293,79.506
+Illapalle	17.414,81.801
+Illapalle Kottapalem	17.008,82.060
+Illapalli	16.994,82.055
+Illathuru	13.249,79.692
+Illatturu	13.249,79.692
+Illenahalli	12.569,76.603
+Illeri Nallikkavundanvalasu	11.095,77.588
+Illias Udla	27.932,78.031
+Illichira	9.340,76.385
+Illickal	9.735,76.634
+Illikan	13.225,75.617
+Illikkad ST Colony	11.368,76.311
+Illikkal	9.588,76.489
+Illikkal Kallu	9.751,76.821
+Illikkal Kallu View Point	9.753,76.821
+Illikkalkallu Back view	9.746,76.820
+Illipilayi	11.534,75.866
+Illippalam	9.821,77.134
+Illithode	10.202,76.529
+Illithodu	9.762,77.202
+Illiyam	11.001,77.535
+Illiyambetta	11.800,76.098
+Illiyamparambu	11.095,76.063
+Illiyampatti	10.795,77.628
+Illiyampudur	11.004,77.529
+Illodu	12.317,79.426
+Illoyipolam	18.382,82.493
+Illuabari	26.281,88.223
+Illudu	12.272,79.889
+Illukurupadu	14.071,80.088
+Illuppaikkudi	9.826,78.562
+Illuppaikudi	11.150,78.989
+Illuppaikurichi	8.743,77.486
+Illuppaithandalam	13.015,79.665
+Illuppaiyur	11.239,79.127
+Illuppakkudippatti	10.541,78.739
+Illuppanatham	11.331,77.020
+Illuppili	11.362,78.015
+Illuppur	13.048,79.939
+Illupuli	11.351,78.016
+Illupuru	13.719,79.975
+Illur	19.658,79.798
+Illurajulapalle	14.108,78.940
+Illuru	14.926,77.621;14.740,78.512;16.868,80.371
+Illurukothapalle	15.277,78.258
+Ilmanpur	27.221,80.845
+Ilmasganj	26.999,81.257;26.552,81.687
+Ilmasnagar	25.872,85.884
+Ilmewala	31.040,74.776
+Ilmidi	18.611,80.660
+Ilmora	29.806,78.709
+Ilnia Nadi	24.736,83.489
+Ilol	23.648,72.891
+Ilora	20.965,76.575;24.703,84.918
+Iltifatganj	26.606,82.555
+Ilu	23.302,85.886
+Ilu Metta	18.506,81.489
+Ilumbulivayal	10.046,78.828
+Ilunja	20.021,73.488
+Ilupakkam	13.412,80.209
+Ilupanatham	11.329,77.059
+Iluppai	12.843,79.561;12.583,79.603
+Iluppaikkorai	10.908,79.175
+Iluppaikkudi	10.055,78.810;9.999,78.173;9.897,78.358;9.877,78.498
+Iluppaikkulam	8.574,77.821;9.671,78.077;9.672,78.187;9.576,78.245;9.612,78.294;9.403,78.409
+Iluppaikkurichchi	11.543,79.387
+Iluppainattam	11.516,78.757
+Iluppaippatti	10.681,78.125;10.316,78.274
+Iluppaiyur	11.065,78.634;11.675,79.358;9.476,78.261;11.240,79.126
+Iluppakkam	13.418,80.209
+Iluppakkinar	10.928,77.751
+Iluppakkinattuppatti	10.918,77.967
+Iluppakkudi	9.974,78.857;9.934,78.992;9.856,78.880;11.150,78.989
+Iluppakkudippatti	10.541,78.739
+Iluppakkulam	9.153,76.552
+Iluppakorai	10.909,79.176
+Iluppakulangara	9.141,76.554
+Iluppakunam	12.625,79.199
+Iluppamuchchi	9.814,78.641
+Iluppanagaram	10.720,77.204
+Iluppapattu	11.205,79.596
+Iluppappatti	10.110,78.435
+Iluppappattu	12.879,79.761
+Iluppatangal	12.145,79.189
+Iluppattandalam	13.016,79.665
+Iluppur	10.514,78.622;11.018,79.755;11.180,78.417;10.653,79.623;10.738,79.731;13.048,79.939
+Iluppurkhandriga	13.204,79.726
+Iluppuru	13.197,79.721
+Ilupu	28.777,95.871
+Ilur	19.267,79.783
+Iluru	16.266,80.831
+Ilussainpuram	15.446,78.045
+Iluttiyappatti	10.940,78.248
+Ilwakhera	25.498,74.074
+Ilwal	30.205,75.894
+Ilyakhedi	23.630,75.598
+Ilyala	17.781,76.893
+Ilyar Gad	33.351,75.923
+Ilyas Nal	32.735,76.867
+Ilyaspur	32.157,75.238
+ilayur	10.894,79.673
+ilias	31.277,77.129;31.381,77.014

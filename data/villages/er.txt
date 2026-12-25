@@ -1,0 +1,861 @@
+Era	25.024,74.583;24.110,75.358;25.725,78.336;24.384,81.130;24.477,81.101
+Era Khera	24.378,75.791
+Era Vail	8.886,76.973
+Erabaira	22.351,76.962
+Eraballi	14.103,76.650;14.114,77.705
+Erabhkasa	21.859,81.146
+Erachakulam	8.229,77.430
+Erachchapadi	10.842,77.773
+Eracherla	17.458,79.950
+Erachupalle	14.494,78.635
+Erad	33.961,78.195
+Erada	20.764,84.223;20.667,84.104
+Eradapalli	18.354,79.307
+Eradiguda	18.779,83.984
+Eradikera	14.510,76.925
+Eradon	23.462,84.844
+Eradu Betta Sunset View Point	12.718,77.319
+Eradukera	14.510,76.926
+Eraduvalu Betta	12.021,77.281
+Eragadda	19.082,80.102
+Eragam	18.532,83.966
+Eragam Reddivaripalle	13.797,79.034
+Eragampatti	10.711,77.578
+Eragaon	20.022,81.333;20.384,81.120
+Eragapalaiyam	11.893,77.241
+Eragapu	18.138,82.052;18.079,81.644
+Eragaram	10.992,79.355
+Eragaranpalya	13.092,77.344
+Eragudi	11.187,78.503
+Eragunte	14.486,75.899
+Eraharam	10.992,79.356
+Erahatu	23.132,85.163
+Erai	19.883,79.147;25.404,85.260
+Erai Benipur	25.432,85.344
+Erai Kalan	21.335,81.137
+Erai Khurd	21.337,81.122
+Erai River	19.876,79.303;20.001,79.269
+Eraiur	12.277,78.898
+Eraiyampatti	11.286,78.123
+Eraiyanur	12.202,79.666
+Eraiyur	13.216,79.939;10.467,78.811;11.360,78.979;12.666,79.471;12.059,79.656;12.880,79.950
+Erakabhupati Agraharam	17.515,82.502
+Erakalapadu	18.495,83.040
+Erakalapaka	18.486,83.334
+Erakamanayakkanpatti	9.058,78.027
+Erakampalem	17.338,82.189
+Erakampatti	10.825,77.386
+Erakampeta	17.600,82.552
+Erakanagatta	12.837,76.621
+Erakannapalem	17.604,82.763;17.584,82.610;17.522,82.374;17.864,83.078
+Erakapuram	17.392,82.300
+Erakarayapuram Agraharam	18.580,83.699
+Erakkalipatti	10.756,78.001
+Erakkappatti	10.212,78.270
+Erakkudi	10.995,79.054
+Erakkulam	11.320,75.803
+Erakuntapalle	14.036,76.942
+Eral	24.854,74.666;8.625,78.023
+Erala	15.949,81.033
+Eralacheri	11.038,79.699
+Eralamkunnuparambu	10.707,76.666
+Eralanpatti	9.476,77.955
+Eralgudem	18.573,81.183
+Erali	17.055,74.978
+Eralivayal	10.307,79.302
+Eralu Kallu	12.422,77.633
+Eralur	11.896,79.411
+Eramala	11.679,75.591
+Eramalloor	9.823,76.311;10.079,76.582
+Eramalur	12.405,79.637
+Eramam	12.147,75.292
+Eramanadipatty	11.310,78.385
+Eramanayakkanpatti	10.238,78.171
+Eramanayakkanpatty	10.835,78.437
+Eramanayakkanur	10.663,77.907;10.539,78.310;11.312,78.119
+Eramangalam	10.716,75.978;11.430,75.790;11.169,76.226
+Eramangi	18.996,80.802
+Eramaptivalasa	18.717,83.197
+Eramareddipalle	14.465,78.182
+Erambadi	11.381,76.246;11.823,77.420
+Eramchettipatti	10.377,78.112
+Eramhatu	23.218,85.784
+Eramidivalasa	18.391,82.956
+Eramnar	18.929,80.813
+Erampaili Kh	20.043,80.253
+Erampaili Khurd	20.043,80.253
+Erampalle	13.778,77.517
+Erampalli	17.460,78.954
+Erampatti	9.554,78.135
+Erampattu	12.160,79.487
+Eramsahi	22.074,82.314;21.827,81.836
+Eran	23.776,78.317;24.103,73.410;24.091,78.172;30.834,77.422;23.694,77.892
+Eranagasamudram	10.503,78.065
+Eranamangalam	12.441,79.033
+Eranankuppam	13.267,80.035
+Eranapuram	11.558,77.989;11.245,78.097
+Eranapuram Puthur	11.259,78.109
+Eranasivaripalle	13.739,78.356
+Eranavakkam	13.282,80.134
+Eranavur	13.190,80.308
+Eranda	23.094,85.265
+Erandamkattalai	10.949,79.474
+Erandavali	23.869,69.702
+Erandeshwar	19.855,76.354
+Erandgaon	19.110,75.800;20.766,77.868
+Erandgaon Budrukh	20.051,74.404
+Erandgaon Khurd	20.051,74.407
+Erandi	20.921,79.991;20.867,80.171;20.740,80.050;20.595,80.230;20.265,80.223;20.565,80.290;20.874,80.069
+Erandipathar	20.389,85.038
+Erandol	20.924,75.329
+Erandoli	16.848,74.774
+Erandwadgaon	19.843,76.308
+Erandwal	19.341,81.470
+Erandwane	18.509,73.832
+Eranellur	10.975,75.896
+Erangaon	21.328,78.973
+Erangere	12.430,77.541
+Erangudi	10.671,78.570
+Eranguvandiapalle	14.152,78.780
+Eranhipalam	11.280,75.785
+Eraniel	8.206,77.317
+Eranikkottai	9.888,78.900
+Eranipatti	10.369,78.461
+Eranippatti	10.237,78.655
+Eranji	11.602,79.171
+Eranjimav	11.271,76.017
+Eranjoli Thazhe	11.513,75.807
+Erankadu	11.702,78.223
+Erankattur	11.525,77.462
+Eranli	28.596,95.811
+Erannikkad	11.222,76.160
+Erannoli	11.769,75.518
+Erannott	11.764,76.179
+Eranpalli	16.815,77.884
+Eranpura	11.766,77.078
+Eranthangal	13.002,79.230
+Eranthod	10.990,76.201
+Eranwal	18.769,81.633
+Erapada	20.747,86.010
+Erapalli	19.083,82.241
+Erapanaidukandigai	13.169,79.532
+Erapapara	19.070,81.433
+Eraph	22.470,82.410
+Erappakkam	12.164,79.200
+Erappana Koppal	12.363,76.523
+Erappanaickepalayam	11.353,77.814
+Erappanchal	8.921,76.618
+Erappanpara	10.531,76.350
+Erappanthod	11.525,75.832
+Erappareddiyur	11.839,78.008
+Erapur	20.574,80.314
+Erapuram	18.852,78.548
+Erasakkanayakkanur	9.791,77.396
+Erasamudravalasa	18.580,82.949
+Erasanayakkanpatti	10.645,78.582
+Erasantaguda	18.580,82.949
+Erasgandi	20.071,80.306
+Erasgondi	19.066,80.651;20.071,80.306
+Erasgonditola	20.066,80.308
+Erasgubla	20.187,80.478
+Erashe	14.457,74.858
+Erasinampalaiyam	10.844,77.743;10.792,77.582
+Eraskuhi	20.499,80.431
+Erasmeta	20.193,80.607
+Erataimarathankoil	11.062,78.099
+Erathangi Colony	11.334,76.334
+Erathu Vadakara	9.481,76.734
+Erathu Vadakku	9.088,76.803
+Erattakod	8.312,77.275
+Erattakulam	10.756,76.793
+Erattankadu	11.691,76.077
+Erattappanpatti	10.537,78.034
+Erattappuzha	10.571,76.013
+Erattathode	11.893,75.821
+Erattayal	10.767,76.698
+Erattayar	9.796,77.104
+Erattayar North	9.813,77.105
+Eratti	14.017,74.791;8.732,76.839;11.753,77.581
+Erattinpuram Tourism	8.462,77.092
+Erattu	8.948,76.890
+Erattukulakkada	9.082,76.760
+Erattupetta	9.688,76.780
+Eraura	24.590,79.526;25.453,84.586;24.613,84.456
+Eravacheri	10.847,79.766
+Eravadi	12.512,79.460
+Eravakkad	10.755,76.052
+Eravakki	14.041,75.201
+Eravalam	11.919,79.209
+Eravalasala	18.202,83.848
+Eravanagatihalli	14.337,75.935
+Eravanaickenpatty	10.778,77.791
+Eravanallur	12.333,79.843
+Eravancheri	10.935,79.558;10.773,79.713
+Eravangal Ar	9.658,77.268
+Eravangalar	9.607,77.312
+Eravanguda	18.617,83.852
+Eravangudi	11.285,79.428
+Eravankara	9.250,76.578
+Eravannur	11.358,75.842
+Eravar	11.655,78.948
+Eravathodi	10.734,76.420
+Eravattapparappathi	10.800,76.838
+Eravattur	11.580,75.738;10.202,76.305
+Eravikulam Camp	10.221,77.079
+Eravikulam Mala	10.226,77.074
+Eravikulam National Park	10.196,77.004;10.202,77.083
+Eravimangalam	10.949,76.243;10.500,76.268
+Eravinalloor	9.550,76.562
+Eraviperoor	9.383,76.641
+Eravipuram	8.858,76.617
+Eraviputhenthurai	8.267,77.135
+Eraviputhurkadai	8.294,77.258
+Eravu	10.490,76.135
+Erawalle	16.165,77.820
+Erawani	24.923,78.084
+Eraya	26.031,78.190
+Erayamangalam	13.052,79.873;11.266,77.834
+Erayamkudi	10.228,76.335
+Erayampatty	11.286,78.122
+Erayanayakkanpatti	10.835,78.437
+Erayangudi	10.670,79.743
+Erayankadu	12.924,78.999
+Erayanvayal	11.634,76.360
+Erayasamuthiram	11.206,78.889
+Erayippulagudem	17.560,80.757
+Erayumanthurai	8.248,77.159
+Erayur	13.217,79.940
+Erayyanahalli	14.953,76.580
+Erballi	11.827,76.177
+Erbanpalli	18.246,81.618
+Erchoro	23.355,85.156
+Erda	21.510,85.376
+Erdangkramsa	26.316,93.246
+Erdanoor	17.612,78.164
+Erdanoor Thanda	17.599,78.172
+Erechikanahalli	14.318,75.796
+Ereddipalli	17.871,78.588
+Eredettinahalli	14.828,75.967
+Eredih	24.487,86.436
+Eregara	23.994,84.800
+Eregaudanahalli	12.602,76.644
+Erehalli	14.318,75.772;13.010,75.948
+Erei	21.087,86.527
+Eremanuganahalli	12.529,76.142
+Erenda	22.463,88.606
+Erendai	21.599,85.931
+Erendi	17.742,80.880
+Erendra	19.188,84.706
+Erenduvar	18.997,81.850
+Erenga	20.040,81.634
+Ereyingaligi	15.256,76.840
+Erga	21.995,84.003
+Ergaon	20.355,79.662;19.653,79.270;19.691,79.024
+Ergapita	21.987,84.007
+Ergarh	19.095,80.191
+Ergpalli	11.782,76.173
+Ergrej Chak	25.475,85.307
+Eri	24.267,75.514;10.887,79.307
+Eria Bakhal	29.942,79.258
+Erich	25.788,79.088
+Erichakadu	11.280,78.341
+Erichalur	10.734,78.340
+Erichampathi	10.742,76.865
+Erichanadi	11.311,78.410
+Erichanatham	9.631,77.817
+Erichchinnampalaiyam	11.964,79.553
+Ericheri	10.710,76.797
+Erichimalapatti	10.075,78.446
+Erideo	29.389,79.665
+Erigeri	15.734,77.205
+Erigollanur	12.117,77.896
+Erikadu	11.859,77.743;11.602,77.905;11.382,78.228
+Erikalapalle	13.395,78.684
+Erikalavandlapalle	13.598,78.275;14.174,78.135;13.775,78.145
+Erikalavandlapalli	14.174,78.134
+Erikambattu	13.440,79.581
+Erikanaganahalli	13.928,76.522
+Erikapal	19.126,82.049
+Erikarai	12.005,78.794
+Erikari	10.751,79.727
+Erikereddipalle	14.371,78.101
+Erikilavandlapalle	14.076,78.437
+Erikkadu	11.688,77.841;11.562,77.934;11.289,78.478;11.255,78.634
+Erikkamanna	10.780,75.946
+Erikkattuvalavu	11.851,78.079
+Erikkavu	9.272,76.436
+Erikkulam	10.985,78.363
+Erikodikuppam	12.245,79.811
+Erikolam	12.305,75.164
+Erikonda	18.020,82.203
+Erikulam	12.304,75.157;10.985,78.363
+Erikunta Thanda	17.430,78.229
+Erikuppam	12.651,79.202
+Erimala	11.300,75.961
+Erimalai	12.306,77.905
+Erimayur	10.660,76.571
+Erimbi	13.118,79.405
+Erimedu	10.838,79.825
+Erin	34.417,74.697
+Erin Nadi	34.391,74.642
+Erinar	18.647,81.069
+Erindoddi	12.440,77.604
+Erinhipalam	11.279,75.785
+Erinkozha	11.766,75.906
+Eripalaiyam	11.148,77.221;11.835,79.533
+Eripalayam	10.599,77.249
+Eripalle	14.261,78.326
+Eripanchapalli	12.453,77.944
+Eripatti	12.462,79.580
+Erippakkam	11.882,79.641
+Erippalaiyam	10.597,77.247;11.787,79.576;11.768,79.505
+Erippurakkarai	10.326,79.376
+Eripudur	11.693,78.286
+Eripurakarai	10.325,79.376
+Eripuramchengal	12.034,75.279
+Eriputhur	11.708,78.215;11.693,78.286
+Eriputtur	12.855,78.958
+Erisanampatti	10.546,77.117
+Erisereng	23.255,85.596
+Erisinampatti	10.547,77.117
+Erisivan	13.358,80.216
+Erivakkam	12.859,79.694
+Erivalavu	11.885,78.578;11.795,78.600
+Erivari Todu	10.797,76.605
+Erivay	12.807,79.752
+Erivayal	9.706,78.708
+Erivelur	10.886,79.299
+Erivur	12.644,78.996;12.755,78.910
+Eriya	24.377,75.574
+Eriyad	10.223,76.158
+Eriyam	12.137,75.367
+Eriyapillaikuppam	13.339,80.266
+Eriyodu	10.517,78.063
+Eriyur	11.626,77.338;10.044,78.512
+Erjal	20.556,80.509;20.419,80.827
+Erjaltola	20.411,80.829
+Erjhiria	21.408,80.076
+Erka	24.609,84.278
+Erka Kusum	18.370,81.999
+Erkala	18.469,79.187
+Erkar	20.344,80.369
+Erkaram	17.230,79.570
+Erkari	20.650,80.360
+Erkavadi	19.343,83.660
+Erkheri	22.838,75.645
+Erki	24.615,85.071;24.638,84.446
+Erkia	23.138,85.647
+Erkiatoli	23.141,85.652
+Erkkara	10.964,76.030
+Erkkudi	9.938,78.066
+Erko	19.785,81.292
+Erkor	20.335,80.804
+Erkora	22.788,85.316
+Erkortola	20.351,80.806
+Erku Vagu	18.968,80.450
+Erlakkampatti	9.860,77.447
+Erlakota	17.903,82.458
+Erlamamidi	17.921,82.448
+Erlampalle	13.184,78.844;14.220,77.929;13.456,78.691
+Erlampalle Polakala	13.443,78.992
+Erlapadu	14.457,78.701
+Erlapalem	16.385,79.448
+Erlapalle	17.073,77.739;17.150,77.593;14.114,77.705
+Erlapally	16.979,77.607
+Erlavandlapalle	13.750,78.558
+Erli	31.335,77.617
+Ermagarh	20.455,80.421
+Ermagondi	20.807,80.646
+Ermaguda	18.467,81.953
+Ermapara	18.903,81.562
+Ermapuram	8.673,77.427
+Ermera	22.953,85.062
+Ermeti Hole	12.680,75.198
+Ermukham	10.236,76.601
+Ernad	9.140,76.907
+Ernagudem	17.002,81.506
+Ernakulam	9.984,76.274
+Ernakulam North	9.990,76.286
+Ernakulam South	9.965,76.288
+Ernakulam Terminus	9.988,76.274
+Ernakuppam	13.270,80.034
+Ernallamuslodu	18.837,80.458
+Ernampatti	10.428,77.852
+Ernapadu	15.544,78.571
+Ernapuram	11.245,78.097
+Ernapuram Ad Street	11.557,77.987
+Ernapuram Pudur	11.241,78.104
+Ernavakkam	13.282,80.134
+Ernavur	13.190,80.307
+Ernavur Gate	13.185,80.313
+Erniyur	9.400,78.933
+Erode	11.331,77.728
+Erogonda	18.099,81.799
+Erokkona	11.409,75.916
+Erolepade Motte	12.390,75.461
+Eron Village	28.725,95.868
+Erool Beach	11.392,75.716
+Eroor	9.967,76.340
+Erora	23.796,79.512;24.633,79.260;24.591,79.526
+Erotholiya	11.431,75.991
+Erozep	30.857,74.636
+Erpa	18.610,81.653;22.021,79.436
+Erpa Tola	22.015,79.431
+Erpal	18.593,81.571
+Erpalli Mudi	10.168,76.867
+Erpattur	11.826,76.167
+Erpedu	13.692,79.594
+Erppatti	10.674,77.084
+Erpukkattalai	10.565,79.695
+Erra Cheruvu	15.123,78.630
+Erra Donka	14.695,79.094
+Erra Gedda	18.413,83.298
+Erra Gopalapatnam	17.768,82.634
+Erra Gutta	19.132,79.377
+Erra Konda	17.463,81.527;17.473,81.571;17.436,81.590;17.664,81.476;17.748,81.490;17.417,81.670;17.754,81.592;17.330,81.508;17.528,82.361;17.520,82.421;17.829,82.534;16.012,79.182;16.232,79.486;15.265,78.673;15.095,78.671;15.693,78.990;14.328,79.162;16.000,79.265
+Erra Metta	18.664,81.108
+Erra Obanapalle	15.744,79.607
+Erra Vagu	16.505,79.919
+Erra Vodka	17.259,78.275
+Errabadu	15.671,77.661;15.637,77.799
+Errabairahapalli	12.516,78.130
+Errabalem	15.832,79.511;16.463,80.568;15.562,79.019
+Errabaliem	16.811,80.425
+Erraballa	14.397,78.174
+Erraballe	14.397,78.174
+Errabanahalli	14.780,76.630
+Errabanda	17.789,82.428
+Errabasireddikandriga	13.188,79.231
+Errabelli	18.027,79.351
+Errabettiganuru	12.719,78.364
+Errabeyanahalli	12.095,77.982
+Errabhadram	17.879,80.928
+Errabhadrapuram	17.721,80.911
+Errabhupalapatnam	17.505,82.527
+Errabommalu	17.829,82.422
+Errabommanahalli	13.874,77.266
+Errabommanapalle	14.276,78.465
+Erraborepalle	14.373,77.065
+Erraborepalli	14.373,77.065
+Erraborim	17.477,81.280
+Erraboru	17.831,80.993;17.685,81.092;17.973,81.437
+Errabutayyanur	12.713,78.368
+Erracharuvulu	17.793,82.210
+Errachenupalle	14.053,78.271
+Erracheruvulu	17.793,82.210
+Erracheruvupalle	13.911,78.263;14.081,78.045;13.406,79.037
+Errachikkanahalli	13.911,76.691
+Errachinnampatti	11.563,78.090
+Errachintalapalle	13.918,77.790
+Errachruvu Thanda	18.069,79.929
+Erradakatte	13.984,76.585
+Erradammayyanahalli	14.963,76.633
+Erradimmanuru	12.640,78.454
+Erradinnepalle	13.412,78.705
+Erradlagudem	16.805,79.180
+Erradoddi	15.672,77.879;14.176,78.122
+Erradoddi Thanda	14.161,78.118
+Erradoddipalle	14.092,78.609
+Erradoddivaripalle	13.716,78.916
+Erragadda	17.449,78.436
+Erragadda Tanda	16.607,79.084
+Erragadda Thanda	16.463,78.086;17.828,79.907
+Erragaddagudem	17.081,79.376;16.997,79.193
+Erragaddapally	17.157,77.873
+Erragalava Konda	17.637,82.090
+Erragamvaripalle	13.605,78.498
+Erraganapalli	13.758,77.964;13.857,78.016
+Erragangannagaripalle	13.766,78.214
+Erraganuma	13.499,78.457
+Erragaruvu	16.667,82.237
+Erragattu Thanda	16.396,78.164
+Erragattupalem	13.724,77.129
+Erragavi Bodu	14.329,78.805
+Erragoddalapalle	14.163,78.208
+Erragodipalli	13.867,77.331
+Erragollapalle	15.382,79.270
+Erragollavandlapalle	14.154,78.357
+Erragonda	17.565,81.917
+Erragondapalem	16.040,79.304
+Erragondi	17.659,81.948
+Erragondipalle	13.862,78.414
+Erragopalapatnam	17.768,82.634
+Erragoppala	17.868,81.867
+Erragoppulu	18.030,82.462
+Erragorulapalle	14.163,78.208
+Erragota	15.752,77.539
+Erraguda	18.476,81.962
+Erragudi	15.273,77.094;15.067,77.564;15.620,77.843;15.202,77.596;15.506,77.750;14.989,78.216;15.265,77.059;14.701,77.159;15.384,78.164;14.854,78.137
+Erragudidinne	15.257,78.522
+Erragudipadu	13.785,79.631;14.617,78.607;15.599,79.921
+Erragudivandlapalle	13.678,78.170
+Erragudivaripalle	13.730,78.372;14.474,78.676
+Erraguduru	15.832,78.523
+Erragullapalle	13.865,78.344
+Erragulposi Gutta	17.786,82.624
+Erragundamma	17.768,82.516
+Erragundkivandlapalle	13.909,78.055
+Erragundlahalli	14.766,76.613
+Erragundlapalle	13.938,78.182
+Erragundlavandlapalle	13.909,78.055
+Erragunilspalli	18.772,79.776
+Erragunta	14.356,77.006;13.787,79.863;19.298,79.722;17.322,80.693;17.667,80.988;17.876,81.621;14.528,77.555;13.910,77.482;15.385,77.931;14.837,77.010
+Erragunta Thanda	17.810,79.718
+Erraguntahalli	14.036,76.941
+Erraguntakhandriga	13.463,79.361
+Erraguntapalem	15.238,79.891
+Erraguntapalle	13.356,78.809;17.143,81.010;14.890,77.931;14.526,77.943;14.419,77.807;15.260,77.705;14.004,78.740
+Erraguntapalli	18.215,79.104;18.714,79.191;18.770,79.778
+Erraguntla	15.194,79.037;14.639,78.540;14.842,77.531;15.282,78.511
+Erraguntlakota	13.962,79.277
+Erraguntlapadu	16.337,80.189
+Erraguntlapalle	13.862,78.414;13.598,78.728;13.791,78.185
+Erraguntlapalli	15.260,77.705
+Erraguppu	18.100,82.809
+Erraguttahalli	12.310,78.007
+Erraguttapalem	17.666,81.112
+Erraguttapalle	13.950,78.402;13.868,78.530;14.089,78.481
+Erraguttavaripalle	13.730,78.372
+Errahalli	12.391,78.223;12.087,78.134;12.196,78.140
+Erraiah Garipalle	14.011,78.584
+Erraiahgaripalle Harijanwada	14.010,78.575
+Erraiyapalle	14.564,77.719
+Errajenupalle	13.104,79.041
+Errajerla	15.454,80.005
+Errakadirepalle	13.116,78.618
+Errakal Konda	18.806,83.317
+Errakalava River	16.853,81.653
+Errakalavapalle	13.754,78.321
+Errakamanahalli	12.008,77.831
+Errakammapeta	17.600,82.552
+Errakampeta	17.778,81.174
+Errakandapuram	14.547,76.979
+Errakannapalem	17.864,83.078
+Errakattuva	15.610,77.970
+Errakipalle	18.108,77.624
+Errakodipalle	13.866,77.331
+Errakonda	17.716,82.061
+Errakondapaka	17.740,81.500
+Errakondapalle	13.151,78.684
+Errakondapuram	14.546,76.979
+Errakondavandlapalle	13.905,78.260
+Errakota	15.752,77.538
+Errakote	13.459,78.110
+Errakottuva	15.611,77.970
+Errakundahalli	12.192,78.092
+Errakunta Thanda	18.141,78.067
+Errakuntapalle	14.128,78.149
+Errakuntapalli	14.419,77.807
+Errakuntlapalle	13.866,78.344
+Erralapalle	14.480,78.551
+Erramachupalle	14.481,78.757
+Erramaddavaripalle	13.797,78.463
+Erramaddivaripalle	13.797,78.463
+Erramadu	17.072,80.510
+Erramala Hills	15.469,78.077
+Erramalla	16.850,81.437
+Erramallanahalli	13.793,77.309;14.698,76.376;14.652,76.369
+Erramallapalle	14.465,77.242
+Erramallapalli	14.466,77.244
+Erramallipadu	16.884,81.347
+Erramamidi	17.477,81.999
+Erramamidivalasa	18.492,83.037
+Erramanapalle	18.246,81.619
+Erramanayakkanpalaiyam	11.545,78.135
+Erramanayakkanpatti	10.494,77.587
+Erramanayakkanur	9.978,77.620
+Erramannugunta	12.630,78.015
+Erramannuguntalu	12.641,78.456
+Erramantavalasa	18.717,83.197
+Erramapigaripalle	14.005,78.561
+Erramareddigaripalle	13.710,78.299
+Erramatam	15.995,78.419
+Erramatla	17.383,81.663
+Erramatti Thanda	17.927,78.127
+Erramattivandlapalle	13.676,78.419
+Erramdoddi	15.976,77.017
+Errametla	17.383,81.662
+Erramitta	13.465,78.787
+Errammagaripalle	13.673,78.351
+Errammareddihalli	13.535,78.003
+Errammashettigudem	17.064,79.737
+Errampadu	17.516,82.205
+Errampalaiyam	11.452,77.349
+Errampalem	17.125,82.074;17.374,81.891;17.316,81.844;17.745,82.566;17.516,82.205
+Errampalle	14.853,78.936;16.991,80.961;14.292,77.626;14.618,76.953;14.507,77.118;13.018,78.503
+Errampalli	14.618,76.953;14.123,77.227
+Errampallipadu	16.885,81.346
+Errampatti	12.439,78.465;10.084,78.086
+Errampeta	17.748,81.403;17.069,81.398
+Erramraju Gutta	17.723,81.225
+Erramrajupalle	13.425,79.346
+Erramreddigaripalle	13.710,78.299;14.233,78.716
+Erramreddipalem	17.539,81.877
+Erramreddipalle	14.464,78.181;15.019,79.312
+Erramreddivandlapalle	13.774,78.322
+Erramsettipalle	15.286,79.017
+Erramsettivaripalem	16.660,81.797;16.614,81.877
+Erramsettivaripalle	15.286,79.017
+Erramusalayyapalem	17.974,83.547
+Erramvaripalem	15.922,80.244
+Erramvaripalle	14.253,78.723
+Erramvaripalli	13.534,78.308
+Errana Betta	13.827,77.217
+Erranabilli	17.827,82.279
+Erranagannagaripalle	13.920,78.382
+Erranagannavaripalle	13.920,78.382
+Erranaganpatti	10.263,77.923
+Erranaguda	18.602,83.850
+Erranahalli	12.279,78.069
+Erranampatti	9.919,77.312
+Erranarayanapalle	14.252,78.730
+Erranayadu	17.584,82.514
+Erranayudupakalu	17.670,82.335
+Errandapalli	12.674,77.837;12.652,78.085
+Erranelakanapuram	15.746,77.761
+Erranelapalle	13.436,78.396
+Erraneligunta	16.731,81.634
+Errangivandlapalle	14.152,78.780
+Errankulipatti	11.274,78.399
+Errankuttai	11.577,78.460
+Errannaguda	18.602,83.841
+Errannagudem	17.114,81.346
+Errannanalingannanahalli	14.754,76.558
+Errannapalem	17.522,82.374
+Erraobayyanahatti	14.836,76.604
+Erraoherla	13.969,77.347
+Erraoni Kotala	17.276,78.154
+Errapadu	17.568,81.049
+Errapalem	16.222,79.758;16.276,79.562;15.701,79.995;17.745,82.566;16.266,80.585;16.386,79.448;16.094,79.405;15.008,79.766
+Errapalle	13.942,77.924;13.978,77.926;13.991,78.179;13.726,78.447;13.672,78.461;13.995,78.973;14.741,78.826;15.248,79.007;13.344,78.478;13.410,79.011;17.926,78.773;13.942,77.722;14.802,78.639;13.912,78.068;13.792,78.158;13.677,78.126;13.409,78.672;14.451,78.283;14.261,78.325;14.480,78.551
+Errapallevandlapalle	13.879,78.195
+Errapalli	13.954,77.726;19.083,82.241
+Errapapireddigaripalle	14.217,78.951
+Errapentla	13.788,77.972
+Errapotemahalli	13.576,77.408
+Errappagaripalle	14.223,78.675;13.571,78.638;14.263,78.390
+Errappampalaiyam	11.207,77.739
+Errappanapalya	13.678,77.300
+Errappanayakkanpalaiyam	11.239,77.480;11.509,77.681;11.190,77.740;11.353,77.814
+Errappanayakkanur	12.411,78.402;11.392,77.573
+Errappasettipalle	13.392,78.489
+Errappavandlapalle	13.701,78.488;13.502,78.471
+Errapu Vandlapalle	13.502,78.472
+Errapuram	13.742,77.156
+Erraraddipalli	17.712,78.830
+Erraram	18.486,80.082
+Errareddipalle	15.117,79.702
+Errareddiyur	11.820,77.944
+Erraredipalem	15.118,79.697
+Errasamantivalasa	18.725,83.210
+Errasanipalle	13.790,78.463
+Errasari Konda	15.815,79.060
+Errasettikandigai	13.904,79.847
+Errasigehalli	12.362,78.155
+Erraspalle	14.494,78.635
+Erraswamipalle	14.249,78.231
+Erraswamivandlapalle	14.250,78.239
+Erratharmu Konda	17.454,81.700
+Erratimmakkapatti	9.959,77.561
+Erratimmanapalle	13.350,78.706
+Errattakomban	11.059,76.394
+Erravadipalem	17.932,83.205
+Erravadiplem	17.931,83.205
+Erravalasa	18.202,83.849
+Erravalle	17.760,78.755
+Erravandlapalle	13.492,78.836;13.643,78.361
+Erravanipalem	17.884,83.253;17.891,83.133;17.782,83.106
+Erravanipalli	14.284,77.821
+Erravanipeta	18.679,84.404
+Erravankapalle	14.236,78.047
+Erravaram	17.372,81.594;17.598,82.963;17.587,82.559;17.705,82.709;17.865,82.226;17.767,82.466;18.169,83.731;17.231,82.121;17.689,82.551;17.546,82.843
+Erravarigudem	16.947,80.945;16.904,81.021
+Erravaripalem	13.705,79.133
+Erravaripalle	13.643,78.361
+Erravula Konda	14.222,78.930
+Erravulapalle	14.480,78.460
+Erraya Cheruvu	16.704,81.692
+Errayagudem	17.293,81.347;17.177,81.428
+Errayakavundanpudur	10.505,77.730
+Errayapalle	13.419,78.404
+Errayinahalli	14.952,76.581
+Errayya Gudem	17.178,81.428
+Errayyagaripalle	14.011,77.779
+Errayyagaripalli	14.009,77.779;13.519,78.162;13.700,78.014
+Errayyapalem	17.931,83.494
+Errepalli	13.511,79.063
+Errepalli Pambala Palli	13.365,79.028
+Erriahpally	18.410,79.641
+Erriguda	18.933,82.369
+Errinatham	10.920,79.484
+Erriput	19.142,83.048
+Errivandla Palli	13.787,78.880
+Errivandlapalli	13.819,78.394
+Errivanipalle	14.284,77.822
+Errlamatur	15.180,78.128
+Errugudipadu	13.785,79.632
+Errumasettinarasimhanayudikhandriga	13.194,79.500
+Ersama	20.202,86.406
+Ersanigudem	17.193,79.276
+Ersapalli	18.656,77.927
+Ersatpalle	17.233,77.547
+Erti	29.406,77.265
+Erttu	9.123,76.744
+Eru	20.922,72.910
+Eru Gutta	14.282,78.562
+Eru Nadi	25.016,75.637
+Eru River	23.336,73.488
+Eru Todu	9.139,76.874
+Erua	23.980,84.320
+Erua Nadi	21.995,85.113
+Erua Pahar	21.938,85.177
+Eruar	23.459,87.871
+Erud	23.616,85.171;23.772,84.716
+Erudikavundanpatti	10.578,78.425
+Erudikkampatti	10.705,78.201
+Eruduguttahalli	12.310,78.025
+Erudukottai	12.456,77.831
+Eruduppatti	10.531,78.586
+Erugampatti	12.037,78.441;11.751,78.674
+Eruganhalli	11.695,76.935
+Erukalabidaru	13.898,78.941
+Erukalacheruvu	15.545,77.772
+Erukalapalem	15.939,80.693
+Erukalapeta	18.311,83.302
+Erukalasangam	15.559,79.615
+Erukamalaikambe	11.300,76.844
+Erukangaripalli	13.454,79.135
+Erukanthoti	12.977,79.334
+Erukavada	17.865,82.835
+Erukkalakkottai	10.230,79.033
+Erukkalampalaiyam	10.754,77.337
+Erukkalampottalkudi	9.655,78.912
+Erukkalangattupalaiyam	11.184,77.463
+Erukkalangattupudur	11.029,77.530
+Erukkalangattuvalasu	11.023,77.692
+Erukkalankadu	11.729,77.747
+Erukkalankattu Pudhur AR Street	11.418,78.083
+Erukkalankuttai	11.406,78.024
+Erukkalapatti	8.570,77.589
+Erukkamanippatti	10.510,78.697
+Erukkambattu	13.091,79.265
+Erukkampallam	10.789,79.198
+Erukkampattu	11.875,78.746
+Erukkancheri	13.126,80.253
+Erukkandurai	8.188,77.649
+Erukkankattuppadugai	11.331,79.696
+Erukkankuppam	11.545,79.269
+Erukkanthittu Valavu	11.664,77.813
+Erukkattancheri	11.040,79.835
+Erukkattur	10.741,79.561
+Erukkilainattam	10.015,78.172
+Erukkilaivellur	9.790,78.165
+Erukkur	11.281,79.717
+Erukkuvay	13.353,80.044
+Erukkuvoy	13.352,80.042
+Erukonda	18.054,83.567
+Erukopadu	17.036,80.548
+Erukulapeta	18.502,83.239
+Erukulupeta	18.506,83.239
+Erukumanipatti	10.510,78.696
+Erukunayudupalem	17.760,83.107
+Erukupalem	14.355,79.985
+Erukuti	19.148,83.570
+Erukuvanipalem	17.678,83.061
+Erulanpatti	9.342,78.430
+Erulappapuram	8.158,77.435
+Eruluvadcham	13.366,79.353
+Eruma Mala	10.241,77.062
+Erumad	11.569,76.259
+Erumai Malai	10.375,77.249;10.241,77.062
+Erumaichadi Ar	9.069,77.219
+Erumaikadai	11.876,78.530
+Erumaikaranpudur	10.933,77.975
+Erumaikaranur	10.786,78.330
+Erumaikkaranpalaiyam	11.248,77.458
+Erumaikkulam	9.527,78.449;9.704,78.212;9.254,78.408
+Erumaikulam	8.325,77.856
+Erumaipadugai	10.804,79.385
+Erumaipatti	10.990,79.323;11.919,78.012;9.402,78.572
+Erumaipatti Malai	10.251,77.058
+Erumaipatty	11.560,77.917
+Erumaipatty AD Street	11.565,77.915
+Erumaipatty AR Street	11.563,77.919
+Erumaippadugai	10.801,79.387
+Erumaippatti	11.265,78.629;11.147,78.290;11.561,77.917;10.082,78.473;9.528,78.878
+Erumaisoikudi	10.363,77.155
+Erumaivetti	12.610,79.579
+Erumaivettippalaiyam	13.240,80.118
+Erumaiyur	12.955,80.082
+Erumajkkaranpalaiyam	11.432,77.279
+Erumakkadu	9.310,76.676
+Erumakkulam	12.414,75.182
+Erumakkuzhi	9.171,76.644
+Erumalainayakkanpatti	10.126,77.634
+Erumalnayakkanhalli	12.240,78.146
+Erumampatti	12.095,77.981;12.406,78.292
+Erumamunda	11.365,76.221
+Erumanantangal	11.946,79.516
+Erumanayakkanpalaiyam	10.778,77.791
+Erumanayakkanpatti	11.088,78.095
+Erumanur	11.544,79.292
+Erumapalaiyam	11.632,78.170
+Erumapalayam	11.643,78.168
+Erumapatti	11.147,78.292
+Erumapatty	11.549,78.379
+Erumappatta	10.792,76.017
+Erumatala	10.090,76.367
+Erumayanur	12.549,78.930
+Erumbadam	9.663,76.995
+Erumbottupoyil	11.431,75.886
+Erumbukad	8.151,77.394
+Erumbukkanni	10.729,79.743
+Erumbukulipalayam	11.307,77.899
+Erumbur	12.538,79.531;11.464,79.522;11.817,78.684
+Erumelikara	10.023,76.415
+Erumely	9.481,76.845
+Erumenahalli	12.293,78.112
+Erumeychangudi	11.255,79.739
+Erumiyampatti	11.976,78.440
+Erumpatti	11.549,78.381
+Erumpundi	12.324,79.221
+Erumuthanapalli	12.347,77.689
+Erumuttanhalli	12.347,77.689
+Erupalli	18.344,79.472
+Eruppa	10.773,76.300
+Eruppalli	12.122,77.989
+Eruppatti	12.696,79.694
+Eruppukkurichchi	11.545,79.388
+Erupumalla	17.116,77.759
+Erur	19.996,79.191;24.689,84.756;8.934,76.942
+Eruru	15.493,76.508;14.167,80.050;15.202,77.272
+Erusagoundanur	11.773,77.908
+Eruthempathy	10.750,76.867
+Eruthikonpatti	10.705,78.201
+Eruthu Guddai	12.403,78.732
+Eruthukaranpatti	11.152,79.072
+Eruthukaranur	11.894,77.725
+Eruthuvapuzha	9.432,76.920
+Eruttanad	8.732,76.873
+Eruttukkaranpatti	11.152,79.073
+Erutukada	8.292,77.260
+Eruvada	18.571,83.553;17.681,81.526
+Eruvadi	8.444,77.605
+Eruvajamgampalle	14.713,78.788
+Eruvajellivaripalle	14.133,78.648
+Eruvakkam	12.533,79.940
+Eruvapalem	14.854,78.614
+Eruvatti	11.806,75.530
+Eruvatty	12.183,75.412
+Eruvaypatnam	11.764,78.891
+Eruvessy	12.076,75.561
+Ervachintal	19.147,78.700
+Ervadi	9.209,78.710;10.859,79.248;10.910,79.730;11.805,77.915
+ErvadiPoolampatti	10.824,78.246
+Ervadipallachcheri	10.864,79.254
+Ervadipallacheri	10.864,79.254
+Ervadipettampatti	11.558,78.112
+Erwa	20.754,79.614;20.655,79.582
+Erwadi	11.805,77.919
+Erwara	25.049,77.696
+erumsalai	10.737,79.821

@@ -1,0 +1,30 @@
+Ij	16.017,77.683
+Ijalapur	20.510,76.013
+Ijalhatti Kallu	12.361,77.875
+Ijali Bk	19.141,77.467
+Ijali Kh	19.138,77.471
+Ijani	21.283,79.505
+Ijara	34.174,74.227
+Ijargarh	26.614,82.773
+Ijarilakamapura	14.808,75.393
+Ijarta	25.356,84.803
+Ijaula	29.662,79.635
+Ijaur	27.520,79.318
+Ijeri	16.910,76.699
+Ijhora	20.508,75.915
+Ijihalli	13.626,77.292
+Ijipeta	18.448,83.713
+Ijjalaghatta	12.756,76.722
+Ijjarapalem	18.259,83.699
+Ijjatgaon	19.008,77.593
+Ijjatgaon Bordi	18.994,77.591
+Ijjipeta	18.321,83.720;18.448,83.713
+Ijjipurapupeta	18.333,83.597
+Ijli	19.140,77.468
+Ijmiliyatola	25.284,85.096
+Ijni	21.283,79.505
+Ijora	18.594,75.706
+Ijra	30.407,78.860;25.458,83.204;26.045,84.324;26.502,84.099;26.312,86.004
+Ijrapatti	26.338,86.014
+Ijri	25.526,83.570;25.648,84.533
+Ijrial	27.118,80.939

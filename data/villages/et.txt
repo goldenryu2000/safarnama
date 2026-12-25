@@ -1,0 +1,241 @@
+Eta	29.166,74.176;27.309,78.219
+Eta Kadavu	11.778,75.456
+Etabarpalli	17.271,78.207
+Etabe	28.808,95.935
+Etacheri	10.878,76.781
+Etadhurmi	19.566,80.510
+Etagudapara	19.123,81.565
+Etah	27.560,78.658
+Etah Crossing	27.114,78.589
+Etaha	26.040,81.644
+Etahar	26.557,78.674
+Etahi	27.001,82.456
+Etahia	26.848,82.626
+Etai	21.810,81.808
+Etaile	25.102,79.149
+Etaili	26.762,79.365
+Etakkad	11.308,75.768
+Etakkal	11.610,76.228
+Etakkare	11.356,76.303
+Etalapadu	17.364,81.801
+Etalapoda Bodu	13.568,79.850
+Etalin	28.608,95.872
+Etalin Market	28.611,95.872
+Etampuram	17.942,80.995
+Etamunda	11.765,75.923
+Etaola	29.332,76.742
+Etaora	24.532,80.465;24.589,80.531
+Etapaka	17.689,80.903
+Etapalem	17.695,83.155
+Etapalle	19.184,79.804
+Etapalli	19.598,80.227
+Etara	26.075,81.353
+Etawa	21.996,78.368;24.184,78.203;22.054,78.638;27.251,75.722;21.547,78.081;25.853,87.372
+Etawah	26.778,79.022
+Etawahi	21.010,79.744
+Etawarti	18.606,81.034
+Etayada	26.341,78.554
+Etayattur	10.231,76.330
+Etbarpur	28.026,77.679;17.588,77.321;27.759,78.821
+Etbarpur Tanda	17.577,77.344
+Etcherla	18.280,83.820
+Ete	23.722,84.659
+Etebarapura	17.575,77.320
+Etegaddapalle	13.799,77.751
+Etegaddapalli	13.781,77.785
+Etegaon	20.096,81.373
+Etegarda	20.510,80.854
+Etekonari	20.037,81.621
+Etepalli	19.183,79.801
+Etgenhalli	14.064,75.771
+Ethakota	16.723,81.835
+Ethalampalaiyam	11.027,76.884
+Ethalkonda Dadi	13.447,79.234
+Ethalnaickanur	11.801,77.970
+Ethamakalahalli	13.449,77.764
+Ethamukkala	15.374,80.113
+Ethan Guddai	12.291,77.766
+Ethapur	11.662,78.476
+Ethina Guddai	12.246,77.306;12.080,77.313
+Ethinorai Guddai	12.074,77.632;12.153,77.547
+Ethipothala	16.537,79.405
+Ethipotila	16.537,79.405
+Ethiram Mala Colony	11.334,75.887
+Ethirmedu	11.445,77.728
+Ethodu	13.908,78.155
+Ethonda	18.617,77.822
+Ethonda Camp	18.605,77.824
+Ethukalva Thanda	16.989,77.870
+Ethul Malai	12.021,78.149
+Ethur	12.250,77.078
+Ethurahalli	13.066,78.504
+Ethuru Boli	12.023,77.570
+Ethus	15.721,73.953
+Eti Avalatandrapadu	15.849,78.058
+Eti Avalatanrapadu	15.849,78.058
+Eti Guda	19.329,79.874
+Eti Koppaka	17.486,82.746
+Etiasa	22.869,85.510
+Etiben Mitsa (Watch Tower)	26.392,94.533
+Etigadda Mohmdapur	17.930,78.082
+Etigaddagollahalli	13.562,78.106
+Etigaddapalem	15.374,80.051
+Etigaddapalle	14.014,78.504
+Etigaddapalli	13.778,77.769;13.628,77.958
+Etigavirammapeta	17.736,82.580
+Etikoppaka	17.500,82.733
+Etimadpur Ajnera	26.988,78.152
+Etimoga	15.861,80.900
+Etinagavaram	17.765,80.924
+Etinipatti	10.521,78.758
+Etipalle	17.474,81.964
+Etirakunnu	11.675,76.184
+Etiseri	9.300,77.532
+Etkadpur Bhatpura	28.717,78.499
+Etke	23.584,85.853
+Etkedih	22.986,85.403
+Etla Yerravally	17.248,78.094
+Etlamvaripalle	13.628,78.750
+Etmad Sarai	28.497,77.832
+Etmadpur	26.886,77.218;27.234,78.198;27.703,79.667;25.581,82.097;25.941,82.645
+Etqadpur	25.642,82.748
+Etrayaripalem	15.952,80.544
+Etre	22.884,85.312
+Ettadiparai	11.361,78.435
+Ettagi	14.110,75.899
+Ettaguda	18.267,81.199
+Ettagufa	18.596,81.590
+Ettaiyapuram	9.149,77.997
+Ettakkapatti	9.377,77.746
+Ettakkovil	9.963,77.656
+Ettakkudi	10.605,79.488
+Ettakodi	12.920,77.855
+Ettakuni	12.291,75.414
+EttalKadu	11.951,78.113
+Ettala Murippu	9.240,76.992
+Ettalappanayakkanpatti	10.479,78.141
+Ettamanaicknpatty	10.708,78.422
+Ettamanayakkanpalaiyam	10.903,77.268
+Ettamanayakkanur	10.563,78.018
+Ettamkuntu	8.438,77.333
+Ettan Wali	30.900,74.799
+Ettani	8.258,77.240
+Ettankulam	8.865,77.619
+Ettankunnu Kanikkudi	8.437,77.332
+Ettapara	18.409,81.020
+Ettapur	11.662,78.476
+Ettarai	10.834,78.593
+Ettarai Palayam	10.830,78.600
+Ettaraiveli	10.897,79.143
+Ettavanayakkanpudur	10.567,77.457
+Ettayampatti	10.196,78.251
+Ettepal	18.725,81.531
+Etteppatti	12.079,78.450
+Etteri	13.265,79.214
+Etthipothala Waterfalls	16.538,79.408
+Etthipothala Waterfalls view point	16.537,79.406
+Etti Malai	10.920,76.905
+Etticheri	9.879,79.050
+Ettichery	10.119,79.079
+Ettigadda Sangam	17.716,77.933
+Ettige	11.892,76.457
+Ettigehalli	14.233,75.418
+Ettikalpatti	11.384,76.602
+Ettikampalaiyam	11.189,77.954
+Ettikavundanur	10.767,77.903
+Ettikkampalayam	11.189,77.954
+Ettikkudi	9.775,78.700
+Ettikkulam	12.013,75.209
+Ettikkulattuppatti	10.441,78.037
+Ettikkulattuppattipudur	10.438,78.030
+Ettikkuttaipalaiyam	11.517,77.592
+Ettikottaipudur	11.441,77.529
+Ettikulam	12.014,75.208
+Ettikuttai	11.892,77.975;11.539,78.176
+Ettikuttaimedu	11.615,77.937
+Ettikuttaiyur	12.138,77.914
+Ettikuttumedu	12.983,79.819
+Ettila Malai	9.787,77.689
+Ettilappanayakkanpatti	9.062,78.026
+Ettimadai	10.891,76.908
+Ettimangalam	10.063,78.315
+Ettimaradagunta	12.044,77.971
+Ettimaradahalli	12.093,78.168
+Ettimarathur	12.647,78.916
+Ettimarattanur	11.482,77.928
+Ettimarudanur	11.386,77.915
+Ettina Bhuja	12.980,75.566
+Ettina Gudda	11.991,77.420
+Ettina Ora	11.900,77.441
+Ettinadudihalu	15.048,76.984
+Ettinahalli	14.199,77.204
+Ettinahatti	15.131,76.606
+Ettinakatte	12.998,76.041
+Ettinora Betta	11.759,77.261
+Ettintangal	13.189,79.736
+Ettipalli	12.621,77.991;12.746,78.010;12.741,78.131
+Ettipattu	12.360,79.690
+Ettipattunattam	12.711,79.699
+Ettipota	17.805,81.297
+Ettippatti	12.345,78.492;12.180,78.604
+Ettippulikkadu	10.488,79.313
+Ettirappatti	11.708,78.720
+Ettiseri	9.355,78.488;9.367,78.730;9.963,78.929
+Ettitangal	12.492,79.438
+Ettivadi	12.570,79.175
+Ettivayal	10.307,79.314;9.380,78.737
+Ettiyakavundanur	10.767,77.903
+Ettiyalur	10.818,79.592
+Ettiyampatti	12.055,78.542
+Ettiyanahalli	12.340,78.152;12.220,78.066
+Ettiyanur	12.058,78.170;10.817,79.592
+Ettiyapuram	12.588,79.361
+Ettiyarendal	9.779,78.561
+Ettiyathali	10.186,79.066
+Ettiyattidal	9.656,78.819
+Ettiyilthazhe	11.542,75.876
+Ettu Karadu	10.452,77.227
+Ettuga	11.892,76.456
+Ettugonahalli	13.577,77.261
+Ettukatti	11.727,76.880
+Ettukkaalpatti	10.606,78.810
+Ettukkalpatti	10.606,78.810
+Ettukkudi	10.613,79.723
+Ettukudi	9.809,78.994
+Ettukudipatti	10.034,78.679
+Ettukuttuvilai	8.324,77.908
+Ettumanoor	9.671,76.558
+Ettumanthidal	10.833,78.636
+Ettumanur	9.669,76.559
+Ettumukk	9.862,77.134
+Ettunali	9.787,78.033
+Ettunarada Betta	11.614,76.977
+Ettunayakkanpatti	9.496,77.940
+Ettunerala Betta	11.669,76.854
+Ettupulikadu	10.489,79.312
+Ettupuram Gutta	18.649,80.541
+Ettur	13.360,78.611;11.852,76.050
+Ettur Colony	9.998,77.092
+Etturu	13.360,78.611
+Etturvattam	9.394,77.912
+Ettuseri	9.835,79.079
+Ettuvallakkattupudur	11.014,77.687
+Etukuri. Varipalle	13.701,79.055
+Etukuru	16.264,80.427;17.616,81.746
+Etukuvalasa	18.691,83.172
+Etur	18.465,80.378;17.428,79.438
+Eturnagaram	18.340,80.429
+Eturu	14.636,78.690;16.630,80.296;12.929,78.404;18.464,80.382;14.779,78.147
+Eturukandrika	14.425,79.642
+Eturunagaram	18.344,80.434
+Etwa	24.568,80.466;24.624,80.469;25.521,84.801;24.751,84.821
+Etwa Chota	24.581,80.495
+Etwah	24.811,80.405
+Etwal	24.364,73.319
+Etwan	24.404,84.951
+Etwaria	24.621,84.803
+Etwarpur	25.575,85.126;25.580,85.331
+Etwarpur Nizamat	25.882,85.137
+Etwarpur Sisaul	25.845,85.212
+ethgaon	20.037,79.864
+ettigoundanpudur	11.287,78.169

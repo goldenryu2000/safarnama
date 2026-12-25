@@ -1,0 +1,37 @@
+Uyamballi	12.388,77.397;11.968,76.339;11.915,76.853
+Uyapeta	18.518,83.792
+Uyarattukudiyiruppu	8.351,77.961
+Uyattappallam	11.190,79.433
+Uygonahalli	12.675,76.536
+Uyigaudanahalli	12.310,76.345
+Uyigonahalli	12.675,76.536
+Uyigondanahalli	12.311,76.345;12.203,76.334
+Uyigondanahalli Koppalu	12.304,76.428
+Uyikondan Siruvayal	10.112,78.730
+Uyilatti	11.466,76.836
+Uyilatty	11.466,76.836
+Uyilnattam	11.922,77.289
+Uyok Ching	24.926,94.115;24.714,93.749
+Uyumpok	24.943,94.034
+Uyur	22.980,85.127
+Uyyakkondan	10.022,78.790
+Uyyakkondan Siruvayal	10.113,78.733
+Uyyakkondantirumalai	10.815,78.657
+Uyyakondan Thirumalai	10.815,78.658
+Uyyala Thanda	17.982,79.274
+Uyyala Wada	15.217,78.895
+Uyyalachinta	13.136,79.090
+Uyyalamadugu	17.387,81.958;18.123,80.874
+Uyyalamadugu (G)	18.126,80.874
+Uyyalamadugu (Z)	18.121,80.874
+Uyyalamarrimanuthanda	12.791,78.535
+Uyyalamitta	13.233,78.710
+Uyyalapalle	14.423,79.390
+Uyyalapalli	14.424,79.390
+Uyyalavada	15.102,78.397;15.631,78.075;15.217,78.894
+Uyyalavaripalle	13.750,78.187
+Uyyalawada	16.501,78.288;15.631,78.075;17.288,79.514
+Uyyalumamidipadu	18.464,83.019
+Uyyamballi	12.388,77.398;11.949,76.342
+Uyyandana	16.521,80.108
+Uyyavanivalasa	18.334,83.189

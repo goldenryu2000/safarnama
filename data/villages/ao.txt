@@ -1,0 +1,54 @@
+Ao	25.616,94.114
+Aoabakpur	28.913,78.764
+Aoasberia	22.277,88.155
+Aobaira	27.744,79.691
+Aochagalimi	26.145,94.527
+Aodong	27.580,91.893
+Aodra	26.282,82.111
+Aogipur	28.075,77.883
+Aohal Gir Dih	27.689,82.248
+Aohali Pobleng	28.254,95.600
+Aohheran Got	32.968,76.160
+Aohhnal	33.298,75.276
+Aohholbani	33.348,75.498
+Aohraj Rai	26.670,84.124
+Aojeh	31.858,76.065
+Aola	22.072,85.898
+Aolabhata	20.186,82.592
+Aolajhiri	21.828,80.215
+Aolaposh	21.812,85.027
+Aoleghat	21.463,79.133
+Aolia	22.272,74.727
+Aolia Kanhar	21.947,80.038
+Aolipura	22.343,74.987
+Aolmira	29.908,79.813
+Aon Ka Khera	25.701,75.843
+Aonla	28.273,79.163
+Aonla Ghat	28.880,78.876
+Aonla Kot	29.400,79.311
+Aonlabhata	20.295,82.604
+Aonlachaka	21.443,82.981;21.702,83.185
+Aonlakhera	29.145,79.809
+Aonlakot	29.396,79.314
+Aonlatoli Pahar	23.410,84.386
+Aonokpu	26.629,94.507
+Aonra	25.315,82.281;24.739,82.395
+Aonra Nala	22.245,82.960
+Aonradih	23.496,85.800
+Aonradiha	26.933,82.752;26.936,82.819
+Aonrahia Majharia	27.008,82.949
+Aonri	22.629,77.556;20.013,81.560;27.072,78.559;20.939,81.671
+Aonsar	20.940,81.517
+Aonti	23.643,74.176
+Aopao	26.579,94.932
+Aoradabri	21.084,82.300
+Aorai	21.419,82.266
+Aoreda	20.323,82.815
+Aori	24.188,75.408
+Aoritola	21.419,80.281
+Aornada	17.112,82.352
+Aosan Kuian	27.129,82.739
+Aoshal	33.201,75.695
+Aoudhutwadi	18.422,75.961
+Aousanpura	23.414,76.568
+Aoutpalli	18.562,80.984

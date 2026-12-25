@@ -1,0 +1,445 @@
+Ul	27.775,81.027
+Ula	22.723,88.556
+Ulachiguravaraju	13.227,79.511
+Ulachupur	25.609,81.504
+Uladaka	23.473,85.808
+Ulaga	14.880,74.244
+Ulagachikadu	10.516,79.702
+Ulagal	12.411,77.011
+Ulagalandanvayal	10.120,78.956
+Ulagam	12.591,78.022
+Ulagambatti	12.375,77.985
+Ulagampatti	10.322,78.508;10.449,77.936
+Ulaganathankadu	10.486,79.850
+Ulaganathapuram	10.417,78.824
+Ulaganeri	9.951,78.180
+Ulagani	9.778,78.042
+Ulagankathanpatti	10.642,78.924
+Ulagankattanpatti	10.642,78.924
+Ulagankulam	8.582,77.587
+Ulaganodai	9.390,78.389
+Ulagapalayam	11.281,77.947
+Ulagappalaiyam	11.363,77.951
+Ulagappampalayam	11.363,77.949;11.310,77.928
+Ulagappampalayam Ar St	11.359,77.952
+Ulagappanpalaiyam	11.310,77.928
+Ulagappanur	11.551,77.988
+Ulagapuram	11.220,77.616
+Ulagaretchegarpuram	8.235,77.772
+Ulaghpur	29.058,77.770
+Ulaginipatti	10.046,78.520
+Ulagupichchanpatti	9.954,78.303
+Ulaha	31.994,75.800
+Ulaheri	27.890,76.512;27.638,76.622
+Ulahia	27.314,82.245
+Ulahni	29.599,77.175
+Ulahtapur	27.985,78.924;28.294,79.611
+Ulahwa Purwa	27.670,82.000
+Ulai Khera	27.845,78.924
+Ulai Nadi	24.938,86.252
+Ulaibettu	12.919,74.932
+Ulainigad	29.860,79.443
+Ulaipur	27.004,82.645
+Ulaiya	28.106,79.010
+Ulaiyakkunram	10.516,79.433
+Ulaiyanur	11.698,79.259
+Ulajhiri Nala	21.717,77.438
+Ulakh	30.904,77.379
+Ulakhera	23.505,78.029
+Ulakheri	24.141,77.466
+Ulakkudi	8.773,77.850;9.974,78.928
+Ulakkurutti Ar	10.029,77.347
+Ulakoppa	13.714,75.053
+Ulakpur	29.466,78.167;27.634,80.867
+Ulalapathi	10.783,76.893
+Ulalka	28.338,79.830
+Ulamcherlarajupalem	17.051,81.136
+Ulamedu	11.355,78.175
+Ulamogaru	12.691,75.229
+Ulana	27.024,74.884;30.371,76.631;30.270,78.791
+Ulanad	10.090,76.273
+Ulanadu	9.236,76.696
+Ulanahalli	14.209,74.791
+Uland	15.731,74.214
+Ulanda	27.582,77.173;20.814,84.240
+Ulandambattu	11.864,79.478
+Ulandhar	29.987,80.013
+Ulandi	23.735,87.530
+Ulangara	30.078,79.602
+Ulani	29.989,80.011;29.798,79.489;10.725,79.644;28.858,79.858
+Ulanj	24.106,85.188
+Ulans	32.451,76.447
+Ulao	25.416,86.093
+Ulap	21.859,83.824
+Ulapadar	19.393,83.806
+Ulapadu	13.358,78.449
+Ulapalli	16.930,82.050
+Ular	25.357,84.844;27.071,79.459
+Ularmau	25.914,81.074
+Ularwari	26.076,84.573
+Ulat	23.377,69.458;22.048,79.863;21.876,81.310
+Ulatalabhagam	9.736,76.326
+Ulatan Nala	20.171,79.415
+Ulatiga	13.625,75.041
+Ulatu	23.622,85.127;23.484,85.379;23.496,85.473;23.298,85.421;23.205,85.420;23.277,85.501;23.825,84.638;23.756,84.948
+Ulatutoli	23.376,85.475;23.250,85.491
+Ulau	27.183,78.314
+Ulavabhadra	19.006,83.768;18.986,83.847
+Ulavadi	13.400,78.086
+Ulavadiba	14.246,79.965
+Ulavaipu	9.803,76.332
+Ulavalavaripalle	13.579,78.781
+Ulavapad	15.166,79.996
+Ulavapadu	17.610,81.967
+Ulavapalle	14.433,78.524;14.727,80.000;14.888,78.491
+Ulavapalli	14.540,79.584
+Ulavasankatihalli	14.788,76.664
+Ulavatti	14.991,76.158
+Ulavavaripalem	14.904,79.430
+Ulavaykkal	11.928,79.740
+Ulavaypu Viewpoint	9.803,76.330
+Ulavi	14.272,75.109;15.005,74.510
+Ulavinagondi	13.717,76.304
+Ulavukattuvalavu	11.352,78.397
+Ulawti	26.687,77.666
+Ulayati Nala	23.513,77.932
+Ulba	21.354,83.521;21.019,81.654;21.272,82.353
+Ulbaras	34.417,75.725
+Ulbha	20.509,82.649
+Ulbi	21.031,81.665
+Ulchaka Malwada	14.295,80.032
+Ulchala	15.833,77.919
+Ulchekkadi	12.019,78.744
+Ulda	24.968,82.096;25.136,82.237
+Ulda Maheshganj	25.580,81.711
+Uldag	23.652,84.633
+Uldan	24.059,78.777;25.440,79.423;28.982,79.898
+Uldana Kalan	24.468,78.817
+Uldana Khurd	24.289,78.797
+Uldana Nala	23.246,79.900
+Uldanda	23.875,83.995
+Uldani	18.634,82.456
+Uldapur	27.565,78.362
+Ulden	25.388,79.018
+Uldepur	29.027,76.992;29.051,77.744
+Uldhampu Nala	32.876,76.867
+Uldhan	28.800,77.714
+Uldia	26.241,73.757
+Ule	17.777,75.955
+Uled	32.343,76.050
+Uledvaripalem	14.215,80.073
+Ulehr	32.000,76.452
+Ulela	25.515,75.245
+Uleni	29.776,80.415
+Uler	32.494,75.538
+Uler Ka Pura	26.285,77.644
+Ulera	25.351,75.510;19.852,81.809
+Ulerahalli	13.003,78.086
+Uleri	24.934,80.687
+Uleta	27.952,76.972
+Uletokpo	34.243,77.115
+Ulewadi	17.761,75.966
+Uley	34.334,77.132
+Uleytokpo	34.253,77.093
+Ulgadde	14.655,74.413
+Ulgair	29.486,79.521
+Ulgana Nala	22.875,78.586
+Ulgara	23.072,84.978;24.011,84.490;23.705,85.858;23.689,84.599
+Ulgaur	29.483,79.520
+Ulgesi	18.940,83.405
+Ulha	27.079,81.624
+Ulhaitapur	28.011,79.658
+Ulhani	32.457,76.645
+Ulhara	23.822,85.532
+Ulhas	23.222,87.896
+Ulhas River	19.300,72.833
+Ulhasnagar	19.224,73.167
+Ulhelar	32.464,75.969
+Ulher	31.999,76.453;31.794,76.372
+Ulhera	29.682,77.842
+Ulhi	26.436,81.759
+Ulhi Kalan	24.593,81.596
+Ulhi Khurd	24.583,81.610
+Ulho	24.851,83.896
+Ulhopur	25.109,83.052
+Ulhpur	25.281,82.377
+Uli	12.889,75.175;30.153,78.865
+Uli Biaho Tower	35.741,76.148
+Uli Hamsa	22.857,85.433
+Uli Rajabasa	22.624,85.780
+Ulial	29.946,78.345
+Ulial Walla	29.887,78.392
+Uliamba	21.072,73.992
+Uliana	26.099,76.462
+Uliapur	27.514,79.318
+Uliathadka	12.774,75.014
+Ulibanda	12.392,77.644
+Ulibar	24.081,86.005
+Ulibele	13.598,78.057
+Ulibera	22.775,85.488;22.683,85.684
+Ulibetta	11.504,76.133
+Ulibogula	17.558,82.115
+Uliburu	22.327,85.448
+Ulichi	15.546,80.156
+Ulida	23.236,85.549
+Ulidih	22.424,85.940;23.254,85.444;23.029,85.351;23.234,85.714;23.028,85.735;23.009,85.846;22.950,85.599;22.793,85.975;22.625,85.935
+Uligepalle	16.178,77.704
+Ulighitu	25.020,87.651
+Uligogula	17.370,82.199;17.558,82.115
+Uligutu	22.653,85.681
+Ulihatu	22.973,85.491;22.298,85.897;22.119,85.882;23.187,85.487;22.911,85.051;22.136,85.574;22.567,85.851;22.191,85.944
+Ulihatutoli	22.905,85.044
+Ulihurang	22.937,85.537
+Ulikala	12.805,76.031
+Ulikalakoppal	12.801,76.028
+Ulikantapalle	14.904,77.804
+Uliki	19.122,83.326
+Ulikkal	12.040,75.664
+Ulikmullam	11.578,76.340
+Ulikunnu	11.428,75.863
+Uliladdalavandlapalle	14.045,78.307
+Ulilohar	23.150,85.747
+Ulimangalam	12.541,77.721;12.533,77.760
+Ulimella	14.444,78.264
+Ulimella (R)	14.444,78.265
+Ulimeswaram	17.147,82.140
+Ulina	29.788,79.504
+Ulinanjanpura	11.946,77.015
+Ulindakonda	15.647,77.972
+Ulinjalavandlapalli	14.044,78.309
+Ulipadi	13.109,74.861
+Ulipadu	18.384,83.201
+Ulipahari	24.205,83.955
+Ulipiri	18.938,83.443
+Ulipitta	19.277,79.234
+Ulipuram	11.469,78.459
+Ulipurampudur	11.477,78.434
+Ulirvada	21.282,75.329
+Ulisahi	20.279,84.587
+Ulisai	22.030,85.862
+Ulittimadai	9.670,78.310
+Ulivala	12.842,76.336;12.799,76.039
+Uliveeranapalli	12.653,77.743
+Uliya	19.805,80.572
+Uliyakovil	8.905,76.607
+Uliyal	29.945,78.345
+Uliyaman Shola	11.517,76.449
+Uliyambakkam	13.154,79.652
+Uliyampakkam	13.150,79.650
+Uliyampattu	12.154,79.243
+Uliyana	26.089,76.471
+Uliyanallur	12.968,79.558
+Uliyanellur	12.968,79.559
+Uliyannur	10.098,76.340
+Uliyannur Puzha	10.089,76.335
+Uliyaragoli	13.245,74.743
+Uliyargoli	13.241,74.742
+Uliyathadukka	12.542,75.000
+Uliyazhathura	8.582,76.922
+Uliyazhthura	8.580,76.926
+Uljhawan	23.103,77.181
+Ulka	23.916,83.789
+Ulka Garhi Khal	30.167,78.857
+Ulkadai	11.461,79.520
+Ulkanda	23.891,87.810
+Ulkari	28.771,79.871
+Ulkhadi Nadi	21.497,74.015
+Ulkhar	21.661,83.075
+Ulkhet	29.969,79.776
+Ulkimari	22.083,88.245
+Ulkombai	11.848,78.157
+Ulkundi	21.935,84.934
+Ulla	32.712,76.301
+Ulladanthara Colony	9.782,76.432;9.804,76.396
+Ulladibba	14.191,80.112
+Ullaganganahalli	12.732,76.733
+Ullagaram	12.977,80.197
+Ullagudem	17.055,81.004
+Ullah	19.181,78.069;24.010,87.658
+Ullaha	27.559,81.097;26.940,82.302
+Ullai	25.249,74.161
+Ullak	29.836,75.252
+Ullake	30.978,74.578;31.023,74.543
+Ullal	12.818,74.846;14.777,74.892;14.734,74.921
+Ullala	14.727,74.929;9.716,76.417
+Ullala Todu	9.724,76.413
+Ullalthi Dev	12.722,75.117
+Ullamau	27.366,80.038
+Ullamkombai	11.787,77.764
+Ullampalle	16.603,78.599
+Ullampalli	18.181,79.224
+Ullampally	18.181,79.224
+Ullamparru	16.532,81.728
+Ullanahalli	14.765,76.449
+Ullandri	18.927,83.426
+Ullanke	31.002,74.524
+Ullannoor	9.258,76.677
+Ullanuru	15.499,76.719
+Ullapa Chelima	14.241,78.120
+Ullapalem	15.237,80.070
+Ullapatipalem	17.272,81.983
+Ullappanahalli	13.433,77.965
+Ullappanhalli	13.433,77.965
+Ullar	8.625,77.302
+Ullarthi	14.398,76.739
+Ullarti	14.397,76.739
+Ullarti Kaval	14.399,76.706
+Ullascheri	11.748,76.014
+Ullatti	15.076,75.492;12.612,77.999;12.529,77.975
+Ullavalli	13.027,76.583
+Ullavur	12.794,79.890
+Ulle	24.985,84.834
+Ullelapadu	18.405,83.193
+Ullenahalli	12.619,76.042
+Ullenhalli	13.095,77.113
+Ullepalli	17.447,79.920
+Ulleripet	11.820,79.727
+Ullerippattu	11.821,79.725
+Ullerkutti	19.503,83.801
+Ullesugur Tanda	16.661,77.076
+Ullesuguru	16.644,77.082
+Ulli	12.891,78.843
+Ulli Thimmaipalle	17.979,78.478
+Ullia	12.837,74.886
+Ulliam Konda	16.287,77.963
+Ullibhadra	18.755,83.479
+Ullibhadra ( Vullibhadra )	18.754,83.478
+Ulligundam	16.916,77.494
+Ulligunta	17.650,82.009;13.178,78.585
+Ullikadai	10.922,79.208
+Ullikallu	14.898,77.796
+Ullikkadai	10.922,79.208
+Ullikkottai	10.593,79.417
+Ullikoppal	12.779,76.027;12.996,76.244
+Ullikottai	10.598,79.419
+Ullimadiguda	18.684,83.865
+Ullimanuguda	18.684,83.865
+Ullimillipalem	17.486,82.687
+Ullipalem	16.027,81.060;16.000,80.795
+Ullipeta	18.354,83.602
+Ullivalasa	18.359,83.593
+Ullivanikuntapalle	14.103,78.466
+Ullivarapadu	17.936,82.493
+Ulliyakkudi	11.083,79.228
+Ulliyakottai	10.664,78.070
+Ulliyakudi	11.083,79.228
+Ulliyappanhalli	13.026,77.213
+Ulliyeri	11.451,75.771
+Ulliyil	11.959,75.642
+Ullodu	13.643,77.698
+Ulloor	8.530,76.929
+Ulloor 74	13.629,74.903
+Ullu Guda Para	19.467,82.073
+Ullu Purwa	27.292,82.356
+Ullubeng	19.449,83.478
+Ullugirikki	12.551,77.967
+Ulluki	18.958,83.358
+Ullunda	20.954,83.879
+Ullupur	27.310,82.306
+Ullur	11.063,78.573;10.971,79.402;18.898,80.363;14.387,74.585;8.533,76.930
+Ullur Pudukkottai	10.361,79.361
+Ullurpatti colony	9.494,77.696
+Ulluru	14.387,74.583;13.626,74.908;13.780,74.661
+Ullurvallamanattam	10.687,79.450
+Ulman	24.049,83.988;23.859,84.031
+Ulmuru	17.688,81.353
+Ulna	29.997,78.652
+Ulnapur	27.690,80.041
+Ulnar	18.986,82.022;19.170,82.118
+Uloo	27.082,76.997
+Uloor	18.885,80.361
+Ulot	32.647,75.539
+Ulpanmardi	16.248,76.978
+Ulparuppu	11.393,78.304
+Ulpe Todu	12.016,76.110
+Ulphara	30.281,79.292
+Ulpora	16.505,78.553
+Ulpura	25.230,74.105;24.926,73.862
+Ulpuramagra Pachhla	24.929,73.863;24.972,73.879
+Ulra	26.310,81.825;27.477,80.916
+Ulrapar	27.086,83.153
+Ulrapur	27.193,80.676;27.859,80.377
+Ulsapadava	13.711,80.045
+Ulsavaripalem	14.215,80.072
+Ulseti	29.557,79.675
+Ulshaya Palem	16.717,79.515
+Ulshori Mudi	10.274,76.622
+Ulsi Shikhar	31.410,78.108
+Ulsoor	12.976,77.622
+Ulsura	21.750,84.723;21.852,84.973
+Ultada Ghat	13.619,75.033
+Ultadanga	22.596,88.385
+Ultain Bigha	24.912,85.754
+Ultamdih	23.204,85.981
+Ultar Meadows	36.354,74.678
+Ultar Peak	36.391,74.717
+Ultgaon	23.089,79.017
+Ultha Buzurg	26.526,83.235
+Ultha Khurd	26.524,83.247
+Ulthan	23.028,78.684
+Ulthi	25.245,76.590
+Ulti	23.410,84.889
+Ultrana	25.614,76.120
+Ultur	12.982,75.157
+Ulturu	13.549,74.723
+Ulubam	26.118,92.102
+Ulubari	26.175,91.758;26.583,90.770;27.186,94.099;26.733,92.574;26.500,90.417;26.370,91.272
+Uluberia	22.470,88.101
+Uluberiya	22.476,88.099
+Uludamangalam	12.520,79.917;12.471,79.990
+Uludangar	22.843,88.519
+Uludih	21.678,85.170
+Uludono	20.006,84.647
+Uluguli	12.464,75.827
+Uluguli Mudigerinad	12.456,75.834
+Ulujari	22.604,85.852
+Ulukanam	9.623,77.045
+Ulumaranapath	12.646,77.679
+Ulumb	17.960,73.714
+Ulumbakkunnu	11.983,75.496
+Ulumuru	17.703,81.349
+Ulun	30.623,78.382
+Ulunda	20.957,83.883;21.798,84.425
+Ulunda Pahar	21.823,84.860
+Ulundai	13.011,79.898;12.514,79.740
+Ulundaikandigai	13.003,79.779
+Ulundangudi	10.911,78.688
+Ulundurpet	11.691,79.287
+Ulundurpettai	11.691,79.289
+Ulung	22.763,85.068
+Ulunthi	9.268,76.548
+Ulup	18.499,75.614
+Ulup Faftawasti	18.488,75.619
+Uluparappu	11.392,78.303
+Uluppadiparai	8.653,77.476
+Uluppakkudi	10.242,78.198
+Uluppakudi	10.242,78.198
+Uluppatti	11.480,76.763
+Uluppooni	9.740,76.897
+Uluru	15.421,77.029;14.138,75.108
+Uluttankuppai	11.134,79.683
+Uluttukuppai	11.135,79.682
+Uluttur	11.475,79.586
+Uluvagalu	13.351,75.683
+Uluvakizhakkebhagam	9.723,76.327
+Uluvapadinjarebhagam	9.719,76.302
+Uluvare	14.595,74.367
+Uluvatti	15.007,76.156
+Uluvirnapalli	12.652,77.743
+Uluvur	10.688,79.218
+Ulva	21.950,74.112
+Ulvapadu	15.168,80.007
+Ulvapur	18.035,78.437
+Ulve	13.658,75.276
+Ulvi	15.004,74.510;14.273,75.109
+Ulwa	31.403,77.409
+Ulwar	24.231,84.724;12.515,75.464
+Ulwar Gudda	12.520,75.480
+Ulwe	18.971,73.022
+Ulyani	29.940,79.106
+Ulyaril	29.939,79.105
+ulakankalam	10.481,78.560
+ulakh	30.903,77.377
+uli	30.153,78.864
+ulkhet	29.968,79.773
+ultanpur Bk	19.473,75.155
