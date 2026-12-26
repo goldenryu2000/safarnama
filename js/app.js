@@ -267,7 +267,7 @@ function App() {
     <div class="toast-area" role="status">${toast && html`<div class="toast">${toast.text}${toast.undo && html`<button onClick=${toast.undo}>Undo</button>`}</div>`}</div>
     ${group && html`<${Dialog} className="ask" onClose=${() => setGroup(null)}><h2>${plural(group.length, 'stop')} at this spot</h2><div class="choices">${memories.filter((m) => group.includes(m.id)).map((m) => html`<${StopCard} key=${m.id} m=${m} onOpen=${(id) => { setGroup(null); go(`m/${id}`); }} />`)}
       <button class="soft wide" onClick=${() => setGroup(null)}>Close</button></div></${Dialog}>`}
-    ${poster && html`<${Poster} key=${poster.id} t=${poster} onPick=${records.some((r) => r.id === poster.id) && ((id) => setCover(poster, id))} onClose=${() => setPoster(null)} onSaved=${() => { setPoster(null); say('Picture saved in your Downloads.'); }} />`}
+    ${poster && html`<${Poster} key=${poster.id} t=${poster} onPick=${records.some((r) => r.id === poster.id) ? (id) => setCover(poster, id) : undefined} onClose=${() => setPoster(null)} onSaved=${() => { setPoster(null); say('Picture saved in your Downloads.'); }} />`}
     ${arrival && html`<${Dialog} className="arrival" onClose=${() => setArrival(null)}><${Arrival} ...${arrival} onClose=${() => setArrival(null)} onArrange=${trip?.stops.length > 1 && (() => { setArrival(null); arranging.current = trip.id; go(`trip/${trip.id}`); })} /></${Dialog}>`}
     ${ask && html`<${Dialog} className="ask" onClose=${() => ask.done(false)}><h2>${ask.title}</h2>${ask.text && html`<p>${ask.text}</p>`}
       <div class="row"><button class="main" onClick=${() => ask.done(false)}>${ask.no}</button><button class="soft" onClick=${() => ask.done(true)}>${ask.yes}</button></div></${Dialog}>`}

@@ -197,7 +197,7 @@ def example(p, d):
     """The example trip can be opened, read and played, and never ends up in the journal."""
     start(p); p.click('Four days around Jibhi'); p.wait("document.querySelectorAll('.line>li').length===4 && document.querySelector('.example')"); assert not p.js("return /Rename|Delete|Arrange/.test(document.querySelector('.trip').innerText)")
     p.click('JIBHI', '.line'); p.wait("document.querySelectorAll('.plate img[src]').length===3 && document.querySelector('.credit').innerText.includes('CC BY-SA')"); assert not p.js("return /Edit|Delete/.test(document.querySelector('.detail').innerText)")
-    p.click('Back', '.detail'); p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d); p.click('Picture', '.trip'); p.wait("document.querySelector('.chooser .main:enabled')"); p.click('Save picture', '.chooser')
+    p.click('Back', '.detail'); p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d); p.click('Picture', '.trip'); p.wait("document.querySelector('.chooser .main:enabled')"); p.click('Photo 1,', '.picks'); p.wait("document.querySelector('.picks button').ariaPressed==='true' && document.querySelector('.chooser .main:enabled')"); p.click('Save picture', '.chooser')
     for _ in range(100):
         got = list(Path(d).glob('*.jpg'))
         if got: break
