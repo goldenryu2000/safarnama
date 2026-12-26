@@ -81,15 +81,16 @@ function layersIn(key) {
       paint: { 'text-color': C.ink, ...halo } },
     { id: 'wishes', type: 'symbol', source: 'wishes', layout: { 'icon-image': `mark:heart:${key}`, 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
     { id: 'pins', type: 'symbol', source: 'pins',
-      layout: { 'icon-image': ['get', 'cover'], 'icon-anchor': 'bottom', 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
+      layout: { 'icon-image': ['get', 'cover'], 'icon-size': small ? 0.8 : 1, 'icon-anchor': 'bottom', 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
     { id: 'badge', type: 'circle', source: 'pins', filter: ['has', 'point_count'],
-      paint: { 'circle-radius': 12, 'circle-color': C.act, 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 2, 'circle-translate': [19, -56] } },
+      paint: { 'circle-radius': small ? 10 : 12, 'circle-color': C.act, 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 2, 'circle-translate': small ? [15, -45] : [19, -56] } },
     { id: 'count', type: 'symbol', source: 'pins', filter: ['has', 'point_count'],
       layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': TEXT, 'text-size': 14, 'text-allow-overlap': true, 'text-ignore-placement': true },
-      paint: { 'text-color': C.actInk, 'text-translate': [19, -56] } },
+      paint: { 'text-color': C.actInk, 'text-translate': small ? [15, -45] : [19, -56] } },
   ];
 }
 
+const small = matchMedia('(max-width:760px)').matches; // a phone, when the app was opened
 function style(world, states, border, key) {
   return {
     version: 8,
@@ -173,8 +174,12 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
   const border = topojson.mesh(t, t.objects.states, (a, b) => a === b);
   const world = topojson.feature(w, w.objects.countries);
   world.features = world.features.filter((f) => f.properties.name !== 'India' && f.properties.name !== 'Antarctica');
+  // Islands on both sides of the date line (Fiji) would be drawn as a line across the whole map.
+  const wide = (ring) => { let a = 180, b = -180; for (const [x] of ring) { a = Math.min(a, x); b = Math.max(b, x); } return b - a > 300 && ring.length < 60; };
+  for (const { geometry: g } of world.features) if (g?.type === 'MultiPolygon') g.coordinates = g.coordinates.filter((p) => !wide(p[0]));
 
   const map = new gl.Map({
+    pixelRatio: Math.min(devicePixelRatio, small ? 2 : 3), // sharper than this only costs battery
     container: el, style: style(world, states, border, theme), bounds: INDIA, fitBoundsOptions: { padding: 24 },
     minZoom: 2.2, maxZoom: 17, maxBounds: [[20, -50], [140, 62]],
     dragRotate: false, pitchWithRotate: false, touchPitch: false, maxPitch: 65, attributionControl: false, fadeDuration: 150,
@@ -249,7 +254,7 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
   // On a phone a sheet lies over the bottom of the map: how much it covers before it is pulled up.
   const under = () => {
     const sheet = matchMedia('(max-width:760px)').matches && document.querySelector('.panel>.sheet');
-    return sheet ? Math.max(0, el.clientHeight - sheet.offsetTop) : 0;
+    return sheet?.offsetTop ? Math.max(0, el.clientHeight - sheet.offsetTop) : 0; // a full page hides the map: nothing to make room for
   };
   const pins = () => map.getSource('pins').setData(fc(shown.map((m) => ({
     type: 'Feature', geometry: { type: 'Point', coordinates: [m.lng, m.lat] },
@@ -282,6 +287,7 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
     const c = map.project(homeAt.center), away = map.getPitch() > 1 || Math.abs(map.getZoom() - homeAt.zoom) > 0.3 || Math.hypot(c.x - homeAt.x, c.y - homeAt.y) > 90;
     if (away !== wasAway) onAway((wasAway = away));
   });
+  let nudged = null;
   const around = (stops) => stops.reduce((b, m) => b.extend([m.lng, m.lat]), new gl.LngLatBounds());
   return {
     map, states: states.features,
@@ -315,7 +321,7 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
       map.resize();
       map.getSource('trips').setData(fc([]));
       map.getSource('driven').setData(linesOf(stops.slice(1).map((m, i) => bow(stops[i], m))));
-      map.fitBounds(around(stops), { padding: { top: under() ? 150 : 90, bottom: under() + 24, left: 60, right: 70 }, maxZoom: stops.length > 1 ? 11 : 8, duration: calm.matches ? 0 : 1200 });
+      map.fitBounds(around(stops), { padding: { top: under() ? 104 : 90, bottom: under() + 20, left: small ? 40 : 60, right: small ? 40 : 70 }, maxZoom: stops.length > 1 ? 11 : 8, duration: calm.matches ? 0 : 1200 });
     },
     closeTrip() { map.getSource('driven').setData(fc([])); },
     /** Drives the bus from the second-last stop to the last. Resolves true on arrival, false if interrupted. */
@@ -384,7 +390,8 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
       map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 7), duration: 1200 }); },
     home(quick) {
       map.resize();
-      const padding = { top: under() ? 58 : 24, left: 24, right: 24, bottom: under() + 16 }, at = map.cameraForBounds(INDIA, { padding });
+      const padding = { top: under() ? 78 : 24, left: small ? 14 : 24, right: small ? 14 : 24, bottom: under() + 14 }, at = map.cameraForBounds(INDIA, { padding });
+      if (!at) return; // no room at all
       map.fitBounds(INDIA, { padding, ...(quick && { duration: 0 }) });
       homeAt = { center: at.center, zoom: at.zoom, x: el.clientWidth / 2, y: el.clientHeight / 2 };
       if (wasAway) onAway((wasAway = false));
@@ -395,11 +402,19 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
       if (at) dropped = new gl.Marker({ color: THEMES[theme].act }).setLngLat([at.lng, at.lat]).addTo(map);
     },
     /** Slides the map only if `card` would hide the marked spot. */
+    /** Undoes `uncover`, unless the map has been moved since. */
+    settle() {
+      const still = nudged && (!nudged.to || (!map.isMoving() && map.getCenter().distanceTo(nudged.to) < 1)); // no `to`: it is still sliding aside
+      if (still && map.getZoom() === nudged.zoom) map.easeTo({ center: nudged.from, duration: 500 });
+      nudged = null;
+    },
     uncover(at, card) {
       const a = el.getBoundingClientRect(), b = card.getBoundingClientRect(), p = map.project([at.lng, at.lat]);
       const x = p.x + a.x, y = p.y + a.y;
       if (x < b.left - 20 || x > b.right + 20 || y < b.top - 20) return;
       const low = b.width > a.width * 0.8; // phone: the card fills the bottom
+      const mine = nudged = { from: nudged?.from ?? map.getCenter(), zoom: map.getZoom() };
+      map.once('moveend', () => { mine.to = map.getCenter(); });
       map.panBy(low ? [0, y - (a.top + b.top) / 2 - 20] : [x - (b.right + a.right) / 2, 0], { duration: 500 });
     },
   };

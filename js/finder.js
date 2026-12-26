@@ -18,5 +18,5 @@ export function PlaceSearch({ id, start = '', inputRef, invalid, onChoose }) {
     ${found.length > 0 && html`<ul class="found">${found.map((p) => html`<li key=${`${p.name}${p.lat}${p.lng}`}><button type="button" onClick=${() => pick(p)}><b>${p.name}</b><span>${p.near && `near ${p.near}, `}${p.state}</span></button></li>`)}</ul>`}
     ${typed && !done && html`<p role="status">Looking in every village…</p>`}
     ${typed && done && (found.length ? found.length > 6 && html`<p>Not the right one? Add the state, like “${q.trim()} ${found[0].state}”.</p>`
-      : html`<p role="status">We couldn’t find “${q.trim()}”. Try another spelling, or tap the spot on the map.</p>`)}`;
+      : html`<p role="status">We couldn’t find “${q.trim()}”. Try another spelling, or point to it on the map.</p>`)}`;
 }

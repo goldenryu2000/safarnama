@@ -197,12 +197,12 @@ export function Write({ old, seed, day, draft, onKeep, onDone, onThrow, onClosed
 }
 
 /** The end of the journey: a postcard with a fresh stamp. */
-export function Arrival({ m, count, isNew, from, distance, onClose }) {
+export function Arrival({ m, count, isNew, from, distance, onClose, onArrange }) {
   return html`<div class="postcard">
     ${m.photos[0] ? html`<${Photo} id=${m.photos[0]} size="full" />` : html`<${Scene} place=${m.place} state=${m.state} seed=${m.id} />`}
     <div class="stamp" aria-hidden="true"><b>${m.state}</b><span>${m.place !== m.state ? m.place : 'India'}</span><span>${niceDate(m.date)}</span></div>
     <div class="note"><h2>${isNew ? `${m.state} is now on your map` : 'Another safarnama written'}</h2>
       <p>${isNew ? (count === 1 ? 'Your first of 36 states and territories.' : `That makes ${count} of 36 states and territories.`) : `You keep going back to ${m.state}.`}
         ${from && distance >= 1 && ` You were ${Math.round(distance).toLocaleString('en-IN')} km from your last stop, ${from}.`}</p>
-      <button class="main wide" onClick=${onClose}>Read my safarnama</button></div></div>`;
+      <button class="main wide" onClick=${onClose}>Read my safarnama</button>${onArrange && html`<button class="soft wide" onClick=${onArrange}><${Icon} n="path" />Arrange the stops of this trip</button>`}</div></div>`;
 }

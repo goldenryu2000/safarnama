@@ -1,7 +1,7 @@
 // Fresh files when online, the last seen ones when not. The journal itself is in IndexedDB.
-const CACHE = 'safarnama-4';
-const FILES = ['./', 'css/app.css', 'manifest.webmanifest', 'icons/icon.svg',
-  ...['app', 'bring', 'discover', 'facts', 'famous', 'finder', 'height', 'hindi', 'home', 'icons', 'learn', 'looks', 'map', 'mark', 'moods', 'photos', 'pictures', 'places', 'postcards', 'poster', 'replay', 'sample', 'scene', 'settings', 'share', 'store', 'story', 'themes', 'trips', 'ui', 'util', 'wishes', 'write', 'zip'].map((f) => `js/${f}.js`),
+const CACHE = 'safarnama-5';
+const FILES = ['./', 'css/app.css', 'css/phone.css', 'manifest.webmanifest', 'icons/icon.svg',
+  ...['app', 'arrange', 'bring', 'discover', 'facts', 'famous', 'finder', 'height', 'hindi', 'home', 'icons', 'learn', 'looks', 'map', 'mark', 'moods', 'photos', 'pictures', 'places', 'postcards', 'poster', 'replay', 'sample', 'scene', 'settings', 'share', 'store', 'story', 'themes', 'trips', 'ui', 'util', 'wishes', 'write', 'zip'].map((f) => `js/${f}.js`),
   ...['maplibre-gl.css', 'maplibre-gl.mjs', 'maplibre-gl-shared.mjs', 'maplibre-gl-worker.mjs', 'preact-htm.mjs', 'topojson-client.min.js'].map((f) => `vendor/${f}`),
   ...['bridge', 'houses', 'kathkuni', 'khanag', 'mountains', 'raghupur', 'range', 'snow', 'waterfall'].map((f) => `data/sample/${f}-small.jpg`),
   'data/india.topo.json', 'data/world.topo.json', 'data/places.json',

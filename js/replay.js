@@ -2,7 +2,7 @@
 import { html, useEffect, useMemo, useState } from '../vendor/preact-htm.mjs';
 import { Scene } from './scene.js';
 import { Icon, Photo, warm, Word } from './ui.js';
-import { inOrder, km, niceDate, plural } from './util.js';
+import { km, niceDate, plural } from './util.js';
 
 const HOLD = 3600, EACH = 2800; // how long a stop stays, and each of its photos, in ms
 const shots = (m) => m.photos.slice(0, 4), first = (t) => { const s = t.split(/\n/)[0]; return s.length > 170 ? `${s.slice(0, s.lastIndexOf(' ', 160))}…` : s; };
@@ -17,7 +17,7 @@ function Slides({ m, paused }) {
 export function Replay({ memories, name, map, busy, onClose, onRead, onPoster }) {
   const years = useMemo(() => [...new Set(memories.filter((m) => m.date).map((m) => m.date.slice(0, 4)))].sort(), [memories]);
   const [year, setYear] = useState(''), [i, setI] = useState(0), [arrived, setArrived] = useState(-1), [paused, setPaused] = useState(false), [round, setRound] = useState(0);
-  const stops = useMemo(() => inOrder(memories).filter((m) => m.date.startsWith(year)), [memories, year]);
+  const stops = useMemo(() => memories.filter((m) => m.date.startsWith(year)), [memories, year]); // already in order
   const end = i >= stops.length, stop = stops[Math.min(i, stops.length - 1)];
   const travelled = (n) => stops.slice(0, n + 1).reduce((s, m, j) => (j ? s + km(stops[j - 1].lat, stops[j - 1].lng, m.lat, m.lng) : 0), 0);
 

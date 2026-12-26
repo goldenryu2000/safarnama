@@ -1,0 +1,112 @@
+/* The phone: the map is the app, and one sheet slides over it. Loaded only on narrow screens, after app.css.
+   Map and trip pages: the panel is a see-through page whose first part shows the map; scrolling it pulls the sheet up.
+   Lists are full pages with one kind of header. Reading and writing take the whole screen. */
+:root{--tabs:calc(56px + env(safe-area-inset-bottom));--peek:150px;--side:16px}
+body{font-size:16px;line-height:1.45;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+h1{font-size:27px}h2{font-size:20px}h3{font-size:17px}
+
+/* controls */
+button,.button{min-height:44px;gap:7px}
+button:active:not(:disabled),.button:active{transform:scale(.97)}button{transition:transform .12s}
+.icon{width:21px;height:21px}
+.main{font-size:16px;min-height:44px;padding:8px 18px;border-radius:22px}
+.soft{font-size:15px;padding:6px 14px}
+.round{width:44px;height:44px}
+.row{gap:8px}
+.search{border-width:1.5px;border-radius:22px;padding-left:14px}.search input{min-height:42px}
+
+/* frame */
+.app{display:block}
+.stage,.panel{position:absolute;inset:0 0 var(--tabs)}
+.tabs{position:absolute;inset:auto 0 0;height:var(--tabs);padding:3px 8px calc(3px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr 1.1fr 1fr;align-items:center;gap:4px;background:var(--surf);color:var(--quiet);box-shadow:0 -1px 0 var(--soft2);z-index:6}
+.tabs .brand,.tabs .desk{display:none}
+.tabs button{min-height:50px;font-size:12px;line-height:1.2;padding:0;gap:2px;border-radius:14px}
+.tabs [aria-current]{background:none;color:var(--strong)}
+.tabs .main{flex-direction:row;gap:4px;min-height:42px;font-size:15px;border-radius:21px}
+.at-editor .tabs,.at-bring .tabs,.at-story .tabs,.replaying .tabs,.picking .tabs{display:none}
+.at-editor :is(.stage,.panel),.at-bring :is(.stage,.panel),.at-story :is(.stage,.panel),.replaying .stage,.picking .stage{bottom:0}
+.view{padding:var(--side);gap:14px}
+.view>*{animation-duration:.24s}
+.head{gap:8px;min-height:44px}
+.toast-area{bottom:calc(var(--tabs) + 12px)}
+.shelf{content-visibility:auto;contain-intrinsic-size:auto 178px} /* rows out of sight cost nothing */
+
+/* over the map */
+.phone{display:inline-flex}
+.corner{top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;max-width:none;gap:8px}
+.corner .looksbtn{padding:0 14px 0 5px;gap:8px}.looksbtn .art{width:34px;height:34px}
+.corner>.soft:not(.looksbtn){margin-left:auto}
+.maplibregl-ctrl-top-right{display:none} /* fingers zoom by pinching */
+.at-home .maplibregl-ctrl-bottom-left{bottom:var(--peek)}.at-trip .maplibregl-ctrl-bottom-left{bottom:52%}
+.maplibregl-ctrl-bottom-left .maplibregl-ctrl{margin:0 0 6px 8px}
+
+/* the sheet */
+.at-home .panel,.at-trip .panel{background:none;pointer-events:none;scrollbar-width:none;scroll-snap-type:y proximity}
+.at-home .panel::before,.at-trip .panel::before{content:'';display:block;height:calc(100% - var(--peek));scroll-snap-align:start}
+.at-trip .panel::before{height:48%}
+.at-home:has(.empty){--peek:212px}
+.at-home .sheet,.at-trip .sheet{pointer-events:auto;scroll-snap-align:start;background:var(--surf);border-radius:20px 20px 0 0;padding-top:0;min-height:var(--peek);box-shadow:0 -2px 16px #0003}
+.at-trip .sheet{min-height:100%}
+.pull{display:grid;place-items:center;width:100%;min-height:24px;margin-bottom:-12px;padding:0}.pull::before{content:'';width:38px;height:4px;border-radius:2px;background:var(--quiet);opacity:.55}
+.pull span{display:none}
+.mappill{position:fixed;left:50%;bottom:calc(var(--tabs) + 14px);transform:translateX(-50%);z-index:5;display:inline-flex;background:var(--ink);color:var(--surf);padding:0 18px 0 14px;font-weight:650;font-size:15px;box-shadow:0 4px 16px #0005;animation:pop .2s ease-out}
+.mappill:active:not(:disabled){transform:translateX(-50%) scale(.97)}@keyframes pop{from{opacity:0;translate:0 12px}}
+.spotted .panel,.replaying .panel,.picking .panel,.dressing .panel{visibility:hidden}
+
+/* home: the latest trip as one line, with its play button */
+.latest{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}
+.latest .tripcard{height:64px;border-radius:14px;background:none;color:var(--ink);overflow:visible}
+.latest .tripcard :is(img,.art){inset:0 auto 0 0;width:64px;height:64px;border-radius:14px}
+.latest .tripcard>span:last-child{inset:0 0 0 76px;padding:0;align-content:center;background:none;font-size:14px;line-height:1.35}.latest .tripcard>span:last-child>span{color:var(--quiet)}
+.latest .tripcard b{font-size:19px}.latest .routemark{display:none}
+.latest .replaybtn{width:48px;height:48px;min-height:48px;border-radius:50%;padding:0;background:var(--act);color:var(--actInk)}.replaybtn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.progress{font-size:14px}.progress b{font-size:22px}.bar{height:6px}
+.home .empty{gap:10px}.home .empty h1{font-size:23px}.home .empty>p{font-size:15px;line-height:1.4}
+
+/* cards and lists */
+.tripcard{height:148px;border-radius:16px}.tripcard b{font-size:22px}.tripcard>span:last-child{padding:44px 14px 11px;font-size:14px}
+.triplist{gap:10px}.card{padding:6px;gap:12px}.card img,.thumb{width:60px;height:60px}.card b{font-size:16px}.card>span:last-child{font-size:14px}
+.tips{padding:14px 16px;gap:8px}.example{padding:8px 14px;font-size:14px}
+
+/* one trip */
+.trip h1{font-size:24px}.trip header p{font-size:14px;color:var(--quiet)}
+.trip>.row:not(.over){flex-wrap:nowrap}.trip>.row>*{padding-inline:8px;white-space:nowrap}
+.line{gap:4px}.halte strong{font-size:18px}.board.mini{font-size:18px;padding:4px 9px 1px;border-width:2.5px}.line>li::after{top:12px;width:19px;height:19px;border-width:4px;left:-30px}.line>li:first-child::before{top:20px}.line>li:last-child::before{height:20px}.sidehead{font-size:14px}
+
+/* a place, tapped on the map */
+.spot{left:0;right:0;bottom:var(--tabs);width:auto;max-height:52%;border-radius:20px 20px 0 0;z-index:5;padding:var(--side);gap:10px;grid-template-columns:minmax(0,1fr) auto}
+.spot>*{grid-column:1/-1}.spot>.main{grid-column:1;padding-inline:10px;white-space:nowrap;font-size:15px}.spot>.wishbtn{grid-column:2;width:auto}.spot h2{font-size:23px}.spot>p{margin-top:-8px}
+.spotpic{margin:calc(var(--side)*-1) calc(var(--side)*-1) 0;height:120px}
+
+/* colours */
+.looks{border-radius:20px 20px 0 0;padding-top:10px}.looks header{padding:0 var(--side) 4px}.looks h2{font-size:19px}
+.postcards{padding-inline:var(--side);gap:10px}.postcards button{flex-basis:122px;font-size:13.5px}.postcards .art{height:78px}.postcards button>span:last-child{padding:6px 8px 7px}
+
+/* discover */
+.shelf{margin-inline:calc(var(--side)*-1);padding-inline:var(--side);scroll-padding-inline:var(--side);gap:10px;scrollbar-width:none}.shelf>li{flex-basis:136px}
+.placecard{height:168px;border-radius:14px;font-size:14px}.today{height:186px;border-radius:16px}.today b{font-size:23px}.today>span:last-child{padding:60px 14px 12px;font-size:14px}
+.passport{gap:8px}
+
+/* reading */
+.hero{height:42vh}.tale{padding:22px var(--side) 30px;gap:18px}.para,.write .para{font-size:17.5px;line-height:1.6}
+.board{padding:8px 14px 4px;border-width:3px}.board>span{font-size:20px}.board>b,.board>h1{font-size:28px}.board.long>b,.board.long>h1{font-size:24px}.board small{font-size:13.5px}
+.opening>.board,.boardbtn{margin-top:-44px;min-width:min(250px,70%)}
+.detail .row>*{flex:1 1 auto}
+
+/* writing */
+.write .bigtitle{width:calc(100% - var(--side)*2);font-size:27px}.wherehead{height:130px}
+.plates,.starters{margin-inline:calc(var(--side)*-1)}.starters{padding-inline:var(--side)}.starters .soft{font-size:14.5px}.dating{padding-inline:var(--side)}
+.write :is(input,textarea){font-size:max(16px,1em)} /* smaller would make phones zoom in */
+.write #story,.write .slim{font-size:17.5px}
+.pen{width:32px;height:32px;right:-12px;top:-12px}.stop h1{font-size:26px}
+
+/* adding a trip */
+.drop.big{min-height:118px;font-size:18px;border-radius:18px;gap:6px}.drop.big .icon{width:38px;height:38px}.drop{min-height:60px;font-size:16px}
+.sorting .save{margin-inline:calc(var(--side)*-1);padding:10px var(--side) max(10px,env(safe-area-inset-bottom))}.sorting .line .soft{font-size:14px;padding-inline:12px}
+.pile{height:200px}
+
+/* replay */
+.replay{inset:calc(8px + env(safe-area-inset-top)) 8px max(8px,env(safe-area-inset-bottom))}
+.player{padding:12px;gap:8px;border-radius:18px}.halt{border-radius:18px}
+.say{padding:70px 16px 14px}.say strong{font-size:23px}.say .first{font-size:16px}
+.finale dd{font-size:27px}.finale dt{font-size:13.5px}.finale+.row .main{flex:1 1 100%}

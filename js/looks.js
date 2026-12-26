@@ -21,5 +21,5 @@ export function Looks({ theme, onPick, onClose }) {
     return () => { removeEventListener('keydown', key); document.querySelector('.looksbtn')?.focus({ preventScroll: true }); };
   }, []);
   return html`<section class="looks" aria-label="Pick your colours"><header><h2>Pick your colours</h2><${Word} turn=${theme} how="glitch" /><button class="soft" onClick=${onClose}>Done</button></header>
-    <div class="strip" ref=${strip}>${Object.entries(THEMES).map(([k, t]) => html`<button key=${k} aria-pressed=${theme === k} onClick=${(e) => { onPick(k); centre(e.currentTarget, 'smooth'); }}><${Postcard} theme=${k} /><span>${t.name}</span></button>`)}</div></section>`;
+    <div class="postcards" ref=${strip}>${Object.entries(THEMES).map(([k, t]) => html`<button key=${k} aria-pressed=${theme === k} onClick=${(e) => { onPick(k); centre(e.currentTarget, 'smooth'); }}><${Postcard} theme=${k} /><span>${t.name}</span></button>`)}</div></section>`;
 }

@@ -4,7 +4,9 @@ import { html, useEffect, useRef, useState } from '../vendor/preact-htm.mjs';
 import { PlaceSearch } from './finder.js';
 import { preparePhoto } from './photos.js';
 import { nameAt } from './places.js';
-import { dateRange, newTrip, sortIntoStops } from './trips.js';
+import { Arrange } from './arrange.js';
+import { Pic } from './home.js';
+import { arranged, dateRange, newTrip, sortIntoStops } from './trips.js';
 import { Bus, Icon } from './ui.js';
 import { km, niceDate, plural, uid } from './util.js';
 
@@ -12,7 +14,7 @@ const middle = (list) => [...list].sort((a, b) => a - b)[Math.floor(list.length 
 const day = (d) => (d ? niceDate(d) : 'No date');
 
 export function Bring({ into, trips, onSave, onOne, onCancel, setDirty, say }) {
-  const [total, setTotal] = useState(0), [read, setRead] = useState(0), [groups, setGroups] = useState(null), [name, setName] = useState(''), [saving, setSaving] = useState(false), [changing, setChanging] = useState(null);
+  const [total, setTotal] = useState(0), [read, setRead] = useState(0), [groups, setGroups] = useState(null), [name, setName] = useState(''), [saving, setSaving] = useState(false), [changing, setChanging] = useState(null), [order, setOrder] = useState(null);
   const photos = useRef(new Map()), alive = useRef(true);
   useEffect(() => () => { alive.current = false; for (const p of photos.current.values()) URL.revokeObjectURL(p.url); }, []);
   useEffect(() => { document.querySelector('.panel').scrollTo(0, 0); }, [!!groups, total > 0]);
@@ -66,12 +68,14 @@ export function Bring({ into, trips, onSave, onOne, onCancel, setDirty, say }) {
     placed.forEach((g, i) => {
       const old = g.home && into.stops.find((m) => m.id === g.home);
       if (old) { const now = grown.get(old.id) ?? old; grown.set(old.id, { ...now, photos: [...now.photos, ...g.photos] }); }
-      else made.push({ id: uid(), created: Date.now() + i, title: g.place.name, story: '', tips: '', date: g.date, place: g.place.name, state: g.place.state, lat: g.place.lat, lng: g.place.lng, photos: g.photos, trip: trip.id });
+      else made.push({ id: g.key, created: Date.now() + i, title: g.place.name, story: '', tips: '', date: g.date, place: g.place.name, state: g.place.state, lat: g.place.lat, lng: g.place.lng, photos: g.photos, trip: trip.id });
     });
     const ids = new Set(placed.flatMap((g) => g.photos));
-    const ok = await onSave(trip, !into, [...made, ...grown.values()], [...photos.current.values()].filter((p) => ids.has(p.id)).map(({ id, blob, thumb }) => ({ id, blob, thumb })));
+    const ok = await onSave(trip, !into, [...made, ...grown.values()], [...photos.current.values()].filter((p) => ids.has(p.id)).map(({ id, blob, thumb }) => ({ id, blob, thumb })), order && line.map((s) => s.id));
     if (!ok && alive.current) setSaving(false);
   };
+  // The whole trip as it will be: the stops it had and the new ones.
+  const line = arranged([...(into?.stops ?? []), ...placed.filter((g) => !g.home).map((g, i) => ({ id: g.key, date: g.date, created: Date.now() + i, g }))], order ?? into?.order);
   const strip = (g) => html`<div class="grid">${g.photos.slice(0, g.photos.length > 4 ? 3 : 4).map((id) => html`<img key=${id} src=${photos.current.get(id).url} alt="" />`)}${g.photos.length > 4 && html`<span>+${g.photos.length - 3}</span>`}</div>`;
   const search = (g) => html`<div class="finder"><${PlaceSearch} id=${`where-${g.key}`} onChoose=${(p) => { change(g.key, { place: p, home: undefined }); setChanging(null); }} /></div>`;
   const dates = kept.map((g) => g.date).filter(Boolean).sort();
@@ -85,6 +89,8 @@ export function Bring({ into, trips, onSave, onOne, onCancel, setDirty, say }) {
       ${changing === g.key ? search(g) : html`<div class="row"><button class="soft" onClick=${() => setChanging(g.key)}>Change place</button>
         ${i > 0 && html`<button class="soft" onClick=${() => join(g.key, placed[i - 1].key)}>Join with ${placed[i - 1].place.name}</button>`}<button class="soft" onClick=${() => change(g.key, { out: true })}>Leave out</button></div>`}</li>`)}</ol>
     ${groups.some((g) => g.out) && html`<button class="soft wide" onClick=${() => setGroups((l) => l.map((g) => ({ ...g, out: false })))}>Bring back what I left out</button>`}
+    ${line.length > 1 && html`<section class="ordering"><h2>The order of your trip</h2><p>Not quite how it went? Drag a stop by its lines to where it belongs.</p>
+      <${Arrange} items=${line.map((s) => (s.g ? { key: s.id, name: s.g.place.name, note: day(s.g.date), tag: into && 'New', pic: html`<img src=${photos.current.get(s.g.photos[0]).url} alt="" />` } : { key: s.id, name: s.place, note: day(s.date), pic: html`<${Pic} m=${s} />` }))} onChange=${setOrder} /></section>`}
     ${!into && html`<label class="field">Name this trip<input id="tripname" maxlength="120" placeholder="You can do this later" value=${name} onInput=${(e) => setName(e.target.value)} /></label>`}
     <div class="save">${lost.length > 0 && placed.length > 0 && html`<p role="status">${plural(count(lost), 'photo')} without a place won’t be added.</p>`}
       <button class="soft" onClick=${onCancel}>Cancel</button><button class="main" disabled=${!placed.length || saving} onClick=${save}>${saving ? 'Saving…' : into ? 'Add to trip' : 'Looks right'}</button></div>

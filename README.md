@@ -42,6 +42,7 @@ Plain ES modules with no build step. MapLibre GL draws the map on the graphics c
 | `js/app.js` | Screens and flow |
 | `js/home.js` | The map's sheet, the list of trips, one trip |
 | `js/trips.js` | Grouping stops into trips, sorting photos into stops |
+| `js/arrange.js` | Putting stops in order by dragging |
 | `js/bring.js` | Adding a whole trip from its photos |
 | `js/discover.js` | Places to go, and learning about them |
 | `js/settings.js` | Settings, saving and opening copies |
@@ -58,6 +59,7 @@ Plain ES modules with no build step. MapLibre GL draws the map on the graphics c
 | `js/ui.js` | Icons and photos shared by the screens |
 | `js/story.js` | Reading a safarnama |
 | `js/replay.js` | Replaying travels: stops, photos, controls. The camera and hills are in `js/map.js`; devices that can't keep up get flat land |
+| `css/app.css`, `css/phone.css` | Styles; the second is the phone layout, for screens up to 760 px |
 | `js/map.js` | Map style, pins, groups, taps |
 | `js/store.js` | Saving to the browser |
 | `js/photos.js` | Reads a photo's date and place, makes smaller sizes |

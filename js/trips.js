@@ -35,12 +35,24 @@ export function autoTitle(stops) {
   return d ? `${states[0]}, ${new Date(`${d}T12:00`).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })}` : states[0];
 }
 
+/** Stops by date, or as the person arranged them (`ids`). Stops they haven't arranged go in by date. */
+export function arranged(stops, ids) {
+  const list = [...stops].sort(order);
+  if (!ids?.length) return list;
+  const place = new Map(ids.map((id, i) => [id, i])), out = list.filter((s) => place.has(s.id)).sort((a, b) => place.get(a.id) - place.get(b.id));
+  for (const s of list.filter((x) => !place.has(x.id))) {
+    const next = s.date ? out.findIndex((o) => o.date > s.date) : -1;
+    out.splice(next < 0 ? out.length : next, 0, s);
+  }
+  return out;
+}
+
 /** Trips ready to show, newest first. */
 export function buildTrips(stops, trips) {
   return trips.map((t) => {
-    const mine = stops.filter((s) => s.trip === t.id).sort(order);
+    const mine = arranged(stops.filter((s) => s.trip === t.id), t.order);
     if (!mine.length) return null;
-    const dates = mine.map((s) => s.date).filter(Boolean), middle = mine[Math.floor(mine.length / 2)];
+    const dates = mine.map((s) => s.date).filter(Boolean).sort(), middle = mine[Math.floor(mine.length / 2)];
     return {
       ...t, stops: mine, name: t.title || autoTitle(mine), start: dates[0] ?? '', end: dates.at(-1) ?? '',
       cover: (middle.photos[0] ? middle : mine.find((s) => s.photos[0]))?.photos[0], states: [...new Set(mine.map((s) => s.state))],

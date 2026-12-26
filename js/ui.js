@@ -3,7 +3,7 @@ import { html, useEffect, useLayoutEffect, useRef, useState } from '../vendor/pr
 import { heightAt } from './height.js';
 import { ICONS } from './icons.js';
 import { keepTurning, logo, word } from './mark.js';
-import { inHindi } from './places.js';
+import { inHindi, stateInHindi } from './places.js';
 import * as store from './store.js';
 
 const NAMES = { back: 'arrow-left', close: 'x', search: 'magnifying-glass', pin: 'map-pin', photo: 'camera', map: 'map-trifold', trips: 'suitcase-rolling', edit: 'pencil-simple', bin: 'trash', share: 'share-network', next: 'caret-right', copy: 'floppy-disk', open: 'folder-open', gps: 'gps-fix', calendar: 'calendar-blank', save: 'download-simple' };
@@ -13,8 +13,9 @@ export const Icon = ({ n }) => html`<svg class="icon" viewBox="0 0 256 256" fill
 export function Board({ name, state, lat, lng, height, as = 'b' }) {
   const [m, setM] = useState(null);
   useEffect(() => { let on = true; setM(null); if (height) heightAt(lat, lng).then((h) => on && setM(h)).catch(() => {}); return () => { on = false; }; }, [lat, lng, height]);
-  return html`<div class="board"><span lang="hi">${inHindi(name, state, lat, lng)}</span><${as}>${name}</${as}>
-    ${height && html`<small>${m === null ? state : `About ${(Math.round(m / 10) * 10).toLocaleString('en-IN')} m above sea level`}</small>`}</div>`;
+  const hindi = inHindi(name, state, lat, lng), long = name.split(/\s/).some((w) => w.length > 12);
+  return html`<div class=${`board ${long ? 'long' : ''}`}>${hindi && html`<span lang="hi">${hindi}</span>`}<${as}>${name}</${as}>
+    ${(height || !hindi) && html`<small>${!hindi && html`<span lang="hi">${stateInHindi(state)}</span>${height ? ' · ' : ''}`}${!height ? '' : m === null ? state : `About ${(Math.round(m / 10) * 10).toLocaleString('en-IN')} m above sea level`}</small>`}</div>`;
 }
 
 // --- photos on screen -------------------------------------------------------

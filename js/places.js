@@ -35,7 +35,7 @@ function known(q) {
     let s = closeness(p.key, q);
     if (!s && ` ${p.alias}`.includes(` ${q}`)) s = 60;
     if (!s && q.includes(' ') && q.split(/[\s,]+/).every((w) => `${p.key} ${p.alias} ${fold(p.state)}`.includes(w))) s = 65;
-    if (s) out.push([s + (p.kind >= 2 ? 22 : Math.log10(p.pop + 1) * 5), p]);
+    if (s) out.push([s + (p.kind >= 2 ? 22 : Math.log10(p.pop + 1) * 5 + (PLACES_HI[p.name] ? 12 : 0)), p]);
   }
   if (!out.length && q.length > 4) {
     const max = q.length > 6 ? 2 : 1;
@@ -124,10 +124,11 @@ export async function searchPlaces(query, show, signal, limit = 8) {
   if (!signal.aborted) show(rank([...all, ...more], limit), true);
 }
 
-/** The upper line of a station board: the place in Hindi, or failing that its state. */
+/** The upper line of a station board: the name in Hindi, if we know it. */
 export function inHindi(name, state, lat, lng) {
-  return PLACES_HI[name] ?? places.find((p) => p.hi && p.name === name && km(p.lat, p.lng, lat, lng) < 15)?.hi ?? STATES_HI[state] ?? '';
+  return PLACES_HI[name] ?? places.find((p) => p.hi && p.name === name && km(p.lat, p.lng, lat, lng) < 15)?.hi ?? (name === state ? STATES_HI[state] : '') ?? '';
 }
+export const stateInHindi = (state) => STATES_HI[state] ?? '';
 
 // Villages again, by position: one file per degree, "Name<tab>lat<tab>lng".
 const squares = new Map();

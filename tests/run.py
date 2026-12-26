@@ -195,7 +195,7 @@ def discover(p, d):
 
 def example(p, d):
     """The example trip can be opened, read and played, and never ends up in the journal."""
-    start(p); p.click('Four days around Jibhi'); p.wait("document.querySelectorAll('.line>li').length===4 && document.querySelector('.example')"); assert not p.js("return /Rename|Delete|Move a stop/.test(document.querySelector('.trip').innerText)")
+    start(p); p.click('Four days around Jibhi'); p.wait("document.querySelectorAll('.line>li').length===4 && document.querySelector('.example')"); assert not p.js("return /Rename|Delete|Arrange/.test(document.querySelector('.trip').innerText)")
     p.click('JIBHI', '.line'); p.wait("document.querySelectorAll('.plate img[src]').length===3 && document.querySelector('.credit').innerText.includes('CC BY-SA')"); assert not p.js("return /Edit|Delete/.test(document.querySelector('.detail').innerText)")
     p.click('Back', '.detail'); p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d); p.click('Picture', '.trip')
     for _ in range(100):
@@ -235,6 +235,41 @@ def reading(p, d):
     assert p.js("return document.querySelector('.panel').scrollWidth") <= 390
     p.click('Replay this trip'); p.wait("document.querySelector('.halt')"); shot(p, 'replay-phone')
 
+def drag(p, name, rows):
+    """Drags a stop by its handle with a finger, `rows` places down (or up)."""
+    x, y, step = p.js("const l=[...document.querySelectorAll('.arrange>li')],e=l.find(x=>x.innerText.includes('%s')).querySelector('.grip');e.scrollIntoView({block:'center'});await new Promise(r=>setTimeout(r,300));const r=e.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2,l[1].offsetTop-l[0].offsetTop]" % name)
+    touch = lambda kind, y: p.send('Input.dispatchTouchEvent', type=kind, touchPoints=[{'x': x, 'y': y}] if kind != 'touchEnd' else [])
+    touch('touchStart', y)
+    for i in range(1, 9): touch('touchMove', y + step * rows * i / 8); time.sleep(.03)
+    time.sleep(.2); shot(p, 'dragging'); touch('touchEnd', 0); time.sleep(.3)
+
+def arrange(p, d):
+    """Putting stops in order by finger, by buttons and by keyboard; on a trip and while adding to one."""
+    start(p); put(p, ['a','Udaipur',24.58,73.68,'Rajasthan','2025-02-01'], ['b','Jaipur',26.92,75.79,'Rajasthan','2025-02-03'], ['c','Pushkar',26.49,74.55,'Rajasthan','2025-02-05'])
+    order = "[...document.querySelectorAll('.arrange .who>span b')].map(x=>x.textContent).join()"; line = "[...document.querySelectorAll('.line .mini')].map(x=>x.textContent).join()"
+    p.js("location.hash='#/trips'"); p.click('Rajasthan', '.triplist'); p.wait(line + "==='Udaipur,Jaipur,Pushkar'"); p.click('Arrange', '.trip'); p.wait(order + "==='Udaipur,Jaipur,Pushkar'")
+    drag(p, 'Pushkar', -2); p.wait(order + "==='Pushkar,Udaipur,Jaipur'"); shot(p, 'arranged', .8)
+    p.click('Done', '.ordering'); p.wait(line + "==='Pushkar,Udaipur,Jaipur'")
+    p.send('Page.reload'); time.sleep(.5); p.wait(line + "==='Pushkar,Udaipur,Jaipur'", 30); assert '1 to 5 February' in p.js("return document.querySelector('.trip header').innerText")
+    p.click('Arrange', '.trip'); p.click('Pushkar', '.arrange'); p.click('Later', '.arrange'); p.wait(order + "==='Udaipur,Pushkar,Jaipur'")
+    p.js("const g=document.querySelectorAll('.grip')[0];g.focus();g.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowDown',bubbles:true}))"); p.wait(order + "==='Pushkar,Udaipur,Jaipur'")
+    p.wait("document.querySelector('.ordering').innerText.includes('Put back')"); p.click('Put back in date order'); p.wait(order + "==='Udaipur,Jaipur,Pushkar'"); p.click('Done', '.ordering')
+    p.click('Add to this trip'); p.files('#many', photo(p, d, 'new.jpg', 200, (26.24, 73.02, '2025:02:02 09:00:00'))); p.wait(order + "==='Udaipur,Jodhpur,Jaipur,Pushkar'", 15); shot(p, 'arrange-new', .5)
+    drag(p, 'Jodhpur', 2); p.wait(order + "==='Udaipur,Jaipur,Pushkar,Jodhpur'"); p.click('Add to trip', '.save'); p.wait(line + "==='Udaipur,Jaipur,Pushkar,Jodhpur'", 10)
+    p.js("location.hash='#/replay/'+(await (await import('/js/store.js')).loadAll()).trips[0].id"); p.wait("document.querySelector('.tally')?.innerText.includes('of 4')")
+
+def details(p, d):
+    """Small things: the map returns after a tapped place, dead links, search order, station boards, the photo viewer."""
+    start(p); put(p, *ROWS); p.idle(); time.sleep(1.5)
+    centre = "return safarnamaMap.getCenter().toArray()"; before = p.js(centre)
+    p.tap_map(73.71, 24.58); p.wait(f"document.querySelector('.spot') && Math.abs(safarnamaMap.getCenter().lng-({before[0]}))>1")  # moved out from under the card
+    p.js("dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}))"); p.wait("!document.querySelector('.spot')"); back_ = f"!safarnamaMap.isMoving() && Math.abs(safarnamaMap.getCenter().lng-({before[0]}))<.1"; p.wait(back_)
+    p.tap_map(73.71, 24.58); p.wait("document.querySelector('.spot') && safarnamaMap.isMoving()"); p.js("dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}))"); p.wait(back_)  # closed while still sliding aside
+    p.js("location.hash='#/trip/nothere'"); p.wait("location.hash==='#/' && document.querySelector('.toast')?.innerText.includes('journal')")
+    p.click('Discover', '.tabs'); p.type('#explore', 'man'); p.wait("document.querySelector('.found')?.innerText.includes('Manali')")
+    p.js("location.hash='#/m/sample-stop-1'"); p.wait("document.querySelector('.opening .board small')?.innerText.includes('हिमाचल')"); assert not p.js("return document.querySelector('.opening .board>span')")
+    p.js("location.hash='#/state/Goa'"); p.wait("document.querySelector('.board>span')?.innerText==='गोवा'")
+
 def drafts(p, d):
     """Writing is saved a moment after it is typed, so a browser that dies loses nothing."""
     start(p); write(p); p.type('#place', 'munnar'); p.click('Munnar', '.found'); p.type('#title', 'Half a story'); p.type('#story', 'It began to rain'); time.sleep(.6)
@@ -247,7 +282,7 @@ def drafts(p, d):
     write(p); assert p.js("return !document.querySelector('#title')")
 
 def offline(p, d):
-    start(p); p.js('await navigator.serviceWorker.ready'); p.wait("(await (await caches.open('safarnama-4')).keys()).length>35")
+    start(p); p.js('await navigator.serviceWorker.ready'); p.wait("(await (await caches.open('safarnama-5')).keys()).length>35")
     p.server.shutdown(); p.server.server_close()
     p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.empty') && window.safarnamaMap", 30)
     p.click('Four days'); p.wait("[...document.querySelectorAll('.line img')].filter(i=>i.naturalWidth).length>=6")  # the example's photos too
@@ -285,8 +320,8 @@ def trips(p, d):
     for (id, title, lat, lng, state, date), s in zip(sorted(ROWS), sorted(a['stops'], key=lambda s: s['id'])): assert [s[k] for k in ('id', 'title', 'lat', 'lng', 'state', 'date')] == [id, title, lat, lng, state, date] and s['trip']
     p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.tripcard') && window.safarnamaMap", 30); assert p.js("const {loadAll}=await import('/js/store.js');return await loadAll()") == a  # settled once, then left alone
     p.click('Trips', '.tabs'); p.click('Rajasthan', '.triplist'); p.click('Rename'); p.type('#tripname', 'Winter forts'); p.click('Save name'); p.wait("document.querySelector('.trip h1').textContent==='Winter forts'")
-    p.click('Move a stop'); p.click('Move “Jaipur”'); p.click('Hampi', '.ask'); p.wait("document.querySelectorAll('.line>li').length===1")
-    p.click('Done moving'); p.click('Move a stop'); p.click('Move “Udaipur”'); p.click('Karnataka', '.ask'); p.wait("document.querySelectorAll('.line>li').length===3")  # an emptied trip goes away
+    p.click('Arrange', '.trip'); p.click('Jaipur', '.arrange'); p.click('To another trip'); p.click('Hampi', '.ask')
+    p.wait("document.querySelectorAll('.arrange>li').length===1"); p.click('Udaipur', '.arrange'); p.click('To another trip'); p.click('Karnataka', '.ask'); p.wait("document.querySelectorAll('.line>li').length===3")  # an emptied trip goes away
     assert p.js("const {loadAll}=await import('/js/store.js');return (await loadAll()).trips.length") == 5
     p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d); p.click('Share trip')
     for _ in range(80):  # until it is all written, under its final name
@@ -301,8 +336,8 @@ def colours(p, d):
     p.click('Trips', '.tabs'); p.click('Kerala' if False else 'Munnar', '.triplist'); p.wait(f"{at}==='kerala'"); time.sleep(.4)
     from_map = "return safarnamaMap.getPaintProperty('sea','background-color')"; assert p.js(from_map) == '#3f9a8c', p.js(from_map)
     p.click('Settings', '.tabs'); p.wait(f"{at}==='jodhpur'"); p.click('Use each place’s own colours')
-    p.click('Change colours'); p.wait("document.querySelectorAll('.strip button').length===23 && document.querySelector('.strip [aria-pressed=true]').innerText.includes('Jodhpur')")
-    p.click('Ladakh night', '.strip'); p.wait(f"{at}==='ladakh' && document.querySelector('.looks .glitch')"); p.wait("document.querySelector('.looks .wm.hi') && document.querySelector('.brand').textContent.startsWith('सस')")
+    p.click('Change colours'); p.wait("document.querySelectorAll('.postcards button').length===23 && document.querySelector('.postcards [aria-pressed=true]').innerText.includes('Jodhpur')")
+    p.click('Ladakh night', '.postcards'); p.wait(f"{at}==='ladakh' && document.querySelector('.looks .glitch')"); p.wait("document.querySelector('.looks .wm.hi') && document.querySelector('.brand').textContent.startsWith('सस')")
     p.click('Done', '.looks'); assert not p.js("return !!document.querySelector('.looks')")
     p.wait("document.querySelector('.brand').textContent==='SaSafafarrnanamama'")  # and back to rest
     p.js("window.turns=0;new MutationObserver(()=>turns++).observe(document.querySelector('.brand'),{childList:true,subtree:true})"); p.click('Trips', '.tabs'); time.sleep(2.5); assert p.js('return turns') == 0  # it stays still
@@ -321,9 +356,9 @@ def smooth(p, d):
     print(f'   smooth: {ms[0]} frames, script per frame median {ms[1]:.1f} ms, 95% under {ms[2]:.1f} ms (software graphics)')
     assert ms[1] < 16, ms
 
-ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, drafts, offline, learn_online, example, smooth]
+ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, arrange, details, drafts, offline, learn_online, example, smooth]
 def run(t):
-    began = time.time(); p = Page(390, 844, True) if t is phone else Page()
+    began = time.time(); p = Page(390, 844, True) if t in (phone, arrange) else Page()
     with tempfile.TemporaryDirectory() as d:
         try:
             t(p, d); bad = [l for l in p.log if 'EXCEPTION' in l]; assert not bad, bad
