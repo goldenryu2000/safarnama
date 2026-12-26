@@ -44,8 +44,10 @@ Plain ES modules with no build step. MapLibre GL draws the map on the graphics c
 | `js/trips.js` | Grouping stops into trips, sorting photos into stops |
 | `js/bring.js` | Adding a whole trip from its photos |
 | `js/discover.js` | Places to go, and learning about them |
-| `js/settings.js` | Colours, saving and opening copies |
+| `js/settings.js` | Settings, saving and opening copies |
 | `js/themes.js` | 23 palettes and which state wears which. Written by `tools/build-themes.py`, change them there |
+| `js/looks.js`, `js/postcards.js` | Choosing colours on the map, and the drawing for each |
+| `js/mark.js` | The name and its three animations |
 | `js/hindi.js`, `js/height.js` | What the station boards say |
 | `js/icons.js` | The icons |
 | `js/write.js` | Writing about one stop on one page, saved as you type, and the arrival card |

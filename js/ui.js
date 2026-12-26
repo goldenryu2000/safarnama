@@ -2,6 +2,7 @@
 import { html, useEffect, useLayoutEffect, useRef, useState } from '../vendor/preact-htm.mjs';
 import { heightAt } from './height.js';
 import { ICONS } from './icons.js';
+import { keepTurning, logo, word } from './mark.js';
 import { inHindi } from './places.js';
 import * as store from './store.js';
 
@@ -31,10 +32,10 @@ export function forget(ids) {
   }
 }
 export function Photo({ id, size = 'thumb', alt = '' }) {
-  const [src, set] = useState(null);
+  const [src, set] = useState(null), [gone, setGone] = useState(false);
   useEffect(() => { let on = true; if (size === 'full') photoUrl(id, 'thumb').then((u) => on && set((now) => now ?? u)); // something to see at once
-    photoUrl(id, size).then((u) => on && u && set(u)); return () => { on = false; }; }, [id, size]);
-  return html`<img src=${src ?? undefined} alt=${alt} class=${src ? '' : 'waiting'} />`;
+    photoUrl(id, size).then((u) => on && (u ? set(u) : setGone(true))); return () => { on = false; }; }, [id, size]);
+  return html`<img src=${src ?? undefined} alt=${alt} class=${src || gone ? '' : 'waiting'} />`;
 }
 
 
@@ -54,10 +55,20 @@ export function Dialog({ children, onClose, className }) {
     onClick=${(e) => e.target === ref.current && onClose()}>${children}</dialog>`;
 }
 
-// Safarnama in five sounds. Each tile turns from the English letters to the same sound in Hindi, like a station's flip board.
-const SOUNDS = [['Sa', 'स'], ['fa', 'फ़'], ['r', 'र'], ['na', 'ना'], ['ma', 'मा']];
-/** `turn` flips it over and back once each time it changes; without it, the board keeps turning (while something loads). */
-export function Name({ turn, small }) {
-  return html`<span class=${`flip ${turn === undefined ? 'busy' : ''} ${small ? 'small' : ''}`} role="img" aria-label="Safarnama">
-    ${SOUNDS.map(([en, hi], i) => html`<span class="tile" key=${`${i}${turn}`} style=${`--i:${i}`} aria-hidden="true"><span>${en}</span><span lang="hi">${hi}</span></span>`)}</span>`;
+/** The logo, a departure board that shows its Hindi side for a moment each time `turn` changes, then rests. Without `turn` it keeps turning, for while something loads. */
+export function Name({ turn }) {
+  const ref = useRef(), play = useRef(), was = useRef(turn);
+  useLayoutEffect(() => { if (turn === undefined) keepTurning(ref.current); else play.current = logo(ref.current); }, []);
+  useEffect(() => { if (was.current !== turn) play.current(); was.current = turn; }, [turn]);
+  return html`<span ref=${ref} class=${`departures ${turn === undefined ? '' : 'logo'}`} role="img" aria-label="Safarnama"></span>`;
+}
+/** The name as a plain word that changes script by `how`, 'glitch' or 'melt', each time `turn` changes. Without `turn` it changes once, soon after it appears. */
+export function Word({ turn, how }) {
+  const ref = useRef(), mark = useRef(), was = useRef(turn);
+  useLayoutEffect(() => {
+    mark.current = word(); ref.current.append(mark.current.el);
+    if (turn === undefined) { const t = setTimeout(() => mark.current.play(how), 900); return () => clearTimeout(t); }
+  }, []);
+  useEffect(() => { if (was.current !== turn) mark.current.play(how); was.current = turn; }, [turn]);
+  return html`<span ref=${ref} class="name" role="img" aria-label="Safarnama"></span>`;
 }

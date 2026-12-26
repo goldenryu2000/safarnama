@@ -31,7 +31,7 @@ export async function loadAll() {
   return { stops: all.filter((r) => r.kind !== 'trip'), trips: all.filter((r) => r.kind === 'trip') };
 }
 // The example trip's photos come with the app.
-const sample = (id, end) => fetch(`data/sample/${id.slice(7)}${end}.jpg`).then((r) => (r.ok ? r.blob() : undefined));
+const sample = (id, end) => fetch(`data/sample/${id.slice(7)}${end}.jpg`).then((r) => (r.ok ? r.blob() : undefined)).catch(() => undefined); // offline
 export const getThumb = (id) => (id.startsWith('sample-') ? sample(id, '-small') : tx('readonly', (s) => s.thumbs.get(id)).then((r) => r?.blob));
 export const getPhoto = (id) => (id.startsWith('sample-') ? sample(id, '') : tx('readonly', (s) => s.photos.get(id)).then((r) => r?.blob));
 

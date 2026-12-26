@@ -247,9 +247,10 @@ def drafts(p, d):
     write(p); assert p.js("return !document.querySelector('#title')")
 
 def offline(p, d):
-    start(p); p.js('await navigator.serviceWorker.ready'); p.wait("(await (await caches.open('safarnama-3')).keys()).length>35")
+    start(p); p.js('await navigator.serviceWorker.ready'); p.wait("(await (await caches.open('safarnama-4')).keys()).length>35")
     p.server.shutdown(); p.server.server_close()
     p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.empty') && window.safarnamaMap", 30)
+    p.click('Four days'); p.wait("[...document.querySelectorAll('.line img')].filter(i=>i.naturalWidth).length>=6")  # the example's photos too
 
 def learn_online(p, d):
     start(p); p.idle(); p.tap_map(73.71, 24.58); p.click('Show famous places'); p.wait("document.querySelectorAll('.nearby li').length>=3", 25); shot(p, 'learn', 1)
@@ -288,9 +289,9 @@ def trips(p, d):
     p.click('Done moving'); p.click('Move a stop'); p.click('Move “Udaipur”'); p.click('Karnataka', '.ask'); p.wait("document.querySelectorAll('.line>li').length===3")  # an emptied trip goes away
     assert p.js("const {loadAll}=await import('/js/store.js');return (await loadAll()).trips.length") == 5
     p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d); p.click('Share trip')
-    for _ in range(80):
-        page = list(Path(d).glob('*.html'))
-        if page: break
+    for _ in range(80):  # until it is all written, under its final name
+        page = [f for f in Path(d).glob('*.html') if f.name != 'downloads.html']
+        if page and page[0].read_bytes().rstrip().endswith(b'</html>'): break
         time.sleep(.1)
     page = page[0].read_text(); assert page.index('Hampi') < page.index('Udaipur') < page.index('Jaipur') and 'About Rajasthan' in page
 
@@ -299,9 +300,17 @@ def colours(p, d):
     assert p.js(f'return {at}') == 'jodhpur'
     p.click('Trips', '.tabs'); p.click('Kerala' if False else 'Munnar', '.triplist'); p.wait(f"{at}==='kerala'"); time.sleep(.4)
     from_map = "return safarnamaMap.getPaintProperty('sea','background-color')"; assert p.js(from_map) == '#3f9a8c', p.js(from_map)
-    p.click('Settings', '.tabs'); p.wait(f"{at}==='jodhpur'"); p.click('Use each place’s own colours'); p.click('Ladakh night'); p.wait(f"{at}==='ladakh'")
+    p.click('Settings', '.tabs'); p.wait(f"{at}==='jodhpur'"); p.click('Use each place’s own colours')
+    p.click('Change colours'); p.wait("document.querySelectorAll('.strip button').length===23 && document.querySelector('.strip [aria-pressed=true]').innerText.includes('Jodhpur')")
+    p.click('Ladakh night', '.strip'); p.wait(f"{at}==='ladakh' && document.querySelector('.looks .glitch')"); p.wait("document.querySelector('.looks .wm.hi') && document.querySelector('.brand').textContent.startsWith('सस')")
+    p.click('Done', '.looks'); assert not p.js("return !!document.querySelector('.looks')")
+    p.wait("document.querySelector('.brand').textContent==='SaSafafarrnanamama'")  # and back to rest
+    p.js("window.turns=0;new MutationObserver(()=>turns++).observe(document.querySelector('.brand'),{childList:true,subtree:true})"); p.click('Trips', '.tabs'); time.sleep(2.5); assert p.js('return turns') == 0  # it stays still
+    p.click('Colours', '.stage'); p.wait("document.querySelector('.looks')"); p.click('Settings', '.tabs'); p.wait("!document.querySelector('.looks')")
     p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.settings') && window.safarnamaMap", 30); assert p.js(f'return {at}') == 'ladakh'
     p.click('Trips', '.tabs'); p.click('Munnar', '.triplist'); time.sleep(.4); assert p.js(f'return {at}') == 'ladakh'  # switched off
+    p.wait("document.title.includes('Munnar') && safarnamaMap.getZoom()>7 && !safarnamaMap.isMoving()", 20)
+    p.click('Discover', '.tabs'); p.wait("document.title.startsWith('Discover') && safarnamaMap.getZoom()<5.5", 20)  # all of India again
 
 def smooth(p, d):
     """500 memories: time to redraw and JavaScript cost per frame while the map moves."""

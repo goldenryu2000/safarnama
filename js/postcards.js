@@ -1,0 +1,80 @@
+// One drawing for each palette: what that place is known for, in its own colours.
+import { boat, caps, FORT, GOPURAM, H, mix, palm, pines, ridge, W } from './scene.js';
+
+const many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
+const p = (fill, d, more = '') => `<path fill="${fill}" d="${d}" ${more}/>`;
+const line = (stroke, width, d, more = '') => `<path fill="none" stroke="${stroke}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" d="${d}" ${more}/>`;
+const at = (x, y, s, what) => `<g transform="translate(${x} ${y}) scale(${s})">${what}</g>`;
+const box = (x, y, w, h) => `M${x} ${y}h${w}v${h}h${-w}z`;
+const arch = (x, y, w, h) => `M${x} ${y}v${-(h - w / 2)}a${w / 2} ${w / 2} 0 0 1 ${w} 0v${h - w / 2}z`; // stands on y
+const sea = (c, y) => p(c.water, `M0 ${y}H${W}V${H}H0z`);
+const shine = (c, x, y) => many(3, (i) => line(c.glow, 2, `M${x - 26 + i * 8} ${y + i * 12}h${52 - i * 13}`, 'opacity=".65"'));
+const hills = (c, ...rows) => rows.map(([t, y, tall, peak]) => p(c.shade(t), ridge(c.r, y, tall, peak))).join('');
+
+export const DRAW = {
+  jodhpur: (c) => hills(c, [0.2, 160, 30]) // the fort on its rock, blue houses below
+    + p(c.shade(0.55), 'M70 206L104 148Q112 138 130 138H282Q296 140 304 154L342 206z') + at(126, 142, 1.35, p(c.shade(0.72), FORT))
+    + many(13, (i) => { const h = 26 + c.r() * 26, x = i * 32 - 8; return p(mix(c.T.sea, i % 3 ? '#ffffff' : c.T.page, 0.12 + (i % 4) * 0.1), box(x, 216 - h, 33, h + 26)) + p(c.dark, box(x + 9, 222 - h, 5, 8) + box(x + 20, 222 - h, 5, 8), 'opacity=".55"'); }) + hills(c, [0.95, 238, 14]),
+  himalaya: (c) => { const far = ridge(c.r, 150, 92, true); // peaks behind prayer flags
+    return p(c.shade(0.34), far) + caps(far, '#fffaf2') + hills(c, [0.58, 180, 50, true], [0.8, 208, 30]) + pines(c.r, 220, c.shade(0.95), 13) + hills(c, [0.95, 230, 12])
+      + line(c.dark, 2, 'M-6 92Q190 178 406 74') + many(15, (i) => { const t = (i + 0.7) / 15.4, x = -6 * (1 - t) ** 2 + 380 * t * (1 - t) + 406 * t * t, y = 92 * (1 - t) ** 2 + 356 * t * (1 - t) + 74 * t * t; return p(['#2f6fc4', '#ffffff', '#d8362f', '#2f8f4e', '#f3bf2f'][i % 5], `M${x - 9} ${y}h18l-1 20-8-4-9 5z`); }); },
+  jaipur: (c) => { const wall = c.T.page, deep = mix(c.T.lit, c.dark, 0.3); // the palace of winds
+    const row = (y, n) => p(deep, box(200 - n * 13 - 5, y - 40, n * 26 + 10, 42)) + many(n, (i) => { const x = 200 - n * 13 + i * 26; return p(wall, `M${x + 1} ${y}v-28q0-10 12-13 12 3 12 13v28z`) + p(c.dark, arch(x + 7, y - 5, 12, 21), 'opacity=".75"') + p(wall, `M${x + 12} ${y - 42}h2v-7h-2z`); });
+    return hills(c, [0.2, 176, 30]) + row(82, 3) + row(122, 5) + row(162, 8) + row(202, 10) + p(c.shade(0.9), box(0, 202, W, 40)); },
+  kerala: (c) => hills(c, [0.35, 150, 26]) + sea(c, 148) + shine(c, 250, 164) // a houseboat on the backwaters
+    + at(150, 190, 1, p(c.dark, 'M-6 0h136c8 0 14-6 17-14-2 20-12 30-26 30H14C2 16-4 10-6 0z') + p(c.shade(0.42), 'M6-2v-20C10-46 34-52 60-52s50 6 54 30v20z') + many(3, (i) => p(c.dark, arch(20 + i * 30, -4, 18, 26), 'opacity=".7"')))
+    + p(c.shade(0.88), 'M0 176Q60 180 90 212T150 240H0z') + palm(40, 200, 112, c.shade(0.97), 26) + palm(14, 200, 84, c.shade(0.97), -4) + palm(82, 214, 74, c.shade(0.97), 18),
+  rann: (c) => { const bird = (x, y, s, f = 1) => `<g transform="translate(${x} ${y}) scale(${s * f} ${s})">${line('#e5528f', 2.2, 'M-3 0v36M5 0l4 17-5 19')}${p('#f58ab5', 'M-20-2C-14-16 12-18 20-6 14 6-10 10-20-2z')}${line('#f58ab5', 5, 'M17-6C34-14 12-32 24-44')}${line(c.dark, 4, 'M27-43l5 8')}</g>`; // flamingos on the salt
+    return hills(c, [0.35, 146, 20]) + p(mix(c.T.page, '#ffffff', 0.65), `M0 142H${W}V${H}H0z`) + many(5, (i) => line(c.T.sea, 1.6, `M0 ${158 + i * 17}l50 ${i % 2 ? 7 : -5} 70 4 66-8 80 7 60-6 74 5`, 'opacity=".6"')) + bird(92, 172, 0.7) + bird(290, 166, 0.65, -1) + bird(140, 190, 1.15) + bird(254, 186, 1.2, -1) + bird(330, 200, 0.95); },
+  ladakh: (c) => { const far = ridge(c.r, 158, 88, true), stupa = p('#f4efe4', 'M-34 0v-14h7v-10h8v-9h5C-24-52-18-66 0-66s24 14 14 33h5v9h8v10h7V0z') + p(c.T.act, 'M-4-66h8l-2-32h-4z') + p('#f4efe4', 'M-7-98a7 5 0 0 0 14 0z'); // white stupas under the stars
+    return p(mix(c.T.india, c.T.page, 0.2), far) + caps(far, '#e8eef8') + p(mix(c.T.india, c.T.page, 0.55), ridge(c.r, 192, 40)) + at(200, 212, 1.15, stupa) + at(122, 212, 0.72, stupa) + at(280, 212, 0.72, stupa) + p(c.T.page, ridge(c.r, 226, 16)); },
+  kashmir: (c) => { const far = ridge(c.r, 134, 70, true); // a shikara on the lake
+    return p(c.shade(0.35), far) + caps(far, '#ffffff') + hills(c, [0.6, 150, 22]) + many(9, (i) => p(i % 2 ? c.T.lit : mix(c.T.lit, c.dark, 0.25), `M${i * 48 - 6} 152c-6-22 6-34 16-34s22 12 16 34z`)) + sea(c, 150) + shine(c, 90, 166)
+      + at(130, 200, 1, p(c.dark, 'M-34-10C0 6 120 6 164-14 146 14 110 18 66 18S-14 12-34-10z') + p('#f0c04a', 'M24-34Q62-54 102-34l5 6H19z') + p(c.T.act, 'M26-28h74v4H26z') + line(c.dark, 3, 'M30-26V2M96-26V2')); },
+  punjab: (c) => hills(c, [0.25, 146, 18]) + p(c.T.act, 'M0 148Q200 134 400 148V240H0z') // rows of mustard
+    + many(11, (i) => p(i % 2 ? '#ffd83a' : '#e8b91f', `M${200 + (i - 5.5) * 13} 145L${200 + (i - 5.5) * 78} 240h78L${200 + (i - 4.5) * 13} 145z`, i % 2 ? '' : 'opacity=".75"')) + many(46, (i) => { const y = 160 + (i % 6) * 15; return `<circle cx="${(c.r() * W).toFixed(0)}" cy="${y}" r="${(y - 140) / 22}" fill="#fff3a0"/>`; })
+    + at(262, 148, 1, p(c.dark, 'M0 0v-20l18-13 18 13V0z') + p(c.dark, 'M58 0v-24h-3C40-30 46-58 60-58s22 28 7 34h-3V0z')),
+  delhi: (c) => hills(c, [0.2, 176, 14]) + many(10, (i) => p(c.T.act, `M${i * 44 - 8} 192c-10-20 0-34 10-34s22 14 12 34z`)) // India Gate
+    + at(200, 200, 1, p(mix(c.T.page, '#ffffff', 0.62), 'M-66 0v-104h-6v-9h10v-8h16v-10h92v10h16v8h10v9h-6V0H26v-58a26 26 0 0 0-52 0V0z', 'fill-rule="evenodd"') + p(mix(c.T.page, c.dark, 0.35), box(-66, -92, 132, 5) + box(-66, -104, 132, 3) + arch(-54, -8, 14, 34) + arch(40, -8, 14, 34)))
+    + p(c.shade(0.75), box(0, 200, W, 40)) + p(mix(c.T.page, '#ffffff', 0.3), 'M176 200h48l40 40h-128z', 'opacity=".6"'),
+  ganga: (c) => { const spire = p(c.shade(0.55), 'M-15 0v-34C-15-60-6-74 0-92 6-74 15-60 15-34V0z') + line(c.T.act, 2.5, 'M0-92v-18') + p(c.T.act, 'M0-110l15 5-15 6z'); // steps, spires and lamps
+    return hills(c, [0.2, 150, 16]) + at(118, 142, 1.2, spire) + at(158, 146, 0.8, spire) + at(276, 142, 1, spire) + at(322, 148, 0.7, spire) + p(c.shade(0.5), box(60, 118, 40, 40) + box(178, 108, 62, 50) + box(0, 124, 46, 40) + box(344, 122, 60, 40)) + many(5, (i) => p(c.shade(0.3 + i * 0.1), box(0, 146 + i * 9, W, 10))) + sea(c, 190)
+      + many(9, (i) => { const x = 24 + i * 45, y = 204 + (i * 7) % 22; return `<circle cx="${x}" cy="${y - 4}" r="11" fill="#ffd36a" opacity=".3"/>` + p('#ffe08a', `M${x} ${y - 11}q6 8 0 11-6-3 0-11z`) + p(c.dark, `M${x - 8} ${y}h16q-3 5-8 5t-8-5z`); }); },
+  kolkata: (c) => sea(c, 176) + hills(c, [0.18, 172, 10]) + sea(c, 172) // Howrah Bridge
+    + line(c.shade(0.8), 5, 'M-10 154H410') + line(c.shade(0.8), 4, 'M-10 146Q60 132 98 66 200 160 302 66 340 132 410 146') + line(c.shade(0.8), 6, 'M98 66V182M302 66V182') + line(c.shade(0.8), 1.8, `${many(7, (i) => { const x = 116 + i * 28, d = Math.abs(x - 200) / 102, y = 113 - 47 * d * d; return `M${x} ${y.toFixed(0)}V154L${x - 18} ${(y - 6).toFixed(0)}`; })}M70 108V154L98 92M330 108V154L302 92M44 132V154L70 108M356 132V154L330 108`)
+    + shine(c, 200, 188) + boat(66, 200, c.dark) + at(250, 214, 1, p(c.T.act, 'M0 0h70l-8 12H8z') + p('#ffffff', 'M12-12h38V0H12z')),
+  tea: (c) => { const bush = mix('#4f9c5d', c.dark, 0.15); // clipped rows of tea
+    return hills(c, [0.25, 138, 52]) + p(mix(bush, c.T.page, 0.45), ridge(c.r, 162, 36)) + many(6, (i) => { const y = 160 + i * 15, t = i / 6; return p(mix(bush, c.dark, 0.1 + t * 0.5), `M0 ${y + 8}${many(14, (j) => `q${15} ${-13 - i * 1.5} 30 ${j % 2 ? 2 : -2}`)}V240H0z`); }) + many(3, (i) => at(110 + i * 92, 186 + (i % 2) * 16, 0.9, p(c.T.act, 'M-9 0l4-24q5-6 10 0l4 24z') + `<circle cy="-31" r="6" fill="${c.dark}"/>` + p('#f3d9a0', 'M-13-35Q0-49 13-35z'))); },
+  meghalaya: (c) => hills(c, [0.3, 130, 60], [0.5, 160, 40]) + p('#e9fbf7', 'M186 96h24l6 100h-38z', 'opacity=".85"') // a bridge of living roots
+    + p(c.shade(0.8), 'M0 96Q70 104 96 150T130 240H0zM400 90Q330 100 306 150T270 240H400z') + p(c.water, 'M112 206Q200 192 288 206L300 240H100z')
+    + line(c.shade(0.97), 9, 'M50 134Q200 196 350 130') + line(c.shade(0.97), 4, 'M50 104Q200 160 350 100') + line(c.shade(0.97), 2.4, many(13, (i) => { const x = 74 + i * 21, k = 1 - ((x - 200) / 150) ** 2; return `M${x} ${(104 + 28 * k).toFixed(0)}L${x + (i % 2 ? 7 : -7)} ${(134 + 30 * k + 8 * c.r()).toFixed(0)}`; }) + many(8, (i) => `M${110 + i * 26} ${160 + (i % 3) * 3}q${i % 2 ? 5 : -5} 14 0 ${18 + c.r() * 22}`))
+    + `<g fill="${c.shade(0.95)}"><circle cx="34" cy="70" r="40"/><circle cx="-2" cy="96" r="36"/><circle cx="372" cy="64" r="42"/><circle cx="406" cy="96" r="34"/></g>` + p(c.shade(0.97), 'M22 240Q44 160 30 80h20Q56 170 74 240zM344 240Q362 160 354 80h20Q374 170 394 240z'),
+  naga: (c) => { const hut = p(c.dark === c.T.page ? '#3a1712' : c.dark, 'M-30 0v-24h60V0z') + p(c.T.lit, 'M-44-20L0-74 44-20 30-24 0-34-30-24z') + line('#f8efec', 4, 'M0-72l-13-19M0-72l13-19') + p('#ffbf5e', arch(-7, 0, 14, 22)); // houses with crossed horns
+    return p(mix(c.T.lit, c.T.page, 0.35), ridge(c.r, 140, 56)) + p(mix(c.T.lit, c.T.page, 0.6), ridge(c.r, 176, 40)) + at(200, 204, 1.25, hut) + at(104, 200, 0.85, hut) + at(300, 200, 0.85, hut) + p(c.T.page, ridge(c.r, 222, 18)); },
+  bastar: (c) => p(mix(c.T.sea, c.T.lit, 0.35), `M0 118H${W}V240H0z`) + many(3, (k) => many(11, (i) => { const x = i * 42 - 14 + k * 15 + c.r() * 14, f = mix(c.T.sea, c.dark, 0.1 + k * 0.38), w = 5 + k * 2; return p(f, `M${x} 0h${w}V${200 + k * 14}h${-w}z`) + `<ellipse cx="${x + 3}" cy="${26 + k * 10 + c.r() * 20}" rx="${26 + k * 4}" ry="${20 + c.r() * 12}" fill="${f}"/>`; })) // tall sal trees
+    + p(c.T.lit, 'M168 240Q214 214 192 198T206 176h8Q206 188 226 200T262 240z') + p(c.dark, 'M0 212Q90 204 160 240H0zM400 206Q320 208 268 240H400z'),
+  kanha: (c) => { const coat = c.T.lit; // a tiger looking out of the grass
+    return hills(c, [0.3, 140, 40], [0.5, 170, 24]) + at(200, 158, 1.12, p(coat, 'M-50-22Q-66-54-46-60-32-62-24-50 0-58 24-50 32-62 46-60 66-54 50-22 62 6 42 28 24 52 0 52T-42 28Q-62 6-50-22z') + p(c.dark, 'M-48-36q-6-16 4-17 9 0 12 8zM48-36q6-16-4-17-9 0-12 8z') + p('#fff6e4', 'M-40 14q18-14 40-2 22-12 40 2Q26 48 0 48T-40 14zM-36-14q10-10 22 0-10 6-22 0zM36-14q-10-10-22 0 10 6 22 0z')
+      + p(c.dark, 'M-9 10H9L0 20zM0-50l5 20-5 10-5-10zM-18-48l8 16-2 6-12-16zM18-48l-8 16 2 6 12-16zM-54-6l22 5-20 5zM54-6l-22 5 20 5zM-49 14l18-1-14 9zM49 14l-18-1 14 9z') + `<circle cx="-24" cy="-13" r="4.5" fill="${c.dark}"/><circle cx="24" cy="-13" r="4.5" fill="${c.dark}"/>` + line(c.dark, 2.5, 'M0 20v7M0 27q-8 9-16 3M0 27q8 9 16 3'))
+      + many(70, (i) => { const x = c.r() * 420 - 10, h = 44 + c.r() * 62 * (Math.abs(x - 200) > 66 ? 1.5 : 0.75); return p(mix(c.T.page, c.dark, 0.2 + (i % 5) * 0.16), `M${x.toFixed(0)} 240q${(c.r() * 16 - 8).toFixed(0)}-${(h / 2).toFixed(0)} ${(c.r() * 26 - 13).toFixed(0)}-${h.toFixed(0)}l7 ${h.toFixed(0)}z`); }); },
+  odisha: (c) => { const s = c.T.lit, d = c.T.page; // the stone wheel at Konark
+    return hills(c, [0.35, 190, 20]) + p(mix(d, c.dark, 0.35), box(0, 196, W, 44)) + `<g transform="translate(200 128)"><circle r="88" fill="${mix(d, c.dark, 0.25)}"/><circle r="78" fill="none" stroke="${s}" stroke-width="13"/>${many(24, (i) => `<circle r="4" cy="-78" fill="${d}" transform="rotate(${i * 15})"/>`)}${many(16, (i) => `<g transform="rotate(${i * 22.5})">${i % 2 ? line(s, 2.5, 'M0-20V-72') : p(s, 'M-4-20L-7-46 0-54 7-46 4-20zM-3-54h6l3-18h-12z')}</g>`)}<circle r="23" fill="${s}"/><circle r="13" fill="${d}"/><circle r="5" fill="${s}"/></g>`; },
+  mumbai: (c) => { const far = c.shade(0.45); // the sea link in the rain
+    return p(far, many(17, (i) => box(i * 25 - 6, 156 - 14 - c.r() * 58, 20, 80))) + sea(c, 160) + line(c.shade(0.92), 6, 'M-10 158H410') + many(2, (k) => { const x = 128 + k * 144; return line(c.shade(0.92), 6, `M${x - 13} 190L${x} 54 ${x + 13} 190`) + line('#f4faff', 1.5, many(7, (i) => `M${x} ${62 + i * 6}L${x - 66 + i * 8} 156M${x} ${62 + i * 6}L${x + 66 - i * 8} 156`), 'opacity=".85"'); })
+      + many(7, (i) => `<circle cx="${22 + i * 60}" cy="150" r="4" fill="${c.T.act}"/>`) + line('#ffffff', 1.6, many(34, () => `M${(c.r() * 420).toFixed(0)} ${(c.r() * 215).toFixed(0)}l-6 17`), 'opacity=".5"') + p(c.dark, 'M0 226q20-14 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0V240H0z'); },
+  coast: (c) => hills(c, [0.25, 150, 22]) + sea(c, 146) + shine(c, 74, 162) + p('#f6dcae', 'M400 168Q270 170 190 204T90 240H400z') // a white church above the beach
+    + at(262, 188, 1, p('#fffdf6', 'M-46 0v-62h14v-14h16v-10Q0-106 16-86v10h16v14h14V0z') + p('#fffdf6', 'M-2-116h4v-6h5v-4h-5v-6h-4v6h-5v4h5z') + p(c.T.sea, arch(-9, 0, 18, 32) + arch(-36, -24, 11, 20) + arch(25, -24, 11, 20) + arch(-6, -50, 12, 20)))
+    + palm(344, 206, 116, c.dark, -14) + palm(378, 212, 88, c.dark, 10) + palm(186, 212, 74, c.dark, -16) + boat(48, 182, c.T.act),
+  hampi: (c) => { const rock = (x, y, w, h, t) => `<rect x="${x - w / 2}" y="${y - h}" width="${w}" height="${h}" rx="${h * 0.44}" fill="${mix(c.T.page, c.dark, t)}"/>`; // balanced boulders and a pillared hall
+    return hills(c, [0.25, 160, 40]) + rock(74, 208, 120, 66, 0.35) + rock(48, 150, 74, 50, 0.2) + rock(92, 108, 46, 34, 0.1) + rock(346, 210, 130, 70, 0.4) + rock(322, 146, 86, 44, 0.24) + rock(366, 106, 50, 36, 0.12) + p(c.T.act, ridge(c.r, 212, 16))
+      + at(204, 206, 1, p(mix(c.T.page, c.dark, 0.6), box(-56, -66, 112, 12) + box(-48, -76, 96, 10) + box(-60, -6, 120, 10) + many(5, (i) => box(-52 + i * 24, -56, 8, 52)))) + p(c.shade(0.92), ridge(c.r, 232, 12)); },
+  hyderabad: (c) => { const wall = '#fbf6ea', deep = mix(c.T.sea, c.dark, 0.35); // Charminar
+    const tower = (x) => p(wall, box(x - 9, 52, 18, 152)) + p(deep, box(x - 12, 78, 24, 5) + box(x - 12, 108, 24, 5) + box(x - 12, 142, 24, 5)) + p(wall, `M${x - 10} 52q-5-14 10-26 15 12 10 26z`) + line(deep, 2, `M${x} 26v-12`);
+    return p(c.shade(0.3), many(14, (i) => box(i * 30 - 6, 168 - c.r() * 26, 28, 60))) + p(wall, box(138, 108, 124, 96)) + p(deep, arch(168, 204, 64, 76) + many(6, (i) => arch(150 + i * 18, 124, 9, 12))) + tower(134) + tower(266) + p(c.shade(0.85), box(0, 204, W, 40)) + many(5, (i) => p(c.T.lit, `M${20 + i * 84} 218q12-22 24 0z`)); },
+  silk: (c) => hills(c, [0.35, 178, 24]) // a temple tower among palms
+    + at(200, 204, 1, p(c.T.act, 'M-66 0v-30h7v-24h8v-22h8v-20h8v-18h8v-16h54v16h8v18h8v20h8v22h8v24h7V0z') + p(mix(c.T.act, c.T.page, 0.55), many(5, (i) => box(-59 + i * 8, -34 - i * 21, 118 - i * 16, 5)) + many(5, (i) => many(5, (j) => arch(-40 + i * 4 + j * (18 - i * 2), -38 - i * 21 + 0, 7, 11))) + arch(-13, 0, 26, 28)) + p(c.T.lit, 'M-30-130q0-16 30-16t30 16z') + many(5, (i) => line(c.T.lit, 3, `M${-20 + i * 10} -144v-9`)))
+    + palm(76, 212, 100, c.dark, 12) + palm(40, 216, 78, c.dark, -8) + palm(330, 212, 104, c.dark, -12) + palm(368, 218, 76, c.dark, 8) + p(c.dark, ridge(c.r, 228, 14)),
+  andaman: (c) => { const g = c.T.act; // the sea glowing at night, and a turtle
+    return p('#0b4450', ridge(c.r, 132, 22)) + p('#075062', `M0 126H${W}V240H0z`) + line(g, 2.5, 'M0 142q25-9 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0', 'opacity=".8"') + many(46, () => `<circle cx="${(c.r() * W).toFixed(0)}" cy="${(150 + c.r() * 84).toFixed(0)}" r="${(1 + c.r() * 2.6).toFixed(1)}" fill="${g}" opacity="${(0.35 + c.r() * 0.6).toFixed(2)}"/>`)
+      + `<g transform="translate(200 188) rotate(-14)">${p('#2fae9d', 'M30-14Q48-44 66-40 60-20 40-6zM30 14Q48 44 66 40 60 20 40 6zM-34-12L-54-26-46-6zM-34 12L-54 26-46 6zM44-8q20-8 28 0v6q-6 10-28 4z')}<ellipse rx="44" ry="27" fill="#0d6b6a" stroke="${g}" stroke-width="3"/>${line(g, 2, 'M-16-14L0-22 16-14V14L0 22-16 14zM-16-14L-34-10M-16 14L-34 10M16-14L34-10M16 14L34 10')}</g>`; },
+};

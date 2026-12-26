@@ -15,6 +15,7 @@ import * as store from './store.js';
 import { Story } from './story.js';
 import { loadLook, paint, saveLook, themeOf } from './themes.js';
 import { buildTrips, newTrip, settle } from './trips.js';
+import { Looks, LooksButton } from './looks.js';
 import { Dialog, forget, Icon, Name, shownPhotos } from './ui.js';
 import { inOrder, km, localDay, plural } from './util.js';
 import { clearDraft, loadDraft, loadWishes, same, saveWishes } from './wishes.js';
@@ -47,7 +48,7 @@ function App() {
   const [wishes, setWishesState] = useState(loadWishes);
   // A draft left behind by a closed browser: reopen it at once if the form was open, otherwise offer it.
   const [draft, setDraft] = useState(loadDraft), [resume, setResume] = useState(() => WRITING.includes(route().name));
-  const [away, setAway] = useState(false), [turn, setTurn] = useState(0), [later, setLater] = useState(() => localStorage.getItem('safarnama.later') ?? '');
+  const [away, setAway] = useState(false), [turn, setTurn] = useState(0), [dressing, setDressing] = useState(false), [later, setLater] = useState(() => localStorage.getItem('safarnama.later') ?? '');
   const [busy, setBusy] = useState(false), [broken, setBroken] = useState(false), [arrival, setArrival] = useState(null);
   const mapEl = useRef(), map = useRef(), dirty = useRef(false), mapTap = useRef(null), panel = useRef(), card = useRef(), live = useRef({}), timer = useRef(), here = useRef(at), themeRef = useRef(look.theme);
 
@@ -102,7 +103,7 @@ function App() {
         dirty.current = false; history.replaceState(null, '', url);
       }
       live.current.picking?.(null); setPicking(null);
-      here.current = next; setAt(next); if (next.name !== from.name) setTurn((n) => n + 1);
+      here.current = next; setAt(next);
     };
     const leaving = (e) => { if (dirty.current) e.preventDefault(); };
     addEventListener('hashchange', moved); addEventListener('beforeunload', leaving);
@@ -118,11 +119,15 @@ function App() {
   // Stories and trips wear the colours of their place; everything else wears the person's own.
   const local = look.places && at.name === 'state' ? themeOf(at.id) : !onTrip || !look.places ? null : at.name === 'm' ? themeOf(open.state) : new Set(onTrip.states.map(themeOf)).size === 1 ? themeOf(onTrip.states[0]) : null;
   const theme = local ?? look.theme;
+  useEffect(() => setDressing(false), [at]);
+  useEffect(() => { if (spot) setDressing(false); }, [spot]);
   themeRef.current = theme;
   useLayoutEffect(() => { paint(theme); if (ready) map.current.recolour(theme); }, [theme, ready]);
   useEffect(() => { if (!ready || !memories || replaying) return; map.current.show(onTrip ? onTrip.stops : memories, onTrip === SAMPLE_TRIP ? SAMPLE_STOPS : memories); if (!onTrip) { map.current.closeTrip(); map.current.showTrips(trips); } }, [ready, memories, trips, onTrip, replaying]);
   useEffect(() => { if (onTrip && at.name === 'trip') map.current.openTrip(onTrip.stops); }, [onTrip, at.name]);
   useEffect(() => { if (ready && open && at.name === 'm') map.current.goTo(open.lat, open.lng); }, [ready, at, !!open]);
+  const wasOnTrip = useRef(null); // leaving a trip, the map shows all of India again
+  useEffect(() => { if (wasOnTrip.current && !onTrip && ['trips', 'discover', 'settings'].includes(at.name)) map.current.home(); wasOnTrip.current = onTrip; }, [onTrip, at.name]);
   const homed = useRef(false);
   useEffect(() => { if (ready && memories && !at.name && !spot) { map.current.home(!homed.current); homed.current = true; } }, [ready, !!memories, at.name]);
   useEffect(() => { if (ready) map.current.showWishes(wishes); }, [ready, wishes]);
@@ -190,22 +195,25 @@ function App() {
 
   if (broken) return html`<div class="broken"><h1>Safarnama couldn’t start</h1><p>Close this tab and open it again. If you are in a private window, use a normal one: private windows can’t keep a journal.</p></div>`;
   const view = at.name === 'm' && open && trip ? 'story' : at.name === 'trip' && trip ? 'trip' : at.name === 'new' || (at.name === 'edit' && open) ? 'editor' : at.name === 'state' && FACTS[at.id] ? 'state' : ['trips', 'discover', 'settings', 'bring'].includes(at.name) ? at.name : 'home';
+  const heading = replaying ? 'Replay' : { story: open?.title, trip: trip?.name, trips: 'Trips', discover: 'Discover', state: at.id, settings: 'Settings', bring: 'Add a trip', editor: 'Writing' }[view];
+  document.title = heading ? `${heading} · Safarnama` : 'Safarnama';
   const tab = { story: 'trips', trip: 'trips', state: 'discover', settings: '' }[view] ?? view;
   const toState = (s) => go(`state/${encodeURIComponent(s)}`);
   const copy = () => working(async () => { await saveCopy(); localStorage.setItem('safarnama.copied', localDay()); say('Copy saved in your Downloads. Keep it somewhere safe.'); }, 'The copy couldn’t be saved. Please try again.');
   // Once there is something to lose, offer a copy: a week after the last one if anything is newer, and never within a week of "Later".
   const weekAgo = localDay(new Date(Date.now() - 7 * 864e5)), unsafe = memories?.length > 2 && later <= weekAgo && lastCopy() <= weekAgo && memories.some((m) => localDay(new Date(m.created)) >= lastCopy());
   const lookAt = (p) => { lookHere(p); map.current.goTo(p.lat, p.lng); };
-  const nav = html`<nav class="tabs" aria-label="Main"><button class="brand" aria-label="Safarnama, go to the map" onMouseEnter=${() => setTurn((n) => n + 1)} onClick=${() => { setSpot(null); go(''); }}><${Name} turn=${turn} small /></button>
+  const nav = html`<nav class="tabs" aria-label="Main"><button class="brand" aria-label="Safarnama, go to the map" onMouseEnter=${() => setTurn((n) => n + 1)} onClick=${() => { setSpot(null); go(''); }}><${Name} turn=${`${turn} ${look.theme}`} /></button>
     ${[['home', '', 'map', 'Map'], ['trips', 'trips', 'trips', 'Trips']].map(([k, to, icon, label]) => html`<button aria-current=${tab === k ? 'page' : undefined} onClick=${() => { setSpot(null); go(to); }}><${Icon} n=${icon} />${label}</button>`)}
     <button class="main add" onClick=${() => bring()}><${Icon} n="plus" />Add</button>
     <button aria-current=${tab === 'discover' ? 'page' : undefined} onClick=${() => go('discover')}><${Icon} n="compass" />Discover</button>
     <button class="desk" aria-current=${view === 'settings' ? 'page' : undefined} onClick=${() => go('settings')}><${Icon} n="gear" />Settings</button></nav>`;
-  return html`<div class=${`app at-${view} ${picking ? 'picking' : ''} ${replaying ? 'replaying' : ''} ${spot && !at.name ? 'spotted' : ''}`}>
+  return html`<div class=${`app at-${view} ${picking ? 'picking' : ''} ${replaying ? 'replaying' : ''} ${spot && !at.name ? 'spotted' : ''} ${dressing ? 'dressing' : ''}`}>
     ${nav}
     <div class="stage">
       <div class="map" ref=${mapEl} role="region" aria-label="Map of India"></div>
-      ${!picking && !replaying && html`<div class="corner"><button class="round phone" aria-label="Settings" onClick=${() => go('settings')}><${Icon} n="gear" /></button>${away && html`<button class="soft" onClick=${() => map.current?.home()}>See all India</button>`}</div>`}
+      ${!picking && !replaying && html`<div class="corner"><button class="round phone" aria-label="Settings" onClick=${() => go('settings')}><${Icon} n="gear" /></button>${ready && !local && !BUSY.includes(at.name) && html`<${LooksButton} theme=${look.theme} open=${dressing} onClick=${() => { setSpot(null); setDressing(!dressing); }} />`}${away && html`<button class="soft" onClick=${() => map.current?.home()}>See all India</button>`}</div>`}
+      ${dressing && html`<${Looks} theme=${look.theme} onPick=${(k) => setLook({ ...look, theme: k })} onClose=${() => setDressing(false)} />`}
       ${replaying && html`<${Replay} key=${at.id ?? 'all'} name=${at.id ? trip.name : undefined} memories=${replayStops} map=${map.current} busy=${busy} onPoster=${poster} onClose=${() => go(at.id ? `trip/${at.id}` : '')} onRead=${(id) => go(`m/${id}`)} />`}
       ${picking && html`<div class="banner" role="status"><b>Tap the place on the map</b><button class="soft" onClick=${() => endPick(null)}>Cancel</button></div>`}
     </div>
@@ -218,7 +226,7 @@ function App() {
       : view === 'trips' ? html`<${Trips} trips=${trips} stops=${memories} onTrip=${(id) => go(`trip/${id}`)} onOpen=${(id, e) => go(`m/${id}`, e)} onBring=${() => bring()} onFind=${(q) => { setAsk0(q); go('discover'); }} onSettings=${() => go('settings')} />`
       : view === 'discover' ? html`<${Discover} key=${ask0} stops=${memories} wishes=${wishes} ask=${ask0} onLook=${lookAt} onState=${toState} />`
       : view === 'state' ? html`<${StatePage} key=${at.id} name=${at.id} stops=${memories} wishes=${wishes} onBack=${() => go('discover')} onLook=${lookAt} onOpen=${(id, e) => go(`m/${id}`, e)} />`
-      : view === 'settings' ? html`<${Settings} look=${look} setLook=${setLook} busy=${busy} some=${memories.length > 0} onExample=${() => go(`trip/${SAMPLE_ID}`)} onBack=${() => history.back()}
+      : view === 'settings' ? html`<${Settings} onColours=${() => setDressing(true)} look=${look} setLook=${setLook} busy=${busy} some=${memories.length > 0} onExample=${() => go(`trip/${SAMPLE_ID}`)} onBack=${() => history.back()}
           onCopy=${copy}
           onRestore=${(file) => working(async () => { const n = await restoreCopy(file); forget(shownPhotos()); await reload(); setWishesState(loadWishes()); say(`${plural(n, 'stop')} added from your copy.`); }, 'That file isn’t a Safarnama copy.')} />`
       : view === 'bring' ? html`<${Bring} key=${into?.id ?? 'new'} into=${into} trips=${trips} onSave=${saveTrip} onOne=${() => add(null, into)} onCancel=${() => go(into ? `trip/${into.id}` : '')} setDirty=${(v) => { dirty.current = v; }} say=${say} />`

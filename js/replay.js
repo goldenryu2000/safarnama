@@ -1,7 +1,7 @@
 // Plays the person's travels: the bus drives through the hills from stop to stop, and their photos open at each one.
 import { html, useEffect, useMemo, useState } from '../vendor/preact-htm.mjs';
 import { Scene } from './scene.js';
-import { Icon, Photo, warm } from './ui.js';
+import { Icon, Photo, warm, Word } from './ui.js';
 import { inOrder, km, niceDate, plural } from './util.js';
 
 const HOLD = 3600, EACH = 2800; // how long a stop stays, and each of its photos, in ms
@@ -38,6 +38,10 @@ export function Replay({ memories, name, map, busy, onClose, onRead, onPoster })
     return () => clearTimeout(t);
   }, [arrived, i, paused, end, year, round]);
   useEffect(() => () => map.endDrive(), []);
+  useEffect(() => { // wait for whoever looks away
+    const away = () => { if (document.hidden) setPaused(true); };
+    document.addEventListener('visibilitychange', away); return () => document.removeEventListener('visibilitychange', away);
+  }, []);
 
   const again = (y = year) => { setYear(y); setArrived(-1); setI(0); setPaused(false); setRound((r) => r + 1); };
   const jump = (n) => { setArrived(-1); setI(n); };
@@ -48,12 +52,12 @@ export function Replay({ memories, name, map, busy, onClose, onRead, onPoster })
     ${arrived === i && !end && html`<button class="halt" key=${stop.id} onClick=${() => onRead(stop.id)}><${Slides} m=${stop} paused=${paused} />
         <span class="say"><b class="board mini">${stop.place}</b><strong>${stop.title === stop.place ? stop.state : stop.title}</strong><span>${niceDate(stop.date)}</span>${stop.story && html`<span class="first">${first(stop.story)}</span>`}</span></button>`}
     <div class="player">
-      ${end ? html`<div class="finale" key="finale"><h2>${title}</h2>
+      ${end ? html`<div class="finale" key="finale"><header><h2>${title}</h2><${Word} how="melt" /></header>
           <dl><div><dd>${stops.length}</dd><dt>${stops.length === 1 ? 'stop' : 'stops'}</dt></div><div><dd>${new Set(stops.map((m) => m.state)).size}</dd><dt>of 36 states</dt></div><div><dd>${far.toLocaleString('en-IN')}</dd><dt>km, stop to stop</dt></div></dl></div>`
       : arrived !== i && html`<p class="onway" key="onway">${i ? html`On the way to <b>${stop.place}</b>` : html`Starting from <b>${stop.place}</b>`}</p>`}
       ${!end && html`<div class="sofar" key="sofar"><div class="bar" aria-hidden="true"><i style=${`width:${((arrived === i ? i + 1 : i) / stops.length) * 100}%`}></i></div>
         <p class="tally"><span>Stop ${i + 1} of ${stops.length}</span><span>${far.toLocaleString('en-IN')} km so far</span></p></div>`}
-      <div class="row" key="row">
+      <div class="row" key=${end ? 'after' : 'during'}>
         ${end ? html`<button class="main" disabled=${busy} onClick=${poster}><${Icon} n="share" />${busy ? 'Drawing it…' : 'Share picture'}</button><button class="soft" onClick=${() => again()}><${Icon} n="play" />Play again</button>` : html`
           <button class="round" aria-label="Previous stop" disabled=${i === 0} onClick=${() => jump(i - 1)}><${Icon} n="back" /></button>
           <button class="main" onClick=${() => setPaused(!paused)}><${Icon} n=${paused ? 'play' : 'pause'} />${paused ? 'Carry on' : 'Pause'}</button>
