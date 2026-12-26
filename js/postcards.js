@@ -1,5 +1,5 @@
 // One drawing for each palette: what that place is known for, in its own colours.
-import { boat, caps, FORT, GOPURAM, H, mix, palm, pines, ridge, W } from './scene.js';
+import { boat, caps, FORT, H, mix, palm, pines, ridge, W } from './scene.js';
 
 const many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const p = (fill, d, more = '') => `<path fill="${fill}" d="${d}" ${more}/>`;

@@ -1,10 +1,11 @@
 // The map's sheet, the list of trips, and one trip.
+import { STATES } from './facts.js';
 import { html, useEffect, useRef, useState } from '../vendor/preact-htm.mjs';
 import { Arrange } from './arrange.js';
 import { dateRange } from './trips.js';
 import { RouteMark, Scene } from './scene.js';
-import { Dialog, Icon, Photo } from './ui.js';
-import { fold, inOrder, niceDate, plural } from './util.js';
+import { Bar, Dialog, Head, Icon, Page, Photo, SearchBox } from './ui.js';
+import { distance, fold, inOrder, niceDate, plural } from './util.js';
 
 export const Pic = ({ m }) => (m.photos[0] ? html`<${Photo} id=${m.photos[0]} />` : html`<${Scene} cls="thumb" place=${m.place} state=${m.state} seed=${m.id} />`);
 
@@ -47,7 +48,7 @@ export function Home({ trips, stops, sample, onTrip, onReplay, onBring, onTrips,
   return html`<div class="sheet view home"><${Pull} />${children}
     <div class="latest"><${TripCard} t=${latest} onTrip=${onTrip} />
       ${latest.stops.length > 1 && html`<button class="soft wide replaybtn" onClick=${() => onReplay(latest.id)}><${Icon} n="play" /><span>Replay this trip</span></button>`}</div>
-    <div class="progress"><p><b>${states}</b> of 36 states and territories visited</p><div class="bar"><i style=${`width:${(states / 36) * 100}%`}></i></div></div>${foot}
+    <div class="progress"><p><b>${states}</b> of ${STATES.length} states and territories visited</p><${Bar} part=${states / STATES.length} /></div>${foot}
     ${rest.length > 0 && html`<h2>Earlier trips</h2>${rest.slice(0, 3).map((t) => html`<${TripCard} key=${t.id} t=${t} onTrip=${onTrip} />`)}
       ${rest.length > 3 && html`<button class="soft wide" onClick=${onTrips}>See all ${trips.length} trips</button>`}
       ${inOrder(stops).length > 1 && html`<button class="soft wide" onClick=${() => onReplay()}><${Icon} n="path" />Replay all my travels</button>`}`}
@@ -59,8 +60,8 @@ export function Trips({ trips, stops, onTrip, onOpen, onBring, onFind }) {
   const nameOf = Object.fromEntries(trips.map((t) => [t.id, t.name]));
   const found = words.length ? stops.filter((m) => words.every((w) => fold(`${m.title} ${m.place} ${m.state} ${m.story} ${m.tips} ${niceDate(m.date)} ${nameOf[m.trip]}`).includes(w))) : [];
   let year;
-  return html`<div class="sheet view trips"><header class="head"><h1>Your trips</h1></header>
-    ${stops.length > 3 && html`<label class="search"><${Icon} n="search" /><input id="find" type="search" placeholder="Search your trips" aria-label="Search your trips" value=${q} onInput=${(e) => setQ(e.target.value)} /></label>`}
+  return html`<${Page} name="trips"><${Head} title="Your trips" />
+    ${stops.length > 3 && html`<${SearchBox} id="find" label="Search your trips" value=${q} onInput=${(e) => setQ(e.target.value)} />`}
     ${words.length > 0 ? html`${found.length ? html`<ul class="cards">${found.map((m) => html`<li key=${m.id}><${StopCard} m=${m} onOpen=${onOpen} /></li>`)}</ul>`
         : html`<p>Nothing in your trips mentions “${q}”.</p><button class="soft wide" onClick=${() => onFind(q)}><${Icon} n="search" />Find “${q}” on the map</button>`}`
       : trips.length ? html`<ul class="triplist">${trips.map((t) => {
@@ -69,7 +70,7 @@ export function Trips({ trips, stops, onTrip, onOpen, onBring, onFind }) {
         })}</ul>`
       : html`<div class="empty"><p>Your trips will be kept here.</p></div>`}
     <button class=${`${trips.length ? 'soft' : 'main'} wide`} onClick=${onBring}><${Icon} n="plus" />Add a trip</button>
-  </div>`;
+  <//>`;
 }
 
 function Name({ t, onSave, onClose }) {
@@ -86,8 +87,8 @@ export function Trip({ t, trips, busy, sample, onPoster, onBack, onOpen, onRepla
   return html`<div class="sheet view trip">
     <${Pull} pill=${!fixing} />
     ${sample && html`<p class="example">This is an example, to show how a trip looks. It isn’t in your journal.</p>`}
-    <header class="head"><button class="round" aria-label="Trips" onClick=${onBack}><${Icon} n="back" /></button><div><h1>${t.name}</h1>
-      <p>${dateRange(t.start, t.end)}. ${plural(t.stops.length, 'stop').replace(' ', '\u00a0')}${t.km >= 2 && `, ${Math.round(t.km).toLocaleString('en-IN')}\u00a0km`}</p></div></header>
+    <${Head} title=${t.name} back="Trips" onBack=${onBack}>
+      <p>${dateRange(t.start, t.end)}. ${plural(t.stops.length, 'stop').replace(' ', '\u00a0')}${t.km >= 2 && `, ${distance(t.km)}`}</p><//>
     <div class="row">${t.stops.length > 1 && html`<button class="main" onClick=${() => onReplay(t.id)}><${Icon} n="play" />Replay</button>`}
       ${!sample && html`<button class=${t.stops.length > 1 ? 'soft' : 'main'} disabled=${busy} onClick=${onShare}><${Icon} n="share" />Share trip</button>`}
       <button class="soft" onClick=${() => onPoster(t)}><${Icon} n="images" />Picture</button></div>

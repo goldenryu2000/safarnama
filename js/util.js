@@ -1,3 +1,5 @@
+import { LOCALE } from './config.js';
+
 export const uid = () =>
   Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, '0')).join('');
 
@@ -9,7 +11,7 @@ export function localDay(d = new Date()) {
 export function niceDate(day) {
   if (!day) return '';
   const d = new Date(`${day}T12:00`);
-  return isNaN(d) ? '' : d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+  return isNaN(d) ? '' : d.toLocaleDateString(LOCALE, { day: 'numeric', month: 'long', year: 'numeric' });
 }
 
 export function km(aLat, aLng, bLat, bLng) {
@@ -32,6 +34,9 @@ export function download(blob, name) {
   setTimeout(() => URL.revokeObjectURL(a.href), 60000);
 }
 
+export const number = (n) => n.toLocaleString(LOCALE);
+/** A length in whole kilometres, on one line. */
+export const distance = (n) => `${number(Math.round(n))}\u00a0km`;
 export const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
 /** Dated safarnamas from the first trip to the latest. */

@@ -1,11 +1,13 @@
 // Everything lives in this browser (IndexedDB). Text, small pictures and large
 // pictures sit in separate stores so opening the map never loads the big ones.
+import { APP } from './config.js';
+
 const STORES = ['memories', 'thumbs', 'photos'];
 let opening;
 
 function open() {
   return (opening ??= new Promise((ok, no) => {
-    const r = indexedDB.open('safarnama', 1);
+    const r = indexedDB.open(APP.file, 1);
     r.onupgradeneeded = () => STORES.forEach((s) => r.result.createObjectStore(s, { keyPath: 'id' }));
     r.onsuccess = () => ok(r.result);
     r.onerror = () => { opening = null; no(r.error); };
@@ -23,11 +25,9 @@ async function tx(mode, work) {
   });
 }
 
-const records = () => tx('readonly', (s) => s.memories.getAll());
-/** Stops only. Trips are kept in the same place, marked kind: 'trip'. */
-export const allMemories = async () => (await records()).filter((r) => r.kind !== 'trip');
+/** Stops and trips are kept in the same place; trips are marked kind: 'trip'. */
 export async function loadAll() {
-  const all = await records();
+  const all = await tx('readonly', (s) => s.memories.getAll());
   return { stops: all.filter((r) => r.kind !== 'trip'), trips: all.filter((r) => r.kind === 'trip') };
 }
 // The example trip's photos come with the app.
@@ -35,16 +35,13 @@ const sample = (id, end) => fetch(`data/sample/${id.slice(7)}${end}.jpg`).then((
 export const getThumb = (id) => (id.startsWith('sample-') ? sample(id, '-small') : tx('readonly', (s) => s.thumbs.get(id)).then((r) => r?.blob));
 export const getPhoto = (id) => (id.startsWith('sample-') ? sample(id, '') : tx('readonly', (s) => s.photos.get(id)).then((r) => r?.blob));
 
-/** photos: [{id, blob, thumb}] to add; dropped: photo ids to delete. */
-export const saveMemory = (memory, photos = [], dropped = []) => saveMany([memory], photos, dropped);
-
-export const saveMany = (memories, photos = [], dropped = []) =>
+/** Saves records, stops or trips. photos: [{id, blob, thumb}] to add. */
+export const saveMany = (memories, photos = []) =>
   tx('readwrite', (s) => {
     for (const p of photos) {
       s.photos.put({ id: p.id, blob: p.blob });
       s.thumbs.put({ id: p.id, blob: p.thumb });
     }
-    for (const id of dropped) { s.photos.delete(id); s.thumbs.delete(id); }
     for (const m of memories) s.memories.put(m);
   });
 

@@ -1,34 +1,13 @@
 import * as gl from '../vendor/maplibre-gl.mjs';
+import { CITIES } from './cities.js';
+import { COUNTRY, SERVICES } from './config.js';
+import { calm, mouse, phone } from './media.js';
 import { getThumb } from './store.js';
 import { BUS } from './ui.js';
 import { THEMES } from './themes.js';
 import { km } from './util.js';
 
 gl.setWorkerUrl(new URL('../vendor/maplibre-gl-worker.mjs', import.meta.url).href);
-
-const INDIA = [[67.6, 6.4], [97.6, 37.3]];
-
-// City names shown on the map: [name, lng, lat, importance (1 shows first)].
-const CITIES = [
-  ['New Delhi', 77.209, 28.614, 1], ['Mumbai', 72.878, 19.076, 1], ['Kolkata', 88.364, 22.573, 1], ['Chennai', 80.27, 13.083, 1],
-  ['Bengaluru', 77.594, 12.972, 1], ['Hyderabad', 78.487, 17.385, 1], ['Ahmedabad', 72.571, 23.023, 2], ['Jaipur', 75.787, 26.912, 2],
-  ['Lucknow', 80.946, 26.847, 2], ['Bhopal', 77.413, 23.26, 2], ['Patna', 85.138, 25.594, 2], ['Guwahati', 91.736, 26.145, 2],
-  ['Srinagar', 74.797, 34.084, 2], ['Leh', 77.577, 34.153, 2], ['Kochi', 76.267, 9.931, 2], ['Nagpur', 79.088, 21.146, 2],
-  ['Bhubaneswar', 85.825, 20.296, 2], ['Visakhapatnam', 83.218, 17.687, 2], ['Panaji', 73.828, 15.491, 2], ['Pune', 73.857, 18.52, 3],
-  ['Varanasi', 82.974, 25.318, 3], ['Amritsar', 74.872, 31.634, 3], ['Udaipur', 73.713, 24.585, 3], ['Jodhpur', 73.024, 26.239, 3],
-  ['Jaisalmer', 70.908, 26.916, 3], ['Agra', 78.008, 27.177, 3], ['Shimla', 77.173, 31.105, 3], ['Manali', 77.189, 32.24, 3],
-  ['Dehradun', 78.032, 30.317, 3], ['Chandigarh', 76.779, 30.733, 3], ['Raipur', 81.63, 21.251, 3], ['Ranchi', 85.31, 23.344, 3],
-  ['Gangtok', 88.614, 27.331, 3], ['Darjeeling', 88.263, 27.041, 4], ['Shillong', 91.893, 25.579, 3], ['Imphal', 93.937, 24.817, 3],
-  ['Kohima', 94.108, 25.675, 3], ['Aizawl', 92.717, 23.727, 3], ['Agartala', 91.287, 23.831, 3], ['Itanagar', 93.605, 27.084, 3],
-  ['Port Blair', 92.727, 11.623, 2], ['Kavaratti', 72.642, 10.567, 3], ['Madurai', 78.12, 9.925, 3], ['Puducherry', 79.808, 11.942, 3],
-  ['Thiruvananthapuram', 76.937, 8.524, 3], ['Mysuru', 76.639, 12.296, 3], ['Mangaluru', 74.856, 12.914, 4], ['Coimbatore', 76.956, 11.017, 3],
-  ['Tirupati', 79.42, 13.629, 4], ['Vijayawada', 80.648, 16.506, 3], ['Indore', 75.858, 22.72, 3], ['Surat', 72.831, 21.17, 3],
-  ['Rajkot', 70.802, 22.304, 4], ['Bhuj', 69.67, 23.242, 3], ['Gwalior', 78.183, 26.218, 4], ['Jabalpur', 79.986, 23.182, 4],
-  ['Prayagraj', 81.846, 25.436, 4], ['Kanpur', 80.332, 26.45, 4], ['Gaya', 85.0, 24.796, 4], ['Siliguri', 88.395, 26.727, 4],
-  ['Puri', 85.831, 19.814, 4], ['Hampi', 76.46, 15.335, 4], ['Aurangabad', 75.343, 19.876, 4], ['Nashik', 73.79, 19.998, 4],
-  ['Kozhikode', 75.78, 11.259, 4], ['Rishikesh', 78.268, 30.087, 4], ['Dharamshala', 76.323, 32.219, 4], ['Jammu', 74.857, 32.726, 4],
-  ['Kargil', 76.126, 34.557, 4], ['Tawang', 91.866, 27.586, 4], ['Dibrugarh', 94.912, 27.473, 4], ['Jamshedpur', 86.203, 22.805, 4],
-];
 
 const fc = (features) => ({ type: 'FeatureCollection', features });
 const city = () => ['step', ['zoom'], ['==', ['get', 'n'], 1], 4.6, ['<=', ['get', 'n'], 2], 5.4, ['<=', ['get', 'n'], 3], 6.4, true];
@@ -90,7 +69,7 @@ function layersIn(key) {
   ];
 }
 
-const small = matchMedia('(max-width:760px)').matches; // a phone, when the app was opened
+const small = phone.matches; // a phone, when the app was opened
 function style(world, states, border, key) {
   return {
     version: 8,
@@ -100,11 +79,11 @@ function style(world, states, border, key) {
         attribution: 'Boundaries: <a href="https://github.com/datameet/maps">DataMeet</a> (CC BY 4.0), places: <a href="https://www.geonames.org">GeoNames</a> (CC BY 4.0), <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>' },
       border: { type: 'geojson', data: border, tolerance: 0.2 },
       cities: { type: 'geojson', data: fc(CITIES.map(([name, x, y, n]) => ({ type: 'Feature', properties: { name, n }, geometry: { type: 'Point', coordinates: [x, y] } }))) },
-      relief: { type: 'raster-dem', url: 'https://tiles.mapterhorn.com/tilejson.json' },
-      ground: { type: 'raster-dem', url: 'https://tiles.mapterhorn.com/tilejson.json' }, // the same tiles, raised into hills during a replay
+      relief: { type: 'raster-dem', url: `${SERVICES.relief}/tilejson.json` },
+      ground: { type: 'raster-dem', url: `${SERVICES.relief}/tilejson.json` }, // the same tiles, raised into hills during a replay
       // Rivers, roads and village names, when online. Its country borders are left
       // out on purpose: they don't match the Survey of India boundary.
-      detail: { type: 'vector', url: 'https://tiles.openfreemap.org/planet' },
+      detail: { type: 'vector', url: SERVICES.detail },
       trips: { type: 'geojson', data: fc([]) },
       driven: { type: 'geojson', data: fc([]) },
       leg: { type: 'geojson', data: fc([]) },
@@ -164,24 +143,23 @@ function bow(a, b, n = 48) {
   });
 }
 const linesOf = (list) => fc(list.map((coordinates) => ({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates } })));
-const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 const letterOf = (title) => [...title.trim()][0]?.toUpperCase() ?? '';
 
 export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onAway }) {
-  const [t, w] = await Promise.all(['data/india.topo.json', 'data/world.topo.json'].map(async (u) => (await fetch(u)).json()));
+  const [t, w] = await Promise.all([COUNTRY.shapes, 'data/world.topo.json'].map(async (u) => (await fetch(u)).json()));
   const states = topojson.feature(t, t.objects.states);
   const border = topojson.mesh(t, t.objects.states, (a, b) => a === b);
   const world = topojson.feature(w, w.objects.countries);
-  world.features = world.features.filter((f) => f.properties.name !== 'India' && f.properties.name !== 'Antarctica');
+  world.features = world.features.filter((f) => f.properties.name !== COUNTRY.name && f.properties.name !== 'Antarctica');
   // Islands on both sides of the date line (Fiji) would be drawn as a line across the whole map.
   const wide = (ring) => { let a = 180, b = -180; for (const [x] of ring) { a = Math.min(a, x); b = Math.max(b, x); } return b - a > 300 && ring.length < 60; };
   for (const { geometry: g } of world.features) if (g?.type === 'MultiPolygon') g.coordinates = g.coordinates.filter((p) => !wide(p[0]));
 
   const map = new gl.Map({
     pixelRatio: Math.min(devicePixelRatio, small ? 2 : 3), // sharper than this only costs battery
-    container: el, style: style(world, states, border, theme), bounds: INDIA, fitBoundsOptions: { padding: 24 },
-    minZoom: 2.2, maxZoom: 17, maxBounds: [[20, -50], [140, 62]],
+    container: el, style: style(world, states, border, theme), bounds: COUNTRY.bounds, fitBoundsOptions: { padding: 24 },
+    minZoom: 2.2, maxZoom: 17, maxBounds: COUNTRY.around,
     dragRotate: false, pitchWithRotate: false, touchPitch: false, maxPitch: 65, attributionControl: false, fadeDuration: 150,
     locale: { 'NavigationControl.ZoomIn': 'Zoom in', 'NavigationControl.ZoomOut': 'Zoom out' },
   });
@@ -218,7 +196,7 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
     if ((hovered = id)) map.setFeatureState({ source: 'states', id }, { hover: true });
   };
   const pinAt = (p) => map.queryRenderedFeatures([[p.x - 4, p.y - 4], [p.x + 4, p.y + 4]], { layers: ['pins', 'badge'] })[0];
-  if (matchMedia('(hover: hover)').matches) {
+  if (mouse.matches) {
     map.on('mousemove', (e) => {
       const pin = !picking && pinAt(e.point);
       hover(pin ? null : map.queryRenderedFeatures(e.point, { layers: ['states'] })[0]?.id);
@@ -253,7 +231,7 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
   let visited = new Set(), bus, shown = [], layers = layersIn(theme);
   // On a phone a sheet lies over the bottom of the map: how much it covers before it is pulled up.
   const under = () => {
-    const sheet = matchMedia('(max-width:760px)').matches && document.querySelector('.panel>.sheet');
+    const sheet = phone.matches && document.querySelector('.panel>.sheet');
     return sheet?.offsetTop ? Math.max(0, el.clientHeight - sheet.offsetTop) : 0; // a full page hides the map: nothing to make room for
   };
   const pins = () => map.getSource('pins').setData(fc(shown.map((m) => ({
@@ -287,7 +265,7 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
     const c = map.project(homeAt.center), away = map.getPitch() > 1 || Math.abs(map.getZoom() - homeAt.zoom) > 0.3 || Math.hypot(c.x - homeAt.x, c.y - homeAt.y) > 90;
     if (away !== wasAway) onAway((wasAway = away));
   });
-  let nudged = null;
+  let nudged = null, flight = null; // flight: where goTo is flying to
   const around = (stops) => stops.reduce((b, m) => b.extend([m.lng, m.lat]), new gl.LngLatBounds());
   return {
     map, states: states.features,
@@ -387,12 +365,14 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
     },
     goTo(lat, lng) {
       map.resize(); // the reading view changes the map's width
-      map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 7), duration: 1200 }); },
+      const to = { center: [lng, lat], zoom: Math.max(map.getZoom(), 7), duration: 1200 };
+      map.flyTo(to); flight = to; map.once('moveend', () => { if (flight === to) flight = null; });
+    },
     home(quick) {
       map.resize();
-      const padding = { top: under() ? 78 : 24, left: small ? 14 : 24, right: small ? 14 : 24, bottom: under() + 14 }, at = map.cameraForBounds(INDIA, { padding });
+      const padding = { top: under() ? 78 : 24, left: small ? 14 : 24, right: small ? 14 : 24, bottom: under() + 14 }, at = map.cameraForBounds(COUNTRY.bounds, { padding });
       if (!at) return; // no room at all
-      map.fitBounds(INDIA, { padding, ...(quick && { duration: 0 }) });
+      map.fitBounds(COUNTRY.bounds, { padding, ...(quick && { duration: 0 }) });
       homeAt = { center: at.center, zoom: at.zoom, x: el.clientWidth / 2, y: el.clientHeight / 2 };
       if (wasAway) onAway((wasAway = false));
     },
@@ -401,18 +381,23 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onA
       dropped?.remove(); dropped = null;
       if (at) dropped = new gl.Marker({ color: THEMES[theme].act }).setLngLat([at.lng, at.lat]).addTo(map);
     },
-    /** Slides the map only if `card` would hide the marked spot. */
     /** Undoes `uncover`, unless the map has been moved since. */
     settle() {
       const still = nudged && (!nudged.to || (!map.isMoving() && map.getCenter().distanceTo(nudged.to) < 1)); // no `to`: it is still sliding aside
       if (still && map.getZoom() === nudged.zoom) map.easeTo({ center: nudged.from, duration: 500 });
       nudged = null;
     },
+    /** Slides the map only if `card` would hide the marked spot. */
     uncover(at, card) {
-      const a = el.getBoundingClientRect(), b = card.getBoundingClientRect(), p = map.project([at.lng, at.lat]);
+      const a = el.getBoundingClientRect(), b = card.getBoundingClientRect(), low = b.width > a.width * 0.8; // low: on a phone the card fills the bottom
+      if (flight?.center[0] === at.lng && flight.center[1] === at.lat) { // still on the way there: arrive beside the card
+        const x = a.left + a.width / 2, y = a.top + a.height / 2, to = flight; flight = null; nudged = null;
+        if (x > b.left - 20 && x < b.right + 20 && y > b.top - 20) map.flyTo({ ...to, offset: low ? [0, (a.top + b.top) / 2 + 20 - y] : [(b.right + a.right) / 2 - x, 0] });
+        return;
+      }
+      const p = map.project([at.lng, at.lat]);
       const x = p.x + a.x, y = p.y + a.y;
       if (x < b.left - 20 || x > b.right + 20 || y < b.top - 20) return;
-      const low = b.width > a.width * 0.8; // phone: the card fills the bottom
       const mine = nudged = { from: nudged?.from ?? map.getCenter(), zoom: map.getZoom() };
       map.once('moveend', () => { mine.to = map.getCenter(); });
       map.panBy(low ? [0, y - (a.top + b.top) / 2 - 20] : [x - (b.right + a.right) / 2, 0], { duration: 500 });

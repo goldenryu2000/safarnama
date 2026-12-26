@@ -1,9 +1,10 @@
 // Plays the person's travels: the bus drives through the hills from stop to stop, and their photos open at each one.
 import { html, useEffect, useMemo, useState } from '../vendor/preact-htm.mjs';
 import { Scene } from './scene.js';
-import { Icon, Photo, warm, Word } from './ui.js';
+import { Bar, Round, Icon, Photo, warm, Word } from './ui.js';
+import { STATES } from './facts.js';
 import { buzz, useAwake } from './device.js';
-import { km, niceDate, plural } from './util.js';
+import { km, number, niceDate, plural } from './util.js';
 
 const HOLD = 3600, EACH = 2800; // how long a stop stays, and each of its photos, in ms
 const shots = (m) => m.photos.slice(0, 4), first = (t) => { const s = t.split(/\n/)[0]; return s.length > 170 ? `${s.slice(0, s.lastIndexOf(' ', 160))}…` : s; };
@@ -55,15 +56,15 @@ export function Replay({ memories, name, map, onClose, onRead, onPoster }) {
         <span class="say"><b class="board mini">${stop.place}</b><strong>${stop.title === stop.place ? stop.state : stop.title}</strong><span>${niceDate(stop.date)}</span>${stop.story && html`<span class="first">${first(stop.story)}</span>`}</span></button>`}
     <div class="player">
       ${end ? html`<div class="finale" key="finale"><header><h2>${title}</h2><${Word} how="melt" /></header>
-          <dl><div><dd>${stops.length}</dd><dt>${stops.length === 1 ? 'stop' : 'stops'}</dt></div><div><dd>${new Set(stops.map((m) => m.state)).size}</dd><dt>of 36 states</dt></div><div><dd>${far.toLocaleString('en-IN')}</dd><dt>km, stop to stop</dt></div></dl></div>`
+          <dl><div><dd>${stops.length}</dd><dt>${stops.length === 1 ? 'stop' : 'stops'}</dt></div><div><dd>${new Set(stops.map((m) => m.state)).size}</dd><dt>of ${STATES.length} states</dt></div><div><dd>${number(far)}</dd><dt>km, stop to stop</dt></div></dl></div>`
       : arrived !== i && html`<p class="onway" key="onway">${i ? html`On the way to <b>${stop.place}</b>` : html`Starting from <b>${stop.place}</b>`}</p>`}
-      ${!end && html`<div class="sofar" key="sofar"><div class="bar" aria-hidden="true"><i style=${`width:${((arrived === i ? i + 1 : i) / stops.length) * 100}%`}></i></div>
-        <p class="tally"><span>Stop ${i + 1} of ${stops.length}</span><span>${far.toLocaleString('en-IN')} km so far</span></p></div>`}
+      ${!end && html`<div class="sofar" key="sofar"><${Bar} part=${(arrived === i ? i + 1 : i) / stops.length} />
+        <p class="tally"><span>Stop ${i + 1} of ${stops.length}</span><span>${number(far)} km so far</span></p></div>`}
       <div class="row" key=${end ? 'after' : 'during'}>
         ${end ? html`<button class="main" onClick=${poster}><${Icon} n="share" />Share picture</button><button class="soft" onClick=${() => again()}><${Icon} n="play" />Play again</button>` : html`
-          <button class="round" aria-label="Previous stop" disabled=${i === 0} onClick=${() => jump(i - 1)}><${Icon} n="back" /></button>
+          <${Round} icon="back" label="Previous stop" disabled=${i === 0} onClick=${() => jump(i - 1)} />
           <button class="main" onClick=${() => setPaused(!paused)}><${Icon} n=${paused ? 'play' : 'pause'} />${paused ? 'Carry on' : 'Pause'}</button>
-          <button class="round fwd" aria-label="Next stop" onClick=${() => jump(i + 1)}><${Icon} n="back" /></button>`}
+          <${Round} icon="back" cls="fwd" label="Next stop" onClick=${() => jump(i + 1)} />`}
         <button class="soft" onClick=${onClose}>Close</button>
       </div>
       ${!name && years.length > 1 && html`<div class="years" role="group" aria-label="Which travels">${['', ...years].map((y) => html`<button class="soft" aria-pressed=${y === year} onClick=${() => again(y)}>${y || 'All years'}</button>`)}</div>`}

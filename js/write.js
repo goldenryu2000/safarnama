@@ -1,13 +1,15 @@
 // Writing a safarnama: one page that already looks like the finished story, saved as you type.
 import { html, useEffect, useLayoutEffect, useRef, useState } from '../vendor/preact-htm.mjs';
-import { FACTS } from './facts.js';
+import { COUNTRY } from './config.js';
+import { factsOf, STATES } from './facts.js';
+import { mouse } from './media.js';
 import { FAMOUS } from './famous.js';
 import { preparePhoto } from './photos.js';
 import { PlaceSearch } from './finder.js';
 import { describe } from './places.js';
 import { Scene } from './scene.js';
-import { Board, Bus, Dialog, Icon, Photo } from './ui.js';
-import { flow, localDay, niceDate, plural, uid } from './util.js';
+import { Board, Bus, Dialog, Icon, Photo, Round } from './ui.js';
+import { distance as far, flow, localDay, niceDate, plural, uid } from './util.js';
 
 const STARTERS = ['The first thing I noticed was ', 'The best thing I ate was ', 'I met someone who ', 'It smelled and sounded like ', 'I will never forget '];
 const ASKS = ['What was happening here?', 'Who were you with?', 'What did you hear, smell or eat?', 'What surprised you?'];
@@ -40,16 +42,16 @@ const Shot = ({ p, x, big }) => (p ? html`<img src=${big ? p.full : p.url} alt="
 
 function Where({ place, onChoose, onPick, onBack, onLeave, onFiles, adding, say }) {
   const [looking, setLooking] = useState(false), search = useRef();
-  useEffect(() => { if (matchMedia('(hover:hover)').matches) search.current?.focus(); }, []);
+  useEffect(() => { if (mouse.matches) search.current?.focus(); }, []);
   const here = () => {
     setLooking(true);
     navigator.geolocation.getCurrentPosition(({ coords }) => {
       setLooking(false); const at = describe(coords.latitude, coords.longitude);
-      at ? onChoose(at) : say('You seem to be outside India. Search for the place instead.');
+      at ? onChoose(at) : say(`You seem to be outside ${COUNTRY.name}. Search for the place instead.`);
     }, () => { setLooking(false); say('Your device didn’t share where you are. Search for the place instead.'); }, { timeout: 15000, maximumAge: 60000 });
   };
   return html`<div class="where"><div class="wherehead"><${Scene} place="Shangarh" state="Himachal Pradesh" seed=${localDay()} /><${Bus} />
-      <button type="button" class="round leave" aria-label=${place ? 'Keep this place' : 'Leave'} onClick=${place ? onBack : onLeave}><${Icon} n="close" /></button></div>
+      <${Round} icon="close" cls="leave" label=${place ? 'Keep this place' : 'Leave'} onClick=${place ? onBack : onLeave} /></div>
     <div class="stop"><h1>${place ? 'Where was it, then?' : 'Where did the road take you?'}</h1>
       <${PlaceSearch} id="place" inputRef=${search} onChoose=${onChoose} />
       ${isSecureContext && 'geolocation' in navigator && html`<button type="button" class="soft wide" disabled=${looking} onClick=${here}><${Icon} n="gps" />${looking ? 'Finding you…' : 'I’m here now'}</button>`}
@@ -158,7 +160,7 @@ export function Write({ old, seed, day, draft, onKeep, onDone, onThrow, onClosed
   if (asking) return html`<form class="sheet editor" onSubmit=${(e) => e.preventDefault()}><${Where} place=${place} onChoose=${choose} onPick=${onPick} onBack=${() => setChoosing(false)} onLeave=${onLeave} onFiles=${onFiles} adding=${adding} say=${say} /></form>`;
 
   const wrote = blocks.some((b) => b.text?.trim()), filled = [true, !!f.date, !!cover, !!f.title.trim(), wrote, !!f.tips.trim()].filter(Boolean).length;
-  const fact = FAMOUS[place.name] ?? FACTS[place.state]?.[2];
+  const fact = FAMOUS[place.name] ?? factsOf(place.state)?.about;
   const days = [['Today', localDay()], ['Yesterday', localDay(new Date(Date.now() - 864e5))], ['No date', '']];
   let ask = 0;
   return html`<form class="sheet editor write" onSubmit=${(e) => { e.preventDefault(); if (!adding) done(); }}
@@ -202,7 +204,7 @@ export function Arrival({ m, count, isNew, from, distance, onClose, onArrange })
     ${m.photos[0] ? html`<${Photo} id=${m.photos[0]} size="full" />` : html`<${Scene} place=${m.place} state=${m.state} seed=${m.id} />`}
     <div class="stamp" aria-hidden="true"><b>${m.state}</b><span>${m.place !== m.state ? m.place : 'India'}</span><span>${niceDate(m.date)}</span></div>
     <div class="note"><h2>${isNew ? `${m.state} is now on your map` : 'Another safarnama written'}</h2>
-      <p>${isNew ? (count === 1 ? 'Your first of 36 states and territories.' : `That makes ${count} of 36 states and territories.`) : `You keep going back to ${m.state}.`}
-        ${from && distance >= 1 && ` You were ${Math.round(distance).toLocaleString('en-IN')} km from your last stop, ${from}.`}</p>
+      <p>${isNew ? (count === 1 ? `Your first of ${STATES.length} states and territories.` : `That makes ${count} of ${STATES.length} states and territories.`) : `You keep going back to ${m.state}.`}
+        ${from && distance >= 1 && ` You were ${far(distance)} from your last stop, ${from}.`}</p>
       <button class="main wide" onClick=${onClose}>Read my safarnama</button>${onArrange && html`<button class="soft wide" onClick=${onArrange}><${Icon} n="path" />Arrange the stops of this trip</button>`}</div></div>`;
 }

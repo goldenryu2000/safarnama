@@ -1,10 +1,10 @@
 // A trip holds stops (each one a safarnama). Stops keep their trip's id, and a trip record keeps only what the person chose (its title).
+import { LOCALE } from './config.js';
 import { km, uid } from './util.js';
 
 const DAY = 864e5, days = (a, b) => Math.abs(new Date(b) - new Date(a)) / DAY;
 const NEAR_DAYS = 14;
 
-export const isTrip = (r) => r.kind === 'trip';
 export const newTrip = (title = '') => ({ id: `trip-${uid()}`, kind: 'trip', title, created: Date.now() });
 const order = (a, b) => (a.date || '9999').localeCompare(b.date || '9999') || a.created - b.created;
 
@@ -32,7 +32,7 @@ export function autoTitle(stops) {
   if (stops.length === 1) return stops[0].title || stops[0].place;
   if (states.length > 1) return `${states[0]} to ${states.at(-1)}`;
   const d = stops.find((s) => s.date)?.date;
-  return d ? `${states[0]}, ${new Date(`${d}T12:00`).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })}` : states[0];
+  return d ? `${states[0]}, ${new Date(`${d}T12:00`).toLocaleDateString(LOCALE, { month: 'long', year: 'numeric' })}` : states[0];
 }
 
 /** Stops by date, or as the person arranged them (`ids`). Stops they haven't arranged go in by date. */
@@ -64,7 +64,7 @@ export function buildTrips(stops, trips) {
 
 export function dateRange(start, end) {
   if (!start) return 'No date';
-  const f = (d, o) => new Date(`${d}T12:00`).toLocaleDateString('en-IN', o), full = { day: 'numeric', month: 'long', year: 'numeric' };
+  const f = (d, o) => new Date(`${d}T12:00`).toLocaleDateString(LOCALE, o), full = { day: 'numeric', month: 'long', year: 'numeric' };
   if (start === end) return f(start, full);
   if (start.slice(0, 7) === end.slice(0, 7)) return `${f(start, { day: 'numeric' })} to ${f(end, full)}`;
   return `${f(start, start.slice(0, 4) === end.slice(0, 4) ? { day: 'numeric', month: 'long' } : full)} to ${f(end, full)}`;

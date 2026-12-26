@@ -1,5 +1,7 @@
 // Written by tools/build-themes.py: change palettes there.
 // src says what page, sea, lit, act and ink come from. lit: visited states, act: main buttons, strong: accent as text.
+import { read, write } from './keep.js';
+
 export const THEMES = {
   jodhpur: {"name": "Jodhpur blue", "src": ["Blue house walls", "evening sky", "brass", "marigold garlands", "indigo dye"], "night": false, "page": "#2f56b8", "pageInk": "#ffffff", "surf": "#ffffff", "soft": "#e7efff", "soft2": "#ceddfb", "ink": "#12224f", "quiet": "#49556f", "act": "#ffab1a", "actInk": "#211301", "strong": "#8b5c0d", "sea": "#3f69cf", "world": "#8394b7", "india": "#f6f9ff", "lit": "#ffc14d", "litInk": "#12224f", "line": "#334673", "shade": "#3a4c73"},
   himalaya: {"name": "Himalayan morning", "src": ["Mist", "glacier water", "first light", "prayer-flag orange", "deodar forest"], "night": false, "page": "#dfe9ee", "pageInk": "#0f2b2a", "surf": "#ffffff", "soft": "#e6f0f5", "soft2": "#d4dee3", "ink": "#0f2b2a", "quiet": "#3f5b5a", "act": "#f26a1b", "actInk": "#250f06", "strong": "#aa470d", "sea": "#8fc3d1", "world": "#afe1ef", "india": "#f2fbff", "lit": "#ffb56e", "litInk": "#0f2b2a", "line": "#324e4c", "shade": "#225561"},
@@ -29,12 +31,11 @@ export const THEMES = {
 const BY_STATE = {"Himachal Pradesh": "himalaya", "Uttarakhand": "himalaya", "Sikkim": "himalaya", "Rajasthan": "jaipur", "Kerala": "kerala", "Gujarat": "rann", "Dadra and Nagar Haveli and Daman and Diu": "rann", "Ladakh": "ladakh", "Jammu and Kashmir": "kashmir", "Punjab": "punjab", "Haryana": "punjab", "Chandigarh": "punjab", "Delhi": "delhi", "Uttar Pradesh": "ganga", "Bihar": "ganga", "West Bengal": "kolkata", "Assam": "tea", "Tripura": "tea", "Meghalaya": "meghalaya", "Mizoram": "meghalaya", "Manipur": "meghalaya", "Nagaland": "naga", "Arunachal Pradesh": "naga", "Chhattisgarh": "bastar", "Jharkhand": "bastar", "Madhya Pradesh": "kanha", "Odisha": "odisha", "Maharashtra": "mumbai", "Goa": "coast", "Lakshadweep": "coast", "Puducherry": "coast", "Karnataka": "hampi", "Telangana": "hyderabad", "Andhra Pradesh": "hyderabad", "Tamil Nadu": "silk", "Andaman and Nicobar Islands": "andaman"};
 export const themeOf = (state) => BY_STATE[state];
 
-const saved = () => { try { return JSON.parse(localStorage.getItem('safarnama.look')) ?? {}; } catch { return {}; } };
 export function loadLook() {
-  const l = saved();
+  const l = read('look', {});
   return { theme: Object.hasOwn(THEMES, l.theme) ? l.theme : 'jodhpur', places: l.places !== false };
 }
-export const saveLook = (look) => { try { localStorage.setItem('safarnama.look', JSON.stringify(look)); } catch { /* private window */ } };
+export const saveLook = (look) => write('look', look);
 
 export function paint(key) {
   const look = THEMES[key], root = document.documentElement;

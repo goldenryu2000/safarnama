@@ -1,17 +1,20 @@
 // Height above the sea, read from the same free relief tiles the map uses.
+import { SERVICES } from './config.js';
+import { read, write } from './keep.js';
+
 const Z = 12, SIZE = 512;
-const KEY = 'safarnama.heights', seen = (() => { try { return JSON.parse(localStorage.getItem(KEY)) ?? {}; } catch { return {}; } })();
+const seen = read('heights', {});
 export async function heightAt(lat, lng) {
   const spot = `${lat.toFixed(3)},${lng.toFixed(3)}`;
   if (Number.isFinite(seen[spot])) return seen[spot]; // looked up once, then it works offline
   const h = seen[spot] = await lookUp(lat, lng);
-  try { localStorage.setItem(KEY, JSON.stringify(seen)); } catch { /* storage full */ }
+  write('heights', seen);
   return h;
 }
 
 async function lookUp(lat, lng) {
   const n = 2 ** Z, x = ((lng + 180) / 360) * n, r = (lat * Math.PI) / 180, y = ((1 - Math.asinh(Math.tan(r)) / Math.PI) / 2) * n;
-  const res = await fetch(`https://tiles.mapterhorn.com/${Z}/${Math.floor(x)}/${Math.floor(y)}.webp`, { signal: AbortSignal.timeout(12000) });
+  const res = await fetch(`${SERVICES.relief}/${Z}/${Math.floor(x)}/${Math.floor(y)}.webp`, { signal: AbortSignal.timeout(SERVICES.patience) });
   if (!res.ok) throw new Error(res.status);
   const img = await createImageBitmap(await res.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
   const c = new OffscreenCanvas(1, 1).getContext('2d'), at = (v) => Math.min(SIZE - 1, Math.floor((v % 1) * SIZE));

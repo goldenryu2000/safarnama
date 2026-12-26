@@ -2,9 +2,11 @@
 //   board: a station's departure board. The logo: in the corner, and while the app opens
 //   glitch: the word tears and lands, when picking colours
 //   melt: the letters flow into each other, when a replay reaches its end
-const EN = 'Safarnama', HI = 'सफ़रनामा';
+import { APP } from './config.js';
+import { calm } from './media.js';
+
+const EN = APP.name, HI = APP.hindi;
 const SOUNDS = [['Sa', 'स'], ['fa', 'फ़'], ['r', 'र'], ['na', 'ना'], ['ma', 'मा']], PASSING = ['क', 'ज', 'प', 'ल', 'त', 'ह', 'द', 'ग'];
-const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const half = (part, text) => `<span class="half ${part}">${text}</span>`;
 

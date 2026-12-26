@@ -1,13 +1,28 @@
-// Icons and photos, shared by every screen.
+// The pieces every screen is made of. Use these before making new ones.
 import { html, useEffect, useLayoutEffect, useRef, useState } from '../vendor/preact-htm.mjs';
+import { APP } from './config.js';
 import { heightAt } from './height.js';
 import { ICONS } from './icons.js';
 import { keepTurning, logo, word } from './mark.js';
 import { inHindi, stateInHindi } from './places.js';
 import * as store from './store.js';
+import { number } from './util.js';
 
 const NAMES = { back: 'arrow-left', close: 'x', search: 'magnifying-glass', pin: 'map-pin', photo: 'camera', map: 'map-trifold', trips: 'suitcase-rolling', edit: 'pencil-simple', bin: 'trash', share: 'share-network', next: 'caret-right', copy: 'floppy-disk', open: 'folder-open', gps: 'gps-fix', calendar: 'calendar-blank', save: 'download-simple' };
 export const Icon = ({ n }) => html`<svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" dangerouslySetInnerHTML=${{ __html: ICONS[NAMES[n] ?? n] }} />`;
+
+/** A round button with only an icon; `label` says what it does. */
+export const Round = ({ icon, label, cls = '', ...rest }) => html`<button type="button" class=${`round ${cls}`} aria-label=${label} ...${rest}><${Icon} n=${icon} /></button>`;
+/** The top of a page: its title, and the way back if it isn't in the dock. Anything inside goes under the title. */
+export const Head = ({ title, onBack, back = 'Back', children }) => html`<header class="head">${onBack && html`<${Round} icon="back" label=${back} onClick=${onBack} />`}${children ? html`<div><h1>${title}</h1>${children}</div>` : html`<h1>${title}</h1>`}</header>`;
+/** A page in the panel. `name` is its class. */
+export const Page = ({ name, children }) => html`<div class=${`sheet view ${name}`}>${children}</div>`;
+/** The bar that stays at the top while reading. */
+export const TopBar = ({ onBack, children }) => html`<div class="topbar"><button class="soft" onClick=${onBack}><${Icon} n="back" />Back</button>${children}</div>`;
+/** A search box. Takes everything an input takes. */
+export const SearchBox = ({ label, inputRef, ...rest }) => html`<label class="search"><${Icon} n="search" /><input type="search" ref=${inputRef} autocomplete="off" autocorrect="off" spellcheck=${false} enterkeyhint="search" aria-label=${label} placeholder=${label} ...${rest} /></label>`;
+/** How far along something is, from 0 to 1. */
+export const Bar = ({ part }) => html`<div class="bar" aria-hidden="true"><i style=${`width:${part * 100}%`}></i></div>`;
 
 /** A place name written like an Indian railway station board. */
 export function Board({ name, state, lat, lng, height, as = 'b' }) {
@@ -15,7 +30,7 @@ export function Board({ name, state, lat, lng, height, as = 'b' }) {
   useEffect(() => { let on = true; setM(null); if (height) heightAt(lat, lng).then((h) => on && setM(h)).catch(() => {}); return () => { on = false; }; }, [lat, lng, height]);
   const hindi = inHindi(name, state, lat, lng), long = name.split(/\s/).some((w) => w.length > 12);
   return html`<div class=${`board ${long ? 'long' : ''}`}>${hindi && html`<span lang="hi">${hindi}</span>`}<${as}>${name}</${as}>
-    ${(height || !hindi) && html`<small>${!hindi && html`<span lang="hi">${stateInHindi(state)}</span>${height ? ' · ' : ''}`}${!height ? '' : m === null ? state : `About ${(Math.round(m / 10) * 10).toLocaleString('en-IN')} m above sea level`}</small>`}</div>`;
+    ${(height || !hindi) && html`<small>${!hindi && html`<span lang="hi">${stateInHindi(state)}</span>${height ? ' · ' : ''}`}${!height ? '' : m === null ? state : `About ${number(Math.round(m / 10) * 10)} m above sea level`}</small>`}</div>`;
 }
 
 // --- photos on screen -------------------------------------------------------
@@ -39,7 +54,6 @@ export function Photo({ id, size = 'thumb', alt = '' }) {
   return html`<img src=${src ?? undefined} alt=${alt} class=${src || gone ? '' : 'waiting'} />`;
 }
 
-
 /** Every photo currently shown, for use after a copy replaces them. */
 export const shownPhotos = () => [...urls.keys()].map((k) => k.replace(/^(full|thumb)/, ''));
 
@@ -61,7 +75,7 @@ export function Name({ turn }) {
   const ref = useRef(), play = useRef(), was = useRef(turn);
   useLayoutEffect(() => { if (turn === undefined) keepTurning(ref.current); else play.current = logo(ref.current); }, []);
   useEffect(() => { if (was.current !== turn) play.current(); was.current = turn; }, [turn]);
-  return html`<span ref=${ref} class=${`departures ${turn === undefined ? '' : 'logo'}`} role="img" aria-label="Safarnama"></span>`;
+  return html`<span ref=${ref} class=${`departures ${turn === undefined ? '' : 'logo'}`} role="img" aria-label=${APP.name}></span>`;
 }
 /** The name as a plain word that changes script by `how`, 'glitch' or 'melt', each time `turn` changes. Without `turn` it changes once, soon after it appears. */
 export function Word({ turn, how }) {
@@ -71,5 +85,5 @@ export function Word({ turn, how }) {
     if (turn === undefined) { const t = setTimeout(() => mark.current.play(how), 900); return () => clearTimeout(t); }
   }, []);
   useEffect(() => { if (was.current !== turn) mark.current.play(how); was.current = turn; }, [turn]);
-  return html`<span ref=${ref} class="name" role="img" aria-label="Safarnama"></span>`;
+  return html`<span ref=${ref} class="name" role="img" aria-label=${APP.name}></span>`;
 }

@@ -1,7 +1,6 @@
 // Putting stops in order: drag one by its handle, or tap it for buttons that do the same.
 import { html, useEffect, useRef, useState } from '../vendor/preact-htm.mjs';
 import { buzz } from './device.js';
-import { Icon } from './ui.js';
 
 const moved = (list, from, to) => { const l = [...list]; l.splice(to, 0, ...l.splice(from, 1)); return l; };
 

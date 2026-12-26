@@ -39,7 +39,14 @@ Plain ES modules with no build step. MapLibre GL draws the map on the graphics c
 
 | File | What it does |
 | --- | --- |
-| `js/app.js` | Screens and flow |
+| `js/app.js` | Brings it all together: which screen shows, and what happens next |
+| `js/config.js` | Everything fixed about the app: name, country, servers, sizes, times |
+| `js/screens.js` | The list of screens, their addresses and titles, and the dock |
+| `js/ui.js` | The pieces every screen is made of: `Page`, `Head`, `TopBar`, `SearchBox`, `Round`, `Bar`, `Dialog`, `Board`, `Icon`, `Photo` |
+| `js/journal.js` | Everything that changes the journal: adding, moving, arranging, deleting |
+| `js/util.js`, `js/media.js`, `js/keep.js`, `js/send.js` | Dates, distances and numbers in words; what kind of screen it is; small settings; the share menu or Downloads |
+| `js/spot.js` | The card for a place tapped on the map |
+| `js/update.js` | Fetching a new version and switching to it |
 | `js/home.js` | The map's sheet, the list of trips, one trip |
 | `js/trips.js` | Grouping stops into trips, sorting photos into stops |
 | `js/arrange.js` | Putting stops in order by dragging |
@@ -56,12 +63,11 @@ Plain ES modules with no build step. MapLibre GL draws the map on the graphics c
 | `js/poster.js` | A picture of a journey to share, and choosing the photo in it |
 | `js/sample.js` | The example trip (never saved in anyone's journal) |
 | `js/moods.js`, `js/pictures.js` | The shelves in Discover, and the photos with their credits. `pictures.js` is written by `tools/build-photos.py` |
-| `js/ui.js` | Icons and photos shared by the screens |
 | `js/story.js` | Reading a safarnama |
 | `js/replay.js` | Replaying travels: stops, photos, controls. The camera and hills are in `js/map.js`; devices that can't keep up get flat land |
 | `css/app.css`, `css/phone.css` | Styles; the second is the phone layout, for screens up to 760 px |
 | `js/device.js` | What phones offer: vibration, screen kept on, back gesture, installing, photos sent from the gallery |
-| `js/map.js` | Map style, pins, groups, taps |
+| `js/map.js`, `js/cities.js` | Map style, pins, groups, taps; the city names |
 | `js/store.js` | Saving to the browser |
 | `js/photos.js` | Reads a photo's date and place, makes smaller sizes |
 | `js/finder.js` | The place search box |
@@ -75,11 +81,22 @@ Plain ES modules with no build step. MapLibre GL draws the map on the graphics c
 Before publishing, run `tools/stamp.py`: phones open the app from its saved files and only fetch a new version when that name changes.
 
 Tests: `tests/run.py` (needs Google Chrome). Map data: `tools/fetch-osm.py`, then `tools/build-data.py`, then `tools/build-near.py`. Photos of famous places: `tools/build-photos.py`, with chosen files in `tools/pictures.json`.
-After adding or renaming a file, update the list in `sw.js`.
+`tools/stamp.py` also writes the list of files kept for offline use, so new files need nothing else.
+
+### Adding things
+
+- **A screen:** a line in `SCREENS` (`js/screens.js`), one in `DOCK` if it belongs there, the screen itself built from `Page` and `Head`, and a line in `js/app.js`.
+- **A colour theme:** in `tools/build-themes.py`, with its drawing in `js/postcards.js`.
+- **A famous place:** its fact in `js/famous.js` and its shelf in `js/moods.js`.
+- **Something to remember about a trip:** save it with `change` in `js/journal.js`, and let `restoreCopy` in `js/share.js` read it back.
+- **A small setting:** `read` and `write` in `js/keep.js`.
+- **A fixed value** used in more than one place: `js/config.js`. Colours used in styles are at the top of `css/app.css`.
+
+`tests/run.py code` checks that the files fit together and that fixed values stay in their place.
 
 ## Going worldwide
 
-Memories store plain latitude and longitude, and the world outline is already drawn. What is left: remove `maxBounds` in `js/map.js`, add places for other countries, let `describe()` in `js/places.js` accept them, and optionally switch the map projection to `globe`.
+Memories store plain latitude and longitude, and the world outline is already drawn. What is left: widen `COUNTRY` in `js/config.js`, add places for other countries, let `describe()` in `js/places.js` accept them, and optionally switch the map projection to `globe`.
 
 ## Licence
 

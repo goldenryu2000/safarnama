@@ -35,7 +35,7 @@ function known(q) {
     let s = closeness(p.key, q);
     if (!s && ` ${p.alias}`.includes(` ${q}`)) s = 60;
     if (!s && q.includes(' ') && q.split(/[\s,]+/).every((w) => `${p.key} ${p.alias} ${fold(p.state)}`.includes(w))) s = 65;
-    if (s) out.push([s + (p.kind >= 2 ? 22 : Math.log10(p.pop + 1) * 5 + (PLACES_HI[p.name] ? 12 : 0)), p]);
+    if (s) out.push([s + (p.kind >= 2 ? 22 : Math.log10(p.pop + 1) * 5 + (PLACES_HI[p.name] && !(p.name === 'Manali' && p.state === 'Tamil Nadu') ? 12 : 0)), p]);
   }
   if (!out.length && q.length > 4) {
     const max = q.length > 6 ? 2 : 1;

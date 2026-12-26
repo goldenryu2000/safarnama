@@ -1,10 +1,12 @@
 // Well-known places around a point, from Wikipedia. Only called when the person
 // asks, and only with a rounded position (about 1 km), never any journal text.
-const API = 'https://en.wikipedia.org/w/api.php?format=json&formatversion=2&origin=*&action=query';
+import { SERVICES } from './config.js';
+
+const API = `${SERVICES.wikipedia}/w/api.php?format=json&formatversion=2&origin=*&action=query`;
 const cache = new Map();
 
 async function ask(params) {
-  const r = await fetch(`${API}&${new URLSearchParams(params)}`, { signal: AbortSignal.timeout(12000) });
+  const r = await fetch(`${API}&${new URLSearchParams(params)}`, { signal: AbortSignal.timeout(SERVICES.patience) });
   if (!r.ok) throw new Error(r.status);
   return (await r.json()).query?.pages ?? [];
 }
@@ -23,5 +25,5 @@ async function find(at) {
   if (!top.length) return [];
   const full = await ask({ pageids: top.map((p) => p.pageid).join('|'), prop: 'extracts|pageimages', exintro: 1, explaintext: 1, exsentences: 2, exlimit: 20, pithumbsize: 240 });
   return top.map((t) => full.find((p) => p.pageid === t.pageid)).filter((p) => p?.extract)
-    .map((p) => ({ id: p.pageid, title: p.title, text: p.extract.replace(/\s*\((?:[^()]|\([^()]*\))*\)/, '').replace(/\s*\((?:[^()]|\([^()]*\))*\)/, ''), image: p.thumbnail?.source, url: `https://en.wikipedia.org/?curid=${p.pageid}` }));
+    .map((p) => ({ id: p.pageid, title: p.title, text: p.extract.replace(/\s*\((?:[^()]|\([^()]*\))*\)/, '').replace(/\s*\((?:[^()]|\([^()]*\))*\)/, ''), image: p.thumbnail?.source, url: `${SERVICES.wikipedia}/?curid=${p.pageid}` }));
 }

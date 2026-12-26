@@ -1,12 +1,14 @@
 // A picture of a journey, drawn here on the device, to send to family or keep.
 import { html, useEffect, useMemo, useRef, useState } from '../vendor/preact-htm.mjs';
+import { APP, BOARD } from './config.js';
 import { buzz } from './device.js';
 import { THEMES, themeOf } from './themes.js';
 import { routeIn, sceneSvg } from './scene.js';
 import { getPhoto } from './store.js';
 import { dateRange } from './trips.js';
-import { Dialog, Icon, Photo } from './ui.js';
-import { download, plural } from './util.js';
+import { canSend, fileName, send } from './send.js';
+import { Dialog, Icon, Photo, Round } from './ui.js';
+import { distance, plural } from './util.js';
 
 const W = 1080, H = 1350, FONT = '"Anek Latin","Safar Hindi",sans-serif';
 const picture = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
@@ -41,24 +43,15 @@ export async function posterOf(t) {
     g.restore();
   }
   // the station board
-  g.font = '700 58px Khand'; const bw = g.measureText('SAFARNAMA').width + 70;
-  g.fillStyle = '#ffd51e'; g.strokeStyle = '#111'; g.lineWidth = 8; g.beginPath(); g.roundRect(64, 60, bw, 84, 10); g.fill(); g.stroke(); g.fillStyle = '#111'; g.textBaseline = 'middle'; g.fillText('SAFARNAMA', 99, 107);
+  g.font = '700 58px Khand'; const bw = g.measureText(APP.name.toUpperCase()).width + 70;
+  g.fillStyle = BOARD.paper; g.strokeStyle = BOARD.ink; g.lineWidth = 8; g.beginPath(); g.roundRect(64, 60, bw, 84, 10); g.fill(); g.stroke(); g.fillStyle = BOARD.ink; g.textBaseline = 'middle'; g.fillText(APP.name.toUpperCase(), 99, 107);
 
   g.textBaseline = 'alphabetic'; g.fillStyle = '#fff';
   let size = 112, rows; do { size -= 6; g.font = `750 ${size}px ${FONT}`; rows = lines(g, t.name, W - 128); } while ((rows.length > 3 || rows.some((r) => g.measureText(r).width > W - 128)) && size > 40);
   let y = H - 190 - (rows.length - 1) * size * 1.04; rows.slice(0, 4).forEach((r) => { g.fillText(r, 64, y); y += size * 1.04; });
   g.font = `500 42px ${FONT}`; g.fillText(dateRange(t.start, t.end), 64, H - 122);
-  g.fillText([plural(t.stops.length, 'stop'), t.states.length > 1 ? plural(t.states.length, 'state') : t.states[0], t.km >= 2 && `${Math.round(t.km).toLocaleString('en-IN')} km`].filter(Boolean).join('  ·  '), 64, H - 64);
+  g.fillText([plural(t.stops.length, 'stop'), t.states.length > 1 ? plural(t.states.length, 'state') : t.states[0], t.km >= 2 && distance(t.km)].filter(Boolean).join('  ·  '), 64, H - 64);
   return new Promise((ok, no) => c.toBlob((b) => (b ? ok(b) : no(new Error('encode'))), 'image/jpeg', 0.9));
-}
-
-const canSend = () => matchMedia('(pointer: coarse)').matches && !!navigator.canShare?.({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] });
-async function send(file, title) {
-  if (canSend()) {
-    try { await navigator.share({ files: [file], title }); return 'shared'; } catch (e) { if (e.name === 'AbortError') return 'cancelled'; }
-  }
-  download(file, file.name);
-  return 'saved';
 }
 
 const SOME = 40;
@@ -72,8 +65,7 @@ export function Poster({ t, onPick, onClose, onSaved }) {
     let on = true; setFailed(false);
     posterOf({ ...t, cover }).then((blob) => {
       if (!on) return;
-      const name = `${t.name.replace(/[\\/:*?"<>|\n]+/g, ' ').trim().slice(0, 60) || 'safarnama'}.jpg`;
-      setMade({ cover, file: new File([blob], name, { type: 'image/jpeg' }), url: URL.createObjectURL(blob) });
+      setMade({ cover, file: new File([blob], fileName(t.name, 'jpg'), { type: 'image/jpeg' }), url: URL.createObjectURL(blob) });
     }).catch((e) => { console.error(e); if (on) setFailed(true); });
     return () => { on = false; };
   }, [cover]);
@@ -82,7 +74,7 @@ export function Poster({ t, onPick, onClose, onSaved }) {
   const pick = (id) => { if (id === cover) return; buzz('tick'); setCover(id); onPick?.(id); };
   const more = (e) => { const s = e.currentTarget; if (shown < photos.length && s.scrollLeft + s.clientWidth > s.scrollWidth - 400) setShown(shown + SOME); };
   return html`<${Dialog} className="chooser" onClose=${onClose}>
-    <header><h2>Your picture</h2><button class="round" aria-label="Close" onClick=${onClose}><${Icon} n="close" /></button></header>
+    <header><h2>Your picture</h2><${Round} icon="close" label="Close" onClick=${onClose} /></header>
     <div class=${`proof ${ready ? '' : 'drawing'}`}>${made && html`<img src=${made.url} alt=${`Picture of ${t.name}, as it will be shared`} />`}</div>
     ${failed ? html`<p role="alert">That picture couldn’t be made. Try another photo.</p>`
       : photos.length > 1 ? html`<p>${onPick ? 'Tap a photo. It’s the trip’s cover too.' : 'Tap a photo to use it.'}</p>`

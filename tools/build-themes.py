@@ -75,6 +75,6 @@ known = {g['properties']['name'] for g in json.loads((root / 'data/india.topo.js
 if known ^ set(places): bad.append(f'states without a palette, or misspelt: {sorted(known ^ set(places))}')
 print(len(out), 'palettes for', len(places), 'states and territories. Closest pairs:', [(round(d, 3), a, b) for d, a, b in pairs[:4]])
 if bad: sys.exit('\n'.join(bad))
-f = root / 'js/themes.js'; tail = f.read_text(); tail = tail[tail.index('const saved = '):]
-f.write_text('// Written by tools/build-themes.py: change palettes there.\n// src says what page, sea, lit, act and ink come from. lit: visited states, act: main buttons, strong: accent as text.\nexport const THEMES = {\n'
+f = root / 'js/themes.js'; tail = f.read_text(); tail = tail[tail.index('export function loadLook'):]
+f.write_text('// Written by tools/build-themes.py: change palettes there.\n// src says what page, sea, lit, act and ink come from. lit: visited states, act: main buttons, strong: accent as text.\nimport { read, write } from \'./keep.js\';\n\nexport const THEMES = {\n'
   + ''.join(f'  {k}: {json.dumps(v, ensure_ascii=False)},\n' for k, v in out.items()) + '};\n\nconst BY_STATE = ' + json.dumps(places) + ';\nexport const themeOf = (state) => BY_STATE[state];\n\n' + tail.replace('look.dark', 'look.night'))

@@ -38,3 +38,7 @@ export const FACTS = {
   'Uttarakhand': ['Dehradun (summer: Gairsain)', 'Hindi, Garhwali, Kumaoni', 'Both the Ganga and the Yamuna begin in the glaciers here.', 'Kafuli and bal mithai'],
   'West Bengal': ['Kolkata', 'Bengali, Nepali', 'The Sundarbans, shared with Bangladesh, is the largest mangrove forest in the world.', 'Machher jhol and rosogolla'],
 };
+
+/** {capital, languages, about, food} of a state, or undefined. */
+export const factsOf = (state) => { const f = FACTS[state]; return f && { capital: f[0], languages: f[1], about: f[2], food: f[3] }; };
+export const STATES = Object.keys(FACTS); // states and territories

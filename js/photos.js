@@ -1,3 +1,4 @@
+import { PHOTO } from './config.js';
 import { uid } from './util.js';
 
 /** Reads the date and place a camera wrote into a JPEG. Returns {} when there is none. */
@@ -57,17 +58,17 @@ function draw(img, w, h, crop) {
     const s = Math.min(img.width, img.height);
     g.drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, w, h);
   } else g.drawImage(img, 0, 0, w, h);
-  if (away) return c.convertToBlob({ type: 'image/jpeg', quality: 0.86 });
-  return new Promise((ok, no) => c.toBlob((b) => (b ? ok(b) : no(new Error('encode'))), 'image/jpeg', 0.86));
+  if (away) return c.convertToBlob({ type: 'image/jpeg', quality: PHOTO.quality });
+  return new Promise((ok, no) => c.toBlob((b) => (b ? ok(b) : no(new Error('encode'))), 'image/jpeg', PHOTO.quality));
 }
 
 /** Turns a picked file into {id, blob, thumb, date?, lat?, lng?}. Throws if the browser can't open it. */
 export async function shrink(file) {
   const info = readExif(await file.slice(0, 256 * 1024).arrayBuffer());
   const img = await createImageBitmap(file, { imageOrientation: 'from-image' });
-  const k = Math.min(1, 2048 / Math.max(img.width, img.height));
+  const k = Math.min(1, PHOTO.large / Math.max(img.width, img.height));
   const blob = await draw(img, Math.round(img.width * k), Math.round(img.height * k));
-  const thumb = await draw(img, 360, 360, true);
+  const thumb = await draw(img, PHOTO.small, PHOTO.small, true);
   img.close();
   return { id: uid(), blob, thumb, ...info };
 }

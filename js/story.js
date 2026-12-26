@@ -1,29 +1,29 @@
 // Reading a safarnama: a travel story with its photos set between the paragraphs.
-import { html, useEffect, useRef, useState } from '../vendor/preact-htm.mjs';
+import { html, useEffect, useLayoutEffect, useRef, useState } from '../vendor/preact-htm.mjs';
 import { StopCard } from './home.js';
 import { CREDITS } from './sample.js';
 import { Scene } from './scene.js';
-import { Board, Bus, Dialog, Icon, Photo } from './ui.js';
-import { flow, km, niceDate } from './util.js';
+import { Board, Bus, Dialog, Icon, Photo, Round, TopBar } from './ui.js';
+import { distance, flow, km, niceDate } from './util.js';
 
 function Viewer({ m, first, onClose }) {
-  const strip = useRef();
-  useEffect(() => { strip.current.children[first]?.scrollIntoView({ behavior: 'instant', inline: 'center' }); }, []);
-  const slide = (d) => strip.current.scrollBy({ left: d * strip.current.clientWidth, behavior: 'smooth' });
+  const strip = useRef(), [n, setN] = useState(first);
+  useLayoutEffect(() => { strip.current.children[first]?.scrollIntoView({ behavior: 'instant', inline: 'center' }); }, []);
+  const slide = (d) => strip.current.scrollTo({ left: (n + d) * strip.current.clientWidth, behavior: 'smooth' });
   return html`<${Dialog} className="viewer" onClose=${onClose}>
-    <div class="strip" ref=${strip}>${m.photos.map((id, i) => html`<div key=${id}><${Photo} id=${id} size="full" alt=${`Photo ${i + 1} of ${m.photos.length}`} /></div>`)}</div>
-    ${m.photos.length > 1 && html`<button class="round prev" aria-label="Previous photo" onClick=${() => slide(-1)}><${Icon} n="back" /></button>
-      <button class="round next" aria-label="Next photo" onClick=${() => slide(1)}><${Icon} n="back" /></button>`}
-    <button class="round shut" aria-label="Close photo" onClick=${onClose}><${Icon} n="close" /></button></${Dialog}>`;
+    <div class="strip" ref=${strip} onScroll=${(e) => setN(Math.round(e.currentTarget.scrollLeft / e.currentTarget.clientWidth))}>${m.photos.map((id, i) => html`<div key=${id}><${Photo} id=${id} size="full" alt=${`Photo ${i + 1} of ${m.photos.length}`} /></div>`)}</div>
+    ${m.photos.length > 1 && html`<p class="nth" role="status">${n + 1} of ${m.photos.length}</p><${Round} icon="back" cls="prev" label="Previous photo" disabled=${n <= 0} onClick=${() => slide(-1)} />
+      <${Round} icon="back" cls="next" label="Next photo" disabled=${n >= m.photos.length - 1} onClick=${() => slide(1)} />`}
+    <${Round} icon="close" cls="shut" label="Close photo" onClick=${onClose} /></${Dialog}>`;
 }
 
 export function Story({ m, trip, sample, onBack, onOpen, onEdit, onDelete, onShare, onReplay, busy, children }) {
   const [zoomed, setZoomed] = useState(null);
   const at = trip.stops.findIndex((x) => x.id === m.id), next = trip.stops[at + 1], before = trip.stops[at - 1];
-  const away = (n) => { const d = Math.round(km(n.lat, n.lng, m.lat, m.lng)); return d > 0 ? `, ${d.toLocaleString('en-IN')} km away` : ''; };
+  const away = (n) => { const d = km(n.lat, n.lng, m.lat, m.lng); return d >= 0.5 ? `, ${distance(d)} away` : ''; };
   const plate = (i, cls = '') => html`<button class=${`plate ${cls}`} key=${m.photos[i]} aria-label=${`Open photo ${i + 1} of ${m.photos.length}`} onClick=${() => setZoomed(i)}><${Photo} id=${m.photos[i]} size="full" /></button>`;
   return html`<article class="sheet detail">
-    <div class="topbar"><button class="soft" onClick=${onBack}><${Icon} n="back" />Back</button><div class="ride" aria-hidden="true"><${Bus} /></div></div>
+    <${TopBar} onBack=${onBack}><div class="ride" aria-hidden="true"><${Bus} /></div><//>
     <header class="opening">
       ${m.photos.length ? plate(0, 'hero') : html`<div class="plate hero"><${Scene} place=${m.place} state=${m.state} seed=${m.id} /></div>`}
       <${Board} name=${m.place} state=${m.state} lat=${m.lat} lng=${m.lng} height as=${m.title === m.place ? 'h1' : 'b'} />

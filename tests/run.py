@@ -83,7 +83,7 @@ def write_and_reopen(p, d):
     p.click('Photo 3', '.write'); p.click('Remove photo'); p.wait("document.querySelectorAll('.plates img').length===1")
     p.click('Change place', '.write'); p.type('#place', 'udaipur'); p.click('Udaipur', '.found'); p.wait("document.querySelector('.write .board')?.innerText.toLowerCase().includes('udaipur')"); p.click('Done', '.topbar')
     p.wait("document.querySelector('.detail h1')?.textContent.includes('!') && document.querySelectorAll('.plate').length===2"); assert 'UDAIPUR' in p.js("return document.querySelector('.detail .board').innerText.toUpperCase()"); time.sleep(.4)
-    count = "const {allMemories}=await import('/js/store.js');const d=await new Promise(r=>{const q=indexedDB.open('safarnama');q.onsuccess=()=>r(q.result)});const c=s=>new Promise(r=>{const q=d.transaction(s).objectStore(s).count();q.onsuccess=()=>r(q.result)});return [(await allMemories()).length,await c('photos'),await c('thumbs')]"
+    count = "const {loadAll}=await import('/js/store.js');const d=await new Promise(r=>{const q=indexedDB.open('safarnama');q.onsuccess=()=>r(q.result)});const c=s=>new Promise(r=>{const q=d.transaction(s).objectStore(s).count();q.onsuccess=()=>r(q.result)});return [(await loadAll()).stops.length,await c('photos'),await c('thumbs')]"
     assert p.js(count) == [1, 2, 2], p.js(count)
     # putting it back undoes everything, even after it was saved, and leaves no photo behind
     p.click('Edit', '.detail'); p.type('#title', ' oops'); p.files('#photos', c); p.wait("document.querySelectorAll('.plates img').length===2 && " + KEPT); p.wait("(async()=>true)()"); p.click('Put it back')
@@ -107,7 +107,7 @@ def search_and_point(p, d):
     assert p.js("return document.querySelector('#title').value") == 'Kept while pointing'
     # throwing it away asks first, and leaves nothing
     p.wait(KEPT); p.click('Throw this away'); p.click('Keep writing'); p.wait("!document.querySelector('.ask')"); p.click('Throw this away'); p.click('Throw away', '.ask'); p.wait("document.querySelector('.empty')")
-    assert p.js("const {allMemories}=await import('/js/store.js');return (await allMemories()).length") == 0
+    assert p.js("const {loadAll}=await import('/js/store.js');return (await loadAll()).stops.length") == 0
     # choosing a place and changing your mind saves nothing either
     write(p); p.type('#place', 'munnar'); p.click('Munnar', '.found'); p.wait("document.querySelector('.write')"); p.click('Trips', '.tabs'); p.wait("document.querySelector('.trips .empty')")
 
@@ -277,6 +277,17 @@ def fits(p, d):
         for x in dock: assert max(x[1:4]) - min(x[1:4]) < 1 and abs(x[4] - dock[0][4]) < 1 and abs(x[5] - dock[0][5]) < 1, dock  # one line, each word under its icon
     p.js("location.hash='#/'")
 
+def small_things(p, d):
+    """On a phone: a place found by search shows above its card, messages stay clear of buttons, photos have their buttons below."""
+    start(p); put(p, *ROWS); p.idle(); p.click('Discover', '.tabs'); p.type('#explore', 'man'); p.wait("document.querySelectorAll('.found button').length>3")
+    names = p.js("return [...document.querySelectorAll('.found button')].map(b=>b.innerText).filter(t=>t.startsWith('Manali'))"); assert 'Himachal' in names[0], names
+    p.click('Himachal', '.found'); clear = "(()=>{const k=document.querySelector('.maplibregl-marker').getBoundingClientRect(),c=document.querySelector('.spot').getBoundingClientRect();return !safarnamaMap.isMoving()&&k.bottom<c.top&&k.top>50})()"
+    p.wait("document.querySelector('.spot')"); time.sleep(1.5); p.wait(clear, 5)
+    p.click('Want to go', '.spot'); bad = p.js(FITS); assert not bad, bad; p.js("document.querySelector('.about').scrollTo(0,1e5)"); p.click('Close', '.spot')  # Close is there however far one reads
+    p.wait("!document.querySelector('.spot')"); time.sleep(.8); p.js("safarnamaMap.jumpTo({center:[60,20],zoom:4})"); p.idle(); p.tap(80, 300)
+    p.wait("document.querySelector('.toast')"); time.sleep(.4); spots = p.js("return [document.querySelector('.toast').getBoundingClientRect().bottom,document.querySelector('.sheet').getBoundingClientRect().top]"); assert spots[0] <= spots[1], spots
+    p.js("location.hash='#/m/sample-stop-1'"); p.click('Open photo 1', '.detail'); p.wait("document.querySelector('.viewer .prev').disabled"); p.click('Next photo', '.viewer'); p.wait("document.querySelector('.viewer .nth').innerText.startsWith('2 of')")
+
 def drag(p, name, rows):
     """Drags a stop by its handle with a finger, `rows` places down (or up)."""
     x, y, step = p.js("const l=[...document.querySelectorAll('.arrange>li')],e=l.find(x=>x.innerText.includes('%s')).querySelector('.grip');e.scrollIntoView({block:'center'});await new Promise(r=>setTimeout(r,300));const r=e.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2,l[1].offsetTop-l[0].offsetTop]" % name)
@@ -329,10 +340,29 @@ def offline(p, d):
     p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.empty') && window.safarnamaMap", 30)
     p.click('Four days'); p.wait("[...document.querySelectorAll('.line img')].filter(i=>i.naturalWidth).length>=6")  # the example's photos too
 
+def code(p, d):
+    """The modules fit together: every import exists and is used, nothing shared is used without importing it, and fixed values stay in config.js."""
+    import re; root = Path(__file__).resolve().parent.parent / 'js'; src = {f.name: f.read_text() for f in root.glob('*.js')}; bad = []
+    exports = {n: set(re.findall(r'^export (?:async )?(?:const|let|function) (\w+)', s, re.M)) | {x for l in re.findall(r'^export const .*', s, re.M) for x in re.findall(r', (\w+) = ', l)} for n, s in src.items()}
+    shared = {e for n in ('ui.js', 'util.js', 'config.js', 'media.js', 'keep.js', 'send.js', 'screens.js', 'device.js', 'facts.js', 'trips.js') for e in exports[n]}
+    used = {}
+    for n, s in src.items():
+        names, rest = set(), re.sub(r'^import .*$', '', s, flags=re.M)
+        for what, frm in re.findall(r"^import \{([^}]*)\} from '\./([\w-]+\.js)'", s, re.M):
+            for x in filter(None, (x.strip() for x in what.split(','))):
+                theirs, mine = (x.split(' as ') + [x])[:2] if ' as ' in x else (x, x); names.add(mine); used.setdefault(frm, set()).add(theirs)
+                if theirs not in exports.get(frm, ()): bad.append(f'{n}: {frm} has no {theirs}')
+                if not re.search(rf'\b{mine}\b', rest): bad.append(f'{n}: {mine} is imported but not used')
+        for x in shared - names - exports[n]:
+            if re.search(rf'(?<![\w.\'"-]){x}(?=\(|\.matches|\}} )', re.sub(r'//.*|/\*.*?\*/', '', rest)) and not re.search(rf'(?:const|let|function|,|\(|\{{|\[) ?{x}\b(?: =|\(|,| ?\}}|\]|\))', rest) and not re.search(rf'^ +{x}\([^)]*\) \{{', rest, re.M): bad.append(f'{n}: uses {x} without importing it')
+        if n not in ('config.js', 'keep.js', 'media.js'):
+            for x in re.findall(r"localStorage|matchMedia|'en-IN'|https://(?:tiles|en\.wikipedia)[\w.]*|of 36\b", rest): bad.append(f'{n}: {x} belongs in a shared module')
+    assert not bad, bad
+
 def device(p, d):
     """What phones offer: vibration, a screen that stays on, the back gesture, gallery sharing; and opening from saved files."""
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools')); from stamp import stamp
-    assert f"'safarnama-{stamp()}'" in Path(__file__).resolve().parent.parent.joinpath('sw.js').read_text(), 'run tools/stamp.py'
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools')); from stamp import stamped
+    assert stamped() == Path(__file__).resolve().parent.parent.joinpath('sw.js').read_text(), 'run tools/stamp.py'
     p.url = p.url.replace('localhost', '127.0.0.1')  # as on the web: saved files first
     p.send('Page.addScriptToEvaluateOnNewDocument', source="window.felt=[];navigator.vibrate=x=>felt.push(x);window.locks=0;const q=navigator.wakeLock.request.bind(navigator.wakeLock);navigator.wakeLock.request=async t=>{const l=await q(t);locks++;l.addEventListener('release',()=>locks--);return l}")
     start(p); p.click('Show more'); p.wait("document.querySelector('.pull').ariaExpanded==='true'"); p.click('Map', '.tabs'); p.wait("document.querySelector('.panel').scrollTop<5")  # even when the sheet is short
@@ -417,9 +447,9 @@ def smooth(p, d):
     print(f'   smooth: {ms[0]} frames, script per frame median {ms[1]:.1f} ms, 95% under {ms[2]:.1f} ms (software graphics)')
     assert ms[1] < 16, ms
 
-ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, picture, fits, arrange, details, drafts, offline, device, learn_online, example, smooth]
+ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, picture, fits, small_things, arrange, details, drafts, offline, device, code, learn_online, example, smooth]
 def run(t):
-    began = time.time(); p = Page(390, 844, True) if t in (phone, picture, fits, arrange, device) else Page()
+    began = time.time(); p = Page(390, 844, True) if t in (phone, picture, fits, small_things, arrange, device) else Page()
     with tempfile.TemporaryDirectory() as d:
         try:
             t(p, d); bad = [l for l in p.log if 'EXCEPTION' in l]; assert not bad, bad

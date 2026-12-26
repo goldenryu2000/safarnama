@@ -1,7 +1,7 @@
 // What phones offer to web pages. Each part does nothing where the browser doesn't have it.
+import { calm } from './media.js';
 import { useEffect, useRef, useState } from '../vendor/preact-htm.mjs';
 
-const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const FEEL = { tick: 10, lift: 16, arrive: 22, done: [18, 70, 30] };
 /** A small touch of vibration (Android; iPhones don't let web pages do this). Only for things that move or land. */
 export function buzz(kind) {

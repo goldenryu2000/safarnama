@@ -8,7 +8,7 @@ import { nameAt } from './places.js';
 import { Arrange } from './arrange.js';
 import { Pic } from './home.js';
 import { arranged, dateRange, newTrip, sortIntoStops } from './trips.js';
-import { Bus, Icon } from './ui.js';
+import { Bus, Head, Icon, Page } from './ui.js';
 import { km, niceDate, plural, uid } from './util.js';
 
 const middle = (list) => [...list].sort((a, b) => a - b)[Math.floor(list.length / 2)];
@@ -55,12 +55,12 @@ export function Bring({ into, trips, onSave, onOne, onCancel, setDirty, say }) {
   /** Puts the photos of one group into another. */
   const join = (from, to) => setGroups((l) => { const g = l.find((x) => x.key === from); return l.filter((x) => x.key !== from).map((x) => (x.key === to ? { ...x, photos: [...x.photos, ...g.photos], date: x.date || g.date } : x)); });
 
-  if (!total) return html`<div class="sheet view bring"><header class="head"><button class="round" aria-label="Back" onClick=${onCancel}><${Icon} n="back" /></button><h1>${into ? `Add to ${into.name}` : 'Add a trip'}</h1></header>
+  if (!total) return html`<${Page} name="bring"><${Head} title=${into ? `Add to ${into.name}` : 'Add a trip'} onBack=${onCancel} />
     <p>Choose all the photos from your trip, even hundreds. Safarnama reads where and when each one was taken and sorts them into stops.</p>
     <label class="drop big"><${Icon} n="images" />Choose your trip photos<input id="many" type="file" accept="image/*" multiple onChange=${(e) => { choose(e.target.files); e.target.value = ''; }} /></label>
     <p>Your photos stay on this device.</p>
     <details><summary>On a phone? Keep the location switched on</summary><p>iPhone: while choosing photos, tap Options and turn on Location. Android: if places are missing, choose the photos from the Files app instead. If your phone still hides the place, we sort by day and you tell us where.</p></details>
-    <button class="soft wide" onClick=${onOne}><${Icon} n="pen-nib" />Write about one place instead</button></div>`;
+    <button class="soft wide" onClick=${onOne}><${Icon} n="pen-nib" />Write about one place instead</button><//>`;
 
   if (!groups) return html`<div class="sheet view bring"><h1>Looking through your photos</h1><div class="pile" aria-hidden="true">${[...photos.current.values()].slice(-6).map((p, i) => html`<img key=${p.id} src=${p.url} alt="" style=${`--turn:${((parseInt(p.id.slice(0, 2), 16) % 17) - 8)}deg`} />`)}</div>
     <div class="way" aria-hidden="true"><${Bus} style=${`left:${(read / total) * 100}%`} /></div><p role="status">Photo ${Math.min(read + 1, total)} of ${total}</p><button class="soft wide" onClick=${onCancel}>Cancel</button></div>`;
@@ -85,7 +85,7 @@ export function Bring({ into, trips, onSave, onOne, onCancel, setDirty, say }) {
   const dates = kept.map((g) => g.date).filter(Boolean).sort();
   return html`<div class="sheet view bring sorting"><header><h1>${placed.length ? `We found ${plural(placed.length, 'stop')} in your ${plural(count(kept), 'photo')}` : `Where were these ${plural(count(kept), 'photo')} taken?`}</h1>
       <p>${placed.length ? 'Sorted by where and when you took them.' : 'Your photos don’t say where they were taken, so we sorted them by day.'} ${dates.length > 0 && `${dateRange(dates[0], dates.at(-1))}.`}</p></header>
-    ${lost.map((g) => html`<section class="tips lost" key=${g.key}><h2>${plural(g.photos.length, 'photo')}, ${day(g.date)}</h2>${strip(g)}<p>Where was this?</p>
+    ${lost.map((g) => html`<section class="tips lost" key=${g.key}><h2>${plural(g.photos.length, 'photo')}, ${g.date ? niceDate(g.date) : 'no date'}</h2>${strip(g)}<p>Where was this?</p>
       ${placed.length > 0 && html`<div class="row">${placed.filter((x, i) => placed.findIndex((y) => y.place.name === x.place.name) === i).slice(0, 6).map((x) => html`<button class="soft" onClick=${() => join(g.key, (placed.find((y) => y.place.name === x.place.name && y.date === g.date) ?? x).key)}>${x.place.name}</button>`)}</div>`}
       ${search(g)}<button class="soft" onClick=${() => change(g.key, { out: true })}>Leave these out</button></section>`)}
     <ol class="line">${placed.map((g, i) => html`<li key=${g.key}><div class="sidehead"><b class="board mini">${g.place.name}</b><span>${day(g.date).replace(/ \d{4}$/, '')}</span></div>
