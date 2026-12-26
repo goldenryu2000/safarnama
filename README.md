@@ -74,6 +74,10 @@ After adding or renaming a file, update the list in `sw.js`.
 
 Memories store plain latitude and longitude, and the world outline is already drawn. What is left: remove `maxBounds` in `js/map.js`, add places for other countries, let `describe()` in `js/places.js` accept them, and optionally switch the map projection to `globe`.
 
+## Licence
+
+The code is under the MIT licence (see `LICENSE`). The map data, photos, fonts, icons and libraries keep their own licences, listed below.
+
 ## Credits
 
 Licence texts of the fonts, icons and libraries are in `licenses/`. The screenshots show the example trip and Discover, whose photos are credited in the app and in the files named below.
