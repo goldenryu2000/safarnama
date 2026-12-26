@@ -2,12 +2,25 @@
 
 A travel journal on the map of India. Pin photos and stories to the places you have been, watch each state light up, and learn about every place along the way.
 
-## Run it
+**Open it: https://goldenryu2000.github.io/safarnama/**
+
+![An example trip: its stops beside a relief map with the route](docs/trip.jpg)
+![Discover: famous places grouped by mood](docs/discover.jpg)
+
+- Choose a trip's photos and they are sorted into stops by where and when they were taken.
+- Write on a page that already looks like the finished story. It saves as you type.
+- Replay a trip: a bus drives through real hills, and your photos open at each stop.
+- Discover 109 famous places by mood, with a page for every state and union territory.
+- 23 colour themes. Works offline once opened, and can be installed on a phone.
+
+Your journal stays in your own browser. There are no accounts, and nothing you write or add is uploaded.
+
+## Run it on your own computer
 
     ./start.sh
 
 It opens http://localhost:4750 in your browser. It needs Python 3 and nothing to install.
-To put it online, upload the folder to any static web host (HTTPS is needed for offline use and for installing it on a phone).
+It is published with GitHub Pages from the `main` branch. Any other static web host works too (HTTPS is needed for offline use and for installing it on a phone). A browser keeps a separate journal for each address: to move one, use "Save a copy" and "Open a saved copy" in Settings.
 
 ## Where things are kept
 
@@ -62,5 +75,7 @@ After adding or renaming a file, update the list in `sw.js`.
 Memories store plain latitude and longitude, and the world outline is already drawn. What is left: remove `maxBounds` in `js/map.js`, add places for other countries, let `describe()` in `js/places.js` accept them, and optionally switch the map projection to `globe`.
 
 ## Credits
+
+Licence texts of the fonts, icons and libraries are in `licenses/`. The screenshots show the example trip and Discover, whose photos are credited in the app and in the files named below.
 
 State boundaries: DataMeet (CC BY 4.0), simplified. Places: GeoNames (CC BY 4.0) and OpenStreetMap contributors; `data/villages/`, `data/near/` and `tools/travel.txt` are therefore under the ODbL. World outline: Natural Earth. Map detail: OpenFreeMap, OpenMapTiles, OpenStreetMap contributors. Relief: Mapterhorn. Icons: Phosphor (MIT). Fonts: Anek Latin and Mukta by Ek Type, Khand by Indian Type Foundry (OFL). Sample photos in `design/`: see `design/photos/CREDITS.md`; the ones in `data/sample/` are credited on the example's pages. Photos in `data/famous/`: Wikimedia Commons, credited in `js/pictures.js` and at the end of Discover.

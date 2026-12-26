@@ -1,0 +1,8 @@
+* text=auto
+*.woff2 binary
+*.jpg binary
+*.png binary
+vendor/** linguist-vendored
+data/** linguist-generated
+js/themes.js linguist-generated
+js/pictures.js linguist-generated

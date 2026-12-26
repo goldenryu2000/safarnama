@@ -1,2 +1,29 @@
+# Python
 __pycache__/
+*.pyc
+.venv/
+
+# Notes the photo builder keeps for itself
 data/famous/*.src
+
+# A person's own saved journal must never end up here
+Safarnama *.zip
+
+# Secrets and settings
+.env
+.env.*
+*.pem
+*.key
+.claude/
+
+# Editors and systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Logs and test pictures
+*.log
+/shots/
