@@ -8,7 +8,7 @@ import { describe, famousPlaces, loadPlaces } from './places.js';
 import { Replay } from './replay.js';
 import { SAMPLE_ID, SAMPLE_STOPS, SAMPLE_TRIP } from './sample.js';
 import { PICTURES } from './pictures.js';
-import { sharePoster } from './poster.js';
+import { Poster } from './poster.js';
 import { Install, lastCopy, Settings } from './settings.js';
 import { buzz, useBack } from './device.js';
 import { restoreCopy, saveCopy, shareMemory, shareTrip } from './share.js';
@@ -51,7 +51,7 @@ function App() {
   // A draft left behind by a closed browser: reopen it at once if the form was open, otherwise offer it.
   const [draft, setDraft] = useState(loadDraft), [resume, setResume] = useState(() => WRITING.includes(route().name));
   const [away, setAway] = useState(false), [turn, setTurn] = useState(0), [dressing, setDressing] = useState(false), [homely, setHomely] = useState(() => !!localStorage.getItem('safarnama.homely')), [later, setLater] = useState(() => localStorage.getItem('safarnama.later') ?? '');
-  const [busy, setBusy] = useState(false), [broken, setBroken] = useState(false), [arrival, setArrival] = useState(null);
+  const [busy, setBusy] = useState(false), [broken, setBroken] = useState(false), [arrival, setArrival] = useState(null), [poster, setPoster] = useState(null);
   const mapEl = useRef(), map = useRef(), dirty = useRef(false), mapTap = useRef(null), panel = useRef(), card = useRef(), live = useRef({}), timer = useRef(), here = useRef(at), themeRef = useRef(look.theme);
 
   const say = (text, undo) => { clearTimeout(timer.current); setToast({ text, undo }); timer.current = setTimeout(() => setToast(null), undo ? 9000 : 6000); };
@@ -121,7 +121,7 @@ function App() {
   // Stories and trips wear the colours of their place; everything else wears the person's own.
   const local = look.places && at.name === 'state' ? themeOf(at.id) : !onTrip || !look.places ? null : at.name === 'm' ? themeOf(open.state) : new Set(onTrip.states.map(themeOf)).size === 1 ? themeOf(onTrip.states[0]) : null;
   const theme = local ?? look.theme;
-  useEffect(() => setDressing(false), [at]);
+  useEffect(() => { setDressing(false); setPoster(null); }, [at]);
   useBack(!!spot && !at.name, () => setSpot(null)); useBack(dressing, () => setDressing(false)); useBack(!!picking, () => endPick(null));
   useEffect(() => {
     if (!spot) return;
@@ -203,7 +203,8 @@ function App() {
     if (!(await confirm({ title: 'Throw this away?', text: `${m.title}${m.photos.length ? ` and its ${plural(m.photos.length, 'photo')}` : ''} will be deleted.`, yes: 'Throw away', no: 'Keep writing' }))) return;
     await store.removeMany([m]); go(into ? `trip/${into.id}` : ''); await reload();
   };
-  const poster = (t) => working(async () => { if (await sharePoster(t) === 'saved') say('Picture saved in your Downloads.'); }, 'The picture couldn’t be made. Please try again.');
+  /** The photo the person chose for a trip: its cover, and the background of its picture. */
+  const setCover = async (t, id) => { try { await store.saveMany([{ ...records.find((r) => r.id === t.id), cover: id }]); await reload(); } catch (e) { console.error(e); say('The cover couldn’t be changed. Please try again.'); } };
   /** Deletes stops of one trip, and the trip itself when none are left. */
   const remove = async (list, title, done) => {
     const t = trips.find((x) => x.id === list[0].trip), all = list.length === t.stops.length, n = list.reduce((s, m) => s + m.photos.length, 0);
@@ -233,18 +234,18 @@ function App() {
     ${nav}
     <div class="stage">
       <div class="map" ref=${mapEl} role="region" aria-label="Map of India"></div>
-      ${!picking && !replaying && html`<div class="corner"><button class="round phone" aria-label="Settings" onClick=${() => go('settings')}><${Icon} n="gear" /></button>${ready && !local && !BUSY.includes(at.name) && html`<${LooksButton} theme=${look.theme} open=${dressing} onClick=${() => { setSpot(null); setDressing(!dressing); }} />`}${away && html`<button class="soft" onClick=${() => map.current?.home()}>See all India</button>`}</div>`}
+      ${!picking && !replaying && html`<div class="corner">${ready && !local && !BUSY.includes(at.name) && html`<${LooksButton} theme=${look.theme} open=${dressing} onClick=${() => { setSpot(null); setDressing(!dressing); }} />`}${away && html`<button class="soft" onClick=${() => map.current?.home()}>See all India</button>`}</div>`}
       ${dressing && html`<${Looks} theme=${look.theme} onPick=${(k) => setLook({ ...look, theme: k })} onClose=${() => setDressing(false)} />`}
-      ${replaying && html`<${Replay} key=${at.id ?? 'all'} name=${at.id ? trip.name : undefined} memories=${replayStops} map=${map.current} busy=${busy} onPoster=${poster} onClose=${() => go(at.id ? `trip/${at.id}` : '')} onRead=${(id) => go(`m/${id}`)} />`}
+      ${replaying && html`<${Replay} key=${at.id ?? 'all'} name=${at.id ? trip.name : undefined} memories=${replayStops} map=${map.current} onPoster=${(t) => setPoster(at.id ? trip : t)} onClose=${() => go(at.id ? `trip/${at.id}` : '')} onRead=${(id) => go(`m/${id}`)} />`}
       ${picking && html`<div class="banner" role="status"><b>Tap the place on the map</b><button class="soft" onClick=${() => endPick(null)}>Cancel</button></div>`}
     </div>
     <main class="panel" ref=${panel}>
       ${!memories || !ready ? html`<div class="sheet view opening-map"><${Name} /><p>Opening your map…</p></div>`
       : view === 'story' ? html`<${Story} key=${open.id} m=${open} trip=${trip} sample=${sample} onOpen=${(id, e) => go(`m/${id}`, e)} onReplay=${() => go(`replay/${trip.id}`)} busy=${busy} onBack=${() => go(`trip/${trip.id}`)} onEdit=${() => go(`edit/${open.id}`)} onDelete=${() => remove([open], open.title, 'Stop deleted.')}
           onShare=${() => working(async () => { if (await shareMemory(open) === 'saved') say('Saved as a page in your Downloads. Send that file to anyone.'); }, 'That couldn’t be shared. Please try again.')}><${Learn} name=${open.place} state=${open.state} lat=${open.lat} lng=${open.lng} onState=${toState} /></${Story}>`
-      : view === 'trip' ? html`<${Trip} key=${trip.id} t=${trip} trips=${trips} sample=${sample} onPoster=${poster} busy=${busy} onBack=${() => go(sample ? '' : 'trips')} onOpen=${(id, e) => go(`m/${id}`, e)} onReplay=${(id) => go(`replay/${id}`)} onRename=${(v) => rename(trip, v)} onAdd=${() => bring(sample ? null : trip)} onMove=${move} onArrange=${(ids) => arrange(trip, ids)} arranging=${arranging.current === trip.id} onDelete=${() => remove(trip.stops, trip.name, 'Trip deleted.')}
+      : view === 'trip' ? html`<${Trip} key=${trip.id} t=${trip} trips=${trips} sample=${sample} onPoster=${setPoster} busy=${busy} onBack=${() => go(sample ? '' : 'trips')} onOpen=${(id, e) => go(`m/${id}`, e)} onReplay=${(id) => go(`replay/${id}`)} onRename=${(v) => rename(trip, v)} onAdd=${() => bring(sample ? null : trip)} onMove=${move} onArrange=${(ids) => arrange(trip, ids)} arranging=${arranging.current === trip.id} onDelete=${() => remove(trip.stops, trip.name, 'Trip deleted.')}
           onShare=${() => working(async () => { if (await shareTrip(trip) === 'saved') say('Saved as a page in your Downloads. Send that file to anyone.'); }, 'That couldn’t be shared. Please try again.')} />`
-      : view === 'trips' ? html`<${Trips} trips=${trips} stops=${memories} onTrip=${(id) => go(`trip/${id}`)} onOpen=${(id, e) => go(`m/${id}`, e)} onBring=${() => bring()} onFind=${(q) => { setAsk0(q); go('discover'); }} onSettings=${() => go('settings')} />`
+      : view === 'trips' ? html`<${Trips} trips=${trips} stops=${memories} onTrip=${(id) => go(`trip/${id}`)} onOpen=${(id, e) => go(`m/${id}`, e)} onBring=${() => bring()} onFind=${(q) => { setAsk0(q); go('discover'); }} />`
       : view === 'discover' ? html`<${Discover} key=${ask0} stops=${memories} wishes=${wishes} ask=${ask0} onLook=${lookAt} onState=${toState} />`
       : view === 'state' ? html`<${StatePage} key=${at.id} name=${at.id} stops=${memories} wishes=${wishes} onBack=${() => go('discover')} onLook=${lookAt} onOpen=${(id, e) => go(`m/${id}`, e)} />`
       : view === 'settings' ? html`<${Settings} onColours=${() => setDressing(true)} look=${look} setLook=${setLook} busy=${busy} some=${memories.length > 0} onExample=${() => go(`trip/${SAMPLE_ID}`)} onBack=${() => history.back()}
@@ -266,6 +267,7 @@ function App() {
     <div class="toast-area" role="status">${toast && html`<div class="toast">${toast.text}${toast.undo && html`<button onClick=${toast.undo}>Undo</button>`}</div>`}</div>
     ${group && html`<${Dialog} className="ask" onClose=${() => setGroup(null)}><h2>${plural(group.length, 'stop')} at this spot</h2><div class="choices">${memories.filter((m) => group.includes(m.id)).map((m) => html`<${StopCard} key=${m.id} m=${m} onOpen=${(id) => { setGroup(null); go(`m/${id}`); }} />`)}
       <button class="soft wide" onClick=${() => setGroup(null)}>Close</button></div></${Dialog}>`}
+    ${poster && html`<${Poster} key=${poster.id} t=${poster} onPick=${records.some((r) => r.id === poster.id) && ((id) => setCover(poster, id))} onClose=${() => setPoster(null)} onSaved=${() => { setPoster(null); say('Picture saved in your Downloads.'); }} />`}
     ${arrival && html`<${Dialog} className="arrival" onClose=${() => setArrival(null)}><${Arrival} ...${arrival} onClose=${() => setArrival(null)} onArrange=${trip?.stops.length > 1 && (() => { setArrival(null); arranging.current = trip.id; go(`trip/${trip.id}`); })} /></${Dialog}>`}
     ${ask && html`<${Dialog} className="ask" onClose=${() => ask.done(false)}><h2>${ask.title}</h2>${ask.text && html`<p>${ask.text}</p>`}
       <div class="row"><button class="main" onClick=${() => ask.done(false)}>${ask.no}</button><button class="soft" onClick=${() => ask.done(true)}>${ask.yes}</button></div></${Dialog}>`}

@@ -15,7 +15,7 @@ function Slides({ m, paused }) {
   return html`<span class="slides">${list.length ? list.map((id, i) => html`<span key=${id} class=${i === n ? 'on' : ''}><${Photo} id=${id} size="full" /></span>`) : html`<${Scene} place=${m.place} state=${m.state} seed=${m.id} />`}</span>`;
 }
 
-export function Replay({ memories, name, map, busy, onClose, onRead, onPoster }) {
+export function Replay({ memories, name, map, onClose, onRead, onPoster }) {
   const years = useMemo(() => [...new Set(memories.filter((m) => m.date).map((m) => m.date.slice(0, 4)))].sort(), [memories]);
   const [year, setYear] = useState(''), [i, setI] = useState(0), [arrived, setArrived] = useState(-1), [paused, setPaused] = useState(false), [round, setRound] = useState(0);
   const stops = useMemo(() => memories.filter((m) => m.date.startsWith(year)), [memories, year]); // already in order
@@ -60,7 +60,7 @@ export function Replay({ memories, name, map, busy, onClose, onRead, onPoster })
       ${!end && html`<div class="sofar" key="sofar"><div class="bar" aria-hidden="true"><i style=${`width:${((arrived === i ? i + 1 : i) / stops.length) * 100}%`}></i></div>
         <p class="tally"><span>Stop ${i + 1} of ${stops.length}</span><span>${far.toLocaleString('en-IN')} km so far</span></p></div>`}
       <div class="row" key=${end ? 'after' : 'during'}>
-        ${end ? html`<button class="main" disabled=${busy} onClick=${poster}><${Icon} n="share" />${busy ? 'Drawing it…' : 'Share picture'}</button><button class="soft" onClick=${() => again()}><${Icon} n="play" />Play again</button>` : html`
+        ${end ? html`<button class="main" onClick=${poster}><${Icon} n="share" />Share picture</button><button class="soft" onClick=${() => again()}><${Icon} n="play" />Play again</button>` : html`
           <button class="round" aria-label="Previous stop" disabled=${i === 0} onClick=${() => jump(i - 1)}><${Icon} n="back" /></button>
           <button class="main" onClick=${() => setPaused(!paused)}><${Icon} n=${paused ? 'play' : 'pause'} />${paused ? 'Carry on' : 'Pause'}</button>
           <button class="round fwd" aria-label="Next stop" onClick=${() => jump(i + 1)}><${Icon} n="back" /></button>`}

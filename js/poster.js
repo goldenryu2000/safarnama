@@ -1,8 +1,11 @@
 // A picture of a journey, drawn here on the device, to send to family or keep.
+import { html, useEffect, useMemo, useRef, useState } from '../vendor/preact-htm.mjs';
+import { buzz } from './device.js';
 import { THEMES, themeOf } from './themes.js';
 import { routeIn, sceneSvg } from './scene.js';
 import { getPhoto } from './store.js';
 import { dateRange } from './trips.js';
+import { Dialog, Icon, Photo } from './ui.js';
 import { download, plural } from './util.js';
 
 const W = 1080, H = 1350, FONT = '"Anek Latin","Safar Hindi",sans-serif';
@@ -49,11 +52,41 @@ export async function posterOf(t) {
   return new Promise((ok, no) => c.toBlob((b) => (b ? ok(b) : no(new Error('encode'))), 'image/jpeg', 0.9));
 }
 
-export async function sharePoster(t) {
-  const name = `${t.name.replace(/[\\/:*?"<>|\n]+/g, ' ').trim().slice(0, 60) || 'safarnama'}.jpg`, file = new File([await posterOf(t)], name, { type: 'image/jpeg' });
-  if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: t.name }); return 'shared'; } catch (e) { if (e.name === 'AbortError') return 'cancelled'; }
+const canSend = () => matchMedia('(pointer: coarse)').matches && !!navigator.canShare?.({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] });
+async function send(file, title) {
+  if (canSend()) {
+    try { await navigator.share({ files: [file], title }); return 'shared'; } catch (e) { if (e.name === 'AbortError') return 'cancelled'; }
   }
-  download(file, name);
+  download(file, file.name);
   return 'saved';
+}
+
+const SOME = 40;
+/** The picture as it will be sent, with the photos of the journey below it to choose from. */
+export function Poster({ t, onPick, onClose, onSaved }) {
+  const photos = useMemo(() => t.stops.flatMap((s) => s.photos.map((id) => ({ id, place: s.place }))), [t]);
+  const [cover, setCover] = useState(t.cover), [made, setMade] = useState(null), [failed, setFailed] = useState(false), strip = useRef();
+  const [shown, setShown] = useState(() => Math.max(SOME, photos.findIndex((p) => p.id === t.cover) + 10)); // the rest come as the strip is scrolled
+  useEffect(() => { strip.current?.querySelector('[aria-pressed=true]')?.scrollIntoView({ inline: 'center', block: 'nearest' }); }, []);
+  useEffect(() => {
+    let on = true; setFailed(false);
+    posterOf({ ...t, cover }).then((blob) => {
+      if (!on) return;
+      const name = `${t.name.replace(/[\\/:*?"<>|\n]+/g, ' ').trim().slice(0, 60) || 'safarnama'}.jpg`;
+      setMade({ cover, file: new File([blob], name, { type: 'image/jpeg' }), url: URL.createObjectURL(blob) });
+    }).catch((e) => { console.error(e); if (on) setFailed(true); });
+    return () => { on = false; };
+  }, [cover]);
+  useEffect(() => () => { if (made) URL.revokeObjectURL(made.url); }, [made]);
+  const ready = made && made.cover === cover && !failed; // never send the picture from before the last tap
+  const pick = (id) => { if (id === cover) return; buzz('tick'); setCover(id); onPick?.(id); };
+  const more = (e) => { const s = e.currentTarget; if (shown < photos.length && s.scrollLeft + s.clientWidth > s.scrollWidth - 400) setShown(shown + SOME); };
+  return html`<${Dialog} className="chooser" onClose=${onClose}>
+    <header><h2>Your picture</h2><button class="round" aria-label="Close" onClick=${onClose}><${Icon} n="close" /></button></header>
+    <div class=${`proof ${ready ? '' : 'drawing'}`}>${made && html`<img src=${made.url} alt=${`Picture of ${t.name}, as it will be shared`} />`}</div>
+    ${failed ? html`<p role="alert">That picture couldn’t be made. Try another photo.</p>`
+      : photos.length > 1 ? html`<p>${onPick ? 'Tap a photo. It’s the trip’s cover too.' : 'Tap a photo to use it.'}</p>`
+      : !photos.length && html`<p>Add photos to a stop, and one of them will be used here.</p>`}
+    ${photos.length > 1 && html`<div class="picks" ref=${strip} role="group" aria-label="Photos to choose from" onScroll=${more}>${photos.slice(0, shown).map((p, i) => html`<button key=${p.id} aria-pressed=${p.id === cover} aria-label=${`Photo ${i + 1}, ${p.place}`} onClick=${() => pick(p.id)}><${Photo} id=${p.id} /></button>`)}</div>`}
+    <button class="main wide" disabled=${!ready} onClick=${async () => { if (await send(made.file, t.name) === 'saved') onSaved(); }}><${Icon} n=${canSend() ? 'share' : 'copy'} />${canSend() ? 'Share picture' : 'Save picture'}</button></${Dialog}>`;
 }

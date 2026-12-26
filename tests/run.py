@@ -152,7 +152,7 @@ def copy_and_share(p, d):
     def got(ext):
         for _ in range(100):
             r = list(Path(d).glob(f'*.{ext}'))
-            if r: return r[0]
+            if r and (n := r[0].stat().st_size) and (time.sleep(.3) or r[0].stat().st_size == n): return r[0]  # wholly written
             time.sleep(.1)
         raise AssertionError(f'no {ext} file')
     p.click('Share'); page = got('html').read_text()
@@ -197,7 +197,7 @@ def example(p, d):
     """The example trip can be opened, read and played, and never ends up in the journal."""
     start(p); p.click('Four days around Jibhi'); p.wait("document.querySelectorAll('.line>li').length===4 && document.querySelector('.example')"); assert not p.js("return /Rename|Delete|Arrange/.test(document.querySelector('.trip').innerText)")
     p.click('JIBHI', '.line'); p.wait("document.querySelectorAll('.plate img[src]').length===3 && document.querySelector('.credit').innerText.includes('CC BY-SA')"); assert not p.js("return /Edit|Delete/.test(document.querySelector('.detail').innerText)")
-    p.click('Back', '.detail'); p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d); p.click('Picture', '.trip')
+    p.click('Back', '.detail'); p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d); p.click('Picture', '.trip'); p.wait("document.querySelector('.chooser .main:enabled')"); p.click('Save picture', '.chooser')
     for _ in range(100):
         got = list(Path(d).glob('*.jpg'))
         if got: break
@@ -234,6 +234,48 @@ def reading(p, d):
     p.send('Emulation.setDeviceMetricsOverride', width=390, height=844, deviceScaleFactor=1, mobile=True); time.sleep(.5); shot(p, 'story-phone')
     assert p.js("return document.querySelector('.panel').scrollWidth") <= 390
     p.click('Replay this trip'); p.wait("document.querySelector('.halt')"); shot(p, 'replay-phone')
+
+def picture(p, d):
+    """Choosing the photo of the picture to share: the preview is what is saved, and the trip's cover follows."""
+    start(p); p.click('Add', '.tabs'); p.files('#many', *[photo(p, d, f'{n}.jpg', hue, (lat, lng, when)) for n, hue, lat, lng, when in
+        [('a', 0, 24.58, 73.68, '2025:02:01 09:00:00'), ('b', 90, 26.92, 75.79, '2025:02:03 09:00:00'), ('c', 180, 26.92, 75.79, '2025:02:03 10:00:00'), ('d', 270, 26.24, 73.02, '2025:02:05 09:00:00')]])
+    p.wait("document.querySelector('.sorting')", 30); p.click('Looks right'); p.wait("document.querySelector('.trip')")
+    ready = "document.querySelector('.proof img')?.naturalWidth===1080 && !document.querySelector('.drawing')"; chosen = "[...document.querySelectorAll('.picks button')].findIndex(b=>b.ariaPressed==='true')"
+    top = "const i=document.querySelector('.proof img'),c=document.createElement('canvas');c.width=c.height=1;const g=c.getContext('2d');g.drawImage(i,900,20,40,40,0,0,1,1);return [...g.getImageData(0,0,1,1).data]"
+    p.click('Picture', '.trip'); p.wait(ready); assert p.js(f'return {chosen}') == 1; before = p.js(top); shot(p, 'picture', .5)  # the stop in the middle
+    p.click('Photo 4', '.picks'); p.wait(f'{chosen}===3 && {ready}'); after = p.js(top); assert sum(abs(a - b) for a, b in zip(before, after)) > 40, (before, after); shot(p, 'picture-chosen', .5)
+    p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d); size = p.js("return (await (await fetch(document.querySelector('.proof img').src)).blob()).size")
+    p.click('Save picture', '.chooser'); p.wait("!document.querySelector('.chooser')"); end = time.time() + 10
+    while time.time() < end and not any(f.stat().st_size == size for f in Path(d).glob('*2025.jpg')): time.sleep(.1)
+    assert any(f.stat().st_size == size for f in Path(d).glob('*2025.jpg')), [f.name for f in Path(d).iterdir()]
+    cover = "const {trips,stops}=await (await import('/js/store.js')).loadAll();const {buildTrips}=await import('/js/trips.js');const t=buildTrips(stops,trips)[0];return [t.cover===t.stops.at(-1).photos[0],trips[0].cover===t.cover]"
+    assert p.js(cover) == [True, True]; p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.trip')", 30); p.click('Picture', '.trip'); p.wait(f'{chosen}===3 && {ready}'); p.click('Close', '.chooser')
+    p.js("const s=await import('/js/store.js');const {stops}=await s.loadAll();const last=stops.find(m=>m.date==='2025-02-05');await s.saveMany([{...last,photos:[]}])"); assert p.js(cover)[0] is False  # its photo is gone: back to the automatic one
+    p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.trip')", 30); p.click('Picture', '.trip'); p.wait(f'{chosen}===1 && {ready}')
+    p.click('Photo 3', '.picks'); p.wait(f'{chosen}===2 && {ready}'); p.click('Close', '.chooser')
+    p.click('Replay', '.trip')
+    for _ in range(3): p.click('Next stop', '.player')
+    p.click('Share picture', '.finale+.row'); p.wait(f'{chosen}===2 && {ready}')  # the same photo after a replay
+
+FITS = r"""const vis=e=>e.checkVisibility({visibilityProperty:true}),out=[];
+for(const b of [...document.querySelectorAll('button,label.button,label.drop')].filter(vis)){const r=b.getBoundingClientRect(),w=document.createTreeWalker(b,4);
+ while(w.nextNode()){const n=w.currentNode;if(!n.data.trim()||!vis(n.parentElement)||n.parentElement.closest('.sr,.replaybtn'))continue;const g=document.createRange();g.selectNodeContents(n);
+  let h=n.parentElement;while(h!==b&&getComputedStyle(h).overflowX!=='hidden')h=h.parentElement;const q=h.getBoundingClientRect();
+  for(const x of g.getClientRects())if(Math.min(x.right,q.right)>r.right+1||x.left<r.left-1||(h===b&&(x.top<r.top-2||x.bottom>r.bottom+2))){out.push(b.innerText.slice(0,40));break}}}
+if(document.scrollingElement.scrollWidth>innerWidth)out.push('the page is too wide');return [...new Set(out)]"""
+
+def fits(p, d):
+    """On phones 320 to 412 wide: the dock lines up, and no words leave their button, even long ones."""
+    start(p); p.js("const {saveMany}=await import('/js/store.js');const s=(id,place,state,lat,lng,date,trip)=>({id,title:place,place,state,lat,lng,date,trip,story:'',tips:'',photos:[],created:1});await saveMany([{id:'T',kind:'trip',title:'Grandmother’s seventieth birthday journey through Thiruvananthapuram',created:1},s('a','Thiruvananthapuram','Kerala',8.52,76.93,'2025-01-28','T'),s('b','Silvassa','Dadra and Nagar Haveli and Daman and Diu',20.27,73.0,'2025-02-03','T')])")
+    p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.tripcard') && window.safarnamaMap", 30)
+    for w, h in (412, 780), (360, 640), (320, 568):
+        p.send('Emulation.setDeviceMetricsOverride', width=w, height=h, deviceScaleFactor=1, mobile=True)
+        for path in ('', 'trips', 'trip/T', 'm/b', 'discover', 'bring', 'edit/b', 'settings'):
+            p.js(f"location.hash='#/{path}'"); time.sleep(.6); bad = p.js(FITS); assert not bad, (w, path, bad)
+        dock = p.js("return [...document.querySelectorAll('.tabs button')].filter(b=>b.checkVisibility()).map(b=>{const r=b.getBoundingClientRect(),i=b.querySelector('svg').getBoundingClientRect(),g=document.createRange();g.selectNodeContents(b.lastChild);const t=g.getBoundingClientRect();return [b.innerText,(r.left+r.right)/2,(i.left+i.right)/2,(t.left+t.right)/2,i.top,t.top]})")
+        assert [x[0] for x in dock] == ['Map', 'Trips', 'Add', 'Discover', 'Settings'] and abs(dock[2][1] - w / 2) < 1, dock
+        for x in dock: assert max(x[1:4]) - min(x[1:4]) < 1 and abs(x[4] - dock[0][4]) < 1 and abs(x[5] - dock[0][5]) < 1, dock  # one line, each word under its icon
+    p.js("location.hash='#/'")
 
 def drag(p, name, rows):
     """Drags a stop by its handle with a finger, `rows` places down (or up)."""
@@ -293,7 +335,7 @@ def device(p, d):
     assert f"'safarnama-{stamp()}'" in Path(__file__).resolve().parent.parent.joinpath('sw.js').read_text(), 'run tools/stamp.py'
     p.url = p.url.replace('localhost', '127.0.0.1')  # as on the web: saved files first
     p.send('Page.addScriptToEvaluateOnNewDocument', source="window.felt=[];navigator.vibrate=x=>felt.push(x);window.locks=0;const q=navigator.wakeLock.request.bind(navigator.wakeLock);navigator.wakeLock.request=async t=>{const l=await q(t);locks++;l.addEventListener('release',()=>locks--);return l}")
-    start(p); p.click('Show more'); p.click('Map', '.sheet'); p.wait("document.querySelector('.panel').scrollTop<5")  # even when the sheet is short
+    start(p); p.click('Show more'); p.wait("document.querySelector('.pull').ariaExpanded==='true'"); p.click('Map', '.tabs'); p.wait("document.querySelector('.panel').scrollTop<5")  # even when the sheet is short
     p.js('await navigator.serviceWorker.ready'); p.wait("navigator.serviceWorker.controller")
     p.idle(); p.tap_map(75.79, 26.6); p.wait("document.querySelector('.spot')"); time.sleep(.2)  # nobody goes back in the very instant it appears
     for kind in ('keyDown', 'keyUp'): p.send('Input.dispatchKeyEvent', type=kind, key='Escape', code='Escape', windowsVirtualKeyCode=27)
@@ -375,9 +417,9 @@ def smooth(p, d):
     print(f'   smooth: {ms[0]} frames, script per frame median {ms[1]:.1f} ms, 95% under {ms[2]:.1f} ms (software graphics)')
     assert ms[1] < 16, ms
 
-ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, arrange, details, drafts, offline, device, learn_online, example, smooth]
+ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, picture, fits, arrange, details, drafts, offline, device, learn_online, example, smooth]
 def run(t):
-    began = time.time(); p = Page(390, 844, True) if t in (phone, arrange, device) else Page()
+    began = time.time(); p = Page(390, 844, True) if t in (phone, picture, fits, arrange, device) else Page()
     with tempfile.TemporaryDirectory() as d:
         try:
             t(p, d); bad = [l for l in p.log if 'EXCEPTION' in l]; assert not bad, bad

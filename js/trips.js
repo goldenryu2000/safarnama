@@ -55,7 +55,8 @@ export function buildTrips(stops, trips) {
     const dates = mine.map((s) => s.date).filter(Boolean).sort(), middle = mine[Math.floor(mine.length / 2)];
     return {
       ...t, stops: mine, name: t.title || autoTitle(mine), start: dates[0] ?? '', end: dates.at(-1) ?? '',
-      cover: (middle.photos[0] ? middle : mine.find((s) => s.photos[0]))?.photos[0], states: [...new Set(mine.map((s) => s.state))],
+      // the photo the person chose, or else the first one of the stop in the middle
+      cover: mine.some((s) => s.photos.includes(t.cover)) ? t.cover : (middle.photos[0] ? middle : mine.find((s) => s.photos[0]))?.photos[0], states: [...new Set(mine.map((s) => s.state))],
       km: mine.reduce((sum, s, i) => (i ? sum + km(mine[i - 1].lat, mine[i - 1].lng, s.lat, s.lng) : 0), 0),
     };
   }).filter(Boolean).sort((a, b) => b.start.localeCompare(a.start) || b.created - a.created);

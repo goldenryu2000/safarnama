@@ -8,8 +8,8 @@ import { fold, inOrder, niceDate, plural } from './util.js';
 
 export const Pic = ({ m }) => (m.photos[0] ? html`<${Photo} id=${m.photos[0]} />` : html`<${Scene} cls="thumb" place=${m.place} state=${m.state} seed=${m.id} />`);
 
-/** On a phone: the top edge of the sheet over the map. The sheet scrolls like any page; this and the Map button do the same for people who tap. */
-function Pull() {
+/** On a phone: the top edge of the sheet over the map. The sheet scrolls like any page; this does the same for people who tap, and so does Map in the dock, or on a trip the Map button (`pill`). */
+function Pull({ pill }) {
   const ref = useRef(), [up, setUp] = useState(false), parts = () => [ref.current.closest('.panel'), ref.current.closest('.sheet')];
   useEffect(() => {
     const [panel, sheet] = parts(), moved = () => setUp(panel.scrollTop > Math.min(sheet.offsetTop, panel.scrollHeight - panel.clientHeight) * 0.6);
@@ -17,7 +17,7 @@ function Pull() {
   }, []);
   const slide = () => { const [panel, sheet] = parts(); panel.scrollTo({ top: up ? 0 : sheet.offsetTop, behavior: 'smooth' }); };
   return html`<button class="pull" ref=${ref} aria-expanded=${up} aria-label=${up ? 'Show the map' : 'Show more'} onClick=${slide}></button>
-    ${up && html`<button class="mappill" onClick=${slide}><${Icon} n="map" />Map</button>`}`;
+    ${pill && up && html`<button class="mappill" onClick=${slide}><${Icon} n="map" />Map</button>`}`;
 }
 
 export function StopCard({ m, onOpen, note }) {
@@ -54,12 +54,12 @@ export function Home({ trips, stops, sample, onTrip, onReplay, onBring, onTrips,
   </div>`;
 }
 
-export function Trips({ trips, stops, onTrip, onOpen, onBring, onFind, onSettings }) {
+export function Trips({ trips, stops, onTrip, onOpen, onBring, onFind }) {
   const [q, setQ] = useState(''), words = fold(q).split(/\s+/).filter(Boolean);
   const nameOf = Object.fromEntries(trips.map((t) => [t.id, t.name]));
   const found = words.length ? stops.filter((m) => words.every((w) => fold(`${m.title} ${m.place} ${m.state} ${m.story} ${m.tips} ${niceDate(m.date)} ${nameOf[m.trip]}`).includes(w))) : [];
   let year;
-  return html`<div class="sheet view trips"><header class="head"><h1>Your trips</h1><button class="round" aria-label="Settings" onClick=${onSettings}><${Icon} n="gear" /></button></header>
+  return html`<div class="sheet view trips"><header class="head"><h1>Your trips</h1></header>
     ${stops.length > 3 && html`<label class="search"><${Icon} n="search" /><input id="find" type="search" placeholder="Search your trips" aria-label="Search your trips" value=${q} onInput=${(e) => setQ(e.target.value)} /></label>`}
     ${words.length > 0 ? html`${found.length ? html`<ul class="cards">${found.map((m) => html`<li key=${m.id}><${StopCard} m=${m} onOpen=${onOpen} /></li>`)}</ul>`
         : html`<p>Nothing in your trips mentions “${q}”.</p><button class="soft wide" onClick=${() => onFind(q)}><${Icon} n="search" />Find “${q}” on the map</button>`}`
@@ -84,13 +84,13 @@ export function Trip({ t, trips, busy, sample, onPoster, onBack, onOpen, onRepla
   const list = useRef();
   useEffect(() => { if (fixing) list.current?.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, [fixing]);
   return html`<div class="sheet view trip">
-    <${Pull} />
+    <${Pull} pill=${!fixing} />
     ${sample && html`<p class="example">This is an example, to show how a trip looks. It isn’t in your journal.</p>`}
     <header class="head"><button class="round" aria-label="Trips" onClick=${onBack}><${Icon} n="back" /></button><div><h1>${t.name}</h1>
-      <p>${dateRange(t.start, t.end)}. ${plural(t.stops.length, 'stop')}${t.km >= 2 && `, ${Math.round(t.km).toLocaleString('en-IN')} km`}</p></div></header>
+      <p>${dateRange(t.start, t.end)}. ${plural(t.stops.length, 'stop').replace(' ', '\u00a0')}${t.km >= 2 && `, ${Math.round(t.km).toLocaleString('en-IN')}\u00a0km`}</p></div></header>
     <div class="row">${t.stops.length > 1 && html`<button class="main" onClick=${() => onReplay(t.id)}><${Icon} n="play" />Replay</button>`}
       ${!sample && html`<button class=${t.stops.length > 1 ? 'soft' : 'main'} disabled=${busy} onClick=${onShare}><${Icon} n="share" />Share trip</button>`}
-      <button class="soft" disabled=${busy} onClick=${() => onPoster(t)}><${Icon} n="images" />Picture</button></div>
+      <button class="soft" onClick=${() => onPoster(t)}><${Icon} n="images" />Picture</button></div>
     ${fixing ? html`<section class="ordering" ref=${list}><h2>Arrange the stops</h2><p>Drag a stop by its lines to where it belongs. The route on the map follows.</p>
       <${Arrange} items=${t.stops.map((m) => ({ key: m.id, name: m.place, note: niceDate(m.date) || 'No date', pic: html`<${Pic} m=${m} />` }))} onChange=${onArrange}
         more=${(id) => html`<button class="soft" onClick=${() => setMoving(t.stops.find((m) => m.id === id))}>To another trip</button>`} />

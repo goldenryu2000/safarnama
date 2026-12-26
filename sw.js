@@ -1,6 +1,6 @@
 // The app opens from its saved files at once, online or not; a new version is fetched meanwhile and used at the next opening.
 // The name of the cache comes from the files themselves: run tools/stamp.py before publishing. The journal itself is in IndexedDB.
-const CACHE = 'safarnama-2fc2d3d013';
+const CACHE = 'safarnama-eb1aa7137b';
 const FILES = ['./', 'css/app.css', 'css/phone.css', 'manifest.webmanifest', 'icons/icon.svg',
   ...['app', 'arrange', 'bring', 'device', 'discover', 'facts', 'famous', 'finder', 'height', 'hindi', 'home', 'icons', 'learn', 'looks', 'map', 'mark', 'moods', 'photo-worker', 'photos', 'pictures', 'places', 'postcards', 'poster', 'replay', 'sample', 'scene', 'settings', 'share', 'store', 'story', 'themes', 'trips', 'ui', 'util', 'wishes', 'write', 'zip'].map((f) => `js/${f}.js`),
   ...['maplibre-gl.css', 'maplibre-gl.mjs', 'maplibre-gl-shared.mjs', 'maplibre-gl-worker.mjs', 'preact-htm.mjs', 'topojson-client.min.js'].map((f) => `vendor/${f}`),

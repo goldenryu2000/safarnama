@@ -53,7 +53,7 @@ Plain ES modules with no build step. MapLibre GL draws the map on the graphics c
 | `js/icons.js` | The icons |
 | `js/write.js` | Writing about one stop on one page, saved as you type, and the arrival card |
 | `js/scene.js` | Drawn landscapes for covers without photos, and the little route shapes |
-| `js/poster.js` | A picture of a journey to share |
+| `js/poster.js` | A picture of a journey to share, and choosing the photo in it |
 | `js/sample.js` | The example trip (never saved in anyone's journal) |
 | `js/moods.js`, `js/pictures.js` | The shelves in Discover, and the photos with their credits. `pictures.js` is written by `tools/build-photos.py` |
 | `js/ui.js` | Icons and photos shared by the screens |

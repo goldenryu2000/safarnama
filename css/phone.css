@@ -18,11 +18,13 @@ button:active:not(:disabled),.button:active{transform:scale(.97)}button{transiti
 /* frame */
 .app{display:block}
 .stage,.panel{position:absolute;inset:0 0 var(--tabs)}
-.tabs{position:absolute;inset:auto 0 0;height:var(--tabs);padding:3px 8px calc(3px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr 1.1fr 1fr;align-items:center;gap:4px;background:var(--surf);color:var(--quiet);box-shadow:0 -1px 0 var(--soft2);z-index:6}
-.tabs .brand,.tabs .desk{display:none}
-.tabs button{min-height:50px;font-size:12px;line-height:1.2;padding:0;gap:2px;border-radius:14px}
-.tabs [aria-current]{background:none;color:var(--strong)}
-.tabs .main{flex-direction:row;gap:4px;min-height:42px;font-size:15px;border-radius:21px}
+.tabs{position:absolute;inset:auto 0 0;height:var(--tabs);padding:2px 4px env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;gap:0;background:var(--surf);color:var(--quiet);box-shadow:0 -1px 0 var(--soft2);z-index:6}
+.tabs .brand{display:none}
+.tabs button,.tabs .main{flex-direction:column;min-height:52px;font-size:12px;font-weight:600;line-height:16px;padding:0;gap:1px;border-radius:14px;background:none;color:inherit}
+.tabs .desk{margin:0}
+.tabs .icon{width:52px;height:30px;padding:4px 0;border-radius:15px;transition:background-color .2s} /* every icon in the same box, so that all the words line up */
+.tabs button[aria-current]{background:none;color:var(--ink)}.tabs [aria-current] .icon{background:var(--soft2)}
+.tabs .main{color:var(--ink)}.tabs .main .icon{background:var(--act);color:var(--actInk)}
 .at-editor .tabs,.at-bring .tabs,.at-story .tabs,.replaying .tabs,.picking .tabs{display:none}
 .at-editor :is(.stage,.panel),.at-bring :is(.stage,.panel),.at-story :is(.stage,.panel),.replaying .stage,.picking .stage{bottom:0}
 .view{padding:var(--side);gap:14px}
@@ -32,7 +34,6 @@ button:active:not(:disabled),.button:active{transform:scale(.97)}button{transiti
 .shelf{content-visibility:auto;contain-intrinsic-size:auto 178px} /* rows out of sight cost nothing */
 
 /* over the map */
-.phone{display:inline-flex}
 .corner{top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;max-width:none;gap:8px}
 .corner .looksbtn{padding:0 14px 0 5px;gap:8px}.looksbtn .art{width:34px;height:34px}
 .corner>.soft:not(.looksbtn){margin-left:auto}
@@ -47,11 +48,11 @@ button:active:not(:disabled),.button:active{transform:scale(.97)}button{transiti
 .at-home:has(.empty){--peek:212px}
 .at-home .sheet,.at-trip .sheet{pointer-events:auto;scroll-snap-align:start;background:var(--surf);border-radius:20px 20px 0 0;padding-top:0;min-height:var(--peek);box-shadow:0 -2px 16px #0003}
 .at-trip .sheet{min-height:100%}
-.at-home .sheet,.at-trip .sheet{padding-bottom:74px} /* the Map button never covers the last thing */
+.at-trip .sheet{padding-bottom:74px} /* the Map button never covers the last thing */
 .pull{display:grid;place-items:center;width:100%;min-height:24px;margin-bottom:-12px;padding:0}.pull::before{content:'';width:38px;height:4px;border-radius:2px;background:var(--quiet);opacity:.55}
-.pull span{display:none}
-.mappill{position:fixed;left:50%;bottom:calc(var(--tabs) + 14px);transform:translateX(-50%);z-index:5;display:inline-flex;background:var(--ink);color:var(--surf);padding:0 18px 0 14px;font-weight:650;font-size:15px;box-shadow:0 4px 16px #0005;animation:pop .2s ease-out}
-.mappill:active:not(:disabled){transform:translateX(-50%) scale(.97)}@keyframes pop{from{opacity:0;translate:0 12px}}
+.pull{position:relative;z-index:1}.pull::after{content:'';position:absolute;inset:-18px 0 0} /* easy to hit: a little of the map above it counts too */
+.mappill{position:fixed;right:var(--side);bottom:calc(var(--tabs) + 14px);z-index:5;display:inline-flex;background:var(--ink);color:var(--surf);padding:0 18px 0 14px;font-weight:650;font-size:15px;box-shadow:0 4px 16px #0005;animation:pop .2s ease-out}
+@keyframes pop{from{opacity:0;translate:0 12px}}
 .spotted .panel,.replaying .panel,.picking .panel,.dressing .panel{visibility:hidden}
 
 /* home: the latest trip as one line, with its play button */
@@ -59,7 +60,7 @@ button:active:not(:disabled),.button:active{transform:scale(.97)}button{transiti
 .latest .tripcard{height:64px;border-radius:14px;background:none;color:var(--ink);overflow:visible}
 .latest .tripcard :is(img,.art){inset:0 auto 0 0;width:64px;height:64px;border-radius:14px}
 .latest .tripcard>span:last-child{inset:0 0 0 76px;padding:0;align-content:center;background:none;font-size:14px;line-height:1.35}.latest .tripcard>span:last-child>span{color:var(--quiet)}
-.latest .tripcard b{font-size:19px}.latest .routemark{display:none}
+.latest .tripcard b{font-size:19px;line-height:1.12;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.latest .tripcard>span:last-child>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.latest .routemark{display:none}
 .latest .replaybtn{width:48px;height:48px;min-height:48px;border-radius:50%;padding:0;background:var(--act);color:var(--actInk)}.replaybtn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .progress{font-size:14px}.progress b{font-size:22px}.bar{height:6px}
 .home .empty{gap:10px}.home .empty h1{font-size:23px}.home .empty>p{font-size:15px;line-height:1.4}
@@ -81,11 +82,11 @@ button:active:not(:disabled),.button:active{transform:scale(.97)}button{transiti
 
 /* colours */
 .looks{border-radius:20px 20px 0 0;padding-top:10px}.looks header{padding:0 var(--side) 4px}.looks h2{font-size:19px}
-.postcards{padding-inline:var(--side);gap:10px}.postcards button{flex-basis:122px;font-size:13.5px}.postcards .art{height:78px}.postcards button>span:last-child{padding:6px 8px 7px}
+.postcards{padding-inline:var(--side);gap:10px}.postcards button{flex-basis:134px;font-size:13.5px}.postcards .art{height:78px}.postcards button>span:last-child{padding:6px 8px 7px}
 
 /* discover */
-.shelf{margin-inline:calc(var(--side)*-1);padding-inline:var(--side);scroll-padding-inline:var(--side);gap:10px;scrollbar-width:none}.shelf>li{flex-basis:136px}
-.placecard{height:168px;border-radius:14px;font-size:14px}.today{height:186px;border-radius:16px}.today b{font-size:23px}.today>span:last-child{padding:60px 14px 12px;font-size:14px}
+.shelf{margin-inline:calc(var(--side)*-1);padding-inline:var(--side);scroll-padding-inline:var(--side);gap:10px;scrollbar-width:none}.shelf>li{flex-basis:142px}
+.placecard{height:168px;border-radius:14px;font-size:14px}.placecard>span:last-child{padding-inline:10px}.placecard b{font-size:17px;font-stretch:80%;overflow-wrap:anywhere}.today{height:186px;border-radius:16px}.today b{font-size:23px}.today>span:last-child{padding:60px 14px 12px;font-size:14px}
 .passport{gap:8px}
 
 /* reading */
@@ -110,4 +111,9 @@ button:active:not(:disabled),.button:active{transform:scale(.97)}button{transiti
 .replay{inset:calc(8px + env(safe-area-inset-top)) 8px max(8px,env(safe-area-inset-bottom))}
 .player{padding:12px;gap:8px;border-radius:18px}.halt{border-radius:18px}
 .say{padding:70px 16px 14px}.say strong{font-size:23px}.say .first{font-size:16px}
-.finale dd{font-size:27px}.finale dt{font-size:13.5px}.finale+.row .main{flex:1 1 100%}
+.finale dd{font-size:27px}.finale dt{font-size:13.5px}.finale+.row .main{flex:1 1 100%}.finale+.row .soft{flex:1}.player .row .main{padding-inline:10px;white-space:nowrap}
+
+.settings .head .round{display:none} /* it is a tab, like Trips */
+
+/* the narrowest phones: words before icons */
+@media(max-width:350px){:is(.trip .row,.player .row) :is(.main,.soft)>.icon{display:none}.dating,.latest{gap:8px}}

@@ -82,7 +82,7 @@ export async function restoreCopy(file) {
   }));
   for (const p of photos) { p.blob = jpeg(await p.blob.arrayBuffer()); p.thumb = jpeg(await p.thumb.arrayBuffer()); }
   const used = new Set(memories.map((m) => m.trip));
-  const trips = (Array.isArray(data.trips) ? data.trips : []).filter((t) => used.has(t?.id)).map((t) => ({ id: t.id, kind: 'trip', title: text(t.title, 200), created: Number(t.created) || Date.now(), ...(Array.isArray(t.order) && { order: t.order.filter((x) => typeof x === 'string') }) }));
+  const trips = (Array.isArray(data.trips) ? data.trips : []).filter((t) => used.has(t?.id)).map((t) => ({ id: t.id, kind: 'trip', title: text(t.title, 200), created: Number(t.created) || Date.now(), ...(typeof t.cover === 'string' && { cover: t.cover }), ...(Array.isArray(t.order) && { order: t.order.filter((x) => typeof x === 'string') }) }));
   await saveMany([...memories, ...trips], photos);
   addWishes(data.wishes);
   return memories.length;
