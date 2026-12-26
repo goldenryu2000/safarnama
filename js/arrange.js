@@ -1,5 +1,6 @@
 // Putting stops in order: drag one by its handle, or tap it for buttons that do the same.
 import { html, useEffect, useRef, useState } from '../vendor/preact-htm.mjs';
+import { buzz } from './device.js';
 import { Icon } from './ui.js';
 
 const moved = (list, from, to) => { const l = [...list]; l.splice(to, 0, ...l.splice(from, 1)); return l; };
@@ -20,8 +21,8 @@ export function Arrange({ items, onChange, more }) {
   };
   const follow = () => { // where the finger is, counting what the page has scrolled meanwhile
     const d = now.current, dy = d.y - d.y0 + d.panel.scrollTop - d.scroll0, to = Math.max(0, Math.min(rows.length - 1, d.from + Math.round(dy / d.step)));
-    if (to !== d.to) { d.to = to; navigator.vibrate?.(6); }
-    if (Math.abs(dy) > 4) d.dragged = true;
+    if (to !== d.to) { d.to = to; buzz('tick'); }
+    if (Math.abs(dy) > 4) { if (!d.dragged) buzz('lift'); d.dragged = true; }
     if (d.dragged) setDrag({ from: d.from, to, dy, step: d.step });
   };
   const edge = () => { // near the top or bottom, the page scrolls along

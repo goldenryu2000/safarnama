@@ -9,7 +9,8 @@ import { Replay } from './replay.js';
 import { SAMPLE_ID, SAMPLE_STOPS, SAMPLE_TRIP } from './sample.js';
 import { PICTURES } from './pictures.js';
 import { sharePoster } from './poster.js';
-import { lastCopy, Settings } from './settings.js';
+import { Install, lastCopy, Settings } from './settings.js';
+import { buzz, useBack } from './device.js';
 import { restoreCopy, saveCopy, shareMemory, shareTrip } from './share.js';
 import * as store from './store.js';
 import { Story } from './story.js';
@@ -39,6 +40,7 @@ function go(to, e) {
   for (const p of [t.ready, t.finished]) p.catch(() => {}); // turning the phone mid-way only skips the animation
 }
 
+const touch = matchMedia('(pointer: coarse)');
 function App() {
   const [memories, setMemories] = useState(null), [records, setRecords] = useState([]), [look, setLookState] = useState(loadLook), [into, setInto] = useState(null), [ask0, setAsk0] = useState('');
   const queue = useRef(Promise.resolve());
@@ -48,7 +50,7 @@ function App() {
   const [wishes, setWishesState] = useState(loadWishes);
   // A draft left behind by a closed browser: reopen it at once if the form was open, otherwise offer it.
   const [draft, setDraft] = useState(loadDraft), [resume, setResume] = useState(() => WRITING.includes(route().name));
-  const [away, setAway] = useState(false), [turn, setTurn] = useState(0), [dressing, setDressing] = useState(false), [later, setLater] = useState(() => localStorage.getItem('safarnama.later') ?? '');
+  const [away, setAway] = useState(false), [turn, setTurn] = useState(0), [dressing, setDressing] = useState(false), [homely, setHomely] = useState(() => !!localStorage.getItem('safarnama.homely')), [later, setLater] = useState(() => localStorage.getItem('safarnama.later') ?? '');
   const [busy, setBusy] = useState(false), [broken, setBroken] = useState(false), [arrival, setArrival] = useState(null);
   const mapEl = useRef(), map = useRef(), dirty = useRef(false), mapTap = useRef(null), panel = useRef(), card = useRef(), live = useRef({}), timer = useRef(), here = useRef(at), themeRef = useRef(look.theme);
 
@@ -120,6 +122,7 @@ function App() {
   const local = look.places && at.name === 'state' ? themeOf(at.id) : !onTrip || !look.places ? null : at.name === 'm' ? themeOf(open.state) : new Set(onTrip.states.map(themeOf)).size === 1 ? themeOf(onTrip.states[0]) : null;
   const theme = local ?? look.theme;
   useEffect(() => setDressing(false), [at]);
+  useBack(!!spot && !at.name, () => setSpot(null)); useBack(dressing, () => setDressing(false)); useBack(!!picking, () => endPick(null));
   useEffect(() => {
     if (!spot) return;
     setDressing(false);
@@ -192,6 +195,7 @@ function App() {
     const before = memories.find((x) => m.date && x.date && x.date <= m.date); // newest first
     visited([m]);
     await reload(); go(`m/${m.id}`);
+    if (first) buzz('done');
     if (first) setArrival({ m, isNew, count: new Set([...memories, m].map((x) => x.state)).size, from: before?.place, distance: before ? km(before.lat, before.lng, m.lat, m.lng) : 0 });
   };
   const throwAway = async (m) => {
@@ -249,7 +253,7 @@ function App() {
       : view === 'bring' ? html`<${Bring} key=${into?.id ?? 'new'} into=${into} trips=${trips} onSave=${saveTrip} onOne=${() => add(null, into)} onCancel=${() => go(into ? `trip/${into.id}` : '')} setDirty=${(v) => { dirty.current = v; }} say=${say} />`
       : view === 'editor' ? html`<${Write} key=${at.id ?? 'new'} old=${at.name === 'edit' ? open : null} seed=${seed} day=${into?.end} draft=${resume && draft && (draft.id ?? null) === (at.id ?? null) ? draft : null} onKeep=${keep} onDone=${finish} onClosed=${closed} onThrow=${throwAway} onLeave=${() => go(into ? `trip/${into.id}` : '')}
           onPick=${() => new Promise((ok) => setPicking(() => ok))} onPlace=${(p) => { map.current.mark(p); map.current.goTo(p.lat, p.lng); }} mapTap=${mapTap} say=${say} />`
-      : html`<${Home} trips=${trips} stops=${memories} sample=${SAMPLE_TRIP} foot=${unsafe && html`<div class="tips keep"><h3>Keep your journal safe</h3><p>It lives only on this device. ${lastCopy() ? 'You have added to it since your last copy.' : 'Save a copy, in case the device is lost.'}</p><div class="row"><button class="main" disabled=${busy} onClick=${copy}><${Icon} n="copy" />Save a copy</button><button class="soft" onClick=${() => { localStorage.setItem('safarnama.later', localDay()); setLater(localDay()); }}>Later</button></div></div>`} onTrip=${(id) => go(`trip/${id}`)} onTrips=${() => go('trips')} onReplay=${(id) => go(id ? `replay/${id}` : 'replay')} onBring=${() => bring()}>
+      : html`<${Home} trips=${trips} stops=${memories} sample=${SAMPLE_TRIP} foot=${!unsafe ? !homely && touch.matches && html`<${Install} some=${memories.length > 0} onLater=${() => { localStorage.setItem('safarnama.homely', '1'); setHomely(true); }} />` : html`<div class="tips keep"><h3>Keep your journal safe</h3><p>It lives only on this device. ${lastCopy() ? 'You have added to it since your last copy.' : 'Save a copy, in case the device is lost.'}</p><div class="row"><button class="main" disabled=${busy} onClick=${copy}><${Icon} n="copy" />Save a copy</button><button class="soft" onClick=${() => { localStorage.setItem('safarnama.later', localDay()); setLater(localDay()); }}>Later</button></div></div>`} onTrip=${(id) => go(`trip/${id}`)} onTrips=${() => go('trips')} onReplay=${(id) => go(id ? `replay/${id}` : 'replay')} onBring=${() => bring()}>
           ${draft && html`<${Draft} draft=${draft} onDiscard=${dropDraft} onResume=${() => { setResume(true); go(draft.id && memories.some((m) => m.id === draft.id) ? `edit/${draft.id}` : 'new'); }} />`}</${Home}>`}
     </main>
     ${spot && !at.name && html`<aside class="spot" ref=${card}><button class="round" aria-label="Close" onClick=${() => setSpot(null)}><${Icon} n="close" /></button>
@@ -272,4 +276,18 @@ paint(loadLook().theme);
 // Canvas and map text only use fonts that are already loaded.
 await Promise.race([Promise.all(['700 26px Khand', '400 16px "Anek Latin"'].map((f) => document.fonts.load(f))), new Promise((ok) => setTimeout(ok, 3000))]).catch(() => {});
 render(html`<${App} />`, document.getElementById('app'));
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+// The app opens from the phone's own storage. A newer version is fetched meanwhile, and takes over at the next opening,
+// or when the person comes back after a while: an app on the home screen can stay open for days.
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then((r) => {
+  let left = Date.now();
+  const look = () => r.update().catch(() => {});
+  const renew = () => {
+    if (!r.waiting || !navigator.serviceWorker.controller || !['', 'trips', 'discover'].includes(route().name)) return false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true });
+    r.waiting.postMessage('take over'); return true;
+  };
+  if (!renew()) setTimeout(look, 3000); // the map comes first
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) left = Date.now(); else if (Date.now() - left > 5 * 60e3 && !renew()) look();
+  });
+}).catch(() => {});

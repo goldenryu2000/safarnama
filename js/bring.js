@@ -2,7 +2,8 @@
 // by the place and time the camera wrote into them. Nothing leaves the device.
 import { html, useEffect, useRef, useState } from '../vendor/preact-htm.mjs';
 import { PlaceSearch } from './finder.js';
-import { preparePhoto } from './photos.js';
+import { buzz, takeShared, useAwake } from './device.js';
+import { AT_ONCE, preparePhoto } from './photos.js';
 import { nameAt } from './places.js';
 import { Arrange } from './arrange.js';
 import { Pic } from './home.js';
@@ -30,7 +31,7 @@ export function Bring({ into, trips, onSave, onOne, onCancel, setDirty, say }) {
         if (alive.current) setRead((n) => n + 1);
       }
     };
-    await Promise.all([work(), work()]); // two at a time: phone photos are big
+    await Promise.all(Array.from({ length: AT_ONCE }, work));
     if (!alive.current) return;
     const all = [...photos.current.values()];
     for (const p of all) if (p.lat !== undefined && !(await nameAt(p.lat, p.lng))) { delete p.lat; delete p.lng; } // not in India
@@ -44,9 +45,12 @@ export function Bring({ into, trips, onSave, onOne, onCancel, setDirty, say }) {
     }
     if (!alive.current) return;
     setGroups([...found, ...loose.map((g) => ({ key: uid(), photos: g.photos.map((p) => p.id), place: null, date: g.date }))]);
+    if (all.length) buzz('done');
     if (!all.length) { setTotal(0); setGroups(null); setDirty(false); }
     if (bad) say(`${plural(bad, 'photo')} couldn’t be opened. Try saving ${bad === 1 ? 'it' : 'them'} as JPG first.`);
   };
+  useAwake(total > 0 && !groups);
+  useEffect(() => { if (!into) takeShared().then((f) => { if (alive.current) choose(f); }).catch(console.warn); }, []); // sent from the phone's gallery
   const change = (key, with_) => setGroups((l) => l.map((g) => (g.key === key ? { ...g, ...with_ } : g)));
   /** Puts the photos of one group into another. */
   const join = (from, to) => setGroups((l) => { const g = l.find((x) => x.key === from); return l.filter((x) => x.key !== from).map((x) => (x.key === to ? { ...x, photos: [...x.photos, ...g.photos], date: x.date || g.date } : x)); });

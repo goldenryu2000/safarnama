@@ -12,7 +12,7 @@ export const Pic = ({ m }) => (m.photos[0] ? html`<${Photo} id=${m.photos[0]} />
 function Pull() {
   const ref = useRef(), [up, setUp] = useState(false), parts = () => [ref.current.closest('.panel'), ref.current.closest('.sheet')];
   useEffect(() => {
-    const [panel, sheet] = parts(), moved = () => setUp(panel.scrollTop > sheet.offsetTop * 0.6);
+    const [panel, sheet] = parts(), moved = () => setUp(panel.scrollTop > Math.min(sheet.offsetTop, panel.scrollHeight - panel.clientHeight) * 0.6);
     panel.addEventListener('scroll', moved, { passive: true }); return () => panel.removeEventListener('scroll', moved);
   }, []);
   const slide = () => { const [panel, sheet] = parts(); panel.scrollTo({ top: up ? 0 : sheet.offsetTop, behavior: 'smooth' }); };
@@ -43,7 +43,7 @@ export function Home({ trips, stops, sample, onTrip, onReplay, onBring, onTrips,
     <p>Choose the photos from a trip. Safarnama sorts them into places and puts them on your map.</p>
     <button class="main wide" onClick=${onBring}><${Icon} n="images" />Add your first trip</button>
     <h2>See how it looks</h2><${TripCard} t=${sample} onTrip=${onTrip} /><button class="soft wide" onClick=${() => onReplay(sample.id)}><${Icon} n="play" />Play the example trip</button>
-    <p>Or tap anywhere on the map to learn about it and start there.</p></div></div>`;
+    <p>Or tap anywhere on the map to learn about it and start there.</p></div>${foot}</div>`;
   return html`<div class="sheet view home"><${Pull} />${children}
     <div class="latest"><${TripCard} t=${latest} onTrip=${onTrip} />
       ${latest.stops.length > 1 && html`<button class="soft wide replaybtn" onClick=${() => onReplay(latest.id)}><${Icon} n="play" /><span>Replay this trip</span></button>`}</div>

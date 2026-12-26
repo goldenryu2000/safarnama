@@ -282,10 +282,29 @@ def drafts(p, d):
     write(p); assert p.js("return !document.querySelector('#title')")
 
 def offline(p, d):
-    start(p); p.js('await navigator.serviceWorker.ready'); p.wait("(await (await caches.open('safarnama-5')).keys()).length>35")
+    start(p); p.js('await navigator.serviceWorker.ready'); p.wait("(await (await caches.open((await caches.keys())[0])).keys()).length>35")
     p.server.shutdown(); p.server.server_close()
     p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.empty') && window.safarnamaMap", 30)
     p.click('Four days'); p.wait("[...document.querySelectorAll('.line img')].filter(i=>i.naturalWidth).length>=6")  # the example's photos too
+
+def device(p, d):
+    """What phones offer: vibration, a screen that stays on, the back gesture, gallery sharing; and opening from saved files."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools')); from stamp import stamp
+    assert f"'safarnama-{stamp()}'" in Path(__file__).resolve().parent.parent.joinpath('sw.js').read_text(), 'run tools/stamp.py'
+    p.url = p.url.replace('localhost', '127.0.0.1')  # as on the web: saved files first
+    p.send('Page.addScriptToEvaluateOnNewDocument', source="window.felt=[];navigator.vibrate=x=>felt.push(x);window.locks=0;const q=navigator.wakeLock.request.bind(navigator.wakeLock);navigator.wakeLock.request=async t=>{const l=await q(t);locks++;l.addEventListener('release',()=>locks--);return l}")
+    start(p); p.click('Show more'); p.click('Map', '.sheet'); p.wait("document.querySelector('.panel').scrollTop<5")  # even when the sheet is short
+    p.js('await navigator.serviceWorker.ready'); p.wait("navigator.serviceWorker.controller")
+    p.idle(); p.tap_map(75.79, 26.6); p.wait("document.querySelector('.spot')"); time.sleep(.2)  # nobody goes back in the very instant it appears
+    for kind in ('keyDown', 'keyUp'): p.send('Input.dispatchKeyEvent', type=kind, key='Escape', code='Escape', windowsVirtualKeyCode=27)
+    p.wait("!document.querySelector('.spot')")
+    f = photo(p, d, 'gallery.jpg', 200, (26.24, 73.02, '2025:02:02 09:00:00'))
+    p.js("const b=Uint8Array.from(atob('%s'),c=>c.charCodeAt(0));const t=new DataTransfer();t.items.add(new File([b],'gallery.jpg',{type:'image/jpeg'}));const f=document.createElement('form');f.method='post';f.action='shared';f.enctype='multipart/form-data';const i=document.createElement('input');i.type='file';i.name='photos';i.files=t.files;f.append(i);document.body.append(f);setTimeout(()=>f.submit(),50)" % base64.b64encode(f.read_bytes()).decode())
+    p.wait("document.querySelector('.sorting') && document.querySelector('.sorting').innerText.includes('JODHPUR')", 30); assert not p.js("return caches.has('shared')")
+    p.js("location.hash='#/'"); p.click('Leave', '.ask'); p.wait("document.querySelector('.home')")
+    p.js("location.hash='#/replay/trip-sample'"); p.click('Pause', '.player'); p.wait('locks===0'); p.click('Carry on', '.player'); p.wait('locks===1'); p.wait('felt.includes(22)', 30)
+    p.click('Close', '.player'); p.wait('locks===0')
+    p.server.shutdown(); p.server.server_close(); p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.trip') && window.safarnamaMap", 30)
 
 def learn_online(p, d):
     start(p); p.idle(); p.tap_map(73.71, 24.58); p.click('Show famous places'); p.wait("document.querySelectorAll('.nearby li').length>=3", 25); shot(p, 'learn', 1)
@@ -356,9 +375,9 @@ def smooth(p, d):
     print(f'   smooth: {ms[0]} frames, script per frame median {ms[1]:.1f} ms, 95% under {ms[2]:.1f} ms (software graphics)')
     assert ms[1] < 16, ms
 
-ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, arrange, details, drafts, offline, learn_online, example, smooth]
+ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, arrange, details, drafts, offline, device, learn_online, example, smooth]
 def run(t):
-    began = time.time(); p = Page(390, 844, True) if t in (phone, arrange) else Page()
+    began = time.time(); p = Page(390, 844, True) if t in (phone, arrange, device) else Page()
     with tempfile.TemporaryDirectory() as d:
         try:
             t(p, d); bad = [l for l in p.log if 'EXCEPTION' in l]; assert not bad, bad

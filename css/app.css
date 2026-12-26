@@ -99,7 +99,7 @@ dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}d
 .mapbus{pointer-events:none;z-index:4;transition:opacity .4s}.mapbus.parked{opacity:0!important}.mapbus svg{width:64px;height:39px;display:block;filter:drop-shadow(0 3px 4px #0006)}
 .replaying{grid-template-columns:0 0 minmax(0,1fr)}.replaying :is(.panel,.tabs){visibility:hidden}.replaying .maplibregl-ctrl-top-right{display:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
-.tick{display:flex;gap:14px;align-items:flex-start;cursor:pointer;background:var(--soft);border-radius:var(--r);padding:14px 16px}.tick input{width:26px;height:26px;flex:none;margin:0;accent-color:var(--strong)}.tick b{display:block}
+.tick{display:flex;gap:14px;align-items:flex-start;cursor:pointer;background:var(--soft);border-radius:var(--r);padding:14px 16px}.tick input{width:26px;height:26px;flex:none;margin:0;accent-color:var(--strong)}.tick b{display:block}@supports (-webkit-touch-callout:none){.tick input{width:auto;height:auto}}
 
 .field{display:grid;gap:8px}.wrong{color:var(--strong)!important;font-weight:600}
 .field>input,textarea{width:100%;border:2px solid var(--quiet);border-radius:var(--r);padding:10px 14px;min-height:52px;background:var(--surf)}textarea{resize:vertical;line-height:1.55}

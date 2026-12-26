@@ -49,7 +49,7 @@ function readTiff(v, base) {
 }
 
 function draw(img, w, h, crop) {
-  const c = document.createElement('canvas');
+  const away = typeof document === 'undefined', c = away ? new OffscreenCanvas(w, h) : document.createElement('canvas');
   c.width = w; c.height = h;
   const g = c.getContext('2d');
   g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
@@ -57,11 +57,12 @@ function draw(img, w, h, crop) {
     const s = Math.min(img.width, img.height);
     g.drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, w, h);
   } else g.drawImage(img, 0, 0, w, h);
+  if (away) return c.convertToBlob({ type: 'image/jpeg', quality: 0.86 });
   return new Promise((ok, no) => c.toBlob((b) => (b ? ok(b) : no(new Error('encode'))), 'image/jpeg', 0.86));
 }
 
 /** Turns a picked file into {id, blob, thumb, date?, lat?, lng?}. Throws if the browser can't open it. */
-export async function preparePhoto(file) {
+export async function shrink(file) {
   const info = readExif(await file.slice(0, 256 * 1024).arrayBuffer());
   const img = await createImageBitmap(file, { imageOrientation: 'from-image' });
   const k = Math.min(1, 2048 / Math.max(img.width, img.height));
@@ -69,4 +70,25 @@ export async function preparePhoto(file) {
   const thumb = await draw(img, 360, 360, true);
   img.close();
   return { id: uid(), blob, thumb, ...info };
+}
+
+/** How many photos to work on at once: they are big, and phones have little memory. */
+export const AT_ONCE = (navigator.deviceMemory ?? 4) <= 2 ? 1 : navigator.maxTouchPoints > 0 ? 2 : Math.max(1, Math.min(3, (navigator.hardwareConcurrency ?? 2) - 1));
+let helpers = [], jobs = new Map(), n = 0, rest;
+function helper() {
+  const free = helpers.find((h) => !h.busy); if (free) return free;
+  if (helpers.length >= AT_ONCE) return helpers[n % helpers.length];
+  const h = { busy: 0, worker: new Worker(new URL('./photo-worker.js', import.meta.url), { type: 'module' }) };
+  h.worker.onmessage = ({ data }) => { const j = jobs.get(data.n); jobs.delete(data.n); if (data.photo) j?.ok(data.photo); else j?.no(new Error(data.error)); };
+  h.worker.onerror = () => { helpers = helpers.filter((x) => x !== h); for (const [k, j] of jobs) if (j.h === h) { jobs.delete(k); j.no(new Error('helper')); } };
+  helpers.push(h); return h;
+}
+/** The same as shrink, done by a helper when the browser has them. */
+export async function preparePhoto(file) {
+  if (typeof OffscreenCanvas === 'undefined' || typeof Worker === 'undefined') return shrink(file);
+  clearTimeout(rest);
+  const h = helper(), k = ++n; h.busy++;
+  try { return await new Promise((ok, no) => { jobs.set(k, { ok, no, h }); h.worker.postMessage({ n: k, file }); }); }
+  catch { return shrink(file); } // some browsers open more kinds of photo here than in a helper
+  finally { h.busy--; clearTimeout(rest); rest = setTimeout(() => { if (jobs.size) return; helpers.forEach((x) => x.worker.terminate()); helpers = []; }, 15000); }
 }

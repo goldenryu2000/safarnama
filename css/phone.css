@@ -47,6 +47,7 @@ button:active:not(:disabled),.button:active{transform:scale(.97)}button{transiti
 .at-home:has(.empty){--peek:212px}
 .at-home .sheet,.at-trip .sheet{pointer-events:auto;scroll-snap-align:start;background:var(--surf);border-radius:20px 20px 0 0;padding-top:0;min-height:var(--peek);box-shadow:0 -2px 16px #0003}
 .at-trip .sheet{min-height:100%}
+.at-home .sheet,.at-trip .sheet{padding-bottom:74px} /* the Map button never covers the last thing */
 .pull{display:grid;place-items:center;width:100%;min-height:24px;margin-bottom:-12px;padding:0}.pull::before{content:'';width:38px;height:4px;border-radius:2px;background:var(--quiet);opacity:.55}
 .pull span{display:none}
 .mappill{position:fixed;left:50%;bottom:calc(var(--tabs) + 14px);transform:translateX(-50%);z-index:5;display:inline-flex;background:var(--ink);color:var(--surf);padding:0 18px 0 14px;font-weight:650;font-size:15px;box-shadow:0 4px 16px #0005;animation:pop .2s ease-out}

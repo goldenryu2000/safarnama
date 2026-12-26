@@ -60,6 +60,7 @@ Plain ES modules with no build step. MapLibre GL draws the map on the graphics c
 | `js/story.js` | Reading a safarnama |
 | `js/replay.js` | Replaying travels: stops, photos, controls. The camera and hills are in `js/map.js`; devices that can't keep up get flat land |
 | `css/app.css`, `css/phone.css` | Styles; the second is the phone layout, for screens up to 760 px |
+| `js/device.js` | What phones offer: vibration, screen kept on, back gesture, installing, photos sent from the gallery |
 | `js/map.js` | Map style, pins, groups, taps |
 | `js/store.js` | Saving to the browser |
 | `js/photos.js` | Reads a photo's date and place, makes smaller sizes |
@@ -70,6 +71,8 @@ Plain ES modules with no build step. MapLibre GL draws the map on the graphics c
 | `js/wishes.js` | "Want to go" list and unfinished writing |
 | `js/learn.js` | Nearby places from Wikipedia |
 | `js/share.js`, `js/zip.js` | Sharing one memory, saving and opening copies |
+
+Before publishing, run `tools/stamp.py`: phones open the app from its saved files and only fetch a new version when that name changes.
 
 Tests: `tests/run.py` (needs Google Chrome). Map data: `tools/fetch-osm.py`, then `tools/build-data.py`, then `tools/build-near.py`. Photos of famous places: `tools/build-photos.py`, with chosen files in `tools/pictures.json`.
 After adding or renaming a file, update the list in `sw.js`.

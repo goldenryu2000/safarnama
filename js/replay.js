@@ -2,6 +2,7 @@
 import { html, useEffect, useMemo, useState } from '../vendor/preact-htm.mjs';
 import { Scene } from './scene.js';
 import { Icon, Photo, warm, Word } from './ui.js';
+import { buzz, useAwake } from './device.js';
 import { km, niceDate, plural } from './util.js';
 
 const HOLD = 3600, EACH = 2800; // how long a stop stays, and each of its photos, in ms
@@ -28,7 +29,7 @@ export function Replay({ memories, name, map, busy, onClose, onRead, onPoster })
     map.drive(stops.slice(0, i + 1), trip.signal).then((there) => {
       if (!there) return;
       map.show(stops.slice(0, i + 1));
-      setArrived(i);
+      setArrived(i); buzz('arrive');
     });
     return () => trip.abort();
   }, [i, year, round]);
@@ -43,6 +44,7 @@ export function Replay({ memories, name, map, busy, onClose, onRead, onPoster })
     document.addEventListener('visibilitychange', away); return () => document.removeEventListener('visibilitychange', away);
   }, []);
 
+  useAwake(!paused && !end);
   const again = (y = year) => { setYear(y); setArrived(-1); setI(0); setPaused(false); setRound((r) => r + 1); };
   const jump = (n) => { setArrived(-1); setI(n); };
   const far = Math.round(travelled(Math.min(arrived < i ? i - 1 : i, stops.length - 1)));
