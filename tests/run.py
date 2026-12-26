@@ -53,38 +53,41 @@ def back(p):
     """From a story to the list of trips."""
     p.click('Back', '.detail'); p.click('Trips', '.trip'); p.wait("document.querySelector('.trips')")
 
-def stop(p, name):
-    p.click(name, '.stones'); p.wait(f"document.querySelector('.stones [aria-current]').innerText==='{name}'")
-
+KEPT = "document.querySelector('.kept')?.innerText==='Saved'"
 def finish(p):
-    """Saves from the last stop and closes the arrival card."""
-    stop(p, 'Tips'); p.click('Finish my safarnama'); p.click('Read my safarnama'); p.wait("document.querySelector('.detail') && !document.querySelector('.arrival')")
+    """Leaves the writing page and closes the arrival card."""
+    p.click('Finish my safarnama'); p.click('Read my safarnama'); p.wait("document.querySelector('.detail') && !document.querySelector('.arrival')")
 
 text = 'document.body.innerText'
 
 def write_and_reopen(p, d):
     start(p); p.idle()
-    a = photo(p, d, 'lake.jpg', 210, (24.572, 73.679, '2024:11:03 06:30:00')); b = photo(p, d, 'fort.jpg', 340)
-    write(p)
-    shot(p, 'stop1'); p.files('#photos', a, b)
-    p.wait("document.querySelector('.chosen')?.innerText.includes('Rajasthan')"); p.wait("document.querySelector('.save .main').innerText==='Next stop'"); shot(p, 'stop1b', 1.3)
-    p.click('Next stop'); p.wait("document.querySelector('#date').value==='2024-11-03'"); shot(p, 'stop2', 1.2)
-    p.click('Next stop'); p.wait("document.querySelectorAll('.shots img').length===2"); shot(p, 'stop3', 1.2)
-    p.click('Next stop'); p.type('#title', 'Sunrise on Lake Pichola'); p.type('#story', 'We took the first boat of the day.\n\nनमस्ते झील!'); p.click('The best thing I ate')
-    p.wait("document.activeElement.id==='story' && document.activeElement.value.includes('झील!\\n\\nThe best thing')"); shot(p, 'stop4', 1.2)
-    p.click('Next stop'); p.type('#tips', 'Go before 7 in the morning. The ghats are quiet then.'); shot(p, 'stop5', 1.2)
+    a = photo(p, d, 'lake.jpg', 210, (24.572, 73.679, '2024:11:03 06:30:00')); b = photo(p, d, 'fort.jpg', 340); c = photo(p, d, 'ghat.jpg', 30)
+    write(p); shot(p, 'write1', .8); p.files('#photos', a, b, c)
+    p.wait("document.querySelector('.write .board')?.innerText.toLowerCase().includes('pichola') && document.querySelector('.datebtn').innerText.includes('3 November 2024')")
+    p.wait("document.querySelectorAll('.plates img').length===2 && " + KEPT); shot(p, 'write2', 1.2)
+    p.type('#title', 'Sunrise on Lake Pichola'); p.type('#story', 'We took the first boat of the day.\n\nनमस्ते झील!'); p.click('The best thing I ate')
+    p.wait("document.activeElement.id==='story' && document.activeElement.value.includes('झील!\\n\\nThe best thing')")
+    p.click('Photo 2', '.write'); p.click('Write under this photo'); time.sleep(.2); p.wait("document.activeElement.classList.contains('slim')"); p.send('Input.insertText', text='The old fort.')  # between the two photos
+    p.type('#tips', 'Go before 7 in the morning. The ghats are quiet then.'); p.wait(KEPT); shot(p, 'write3', .5)
     p.click('Finish my safarnama'); p.wait("document.querySelector('.arrival')?.innerText.includes('Rajasthan is now on your map')"); shot(p, 'arrival', 1.2)
     p.click('Read my safarnama'); p.wait("document.querySelector('.detail h1')?.textContent==='Sunrise on Lake Pichola'"); shot(p, 'detail', .5)
     assert p.js("return safarnamaMap.getFeatureState({source:'states',id:'Rajasthan'}).visited")
     p.click('Open photo 1'); p.wait("document.querySelector('.viewer img')?.naturalWidth===1600"); p.click('Close photo')
     p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.detail h1')", 30)
-    p.wait("document.querySelectorAll('.plate img[src]').length===2 && document.querySelector('.detail').innerText.includes('नमस्ते')")
-    # edit: change title, drop a photo
-    p.click('Edit', '.detail'); p.wait("document.querySelector('.editor')"); stop(p, 'Story'); p.wait("document.querySelector('#title').value.includes('Pichola')")
-    p.type('#title', '!'); stop(p, 'Photos'); p.click('Remove photo 2'); p.wait("document.querySelectorAll('.shots img').length===1"); p.click('Save changes')
-    p.wait("document.querySelector('.detail h1')?.textContent.includes('!') && document.querySelectorAll('.plate').length===1")
-    n = p.js("const {allMemories}=await import('/js/store.js');const d=await new Promise(r=>{const q=indexedDB.open('safarnama');q.onsuccess=()=>r(q.result)});const c=s=>new Promise(r=>{const q=d.transaction(s).objectStore(s).count();q.onsuccess=()=>r(q.result)});return [(await allMemories()).length,await c('photos'),await c('thumbs')]")
-    assert n == [1, 1, 1], n
+    p.wait("document.querySelectorAll('.plate img[src]').length===3 && document.querySelector('.detail').innerText.includes('नमस्ते')")
+    order = "return [...document.querySelectorAll('.tale>.para,.tale>.plates')].map(e=>e.className.slice(0,3)).join()"; assert p.js(order) == 'par,par,par,pla,par,pla', p.js(order)
+    # edit: change the title, use another photo as the main one, drop one, change the place
+    p.click('Edit', '.detail'); p.wait("document.querySelector('.write')"); p.wait("document.querySelector('#title').value.includes('Pichola')"); p.type('#title', '!')
+    was = p.js("return document.querySelector('.hero img').src"); p.click('Photo 2', '.write'); p.click('Make it the main photo'); p.wait(f"document.querySelector('.hero img[src]') && document.querySelector('.hero img').src!=='{was}'")
+    p.click('Photo 3', '.write'); p.click('Remove photo'); p.wait("document.querySelectorAll('.plates img').length===1")
+    p.click('Change place', '.write'); p.type('#place', 'udaipur'); p.click('Udaipur', '.found'); p.wait("document.querySelector('.write .board')?.innerText.toLowerCase().includes('udaipur')"); p.click('Done', '.topbar')
+    p.wait("document.querySelector('.detail h1')?.textContent.includes('!') && document.querySelectorAll('.plate').length===2"); assert 'UDAIPUR' in p.js("return document.querySelector('.detail .board').innerText.toUpperCase()"); time.sleep(.4)
+    count = "const {allMemories}=await import('/js/store.js');const d=await new Promise(r=>{const q=indexedDB.open('safarnama');q.onsuccess=()=>r(q.result)});const c=s=>new Promise(r=>{const q=d.transaction(s).objectStore(s).count();q.onsuccess=()=>r(q.result)});return [(await allMemories()).length,await c('photos'),await c('thumbs')]"
+    assert p.js(count) == [1, 2, 2], p.js(count)
+    # putting it back undoes everything, even after it was saved, and leaves no photo behind
+    p.click('Edit', '.detail'); p.type('#title', ' oops'); p.files('#photos', c); p.wait("document.querySelectorAll('.plates img').length===2 && " + KEPT); p.wait("(async()=>true)()"); p.click('Put it back')
+    p.wait("document.querySelector('.detail h1')?.textContent==='Sunrise on Lake Pichola!'"); time.sleep(.4); assert p.js(count) == [1, 2, 2], p.js(count)
     # delete, undo
     p.click('Delete', '.detail'); p.click('Delete', '.ask'); p.wait("document.querySelector('.trips .empty')")
     p.click('Undo'); p.wait("document.querySelector('.tripcard img[src]')")
@@ -94,17 +97,19 @@ def search_and_point(p, d):
     for q, want in [('taj', 'Taj Mahal'), ('bangalore', 'Bengaluru'), ('banaras', 'Varanasi'), ('ooty', 'Udhagamandalam'), ('मुंबई', 'Mumbai'), ('pangong', 'Pangong Tso'), ('goa', 'Goa')]:
         p.js("const i=document.querySelector('#place');i.value='';i.dispatchEvent(new Event('input',{bubbles:true}))"); p.type('#place', q)
         p.wait(f"document.querySelector('.found')?.innerText.includes('{want}')")
+        lefts = p.js("return [...document.querySelectorAll('.found b, .found span')].map((x) => Math.round(x.getBoundingClientRect().left))")
+        assert len(set(lefts)) == 1, f'results not lined up: {lefts}'
     p.js("const i=document.querySelector('#place');i.value='';i.dispatchEvent(new Event('input',{bubbles:true}))")
-    p.click('Next stop'); p.wait("document.querySelector('.wrong')")
     p.type('#place', 'zz'); p.click('Point to it on the map'); p.wait("document.querySelector('.banner')"); shot(p, 'pointing')
     p.tap_map(68, 20); p.wait(f"{text}.includes('outside India')")
-    p.tap_map(77.58, 34.16); p.wait("document.querySelector('.chosen')?.innerText.includes('Ladakh')")
-    p.click('Change', '.chosen'); p.tap_map(77.58, 34.16); p.wait("document.querySelector('.chosen')?.innerText.includes('Ladakh')")  # no button needed beside the map
-    stop(p, 'Story'); p.type('#title', 'Kept while pointing')
-    # leaving with unsaved writing asks first
-    p.click('Leave', '.editor'); p.wait("document.querySelector('.ask')"); p.click('Keep writing')
-    p.wait("!document.querySelector('.ask')"); assert p.js("return document.querySelector('#title').value") == 'Kept while pointing'
-    p.click('Leave', '.editor'); p.click('Leave', '.ask'); p.wait("document.querySelector('.empty')")
+    p.tap_map(77.58, 34.16); p.wait("document.querySelector('.write .board') && !document.querySelector('.where')")
+    p.type('#title', 'Kept while pointing'); p.click('Change place', '.write'); p.tap_map(77.58, 34.16); p.wait("document.querySelector('.write .board') && !document.querySelector('.where')")  # no button needed beside the map
+    assert p.js("return document.querySelector('#title').value") == 'Kept while pointing'
+    # throwing it away asks first, and leaves nothing
+    p.wait(KEPT); p.click('Throw this away'); p.click('Keep writing'); p.wait("!document.querySelector('.ask')"); p.click('Throw this away'); p.click('Throw away', '.ask'); p.wait("document.querySelector('.empty')")
+    assert p.js("const {allMemories}=await import('/js/store.js');return (await allMemories()).length") == 0
+    # choosing a place and changing your mind saves nothing either
+    write(p); p.type('#place', 'munnar'); p.click('Munnar', '.found'); p.wait("document.querySelector('.write')"); p.click('Trips', '.tabs'); p.wait("document.querySelector('.trips .empty')")
 
 def villages(p, d):
     start(p); p.wait("document.querySelector('.empty')")
@@ -124,7 +129,7 @@ def places_and_states(p, d):
       return out''')
     assert not bad, bad
     p.idle(); p.tap_map(79.0, 21.0); p.wait("document.querySelector('.spot h2')?.innerText==='Nagpur'")
-    p.click('Begin a safarnama here'); p.wait("document.querySelector('.chosen')?.innerText.includes('Nagpur')")
+    p.click('Begin a safarnama here'); p.wait("document.querySelector('.write .board')?.innerText.toLowerCase().includes('nagpur')")
 
 ROWS = [['a', 'Udaipur', 24.58, 73.71, 'Rajasthan', '2025-02-01'], ['b', 'Jaipur', 26.91, 75.79, 'Rajasthan', '2025-02-05'], ['c', 'Hampi', 15.335, 76.46, 'Karnataka', '2024-01-02'],
         ['d', 'Leh', 34.15, 77.58, 'Ladakh', '2023-07-07'], ['e', 'Leh again', 34.15, 77.58, 'Ladakh', ''], ['f', 'Ziro', 27.59, 93.83, 'Arunachal Pradesh', '2022-09-25'], ['g', 'Munnar', 10.09, 77.06, 'Kerala', '2022-01-10']]
@@ -141,8 +146,8 @@ def pins_and_groups(p, d):
 
 def copy_and_share(p, d):
     start(p); f = photo(p, d, 'x.jpg', 100)
-    write(p); p.type('#place', 'munnar'); p.click('Munnar', '.found'); stop(p, 'Photos'); p.files('#photos', f); p.wait("document.querySelectorAll('.shots img').length===1")
-    stop(p, 'Story'); p.type('#title', 'Tea <img src=x onerror=alert(1)>/..'); p.type('#story', '<script>bad()</script>'); finish(p)
+    write(p); p.type('#place', 'munnar'); p.click('Munnar', '.found'); p.files('#photos', f); p.wait("document.querySelector('.hero img')")
+    p.type('#title', 'Tea <img src=x onerror=alert(1)>/..'); p.type('#story', '<script>bad()</script>'); finish(p)
     p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d)
     def got(ext):
         for _ in range(100):
@@ -165,11 +170,11 @@ def phone(p, d):
     p.click('Trips', '.tabs'); p.wait("document.querySelector('.trips')"); shot(p, 'phone-list')
     p.click('Rajasthan', '.triplist'); p.wait("document.querySelector('.trip')"); time.sleep(1.5); p.idle(); shot(p, 'phone-trip')
     p.tap_map(75.79, 26.6); time.sleep(.2); assert p.js("return document.querySelector('.panel').scrollTop") == 0  # the map above the sheet can be touched
-    p.js("location.hash='#/trips'"); p.click('Hampi', '.triplist'); p.click('Show more'); p.wait("document.querySelector('.panel').scrollTop>200"); p.click('HAMPI', '.line'); p.wait("document.querySelector('.detail')"); p.click('Edit', '.detail'); p.wait("document.querySelector('.editor')"); shot(p, 'phone-editor', .6); stop(p, 'Photos'); shot(p, 'phone-photos', 1.2)
-    p.click('Leave', '.editor'); p.click('Back', '.detail'); p.click('Map', '.tabs'); p.wait("document.querySelector('.home')"); time.sleep(.5); p.idle(); p.js("safarnamaMap.jumpTo({center:[80,16],zoom:3.6})"); p.idle()
+    p.js("location.hash='#/trips'"); p.click('Hampi', '.triplist'); p.click('Show more'); p.wait("document.querySelector('.panel').scrollTop>200"); p.click('HAMPI', '.line'); p.wait("document.querySelector('.detail')"); p.click('Edit', '.detail'); p.wait("document.querySelector('.write')"); shot(p, 'phone-write', .8); p.type('#story', 'x'); p.wait(KEPT); assert p.js("return document.querySelector('.panel').scrollWidth") <= 390
+    p.click('Done', '.topbar'); p.click('Back', '.detail'); p.click('Map', '.tabs'); p.wait("document.querySelector('.home')"); time.sleep(.5); p.idle(); p.js("safarnamaMap.jumpTo({center:[80,16],zoom:3.6})"); p.idle()
     p.tap_map(82, 21.5); p.wait("document.querySelector('.spot')"); shot(p, 'phone-spot', .8)
     p.wait("document.querySelector('.maplibregl-marker').getBoundingClientRect().bottom <= document.querySelector('.spot').getBoundingClientRect().top + 2", 5)  # the card never hides the spot
-    p.click('Begin a safarnama here'); p.wait("document.querySelector('.chosen')")
+    p.click('Begin a safarnama here'); p.wait("document.querySelector('.write')")
     assert p.js('return document.documentElement.scrollWidth') <= 390
 
 def discover(p, d):
@@ -179,10 +184,26 @@ def discover(p, d):
     p.idle(); p.js("safarnamaMap.jumpTo({center:[76.46,15.6],zoom:6.5})"); p.idle(); shot(p, 'discover-map')
     p.tap_map(76.46, 15.335); p.wait("document.querySelector('.spot h2')?.innerText==='Hampi' && document.querySelector('.spot').innerText.includes('boulders')")
     p.click('Want to go', '.spot'); p.wait("document.querySelector('.wishbtn').innerText.includes('On your')"); shot(p, 'discover-spot')
-    p.click('Discover', '.tabs'); p.wait("document.querySelectorAll('.sign.wish').length===1 && document.querySelectorAll('.sign.idea').length===5"); shot(p, 'discover-list')
-    p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.view') && window.safarnamaMap", 30); p.click('Discover', '.tabs'); p.click('Hampi', '.cards')
-    p.click('Begin a safarnama here'); stop(p, 'When'); p.click('Finish here'); p.click('Read my safarnama')
-    back(p); p.click('Discover', '.tabs'); p.wait("document.querySelectorAll('.sign.idea').length===5 && !document.querySelector('.sign.wish')")
+    p.click('Discover', '.tabs'); p.wait("document.querySelector('.mood h2').innerText.includes('Want to go') && document.querySelector('.shelf').innerText.includes('Hampi')"); shot(p, 'discover-list', .8)
+    missing = p.js("const {MOODS}=await import('/js/moods.js');const {PICTURES}=await import('/js/pictures.js');const {FAMOUS}=await import('/js/famous.js');const all=MOODS.flatMap(m=>m[2]);const out=Object.keys(FAMOUS).filter(n=>all.filter(x=>x===n).length!==1);for(const [n,[f,by,lic,url]] of Object.entries(PICTURES)){if(!FAMOUS[n]||!by||!lic||!url.startsWith('https://commons.wikimedia.org/'))out.push(n);const r=await fetch(`/data/famous/${f}.jpg`,{method:'HEAD'});if(!r.ok)out.push(f)}return out")
+    assert not missing, missing  # every place is on one shelf, and every photo is there with its credit
+    p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.view') && window.safarnamaMap", 30); p.click('Hampi', '.shelf'); p.wait("document.querySelector('.spot .spotpic img')?.naturalWidth>0 && document.querySelector('.spot .credit').innerText.includes('CC')")
+    p.click('Begin a safarnama here'); p.click('Done', '.topbar'); p.click('Read my safarnama')
+    back(p); p.click('Discover', '.tabs'); p.wait("!document.querySelector('.mood h2').innerText.includes('Want to go') && document.querySelectorAll('.passport .stamped').length===1 && document.querySelectorAll('.passport li').length===36")
+    p.click('Karnataka', '.passport'); p.wait("document.querySelector('.state h1')?.textContent==='Karnataka' && document.querySelectorAll('.wall li').length>=5 && document.querySelector('.state .stops').innerText.includes('Hampi')"); shot(p, 'state', .8)
+    p.click('Hampi', '.stops'); p.wait("document.querySelector('.detail h1')?.textContent==='Hampi'")
+
+def example(p, d):
+    """The example trip can be opened, read and played, and never ends up in the journal."""
+    start(p); p.click('Four days around Jibhi'); p.wait("document.querySelectorAll('.line>li').length===4 && document.querySelector('.example')"); assert not p.js("return /Rename|Delete|Move a stop/.test(document.querySelector('.trip').innerText)")
+    p.click('JIBHI', '.line'); p.wait("document.querySelectorAll('.plate img[src]').length===3 && document.querySelector('.credit').innerText.includes('CC BY-SA')"); assert not p.js("return /Edit|Delete/.test(document.querySelector('.detail').innerText)")
+    p.click('Back', '.detail'); p.send('Browser.setDownloadBehavior', behavior='allow', downloadPath=d); p.click('Picture', '.trip')
+    for _ in range(100):
+        got = list(Path(d).glob('*.jpg'))
+        if got: break
+        time.sleep(.1)
+    time.sleep(.3); assert got[0].stat().st_size > 60000; p.click('Trips', '.trip'); p.wait("document.querySelector('.empty')")
+    assert p.js("const {loadAll}=await import('/js/store.js');const a=await loadAll();return a.stops.length+a.trips.length") == 0
 
 TRIP = [['a', 'Jaipur', 26.91, 75.79, 'Rajasthan', '2024-02-01'], ['b', 'Agra', 27.18, 78.01, 'Uttar Pradesh', '2024-02-04'], ['c', 'Hampi', 15.335, 76.46, 'Karnataka', '2025-01-10'], ['z', 'Someday', 10.09, 77.06, 'Kerala', '']]
 LIT = "return safarnamaMap.getSource('states')&&%s.filter(s=>safarnamaMap.getFeatureState({source:'states',id:s}).visited).length" % "['Rajasthan','Uttar Pradesh','Karnataka','Kerala']"
@@ -190,22 +211,23 @@ LIT = "return safarnamaMap.getSource('states')&&%s.filter(s=>safarnamaMap.getFea
 def replay(p, d):
     start(p); put(p, *TRIP); p.idle(); assert p.js(LIT) == 4
     assert p.js("return (await safarnamaMap.getSource('trips').getData()).features.length") == 1  # Jaipur and Agra are one trip, Hampi is not
-    p.click('Replay all my travels'); p.wait("document.querySelector('.halt')?.innerText.includes('Jaipur')"); assert p.js(LIT) == 1
+    p.click('Replay all my travels'); p.click('Pause', '.player'); p.wait("document.querySelector('.halt')?.textContent.includes('Jaipur')"); assert p.js(LIT) == 1 and p.js("return document.querySelectorAll('.tally').length") == 1; p.click('Carry on', '.player')
     p.wait("document.querySelector('.onway')?.innerText.includes('Agra') && document.querySelector('.mapbus')"); p.click('Pause', '.player'); shot(p, 'replay-drive')
-    p.wait("document.querySelector('.halt')?.innerText.includes('Agra')"); assert p.js(LIT) == 2; shot(p, 'replay-stop'); time.sleep(4); assert 'Agra' in p.js("return document.querySelector('.halt').innerText")
+    p.wait("document.querySelector('.halt')?.textContent.includes('Agra')"); assert p.js(LIT) == 2; shot(p, 'replay-stop'); time.sleep(4); assert 'Agra' in p.js("return document.querySelector('.halt').textContent")
     p.click('Next stop', '.player'); p.click('Carry on', '.player'); p.wait("document.querySelector('.finale')", 15); assert p.js(LIT) == 3
     got = p.js("return document.querySelector('.finale').innerText"); assert '1,5' in got and '3' in got, got; time.sleep(1.3); shot(p, 'replay-end')
     p.click('2024', '.years'); p.wait("document.querySelector('.tally')?.innerText.includes('of 2')"); p.click('Next stop', '.player'); p.click('Previous stop', '.player')
-    p.wait("document.querySelector('.halt')?.innerText.includes('Jaipur')"); p.click('Close', '.player')
+    p.wait("document.querySelector('.halt')?.textContent.includes('Jaipur')"); p.click('Close', '.player')
     p.wait("!document.querySelector('.replay') && !document.querySelector('.mapbus')"); time.sleep(.3); assert p.js(LIT) == 4
     p.click('Trips', '.tabs'); p.click('Rajasthan to Uttar Pradesh'); p.click('Replay', '.trip'); p.wait("document.querySelector('.tally')?.innerText.includes('of 2')"); p.click('Close', '.player'); p.wait("document.querySelector('.trip')")
 
 def reading(p, d):
     start(p); put(p, *TRIP)
     pics = [str(photo(p, d, f'{h}.jpg', h)) for h in (200, 340, 20, 120)]
-    p.click('Trips', '.tabs'); p.click('Rajasthan to'); p.click('AGRA', '.line'); p.click('Edit', '.detail'); stop(p, 'Photos'); p.files('#photos', *pics); p.wait("document.querySelectorAll('.shots img').length===4")
-    stop(p, 'Story'); p.type('#story', 'The boulders looked as if giants had been playing with them and then gone home for lunch.\n\nWe crossed the river in a round boat, turning slowly the whole way.\n\nAt sunset the whole valley went quiet.')
-    p.click('Save changes'); p.wait("document.querySelectorAll('.plate img[src]').length===4 && document.querySelectorAll('.para').length===3")
+    p.click('Trips', '.tabs'); p.click('Rajasthan to'); p.click('AGRA', '.line'); p.click('Edit', '.detail'); p.wait("document.querySelector('.write')"); p.files('#photos', *pics); p.wait("document.querySelectorAll('.plates img').length===3")
+    p.type('#story', 'The boulders looked as if giants had been playing with them and then gone home for lunch.\n\nWe crossed the river in a round boat, turning slowly the whole way.\n\nAt sunset the whole valley went quiet.')
+    p.wait(KEPT); p.click('Done', '.topbar'); p.js("const {loadAll,saveMany}=await import('/js/store.js');const m=(await loadAll()).stops.find(x=>x.id==='b');delete m.parts;await saveMany([m])"); p.send('Page.reload'); time.sleep(.5)  # as stories were kept before they had an order
+    p.wait("document.querySelectorAll('.plate img[src]').length===4 && document.querySelectorAll('.para').length===3")
     order = p.js("return [...document.querySelectorAll('.tale>.para,.tale>.plates')].map(e=>e.className[0]+e.className[1]+e.className[2]).join()"); assert order == 'par,pla,par,pla,par,pla', order
     time.sleep(1.3); shot(p, 'story-top'); p.js("document.querySelector('.panel').scrollTo(0,620)"); shot(p, 'story-mid', .3); p.js("document.querySelector('.panel').scrollTo(0,99999)"); shot(p, 'story-end', .3)
     p.click('The stop before'); p.wait("document.querySelector('.detail h1').textContent==='Jaipur' && document.querySelector('.panel').scrollTop===0"); p.click('Next stop', '.stops'); p.wait("document.querySelector('.detail h1').textContent==='Agra'")
@@ -214,17 +236,18 @@ def reading(p, d):
     p.click('Replay this trip'); p.wait("document.querySelector('.halt')"); shot(p, 'replay-phone')
 
 def drafts(p, d):
-    start(p); write(p); p.type('#place', 'munnar'); p.click('Munnar', '.found'); stop(p, 'Story'); p.type('#title', 'Half a story'); p.type('#story', 'It began to rain'); time.sleep(.3)
-    # The browser dies: nothing gets a chance to ask or tidy up.
-    p.send('Page.navigate', url='about:blank'); time.sleep(.5)
-    p.open(); p.wait("document.querySelector('.tips')?.innerText.includes('Half a story')", 30); p.click('Continue')
-    p.wait("document.querySelector('#story').value==='It began to rain'"); finish(p)
-    p.wait("document.querySelector('.detail h1')?.textContent==='Half a story'"); back(p); p.click('Map', '.tabs'); p.wait("document.querySelector('.tripcard') && !document.querySelector('.home .tips')")
-    write(p); p.type('#place', 'hampi'); p.click('Hampi', '.found'); stop(p, 'Story'); p.wait("document.querySelector('#title').value===''"); p.type('#title', 'x'); p.click('Leave', '.editor'); p.click('Leave', '.ask')
-    p.wait("document.querySelector('.tripcard') && !document.querySelector('.home .tips')")
+    """Writing is saved a moment after it is typed, so a browser that dies loses nothing."""
+    start(p); write(p); p.type('#place', 'munnar'); p.click('Munnar', '.found'); p.type('#title', 'Half a story'); p.type('#story', 'It began to rain'); time.sleep(.6)
+    p.send('Page.navigate', url='about:blank'); time.sleep(.5)  # nothing gets a chance to ask or tidy up
+    p.open(); p.wait("document.querySelector('.tripcard')?.innerText.includes('Half a story')", 30); p.click('Half a story'); p.click('Half a story', '.line'); p.wait("document.querySelector('.para')?.innerText==='It began to rain'")
+    # writing left behind by an earlier version of the app is still offered
+    p.js("localStorage.setItem('safarnama.draft', JSON.stringify({step:3,place:{name:'Hampi',state:'Karnataka',lat:15.335,lng:76.46},f:{title:'Old draft',date:'2024-01-02',story:'From before',tips:''},photos:0}))")
+    p.js("location.hash='#/'"); p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.home .tips')?.innerText.includes('Old draft')", 30); p.click('Continue'); p.wait("document.querySelector('#story')?.value==='From before' && " + KEPT)
+    finish(p); p.wait("document.querySelector('.detail h1')?.textContent==='Old draft'"); assert p.js("return localStorage.getItem('safarnama.draft')") is None
+    write(p); assert p.js("return !document.querySelector('#title')")
 
 def offline(p, d):
-    start(p); p.js('await navigator.serviceWorker.ready'); p.wait("(await (await caches.open('safarnama-2')).keys()).length>25")
+    start(p); p.js('await navigator.serviceWorker.ready'); p.wait("(await (await caches.open('safarnama-3')).keys()).length>35")
     p.server.shutdown(); p.server.server_close()
     p.send('Page.reload'); time.sleep(.5); p.wait("document.querySelector('.empty') && window.safarnamaMap", 30)
 
@@ -289,7 +312,7 @@ def smooth(p, d):
     print(f'   smooth: {ms[0]} frames, script per frame median {ms[1]:.1f} ms, 95% under {ms[2]:.1f} ms (software graphics)')
     assert ms[1] < 16, ms
 
-ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, drafts, offline, learn_online, smooth]
+ALL = [write_and_reopen, villages, reading, replay, search_and_point, places_and_states, pins_and_groups, copy_and_share, phone, discover, bring, trips, colours, drafts, offline, learn_online, example, smooth]
 def run(t):
     began = time.time(); p = Page(390, 844, True) if t is phone else Page()
     with tempfile.TemporaryDirectory() as d:

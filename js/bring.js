@@ -5,7 +5,7 @@ import { PlaceSearch } from './finder.js';
 import { preparePhoto } from './photos.js';
 import { nameAt } from './places.js';
 import { dateRange, newTrip, sortIntoStops } from './trips.js';
-import { Icon } from './ui.js';
+import { Bus, Icon } from './ui.js';
 import { km, niceDate, plural, uid } from './util.js';
 
 const middle = (list) => [...list].sort((a, b) => a - b)[Math.floor(list.length / 2)];
@@ -56,8 +56,8 @@ export function Bring({ into, trips, onSave, onOne, onCancel, setDirty, say }) {
     <details><summary>On a phone? Keep the location switched on</summary><p>iPhone: while choosing photos, tap Options and turn on Location. Android: if places are missing, choose the photos from the Files app instead. If your phone still hides the place, we sort by day and you tell us where.</p></details>
     <button class="soft wide" onClick=${onOne}><${Icon} n="pen-nib" />Write about one place instead</button></div>`;
 
-  if (!groups) return html`<div class="sheet view bring"><h1>Looking through your photos</h1><p role="status">Photo ${Math.min(read + 1, total)} of ${total}</p>
-    <div class="bar"><i style=${`width:${(read / total) * 100}%`}></i></div><button class="soft wide" onClick=${onCancel}>Cancel</button></div>`;
+  if (!groups) return html`<div class="sheet view bring"><h1>Looking through your photos</h1><div class="pile" aria-hidden="true">${[...photos.current.values()].slice(-6).map((p, i) => html`<img key=${p.id} src=${p.url} alt="" style=${`--turn:${((parseInt(p.id.slice(0, 2), 16) % 17) - 8)}deg`} />`)}</div>
+    <div class="way" aria-hidden="true"><${Bus} style=${`left:${(read / total) * 100}%`} /></div><p role="status">Photo ${Math.min(read + 1, total)} of ${total}</p><button class="soft wide" onClick=${onCancel}>Cancel</button></div>`;
 
   const kept = groups.filter((g) => !g.out), placed = kept.filter((g) => g.place), lost = kept.filter((g) => !g.place), count = (l) => l.reduce((n, g) => n + g.photos.length, 0);
   const save = async () => {

@@ -30,8 +30,10 @@ export async function loadAll() {
   const all = await records();
   return { stops: all.filter((r) => r.kind !== 'trip'), trips: all.filter((r) => r.kind === 'trip') };
 }
-export const getThumb = (id) => tx('readonly', (s) => s.thumbs.get(id)).then((r) => r?.blob);
-export const getPhoto = (id) => tx('readonly', (s) => s.photos.get(id)).then((r) => r?.blob);
+// The example trip's photos come with the app.
+const sample = (id, end) => fetch(`data/sample/${id.slice(7)}${end}.jpg`).then((r) => (r.ok ? r.blob() : undefined));
+export const getThumb = (id) => (id.startsWith('sample-') ? sample(id, '-small') : tx('readonly', (s) => s.thumbs.get(id)).then((r) => r?.blob));
+export const getPhoto = (id) => (id.startsWith('sample-') ? sample(id, '') : tx('readonly', (s) => s.photos.get(id)).then((r) => r?.blob));
 
 /** photos: [{id, blob, thumb}] to add; dropped: photo ids to delete. */
 export const saveMemory = (memory, photos = [], dropped = []) => saveMany([memory], photos, dropped);
@@ -45,6 +47,8 @@ export const saveMany = (memories, photos = [], dropped = []) =>
     for (const id of dropped) { s.photos.delete(id); s.thumbs.delete(id); }
     for (const m of memories) s.memories.put(m);
   });
+
+export const dropPhotos = (ids) => tx('readwrite', (s) => { for (const id of ids) { s.photos.delete(id); s.thumbs.delete(id); } });
 
 /** Deletes records (stops or trips) and the photos of the stops among them. */
 export const removeMany = (list) =>

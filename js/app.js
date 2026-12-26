@@ -1,23 +1,27 @@
 import { html, render, useEffect, useLayoutEffect, useMemo, useRef, useState } from '../vendor/preact-htm.mjs';
 import { Bring } from './bring.js';
-import { Discover, Learn } from './discover.js';
+import { Credit, Discover, Learn, Picture, StatePage } from './discover.js';
+import { FACTS } from './facts.js';
 import { Draft, Home, StopCard, Trip, Trips } from './home.js';
-import { Arrival, Journey } from './journey.js';
 import { createMap } from './map.js';
 import { describe, famousPlaces, loadPlaces } from './places.js';
 import { Replay } from './replay.js';
-import { Settings } from './settings.js';
+import { SAMPLE_ID, SAMPLE_STOPS, SAMPLE_TRIP } from './sample.js';
+import { PICTURES } from './pictures.js';
+import { sharePoster } from './poster.js';
+import { lastCopy, Settings } from './settings.js';
 import { restoreCopy, saveCopy, shareMemory, shareTrip } from './share.js';
 import * as store from './store.js';
 import { Story } from './story.js';
 import { loadLook, paint, saveLook, themeOf } from './themes.js';
 import { buildTrips, newTrip, settle } from './trips.js';
-import { Dialog, forget, Icon, shownPhotos } from './ui.js';
+import { Dialog, forget, Icon, Name, shownPhotos } from './ui.js';
 import { inOrder, km, localDay, plural } from './util.js';
 import { clearDraft, loadDraft, loadWishes, same, saveWishes } from './wishes.js';
+import { Arrival, Write } from './write.js';
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
-const route = () => { const [name = '', id] = location.hash.replace(/^#\/?/, '').split('/'); return { name: name === 'list' ? 'trips' : name, id }; };
+const route = () => { const [name = '', id] = location.hash.replace(/^#\/?/, '').split('/'); return { name: name === 'list' ? 'trips' : name, id: id && decodeURIComponent(id) }; };
 const byDate = (a, b) => b.date.localeCompare(a.date) || b.created - a.created;
 const WRITING = ['new', 'edit'], BUSY = [...WRITING, 'bring'];
 
@@ -43,6 +47,7 @@ function App() {
   const [wishes, setWishesState] = useState(loadWishes);
   // A draft left behind by a closed browser: reopen it at once if the form was open, otherwise offer it.
   const [draft, setDraft] = useState(loadDraft), [resume, setResume] = useState(() => WRITING.includes(route().name));
+  const [away, setAway] = useState(false), [turn, setTurn] = useState(0), [later, setLater] = useState(() => localStorage.getItem('safarnama.later') ?? '');
   const [busy, setBusy] = useState(false), [broken, setBroken] = useState(false), [arrival, setArrival] = useState(null);
   const mapEl = useRef(), map = useRef(), dirty = useRef(false), mapTap = useRef(null), panel = useRef(), card = useRef(), live = useRef({}), timer = useRef(), here = useRef(at), themeRef = useRef(look.theme);
 
@@ -85,19 +90,19 @@ function App() {
 
   useEffect(() => {
     reload().catch(() => setBroken(true));
-    createMap(mapEl.current, themeRef.current, { onPin: (id) => live.current.pin(id), onGroup: (ids) => live.current.group(ids), onPlace: (p) => live.current.place(p), onTap: (...a) => live.current.tap(...a) })
-      .then(async (m) => { map.current = m; window.safarnamaMap = m.map; await loadPlaces(m.states); m.showFamous(famousPlaces()); setReady(true); })
-      .catch((e) => { console.error(e); setBroken(true); });
+    createMap(mapEl.current, themeRef.current, { onPin: (id) => live.current.pin(id), onGroup: (ids) => live.current.group(ids), onPlace: (p) => live.current.place(p), onTap: (...a) => live.current.tap(...a), onAway: setAway })
+      .then(async (m) => { map.current = m; window.safarnamaMap = m.map; await loadPlaces(m.states); m.showFamous(famousPlaces()); setReady(true); const s = document.getElementById('splash'); s?.classList.add('gone'); setTimeout(() => s?.remove(), 1200); })
+      .catch((e) => { console.error(e); document.getElementById('splash')?.remove(); setBroken(true); });
     const moved = async () => {
       const next = route(), from = here.current;
       if (dirty.current && (next.name !== from.name || next.id !== from.id)) {
         const url = location.hash;
         history.replaceState(null, '', `#/${from.name}${from.id ? `/${from.id}` : ''}`);
-        if (!(await confirm({ title: 'Leave without saving?', text: from.name === 'bring' ? 'The photos you chose won’t be added.' : 'What you wrote here will be lost.', yes: 'Leave', no: from.name === 'bring' ? 'Keep going' : 'Keep writing' }))) return;
-        dirty.current = false; if (WRITING.includes(from.name)) dropDraft(); history.replaceState(null, '', url);
+        if (!(await confirm({ title: 'Leave without saving?', text: from.name === 'bring' ? 'The photos you chose won’t be added.' : 'Your last changes couldn’t be saved, and will be lost.', yes: 'Leave', no: 'Keep going' }))) return;
+        dirty.current = false; history.replaceState(null, '', url);
       }
       live.current.picking?.(null); setPicking(null);
-      here.current = next; setAt(next);
+      here.current = next; setAt(next); if (next.name !== from.name) setTurn((n) => n + 1);
     };
     const leaving = (e) => { if (dirty.current) e.preventDefault(); };
     addEventListener('hashchange', moved); addEventListener('beforeunload', leaving);
@@ -105,17 +110,17 @@ function App() {
   }, []);
 
   const trips = useMemo(() => buildTrips(memories ?? [], records), [memories, records]);
-  const open = memories?.find((m) => m.id === at.id);
-  const trip = trips.find((t) => t.id === (at.name === 'm' ? open?.trip : at.id));
+  const open = memories?.find((m) => m.id === at.id) ?? (at.name === 'm' ? SAMPLE_STOPS.find((m) => m.id === at.id) : undefined);
+  const wanted = at.name === 'm' ? open?.trip : at.id, sample = wanted === SAMPLE_ID, trip = sample ? SAMPLE_TRIP : trips.find((t) => t.id === wanted);
   const replayStops = at.name === 'replay' && memories ? (at.id ? trip?.stops.filter((m) => m.date) ?? [] : inOrder(memories)) : [];
   const replaying = ready && replayStops.length > 1;
   const onTrip = ready && trip && ['trip', 'm'].includes(at.name) ? trip : null;
   // Stories and trips wear the colours of their place; everything else wears the person's own.
-  const local = !onTrip || !look.places ? null : at.name === 'm' ? themeOf(open.state) : new Set(onTrip.states.map(themeOf)).size === 1 ? themeOf(onTrip.states[0]) : null;
+  const local = look.places && at.name === 'state' ? themeOf(at.id) : !onTrip || !look.places ? null : at.name === 'm' ? themeOf(open.state) : new Set(onTrip.states.map(themeOf)).size === 1 ? themeOf(onTrip.states[0]) : null;
   const theme = local ?? look.theme;
   themeRef.current = theme;
   useLayoutEffect(() => { paint(theme); if (ready) map.current.recolour(theme); }, [theme, ready]);
-  useEffect(() => { if (!ready || !memories || replaying) return; map.current.show(onTrip ? onTrip.stops : memories, memories); if (!onTrip) { map.current.closeTrip(); map.current.showTrips(trips); } }, [ready, memories, trips, onTrip, replaying]);
+  useEffect(() => { if (!ready || !memories || replaying) return; map.current.show(onTrip ? onTrip.stops : memories, onTrip === SAMPLE_TRIP ? SAMPLE_STOPS : memories); if (!onTrip) { map.current.closeTrip(); map.current.showTrips(trips); } }, [ready, memories, trips, onTrip, replaying]);
   useEffect(() => { if (onTrip && at.name === 'trip') map.current.openTrip(onTrip.stops); }, [onTrip, at.name]);
   useEffect(() => { if (ready && open && at.name === 'm') map.current.goTo(open.lat, open.lng); }, [ready, at, !!open]);
   const homed = useRef(false);
@@ -125,7 +130,6 @@ function App() {
   useEffect(() => { if (!ready) return; if (BUSY.includes(at.name)) return; const on = !at.name && spot; map.current.mark(on || null); if (on) map.current.uncover(on, card.current); }, [ready, spot, at]);
   useLayoutEffect(() => { panel.current?.scrollTo(0, 0); }, [at]); // before it is drawn, so nothing jumps under a finger
   useEffect(() => { if (at.name) setSpot(null); setGroup(null); if (at.name !== 'discover') setAsk0(''); }, [at]);
-  useEffect(() => { if (ready && open && at.name === 'm') map.current.goTo(open.lat, open.lng); }, [ready, at, !!open]);
 
   const bring = (t = null) => { setInto(t); go('bring'); };
   const add = (place, t = null) => { setInto(t); setResume(false); setSeed(place?.state ? place : null); if (!place?.state) map.current?.mark(null); go('new'); };
@@ -151,19 +155,29 @@ function App() {
     await reload(); go(`trip/${from.stops.length === 1 ? to : from.id}`);
     say(`${m.place} moved.`);
   };
-  const save = async (m, photos, dropped) => {
-    m.trip = memories.find((x) => x.id === m.id)?.trip ?? (into && trips.some((t) => t.id === into.id) ? into.id : undefined);
-    try { await store.saveMemory(m, photos, dropped); }
-    catch (e) { return unsaved(e); }
-    const isEdit = memories.some((x) => x.id === m.id), isNew = !memories.some((x) => x.state === m.state && x.id !== m.id);
-    const before = memories.find((x) => m.date && x.date && x.date <= m.date); // newest first
-    dirty.current = false; store.keepSafe(); forget(dropped); dropDraft();
-    visited([m]);
-    await reload(); go(`m/${m.id}`);
-    if (isEdit) say('Changes saved.');
-    else setArrival({ m, isNew, count: new Set([...memories, m].map((x) => x.state)).size, from: before?.place, distance: before ? km(before.lat, before.lng, m.lat, m.lng) : 0 });
+  /** Saves what is being written, as it is written. The screen stays as it is until the person is done. */
+  const keep = async (m, photos) => {
+    const trip = m.trip ?? memories.find((x) => x.id === m.id)?.trip ?? (into && trips.some((t) => t.id === into.id) ? into.id : undefined);
+    try { await store.saveMemory({ ...m, ...(trip && { trip }) }, photos); }
+    catch (e) { if (!dirty.current) unsaved(e); dirty.current = true; return false; }
+    dirty.current = false; store.keepSafe(); dropDraft();
+    if (here.current.name === 'new' && route().name === 'new') { history.replaceState(null, '', `#/edit/${m.id}`); here.current = { name: 'edit', id: m.id }; } // reopening the app comes back here
     return true;
   };
+  const closed = async (gone) => { if (gone.length) await store.dropPhotos(gone); forget(gone); await reload(); };
+  const finish = async (m, first) => {
+    const isNew = !memories.some((x) => x.state === m.state && x.id !== m.id);
+    const before = memories.find((x) => m.date && x.date && x.date <= m.date); // newest first
+    visited([m]);
+    await reload(); go(`m/${m.id}`);
+    if (first) setArrival({ m, isNew, count: new Set([...memories, m].map((x) => x.state)).size, from: before?.place, distance: before ? km(before.lat, before.lng, m.lat, m.lng) : 0 });
+  };
+  const throwAway = async (m) => {
+    if (!m) return go(into ? `trip/${into.id}` : '');
+    if (!(await confirm({ title: 'Throw this away?', text: `${m.title}${m.photos.length ? ` and its ${plural(m.photos.length, 'photo')}` : ''} will be deleted.`, yes: 'Throw away', no: 'Keep writing' }))) return;
+    await store.removeMany([m]); go(into ? `trip/${into.id}` : ''); await reload();
+  };
+  const poster = (t) => working(async () => { if (await sharePoster(t) === 'saved') say('Picture saved in your Downloads.'); }, 'The picture couldn’t be made. Please try again.');
   /** Deletes stops of one trip, and the trip itself when none are left. */
   const remove = async (list, title, done) => {
     const t = trips.find((x) => x.id === list[0].trip), all = list.length === t.stops.length, n = list.reduce((s, m) => s + m.photos.length, 0);
@@ -175,10 +189,14 @@ function App() {
   const working = async (job, sorry) => { setBusy(true); try { await job(); } catch (e) { console.error(e); say(sorry); } setBusy(false); };
 
   if (broken) return html`<div class="broken"><h1>Safarnama couldn’t start</h1><p>Close this tab and open it again. If you are in a private window, use a normal one: private windows can’t keep a journal.</p></div>`;
-  const view = at.name === 'm' && open && trip ? 'story' : at.name === 'trip' && trip ? 'trip' : at.name === 'new' || (at.name === 'edit' && open) ? 'editor' : ['trips', 'discover', 'settings', 'bring'].includes(at.name) ? at.name : 'home';
-  const tab = { story: 'trips', trip: 'trips', settings: '' }[view] ?? view;
+  const view = at.name === 'm' && open && trip ? 'story' : at.name === 'trip' && trip ? 'trip' : at.name === 'new' || (at.name === 'edit' && open) ? 'editor' : at.name === 'state' && FACTS[at.id] ? 'state' : ['trips', 'discover', 'settings', 'bring'].includes(at.name) ? at.name : 'home';
+  const tab = { story: 'trips', trip: 'trips', state: 'discover', settings: '' }[view] ?? view;
+  const toState = (s) => go(`state/${encodeURIComponent(s)}`);
+  const copy = () => working(async () => { await saveCopy(); localStorage.setItem('safarnama.copied', localDay()); say('Copy saved in your Downloads. Keep it somewhere safe.'); }, 'The copy couldn’t be saved. Please try again.');
+  // Once there is something to lose, offer a copy: a week after the last one if anything is newer, and never within a week of "Later".
+  const weekAgo = localDay(new Date(Date.now() - 7 * 864e5)), unsafe = memories?.length > 2 && later <= weekAgo && lastCopy() <= weekAgo && memories.some((m) => localDay(new Date(m.created)) >= lastCopy());
   const lookAt = (p) => { lookHere(p); map.current.goTo(p.lat, p.lng); };
-  const nav = html`<nav class="tabs" aria-label="Main"><b class="brand">Safarnama</b>
+  const nav = html`<nav class="tabs" aria-label="Main"><button class="brand" aria-label="Safarnama, go to the map" onMouseEnter=${() => setTurn((n) => n + 1)} onClick=${() => { setSpot(null); go(''); }}><${Name} turn=${turn} small /></button>
     ${[['home', '', 'map', 'Map'], ['trips', 'trips', 'trips', 'Trips']].map(([k, to, icon, label]) => html`<button aria-current=${tab === k ? 'page' : undefined} onClick=${() => { setSpot(null); go(to); }}><${Icon} n=${icon} />${label}</button>`)}
     <button class="main add" onClick=${() => bring()}><${Icon} n="plus" />Add</button>
     <button aria-current=${tab === 'discover' ? 'page' : undefined} onClick=${() => go('discover')}><${Icon} n="compass" />Discover</button>
@@ -187,33 +205,35 @@ function App() {
     ${nav}
     <div class="stage">
       <div class="map" ref=${mapEl} role="region" aria-label="Map of India"></div>
-      ${!picking && !replaying && html`<div class="corner"><button class="round phone" aria-label="Settings" onClick=${() => go('settings')}><${Icon} n="gear" /></button><button class="soft" onClick=${() => map.current?.home()}>See all India</button></div>`}
-      ${replaying && html`<${Replay} key=${at.id ?? 'all'} name=${at.id ? trip.name : undefined} memories=${replayStops} map=${map.current} onClose=${() => go(at.id ? `trip/${at.id}` : '')} onRead=${(id) => go(`m/${id}`)} />`}
+      ${!picking && !replaying && html`<div class="corner"><button class="round phone" aria-label="Settings" onClick=${() => go('settings')}><${Icon} n="gear" /></button>${away && html`<button class="soft" onClick=${() => map.current?.home()}>See all India</button>`}</div>`}
+      ${replaying && html`<${Replay} key=${at.id ?? 'all'} name=${at.id ? trip.name : undefined} memories=${replayStops} map=${map.current} busy=${busy} onPoster=${poster} onClose=${() => go(at.id ? `trip/${at.id}` : '')} onRead=${(id) => go(`m/${id}`)} />`}
       ${picking && html`<div class="banner" role="status"><b>Tap the place on the map</b><button class="soft" onClick=${() => endPick(null)}>Cancel</button></div>`}
     </div>
     <main class="panel" ref=${panel}>
-      ${!memories || !ready ? html`<div class="sheet view home"><h1>Safarnama</h1><p>Opening your map…</p></div>`
-      : view === 'story' ? html`<${Story} key=${open.id} m=${open} trip=${trip} onOpen=${(id, e) => go(`m/${id}`, e)} onReplay=${() => go(`replay/${trip.id}`)} busy=${busy} onBack=${() => go(`trip/${trip.id}`)} onEdit=${() => go(`edit/${open.id}`)} onDelete=${() => remove([open], open.title, 'Stop deleted.')}
-          onShare=${() => working(async () => { if (await shareMemory(open) === 'saved') say('Saved as a page in your Downloads. Send that file to anyone.'); }, 'That couldn’t be shared. Please try again.')}><${Learn} name=${open.place} state=${open.state} lat=${open.lat} lng=${open.lng} /></${Story}>`
-      : view === 'trip' ? html`<${Trip} key=${trip.id} t=${trip} trips=${trips} busy=${busy} onBack=${() => go('trips')} onOpen=${(id, e) => go(`m/${id}`, e)} onReplay=${(id) => go(`replay/${id}`)} onRename=${(v) => rename(trip, v)} onAdd=${() => bring(trip)} onMove=${move} onDelete=${() => remove(trip.stops, trip.name, 'Trip deleted.')}
+      ${!memories || !ready ? html`<div class="sheet view opening-map"><${Name} /><p>Opening your map…</p></div>`
+      : view === 'story' ? html`<${Story} key=${open.id} m=${open} trip=${trip} sample=${sample} onOpen=${(id, e) => go(`m/${id}`, e)} onReplay=${() => go(`replay/${trip.id}`)} busy=${busy} onBack=${() => go(`trip/${trip.id}`)} onEdit=${() => go(`edit/${open.id}`)} onDelete=${() => remove([open], open.title, 'Stop deleted.')}
+          onShare=${() => working(async () => { if (await shareMemory(open) === 'saved') say('Saved as a page in your Downloads. Send that file to anyone.'); }, 'That couldn’t be shared. Please try again.')}><${Learn} name=${open.place} state=${open.state} lat=${open.lat} lng=${open.lng} onState=${toState} /></${Story}>`
+      : view === 'trip' ? html`<${Trip} key=${trip.id} t=${trip} trips=${trips} sample=${sample} onPoster=${poster} busy=${busy} onBack=${() => go(sample ? '' : 'trips')} onOpen=${(id, e) => go(`m/${id}`, e)} onReplay=${(id) => go(`replay/${id}`)} onRename=${(v) => rename(trip, v)} onAdd=${() => bring(sample ? null : trip)} onMove=${move} onDelete=${() => remove(trip.stops, trip.name, 'Trip deleted.')}
           onShare=${() => working(async () => { if (await shareTrip(trip) === 'saved') say('Saved as a page in your Downloads. Send that file to anyone.'); }, 'That couldn’t be shared. Please try again.')} />`
       : view === 'trips' ? html`<${Trips} trips=${trips} stops=${memories} onTrip=${(id) => go(`trip/${id}`)} onOpen=${(id, e) => go(`m/${id}`, e)} onBring=${() => bring()} onFind=${(q) => { setAsk0(q); go('discover'); }} onSettings=${() => go('settings')} />`
-      : view === 'discover' ? html`<${Discover} key=${ask0} stops=${memories} wishes=${wishes} ask=${ask0} onLook=${lookAt} />`
-      : view === 'settings' ? html`<${Settings} look=${look} setLook=${setLook} busy=${busy} some=${memories.length > 0} onBack=${() => history.back()}
-          onCopy=${() => working(async () => { await saveCopy(); localStorage.setItem('safarnama.copied', localDay()); say('Copy saved in your Downloads. Keep it somewhere safe.'); }, 'The copy couldn’t be saved. Please try again.')}
+      : view === 'discover' ? html`<${Discover} key=${ask0} stops=${memories} wishes=${wishes} ask=${ask0} onLook=${lookAt} onState=${toState} />`
+      : view === 'state' ? html`<${StatePage} key=${at.id} name=${at.id} stops=${memories} wishes=${wishes} onBack=${() => go('discover')} onLook=${lookAt} onOpen=${(id, e) => go(`m/${id}`, e)} />`
+      : view === 'settings' ? html`<${Settings} look=${look} setLook=${setLook} busy=${busy} some=${memories.length > 0} onExample=${() => go(`trip/${SAMPLE_ID}`)} onBack=${() => history.back()}
+          onCopy=${copy}
           onRestore=${(file) => working(async () => { const n = await restoreCopy(file); forget(shownPhotos()); await reload(); setWishesState(loadWishes()); say(`${plural(n, 'stop')} added from your copy.`); }, 'That file isn’t a Safarnama copy.')} />`
       : view === 'bring' ? html`<${Bring} key=${into?.id ?? 'new'} into=${into} trips=${trips} onSave=${saveTrip} onOne=${() => add(null, into)} onCancel=${() => go(into ? `trip/${into.id}` : '')} setDirty=${(v) => { dirty.current = v; }} say=${say} />`
-      : view === 'editor' ? html`<${Journey} key=${at.id ?? 'new'} old=${at.name === 'edit' ? open : null} seed=${seed} day=${into?.end} draft=${resume && draft && (draft.id ?? null) === (at.id ?? null) ? draft : null} onSave=${save} onCancel=${() => go(at.name === 'edit' ? `m/${at.id}` : into ? `trip/${into.id}` : '')}
-          onPick=${() => new Promise((ok) => setPicking(() => ok))} onPlace=${(p) => { map.current.mark(p); map.current.goTo(p.lat, p.lng); }} mapTap=${mapTap} setDirty=${(v) => { dirty.current = v; }} say=${say} />`
-      : html`<${Home} trips=${trips} stops=${memories} onTrip=${(id) => go(`trip/${id}`)} onTrips=${() => go('trips')} onReplay=${(id) => go(id ? `replay/${id}` : 'replay')} onBring=${() => bring()}>
+      : view === 'editor' ? html`<${Write} key=${at.id ?? 'new'} old=${at.name === 'edit' ? open : null} seed=${seed} day=${into?.end} draft=${resume && draft && (draft.id ?? null) === (at.id ?? null) ? draft : null} onKeep=${keep} onDone=${finish} onClosed=${closed} onThrow=${throwAway} onLeave=${() => go(into ? `trip/${into.id}` : '')}
+          onPick=${() => new Promise((ok) => setPicking(() => ok))} onPlace=${(p) => { map.current.mark(p); map.current.goTo(p.lat, p.lng); }} mapTap=${mapTap} say=${say} />`
+      : html`<${Home} trips=${trips} stops=${memories} sample=${SAMPLE_TRIP} foot=${unsafe && html`<div class="tips keep"><h3>Keep your journal safe</h3><p>It lives only on this device. ${lastCopy() ? 'You have added to it since your last copy.' : 'Save a copy, in case the device is lost.'}</p><div class="row"><button class="main" disabled=${busy} onClick=${copy}><${Icon} n="copy" />Save a copy</button><button class="soft" onClick=${() => { localStorage.setItem('safarnama.later', localDay()); setLater(localDay()); }}>Later</button></div></div>`} onTrip=${(id) => go(`trip/${id}`)} onTrips=${() => go('trips')} onReplay=${(id) => go(id ? `replay/${id}` : 'replay')} onBring=${() => bring()}>
           ${draft && html`<${Draft} draft=${draft} onDiscard=${dropDraft} onResume=${() => { setResume(true); go(draft.id && memories.some((m) => m.id === draft.id) ? `edit/${draft.id}` : 'new'); }} />`}</${Home}>`}
     </main>
     ${spot && !at.name && html`<aside class="spot" ref=${card}><button class="round" aria-label="Close" onClick=${() => setSpot(null)}><${Icon} n="close" /></button>
+      ${PICTURES[spot.name] && html`<div class="spotpic"><${Picture} name=${spot.name} state=${spot.state} /></div>`}
       <h2>${spot.name}</h2>${spot.state !== spot.name && html`<p>${spot.state}</p>`}
       <button class="main wide" onClick=${() => add(spot)}><${Icon} n="plus" />Begin a safarnama here</button>
       <button class="soft wide wishbtn" aria-pressed=${wishes.some((w) => same(w, spot))} onClick=${() => setWishes(wishes.some((w) => same(w, spot)) ? wishes.filter((w) => !same(w, spot)) : [...wishes, spot])}>
         <${Icon} n="heart" />${wishes.some((w) => same(w, spot)) ? 'On your Want to go list' : 'Want to go'}</button>
-      <${Learn} name=${spot.name} state=${spot.state} lat=${spot.lat} lng=${spot.lng} /></aside>`}
+      <${Learn} name=${spot.name} state=${spot.state} lat=${spot.lat} lng=${spot.lng} onState=${toState} /><${Credit} name=${spot.name} /></aside>`}
     <div class="toast-area" role="status">${toast && html`<div class="toast">${toast.text}${toast.undo && html`<button onClick=${toast.undo}>Undo</button>`}</div>`}</div>
     ${group && html`<${Dialog} className="ask" onClose=${() => setGroup(null)}><h2>${plural(group.length, 'stop')} at this spot</h2><div class="choices">${memories.filter((m) => group.includes(m.id)).map((m) => html`<${StopCard} key=${m.id} m=${m} onOpen=${(id) => { setGroup(null); go(`m/${id}`); }} />`)}
       <button class="soft wide" onClick=${() => setGroup(null)}>Close</button></div></${Dialog}>`}

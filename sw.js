@@ -1,7 +1,7 @@
 // Fresh files when online, the last seen ones when not. The journal itself is in IndexedDB.
-const CACHE = 'safarnama-2';
+const CACHE = 'safarnama-3';
 const FILES = ['./', 'css/app.css', 'manifest.webmanifest', 'icons/icon.svg',
-  ...['app', 'bring', 'discover', 'facts', 'famous', 'finder', 'height', 'hindi', 'home', 'icons', 'journey', 'learn', 'map', 'photos', 'places', 'replay', 'settings', 'share', 'store', 'story', 'themes', 'trips', 'ui', 'util', 'wishes', 'zip'].map((f) => `js/${f}.js`),
+  ...['app', 'bring', 'discover', 'facts', 'famous', 'finder', 'height', 'hindi', 'home', 'icons', 'learn', 'map', 'moods', 'photos', 'pictures', 'places', 'poster', 'replay', 'sample', 'scene', 'settings', 'share', 'store', 'story', 'themes', 'trips', 'ui', 'util', 'wishes', 'write', 'zip'].map((f) => `js/${f}.js`),
   ...['maplibre-gl.css', 'maplibre-gl.mjs', 'maplibre-gl-shared.mjs', 'maplibre-gl-worker.mjs', 'preact-htm.mjs', 'topojson-client.min.js'].map((f) => `vendor/${f}`),
   'data/india.topo.json', 'data/world.topo.json', 'data/places.json',
   ...['khand-latin', 'khand-deva', 'anek-latin', 'anek-ext', 'mukta-deva', 'mukta600-deva'].map((f) => `fonts/${f}.woff2`)];

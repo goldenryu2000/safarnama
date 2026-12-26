@@ -5,7 +5,7 @@ import { ICONS } from './icons.js';
 import { inHindi } from './places.js';
 import * as store from './store.js';
 
-const NAMES = { back: 'arrow-left', close: 'x', search: 'magnifying-glass', pin: 'map-pin', photo: 'camera', map: 'map-trifold', trips: 'suitcase-rolling', edit: 'pencil-simple', bin: 'trash', share: 'share-network', next: 'caret-right', copy: 'floppy-disk', open: 'folder-open' };
+const NAMES = { back: 'arrow-left', close: 'x', search: 'magnifying-glass', pin: 'map-pin', photo: 'camera', map: 'map-trifold', trips: 'suitcase-rolling', edit: 'pencil-simple', bin: 'trash', share: 'share-network', next: 'caret-right', copy: 'floppy-disk', open: 'folder-open', gps: 'gps-fix', calendar: 'calendar-blank', save: 'download-simple' };
 export const Icon = ({ n }) => html`<svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" dangerouslySetInnerHTML=${{ __html: ICONS[NAMES[n] ?? n] }} />`;
 
 /** A place name written like an Indian railway station board. */
@@ -23,6 +23,8 @@ function photoUrl(id, size) {
   if (!urls.has(key)) urls.set(key, (size === 'full' ? store.getPhoto(id) : store.getThumb(id)).then((b) => { if (b) return URL.createObjectURL(b); urls.delete(key); }));
   return urls.get(key);
 }
+/** Gets a photo ready before it is needed. */
+export const warm = (id) => { photoUrl(id, 'full'); };
 export function forget(ids) {
   for (const id of ids) for (const k of ['full' + id, 'thumb' + id]) {
     urls.get(k)?.then((u) => u && URL.revokeObjectURL(u)); urls.delete(k);
@@ -50,4 +52,12 @@ export function Dialog({ children, onClose, className }) {
   useLayoutEffect(() => { ref.current.showModal(); }, []); // before it is drawn, so it can be typed in at once
   return html`<dialog ref=${ref} class=${className} onCancel=${(e) => { e.preventDefault(); onClose(); }}
     onClick=${(e) => e.target === ref.current && onClose()}>${children}</dialog>`;
+}
+
+// Safarnama in five sounds. Each tile turns from the English letters to the same sound in Hindi, like a station's flip board.
+const SOUNDS = [['Sa', 'स'], ['fa', 'फ़'], ['r', 'र'], ['na', 'ना'], ['ma', 'मा']];
+/** `turn` flips it over and back once each time it changes; without it, the board keeps turning (while something loads). */
+export function Name({ turn, small }) {
+  return html`<span class=${`flip ${turn === undefined ? 'busy' : ''} ${small ? 'small' : ''}`} role="img" aria-label="Safarnama">
+    ${SOUNDS.map(([en, hi], i) => html`<span class="tile" key=${`${i}${turn}`} style=${`--i:${i}`} aria-hidden="true"><span>${en}</span><span lang="hi">${hi}</span></span>`)}</span>`;
 }

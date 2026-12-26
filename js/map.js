@@ -68,6 +68,7 @@ function layersIn(key) {
         'symbol-sort-key': ['coalesce', ['get', 'rank'], 99] },
       paint: { 'text-color': C.ink, ...halo } },
     { id: 'trips', type: 'line', source: 'trips', layout: { 'line-cap': 'round' }, paint: { 'line-color': C.strong, 'line-width': 2.5, 'line-dasharray': [0.1, 2.2] } },
+    ...['driven', 'leg'].map((id) => ({ id: `${id}-edge`, type: 'line', source: id, layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': C.surf, 'line-width': 8, 'line-opacity': 0.85 } })),
     ...['driven', 'leg'].map((id) => ({ id, type: 'line', source: id, layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': C.strong, 'line-width': 4 } })),
     { id: 'famous', type: 'symbol', source: 'famous', minzoom: 5,
       layout: { 'icon-image': `mark:star:${key}`, 'icon-padding': 5, 'text-field': ['step', ['zoom'], '', 6, ['get', 'name']], 'text-font': TEXT, 'text-size': 14,
@@ -99,6 +100,7 @@ function style(world, states, border, key) {
       border: { type: 'geojson', data: border, tolerance: 0.2 },
       cities: { type: 'geojson', data: fc(CITIES.map(([name, x, y, n]) => ({ type: 'Feature', properties: { name, n }, geometry: { type: 'Point', coordinates: [x, y] } }))) },
       relief: { type: 'raster-dem', url: 'https://tiles.mapterhorn.com/tilejson.json' },
+      ground: { type: 'raster-dem', url: 'https://tiles.mapterhorn.com/tilejson.json' }, // the same tiles, raised into hills during a replay
       // Rivers, roads and village names, when online. Its country borders are left
       // out on purpose: they don't match the Survey of India boundary.
       detail: { type: 'vector', url: 'https://tiles.openfreemap.org/planet' },
@@ -153,8 +155,8 @@ function markImage([back, front, r, path], C) {
 const pointsOf = (list) => fc(list.map(({ name, state, lat, lng }) => ({ type: 'Feature', properties: { name, state, lat, lng }, geometry: { type: 'Point', coordinates: [lng, lat] } })));
 /** A gently bowed line between two stops, as [lng, lat] points. */
 function bow(a, b, n = 48) {
-  const dx = b.lng - a.lng, dy = b.lat - a.lat, side = dx < 0 ? -1 : 1;
-  const cx = (a.lng + b.lng) / 2 - dy * 0.16 * side, cy = (a.lat + b.lat) / 2 + dx * 0.16 * side;
+  const dx = b.lng - a.lng, dy = b.lat - a.lat; // always to the left of travel, so going and coming back are two lines
+  const cx = (a.lng + b.lng) / 2 - dy * 0.16, cy = (a.lat + b.lat) / 2 + dx * 0.16;
   return Array.from({ length: n + 1 }, (_, i) => {
     const t = i / n, u = 1 - t;
     return [u * u * a.lng + 2 * u * t * cx + t * t * b.lng, u * u * a.lat + 2 * u * t * cy + t * t * b.lat];
@@ -165,7 +167,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 const letterOf = (title) => [...title.trim()][0]?.toUpperCase() ?? '';
 
-export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace }) {
+export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace, onAway }) {
   const [t, w] = await Promise.all(['data/india.topo.json', 'data/world.topo.json'].map(async (u) => (await fetch(u)).json()));
   const states = topojson.feature(t, t.objects.states);
   const border = topojson.mesh(t, t.objects.states, (a, b) => a === b);
@@ -175,16 +177,17 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace }) {
   const map = new gl.Map({
     container: el, style: style(world, states, border, theme), bounds: INDIA, fitBoundsOptions: { padding: 24 },
     minZoom: 2.2, maxZoom: 17, maxBounds: [[20, -50], [140, 62]],
-    dragRotate: false, pitchWithRotate: false, touchPitch: false, attributionControl: false, fadeDuration: 150,
+    dragRotate: false, pitchWithRotate: false, touchPitch: false, maxPitch: 65, attributionControl: false, fadeDuration: 150,
     locale: { 'NavigationControl.ZoomIn': 'Zoom in', 'NavigationControl.ZoomOut': 'Zoom out' },
   });
   map.touchZoomRotate.disableRotation();
   map.keyboard.disableRotation();
   map.addControl(new gl.AttributionControl({ compact: true }), 'bottom-left');
-  map.once('load', () => el.querySelector('.maplibregl-compact-show')?.classList.remove('maplibregl-compact-show'));
+  const fold = () => el.querySelector('.maplibregl-compact-show')?.classList.remove('maplibregl-compact-show'); // the credits start closed
+  map.on('sourcedata', fold); map.once('load', () => { map.off('sourcedata', fold); fold(); });
   map.addControl(new gl.NavigationControl({ showCompass: false }), 'top-right');
   // Losing the internet only loses the extra detail; the map itself is local.
-  map.on('error', (e) => { if (!['detail', 'relief'].includes(e.sourceId)) console.warn(e.error); });
+  map.on('error', (e) => { if (!['detail', 'relief', 'ground'].includes(e.sourceId)) console.warn(e.error); });
 
   // Pin pictures are drawn the first time the map needs them.
   const drawing = new Map();
@@ -201,6 +204,7 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace }) {
     return drawing.get(id);
   });
   await new Promise((ok) => (map.isStyleLoaded() ? ok() : map.once('style.load', ok)));
+  fold();
 
   let hovered, dropped, picking = false;
   const hover = (id) => {
@@ -257,6 +261,27 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace }) {
     const card = el.parentElement.querySelector('.player')?.offsetHeight ?? 0, h = el.clientHeight;
     return { top: Math.min(90, h * 0.15), bottom: Math.min(card + 50, h * 0.6), left: 50, right: 50 };
   };
+  // --- the replay's camera: low, tilted, following the bus through real hills ---
+  let raised = false, ground = 0, slow = false, homeAt = null, wasAway = false;
+  const raise = () => {
+    if (raised) return;
+    raised = true; ground = 0; map.setCenterClampedToGround(false);
+    map.setTerrain(slow ? null : { source: 'ground', exaggeration: 1.5 });
+    const C = THEMES[theme]; map.setSky({ 'sky-color': C.sea, 'horizon-color': C.india, 'fog-color': C.india, 'sky-horizon-blend': 0.7, 'horizon-fog-blend': 0.6, 'fog-ground-blend': 0.75 });
+  };
+  const lighten = () => { slow = true; map.setTerrain(null); };
+  const flatten = () => { if (!raised) return; raised = false; map.setTerrain(null); map.setCenterClampedToGround(true); map.jumpTo({ elevation: 0 }); map.setPadding({ top: 0, bottom: 0, left: 0, right: 0 }); };
+  const closeness = (far, lat) => { // a zoom at which a leg of `far` km fills most of the screen
+    const px = Math.min(el.clientWidth, el.clientHeight * 0.75) * 0.72;
+    return Math.max(5.2, Math.min(11.8, Math.log2((40075 * Math.cos((lat * Math.PI) / 180) * px) / (512 * Math.max(far, 1)))));
+  };
+  const heading = (a, b) => (Math.atan2((b.lng - a.lng) * Math.cos((a.lat * Math.PI) / 180), b.lat - a.lat) * 180) / Math.PI;
+  const lean = (h) => Math.sin((h * Math.PI) / 180) * 28; // turn a little towards where we are going, and keep north roughly up
+  map.on('moveend', () => {
+    if (!homeAt) return;
+    const c = map.project(homeAt.center), away = map.getPitch() > 1 || Math.abs(map.getZoom() - homeAt.zoom) > 0.3 || Math.hypot(c.x - homeAt.x, c.y - homeAt.y) > 90;
+    if (away !== wasAway) onAway((wasAway = away));
+  });
   const around = (stops) => stops.reduce((b, m) => b.extend([m.lng, m.lat]), new gl.LngLatBounds());
   return {
     map, states: states.features,
@@ -302,24 +327,35 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace }) {
       if (!bus) {
         const box = document.createElement('div');
         box.className = 'mapbus'; box.innerHTML = `<svg viewBox="0 0 76 46" aria-hidden="true">${BUS}</svg>`;
-        bus = new gl.Marker({ element: box, anchor: 'bottom' }).setLngLat([(from ?? to).lng, (from ?? to).lat]).addTo(map);
+        bus = new gl.Marker({ element: box, anchor: 'bottom', opacityWhenCovered: '1' }).setLngLat([(from ?? to).lng, (from ?? to).lat]).addTo(map);
       }
       bus.getElement().classList.remove('parked');
-      const put = (p) => bus.setLngLat(p), look = calm.matches ? 0 : 1000;
-      put([(from ?? to).lng, (from ?? to).lat]);
-      map.fitBounds(around(from ? [from, to] : [to]), { padding: room(), maxZoom: from ? 8 : 5.5, duration: look });
+      raise();
+      const start = from ?? to, far = from ? km(from.lat, from.lng, to.lat, to.lng) : 0, look = calm.matches ? 0 : 1100;
+      const put = (p) => bus.setLngLat(p), zoom = from ? closeness(far, (from.lat + to.lat) / 2) : 8.5, bearing = from ? lean(heading(from, to)) : 0;
+      put([start.lng, start.lat]);
+      const pad = { top: 40, bottom: Math.min((el.parentElement.querySelector('.player')?.offsetHeight ?? 0) + 40, el.clientHeight * 0.45), left: 0, right: 0 };
+      map.easeTo({ center: [start.lng, start.lat], zoom, bearing, pitch: calm.matches ? 0 : 56, padding: pad, duration: look });
+      let frames = 0; const count = () => frames++; map.on('render', count);
       await sleep(look, signal);
+      map.off('render', count);
+      if (from && look && !slow && !signal.aborted && frames < 12) lighten(); // a slower device gets flat land and a smooth ride
       if (signal.aborted) return false;
-      const far = from ? km(from.lat, from.lng, to.lat, to.lng) : 0;
       if (far > 1 && !calm.matches) {
-        const path = bow(from, to), time = Math.min(3200, 1300 + far * 1.4), began = performance.now();
-        bus.getElement().firstChild.style.transform = to.lng < from.lng ? 'scaleX(-1)' : '';
+        const path = bow(from, to); map.getSource('leg').setData(linesOf([path])); // drawn once: changing it would repaint the hills on every frame
+        const time = Math.min(5200, 2600 + far * 2), began = performance.now(), gaps = []; let was = began;
+        bus.getElement().firstChild.style.transform = Math.sin(((heading(from, to) - bearing) * Math.PI) / 180) < 0 ? 'scaleX(-1)' : '';
         await new Promise((ok) => {
           const frame = (now) => {
             if (signal.aborted) return ok();
             const t = Math.min(1, Math.max(0, (now - began) / time)), k = (t * t * (3 - 2 * t)) * (path.length - 1), i = Math.min(Math.floor(k), path.length - 2), r = k - i;
             const p = [path[i][0] + (path[i + 1][0] - path[i][0]) * r, path[i][1] + (path[i + 1][1] - path[i][1]) * r];
-            put(p); map.getSource('leg').setData(linesOf([[...path.slice(0, i + 1), p]]));
+            put(p);
+            gaps.push(now - was);
+            const high = (map.getTerrain() && map.queryTerrainElevation(p)) || 0; ground += (high - ground) * (1 - Math.exp((was - now) / 260)); // the camera climbs with the road, smoothly
+            map.jumpTo({ center: p, elevation: ground, zoom: zoom + 0.5 * Math.max(0, t - 0.7) }); // closing in as we arrive
+            was = now;
+            if (gaps.length === 12 && !slow && gaps.sort((a, b) => a - b)[6] > 60) lighten();
             if (t < 1) requestAnimationFrame(frame); else ok();
           };
           requestAnimationFrame(frame);
@@ -334,18 +370,25 @@ export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace }) {
     overview(stops) {
       map.getSource('leg').setData(fc([]));
       map.getSource('driven').setData(linesOf(stops.slice(1).map((m, i) => bow(stops[i], m))));
-      map.fitBounds(around(stops), { padding: room(), maxZoom: 7, duration: calm.matches ? 0 : 1200 });
+      flatten();
+      map.fitBounds(around(stops), { padding: room(), maxZoom: 11, pitch: 0, bearing: 0, duration: calm.matches ? 0 : 1600 });
       bus?.remove(); bus = null;
     },
     endDrive() {
       bus?.remove(); bus = null;
-      map.stop();
+      map.stop(); flatten(); map.jumpTo({ pitch: 0, bearing: 0 });
       for (const id of ['leg', 'driven']) map.getSource(id).setData(fc([]));
     },
     goTo(lat, lng) {
       map.resize(); // the reading view changes the map's width
       map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 7), duration: 1200 }); },
-    home(quick) { map.resize(); map.fitBounds(INDIA, { padding: { top: under() ? 84 : 24, left: 24, right: 24, bottom: under() + 16 }, ...(quick && { duration: 0 }) }); },
+    home(quick) {
+      map.resize();
+      const padding = { top: under() ? 58 : 24, left: 24, right: 24, bottom: under() + 16 }, at = map.cameraForBounds(INDIA, { padding });
+      map.fitBounds(INDIA, { padding, ...(quick && { duration: 0 }) });
+      homeAt = { center: at.center, zoom: at.zoom, x: el.clientWidth / 2, y: el.clientHeight / 2 };
+      if (wasAway) onAway((wasAway = false));
+    },
     setPicking(on) { picking = on; },
     mark(at) {
       dropped?.remove(); dropped = null;

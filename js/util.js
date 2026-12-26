@@ -50,3 +50,17 @@ export function weave(story, count) {
   if (used < n) out.push({ photos: Array.from({ length: n - used }, (_, i) => used + i) });
   return out;
 }
+
+/** A story in reading order, after its first photo: [{text} | {photos: [id]}].
+ *  Stories keep the order the person chose (parts); older ones have their photos spread between the paragraphs. */
+export function flow(m) {
+  const rest = m.photos.slice(1);
+  if (!m.parts?.length) return weave(m.story, rest.length).map((b) => (b.photos ? { photos: b.photos.map((i) => rest[i]) } : b));
+  const left = new Set(rest), out = [];
+  for (const b of m.parts) {
+    if (b.photos) { const ids = b.photos.filter((id) => left.delete(id)); if (ids.length) out.push({ photos: ids }); }
+    else out.push(...b.text.split(/\n{2,}/).filter((t) => t.trim()).map((text) => ({ text })));
+  }
+  if (left.size) out.push({ photos: [...left] }); // added later, from the trip page
+  return out;
+}

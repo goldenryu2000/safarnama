@@ -24,7 +24,7 @@ class Page:
             time.sleep(.1)
         port = int(port_file.read_text().split()[0])
         tab = next(t for t in json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json')) if t['type'] == 'page')
-        self.sock = socket.create_connection(('127.0.0.1', port), timeout=15)
+        self.sock = socket.create_connection(('127.0.0.1', port), timeout=60)
         self.sock.sendall((f"GET {tab['webSocketDebuggerUrl'].split(str(port))[1]} HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nUpgrade: websocket\r\n"
             f"Connection: Upgrade\r\nSec-WebSocket-Key: {base64.b64encode(os.urandom(16)).decode()}\r\nSec-WebSocket-Version: 13\r\n\r\n").encode())
         self.buf = b''
@@ -79,7 +79,10 @@ class Page:
     def wait(self, cond, seconds=20):
         end = time.time() + seconds
         while time.time() < end:
-            if self.js(f'try{{return !!({cond})}}catch{{return false}}'): return  # not on screen yet
+            try:
+                if self.js(f'try{{return !!({cond})}}catch{{return false}}'): return  # not on screen yet
+            except RuntimeError as e:
+                if 'navigated' not in str(e): raise  # the page was just reloading
             time.sleep(.1)
         raise AssertionError(f'never happened: {cond}\n{self.log}\n' + str(self.js('return document.body.innerText.slice(0,500)')))
 
@@ -88,7 +91,7 @@ class Page:
 
     def click(self, text, within='body'):
         """Really clicks the visible button that says `text`, so covered buttons are caught."""
-        find = f'''[...document.querySelectorAll({json.dumps(within)}+' :is(button,label,a)')].find(b=>(b.innerText.trim()||b.ariaLabel||'').includes({json.dumps(text)})&&b.checkVisibility({{visibilityProperty:true}}))'''
+        find = f'''[...document.querySelectorAll({json.dumps(within)}+' :is(button,label,a)')].find(b=>(b.innerText.trim()+' '+(b.ariaLabel||'')).includes({json.dumps(text)})&&b.checkVisibility({{visibilityProperty:true}}))'''
         self.wait(find)
         for _ in range(20):  # the page may still be scrolling; a button that stays covered fails
             x, y, ok = self.js(f'''const b={find};b.scrollIntoView({{block:'center',behavior:'instant'}});await Promise.all(document.getAnimations().filter(a=>a.effect.target.contains(b)).map(a=>a.finished.catch(()=>0)));let was='';for(let i=0;i<60;i++){{const q=b.getBoundingClientRect(),now=q.x+','+q.y;if(now===was)break;was=now;await new Promise(r=>setTimeout(r,50))}}

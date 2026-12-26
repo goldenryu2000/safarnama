@@ -3,7 +3,7 @@ import { inHindi } from './places.js';
 import { loadAll, loadPhotos, saveMany } from './store.js';
 import { THEMES, themeOf } from './themes.js';
 import { dateRange } from './trips.js';
-import { download, escapeHtml as e, localDay, niceDate, uid, weave } from './util.js';
+import { download, escapeHtml as e, flow, localDay, niceDate, uid } from './util.js';
 import { addWishes, loadWishes } from './wishes.js';
 import { makeZip, readZip } from './zip.js';
 
@@ -22,20 +22,21 @@ ${body}</html>`], { type: 'text/html' });
 }
 const board = (m) => `<div class="b"><span lang="hi">${e(inHindi(m.place, m.state, m.lat, m.lng))}</span>${e(m.place)}</div>`;
 const when = (m) => `<p class="w">${e([m.state !== m.place && m.state, niceDate(m.date)].filter(Boolean).join(', '))}</p>`;
-const tale = (m, pics) => `${weave(m.story, pics.length).map((b) => (b.text !== undefined ? paragraphs(b.text) : b.photos.map((i) => `<img src="${pics[i]}" alt="" loading="lazy">`).join(''))).join('\n')}
+const tale = (m, pics) => `${flow(m).map((b) => (b.text !== undefined ? paragraphs(b.text) : b.photos.filter((id) => pics[id]).map((id) => `<img src="${pics[id]}" alt="" loading="lazy">`).join(''))).join('\n')}
 ${m.tips ? `<div class="t"><h3>Good to know</h3>${paragraphs(m.tips)}</div>` : ''}`;
 const about = (state) => { const f = FACTS[state]; return f ? `<div class="t"><h3>About ${e(state)}</h3><p>${e(f[2])}</p><p>Capital: ${e(f[0])}<br>Languages: ${e(f[1])}<br>Try: ${e(f[3])}</p></div>` : ''; };
-const picsOf = async (m) => Promise.all((await loadPhotos(m)).map((p) => dataUrl(p.blob)));
+/** {photo id: data address} */
+const picsOf = async (m) => Object.fromEntries(await Promise.all((await loadPhotos(m)).map(async (p) => [p.id, await dataUrl(p.blob)])));
 
 /** One self-contained web page: opens on any phone or computer without Safarnama. */
 export async function memoryPage(m) {
-  const [first, ...rest] = await picsOf(m);
-  return shell(m.title, colours(m.state), `${first ? `<img class="o" src="${first}" alt="">` : ''}<main>${board(m)}${m.title !== m.place ? `<h2>${e(m.title)}</h2>` : ''}${when(m)}${tale(m, rest)}${about(m.state)}</main>`);
+  const pics = await picsOf(m), first = pics[m.photos[0]];
+  return shell(m.title, colours(m.state), `${first ? `<img class="o" src="${first}" alt="">` : ''}<main>${board(m)}${m.title !== m.place ? `<h2>${e(m.title)}</h2>` : ''}${when(m)}${tale(m, pics)}${about(m.state)}</main>`);
 }
 
 export async function tripPage(t) {
   const parts = [];
-  for (const m of t.stops) parts.push(`<section class="s">${board(m)}${m.title !== m.place ? `<h2>${e(m.title)}</h2>` : ''}${when(m)}${tale(m, await picsOf(m))}</section>`);
+  for (const m of t.stops) { const pics = await picsOf(m), first = pics[m.photos[0]]; parts.push(`<section class="s">${board(m)}${m.title !== m.place ? `<h2>${e(m.title)}</h2>` : ''}${when(m)}${first ? `<img src="${first}" alt="">` : ''}${tale(m, pics)}</section>`); }
   return shell(t.name, colours(t.states[0]), `<header class="c"><div><h1>${e(t.name)}</h1><p>${e(dateRange(t.start, t.end))}</p><p>${t.stops.map((m) => e(m.place)).join(' → ')}</p></div></header><main>${parts.join('\n')}${t.states.map(about).join('')}</main>`);
 }
 
@@ -72,6 +73,7 @@ export async function restoreCopy(file) {
     id: text(m.id, 64) || uid(), title: text(m.title, 500), story: text(m.story, 1e6), tips: text(m.tips, 1e5),
     date: text(m.date, 10), place: text(m.place, 200), state: text(m.state, 100), lat: m.lat, lng: m.lng,
     created: Number(m.created) || Date.now(), ...(typeof m.trip === 'string' && { trip: m.trip.slice(0, 64) }),
+    ...(Array.isArray(m.parts) && { parts: m.parts.map((p) => (Array.isArray(p?.photos) ? { photos: p.photos.filter((x) => typeof x === 'string') } : { text: text(p?.text, 1e6) })) }),
     photos: (Array.isArray(m.photos) ? m.photos : []).filter((id) => {
       const blob = zip.get(`photos/${id}.jpg`), thumb = zip.get(`small/${id}.jpg`);
       if (blob && thumb) photos.push({ id, blob, thumb });
