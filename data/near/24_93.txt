@@ -1,0 +1,926 @@
+Aben	24.989	93.300
+Aglapur	24.781	93.134
+Ahamadabad	24.732	93.138
+Aigejang	24.712	93.753
+Aina	24.397	93.459
+Ainachera T.E.	24.976	93.043
+Ainujang	24.517	93.514
+Akhui	24.916	93.473
+Allusingtam	24.192	93.556
+Alni	24.733	93.044
+Alpha	24.177	93.819
+Ankhasuo	24.569	93.082
+Atengba	24.927	93.351
+Awang Leikinthabi	24.927	93.897
+Awang Sekmai	24.943	93.883
+Awangkhul	24.826	93.562
+Babukhal	24.802	93.189
+Babupara	24.801	93.943
+Bakhal	24.776	93.102
+Balramkhul	24.722	93.816
+Bamgaijang	24.936	93.398
+Bangla	24.416	93.714
+Baragaon	24.814	93.190
+Barak Falls	24.886	93.393
+Benazou Khoken	24.253	93.718
+Berabak	24.733	93.105
+Bethel	24.888	93.822
+Bhalok	24.973	93.566
+Bhalok	24.993	93.524
+Bhomikpara	24.625	93.082
+Bhuban	24.645	93.014
+Bhutangkhal	24.661	93.112
+Bijang Gangte	24.477	93.720
+Bijang Tampak	24.487	93.719
+Binnakandi	24.783	93.024
+Binselu	24.754	93.099
+Bishenpur	24.628	93.761
+Bishnupur	24.627	93.760
+Boljol	24.396	93.703
+Bolkot	24.541	93.539
+Bolongdai	24.778	93.451
+Bongkot	24.090	93.142
+Boottour on the lake	24.519	93.798
+Borayangbi	24.368	93.837
+Borayangbi Thoubal Leikai	24.362	93.831
+Borobekra	24.633	93.096
+Boroikhal	24.850	93.208
+Boungjang	24.790	93.730
+Bualkot	24.056	93.574
+Buangmun	24.615	93.122
+Bukpi	24.212	93.239
+Buksau	24.203	93.603
+Bungjang	24.346	93.329
+Bunglon	24.501	93.725
+Bungmual	24.337	93.682
+Bungpilon	24.470	93.702
+Bungsanglian	24.357	93.796
+Bungte Chiru	24.644	93.733
+Bungte Chiru	24.682	93.762
+Buri Bazar	24.712	93.839
+Chaiba	24.615	93.732
+Chairel	24.341	93.878
+Chairen	24.352	93.845
+Chakap	24.143	93.840
+Chakpi Karong	24.208	93.904
+Chaljang	24.156	93.758
+Champanagar	24.768	93.118
+Chanbirok	24.947	93.910
+Changmun	24.572	93.253
+Changpikot	24.409	93.737
+Chaoba Ching	24.533	93.832
+Chaoba ching	24.533	93.833
+Chaobok	24.656	93.982
+Charoi Chakoklong	24.770	93.635
+Charoi Khullen	24.609	93.720
+Charoipandongba Kabui	24.792	93.667
+Chelonbut	24.832	93.303
+Chhota Daubag	24.984	93.095
+Chiahpui	24.028	93.197
+Chiangpi	24.136	93.495
+Chingchen	24.881	93.703
+Chingdong Leikai	24.783	93.116
+Chingei Ching	24.683	93.944
+Chingjao HIll	24.669	93.945
+Chingkao	24.880	93.311
+Chingkham Kabui	24.683	93.945
+Chinglangmei	24.357	93.818
+Chingmei Kabui	24.639	93.452
+Chingmei Kuki	24.608	93.433
+Chingmun	24.702	93.173
+Chotobekra	24.681	93.104
+Choudhurikhal	24.589	93.105
+Chuangphun Kabui	24.665	93.763
+Churachandpur	24.347	93.699
+Dahtum	24.461	93.550
+Daijang	24.295	93.717
+Damdiei	24.321	93.175
+Damjawl	24.423	93.502
+Dampi	24.380	93.775
+Dawltang	24.710	93.149
+Dholakhal	24.621	93.111
+Dialkhai	24.229	93.300
+Diglang	24.872	93.150
+Digli	24.866	93.124
+Dingpi	24.089	93.985
+Diwangaon	24.857	93.025
+Dohjang	24.440	93.530
+Dolang Khunou	24.667	93.721
+Dollang	24.673	93.675
+Dongjang	24.288	93.867
+Dopkon	24.415	93.749
+Dumlian	24.343	93.805
+Durgapur	24.597	93.097
+Ejeirong	24.895	93.697
+Fulertal	24.790	93.028
+Gaidimjang	24.683	93.518
+Gaidimjang II	24.691	93.514
+Galkapkot	24.349	93.281
+Gamgiphai	24.959	93.847
+Gamgiphai	24.987	93.891
+Gamhui	24.355	93.259
+Gamnom	24.414	93.684
+Gamnomphai	24.420	93.747
+Gamphazol	24.796	93.172
+Gangluan	24.655	93.593
+Gangluan II	24.649	93.589
+Gangpichai	24.404	93.680
+Gelbungjang	24.141	93.840
+Geljang	24.259	93.659
+Gelmol	24.481	93.739
+Gelngai	24.168	93.852
+Gelzang	24.258	93.661
+Gilgal	24.700	93.085
+Gotengphai	24.417	93.750
+Gothol	24.456	93.713
+Gouthang	24.473	93.569
+Guakhal	24.630	93.103
+Gularthol	24.786	93.150
+Haikha (L)	24.148	93.843
+Hanship	24.159	93.212
+Haobi	24.184	93.782
+Haochong	24.882	93.685
+Haokip Veng	24.801	93.946
+Haolai Khopi	24.414	93.713
+Haotak Keirap	24.378	93.771
+Haotak Khullen	24.353	93.806
+Haotak Khullen	24.400	93.788
+Haotak Phailen	24.395	93.799
+Haotak Tampha Khunou	24.401	93.784
+Haotak Vajang Khuman	24.394	93.809
+Haraothel	24.907	93.826
+Harinagar	24.627	93.094
+Harinagar	24.921	93.116
+Harourou	24.912	93.982
+Heibok Ching	24.735	93.917
+Heibongpokpi	24.835	93.845
+Heichanglok	24.527	93.727
+Heingang	24.845	93.940
+Heingang Ching	24.881	93.955
+Hengjang	24.400	93.670
+Hengken	24.278	93.871
+Henglep	24.483	93.523
+Hengmol	24.603	93.630
+Hengtam	24.086	93.607
+Hermontlang	24.510	93.727
+Hiangdung	24.234	93.654
+Hiangmual	24.252	93.569
+Hiangtam K	24.059	93.619
+Hiangtam Lamka	24.345	93.697
+Hiangtam V	24.031	93.571
+Hilghat	24.792	93.146
+Hill Town	24.340	93.691
+Hita Khunou	24.128	93.773
+Ichum Keirap	24.724	93.765
+Imphal	24.799	93.936
+Imphal Turel	24.640	93.919
+Irang Khun	24.852	93.497
+Irang River	24.520	93.173
+Ireng Naga	24.880	93.796
+Ireng waterfall	24.900	93.787
+Irengbam	24.698	93.786
+Iroisemba	24.809	93.894
+Ishak Chingphu Ching	24.683	93.838
+Ishok	24.682	93.839
+Isingthembi	24.965	93.994
+Ithai	24.428	93.838
+Jaipur	24.903	93.058
+Jakhuradhor Karong	24.613	93.090
+Jakuradhar	24.611	93.092
+Jakuradhor Bazar	24.613	93.086
+Jakuradhor Part-1	24.610	93.096
+Jakuradhor Part-2	24.603	93.080
+Jangmun	24.224	93.874
+Jarolpokpi	24.756	93.141
+Jeikhan	24.490	93.111
+Jeisuo	24.497	93.039
+Jiri Awang Thana	24.928	93.272
+Jiri River	24.712	93.078
+Jiribam	24.810	93.114
+Jirighat	24.807	93.110
+Jirimukh	24.712	93.078
+Jordan	24.142	93.780
+Joupi	24.649	93.706
+Joupi	24.742	93.758
+Joute	24.951	93.366
+Joutung	24.206	93.279
+Jouzangtek	24.653	93.687
+Joypur Khunou	24.645	93.766
+Julbalching	24.311	93.897
+Jun	24.179	93.932
+Kabowakching	24.721	93.807
+Kabowakching Khunou	24.726	93.802
+Kabui Khullen	24.984	93.645
+Kadangband	24.876	93.816
+Kadangband hill	24.893	93.814
+Kaikao	24.845	93.443
+Kailam	24.339	93.421
+Kaimai	24.720	93.260
+Kaiphundai	24.790	93.224
+Kaiphundai	24.831	93.203
+Kakching	24.497	93.984
+Kakching Khunou	24.402	93.897
+Kamaranga	24.800	93.140
+Kamarangkha Khasiya	24.779	93.152
+Kameng	24.863	93.885
+Kamkeilon	24.466	93.461
+Kangathei	24.504	93.739
+Kangchup	24.859	93.810
+Kangchup Chingkhong	24.860	93.808
+Kangchup Chiru	24.857	93.797
+Kangchup Geljang	24.869	93.806
+Kangchup Hill	24.879	93.763
+Kangchup Khomunnom	24.867	93.807
+Kangchup Khul	24.875	93.780
+Kangchup Makhong	24.854	93.789
+Kangchup Patjang	24.861	93.807
+Kangchup Ponlen	24.867	93.792
+Kangchup Songlung	24.863	93.804
+Kangchup Tuikon	24.865	93.806
+Kanglatombi Tsipari	24.973	93.874
+Kanglatongbi	24.977	93.888
+Kangmong	24.739	93.804
+Kangmong Langoljam	24.753	93.781
+Kangoi Paolian	24.437	93.682
+Kangreng	24.455	93.104
+Kangreng	24.475	93.048
+Kangvai	24.442	93.714
+Kangvai Bazar	24.435	93.719
+Kanto	24.938	93.857
+Kanto Khullen	24.935	93.861
+Kaprang	24.410	93.709
+Karang	24.549	93.832
+Kashimpur	24.738	93.134
+Kashimpur Bazar	24.753	93.140
+Kasurbali	24.571	93.066
+Keinou Thongkha	24.675	93.786
+Keirao Bitra	24.740	93.981
+Keirap Khullen	24.548	93.730
+Keirap Khuntak	24.586	93.736
+Kekru Naga	24.704	93.401
+Kh. Jaikhan	24.494	93.114
+Kha Aimol	24.592	93.727
+Kha Thingungei	24.447	93.793
+Khambathel	24.298	93.899
+Khangbor	24.557	93.074
+Khanpi	24.537	93.485
+Khaochangbung	24.895	93.613
+Khaoching	24.781	93.277
+Khaojo	24.847	93.309
+Khaorang	24.222	93.530
+Khaorang	24.385	93.546
+Khaorang	24.392	93.592
+Kharam Pallen	24.813	93.713
+Kharam Thadoi	24.884	93.818
+Kharam Vaiphei	24.901	93.797
+Kharang Koireng	24.853	93.812
+Khaukang	24.970	93.627
+Khaukual Khuman	24.238	93.859
+Khawlek	24.071	93.025
+Khebuching	24.923	93.542
+Khebungphe	24.180	93.924
+Khedagar	24.721	93.124
+Khedarga Khasi	24.722	93.128
+Khedraga Mikir	24.714	93.154
+Khedraga Mikir	24.718	93.122
+Khengjang	24.992	93.885
+Khengjanglhang	24.442	93.462
+Khengmual	24.330	93.841
+Khochijang	24.418	93.674
+Khodang	24.337	93.844
+Khoijumantabi	24.359	93.840
+Khoinoi	24.216	93.855
+Khoinoi	24.220	93.778
+Khoirentak Khuman	24.517	93.726
+Khoirentak Khunou	24.512	93.730
+Khoken	24.810	93.786
+Khokon	24.993	93.997
+Khomunnom	24.138	93.595
+Khongjang	24.299	93.196
+Khongjanglok	24.594	93.501
+Khongjrong	24.966	93.481
+Khonglong Kabui	24.782	93.785
+Khongnangpokpi	24.954	93.914
+Khongsai Veng	24.829	93.953
+Khongsang	24.823	93.475
+Khonomphai	24.370	93.793
+Khopuibung	24.319	93.738
+Khopum Valley	24.676	93.510
+Khoripok	24.756	93.778
+Khoupum	24.682	93.478
+Khoupum Khowduang waterfall	24.659	93.493
+Khousabung	24.504	93.728
+Khuanggin	24.126	93.326
+Khuangjang	24.352	93.272
+Khuangmun	24.412	93.751
+Khuangnung	24.303	93.717
+Khudei Khunou	24.453	93.977
+Khumanthou Ching	24.949	93.900
+Khumbong	24.765	93.830
+Khumujamba Leikaii	24.340	93.700
+Khundong	24.957	93.723
+Khundong Khunkhaiba	24.958	93.711
+Khunkhu	24.953	93.838
+Khunkhu Naga	24.965	93.852
+Khunpham	24.682	93.856
+Khurkhul	24.919	93.859
+Killian village	24.239	93.654
+Kiyamgei	24.745	93.938
+Koirengei	24.884	93.921
+Kokodan Dahlon	24.592	93.733
+Kokodan Khullen	24.596	93.734
+Kolchung	24.561	93.564
+Kolhen	24.440	93.495
+Kolkang	24.863	93.308
+Konpi	24.434	93.402
+Konsakhul	24.920	93.808
+Konsakhul water brook	24.929	93.796
+Konsen	24.354	93.917
+Konshakhul waterfall	24.927	93.800
+Kotlen	24.818	93.749
+Kotsophai	24.273	93.886
+Kotzim	24.864	93.770
+Koutruk	24.893	93.830
+Koutruk hill	24.901	93.820
+Kuchu Valley	24.451	93.545
+Kukimun	24.592	93.682
+Kulbung	24.424	93.736
+Kulbung	24.731	93.200
+Kuljang new Mombi	24.153	93.909
+Kumachara	24.949	93.132
+Kumbi	24.432	93.809
+Kungpi Naosen	24.628	93.684
+Kuvan	24.263	93.832
+Kwakta	24.455	93.738
+Kwakta Cherangpat	24.445	93.759
+Lagairong	24.695	93.517
+Laikamualsau	24.475	93.726
+Lailampat	24.410	93.763
+Lailong-L	24.497	93.438
+Lailong-S	24.508	93.434
+Laimanai	24.584	93.706
+Laimanai Kabui	24.559	93.728
+Laimanai Kuki	24.468	93.706
+Laimaton	24.645	93.709
+Laimaton	24.692	93.724
+Laimaton Thangbuh	24.687	93.742
+Laitonjam	24.695	93.877
+Lakhichara	24.835	93.132
+Lakhipur	24.793	93.009
+Lalpani	24.766	93.127
+Lalpani	24.810	93.081
+Lamdan	24.606	93.692
+Lamdan Kabui	24.600	93.710
+Lamdanmai	24.727	93.658
+Lamdeng	24.835	93.875
+Lamdeng Makha Leikai	24.830	93.874
+Lamjang	24.246	93.657
+Lamlongei	24.853	93.927
+Lamphelpat	24.835	93.914
+Lamphou Pasna	24.303	93.979
+Lamshang	24.820	93.872
+Lanchah	24.135	93.607
+Langching	24.302	93.878
+Langdeibung	24.857	93.809
+Langjingmanbi	24.532	93.725
+Langkhong	24.870	93.555
+Langkot	24.342	93.172
+Langol	24.838	93.906
+Langol Hills	24.833	93.894
+Langol Hills peak	24.845	93.899
+Langshoi Ching	24.340	93.796
+Langvon	24.282	93.839
+Langza	24.361	93.820
+Lanva	24.329	93.691
+Latingkhal	24.728	93.098
+Leijangphai	24.361	93.336
+Leikhampokpi	24.991	93.874
+Leilon Khunou	24.928	93.821
+Leilon Munlui	24.927	93.816
+Leilon Vaiphei	24.927	93.819
+Leimakhong	24.944	93.841
+Leimakhong hydro-electric (defunct)	24.955	93.836
+Leimapokam	24.666	93.862
+Leimaram	24.715	93.784
+Leimaram Waroiching	24.730	93.768
+Leingangpokpi	24.764	93.790
+Leingangpokpi	24.808	93.114
+Leisanbung	24.474	93.718
+Leisang	24.407	93.709
+Leisen Tampak	24.316	93.849
+Leishabithol	24.743	93.154
+Leishabithol Kuki	24.745	93.151
+Leishabithol waterfalls	24.727	93.165
+Leitan	24.429	93.464
+Leitanpokpi	24.414	93.755
+Lengba	24.831	93.480
+Lhangnem	24.467	93.587
+Lhangnom	24.785	93.182
+Lhanjang	24.356	93.593
+Lhungjang	24.402	93.736
+Lilong	24.716	93.941
+Lilong Chajing	24.721	93.940
+Lingsiphai	24.304	93.680
+Logtak Lake	24.568	93.821
+Loibol Khullen	24.732	93.713
+Loibol Khunou	24.733	93.762
+Loiching	24.742	93.726
+Loilamkot	24.508	93.702
+Loitang Khunou	24.877	93.852
+Loklaiphai	24.422	93.717
+Longa Koireng	24.776	93.790
+Longchai	24.927	93.277
+Longja	24.165	93.847
+Longjang	24.777	93.778
+Longkhalong	24.880	93.262
+Longpi	24.620	93.340
+Longsai	24.643	93.667
+Lonpi	24.132	93.915
+Lourembam	24.687	93.871
+Lowarjiri P.T.V.	24.714	93.090
+Lower Kharkuplien	24.518	93.113
+Lower pholjang	24.758	93.786
+Luangpai	24.645	93.479
+Lukhambi	24.891	93.606
+Lukhumbi	24.380	93.817
+Lulumbung	24.370	93.813
+Lungchong	24.379	93.484
+Lunghai	24.955	93.285
+Lungthul (D)	24.151	93.442
+Lungthul (L)	24.146	93.444
+Lungthul T	24.114	93.476
+Luwangsangbam	24.870	93.922
+Machhkal	24.699	93.009
+Machhkal Khas	24.696	93.004
+Madhupur	24.602	93.092
+Mahou	24.367	93.897
+Maibam Ching	24.703	93.817
+Maichammun	24.428	93.709
+Maite	24.343	93.484
+Majuron Kabui	24.595	93.731
+Majuron Kuki	24.607	93.659
+Makhabosti	24.716	93.094
+Makhan	24.983	93.870
+Makhao	24.301	93.861
+Makhao Bungmual	24.309	93.857
+Makhao Tampak	24.306	93.858
+Maklang	24.808	93.825
+Makru River	24.701	93.204
+Mamong	24.573	93.515
+Manamjang	24.752	93.780
+Mantripukhri	24.850	93.936
+Maomual	24.423	93.398
+Mapao Christian	24.906	93.927
+Mapao Khullen	24.955	93.925
+Mapao Thangal	24.941	93.922
+Marjing polo statue	24.879	93.954
+Masemjang	24.465	93.709
+Mata	24.297	93.677
+Mata Lambulane	24.336	93.646
+Mateijang	24.289	93.841
+Matijang	24.431	93.707
+Maukot	24.138	93.538
+Mayang Imphal	24.611	93.888
+Mayang Langjing	24.858	93.860
+Misao Lhahvom	24.298	93.696
+Misao Lhavom	24.274	93.713
+Moinador	24.549	93.068
+Moirang	24.501	93.777
+Moirang Mantak	24.443	93.781
+Molcham	24.566	93.512
+Moldak	24.399	93.522
+Molhoi	24.960	93.829
+Mollungthu	24.457	93.587
+Molnom	24.194	93.385
+Molong	24.973	93.148
+Molphai	24.605	93.685
+Molpheitampak	24.470	93.721
+Mombi	24.110	93.939
+Mongbung	24.757	93.127
+Mongbung Meitei	24.759	93.131
+Mongbung Tongneh	24.739	93.776
+Mongjang	24.143	93.595
+Mongken	24.136	93.536
+Monglham	24.402	93.608
+Monglianphai	24.404	93.706
+Mongon	24.289	93.364
+Monjrong	24.792	93.478
+Monjrong Khulen	24.739	93.465
+Motbung	24.999	93.904
+Mualhoih	24.447	93.708
+Mualkot	24.306	93.699
+Muallum	24.188	93.625
+Mualngat	24.469	93.727
+Mualnuam	24.195	93.387
+Mualpi	24.302	93.699
+Mualsang	24.302	93.695
+Mualsang	24.486	93.720
+Mualvom Vangkho	24.257	93.832
+Muibung	24.595	93.489
+Mukti Khulen	24.651	93.409
+Mukti Khullen	24.654	93.394
+Muktina	24.668	93.401
+Muktokhal	24.792	93.176
+Mulam	24.194	93.684
+Mullargao	24.755	93.154
+Munpi	24.321	93.508
+Muolvaiphei	24.339	93.716
+Muolzawl	24.746	93.106
+Mynadhar	24.391	93.090
+Nabil Khuman	24.505	93.642
+Nabil Khunou	24.441	93.656
+Nagajeng	24.937	93.629
+Nahlon	24.542	93.685
+Naithang Punji	24.933	93.176
+Najang	24.513	93.513
+Nakhujang	24.880	93.814
+Nambol	24.715	93.835
+Namching	24.766	93.791
+Namgailong	24.770	93.793
+Namthanjang Rongmei	24.777	93.787
+Naorem	24.736	93.923
+Naranseina	24.517	93.756
+National Games Village	24.821	93.888
+Neilen	24.578	93.470
+Nenthe	24.991	93.183
+New Atengba	24.957	93.316
+New Bijang	24.227	93.874
+New Boljang	24.833	93.780
+New Kaiphundai	24.822	93.228
+New Keithelmanbi	24.774	93.792
+New Kungpi	24.612	93.689
+New Lambulane	24.810	93.948
+New Lamka	24.330	93.698
+New Makhan	24.967	93.860
+New Ningthiching	24.513	93.716
+New Pabram	24.981	93.333
+New Zalenphai	24.433	93.714
+Ngahmunphai	24.775	93.155
+Ngairong	24.441	93.757
+Ngampabung	24.416	93.095
+Ngangkhalawai	24.503	93.758
+Nganukon	24.421	93.742
+Ngathal	24.324	93.694
+Ngurte	24.298	93.719
+Nilakuthi	24.888	93.906
+Ningthembam	24.772	93.103
+Ningthiching	24.510	93.714
+Ningthoukhong	24.572	93.765
+Nomjang	24.401	93.736
+Noney	24.860	93.624
+Nongpok Inkhol	24.806	93.948
+Nungang Kabui	24.674	93.729
+Nungba	24.744	93.418
+Nungchappi	24.766	93.106
+Nungkao	24.801	93.285
+Nungkhal	24.733	93.149
+Nungleiband Gangluan Part III	24.655	93.622
+Nungnang	24.776	93.527
+Nungpan	24.231	93.901
+Nungphou	24.743	93.109
+Nungsai	24.445	93.483
+Nungsai	24.446	93.439
+Nungsai Chiru	24.628	93.726
+Nungsai Chiru	24.638	93.760
+Nurathem	24.999	93.722
+Nutan Bazar	24.878	93.069
+Oinam	24.689	93.813
+Oinamlong	24.742	93.269
+Okoklong	24.784	93.402
+Oktan	24.924	93.701
+Old Gelmol	24.353	93.662
+Old Kaiphundai	24.780	93.200
+Pabram	24.946	93.364
+Pailapool	24.829	93.025
+Paite Veng	24.786	93.917
+Paldai	24.148	93.841
+Pamzal	24.318	93.372
+Panckibot	24.881	93.471
+Pangei	24.910	93.985
+Pangkibot	24.876	93.466
+Panglian singhat sub.div.	24.229	93.654
+Pangmol	24.773	93.203
+Pangmual	24.073	93.370
+Pantha	24.303	93.860
+Parbung	24.247	93.107
+Parvachawm	24.105	93.129
+Patjang	24.316	93.843
+Patpuihmun	24.353	93.071
+Patsoi	24.787	93.867
+Pearsonmun	24.333	93.673
+Pengjang	24.425	93.706
+Phaibak	24.556	93.152
+Phaibong	24.578	93.483
+Phaikhothang	24.280	93.691
+Phailian	24.635	93.118
+Phailianbung	24.275	93.469
+Phaipheng	24.341	93.458
+Phaiphengmun	24.340	93.457
+Phaisan	24.164	93.809
+Phaisan	24.212	93.854
+Phaitol	24.784	93.157
+Phaiyeng	24.846	93.817
+Phalpaleth	24.790	93.533
+Phaorangba	24.637	93.585
+Pherzawl	24.260	93.191
+Phoikon	24.132	93.838
+Phoipi	24.518	93.602
+Phoisanbung	24.457	93.716
+Phoisenphai	24.449	93.723
+Pholjang	24.453	93.714
+Pholjang	24.794	93.769
+Phougakchao Ikhai	24.436	93.723
+Phuanchongjang	24.931	93.653
+Phubala	24.534	93.756
+Phulpui	24.385	93.085
+Phumlou	24.878	93.853
+Phunchonjang	24.496	93.719
+Pinjang Gangluan Part IV	24.647	93.633
+Point 3404	24.408	93.723
+Point 5846	24.633	93.702
+Polo grounds	24.806	93.936
+Ponlen	24.949	93.696
+Potshangbam Khunou	24.901	93.905
+Puandaijang	24.749	93.672
+Pukhrambam	24.677	93.882
+Pumkot Minjang	24.410	93.757
+Punglam	24.896	93.526
+Purum Khullen	24.425	93.950
+Purura Khulen	24.404	93.978
+Raja Bazar	24.888	93.069
+Rambhom	24.996	93.207
+Rangkhung Part 1	24.860	93.590
+Rangkhung Part 2	24.871	93.569
+Rangkhung Part 3	24.876	93.554
+Rashidpur	24.761	93.115
+Rengkai	24.341	93.705
+Rovakot	24.172	93.036
+Sabughat	24.823	93.192
+Sadar Joute	24.737	93.772
+Sadu Chiru	24.739	93.753
+Sadu Chiru Waterfall	24.741	93.747
+Sadu Khoiroi	24.575	93.734
+Sagang	24.385	93.828
+Saheibung	24.824	93.783
+Saheibung peak	24.844	93.762
+Saiboh	24.246	93.839
+Saichang	24.132	93.612
+Saichang	24.432	93.368
+Saichang	24.449	93.407
+Saidan	24.368	93.720
+Saikot	24.334	93.726
+Saikulphai	24.666	93.136
+Sainouzang	24.339	93.356
+Saipum	24.295	93.691
+Saiton	24.428	93.750
+Saiton Awang Leikai	24.437	93.754
+Saiton Khullen	24.423	93.750
+Saiton Khunou	24.430	93.736
+Sajik Tampak	24.139	93.840
+Sambum Phunal	24.465	93.978
+Samuk	24.933	93.754
+Samulamlan	24.358	93.809
+Samurou	24.701	93.903
+Sandong	24.381	93.738
+Sangai viewpoint	24.473	93.817
+Sangaikot	24.294	93.839
+Sangaithel	24.806	93.792
+Santhong	24.449	93.764
+Santing	24.397	93.435
+Sarang Tampak	24.189	93.880
+Sartuinek	24.299	93.042
+Savomphai	24.577	93.094
+Sehjang	24.790	93.698
+Sejang	24.759	93.125
+Sejang	24.834	93.238
+Sekmai	24.966	93.886
+Sekmai Bazar	24.946	93.881
+Selvung	24.491	93.480
+Sempang	24.856	93.432
+Sempat Gangte	24.587	93.308
+Sempat Naga	24.582	93.306
+Sengmai	24.946	93.881
+Senjam Chirang	24.903	93.844
+Senjam Khunou	24.900	93.849
+Senpangjar	24.496	93.742
+Senvon	24.142	93.047
+Senvon peak	24.142	93.047
+Serou	24.268	93.876
+Shalluk	24.204	93.889
+Shantipur	24.983	93.883
+Shartang	24.074	93.732
+Shelkai	24.018	93.805
+Shelkui Khunou	24.064	93.868
+Shuganu	24.295	93.874
+Sialbu	24.184	93.458
+Sialshi	24.113	93.771
+Siangai Namdai	24.647	93.762
+Siangai Namkao	24.635	93.750
+Sibapurikhal	24.569	93.094
+Sibilong	24.768	93.327
+Sibilong	24.802	93.325
+Siden	24.379	93.766
+Siden	24.411	93.737
+Sielmat	24.351	93.697
+Sihjang	24.378	93.783
+Sijang	24.437	93.672
+Silen	24.591	93.670
+Sinam	24.948	93.985
+Sinam Kom	24.954	93.971
+Singda	24.875	93.807
+Singhat	24.143	93.587
+Singheu	24.183	93.825
+Singjamei	24.777	93.942
+Singngat	24.146	93.590
+Singtom	24.266	93.888
+Sinjang	24.306	93.392
+Sinzawl	24.093	93.299
+Sipuikawn	24.214	93.036
+Sokom	24.289	93.884
+Sonapur	24.771	93.130
+Songchal	24.156	93.387
+Songdo	24.450	93.708
+Songgual	24.240	93.850
+Songkong	24.090	93.679
+Songkong	24.596	93.530
+Songlung Kholui	24.887	93.725
+Songpekmun	24.322	93.286
+Songphei	24.901	93.621
+Songphu	24.550	93.546
+Songsang	24.485	93.309
+Songtal	24.165	93.369
+Sribar Lakhipur	24.819	93.001
+Suangdoh	24.089	93.481
+Suangdoh Mualvumpi	24.114	93.498
+Suangpekmun	24.319	93.293
+Suangphumun	24.650	93.176
+Sugnu	24.296	93.875
+Sugnu Tribal	24.295	93.879
+Sugnu Zouveng	24.297	93.879
+Sunushiphai	24.529	93.756
+Taijijang	24.927	93.392
+Taijijong	24.894	93.380
+Tairenpokpi	24.643	93.670
+Tairenpokpi	24.825	93.803
+Taithu	24.301	93.127
+Talphoi	24.318	93.624
+Tamenglong	24.986	93.504
+Tangjeng Khunjao	24.322	93.856
+Tangmual	24.310	93.685
+Tangnuam	24.018	93.132
+Tangnuam	24.327	93.688
+Taodaijang	24.679	93.493
+Taokaonam	24.906	93.338
+Taorem	24.904	93.955
+Tarung	24.837	93.932
+Tatbung	24.791	93.175
+Tatephai	24.989	93.239
+Teigathang	24.037	93.633
+Teijang	24.209	93.871
+Teijang	24.438	93.697
+Teikhang	24.596	93.368
+Teikot	24.126	93.637
+Teiyang	24.452	93.664
+Teljang	24.168	93.859
+Terakhongsongbi	24.461	93.740
+Thamnapokpi	24.510	93.759
+Thanga	24.534	93.835
+Thangboipunji	24.596	93.088
+Thangjing Chiru	24.712	93.721
+Thangjing Chiru	24.802	93.781
+Thangjing Hill	24.468	93.662
+Thangsi	24.512	93.578
+Thanlon	24.268	93.283
+Thas view point	24.616	93.693
+Theikakpi	24.368	93.810
+Thenmuol Khelmuol	24.294	93.722
+Thilon	24.984	93.394
+Thingkal	24.438	93.107
+Thingkaldor	24.441	93.040
+Thingkangphai	24.319	93.688
+Thingkhongjang	24.793	93.694
+Thingou	24.807	93.426
+Thingpuikuol	24.395	93.028
+Thingsat	24.988	93.931
+Thingtatbung	24.752	93.212
+Thiyam	24.690	93.864
+Thiyam	24.767	93.794
+Thlanship	24.144	93.208
+Thompijang	24.138	93.843
+Thongju	24.758	93.937
+Thoroilok	24.464	93.718
+Thoubal	24.639	93.997
+Thoubal Turel	24.640	93.920
+Thuangtam	24.155	93.403
+Thungcheng	24.292	93.899
+Tieulien	24.423	93.043
+Tingjang	24.851	93.463
+Tingkai Khunou	24.708	93.771
+Tingkai viewpoint	24.707	93.735
+Tingkhai Khullen	24.712	93.721
+Tingri	24.921	93.908
+Tinsong	24.290	93.197
+Tipaimukh	24.236	93.025
+Toichum	24.163	93.802
+Tokpa Ching	24.305	93.898
+Tokpa Kabui	24.588	93.733
+Tolbol	24.267	93.282
+Tolbung	24.386	93.152
+Tollen	24.402	93.706
+Tollen	24.721	93.268
+Tongciin	24.009	93.361
+Tonglhang	24.469	93.699
+Tonglon	24.242	93.538
+Tonglon (K)	24.257	93.546
+Tonglon (P)	24.241	93.537
+Tonglon (T)	24.241	93.562
+Torban	24.768	93.947
+Torbung	24.429	93.717
+Torbung Govindpur	24.425	93.718
+Torbung Munjang	24.426	93.715
+Toubul	24.623	93.793
+Toupokpi	24.253	93.898
+Tronglaobi	24.475	93.747
+Tuaitengmun	24.654	93.177
+Tualtel	24.064	93.417
+Tuibong	24.361	93.701
+Tuidam	24.159	93.755
+Tuikham	24.304	93.714
+Tuikhang	24.701	93.770
+Tuikhang Aimol	24.639	93.723
+Tuila River	24.170	93.547
+Tuilakzang	24.134	93.479
+Tuilaphai	24.340	93.589
+Tuilijang	24.341	93.487
+Tuima	24.131	93.414
+Tuining	24.307	93.819
+Tuipi	24.567	93.388
+Tuipiphai	24.382	93.342
+Tuiringphaisen	24.375	93.799
+Tuisen	24.623	93.115
+Tuisomjang	24.401	93.687
+Tuivai	24.092	93.354
+Tuivelzang	24.135	93.538
+Tulihal	24.754	93.886
+Tumjangphai	24.591	93.663
+Tupul	24.732	93.475
+Tupul	24.782	93.663
+Twilelon	24.140	93.842
+Uchatampak	24.296	93.884
+Uchathol	24.779	93.148
+Uchiwa	24.582	93.906
+Uchiwa Awang Leikai	24.590	93.904
+Uchiwa Leirak Achouba	24.582	93.908
+Uchiwa Makha Leikai	24.578	93.907
+Uchiwa Mamang Leikai	24.581	93.910
+Uchiwa Mayai Leikai	24.585	93.907
+Ujungmakhong	24.490	93.741
+Ukha	24.457	93.645
+Ukha Loikhai	24.460	93.637
+Ukhatampak	24.452	93.723
+Umtal	24.216	93.438
+Unopat	24.310	93.900
+Upper Kharkhuplien	24.509	93.117
+Utangpokpi	24.278	93.884
+Uyok Ching	24.714	93.749
+VK Mongbung	24.749	93.779
+Vaiphei Veng	24.851	93.930
+Vaipheimual	24.246	93.298
+Vanbawng	24.041	93.050
+Vanchengphai	24.910	93.381
+Vanchengphai	24.965	93.412
+Vangaichungpao	24.746	93.188
+Vangaichungpao - Part 2	24.754	93.173
+Vangtungbung	24.573	93.414
+Vaozang	24.343	93.653
+Veitum Khullen	24.821	93.751
+Vungbuk	24.323	93.584
+Wabagai	24.531	93.938
+Wabagal	24.530	93.938
+Waheng Khuman	24.668	93.865
+Waikhurok	24.411	93.710
+Wainem	24.687	93.765
+Wairangba	24.936	93.574
+Waishon	24.403	93.670
+Waithou	24.674	93.960
+Waithou Phunal	24.705	93.978
+Wakan	24.945	93.979
+Walkhu	24.213	93.859
+Wangoi	24.674	93.901
+Wangoo	24.385	93.848
+Waphong Inthan	24.891	93.713
+Waroiching	24.740	93.763
+Yamua Khunov	24.491	93.741
+Yanglem Leikai	24.680	93.784
+Yangnomphai	24.383	93.721
+Youpi	24.097	93.980
+Yumnam Khunou	24.685	93.792
+Yumnam Khunou	24.933	93.992
+Zabellei	24.181	93.570
+Zalenkot	24.247	93.861
+Zenhang Lamka	24.346	93.703
+Zikpi Tampak	24.421	93.700
+Zolzam	24.404	93.699
+Zoumun	24.257	93.666
+Zoumunnuam	24.349	93.709
+Zounoi	24.530	93.653

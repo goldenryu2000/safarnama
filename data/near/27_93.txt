@@ -1,0 +1,608 @@
+Aeyer	27.734	93.423
+Amba	27.139	93.768
+Ania Koyer	27.812	93.603
+Anung	27.775	93.609
+Attarang	27.471	93.047
+Bacha	27.117	93.667
+Bagang	27.853	93.542
+Bala	27.902	93.075
+Bala	27.943	93.125
+Balipukhuri	27.010	93.765
+Balu	27.817	93.900
+Bampung Hema	27.985	93.513
+Banderdeva	27.109	93.824
+Baribayang	27.941	93.158
+Bengde	27.662	93.038
+Bihpuria	27.019	93.917
+Bihpuriagaon	27.017	93.917
+Bik	27.751	93.409
+Bindula	27.779	93.785
+Boa	27.684	93.973
+Boa	27.982	93.526
+Bodo	27.680	93.041
+Bogoli	27.211	93.799
+Bokar	27.541	93.095
+Bolya	27.536	93.854
+Bosu Camp	27.656	93.093
+Bree	27.558	93.847
+Bridge Point	27.895	93.430
+Buha	27.724	93.996
+Buhan	27.890	93.283
+Buyang	27.942	93.286
+Byale	27.736	93.068
+Byasi	27.837	93.544
+Byate	27.888	93.444
+Chaba Pokpu	27.830	93.633
+Chambang	27.798	93.776
+Changkung	27.746	93.441
+Chate	27.816	93.606
+Chayangtajo	27.682	93.137
+Chebang	27.736	93.346
+Checkpost	27.297	93.978
+Chege	27.570	93.106
+Cheki	27.869	93.518
+Chello	27.885	93.292
+Chemgeng	27.220	93.103
+Chesa	27.008	93.711
+Chiliang	27.806	93.557
+Chimpu	27.085	93.595
+Chimpu	27.952	93.257
+Chinatoli	27.037	93.964
+Chingkongne	27.917	93.387
+Choba Jamin	27.753	93.616
+Chod	27.346	93.776
+Chodo	27.360	93.779
+Cholo	27.974	93.733
+Chomi	27.956	93.260
+Chote	27.952	93.262
+Chudda	27.415	93.116
+Chulu	27.879	93.055
+Chumgang	27.207	93.137
+Dabom	27.800	93.983
+Dache Sollung	27.691	93.168
+Dado	27.779	93.619
+Daem	27.605	93.663
+Dafla Hills	27.333	93.483
+Dafri	27.518	93.114
+Dambua Tajo	27.679	93.129
+Dangdung	27.745	93.582
+Dangu	27.835	93.529
+Dara	27.862	93.516
+Dara Yangfo	27.733	93.049
+Dari	27.776	93.614
+Datt	27.071	93.632
+Deed	27.594	93.679
+Delung	27.778	93.479
+Dengba	27.856	93.480
+Denka	27.911	93.646
+Deu Ri	27.817	93.281
+Deyang	27.885	93.289
+Diba Koyar	27.738	93.319
+Digging	27.924	93.283
+Dilanggang	27.780	93.414
+Dirji	27.267	93.067
+Dissing Passo	27.002	93.183
+Diya Sullung	27.776	93.012
+Doimukh	27.151	93.755
+Doka	27.582	93.134
+Dokio Pep	27.819	93.613
+Dokre	27.474	93.135
+Dokum Colony	27.813	93.529
+Dolo	27.757	93.401
+Domdila Tajo	27.669	93.108
+Dome	27.945	93.288
+Doni Colony	27.091	93.607
+Doripu Bagang	27.633	93.130
+Dotte	27.997	93.775
+Dui Yambi	27.833	93.483
+Duimukh	27.145	93.753
+Dulahatgaon	27.162	93.994
+Duta	27.583	93.833
+Fachang	27.491	93.040
+Fiago	27.609	93.122
+Fua	27.945	93.264
+Furek	27.914	93.386
+Gaga	27.758	93.445
+Gai	27.462	93.580
+Gane	27.964	93.039
+Gangnee	27.754	93.374
+Gangte	27.810	93.537
+Gangte	27.877	93.894
+Gatom	27.923	93.674
+Gengtung	27.315	93.194
+Giba	27.957	93.866
+Gida Lower	27.813	93.563
+Gida Upper	27.814	93.572
+Gingba	27.980	93.859
+Gonang	27.988	93.517
+Gone	27.957	93.112
+Guchi	27.894	93.951
+Guchi	27.914	93.905
+Gufa	27.735	93.344
+Guha	27.759	93.416
+Gumto	27.139	93.797
+Gumtung	27.310	93.174
+Gyachi	27.826	93.626
+Gyanar	27.732	93.394
+Habia	27.114	93.308
+Hagang	27.852	93.543
+Haleba	27.954	93.221
+Hanche	27.742	93.064
+Hangu	27.558	93.847
+Hapoli	27.533	93.850
+Hapoli	27.575	93.829
+Hapolio	27.404	93.743
+Hara Yangfo	27.752	93.133
+Haraiho	27.980	93.138
+Hari Lemba	27.583	93.843
+Harinablam	27.543	93.119
+Harmutigaon	27.126	93.856
+Harrang	27.932	93.442
+Hatam	27.845	93.515
+Hatu Yua	27.433	93.758
+Hawa Camp	27.353	93.939
+Hebeng	27.835	93.936
+Hebeng	27.869	93.988
+Helam	27.906	93.356
+Hiba	27.867	93.500
+Hija	27.621	93.842
+Hill Top	27.749	93.403
+Hina	27.826	93.621
+Hiya	27.775	93.461
+Hoj	27.261	93.796
+Homi	27.927	93.689
+Hong	27.522	93.839
+Hong	27.559	93.850
+Hora	27.833	93.650
+Hote	27.704	93.504
+Hote	27.805	93.541
+Howa	27.834	93.631
+Hujuriang	27.817	93.609
+Humga Jariang	27.741	93.436
+Itanagar	27.098	93.624
+Jaming Happa	27.758	93.585
+Jattom Sollung	27.761	93.123
+Jayang Bagang	27.755	93.179
+Jeevandept	27.912	93.333
+Jejudada	27.431	93.079
+Jha	27.992	93.799
+Jhome	27.982	93.738
+Jiping	27.678	93.498
+Jiri	27.902	93.395
+Jn To Menzio	27.421	93.742
+Jog	27.905	93.350
+Johak	27.881	93.282
+Jokhio	27.653	93.028
+Joram	27.510	93.774
+Jota Tajo	27.677	93.120
+Jote	27.042	93.464
+Jotte Cheda	27.551	93.145
+Jugriang	27.771	93.318
+Kaberiang	27.758	93.423
+Kafi	27.433	93.100
+Kaglang	27.850	93.562
+Kamayer	27.791	93.391
+Kambang	27.786	93.538
+Kamhapa	27.799	93.555
+Kamke	27.674	93.090
+Kampong	27.775	93.483
+Kamporijo	27.820	93.933
+Kampu	27.742	93.364
+Kamrung	27.834	93.547
+Kanchangjana	27.913	93.321
+Kaney	27.988	93.200
+Kapik Sollung	27.713	93.186
+Kapu	27.888	93.075
+Kapu Dada	27.494	93.068
+Kaung	27.823	93.504
+Kelangkania	27.076	93.132
+Kele	27.903	93.463
+Keriumhapa	27.798	93.579
+Kesse Bagang	27.781	93.203
+Keya	27.885	93.461
+Keyang	27.730	93.130
+Khenawa	27.618	93.017
+Khru River	27.819	93.925
+Kikum	27.823	93.617
+Killo	27.686	93.100
+Kimin	27.306	93.966
+Kimin	27.383	93.933
+Kimin Nadi	27.317	93.967
+Kiodhriang	27.858	93.254
+Kish	27.757	93.428
+Kodela	27.959	93.242
+Kojar	27.836	93.649
+Kokpunayer	27.870	93.264
+Koloriang	27.904	93.355
+Komra	27.852	93.840
+Kopin	27.977	93.742
+Koping	27.829	93.621
+Koropu	27.990	93.202
+Krema Pao	27.658	93.051
+Kugitot	27.558	93.632
+Kush Lami	27.875	93.456
+Kuwa	27.991	93.738
+Laba	27.740	93.419
+Labia	27.993	93.523
+Laching Bagang	27.638	93.152
+Ladu	27.901	93.761
+Lagaa	27.873	93.970
+Laimoya	27.416	93.083
+Lal Ane	27.554	93.330
+Lamniya	27.710	93.013
+Lamrah	27.697	93.037
+Langbang	27.954	93.540
+Langdo	27.745	93.392
+Langria	27.730	93.272
+Lanka	27.000	93.042
+Lapte	27.787	93.920
+Lasak Cheda	27.554	93.190
+Layang	27.796	93.558
+Leba	27.890	93.518
+Lee	27.963	93.203
+Leel	27.844	93.476
+Leel Camp	27.843	93.497
+Lemmi	27.159	93.221
+Lenetso	27.995	93.207
+Lengba	27.742	93.616
+Lengdi	27.968	93.724
+Lengro	27.855	93.559
+Lenko	27.818	93.626
+Leporiang	27.216	93.383
+Leporiang	27.221	93.177
+Leporiang	27.230	93.341
+Leya	27.728	93.293
+Leya	27.979	93.516
+Leyang	27.749	93.448
+Lichi	27.376	93.879
+Ligwa	27.511	93.124
+Lochung	27.528	93.067
+Lodokore	27.955	93.762
+Loffa	27.394	93.001
+Londa	27.514	93.020
+Longlefoth	27.776	93.415
+Loto Yangfo	27.730	93.059
+Lower Guha	27.757	93.425
+Lower Happa	27.826	93.533
+Lower Lichila	27.963	93.228
+Lower Lorio	27.752	93.411
+Luba	27.857	93.979
+Lulupo	27.433	93.417
+Lumte	27.786	93.447
+Lyaba	27.819	93.608
+Machane	27.922	93.077
+Maching	27.677	93.499
+Made	27.978	93.579
+Magney	27.909	93.645
+Magnia	27.967	93.852
+Mai	27.484	93.812
+Maim	27.665	93.487
+Malaring	27.774	93.603
+Malo	27.749	93.360
+Malo	27.956	93.115
+Mangfi Mangam	27.644	93.072
+Manghe 1	27.896	93.391
+Manghe 2	27.907	93.347
+Mara	27.912	93.324
+Margingia Camp	27.631	93.039
+Mechar	27.779	93.022
+Mechi	27.774	93.021
+Medum	27.134	93.267
+Meer	27.779	93.603
+Mengio	27.531	93.489
+Meomey Sullong	27.465	93.199
+Meomey Sullong	27.470	93.166
+Miba	27.824	93.517
+Midpu	27.207	93.757
+Milli	27.951	93.057
+Mingpa	27.740	93.378
+Molo	27.963	93.527
+Mudang Tage	27.604	93.835
+Muiri	27.781	93.609
+Mujariang	27.726	93.291
+Nade	27.962	93.187
+Naharlagun	27.103	93.692
+Naiayahutung	27.776	93.487
+Najibibuk	27.868	93.264
+Namchar Bagang	27.642	93.125
+Namjo	27.943	93.185
+Nampe	27.690	93.018
+Nampe Bagang	27.714	93.031
+Namta Yangfo	27.702	93.053
+Nangram	27.907	93.439
+Napah	27.805	93.538
+Nari Camp	27.646	93.077
+Neelam	27.578	93.676
+Neokhilanghi	27.721	93.329
+Neomi	27.956	93.862
+New Sarli	27.958	93.171
+Niangpo	27.792	93.525
+Niangpopu	27.791	93.525
+Nibi	27.891	93.515
+Nij Laluk	27.119	93.930
+Nikja	27.916	93.354
+Niktak	27.965	93.873
+Nioya	27.831	93.633
+Niringha	27.815	93.607
+Nirjuli	27.128	93.747
+Niz Lakuk	27.121	93.931
+Noju	27.244	93.555
+Nupania	27.556	93.686
+Nyado	27.986	93.826
+Nyapin	27.719	93.375
+Nyapin	27.752	93.395
+Nyobia	27.886	93.291
+Nyolo	27.901	93.308
+Nyori	27.848	93.555
+Nyoung	27.831	93.642
+Nyoya	27.805	93.540
+Old Ziro	27.591	93.827
+Pabua	27.415	93.059
+Pach	27.752	93.429
+Pachese Camp	27.556	93.689
+Pachi Camp	27.481	93.031
+Paching	27.823	93.529
+Pado	27.976	93.576
+Pagba	27.776	93.489
+Pagga	27.850	93.549
+Pagrang	27.851	93.545
+Pagu	27.746	93.599
+Paje Tassar	27.788	93.208
+Paji	27.681	93.492
+Pakba	27.890	93.400
+Pakke Kessang	27.186	93.272
+Palang	27.708	93.271
+Palin	27.695	93.630
+Palin Training Center	27.690	93.628
+Palo	27.944	93.116
+Palov	27.153	93.160
+Pangia	27.633	93.016
+Pania	27.701	93.696
+Pania Sullung	27.617	93.150
+Panio	27.999	93.850
+Panior Nadi	27.398	93.748
+Panung	27.752	93.443
+Panyi	27.874	93.453
+Papin	27.912	93.359
+Pappu Nallah	27.098	93.675
+Papu	27.911	93.392
+Par	27.800	93.952
+Par River	27.133	93.750
+Parang	27.332	93.505
+Pari	27.877	93.481
+Pariuk	27.939	93.290
+Parsi-Parlo	27.990	93.514
+Parte	27.690	93.002
+Patiwa	27.306	93.022
+Patuk	27.971	93.462
+Payagam	27.100	93.338
+Payu	27.729	93.275
+Peel	27.759	93.481
+Pemir	27.718	93.928
+Pemir	27.751	93.959
+Peni	27.394	93.760
+Phara Myodi	27.684	93.203
+Phassang	27.724	93.281
+Phtha	27.294	93.137
+Picha	27.825	93.628
+Picha	27.992	93.763
+Pijo	27.831	93.631
+Pilu	27.450	93.727
+Pinchi	27.774	93.317
+Pinchi Sollung	27.739	93.314
+Pinchi Solung	27.738	93.360
+Pinging	27.899	93.343
+Pipu Dipu	27.517	93.053
+Pipu Dipu	27.557	93.118
+Pirsepa	27.777	93.492
+Pistana	27.505	93.654
+Pita Phul	27.356	93.781
+Pitak	27.780	93.491
+Pizirang (Veo)	27.267	93.088
+Poosa (Neepco)	27.336	93.792
+Pordung	27.607	93.018
+Potin	27.337	93.827
+Powak Korar	27.838	93.526
+Pungrung	27.792	93.563
+Radang	27.908	93.376
+Raddar	27.233	93.544
+Raga	27.078	93.255
+Ragheyer	27.748	93.460
+Raikpobe	27.773	93.497
+Raka	27.692	93.876
+Rakte	27.927	93.264
+Rallang	27.847	93.553
+Raluguha	27.735	93.299
+Ralung	27.737	93.354
+Rambo	27.897	93.343
+Rang	27.350	93.033
+Ranganadi Dam	27.342	93.815
+Rangdo	27.782	93.458
+Rangha	27.923	93.653
+Raris	27.768	93.315
+Raro Sullung	27.689	93.072
+Rate	27.712	93.488
+Rate	27.903	93.404
+Rayak Sollung	27.646	93.119
+Rayak Sollung	27.708	93.139
+Rayeng	27.990	93.752
+Rayer Sollung	27.743	93.311
+Rebe	27.698	93.121
+Regba	27.824	93.516
+Relung	27.927	93.306
+Renchiporing	27.978	93.534
+Renchiporing II	27.981	93.528
+Rengchi	27.891	93.427
+Reopo	27.722	93.496
+Reru	27.583	93.833
+Reyup	27.857	93.562
+Riaga	27.857	93.925
+Riangchi	27.891	93.433
+Ribung	27.817	93.605
+Richi Langu	27.458	93.113
+Rikhyong	27.502	93.003
+Rilong	27.951	93.267
+Rim Pass	27.532	93.794
+Rim Pass N	27.639	93.852
+Ringte	27.841	93.644
+Rite	27.905	93.412
+Riya	27.878	93.047
+Rokjiwa	27.440	93.015
+Romta	27.967	93.983
+Rowa	27.843	93.530
+Rukpu	27.734	93.640
+Rukpu	27.827	93.619
+Ruktepu	27.946	93.239
+Sagalee	27.251	93.492
+Saleriang	27.785	93.320
+Sama Tinali	27.071	93.615
+Sangchu Sollung	27.686	93.153
+Sangdupota	27.043	93.388
+Sangdupota	27.140	93.778
+Sangkun	27.929	93.435
+Sanglum	27.832	93.632
+Sanglum Langi	27.832	93.635
+Sangme	27.855	93.486
+Sango	27.735	93.322
+Sangram	27.812	93.532
+Sangripo	27.723	93.283
+Sangsar	27.912	93.421
+Sangsu	27.895	93.325
+Sangte	27.729	93.288
+Sanoragma	27.417	93.005
+Sape	27.955	93.132
+Sara	27.876	93.516
+Sarli	27.953	93.163
+Sate	27.954	93.157
+Satum	27.912	93.344
+Sawa	27.683	93.052
+Sayata	27.740	93.570
+Seba	27.228	93.033
+Sebba	27.228	93.030
+Sebi	27.928	93.302
+Sekhe	27.350	93.736
+Semma	27.250	93.133
+Semma	27.297	93.097
+Seppa	27.359	93.041
+Sera	27.955	93.555
+Serek	27.825	93.622
+Serewa	27.402	93.104
+Sewaring	27.949	93.210
+Sharma	27.923	93.097
+Shikhi	27.233	93.700
+Shortcut Junction	27.335	93.822
+Sikek	27.614	93.824
+Sikey	27.744	93.378
+Silyo	27.656	93.874
+Singridolo	27.845	93.644
+Sipe	27.947	93.192
+Sodok	27.927	93.676
+Sona	27.810	93.552
+Sossi Bagang	27.648	93.114
+Sullung Tapin	27.894	93.356
+Sulo	27.737	93.315
+Sulung	27.194	93.374
+Sulungyar	27.926	93.385
+Suriu	27.707	93.492
+Tabing	27.740	93.430
+Tabio	27.211	93.384
+Tabri	27.518	93.054
+Tabu	27.762	93.610
+Tabumna	27.860	93.253
+Tabumoreng	27.344	93.074
+Tachak	27.842	93.548
+Tachar	27.570	93.829
+Tacheng	27.925	93.666
+Tado	27.716	93.885
+Tagampu Sollung	27.734	93.114
+Tagang Wagang	27.464	93.118
+Tagengs	27.091	93.506
+Tagengs	27.128	93.592
+Tagia	27.825	93.630
+Tagum	27.836	93.508
+Taha Tahu	27.757	93.613
+Tai	27.826	93.637
+Tai	27.956	93.250
+Taipa	27.907	93.350
+Taji Langpo	27.791	93.530
+Takapop	27.776	93.484
+Takarnam	27.106	93.524
+Take	27.738	93.387
+Taku	27.400	93.067
+Takum	27.795	93.609
+Takyo	27.776	93.474
+Talle Valley	27.534	93.952
+Tallong	27.489	93.023
+Talo	27.543	93.762
+Tamak Sollung	27.650	93.173
+Tamaso	27.128	93.393
+Tamsang Yangfo	27.676	93.092
+Tangmaolia	27.283	93.033
+Tanyo	27.613	93.816
+Tapaha	27.750	93.612
+Tapone	27.906	93.401
+Tapuk	27.757	93.441
+Tarak Lengdi	27.770	93.820
+Tarak Lengdi	27.873	93.727
+Taram	27.963	93.537
+Taraso	27.004	93.417
+Tarawa Yangfo	27.727	93.116
+Tarik	27.992	93.510
+Taris	27.736	93.349
+Tassar Sollung	27.766	93.186
+Tassomiora	27.386	93.078
+Tasum	27.991	93.514
+Tate	27.954	93.270
+Taya Boksa	27.723	93.485
+Tayeng	27.912	93.330
+Tengri	27.348	93.212
+Thalo	27.532	93.750
+Toba	27.916	93.291
+Toku	27.521	93.746
+Topak	27.938	93.234
+Toru	27.216	93.687
+Toru	27.371	93.767
+Torung Gika	27.667	93.202
+Tumlang	27.828	93.490
+Tumrung	27.807	93.547
+Tungi	27.674	93.046
+Tungmar	27.997	93.847
+Upper Lichila	27.980	93.202
+Venia	27.734	93.002
+Veo	27.722	93.017
+Vitalin	27.883	93.062
+Wada Bagang	27.707	93.169
+Wagyang	27.671	93.001
+Walu	27.941	93.136
+Waru	27.885	93.045
+Watay	27.555	93.169
+Weshy	27.449	93.002
+Yaba	27.825	93.619
+Yachuli	27.464	93.769
+Yachuli	27.509	93.781
+Yadung	27.048	93.370
+Yaki	27.836	93.494
+Yakli	27.764	93.021
+Yangfo	27.735	93.145
+Yangte	27.824	93.626
+Yapak 2	27.900	93.380
+Yarbo Po	27.700	93.755
+Yarda	27.757	93.455
+Yarpu	27.910	93.426
+Yarte	27.832	93.514
+Yazali	27.403	93.744
+Yengil	27.389	93.021
+Yengji	27.333	93.017
+Yerba	27.963	93.565
+Yoba	27.973	93.727
+Yomtam	27.924	93.301
+Yorda	27.957	93.710
+Yorung	27.738	93.343
+Yoto	27.325	93.000
+Youndo	27.752	93.440
+Yuba	27.759	93.433
+Yumlam	27.890	93.456
+Yupia	27.146	93.721
+Ziro	27.539	93.815
+Ziro	27.595	93.839
+Ziro Point	27.792	93.526

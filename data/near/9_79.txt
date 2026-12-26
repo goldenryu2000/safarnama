@@ -1,0 +1,190 @@
+Aandiwail	9.895	79.111
+Aathivayal	9.951	79.170
+Agni Teertham	9.289	79.321
+Alattur	9.915	79.127
+Andakudi	9.897	79.108
+Andiyendal	9.991	79.127
+Aniyantidal	9.968	79.018
+Arasangaripattinam	9.890	79.123
+Ariyakundu	9.296	79.276
+Atambur	9.930	79.038
+Athavatthur	9.918	79.016
+Avanam	9.938	79.032
+Ayyampattinam	9.959	79.180
+Ayyanthopu	9.267	79.233
+Bush Island	9.233	79.200
+Chinna Kodapatnam	9.983	79.189
+Chinna Thondi	9.751	79.014
+Chinnudaiyarvalasai	9.291	79.013
+Chitravitangan	9.977	79.087
+Danushkodi panorama	9.150	79.449
+Dhamodharan Pattinam	9.792	79.068
+Dhanushkodi	9.185	79.415
+Elampavayal	9.979	79.030
+Embakkottai	9.919	79.139
+Enathi	9.862	79.088
+Endavayal	9.943	79.131
+Etticheri	9.879	79.050
+Ettuseri	9.835	79.079
+Gandhamadhana Parvatham	9.303	79.305
+Gopalappattinam	9.924	79.149
+Ichangudi	9.992	79.065
+Ilambavayal west	9.980	79.027
+Irumeni	9.309	79.032
+Jagadapatnam	9.968	79.190
+Jegathapattinam	9.968	79.190
+Kadavakottai	9.896	79.095
+Kadavakottai west	9.892	79.099
+Kadukkaivalasai	9.290	79.019
+Kalabam	9.939	79.015
+Kaliyanagari	9.803	79.060
+Kanadu	9.976	79.125
+Kannakkur	9.993	79.116
+Kannamangalam	9.871	79.055
+Kanur	9.995	79.086
+Karur	9.972	79.023
+Katathivayal	9.883	79.079
+Kathiramangalam	9.937	79.067
+Kavadukudi	9.975	79.075
+Keelaembal	9.948	79.150
+Keelamanjakudi	9.967	79.178
+Keelavetti	9.857	79.080
+Kelakkudieruppu	9.858	79.075
+Kilaravayal	9.963	79.143
+Kodakudi	9.965	79.165
+Kodandaramaswami	9.233	79.348
+Kodikulam	9.993	79.201
+Kodipangu	9.777	79.039
+Kodipangu Beach	9.769	79.043
+Koneriyendal	9.995	79.037
+Koorappalli	9.271	79.109
+Kothamangalam	9.949	79.003
+Kothandaramaswamy	9.233	79.348
+Kottaipattinam	9.975	79.196
+Kottaippattanam	9.975	79.196
+Kottapattinam	9.984	79.202
+Kovinikidangu	9.913	79.024
+Kulattur	9.907	79.071
+Kumarappanvayal	9.939	79.156
+Kumulur	9.985	79.035
+Kumulur north	9.990	79.043
+Kunathiranpatti	9.980	79.068
+Kursadi Tivu	9.248	79.211
+Kurunthankudi	9.988	79.129
+Kuttipulichieanthal	9.989	79.004
+Machoor	9.789	79.047
+Manaikkudi	9.985	79.172
+Manangudi	9.276	79.028
+Mandapam	9.283	79.153
+Mandapam Camp	9.276	79.138
+Mangalam	9.972	79.144
+Manjakudi	9.978	79.166
+Maraikayar Pattinam	9.273	79.130
+Marakayarpatnam	9.283	79.133
+Marayakudi	9.976	79.024
+Marthantapuram -I	9.994	79.000
+Marungur	9.837	79.080
+Mathavanenthal	9.865	79.055
+Meiyampuli	9.285	79.282
+Melakavanur	9.975	79.132
+Melkottai	9.969	79.013
+Memisal Sathiramppattinam	9.922	79.143
+Mimisal	9.922	79.140
+Mochiurani	9.273	79.039
+Moovanur	9.999	79.129
+Mukundarayar Chathiram	9.201	79.379
+Musal Tivu	9.200	79.073
+Muthanendal	9.953	79.162
+Muthuramalingapattinam	9.759	79.027
+Mutthukuda	9.870	79.113
+Mutturamalingapattanam	9.764	79.035
+Nambutalai	9.728	79.007
+Nambuthalai	9.727	79.008
+Nariyanendal	9.941	79.122
+Natarajapuram	9.259	79.306
+Nattanipurasakudi	9.928	79.108
+Ninniyur	9.975	79.054
+Niramangalam	9.961	79.036
+Nochiyurani	9.275	79.038
+Odayaval	9.775	79.045
+Oiyaanenthal	9.903	79.106
+Pakkam	9.984	79.146
+Palaiyavettivayal	9.968	79.122
+Palakkudi	9.942	79.164
+Palangulam	9.907	79.107
+Palangulam	9.938	79.159
+Pamban	9.282	79.213
+Pamban Bridge	9.283	79.205
+Pamban Island	9.274	79.291
+Pambar River	9.862	79.120
+Pappakudi	9.979	79.038
+Pappakudi east A.D	9.981	79.046
+Paraiyattur	9.881	79.044
+Pasipattinam	9.811	79.080
+Pathiranvayal	9.831	79.084
+Pattamangalam	9.968	79.065
+Peranur	9.942	79.083
+Periyakottaiyur	9.953	79.030
+Peruvilattur	9.998	79.162
+Pilluvalasai	9.950	79.115
+Pirappanvalasai	9.296	79.043
+Ponbethi	9.957	79.086
+Ponnamangalam	9.889	79.110
+Pottavayal	9.874	79.048
+Poyadanellur	9.874	79.087
+Pudukkudi	9.997	79.216
+Pulavankurichi	9.888	79.097
+Pumorichan Tivu	9.233	79.183
+Pumurichan Tivu	9.236	79.192
+Ramachandrapuram	9.903	79.080
+Rameswaram	9.284	79.313
+Sannathi	9.934	79.155
+Satthamangalam	9.997	79.124
+Sattiyadi	9.936	79.045
+Semangkottai	9.895	79.116
+Senganam	9.916	79.037
+Seyyanam	9.942	79.142
+Shingla Tivu	9.242	79.236
+Sirukadavakkottai	9.882	79.110
+Sirukottaiyur	9.963	79.027
+Siruvilathur	9.990	79.157
+Soiruveli	9.989	79.065
+Soundranayakipuram	9.987	79.077
+Starulanandar Community	9.838	79.076
+Sukkanenthal	9.863	79.095
+Sullani	9.985	79.062
+Sundarapandianpattinam	9.842	79.098
+Sundarapandiyanpattanam	9.841	79.098
+Talanur	9.979	79.108
+Tanikkondan	9.971	79.073
+Tennamarai	9.897	79.051
+Tevanimangalam	9.905	79.128
+Thangachimadam	9.285	79.250
+Thathani	9.971	79.132
+Theerthandathanam	9.826	79.086
+Thevayal	9.784	79.049
+Thirukkalyanapuram	9.928	79.007
+Thiruppunavaasal Kaalani	9.875	79.075
+Thiruppunavasal	9.856	79.069
+Thiruvirunthavayal	9.956	79.007
+Thondi	9.742	79.018
+Tiyattur	9.912	79.080
+Tiyyur	9.930	79.030
+Tondi	9.742	79.018
+Uchipuli	9.312	79.015
+Vadavatti	9.997	79.021
+Valayanvayal	9.964	79.010
+Vanichiyendal	9.975	79.186
+Varikkudi	9.993	79.019
+Varshalei	9.900	79.017
+Vatakku kudieruppu	9.868	79.074
+Vattanam	9.779	79.057
+Veelimar	9.871	79.098
+Veezhimar	9.898	79.105
+Velangudi	9.752	79.021
+Velivayal	9.915	79.111
+Velvarai	9.938	79.109
+Vettivayal	9.969	79.035
+Vettivayal	9.978	79.151
+Vilakkenanthal	9.756	79.022
+Vilankattur	9.961	79.047

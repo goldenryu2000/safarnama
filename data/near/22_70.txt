@@ -1,0 +1,319 @@
+Adabalka	22.458	70.679
+Aji River	22.792	70.405
+Alia Bada	22.453	70.218
+Amaran	22.825	70.559
+Amarsar	22.585	70.910
+Amba Nagar	22.880	70.626
+Ambala	22.776	70.542
+Ambedkar Nagar	22.558	70.673
+Amran	22.825	70.558
+Amrapar	22.632	70.789
+Amrapar - Nagalapar	22.805	70.716
+Anandpar	22.322	70.846
+Anandpur	22.417	70.722
+Arikh	22.253	70.009
+Arni Timba	22.600	70.819
+Badanpar	22.795	70.605
+Bagathala	22.854	70.722
+Balachadi	22.602	70.216
+Balamba	22.737	70.425
+Bandar	22.716	70.281
+Bangavadi	22.629	70.605
+Bedi	22.461	70.749
+Bedi	22.501	70.044
+Bedi Port	22.507	70.032
+Bela	22.855	70.531
+Bela	22.898	70.888
+Beraja	22.396	70.005
+Bhadra	22.660	70.345
+Bhadva	22.090	70.909
+Bhalsan Mota	22.319	70.168
+Bhimkata	22.799	70.465
+Bhimkatta	22.799	70.465
+Bhunava	22.047	70.785
+Bileshwar	22.380	70.834
+Bodka	22.704	70.538
+Bora ka Thal	22.781	70.353
+Borki	22.923	70.565
+Chachapar	22.746	70.687
+Chandli	22.146	70.589
+Chandrapar	22.957	70.028
+Chandrapur	22.604	70.959
+Changa Village	22.341	70.046
+Chapara	22.187	70.460
+Chatar	22.127	70.233
+Chavda	22.440	70.303
+Chela	22.373	70.052
+Dahinsara	22.961	70.618
+Dahisarda Aji	22.483	70.652
+Dared	22.416	70.056
+Devaliya	22.622	70.636
+Dharampur	22.542	70.538
+Dhrol	22.568	70.416
+Dhroliya	22.542	70.712
+Dhudkot	22.793	70.577
+Dhunvav	22.487	70.136
+Dhuvav	22.487	70.136
+Dondi River	22.489	70.587
+Falla	22.531	70.307
+Fatsar	22.805	70.637
+Gadh	22.739	70.426
+Gadhka	22.256	70.956
+Gandhi Nagar	22.792	70.685
+Ganeshpur	22.563	70.704
+Gauridad	22.397	70.794
+Gavridad	22.396	70.793
+Ghanteshvar	22.336	70.753
+Ghotu	22.842	70.899
+Ghunada	22.693	70.634
+Ghunada(Khanpar)	22.693	70.634
+Gokulpur	22.613	70.493
+Gulab Nagar	22.778	70.685
+Hadala	22.440	70.762
+Hadatoda	22.648	70.440
+Hadmatia	22.433	70.483
+Hadmatiya	22.434	70.480
+Hajamchora	22.690	70.428
+Hamirpar	22.513	70.710
+Hapa	22.476	70.117
+Harbatiyali	22.596	70.742
+Hariana	22.603	70.261
+Haripar	22.474	70.602
+Haripar	22.580	70.443
+Haripar	22.588	70.741
+Haripar	22.945	70.858
+Haripur Village	22.274	70.003
+Hirapar	22.603	70.698
+Jabalpur	22.633	70.737
+Jalia	22.438	70.397
+Jalia devani	22.433	70.401
+Jaliya	22.462	70.817
+Jam Wanthali	22.436	70.328
+Jambuda	22.521	70.205
+Jambura	22.533	70.200
+Jamburi Nar	22.558	70.162
+Jamnagar	22.473	70.055
+Jamsar	22.794	70.435
+Janak Nagar	22.822	70.823
+Jasapur	22.216	70.420
+Jashapar	22.681	70.534
+Jay manufacturing	22.149	70.797
+Jayva	22.540	70.473
+Jepur	22.868	70.769
+Jindra Bet	22.567	70.000
+Jivapar	22.821	70.613
+Jivapar Tankara	22.600	70.784
+Jodhpar Zala	22.546	70.635
+Jodiya	22.693	70.305
+Jodiya Bandar	22.717	70.283
+Juni Pipali	22.861	70.867
+Kagdadi	22.480	70.784
+Kagdari	22.479	70.784
+Kalavad	22.214	70.383
+Kaliana	22.262	70.148
+Kalvan Island	22.600	70.033
+Kalyanpur	22.647	70.725
+Kankot	22.488	70.879
+Kansumara	22.428	70.031
+Kerali	22.839	70.644
+Kesia	22.668	70.394
+Khakhadabela No.6	22.499	70.621
+Khakhadabela No.7	22.522	70.607
+Khakhara (Boksana)	22.609	70.575
+Khakhdabela No.1	22.505	70.619
+Khakhdabela No.2	22.483	70.631
+Khakhdabela No.5	22.515	70.608
+Khandera	22.282	70.312
+Khankotra	22.295	70.250
+Khanpar	22.748	70.641
+Kharba	22.188	70.051
+Kharchia	22.852	70.607
+Khareda	22.925	70.971
+Khareri	22.072	70.481
+Kharva	22.538	70.424
+Khijariya	22.286	70.502
+Khimrana	22.471	70.166
+Khirasra	22.238	70.652
+Khodapipar	22.557	70.607
+Khorana	22.430	70.844
+Khorna	22.393	70.832
+Kolithar	22.026	70.661
+Kotda Nayani	22.505	70.804
+Kotda Sangani	22.044	70.865
+Kothabhadukiya	22.163	70.463
+Kotharia	22.234	70.819
+Kotharia	22.657	70.819
+Kothariya	22.457	70.708
+Kothariya	22.830	70.502
+Koyali	22.749	70.611
+Krushna Nagar	22.627	70.551
+Krushnanagar Koyli	22.744	70.587
+Kuvadava	22.359	70.945
+Kuvadra	22.359	70.945
+Lakhatar	22.627	70.380
+Laloi	22.223	70.240
+Lalpar	22.805	70.877
+Lalpur	22.610	70.555
+Latipur	22.623	70.527
+Lerakh Nadi	22.917	70.000
+Lilapar	22.769	70.850
+Lodhika	22.133	70.632
+Lumbinin Nagar	22.445	70.118
+Lunseriya	22.599	70.998
+Luwarsal	22.094	70.131
+Machliwar	22.181	70.300
+Mahendranagar	22.840	70.860
+Mahendrapur	22.720	70.709
+Makansar	22.752	70.918
+Manamora	22.813	70.474
+Manekpur	22.609	70.434
+Manekvada	22.818	70.676
+Matel	22.731	70.995
+Matwa	22.339	70.219
+Mavnagam	22.799	70.541
+Meghapar(Zala)	22.658	70.659
+Meghpar	22.693	70.488
+Meghpur	22.658	70.659
+Memara	22.234	70.029
+Mengni	22.087	70.680
+Mitana	22.557	70.747
+Moda	22.439	70.239
+Modpar	22.532	70.574
+Morana	22.709	70.473
+Morbi	22.818	70.835
+Morpur	22.900	70.664
+Morvi	22.817	70.838
+Mota khijadiya	22.667	70.713
+Mota vagudad	22.567	70.487
+Moti Vavdi	22.811	70.675
+Moviya	22.444	70.600
+Mulila	22.125	70.396
+Naghedi	22.437	70.009
+Nana Rampar	22.709	70.717
+Nana Vagudad	22.573	70.479
+Nana khijadiya	22.678	70.708
+Nashada Surji	22.613	70.667
+Nasitpar	22.715	70.719
+Navagam	22.322	70.845
+Navagam Ghed	22.497	70.082
+Navlakhi	22.960	70.446
+Navlakhi Port	22.960	70.445
+Nekname	22.509	70.692
+Neshada (Khanpar)	22.723	70.656
+New Jiragadh	22.726	70.517
+New Jivapar	22.815	70.612
+New Khajuradi	22.517	70.539
+New Kotharia	22.658	70.842
+Niari River	22.417	70.603
+Nichimandal	22.862	70.964
+Nikava	22.190	70.532
+Old Jiragadh	22.720	70.511
+Old Kerali	22.845	70.648
+Old Khajuradi	22.510	70.540
+Otala	22.601	70.633
+Padana	22.728	70.556
+Paddhari	22.436	70.600
+Pal	22.212	70.759
+Panch Dwarka	22.583	70.883
+Panchasar	22.796	70.756
+Panchasara Nana	22.235	70.120
+Panchasiya	22.628	70.919
+Patel Chock	22.235	70.797
+Payal Forgings e	22.185	70.800
+Phala	22.531	70.308
+Phuljar Nadi	22.337	70.122
+Pipaliya	22.095	70.775
+Pipaliyaraj	22.563	70.828
+Pipartora	22.279	70.086
+Piplana	22.146	70.857
+Pitar	22.685	70.563
+Pithad	22.685	70.563
+Prabhu Nagar	22.561	70.743
+Pratabhgadh	22.544	70.860
+Rabda	22.129	70.780
+Raj fiber chock	22.234	70.795
+Rajasthali	22.196	70.439
+Rajkot	22.167	70.917
+Rajkot	22.305	70.803
+Rajpara	22.113	70.882
+Rajpur	22.770	70.775
+Ram para	22.122	70.934
+Rameshwar Nagar	22.762	70.685
+Ramgadh	22.731	70.602
+Ramnagar	22.951	70.975
+Rampar	22.981	70.071
+Rampur	22.554	70.299
+Rangeet River	22.370	70.104
+Rangmati River	22.465	70.086
+Rangpur	22.924	70.903
+Rapar	22.853	70.498
+Rasnal	22.672	70.587
+Ratanpar	22.405	70.799
+Ravapara	22.796	70.826
+Refuzee Colony	22.314	70.797
+Rib	22.121	70.746
+Rohishala	22.523	70.663
+Rozi Island	22.533	70.033
+Rozi Mata	22.548	70.043
+Sagadiya	22.573	70.531
+Sakhpar	22.462	70.686
+Saktasanala	22.787	70.803
+Sanala	22.787	70.804
+Sanala	22.886	70.922
+Sanara-ka-Rel	22.567	70.017
+Sanghad	22.981	70.036
+Sanosra	22.187	70.438
+Sanskar society	22.265	70.822
+Saori	22.600	70.667
+Sarapdar	22.354	70.617
+Saraya	22.600	70.680
+Sardhar	22.140	70.985
+Sarmana	22.104	70.163
+Sarwad	22.980	70.700
+Savdi	22.599	70.662
+Shahpur	22.156	70.771
+Shakti Nagar	22.551	70.674
+Shampar	22.888	70.513
+Shapur	22.981	70.893
+Shree Machchhunagar	22.687	70.474
+Sindhawadar	22.547	70.891
+Sisang	22.217	70.484
+Soyal	22.554	70.355
+Sudhadhuna	22.535	70.527
+Sui River	22.935	70.482
+Sumra	22.440	70.443
+Sunshine fiberglass	22.234	70.798
+Tankara	22.656	70.749
+Tarana Dhar	22.726	70.482
+Theba	22.440	70.132
+Thorala	22.779	70.714
+Thoriyali	22.576	70.577
+Timbdi	22.650	70.591
+Tithava	22.605	70.871
+Titwala	22.719	70.843
+Tol	22.638	70.810
+Tora	22.065	70.390
+Trajpar	22.816	70.867
+Tuna	22.986	70.082
+Tuna Fishing Harbour	22.969	70.104
+Ukarda	22.478	70.649
+Umiyanagar	22.713	70.695
+Unchimandal	22.849	70.937
+Und River	22.735	70.273
+Unurala	22.034	70.308
+Vachhakpar	22.481	70.729
+Vadali	22.195	70.883
+Vaghgargh	22.666	70.659
+Vajdi	22.261	70.707
+Valasan	22.558	70.795
+Vanapari	22.443	70.588
+Vijaynagar	22.423	70.768
+Virpar	22.785	70.410
+Virvav	22.560	70.686
+Virwao	22.560	70.686
+Wadala	22.033	70.124
+Wankaner	22.615	70.950
+Wanthali	22.438	70.327
+kOTDA SAGHNI	22.044	70.864
+lights at lakhota lake view points	22.466	70.070
+lights of lakhota view point	22.463	70.070

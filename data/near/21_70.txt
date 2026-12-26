@@ -1,0 +1,192 @@
+Agatrai	21.366	70.254
+Ajab	21.264	70.355
+Akha	21.418	70.229
+Ambaji Peak (Girnar)	21.528	70.527
+Ambaliya	21.580	70.354
+Amrapur	21.165	70.427
+Amrapur	21.723	70.051
+Anandpur	21.403	70.517
+Bagadu	21.375	70.513
+Bagasara	21.486	70.956
+Bagasra	21.487	70.955
+Balagam	21.370	70.099
+Balapur	21.584	70.910
+Bantva	21.488	70.076
+Bantwa	21.489	70.077
+Barvala-Baval	21.719	70.834
+Bavalwala Chowk	21.177	70.635
+Bhalechda	21.490	70.165
+Bhalgam MOta	21.443	70.859
+Bhanduri	21.107	70.281
+Bhavnath	21.528	70.501
+Bhayavadar	21.393	70.992
+Bhayavadar	21.855	70.248
+Bhesan	21.553	70.707
+Bholawat	21.011	70.462
+Bildi	21.869	70.947
+Bilkha	21.440	70.600
+Chandawari	21.221	70.450
+Chandigadh	21.349	70.199
+Charkhardi	21.902	70.663
+Chorwad	21.029	70.233
+Chura	21.597	70.818
+Dadhala Ness	21.231	70.587
+Dagad	21.502	70.176
+Dalkhania	21.241	70.927
+Damrala	21.551	70.914
+Dedakadi Parks base	21.274	70.583
+Derdi	21.750	70.995
+Desinga	21.572	70.006
+Devalia Lion Safari Park	21.157	70.506
+Dhank	21.775	70.132
+Dhoraji	21.735	70.449
+Dolatpara	21.559	70.466
+Drafa	21.969	70.103
+Dungarpur	21.445	70.494
+Farer	21.456	70.005
+Gadu	21.054	70.290
+Galvav	21.492	70.199
+Ganod	21.671	70.184
+Gigasaran	21.287	70.953
+Gijarati	21.120	70.121
+Girnar	21.500	70.500
+Girnar Hills	21.528	70.533
+Gomta	21.870	70.729
+Gondal	21.958	70.801
+Gorakhnath	21.528	70.531
+Gundasara	21.961	70.803
+Hadala	21.557	70.951
+Handala	21.354	70.209
+Information Centre	21.182	70.556
+Isra	21.324	70.161
+Jalia	21.797	70.276
+Jam Jodhpur	21.902	70.032
+Jam Kandoma	21.893	70.497
+Jamjodhpur	21.902	70.036
+Jamkandorna	21.897	70.500
+Janjariya Juna	21.443	70.943
+Janjariya Nava	21.449	70.943
+Jetalsar	21.709	70.576
+Jetalsar Junction	21.730	70.573
+Jetpur	21.754	70.619
+Jodhpur	21.902	70.033
+Jonpur	21.387	70.215
+Joshipura	21.550	70.460
+Junagadh	21.522	70.458
+Junej	21.462	70.023
+Kadiyavad	21.506	70.464
+Kagadadi	21.403	70.960
+Kalana	21.592	70.290
+Kamadhia	21.848	70.928
+Kamleshwar Nes	21.203	70.657
+Kamnath Temple	21.136	70.177
+Kandal Cannon	21.521	70.470
+Kandorna	21.893	70.496
+Katakpara	21.471	70.204
+Kerambha	21.266	70.554
+Keshod	21.301	70.252
+Khada ness	21.234	70.552
+Khalipur	21.557	70.430
+Khambalya	21.046	70.188
+Khamdhrol	21.542	70.457
+Khari	21.544	70.990
+Khari River	21.078	70.137
+Kharia	21.427	70.522
+Khijadiya	21.549	70.997
+Khimpadar	21.397	70.459
+Khiradhar	21.062	70.484
+Khokhri	21.836	70.823
+Kodvav	21.514	70.016
+Kolki	21.794	70.222
+Kothadi	21.440	70.190
+Kuba	21.394	70.760
+Kunkavav	21.634	70.980
+Lathodra	21.186	70.293
+Limbuda	21.573	70.088
+Lohej	21.167	70.066
+Lunghia	21.408	70.926
+Lungiya	21.406	70.926
+Madhda	21.373	70.190
+Madhupur	21.030	70.601
+Malanaka	21.249	70.506
+Maliya	21.160	70.307
+Manavadar	21.498	70.141
+Mandodra	21.419	70.158
+Manekwara	21.472	70.846
+Mangalapur	21.393	70.237
+Mangrol	21.124	70.120
+Mangrol Bandar	21.110	70.101
+Mangrol Bara	21.083	70.133
+Manpur	21.303	70.458
+Marad	21.682	70.374
+Mariti Nagar keshod	21.299	70.261
+Marmat	21.582	70.022
+Marmath	21.582	70.022
+Mendarda	21.323	70.443
+Merwadar	21.728	70.109
+Meswan	21.260	70.282
+Mewasa	21.874	70.595
+Moj River	21.715	70.291
+Monvel	21.357	70.904
+Motibaug	21.509	70.449
+Movana	21.324	70.227
+Moviya	21.916	70.846
+Muliyasa	21.382	70.190
+Mullawada	21.525	70.463
+Nandarkha	21.459	70.183
+Nani Khodiyar	21.288	70.473
+Nanighansari	21.297	70.169
+Navavaghaniya	21.595	70.977
+Navghan Kuvo	21.524	70.471
+Ojat Nadi	21.365	70.061
+Ojat River	21.450	70.817
+Padodar Ghed	21.337	70.169
+Paneli	21.872	70.156
+Pasvaliya	21.377	70.223
+Piplana	21.440	70.242
+Pipli	21.316	70.189
+Pithadia	21.792	70.650
+Pithadiya	21.586	70.941
+Rafala	21.457	70.887
+Ranpur	21.574	70.668
+Sajdiyali	21.936	70.558
+Samadhiyala	21.435	70.972
+Samega	21.523	70.012
+Sapar	21.448	70.910
+Saradiya	21.582	70.041
+Sarangpipli	21.460	70.199
+Sardargarh	21.571	70.201
+Sarsai	21.342	70.697
+Sasa	21.170	70.598
+Sasan Gir	21.169	70.597
+Satodad	21.985	70.454
+Sendarda	21.401	70.242
+Shapur	21.467	70.375
+Sherdi	21.585	70.141
+Shergad	21.237	70.337
+Shergadh	21.236	70.337
+Shil	21.189	70.046
+Sidsar	21.875	70.106
+Sodaori	21.094	70.848
+Sudavad	21.425	70.905
+Sultanpur	21.767	70.865
+Supedi	21.762	70.377
+Talala	21.055	70.529
+Thana Galol	21.696	70.688
+Thombs of the Babi Kings	21.523	70.461
+Tikar	21.426	70.208
+Trakuda	21.955	70.650
+Uben River	21.469	70.301
+Upleta	21.743	70.282
+Vaghaniya Juna	21.583	70.968
+Vanthali	21.477	70.332
+Vanthli	21.477	70.331
+Vekaria	21.317	70.913
+Vinchhavad	21.451	70.738
+Vinu	21.689	70.226
+Virpur	21.848	70.698
+Visavadar	21.342	70.753
+Wadali	21.966	70.298
+Wadia	21.690	70.814
+Zanzarda	21.524	70.432
+talala	21.056	70.530

@@ -1,0 +1,42 @@
+Abasar	24.289	70.609
+Alonia	24.389	70.961
+Anklo	24.656	70.975
+Arniaro	24.429	70.528
+Band	24.397	70.954
+Bhaka	24.399	70.620
+Bhimla	24.331	70.859
+Borla	24.365	70.345
+Chotal	24.886	70.950
+Dabra	24.400	70.449
+Dadhor	24.416	70.486
+Dainala	24.395	70.421
+Deepla	24.960	70.958
+Dhedlai	24.313	70.598
+Dhingasro	24.604	70.979
+Didwa	24.377	70.977
+Dilwash Rind	24.882	70.918
+Great Rann of Kutch	24.072	70.724
+Gundi	24.829	70.987
+Husain Ka Tala	24.997	70.996
+Jaleli	24.349	70.944
+Juna Unt ka Palia	24.484	70.979
+Khariaro	24.435	70.569
+Kuwala	24.346	70.903
+Mungaria	24.438	70.476
+Nabisar	24.345	70.237
+Nawa Unt Ka Palia	24.470	70.989
+Nawatala Bakhasar	24.912	70.981
+Phulparo	24.372	70.937
+Rasani	24.374	70.956
+Rate ka tala	24.902	70.998
+Rohilo	24.866	70.978
+Sindal Bet	24.062	70.050
+Sindi jo Vandhio	24.249	70.649
+Sujon Ka Niwan	24.938	70.994
+Tar Abdul Rahim	24.976	70.918
+Tar Abdur Rahim	24.969	70.922
+Tar Allah Rakhio Dal	24.939	70.901
+Tirar	24.297	70.068
+Vagho Bajir	24.907	70.907
+Varnhar	24.923	70.939
+Vikasar	24.366	70.609

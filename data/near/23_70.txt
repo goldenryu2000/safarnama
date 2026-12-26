@@ -1,0 +1,298 @@
+Adesar	23.559	70.984
+Adhoi	23.396	70.512
+Adhoi (Pasakayara)	23.387	70.509
+Adipur	23.073	70.091
+Ajapar	23.165	70.114
+Amaliyara	23.233	70.480
+Amarapar	23.907	70.447
+Amardi	23.334	70.224
+Ambapar	23.232	70.052
+Amrapar	23.486	70.896
+Amrapar (1)	23.384	70.132
+Amrapar (2)	23.362	70.077
+Anandpar	23.818	70.768
+Anjar	23.110	70.028
+Antarjal	23.057	70.080
+Badalpar	23.460	70.735
+Badalpar Ugaamri	23.464	70.759
+Badargadh	23.465	70.617
+Bageshree township 1	23.120	70.114
+Bageshree township 2	23.120	70.116
+Bageshree township 3	23.119	70.115
+Bageshree township 4	23.120	70.111
+Bageshree township 5	23.119	70.114
+Balasar	23.841	70.670
+Bambhanka	23.811	70.360
+Bandhadi	23.399	70.312
+Baniari	23.388	70.173
+Bapuari	23.850	70.355
+Bela	23.874	70.804
+Bhachau	23.298	70.346
+Bharapar	23.007	70.101
+Bharidia (Bhutakia)	23.553	70.799
+Bharudia	23.573	70.424
+Bhimasar	23.192	70.165
+Bhimasar	23.540	70.873
+Bhimasar (Rapar)	23.540	70.874
+Bhimdevka	23.316	70.775
+Bhimdevka Agni	23.305	70.782
+Bhimdevka Attamri	23.319	70.757
+Bhimdevka Dakshin	23.308	70.776
+Bhimdevka Uttar	23.324	70.768
+Bhujpar (Bachau)	23.319	70.158
+Budharmora	23.336	70.190
+Chakuvandh	23.434	70.637
+Chandrani	23.288	70.066
+Chandrodi	23.307	70.673
+Cherabali	23.209	70.726
+Chhadavada	23.277	70.450
+Chhadwala	23.277	70.448
+Chhotapar	23.492	70.784
+Chirai Mota	23.218	70.257
+Chirai Moti	23.225	70.263
+Chirai Nani	23.200	70.221
+Chirai Nani	23.217	70.258
+Chitrod	23.410	70.677
+Chobari	23.526	70.334
+Chopadva	23.274	70.292
+Chudva	23.140	70.183
+Dabhunda	23.531	70.683
+Dagila Vandh	23.473	70.650
+Dajavandh	23.846	70.666
+Davri	23.707	70.641
+Dedarva	23.444	70.684
+Dedharva Ishan	23.464	70.724
+Deolia	23.012	70.993
+Desalpur	23.747	70.685
+Deshalpar (Rapar)	23.747	70.685
+Deshalpar Kothavara	23.702	70.642
+Devaliya	23.011	70.993
+Devisar (Anjar)	23.354	70.130
+Dhadadhroni Vandh	23.532	70.539
+Dhamadka	23.330	70.167
+Dholavira	23.875	70.218
+Dholovira	23.875	70.217
+Dhora Changa	23.550	70.800
+Dhoria vadi vistar	23.557	70.774
+Dudhai	23.320	70.127
+Fatehgadh	23.700	70.846
+Fossil Trees	23.940	70.188
+Fulpara	23.317	70.800
+Fulpara Attamri	23.319	70.792
+Fulpara Dakshini	23.306	70.797
+Fulpara Ugamru	23.322	70.808
+Gadhada	23.869	70.375
+Gadhada Rasaji	23.896	70.406
+Gagodar	23.410	70.812
+Gagodhar Attamri	23.406	70.797
+Gagodhar Ugamri	23.415	70.815
+Galpadar	23.090	70.114
+Gandhidham	23.072	70.132
+Ganeshpar	23.851	70.388
+Gavaripar	23.625	70.488
+Gebalsa Pir	23.272	70.699
+Gedi	23.712	70.740
+Ghanithal	23.450	70.838
+Gharana	23.338	70.527
+Godpar	23.252	70.590
+Govindpar	23.433	70.644
+Hamirpar Moti	23.601	70.813
+Hamirpar Nani	23.649	70.818
+Hanuman Vandh	23.868	70.829
+Hirapar	23.319	70.042
+IFFCO Colony	23.064	70.120
+IOC Colony	23.070	70.119
+Jadavas	23.446	70.823
+Jadsa	23.462	70.440
+Jadupar (Bhangera)	23.531	70.906
+Jagatpar	23.393	70.150
+Janan	23.833	70.302
+Jangi	23.211	70.538
+Jaru	23.194	70.001
+Jatavada (Jilar Vandh)	23.884	70.678
+Jatawada	23.834	70.715
+Jesda	23.620	70.511
+Jetpur	23.002	70.892
+Jhuran	23.368	70.001
+Kabrau	23.342	70.243
+Kadol	23.473	70.292
+Kadoli	23.463	70.283
+Kakarva	23.493	70.405
+Kakreji	23.081	70.919
+Kalyanpar (Bachau)	23.843	70.263
+Kalyanpar (Rapar)	23.603	70.673
+Kandla port trust township	23.077	70.133
+Kankhoi	23.558	70.388
+Kanmer	23.411	70.863
+Kanpar	23.591	70.789
+Kanthkot	23.481	70.469
+Kanthkot	23.505	70.507
+Karmariya	23.357	70.380
+Karuda	23.586	70.718
+Katariya Juna	23.305	70.619
+Katariya Nava	23.259	70.571
+Khadir Island	23.867	70.333
+Khakhrechi	23.083	70.916
+Khandek	23.644	70.864
+Khari Rohar	23.075	70.173
+Kharoda	23.874	70.234
+Kharoi	23.440	70.340
+Khengarji Bet	23.009	70.182
+Khengarpar	23.317	70.081
+Khengarpar	23.588	70.483
+Khirai	23.465	70.653
+Khirsara Mota	23.338	70.055
+Khirsara Nana	23.317	70.067
+Khodasar	23.342	70.664
+Khodiyar Vandh	23.861	70.814
+Kidana	23.031	70.111
+Kidianagaru	23.478	70.778
+Kidiyanagar	23.478	70.776
+Kotda	23.285	70.083
+Kuda (Kuda-Jampar)	23.549	70.461
+Kuda BSF	23.531	70.437
+Kumbhardi	23.343	70.263
+Kumbhardi Nana	23.300	70.263
+Kumbhariya (Rapar)	23.344	70.723
+Kunbharkhada	23.820	70.769
+Kurshnanagar	23.557	70.471
+Lakadiya	23.346	70.580
+Lakda Vandh	23.739	70.568
+Lakhagadh	23.569	70.932
+Lakhapar	23.209	70.080
+Lakhdhirgadh (Alepar)	23.197	70.625
+Lakhpat (Bachau)	23.361	70.471
+Laliana	23.267	70.543
+Lodrani	23.910	70.619
+Lodrani (Parkara Vandh)	23.899	70.614
+Lothia	23.368	70.000
+Lunva	23.271	70.239
+Machchhu River	23.149	70.769
+Maliya	23.093	70.760
+Manaba	23.291	70.750
+Manfara	23.484	70.349
+Mangadh	23.482	70.861
+Mangadh Dhuva	23.437	70.902
+Mangadh Timba	23.428	70.903
+Manjuvas	23.689	70.885
+Mathak	23.000	70.025
+Mauvana (Shivagadh)	23.860	70.835
+May	23.438	70.373
+Mayani	23.328	70.796
+Meghpar (Kumbhardi)	23.066	70.066
+Meghpar (Kunjisar)	23.376	70.353
+Meghpar Borichi	23.100	70.052
+Mevasa	23.406	70.725
+Mevasa Attamri	23.404	70.709
+Mevasa Dakshin	23.393	70.727
+Mevasa Ugamri	23.402	70.766
+Mithi Rohar	23.102	70.153
+Moda	23.635	70.904
+Modpar	23.222	70.596
+Modsar (Bhuj)	23.337	70.000
+Modvadar	23.149	70.148
+Momaymora (Rapar)	23.668	70.932
+Morgar	23.341	70.207
+Morgar	23.376	70.224
+Mouana	23.837	70.860
+Nagalpar	23.746	70.684
+Naliyatimbo	23.441	70.710
+Naliyatimbo Dakshin	23.434	70.723
+Naliyatimbo Ugamri	23.439	70.721
+Nandasar	23.612	70.636
+Nara	23.446	70.538
+Naranpar (Rapar)	23.651	70.483
+Naransari	23.294	70.619
+Nava Trambau	23.584	70.564
+Navapara	23.577	70.634
+Ner	23.418	70.301
+Nilpar (Rapar)	23.512	70.622
+Pabu Vadigaam	23.378	70.836
+Padampar	23.505	70.840
+Padana	23.164	70.191
+Pagivandh	23.541	70.552
+Pakistan view	23.936	70.176
+Palanpar	23.553	70.605
+Palanswa	23.466	70.927
+Pandya No Gadh	23.496	70.995
+Pashwadi Khara	23.160	70.085
+Pashwadi Mitha	23.165	70.061
+Pethapar	23.316	70.729
+Piprapati	23.335	70.556
+Pragpar	23.545	70.746
+Pratap Gadh	23.383	70.725
+Rajansar	23.310	70.583
+Rajthali	23.301	70.713
+Ramnagar	23.549	70.469
+Rampar (Rapar)	23.356	70.654
+Rampar Vandh	23.386	70.462
+Ramvav	23.545	70.472
+Ramwao	23.545	70.472
+Rapar	23.250	70.021
+Rapar	23.572	70.644
+Ratanpar	23.860	70.364
+Ratatalav (Anjar)	23.139	70.004
+Ratneshwar	23.555	70.711
+Rav Moti	23.658	70.592
+Ravechi	23.671	70.610
+Ravechipatia	23.667	70.761
+Sai	23.489	70.695
+Samakhiali	23.303	70.507
+Sangadh	23.648	70.782
+Sanva	23.609	70.957
+Sanva Nava	23.614	70.966
+Sany	23.439	70.800
+Sany Nairutya	23.394	70.769
+Sarasla	23.469	70.531
+Satapar	23.163	70.046
+Selari	23.618	70.731
+Shikarpur	23.260	70.668
+Shikarpur (Surajbari)	23.225	70.698
+Shikarpur Agni	23.252	70.709
+Shikarpur Dakshin	23.217	70.707
+Shinay	23.038	70.058
+Shinaya	23.038	70.058
+Shivlakha	23.383	70.587
+Sikara	23.340	70.301
+Sindhu Baug	23.073	70.115
+Sonalva	23.565	70.763
+Sudana Vandh	23.660	70.531
+Sukhpar (Bachau)	23.288	70.193
+Sukhpar Ugamri (Bachau)	23.303	70.204
+Sukhpur	23.283	70.194
+Surba Vandh	23.714	70.625
+Sureshwar (Badalpar)	23.456	70.747
+Suvai	23.612	70.492
+Suvi	23.612	70.493
+Taga	23.506	70.986
+Tapar	23.236	70.135
+Thanpar	23.672	70.627
+Thoriari	23.351	70.759
+Thoriyani	23.325	70.733
+Tindalva Mota	23.509	70.715
+Toraniya	23.444	70.477
+Trambau (Rapar)	23.589	70.581
+Umaiya	23.586	70.758
+Vajepar	23.579	70.482
+Vallabhpar	23.538	70.775
+Vamka	23.427	70.425
+Vandhiya	23.247	70.616
+Vanoi	23.607	70.443
+Varsamedi	23.137	70.100
+Varsana	23.176	70.207
+Vasatva	23.423	70.572
+Vavania Bandar	23.018	70.550
+Vavaniya	23.006	70.610
+Vekra	23.489	70.804
+Versara	23.874	70.600
+Vijpasar (Bachau)	23.343	70.431
+Villora (Kanmer)	23.384	70.830
+Vondh	23.287	70.396
+Vondhada	23.341	70.403
+Vrajvani	23.816	70.797
+Wandhia	23.247	70.615
+Wondh	23.299	70.398
+addme	23.378	70.825
+addme	23.395	70.740
+khanpar	23.378	70.689
+traditionnal block printing by Abdul jabbar Mohammed Khatri	23.329	70.167

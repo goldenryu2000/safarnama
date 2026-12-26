@@ -1,15 +1,11 @@
 import * as gl from '../vendor/maplibre-gl.mjs';
 import { getThumb } from './store.js';
 import { BUS } from './ui.js';
-import { inOrder, km } from './util.js';
+import { THEMES } from './themes.js';
+import { km } from './util.js';
 
 gl.setWorkerUrl(new URL('../vendor/maplibre-gl-worker.mjs', import.meta.url).href);
 
-const C = {
-  sea: '#0e7c8b', land: '#2b909c', landLine: '#4ba5af',
-  india: '#eef6ee', visited: '#ffb92e', line: '#9cc4c0', edge: '#07404a',
-  ink: '#0b2b33', pink: '#d81b60',
-};
 const INDIA = [[67.6, 6.4], [97.6, 37.3]];
 
 // City names shown on the map: [name, lng, lat, importance (1 shows first)].
@@ -37,8 +33,63 @@ const CITIES = [
 const fc = (features) => ({ type: 'FeatureCollection', features });
 const city = () => ['step', ['zoom'], ['==', ['get', 'n'], 1], 4.6, ['<=', ['get', 'n'], 2], 5.4, ['<=', ['get', 'n'], 3], 6.4, true];
 
-function style(world, states, border) {
-  const online = { source: 'detail', minzoom: 6 };
+const TEXT = ['Anek Latin'];
+/** Every layer, in the colours of theme `key`. */
+function layersIn(key) {
+  const C = THEMES[key], online = { source: 'detail', minzoom: 6 }, halo = { 'text-halo-color': C.india, 'text-halo-width': 1.6 };
+  return [
+    { id: 'sea', type: 'background', paint: { 'background-color': C.sea } },
+    { id: 'world', type: 'fill', source: 'world', paint: { 'fill-color': C.world } },
+    { id: 'states', type: 'fill', source: 'states', paint: {
+      'fill-antialias': false,
+      // Close up, the colour steps back so that the land and roads can be read.
+      'fill-color': ['interpolate', ['linear'], ['zoom'], 5.5, ['case', ['boolean', ['feature-state', 'visited'], false], C.lit, C.india], 8, C.india] } },
+    { id: 'woods', type: 'fill', ...online, 'source-layer': 'landcover', filter: ['==', ['get', 'class'], 'wood'],
+      paint: { 'fill-color': '#4d9a5d', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0, 8, C.night ? 0.12 : 0.2] } },
+    // The real shape of the land, when online.
+    { id: 'relief', type: 'hillshade', source: 'relief', paint: { 'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 4, 0.4, 10, 0.5],
+      'hillshade-shadow-color': C.shade, 'hillshade-accent-color': C.shade, 'hillshade-highlight-color': C.night ? C.line : '#ffffff' } },
+    { id: 'hover', type: 'fill', source: 'states', paint: { 'fill-color': C.ink,
+      'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.08, 0] } },
+    { id: 'rivers', type: 'line', ...online, minzoom: 5, 'source-layer': 'waterway', filter: ['in', ['get', 'class'], ['literal', ['river', 'canal']]],
+      paint: { 'line-color': C.sea, 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.5, 12, 3] } },
+    { id: 'water', type: 'fill', ...online, minzoom: 5, 'source-layer': 'water', paint: { 'fill-color': C.sea } },
+    { id: 'roads', type: 'line', ...online, minzoom: 7, 'source-layer': 'transportation',
+      filter: ['in', ['get', 'class'], ['literal', ['motorway', 'trunk', 'primary', 'secondary', 'tertiary', 'minor']]],
+      layout: { 'line-cap': 'round', 'line-join': 'round' },
+      paint: { 'line-color': C.night ? C.quiet : '#ffffff', 'line-opacity': C.night ? 0.45 : 0.9,
+        'line-width': ['interpolate', ['exponential', 1.5], ['zoom'], 7, ['match', ['get', 'class'], ['motorway', 'trunk'], 1.2, 'primary', 0.7, 0.2],
+          16, ['match', ['get', 'class'], ['motorway', 'trunk'], 14, ['primary', 'secondary'], 11, 6]] } },
+    { id: 'state-lines', type: 'line', source: 'states', paint: { 'line-color': C.line, 'line-opacity': 0.55, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.6, 8, 1.8] } },
+    { id: 'border', type: 'line', source: 'border', layout: { 'line-join': 'round' }, paint: { 'line-color': C.line, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.9, 5, 1.5, 8, 2.6] } },
+    { id: 'villages', type: 'symbol', ...online, minzoom: 8.5, 'source-layer': 'place',
+      filter: ['in', ['get', 'class'], ['literal', ['city', 'town', 'village', 'suburb']]],
+      layout: { 'text-field': ['coalesce', ['get', 'name:en'], ['get', 'name:latin'], ['get', 'name']], 'text-font': TEXT, 'text-size': 14, 'text-padding': 8,
+        'symbol-sort-key': ['coalesce', ['get', 'rank'], 99] },
+      paint: { 'text-color': C.ink, ...halo } },
+    { id: 'trips', type: 'line', source: 'trips', layout: { 'line-cap': 'round' }, paint: { 'line-color': C.strong, 'line-width': 2.5, 'line-dasharray': [0.1, 2.2] } },
+    ...['driven', 'leg'].map((id) => ({ id, type: 'line', source: id, layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': C.strong, 'line-width': 4 } })),
+    { id: 'famous', type: 'symbol', source: 'famous', minzoom: 5,
+      layout: { 'icon-image': `mark:star:${key}`, 'icon-padding': 5, 'text-field': ['step', ['zoom'], '', 6, ['get', 'name']], 'text-font': TEXT, 'text-size': 14,
+        'text-anchor': 'top', 'text-offset': [0, 0.9], 'text-optional': true, 'text-max-width': 8 },
+      paint: { 'text-color': C.ink, ...halo } },
+    { id: 'city-dots', type: 'circle', source: 'cities', maxzoom: 8.5, filter: city(), paint: { 'circle-radius': 3, 'circle-color': C.ink, 'circle-stroke-color': C.india, 'circle-stroke-width': 1.2 } },
+    { id: 'cities', type: 'symbol', source: 'cities', maxzoom: 8.5, filter: city(),
+      layout: { 'text-field': ['get', 'name'], 'text-font': TEXT, 'text-size': ['interpolate', ['linear'], ['zoom'], 3.5, 13, 7, 16],
+        'text-variable-anchor': ['left', 'right', 'top', 'bottom'], 'text-radial-offset': 0.5, 'text-justify': 'auto', 'symbol-sort-key': ['get', 'n'] },
+      paint: { 'text-color': C.ink, ...halo } },
+    { id: 'wishes', type: 'symbol', source: 'wishes', layout: { 'icon-image': `mark:heart:${key}`, 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
+    { id: 'pins', type: 'symbol', source: 'pins',
+      layout: { 'icon-image': ['get', 'cover'], 'icon-anchor': 'bottom', 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
+    { id: 'badge', type: 'circle', source: 'pins', filter: ['has', 'point_count'],
+      paint: { 'circle-radius': 12, 'circle-color': C.act, 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 2, 'circle-translate': [19, -56] } },
+    { id: 'count', type: 'symbol', source: 'pins', filter: ['has', 'point_count'],
+      layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': TEXT, 'text-size': 14, 'text-allow-overlap': true, 'text-ignore-placement': true },
+      paint: { 'text-color': C.actInk, 'text-translate': [19, -56] } },
+  ];
+}
+
+function style(world, states, border, key) {
   return {
     version: 8,
     sources: {
@@ -47,6 +98,7 @@ function style(world, states, border) {
         attribution: 'Boundaries: <a href="https://github.com/datameet/maps">DataMeet</a> (CC BY 4.0), places: <a href="https://www.geonames.org">GeoNames</a> (CC BY 4.0), <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>' },
       border: { type: 'geojson', data: border, tolerance: 0.2 },
       cities: { type: 'geojson', data: fc(CITIES.map(([name, x, y, n]) => ({ type: 'Feature', properties: { name, n }, geometry: { type: 'Point', coordinates: [x, y] } }))) },
+      relief: { type: 'raster-dem', url: 'https://tiles.mapterhorn.com/tilejson.json' },
       // Rivers, roads and village names, when online. Its country borders are left
       // out on purpose: they don't match the Survey of India boundary.
       detail: { type: 'vector', url: 'https://tiles.openfreemap.org/planet' },
@@ -58,59 +110,13 @@ function style(world, states, border) {
       pins: { type: 'geojson', data: fc([]), cluster: true, clusterRadius: 44, clusterMaxZoom: 15,
         clusterProperties: { cover: [['coalesce', ['accumulated'], ['get', 'cover']], ['get', 'cover']] } },
     },
-    layers: [
-      { id: 'sea', type: 'background', paint: { 'background-color': C.sea } },
-      { id: 'world', type: 'fill', source: 'world', paint: { 'fill-color': C.land } },
-      { id: 'world-line', type: 'line', source: 'world', paint: { 'line-color': C.landLine, 'line-width': 0.8 } },
-      { id: 'states', type: 'fill', source: 'states', paint: {
-        'fill-antialias': false,
-        'fill-color': ['case', ['boolean', ['feature-state', 'visited'], false], C.visited, C.india] } },
-      { id: 'hover', type: 'fill', source: 'states', paint: { 'fill-color': C.ink,
-        'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.08, 0] } },
-      { id: 'woods', type: 'fill', ...online, 'source-layer': 'landcover', filter: ['==', ['get', 'class'], 'wood'],
-        paint: { 'fill-color': '#4d9a5d', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0, 8, 0.2] } },
-      { id: 'rivers', type: 'line', ...online, minzoom: 5, 'source-layer': 'waterway', filter: ['in', ['get', 'class'], ['literal', ['river', 'canal']]],
-        paint: { 'line-color': '#2a9aa9', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.5, 12, 3] } },
-      { id: 'water', type: 'fill', ...online, minzoom: 5, 'source-layer': 'water', paint: { 'fill-color': '#2a9aa9' } },
-      { id: 'roads', type: 'line', ...online, minzoom: 7, 'source-layer': 'transportation',
-        filter: ['in', ['get', 'class'], ['literal', ['motorway', 'trunk', 'primary', 'secondary', 'tertiary', 'minor']]],
-        layout: { 'line-cap': 'round', 'line-join': 'round' },
-        paint: { 'line-color': '#fff', 'line-opacity': 0.9,
-          'line-width': ['interpolate', ['exponential', 1.5], ['zoom'], 7, ['match', ['get', 'class'], ['motorway', 'trunk'], 1.2, 'primary', 0.7, 0.2],
-            16, ['match', ['get', 'class'], ['motorway', 'trunk'], 14, ['primary', 'secondary'], 11, 6]] } },
-      { id: 'state-lines', type: 'line', source: 'states', paint: { 'line-color': C.ink, 'line-opacity': 0.28, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.6, 8, 1.8] } },
-      { id: 'border', type: 'line', source: 'border', layout: { 'line-join': 'round' }, paint: { 'line-color': C.edge, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.7, 5, 1.4, 8, 2.6] } },
-      { id: 'villages', type: 'symbol', ...online, minzoom: 8.5, 'source-layer': 'place',
-        filter: ['in', ['get', 'class'], ['literal', ['city', 'town', 'village', 'suburb']]],
-        layout: { 'text-field': ['coalesce', ['get', 'name:en'], ['get', 'name:latin'], ['get', 'name']], 'text-font': ['Mukta'], 'text-size': 14, 'text-padding': 8,
-          'symbol-sort-key': ['coalesce', ['get', 'rank'], 99] },
-        paint: { 'text-color': C.ink, 'text-halo-color': '#fff', 'text-halo-width': 1.6 } },
-      { id: 'trips', type: 'line', source: 'trips', layout: { 'line-cap': 'round' }, paint: { 'line-color': C.pink, 'line-width': 2.5, 'line-dasharray': [0.1, 2.2] } },
-      ...['driven', 'leg'].map((id) => ({ id, type: 'line', source: id, layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': C.pink, 'line-width': 4 } })),
-      { id: 'famous', type: 'symbol', source: 'famous', minzoom: 3.9,
-        layout: { 'icon-image': 'mark:star', 'icon-padding': 5, 'text-field': ['step', ['zoom'], '', 6, ['get', 'name']], 'text-font': ['Mukta'], 'text-size': 14,
-          'text-anchor': 'top', 'text-offset': [0, 0.9], 'text-optional': true, 'text-max-width': 8 },
-        paint: { 'text-color': '#07505c', 'text-halo-color': '#fff', 'text-halo-width': 1.6 } },
-      { id: 'city-dots', type: 'circle', source: 'cities', maxzoom: 8.5, filter: city(), paint: { 'circle-radius': 3, 'circle-color': C.ink, 'circle-stroke-color': '#fff', 'circle-stroke-width': 1.2 } },
-      { id: 'cities', type: 'symbol', source: 'cities', maxzoom: 8.5, filter: city(),
-        layout: { 'text-field': ['get', 'name'], 'text-font': ['Mukta'], 'text-size': ['interpolate', ['linear'], ['zoom'], 3.5, 13, 7, 16],
-          'text-variable-anchor': ['left', 'right', 'top', 'bottom'], 'text-radial-offset': 0.5, 'text-justify': 'auto', 'symbol-sort-key': ['get', 'n'] },
-        paint: { 'text-color': C.ink, 'text-halo-color': 'rgba(255,255,255,.85)', 'text-halo-width': 1.5 } },
-      { id: 'wishes', type: 'symbol', source: 'wishes', layout: { 'icon-image': 'mark:heart', 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
-      { id: 'pins', type: 'symbol', source: 'pins',
-        layout: { 'icon-image': ['get', 'cover'], 'icon-anchor': 'bottom', 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
-      { id: 'badge', type: 'circle', source: 'pins', filter: ['has', 'point_count'],
-        paint: { 'circle-radius': 12, 'circle-color': C.pink, 'circle-stroke-color': '#fff', 'circle-stroke-width': 2, 'circle-translate': [19, -56] } },
-      { id: 'count', type: 'symbol', source: 'pins', filter: ['has', 'point_count'],
-        layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': ['Mukta'], 'text-size': 14, 'text-allow-overlap': true, 'text-ignore-placement': true },
-        paint: { 'text-color': '#fff', 'text-translate': [19, -56] } },
-    ],
+    layers: layersIn(key),
   };
 }
 
 const R = 2, W = 60, H = 70; // pin size in CSS pixels, drawn at 2x
 
-function pinImage(photo, letter) {
+function pinImage(photo, letter, C) {
   const c = document.createElement('canvas');
   c.width = W * R; c.height = H * R;
   const g = c.getContext('2d', { willReadFrequently: true });
@@ -122,25 +128,25 @@ function pinImage(photo, letter) {
   g.beginPath(); g.arc(30, 30, 21.5, 0, 7); g.clip();
   if (photo) g.drawImage(photo, 8, 8, 44, 44);
   else {
-    g.fillStyle = C.pink; g.fillRect(0, 0, W, W);
-    g.fillStyle = '#fff'; g.font = '700 25px "Baloo 2", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillStyle = C.act; g.fillRect(0, 0, W, W);
+    g.fillStyle = C.actInk; g.font = '700 26px Khand, "Anek Devanagari", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
     g.fillText(letter, 30, 32);
   }
   return g.getImageData(0, 0, W * R, H * R);
 }
 
 const MARKS = {
-  star: ['#0e7c8b', 11, 'M12 5.500l2 4.300 4.700.6-3.400 3.200.9 4.700-4.200-2.300-4.200 2.300.9-4.700-3.400-3.200 4.700-.6z'],
-  heart: [C.pink, 14, 'M12 18.500C4 13 5.500 7 9 7c1.500 0 2.500 1 3 2 .5-1 1.500-2 3-2 3.500 0 5 6-3 11.500z'],
+  star: ['strong', 'surf', 11, 'M12 5.500l2 4.300 4.700.6-3.400 3.200.9 4.700-4.200-2.300-4.200 2.300.9-4.700-3.400-3.200 4.700-.6z'],
+  heart: ['act', 'actInk', 14, 'M12 18.500C4 13 5.500 7 9 7c1.500 0 2.500 1 3 2 .5-1 1.500-2 3-2 3.500 0 5 6-3 11.500z'],
 };
-function markImage([color, r, path]) {
+function markImage([back, front, r, path], C) {
   const size = (r + 3) * 2, c = document.createElement('canvas');
   c.width = c.height = size * R;
   const g = c.getContext('2d');
   g.scale(R, R); g.translate(size / 2, size / 2);
-  g.fillStyle = color; g.strokeStyle = '#fff'; g.lineWidth = 2;
+  g.fillStyle = C[back]; g.strokeStyle = '#fff'; g.lineWidth = 2;
   g.beginPath(); g.arc(0, 0, r, 0, 7); g.fill(); g.stroke();
-  g.scale(r / 11, r / 11); g.translate(-12, -12); g.fillStyle = '#fff'; g.fill(new Path2D(path));
+  g.scale(r / 11, r / 11); g.translate(-12, -12); g.fillStyle = C[front]; g.fill(new Path2D(path));
   return g.getImageData(0, 0, size * R, size * R);
 }
 
@@ -159,7 +165,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 const letterOf = (title) => [...title.trim()][0]?.toUpperCase() ?? '';
 
-export async function createMap(el, { onPin, onGroup, onTap, onPlace }) {
+export async function createMap(el, theme, { onPin, onGroup, onTap, onPlace }) {
   const [t, w] = await Promise.all(['data/india.topo.json', 'data/world.topo.json'].map(async (u) => (await fetch(u)).json()));
   const states = topojson.feature(t, t.objects.states);
   const border = topojson.mesh(t, t.objects.states, (a, b) => a === b);
@@ -167,8 +173,8 @@ export async function createMap(el, { onPin, onGroup, onTap, onPlace }) {
   world.features = world.features.filter((f) => f.properties.name !== 'India' && f.properties.name !== 'Antarctica');
 
   const map = new gl.Map({
-    container: el, style: style(world, states, border), bounds: INDIA, fitBoundsOptions: { padding: 24 },
-    minZoom: 2.6, maxZoom: 17, maxBounds: [[48, -12], [118, 48]],
+    container: el, style: style(world, states, border, theme), bounds: INDIA, fitBoundsOptions: { padding: 24 },
+    minZoom: 2.2, maxZoom: 17, maxBounds: [[20, -50], [140, 62]],
     dragRotate: false, pitchWithRotate: false, touchPitch: false, attributionControl: false, fadeDuration: 150,
     locale: { 'NavigationControl.ZoomIn': 'Zoom in', 'NavigationControl.ZoomOut': 'Zoom out' },
   });
@@ -176,16 +182,18 @@ export async function createMap(el, { onPin, onGroup, onTap, onPlace }) {
   map.keyboard.disableRotation();
   map.addControl(new gl.AttributionControl({ compact: true }), 'bottom-left');
   map.once('load', () => el.querySelector('.maplibregl-compact-show')?.classList.remove('maplibregl-compact-show'));
-  map.addControl(new gl.NavigationControl({ showCompass: false }), 'bottom-right');
+  map.addControl(new gl.NavigationControl({ showCompass: false }), 'top-right');
   // Losing the internet only loses the extra detail; the map itself is local.
-  map.on('error', (e) => { if (e.sourceId !== 'detail') console.warn(e.error); });
+  map.on('error', (e) => { if (!['detail', 'relief'].includes(e.sourceId)) console.warn(e.error); });
 
   // Pin pictures are drawn the first time the map needs them.
   const drawing = new Map();
   const drawPin = async (id) => {
-    if (id.startsWith('mark:')) return map.addImage(id, markImage(MARKS[id.slice(5)]), { pixelRatio: R });
-    const value = id.slice(6), blob = id.startsWith('photo:') && (await getThumb(value));
-    const image = pinImage(blob ? await createImageBitmap(blob) : null, blob === false ? value : '');
+    // mark:star:THEME, title:THEME:LETTER or photo:ID
+    const [kind, a, b] = id.split(':');
+    if (kind === 'mark') return map.addImage(id, markImage(MARKS[a], THEMES[b]), { pixelRatio: R });
+    const blob = kind === 'photo' && (await getThumb(a));
+    const image = pinImage(blob ? await createImageBitmap(blob) : null, kind === 'title' ? b : '', THEMES[kind === 'title' ? a : theme]);
     if (!map.hasImage(id)) map.addImage(id, image, { pixelRatio: R });
   };
   map.setMissingStyleImageResolver((id) => {
@@ -233,7 +241,16 @@ export async function createMap(el, { onPin, onGroup, onTap, onPlace }) {
     else map.fitBounds(b, { padding: 90, maxZoom: 14 });
   });
 
-  let visited = new Set(), bus;
+  let visited = new Set(), bus, shown = [], layers = layersIn(theme);
+  // On a phone a sheet lies over the bottom of the map: how much it covers before it is pulled up.
+  const under = () => {
+    const sheet = matchMedia('(max-width:760px)').matches && document.querySelector('.panel>.sheet');
+    return sheet ? Math.max(0, el.clientHeight - sheet.offsetTop) : 0;
+  };
+  const pins = () => map.getSource('pins').setData(fc(shown.map((m) => ({
+    type: 'Feature', geometry: { type: 'Point', coordinates: [m.lng, m.lat] },
+    properties: { id: m.id, cover: m.photos[0] ? `photo:${m.photos[0]}` : `title:${theme}:${letterOf(m.title)}` },
+  }))));
   const sleep = (ms, signal) => new Promise((ok) => { const t = setTimeout(ok, ms); signal.addEventListener('abort', () => { clearTimeout(t); ok(); }); });
   // Leave room for the replay card, which covers the bottom of the map.
   const room = () => {
@@ -243,23 +260,39 @@ export async function createMap(el, { onPin, onGroup, onTap, onPlace }) {
   const around = (stops) => stops.reduce((b, m) => b.extend([m.lng, m.lat]), new gl.LngLatBounds());
   return {
     map, states: states.features,
-    show(memories) {
-      map.getSource('pins').setData(fc(memories.map((m) => ({
-        type: 'Feature', geometry: { type: 'Point', coordinates: [m.lng, m.lat] },
-        properties: { id: m.id, cover: m.photos[0] ? `photo:${m.photos[0]}` : `title:${letterOf(m.title)}` },
-      }))));
-      const now = new Set(memories.map((m) => m.state));
+    /** Pins for `list`; the states of `been` are lit. */
+    show(list, been = list) {
+      shown = list; pins();
+      const now = new Set(been.map((m) => m.state));
       for (const id of new Set([...now, ...visited])) map.setFeatureState({ source: 'states', id }, { visited: now.has(id) });
       visited = now;
     },
+    recolour(key) {
+      if (key === theme) return;
+      theme = key;
+      const next = layersIn(key), differ = (a, b) => JSON.stringify(a) !== JSON.stringify(b);
+      next.forEach((l, i) => {
+        for (const [k, v] of Object.entries(l.paint ?? {})) if (differ(v, layers[i].paint[k])) map.setPaintProperty(l.id, k, v);
+        if (differ(l.layout?.['icon-image'], layers[i].layout?.['icon-image'])) map.setLayoutProperty(l.id, 'icon-image', l.layout['icon-image']);
+      });
+      layers = next;
+      if (shown.some((m) => !m.photos[0])) pins();
+    },
     showFamous(list) { map.getSource('famous').setData(pointsOf(list)); },
     showWishes(list) { map.getSource('wishes').setData(pointsOf(list)); },
-    /** Dotted lines join safarnamas written within two weeks of each other: one trip. */
-    showTrips(memories) {
-      const o = inOrder(memories);
-      const lines = o.slice(1).map((m, i) => [o[i], m]).filter(([a, b]) => new Date(b.date) - new Date(a.date) <= 14 * 864e5 && km(a.lat, a.lng, b.lat, b.lng) > 1);
-      map.getSource('trips').setData(linesOf(lines.map(([a, b]) => bow(a, b))));
+    /** Dotted lines join the stops of each trip. */
+    showTrips(trips) {
+      map.getSource('trips').setData(linesOf(trips.flatMap((t) => t.stops.slice(1).map((m, i) => [t.stops[i], m]))
+        .filter(([a, b]) => km(a.lat, a.lng, b.lat, b.lng) > 1).map(([a, b]) => bow(a, b))));
     },
+    /** One trip's route, drawn solid and brought into view. */
+    openTrip(stops) {
+      map.resize();
+      map.getSource('trips').setData(fc([]));
+      map.getSource('driven').setData(linesOf(stops.slice(1).map((m, i) => bow(stops[i], m))));
+      map.fitBounds(around(stops), { padding: { top: under() ? 150 : 90, bottom: under() + 24, left: 60, right: 70 }, maxZoom: stops.length > 1 ? 11 : 8, duration: calm.matches ? 0 : 1200 });
+    },
+    closeTrip() { map.getSource('driven').setData(fc([])); },
     /** Drives the bus from the second-last stop to the last. Resolves true on arrival, false if interrupted. */
     async drive(stops, signal) {
       const to = stops[stops.length - 1], from = stops[stops.length - 2];
@@ -312,11 +345,11 @@ export async function createMap(el, { onPin, onGroup, onTap, onPlace }) {
     goTo(lat, lng) {
       map.resize(); // the reading view changes the map's width
       map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 7), duration: 1200 }); },
-    home() { map.fitBounds(INDIA, { padding: 24 }); },
+    home(quick) { map.resize(); map.fitBounds(INDIA, { padding: { top: under() ? 84 : 24, left: 24, right: 24, bottom: under() + 16 }, ...(quick && { duration: 0 }) }); },
     setPicking(on) { picking = on; },
     mark(at) {
       dropped?.remove(); dropped = null;
-      if (at) dropped = new gl.Marker({ color: C.pink }).setLngLat([at.lng, at.lat]).addTo(map);
+      if (at) dropped = new gl.Marker({ color: THEMES[theme].act }).setLngLat([at.lng, at.lat]).addTo(map);
     },
     /** Slides the map only if `card` would hide the marked spot. */
     uncover(at, card) {

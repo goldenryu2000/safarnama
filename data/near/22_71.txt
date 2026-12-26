@@ -1,0 +1,136 @@
+Acharda	22.477	71.860
+Akadia	22.098	71.454
+Anandpur	22.225	71.168
+Aniali	22.150	71.183
+Ankevalia Mota	22.841	71.454
+Atkot	22.010	71.149
+Babar kot	22.259	71.568
+Bala road	22.796	71.699
+Baldanu	22.570	71.700
+Baldhoi	22.049	71.064
+Bamanbor toll plaza	22.424	71.087
+Bamanbore	22.416	71.029
+Baoli	22.928	71.399
+Barvala	22.154	71.892
+Barwala	22.152	71.896
+Bhadia Anandpur	22.225	71.167
+Bhadla	22.187	71.101
+Bhadli	22.021	71.438
+Bhalala	22.851	71.886
+Bhimnath	22.247	71.922
+Bhimora	22.337	71.240
+Bhimrad	22.079	71.578
+Bhogava River	22.657	71.990
+Bhoika	22.504	71.890
+Bhorka	22.509	71.839
+Bhupatbhai Matholiya	22.108	71.769
+Boria	22.560	71.734
+Botad	22.169	71.668
+Chachana	22.459	71.895
+Chamraj	22.734	71.569
+Charadva	22.926	71.026
+Chhalala	22.419	71.807
+Chobari	22.261	71.206
+Chokadi	22.483	71.607
+Chokri	22.482	71.606
+Chotila	22.424	71.199
+Chuda	22.482	71.688
+Daladi	22.584	71.069
+Dedadra	22.770	71.762
+Devlia	22.789	71.845
+Devpara	22.576	71.119
+Dhajala	22.373	71.414
+Dhandhalpur	22.393	71.362
+Dhandhuka	22.382	71.979
+Dhanki	22.951	71.866
+Dhinkwali	22.142	71.753
+Dhrangadhra	22.991	71.466
+Digsar	22.713	71.502
+Doliya	22.523	71.368
+Gajanvav	22.916	71.403
+Gedi	22.619	71.946
+Ghanshyampur	22.960	71.205
+Gundiali	22.610	71.616
+Halenda	22.087	71.052
+Hampar	22.906	71.571
+Indian Wild Ass Sanctuary	22.986	71.461
+Jalila	22.259	71.809
+Janra	22.085	71.693
+Jasdan	22.040	71.205
+Kantharia	22.422	71.863
+Kapadiyali	22.130	71.936
+Kariyani	22.095	71.802
+Khandiya	22.457	71.855
+Khas -Sarangpur	22.234	71.734
+Kherali	22.691	71.603
+Khodiyar nagar	22.196	71.659
+Khodu	22.803	71.484
+Kodh	22.887	71.307
+Kothariya	22.756	71.713
+Lakhamanchi	22.580	71.145
+Lakhtar	22.855	71.791
+Lathidad	22.108	71.768
+Lilapur road	22.931	71.831
+Limbad	22.978	71.889
+Limbdi	22.567	71.806
+Lunsar	22.662	71.104
+Mathak	22.842	71.057
+Matra	22.262	71.373
+Mesaria	22.471	71.096
+Methan	22.985	71.645
+Mevasa	22.293	71.257
+Mojidad	22.476	71.813
+Mota Dadva	22.007	71.050
+Muli	22.638	71.458
+Muli	22.675	71.430
+Munjpur	22.648	71.548
+Nagalpar	22.124	71.639
+Narichana	22.867	71.408
+Navalgadh	22.922	71.519
+Ningala	22.021	71.705
+Palali	22.704	71.970
+Paliyad	22.259	71.562
+Pansina	22.550	71.969
+Panvi	22.071	71.891
+Rajcharadi	22.929	71.625
+Rajpur	22.763	71.671
+Ralol	22.604	71.986
+Ramparda	22.635	71.355
+Rampura	22.620	71.579
+Ranagadh	22.774	71.991
+Ranpur	22.352	71.712
+Ratanpar	22.714	71.629
+Rojid	22.195	71.888
+Salangpur	22.159	71.769
+Samla	22.638	71.764
+Sanosra	22.299	71.229
+Sara	22.794	71.203
+Sarla	22.735	71.371
+Sarva	22.227	71.482
+Sayla	22.549	71.482
+Sejakpur	22.457	71.416
+Shianagar	22.022	71.776
+Shiani	22.685	71.831
+Slum Area -Vagri vaas	22.259	71.809
+Somnath	22.067	71.367
+Sudamda	22.447	71.487
+Sukha Bhadar River	22.267	71.287
+Surendranagar	22.723	71.648
+Talsana	22.791	71.906
+Tardhara	22.237	71.603
+Tatam	22.056	71.627
+Than	22.574	71.199
+Thangadh	22.574	71.200
+Utavli River	22.153	71.947
+Vadla village	22.743	71.742
+Vagadiya	22.613	71.292
+Vana	22.875	71.709
+Vanala	22.437	71.921
+Vasana	22.393	71.953
+Vinchhiya	22.210	71.380
+Vinchia	22.210	71.380
+Vithalgadh	22.990	71.975
+Wadhawan	22.711	71.678
+kumbhara	22.238	71.523
+vadod	22.563	71.650
+vermi compost	22.568	71.775

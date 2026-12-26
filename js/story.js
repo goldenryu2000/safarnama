@@ -1,7 +1,8 @@
 // Reading a safarnama: a travel story with its photos set between the paragraphs.
 import { html, useEffect, useRef, useState } from '../vendor/preact-htm.mjs';
-import { Bus, Dialog, Icon, Photo } from './ui.js';
-import { inOrder, km, niceDate, weave } from './util.js';
+import { StopCard } from './home.js';
+import { Board, Bus, Dialog, Icon, Photo } from './ui.js';
+import { km, niceDate, weave } from './util.js';
 
 function Viewer({ m, first, onClose }) {
   const strip = useRef();
@@ -14,40 +15,35 @@ function Viewer({ m, first, onClose }) {
     <button class="round shut" aria-label="Close photo" onClick=${onClose}><${Icon} n="close" /></button></${Dialog}>`;
 }
 
-function Neighbour({ m, from, label, onOpen }) {
-  const far = Math.round(km(from.lat, from.lng, m.lat, m.lng));
-  return html`<button class=${`card ${label === 'Next stop' ? 'onward' : ''}`} onClick=${() => onOpen(m.id)}>
-    ${m.photos[0] ? html`<${Photo} id=${m.photos[0]} />` : html`<span class="letter">${[...m.title][0]}</span>`}
-    <span><span>${label}${far > 0 && `, ${far.toLocaleString('en-IN')} km away`}</span><b>${m.title}</b><span>${niceDate(m.date)}</span></span></button>`;
-}
-
-export function Story({ m, memories, onBack, onOpen, onEdit, onDelete, onShare, onReplay, busy, children }) {
+export function Story({ m, trip, onBack, onOpen, onEdit, onDelete, onShare, onReplay, busy, children }) {
   const [zoomed, setZoomed] = useState(null);
-  const order = inOrder(memories), at = order.findIndex((x) => x.id === m.id);
+  const at = trip.stops.findIndex((x) => x.id === m.id), next = trip.stops[at + 1], before = trip.stops[at - 1];
+  const away = (n) => { const d = Math.round(km(n.lat, n.lng, m.lat, m.lng)); return d > 0 ? `, ${d.toLocaleString('en-IN')} km away` : ''; };
   const plate = (i, cls = '') => html`<button class=${`plate ${cls}`} key=${m.photos[i]} aria-label=${`Open photo ${i + 1} of ${m.photos.length}`} onClick=${() => setZoomed(i)}><${Photo} id=${m.photos[i]} size="full" /></button>`;
-  return html`<article class="detail">
+  return html`<article class="sheet detail">
     <div class="topbar"><button class="soft" onClick=${onBack}><${Icon} n="back" />Back</button><div class="ride" aria-hidden="true"><${Bus} /></div></div>
     <header class=${m.photos.length ? 'opening' : 'opening plain'}>
       ${m.photos.length > 0 && plate(0, 'hero')}
-      <div class="titles"><h1>${m.title}</h1>
-        <p class="where"><${Icon} n="pin" />${m.place}${m.state !== m.place && `, ${m.state}`}</p>
-        ${m.date && html`<p class="when">${niceDate(m.date)}${at >= 0 && order.length > 1 && html`<span>Stop ${at + 1} of ${order.length}</span>`}</p>`}</div>
+      <${Board} name=${m.place} state=${m.state} lat=${m.lat} lng=${m.lng} height as=${m.title === m.place ? 'h1' : 'b'} />
+      ${m.title !== m.place && html`<h1>${m.title}</h1>`}
+      <p class="when">${[niceDate(m.date), m.state !== m.place && m.state].filter(Boolean).join(', ')}${trip.stops.length > 1 && html`<span>Stop ${at + 1} of ${trip.stops.length}</span>`}</p>
     </header>
     <div class="tale">
       ${weave(m.story, m.photos.length - 1).map((b, i) => (b.text !== undefined
         ? html`<p class="para" key=${`p${i}`}>${b.text}</p>`
         : html`<div key=${`f${i}`} class=${`plates n${b.photos.length}`}>${b.photos.map((n) => plate(n + 1))}</div>`))}
+      ${!m.story && html`<button class="soft wide" onClick=${onEdit}><${Icon} n="pen-nib" />Add your words</button>`}
       ${m.tips && html`<section class="tips"><h3>Good to know</h3><div class="story">${m.tips}</div></section>`}
+      ${(next || before) && html`<nav class="stops" aria-label="Other stops on this trip">
+        ${next && html`<div class="onward"><${StopCard} m=${next} note=${`Next stop${away(next)}`} onOpen=${onOpen} /></div>`}
+        ${before && html`<${StopCard} m=${before} note=${`The stop before${away(before)}`} onOpen=${onOpen} />`}
+        <button class="soft wide" onClick=${onReplay}><${Icon} n="play" />Replay this trip</button></nav>`}
       <div class="row actions">
         <button class="main" disabled=${busy} onClick=${onShare}><${Icon} n="share" />Share</button>
         <button class="soft" onClick=${onEdit}><${Icon} n="edit" />Edit</button>
         <button class="soft" onClick=${onDelete}><${Icon} n="bin" />Delete</button>
       </div>
       ${children}
-      ${at >= 0 && order.length > 1 && html`<nav class="stops" aria-label="Your other stops">
-        ${order[at + 1] && html`<${Neighbour} m=${order[at + 1]} from=${m} label="Next stop" onOpen=${onOpen} />`}
-        ${order[at - 1] && html`<${Neighbour} m=${order[at - 1]} from=${m} label="The stop before" onOpen=${onOpen} />`}
-        <button class="soft wide" onClick=${onReplay}><${Icon} n="play" />Replay my travels</button></nav>`}
     </div>
     ${zoomed !== null && html`<${Viewer} m=${m} first=${zoomed} onClose=${() => setZoomed(null)} />`}
   </article>`;

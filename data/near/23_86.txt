@@ -1,0 +1,308 @@
+Adamdih	23.668	86.220
+Adra	23.497	86.675
+Alagdiha	23.733	86.453
+Alkusa	23.670	86.245
+Amlabad	23.687	86.377
+Amtal	23.758	86.449
+Anara	23.486	86.559
+Anturibana	23.334	86.836
+Araldihi	23.077	86.968
+Aralgoria	23.752	86.364
+Arjundih	23.354	86.000
+Arsha	23.323	86.167
+Asansol	23.687	86.975
+BNR Nadi Dhaura Kustore	23.751	86.391
+Babua Kalan	23.820	86.364
+Badhadih	23.657	86.217
+Bagda	23.197	86.687
+Bagdaha	23.857	86.358
+Baghmara	23.789	86.204
+Baghmundi	23.190	86.058
+Bagra	23.733	86.317
+Bahara	23.319	86.875
+Baharamuri	23.066	86.890
+Bakspura	23.789	86.199
+Balarampur	23.096	86.220
+Baliapur	23.720	86.525
+Bamni Falls	23.200	86.085
+Bamundiha	23.118	86.366
+Bandh Dih	23.659	86.017
+Bandhdih	23.663	86.016
+Bandhgora	23.621	86.147
+Bansa	23.662	86.254
+Bansjora	23.795	86.336
+Bara Jorda	23.172	86.834
+Barabazar	23.028	86.363
+Barabhum	23.029	86.361
+Barakar	23.738	86.818
+Barakar River	23.686	86.799
+Bardubhi	23.732	86.347
+Barora	23.792	86.228
+Barwa Adda	23.853	86.421
+Barwadda	23.837	86.429
+Basaria	23.789	86.375
+Batbinor	23.675	86.310
+Batto	23.931	86.113
+Baua Kalan	23.812	86.365
+Bauakalan	23.811	86.366
+Begunkodor	23.354	86.058
+Begunkudar	23.354	86.059
+Belgaria	23.758	86.465
+Belvt	23.682	86.261
+Bhaga	23.724	86.408
+Bhagra	23.077	86.847
+Bhamal	23.781	86.735
+Bhandra	23.879	86.104
+Bhangabandh	23.187	86.740
+Bhawanipur	23.639	86.196
+Bheduasole	23.113	86.908
+Bhikhnadih	23.920	86.111
+Bhim Kanari	23.798	86.195
+Bhojudih	23.640	86.441
+Bhowra	23.717	86.400
+Bhuli	23.814	86.387
+Bokaro	23.654	86.146
+Bokaro Township	23.668	86.149
+Boro Jorda	23.169	86.834
+Brajarajpur	23.095	86.936
+Burnpur	23.667	86.942
+Bursera	23.735	86.145
+Chaka	23.357	86.699
+Chamsobaid	23.622	86.216
+Chanch	23.717	86.776
+Chandaha	23.665	86.310
+Chandankiari	23.569	86.360
+Chandankiyari	23.574	86.357
+Chandrapura	23.748	86.119
+Chapram	23.783	86.517
+Chas	23.633	86.175
+Chasnala	23.667	86.433
+Chelyama	23.616	86.552
+Cheyama	23.614	86.552
+Chhatapur	23.066	86.960
+Chhatna	23.311	86.967
+Chirkunda	23.745	86.787
+Chittaranjan	23.849	86.902
+Chuna	23.419	86.610
+Dalipur	23.335	86.923
+Dangarampur	23.108	86.907
+Darida	23.820	86.234
+Darodih	23.224	86.451
+Deoghara	23.762	86.291
+Dhadka	23.178	86.678
+Dhanbad	23.795	86.431
+Digardih	23.700	86.417
+Dighi	23.083	86.848
+Dishergarh	23.691	86.827
+Dubra	23.543	86.521
+Dugda	23.745	86.172
+Dumarda	23.697	86.277
+Dumarkunda	23.716	86.794
+Dumdumi	23.902	86.178
+Dumra	23.794	86.213
+Dumri	23.994	86.012
+Egarkunr	23.751	86.769
+Elora	23.136	86.744
+Gandhajor	23.645	86.191
+Gangjori	23.591	86.013
+Garh Panchkot	23.598	86.773
+Garphalbari	23.745	86.761
+Gobai Nadi	23.638	86.482
+Gobindpur	23.077	86.906
+Gobindpur	23.834	86.522
+Gokulnagar	23.152	86.912
+Golokpur	23.104	86.913
+Gomoh	23.874	86.152
+Guha Tantra Pitha	23.499	86.083
+Gungasa	23.861	86.174
+Gunghasa	23.862	86.178
+Gunnath	23.091	86.955
+Hansapathar	23.631	86.662
+Hansdima	23.519	86.906
+Hari Gram	23.235	86.828
+Hariharpur	23.889	86.131
+Hariladih	23.733	86.400
+Harina	23.809	86.207
+Hatirampur	23.062	86.879
+Hir Bandh	23.060	86.816
+Hirapur	23.659	86.935
+Hirbandh	23.058	86.816
+Hura	23.301	86.659
+Indpur	23.157	86.923
+Isri	23.985	86.029
+Itamara	23.067	86.858
+Jagatpur	23.073	86.841
+Jaipur	23.417	86.144
+Jal Manir	23.959	86.138
+Jaldubi	23.100	86.922
+Jamadoba	23.707	86.403
+Jamtara	23.963	86.803
+Jamunia Nadi	23.728	86.180
+Jangalpur	23.827	86.579
+Jaridih	23.631	86.057
+Jarwatura	23.952	86.077
+Jaykaynagar	23.683	86.983
+Jealgora	23.708	86.415
+Jena	23.676	86.018
+Jhagrahi	23.824	86.259
+Jharia	23.741	86.415
+Jhinghipahari	23.815	86.303
+Jialgara	23.700	86.417
+Jitpur	23.733	86.400
+Jorapokhar	23.717	86.411
+Jugibaid	23.069	86.959
+Kalipahari	23.430	86.877
+Kamalpur	23.304	86.847
+Kanko	23.846	86.310
+Kapuria	23.756	86.311
+Karadih	23.668	86.372
+Karkari Nadi	23.037	86.011
+Karkend	23.775	86.373
+Karma Tanr	23.919	86.718
+Karmatanr	23.823	86.524
+Kashipur	23.434	86.667
+Kasibera	23.930	86.137
+Kasturba Nagar	23.800	86.432
+Katras	23.798	86.298
+Kenda	23.196	86.515
+Kenduadih	23.736	86.374
+Kenduadih	23.776	86.376
+Kenduyadih	23.732	86.380
+Keshmi	23.866	86.178
+Ketika Railway colony	23.314	86.370
+Khanudih	23.799	86.193
+Kharam	23.715	86.467
+Kharkhari	23.778	86.239
+Kotshila	23.409	86.097
+Kulti	23.730	86.840
+Kumardhubi	23.742	86.779
+Kumardubhi	23.742	86.779
+Kumri	23.700	86.243
+Kura	23.572	86.213
+Kurumba	23.762	86.145
+Kustore	23.762	86.388
+Kusunda	23.770	86.382
+Ladhurka	23.358	86.524
+Lakhyabad	23.667	86.667
+Lodhna	23.883	86.793
+Lodna	23.720	86.414
+Lohpiti	23.737	86.197
+Loyabad	23.785	86.354
+Madhuban	23.761	86.213
+Maduniya	23.087	86.964
+Mahal	23.655	86.375
+Maheshpur	23.780	86.242
+Mahisaradi	23.574	86.925
+Mahlidih	23.808	86.354
+Mahuda	23.725	86.277
+Maithon	23.780	86.810
+Majhidih	23.661	86.005
+Malkera	23.782	86.288
+Manbazar	23.060	86.661
+Mangurawalpur	23.306	86.632
+Marma	23.765	86.734
+Mathaburu	23.126	86.076
+Matigara	23.781	86.178
+Mayur Pahar	23.221	86.124
+Mera	23.756	86.797
+Metyal Sahar	23.477	86.759
+Mihijam	23.853	86.879
+Mohara	23.984	86.738
+Moonidih	23.736	86.363
+Mugma	23.770	86.727
+Muraidih	23.814	86.241
+Muruguma lake view point	23.308	86.051
+Nadkharki	23.782	86.193
+Nagri	23.926	86.087
+Nagri Kalan	23.816	86.344
+Nagrikalan	23.820	86.347
+Nandkharki	23.782	86.192
+Narra	23.782	86.101
+Nawaagarh	23.771	86.233
+Nawadih	23.678	86.357
+Nawadih	23.850	86.040
+Nayabadi	23.166	86.991
+Nemtanr	23.733	86.462
+Neturia (community development block)	23.663	86.827
+New Delhi Colony	23.783	86.403
+Nichitpur	23.746	86.494
+Nirsa	23.784	86.707
+Nituria	23.663	86.826
+Pabia	23.992	86.707
+Paharpur	23.733	86.505
+Pakhi Pahar	23.119	86.104
+Panchet	23.689	86.760
+Panchet Hill	23.621	86.778
+Panjab More	23.153	86.863
+Panrra	23.800	86.723
+Panuria	23.817	86.979
+Para	23.510	86.515
+Parasia	23.760	86.336
+Parasnath	23.964	86.129
+Pargha Pahar	23.733	86.491
+Parvati cave Tantra Pitha	23.493	86.051
+Pathardih	23.675	86.428
+Patlabari	23.718	86.746
+Phulwartanr	23.773	86.232
+Phusro	23.764	86.007
+Pokharia	23.923	86.626
+Pondarkanali	23.770	86.352
+Poradih P	23.614	86.458
+Poraia	23.937	86.091
+Puara	23.147	86.901
+Puncha	23.158	86.651
+Purbi Tundi	23.964	86.547
+Purulia	23.329	86.367
+Puruliya	23.331	86.363
+Raghunathpur	23.004	86.138
+Raghunathpur	23.152	86.860
+Raghunathpur	23.538	86.674
+Rajabhita	23.867	86.333
+Rampur	23.484	86.567
+Rohrabandh	23.665	86.500
+Rupdih	23.993	86.863
+Rupnarayanpur	23.815	86.886
+Sahnidih	23.782	86.251
+Salanpur	23.768	86.875
+Salanpur	23.804	86.301
+Salbani	23.065	86.269
+Saldiha	23.171	86.812
+Saltora	23.522	86.936
+Sansikhara	23.746	86.344
+Santuri	23.526	86.856
+Sarbari	23.649	86.816
+Shirpuria	23.790	86.741
+Sialgudri	23.761	86.352
+Sijhua	23.772	86.166
+Sijua	23.776	86.330
+Simlabahal Basti	23.751	86.394
+Sindri	23.044	86.498
+Sindri	23.193	86.012
+Sindri	23.402	86.230
+Sindri	23.640	86.510
+Sindri	23.675	86.490
+Sindurpeti	23.676	86.288
+Singra	23.740	86.289
+Sirkabad	23.275	86.198
+Sita Kunda	23.208	86.122
+Sitanala	23.662	86.394
+Sitarampur	23.723	86.893
+Siuliban	23.749	86.785
+Sonaijuri	23.342	86.329
+Sonaijuri	23.457	86.605
+Sonardih	23.794	86.267
+Sudamdih	23.657	86.438
+Suklara	23.191	86.349
+Supur	23.021	86.859
+Suranga	23.709	86.461
+Surulia	23.332	86.396
+Tanr Balidih	23.669	86.050
+Telo	23.815	86.122
+Tentulia	23.092	86.945
+Termi	23.770	86.062
+Tisra	23.732	86.446
+Topchanchi	23.904	86.198
+Tundi	23.984	86.451
+Tundo	23.791	86.257
+Tundu	23.791	86.257
+Turga Falls	23.200	86.075

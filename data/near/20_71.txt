@@ -1,0 +1,31 @@
+Amodra	20.818	71.094
+Balana	20.847	71.287
+Barpatoli	20.988	71.386
+Bhakodar	20.894	71.451
+Bherai	20.975	71.489
+Bhesla Rock	20.750	71.167
+Chanch Island	20.959	71.572
+Delvada	20.776	71.048
+Dhantrawardi River	20.914	71.487
+Dharabandar	20.815	71.230
+Goghla Beach	20.738	71.005
+Gupta Prayag	20.753	71.002
+Jafarabad	20.866	71.365
+Lotpur	20.961	71.437
+Machundri River	20.756	71.086
+Nagasari	20.921	71.343
+Nawabandar	20.740	71.074
+Panikota Island	20.761	71.152
+Phacharia	20.984	71.265
+Pipavav	20.939	71.477
+Pipavav Bandar	20.973	71.558
+Pipavav Port	20.925	71.498
+Rampara	20.939	71.477
+Rawal River	20.804	71.212
+Rohisa	20.831	71.251
+Samadiala	20.925	71.140
+Sejalia	20.770	71.107
+Shial Island	20.908	71.515
+Shimar	20.786	71.148
+Una	20.820	71.039
+Vad	20.980	71.443

@@ -1,0 +1,230 @@
+Adbala	26.514	70.851
+Adroi Bhilon Ki Dhani	26.413	70.854
+Agasari	26.046	70.708
+Ala	26.465	70.815
+Amar Sagar	26.932	70.873
+Antia	26.278	70.674
+Asari	26.086	70.705
+Asari Sindhiyan	26.097	70.701
+Asloi	26.623	70.836
+Bada Bag	26.960	70.883
+Bairisal ki Dhani	26.159	70.492
+Baiya	26.238	70.763
+Bali Ki Basti	26.358	70.770
+Bandhara	26.142	70.588
+Bandra	26.142	70.588
+Bara Bagh	26.955	70.888
+Baran	26.651	70.685
+Barsinga	26.239	70.966
+Basant Ki Dhani	26.784	70.491
+Basir ki Dhani	26.746	70.653
+Beenjota	26.547	70.956
+Bersiala	26.429	70.443
+Bersiala	26.433	70.578
+Bhadli	26.089	70.937
+Bhaganj Ki Dhani	26.333	70.818
+Bhagat Mandir	26.992	70.844
+Bhatiyon Ki Dhani	26.227	70.524
+Bhilon ki Dhani	26.920	70.573
+Bhilon ki Dhani	26.932	70.325
+Bhoo	26.768	70.947
+Bhopa	26.705	70.928
+Bhu Ka Par	26.030	70.628
+Bhuvana	26.871	70.082
+Bhuwana	26.828	70.230
+Bichhiya Ki Dhani	26.065	70.767
+Bida	26.708	70.528
+Bikoosi	26.179	70.623
+Bohapar	26.075	70.299
+Bohipar	26.086	70.296
+Bunalabera	26.183	70.491
+Chadaniya Ki Basti	26.371	70.714
+Changaniyon Ki Basti	26.813	70.358
+Chaniya	26.756	70.357
+Chanpa	26.464	70.882
+Chelak	26.510	70.925
+Chetrori	26.027	70.740
+Chhatangar	26.464	70.785
+Chhatrel	26.993	70.734
+Chhattangar	26.433	70.577
+Chhilro	26.748	70.362
+Chimsingh ki Dhani	26.879	70.604
+Chundhi	26.962	70.824
+Dabri	26.629	70.394
+Dabri	26.664	70.236
+Damodara	26.905	70.719
+Darbangaon	26.872	70.993
+Dav	26.428	70.443
+Daw	26.429	70.443
+Dawa	26.617	70.724
+Dedha	26.823	70.713
+Deora	26.365	70.919
+Devisar	26.618	70.685
+Devran	26.365	70.919
+Devsingh Ki Dhani	26.217	70.676
+Dhagari	26.063	70.387
+Dhanana	26.720	70.205
+Dhanwa	26.804	70.991
+Dhauwa	26.844	70.872
+Diggi	26.273	70.837
+Digin	26.695	70.376
+Drabha	26.029	70.378
+Dumana Ki Dhani	26.553	70.963
+Gadisar Lake	26.908	70.921
+Gajerira Chaunra	26.995	70.454
+Gajsingh Ka Gaon	26.280	70.836
+Gale Ki Basti	26.302	70.775
+Ganga	26.777	70.542
+Geraja	26.543	70.834
+Ghani	26.590	70.741
+Ghulia	26.772	70.682
+Girab	26.023	70.670
+Godhanli Kundal	26.153	70.685
+Guhra	26.227	70.793
+Gunjangarh	26.483	70.266
+Haider ki Dhani	26.962	70.539
+Hansu Ki Dhani	26.787	70.873
+Hansuwa	26.810	70.902
+Hapa	26.524	70.838
+Hatar	26.513	70.487
+Indaror	26.115	70.765
+Jaijiya	26.841	70.734
+Jaisalmer	26.912	70.912
+Jamrau	26.767	70.666
+Janra	26.585	70.818
+Jawansingh Beri	26.011	70.885
+Jethwai	26.995	70.952
+Jhankali	26.089	70.872
+Jhinjhanyali	26.215	70.814
+Jinakali	26.090	70.872
+Jinjhiniali	26.215	70.813
+Jodha	26.459	70.795
+Jogidas Ka Gaon	26.271	70.922
+Judiya	26.060	70.857
+Kahla	26.943	70.784
+Kairla	26.118	70.218
+Kamaniyanropar	26.076	70.309
+Kanoi	26.877	70.580
+Karada	26.457	70.189
+Karda	26.419	70.251
+Kariab	26.801	70.905
+Katha	26.396	70.593
+Kazi ki Dhani	26.906	70.468
+Kelnali	26.006	70.529
+Kesarsingh Ka Toda	26.328	70.444
+Kesuwon ki Basti	26.944	70.559
+Khabdala	26.085	70.497
+Khabha	26.810	70.676
+Khabhiya	26.807	70.693
+Khaderon Ki Dhani	26.926	70.732
+Khaltanwala	26.273	70.461
+Kharia	26.413	70.697
+Khochri	26.614	70.716
+Khoodhi	26.615	70.713
+Khuri	26.614	70.715
+Kohra	26.189	70.921
+Koniya Baiya	26.570	70.489
+Korwa	26.616	70.911
+Kotha	26.338	70.964
+Kotri	26.688	70.847
+Kuldhara	26.870	70.785
+Kumbariya	26.059	70.632
+Kumhar Kotha	26.740	70.693
+Kunda	26.172	70.897
+Lakha	26.147	70.981
+Lakhaniyon Ki Dhani	26.190	70.737
+Lakhmanon Ki Basti	26.893	70.517
+Lambapar	26.635	70.361
+Lodurva	26.987	70.805
+Loonar	26.596	70.267
+Loonon Ki Basti	26.870	70.503
+Lulai	26.644	70.527
+Lunar	26.606	70.227
+Mada	26.676	70.857
+Magra	26.314	70.797
+Malan	26.636	70.692
+Manpiya	26.891	70.779
+Masooriya	26.613	70.455
+Matwon Ki Basti	26.767	70.497
+Mayajal	26.867	70.762
+Megha	26.509	70.997
+Megha	26.552	70.989
+Meghwalo Ki Dhani	26.645	70.372
+Meghwalon Ki Sam	26.840	70.501
+Megwalon Ki Dhani	26.882	70.737
+Mehboob Ka Par	26.663	70.466
+Mehron Ki Dhani	26.062	70.975
+Mehron Ki Dhani	26.158	70.905
+Mithrao	26.160	70.160
+Mithrau Khara	26.164	70.169
+Modha	26.275	70.987
+Mooliya	26.565	70.820
+Moolsagar	26.919	70.843
+Muhar	26.944	70.143
+Mundri	26.845	70.843
+Mungiasar	26.069	70.499
+Myailar	26.257	70.381
+Myajlar	26.255	70.380
+Nagraj	26.461	70.893
+Nagraja	26.467	70.896
+Narsinghon Ki Dhani	26.661	70.939
+Nathmal-ki-Haveli	26.916	70.913
+Nauriyala	26.159	70.412
+Neemba	26.728	70.539
+Neembali	26.172	70.847
+Nibhiya	26.798	70.706
+Nibli	26.172	70.847
+Nimla	26.054	70.983
+Nuraniyala	26.098	70.344
+Nuriala	26.159	70.413
+Padhardi Ki Dhani	26.821	70.792
+Patiwalapar	26.142	70.501
+Peethorai	26.737	70.943
+Phuliya	26.365	70.484
+Pipali	26.125	70.543
+Piru Magliya Ki Dhnai	26.904	70.510
+Piru Magliya Ki Dhnai	26.925	70.471
+Pithala	26.743	70.794
+Pithorai	26.735	70.943
+Pochheena	26.356	70.247
+Pochhino	26.355	70.246
+Polji Ki Dehri	26.793	70.921
+Randha	26.205	70.962
+Rupagar	26.016	70.473
+Sadon ki Basti	26.001	70.568
+Sagaron Ki Basti	26.828	70.481
+Sagron Ki Basti	26.798	70.485
+Salim Singh-ki-Haveli	26.914	70.916
+Salkha	26.917	70.600
+Sam	26.828	70.508
+Samdani	26.624	70.485
+Sameja Par	26.650	70.353
+Samejon Ka Par	26.632	70.477
+Sankhli	26.043	70.561
+Sata Ki Dhani	26.797	70.835
+Sato	26.252	70.466
+Satta Ki Basti	26.251	70.567
+Satto	26.252	70.466
+Serwa	26.058	70.949
+Shobh	26.590	70.893
+Sihdar	26.235	70.674
+Sindhai Ki Basti	26.098	70.358
+Sipala	26.716	70.708
+Siyalon ki Basti	26.988	70.534
+Soda	26.657	70.866
+Solankiyon Ki Basti	26.013	70.796
+Soron Ki Dhani	26.846	70.958
+Sundra	26.086	70.227
+Sunset Point	26.922	70.907
+Sunset point	26.920	70.911
+Tanu Mansingh	26.006	70.819
+Tarbani	26.037	70.928
+Tejmalta	26.277	70.959
+Tejrawa	26.240	70.642
+Tejsi	26.623	70.668
+Tibaniyar	26.036	70.930
+Ugawa	26.650	70.959
+Unrod	26.115	70.765
+Vista forte	26.917	70.915
+Walidadri	26.776	70.373
+kamelsafari	26.828	70.676

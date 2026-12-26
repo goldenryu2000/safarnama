@@ -1,0 +1,5499 @@
+Abalatti	12.285	76.082
+Abalavadi	12.718	76.940
+Abbalati	12.285	76.081
+Abbur	12.219	76.180
+Abbur	12.333	76.110
+Abbur	12.573	76.156
+Abbur Koppal	12.325	76.117
+Abburu	12.218	76.180
+Abburu	12.333	76.109
+Abigondanahalli	12.719	76.012
+Achamanahalli	12.775	76.508
+Achammanahalli	12.774	76.508
+Acharihundi	12.242	76.991
+Adaganahalli	12.434	76.345
+Adagur	12.516	76.038
+Adagur	12.871	76.392
+Adaguru	12.525	76.031
+Adaguru	12.541	76.406
+Adaguru	12.872	76.392
+Adahalli	12.081	76.429
+Adakanahalli	12.179	76.697
+Adakanahallihundi	12.179	76.697
+Adakanhalli	12.993	76.701
+Adakatahalli	12.993	76.701
+Adavikatte	12.705	76.678
+Adavikoppal	12.924	76.109
+Adda Halla	12.557	76.013
+Addihalli	12.865	76.646
+Addihalli	12.979	76.236
+Adibettahalli	12.136	76.914
+Adiganahalli	12.305	76.230
+Adiganhalli	12.305	76.230
+Adihalli	12.783	76.548
+Adikebommanahalli	12.764	76.033
+Adikekere Hosur	12.822	76.343
+Adikekere Hosuru	12.822	76.343
+Advikatte	12.705	76.678
+Agachahalli	12.972	76.715
+Agale	12.805	76.524
+Agasarahalli	12.614	76.526
+Agasarahatti	12.992	76.023
+Agasthyapura	12.270	76.840
+Agatahalli	12.523	76.784
+Aghalaya	12.805	76.524
+Agile	12.933	76.103
+Aginavalu	12.052	76.578
+Agrahara	12.356	76.318
+Agrahara	12.658	76.100
+Agrahara	12.842	76.312
+Agrahara Bachahalli	12.688	76.503
+Ahalya	12.145	76.552
+Aichanahalli	12.424	76.281
+Aichanahalli	12.547	76.046
+Aichanahalli	12.563	76.552
+Aichanahalli	12.752	76.227
+Aichanhalli	12.411	76.122
+Aikanahalli	12.811	76.436
+Ailapur	12.358	76.021
+Ainahalli	12.388	76.983
+Aipanahalli	12.557	76.393
+Aiyachanahalli	12.423	76.281
+Aiyarahalli	12.403	76.445
+Aiyerahalli	12.975	76.433
+Ajjagondanahalli	12.811	76.007
+Ajjanapalya	12.984	76.838
+Ajjjenahalli	12.831	76.439
+Ajjur	12.695	76.149
+Ajjuru	12.695	76.150
+Akala	12.057	76.500
+Akkadevanahalli	12.068	76.296
+Akkala	12.058	76.500
+Akkalavadi	12.645	76.025
+Akkihebbal	12.612	76.397
+Akkihebbalu	12.624	76.390
+Akkuru	12.234	76.995
+Aladahalli	12.466	76.860
+Aladahalli	12.762	76.278
+Aladahalli	12.805	76.470
+Alaganchi	12.093	76.779
+Alaganchipura	12.097	76.766
+Alagandanahalli	12.926	76.346
+Alagodanahalli	12.731	76.282
+Alagodanahalli	12.930	76.351
+Alagodu	12.455	76.808
+Alagudu	12.202	76.910
+Alagudu	12.455	76.808
+Alahalli	12.113	76.987
+Alakere	12.602	76.964
+Alakere	12.676	76.997
+Alalakuppe	12.578	76.281
+Alalur	12.262	76.102
+Alaluru	12.262	76.102
+Alambadi	12.584	76.406
+Alambadi Kaval	12.564	76.418
+Alamburu	12.129	76.740
+Alanahalli	12.236	76.454
+Alanahalli	12.297	76.700
+Alanahalli	12.380	76.009
+Alanhalli	12.298	76.701
+Alanhalli	12.380	76.010
+Alasrikattehundi	12.178	76.863
+Alastrikattehundi	12.178	76.863
+Alathuru	12.178	76.778
+Aldahalli	12.805	76.470
+Alduru	12.164	76.857
+Alenahalli	12.687	76.370
+Algondanahalli	12.731	76.283
+Algudu	12.202	76.910
+Alisamudra	12.976	76.671
+Alisandra	12.975	76.670
+Allainpura	12.057	76.444
+Allapatna	12.426	76.747
+Allapatna	12.707	76.024
+Allapattana	12.426	76.747
+Allayanapura	12.057	76.444
+Allere	12.022	76.580
+Alliguppe	12.393	76.384
+Alpahalli	12.482	76.586
+Alpahalli	12.723	76.681
+Alpahalli	12.760	76.755
+Altapura	12.068	76.320
+Alumbur	12.130	76.740
+Alwanayakanahalli	12.488	76.087
+Alya	12.144	76.552
+Amachahalli	12.819	76.551
+Ambalajirahalli	12.997	76.740
+Ambalare	12.504	76.020
+Ambalasi	12.504	76.020
+Ambalavadi	12.717	76.940
+Ambale	12.039	76.585
+Ambarahalli	12.520	76.981
+Ambedkar Nagara	12.247	76.266
+Ambigarahalli	12.547	76.432
+Ambigaudanahalli	12.727	76.001
+Amble	12.040	76.585
+Ambuga	12.927	76.147
+Ambuljairahalli	12.997	76.740
+Ammagodanahalli	12.902	76.132
+Ammanagudikoppal	12.999	76.217
+Ammanagudikoppalu	12.999	76.217
+Ammatti	12.636	76.679
+Ammegaudanahalli	12.902	76.132
+Amruti	12.636	76.679
+Amrutur	12.917	76.933
+Amruturu	12.919	76.933
+Amti Katte	12.003	76.190
+Anachehalli	12.992	76.052
+Anadur	12.580	76.137
+Anagahalli	12.256	76.540
+Anagatta	12.027	76.331
+Anagatti	12.027	76.331
+Anakuppe	12.677	76.729
+Anandur	12.390	76.621
+Anandur	12.413	76.536
+Anandur	12.562	76.889
+Anandur Koppal	12.398	76.478
+Ananduru	12.389	76.622
+Ananduru	12.413	76.535
+Ananduru	12.581	76.136
+Ananduru Koppalu	12.399	76.477
+Anasale	12.430	76.952
+Anasosalu	12.665	76.915
+Anavalu	12.546	76.712
+Anchanahalli	12.594	76.547
+Anche Biranahalli	12.831	76.403
+Anchebhuvanahalli	12.906	76.747
+Anchebuvahalli	12.906	76.746
+Anchemudanahalli	12.588	76.560
+Anchenahundi	12.211	76.821
+Anechaukur	12.250	76.060
+Anedoddi	12.709	76.996
+Anegola	12.838	76.397
+Anekannambadi	12.641	76.300
+Anekere	12.911	76.342
+Anemadu	12.100	76.081
+Angatahalli	12.290	76.248
+Anivalu	12.509	76.121
+Anjaneyanahosahalli	12.626	76.132
+Anjaneyapura	12.875	76.066
+Ankanahalli	12.323	76.092
+Ankanahalli	12.330	76.493
+Ankanahalli	12.344	76.761
+Ankanahalli	12.396	76.926
+Ankanahalli	12.491	76.234
+Ankanahalli	12.563	76.296
+Ankanahalli	12.627	76.273
+Ankanahalli	12.654	76.150
+Ankanahalli	12.722	76.999
+Ankanahalli	12.746	76.269
+Ankanahalli	12.791	76.434
+Ankanahalli	12.795	76.177
+Ankanahalli	12.861	76.095
+Ankanahalli	12.887	76.860
+Ankanahalli	12.889	76.577
+Ankanahalli	12.891	76.222
+Ankanahalli	12.928	76.460
+Ankanahalli	12.936	76.821
+Ankanahalli	12.960	76.179
+Ankanahalli Koppalu	12.316	76.093
+Ankanalli	12.491	76.234
+Ankananathapura	12.044	76.273
+Ankanathapura	12.687	76.042
+Ankanayakanahalli	12.786	76.055
+Ankanhalli	12.323	76.092
+Ankanhalli Koppal	12.317	76.092
+Ankannana Doddi	12.647	76.918
+Ankapura	12.867	76.118
+Ankapura Colony	12.867	76.125
+Ankasapura	12.877	76.735
+Ankavalli	12.777	76.169
+Ankegaudanakoppal	12.549	76.593
+Ankegaudanakoppal	12.812	76.771
+Anknathpura	12.047	76.285
+Ankusapura	12.715	76.958
+Ankusapura	12.734	76.782
+Ankusapura	12.745	76.997
+Ankushapura	12.734	76.782
+Ankushapura	12.877	76.735
+Ankusharayanapura	12.015	76.919
+Annappa Nayakanahalli	12.489	76.087
+Annechakanahalli	12.731	76.468
+Annechakenahalli	12.727	76.297
+Annechaknahalli	12.727	76.297
+Annenahalli	12.987	76.315
+Anniganahalli	12.960	76.059
+Annuru	12.162	76.274
+Antanahalli	12.468	76.543
+Antanhalli	12.468	76.543
+Antarasante	12.021	76.297
+Antharasante	12.020	76.299
+Anugahalli	12.256	76.540
+Anumanali	12.368	76.868
+Anunahalli	12.611	76.689
+Anuvanakatte	12.664	76.501
+Anuvinakatte	12.664	76.501
+Appagondanahalli	12.844	76.029
+Appanahalli	12.797	76.563
+Appenahalli	12.968	76.339
+Araginamole	12.733	76.992
+Arakanakere	12.652	76.715
+Arakere	12.410	76.394
+Arakere	12.413	76.818
+Arakere	12.623	76.336
+Arakere	12.826	76.901
+Arakere	12.936	76.568
+Aralakeppe	12.565	76.495
+Aralakuppe	12.459	76.615
+Aralakuppe	12.564	76.496
+Araluguppe	12.459	76.614
+Aramane Bane	12.131	76.058
+Arasanakere	12.171	76.543
+Arasina Koppal	12.460	76.336
+Arasinakere	12.171	76.543
+Aravattige Koppal	12.383	76.825
+Aravattige Koppalu	12.384	76.825
+Archinagere	12.742	76.893
+Arehalli	12.739	76.304
+Arehalli	12.906	76.723
+Arekal Koppal	12.436	76.354
+Arekalhosahalli	12.879	76.239
+Arekere	12.409	76.394
+Arekere Koppal	12.407	76.389
+Arekere Koppalu	12.406	76.389
+Aremadanahalli	12.760	76.030
+Arenahalli	12.416	76.177
+Arenahalli	12.662	76.370
+Arenhalli	12.419	76.178
+Arjunahalli	12.530	76.384
+Arjunahalli	12.808	76.933
+Arkalgud	12.668	76.053
+Arkalgud	12.763	76.062
+Arlapura	12.917	76.426
+Arlimarad Koppal	12.473	76.107
+Arsegaudanakoppal	12.850	76.769
+Arsigaudanakoppal	12.803	76.883
+Arubid	12.350	76.001
+Aruvanahalli	12.829	76.509
+Ashokapuram	12.288	76.640
+Asval	12.376	76.129
+Asvala	12.223	76.412
+Asvalu	12.376	76.128
+Aswalu	12.223	76.413
+Atni	12.809	76.097
+Attahalli	12.319	76.887
+Attiganahalli	12.577	76.702
+Attigod	12.488	76.149
+Attigod Kere	12.521	76.174
+Attigodu	12.488	76.149
+Attiguppe	12.393	76.384
+Attihalli	12.964	76.477
+Attikuppe	12.331	76.207
+Attikuppe	12.550	76.689
+Attkuppe	12.550	76.689
+Attni	12.809	76.098
+Attnikoppal	12.802	76.099
+Attuppe	12.556	76.513
+Attuppekoppal	12.552	76.514
+Avaragere	12.158	76.440
+Avaragere	12.988	76.932
+Avarelinganakoppal	12.979	76.279
+Avutalapura	12.019	76.895
+Avverahalli	12.516	76.810
+Avverahalli	12.728	76.961
+Avverahalli	12.837	76.102
+Avverahalli	12.914	76.586
+Avverahalli	12.957	76.646
+Ayappanahalli	12.559	76.399
+Ayarabidu	12.351	76.001
+Ayarahalli	12.210	76.734
+Ayarahalli	12.403	76.445
+Ayarahalli	12.914	76.585
+Ayatanahalli	12.411	76.122
+Ayatanahalli	12.766	76.666
+Ayathanahalli	12.766	76.666
+Ayichanahalli	12.551	76.045
+Ayichanhalli	12.307	76.100
+Ayrahalli	12.793	76.453
+Ayyanakere Hadi	12.234	76.114
+Ayyara Halli	12.402	76.444
+Ayyarahalli	12.210	76.733
+Azad Nagara	12.280	76.285
+Baburayana Koppal	12.428	76.704
+Baburayana Koppalu	12.428	76.703
+Bachahalli	12.571	76.519
+Bachahalli	12.582	76.316
+Bachahalli	12.689	76.502
+Bachanahalli	12.694	76.297
+Bachegaudanahalli	12.162	76.428
+Bachihalli	12.898	76.103
+Bachikoppal	12.740	76.729
+Badagalahundi	12.297	76.768
+Badakavahalli	12.940	76.462
+Badakyatanahalli	12.660	76.221
+Badanavala	12.070	76.750
+Badanavalu	12.070	76.750
+Baddikere	12.982	76.515
+Badrikoppalu	12.830	76.765
+Bagali	12.103	76.924
+Bagivalu	12.819	76.245
+Bagivalu Hanta	12.827	76.245
+Bagolu	12.819	76.245
+Bagolukoppal	12.827	76.245
+Baichanahalli	12.764	76.135
+Baichanahalli	12.784	76.075
+Baichankuppe	12.426	76.040
+Bailakuppe	12.516	76.057
+Bairanahalli	12.903	76.756
+Bairanayakanahalli	12.788	76.999
+Bairapura	12.221	76.899
+Bairapura	12.655	76.568
+Bairasandra	12.991	76.799
+Baladare	12.957	76.315
+Balaganchi	12.986	76.618
+Balaghatta	12.683	76.638
+Balakere	12.724	76.503
+Balale	12.171	76.038
+Balamuri Waterfall	12.413	76.606
+Balanakoppal	12.804	76.716
+Balapada Mantikoppalu	12.811	76.770
+Balekatte	12.889	76.959
+Balele	12.137	76.051
+Balenahalli	12.229	76.313
+Balenahalli	12.713	76.856
+Balenahalli	12.735	76.656
+Bali Kapparavalli	12.652	76.116
+Ballahalli	12.272	76.559
+Ballakere	12.720	76.964
+Ballavalli	12.925	76.632
+Ballawalli	12.925	76.632
+Ballekere	12.411	76.833
+Ballekere	12.583	76.580
+Ballekere	12.602	76.499
+Ballekere	12.723	76.502
+Ballekere	12.847	76.882
+Ballekere	12.903	76.035
+Ballenahalli	12.462	76.714
+Ballenahalli	12.517	76.516
+Ballenahalli	12.677	76.388
+Ballenahalli	12.949	76.280
+Balluru	12.532	76.238
+Balur	12.506	76.369
+Balur	12.532	76.239
+Balurkoppal	12.532	76.254
+Baluru	12.506	76.368
+Baluru Hosakoppalu	12.512	76.375
+Bammenahalli	12.871	76.667
+Bammuru	12.401	76.671
+Bammuru Agrahara	12.410	76.672
+Banadahalli	12.754	76.057
+Banagavadi	12.369	76.889
+Banaghatta	12.526	76.670
+Banagondi	12.603	76.039
+Banahalli	12.096	76.955
+Banakuppe	12.899	76.257
+Bananakere	12.975	76.495
+Banasavadi	12.369	76.889
+Banasavadi	12.606	76.922
+Banavase	12.913	76.162
+Banavasi	12.913	76.162
+Banchahalli	12.161	76.682
+Bandahalli	12.519	76.189
+Bandaholi	12.653	76.409
+Bandiganahalli	12.684	76.164
+Bandihalli	12.519	76.188
+Bandihalli	12.918	76.406
+Bandihalli	12.939	76.213
+Bandihalli	12.997	76.229
+Bandihule	12.652	76.410
+Bandipalya	12.257	76.662
+Bandipalya	12.600	76.053
+Bandishettihalli	12.749	76.195
+Bandiyala	12.930	76.546
+Bangarahalli	12.612	76.059
+Bankanahalli	12.602	76.764
+Bannagitti	12.268	76.249
+Bannahalli	12.187	76.871
+Bannahalli	12.436	76.854
+Bannahallihundi	12.187	76.872
+Bannamgadi	12.478	76.564
+Bannanakere	12.593	76.530
+Bannangadi	12.477	76.565
+Bannenahalli	12.575	76.551
+Banni Mantapam	12.335	76.649
+Bannikuppe	12.319	76.358
+Bannur	12.089	76.846
+Bannur	12.331	76.861
+Banre	12.254	76.098
+Bantarahalli	12.887	76.188
+Bantarathalaalu	12.731	76.307
+Bantrahalli	12.886	76.188
+Bantratalal	12.731	76.306
+Banugondi	12.603	76.039
+Banukuppe	12.899	76.257
+Banuru	12.089	76.846
+Bapuji Colony	12.341	76.401
+Baradanapura	12.212	76.553
+Baradvadi	12.191	76.210
+Baragur	12.700	76.081
+Baragur	12.951	76.355
+Baragur Handpost	12.941	76.353
+Baragur Koppalu	12.940	76.362
+Baraguru	12.701	76.081
+Baraguru	12.951	76.355
+Barahallu	12.863	76.448
+Baralu	12.863	76.447
+Bare Hosuru	12.875	76.253
+Barse	12.433	76.117
+Barse Koppal	12.430	76.125
+Basalapura	12.348	76.143
+Basaralu	12.709	76.818
+Basavallihundi	12.199	76.705
+Basavanagudi Koppalu	12.549	76.565
+Basavanahalli	12.182	76.375
+Basavanahalli	12.348	76.893
+Basavanahalli	12.377	76.077
+Basavanahalli	12.571	76.024
+Basavanahalli	12.584	76.421
+Basavanahalli	12.587	76.152
+Basavanahalli	12.787	76.419
+Basavanahalli	12.799	76.156
+Basavanahalli	12.801	76.024
+Basavanahalli	12.837	76.009
+Basavanahalli	12.895	76.515
+Basavanahalli Kavalu	12.791	76.161
+Basavanamattikere	12.981	76.969
+Basavanapura	12.137	76.752
+Basavanapura	12.142	76.681
+Basavanayakanahalli	12.844	76.153
+Basavangudikoppal	12.549	76.565
+Basavapatna	12.402	76.423
+Basavapatna	12.617	76.121
+Basavapattana	12.402	76.422
+Basavapura	12.072	76.455
+Basavarajapura	12.430	76.416
+Basavatti	12.056	76.985
+Basavattige	12.058	76.749
+Baslapur	12.347	76.143
+Basthihalli	12.867	76.471
+Basthihallikoppal	12.870	76.481
+Basti	12.485	76.484
+Bastihalli	12.867	76.471
+Bastihalli	12.919	76.147
+Bastipura	12.378	76.582
+Basvanhalli	12.412	76.047
+Bathaligehundi	12.269	76.830
+Batiganahalli	12.583	76.348
+Bavalal	12.454	76.200
+Bavalalu	12.453	76.200
+Baviboranakoppal	12.769	76.739
+Bebi	12.493	76.597
+Bebi	12.684	76.850
+Bebi Betta	12.510	76.576
+Bebi Grama	12.493	76.598
+Bedadahalli	12.746	76.479
+Bedakyathanahalli	12.659	76.221
+Bediganahalli	12.642	76.167
+Bediganahalli	12.898	76.447
+Beemanahalli	12.828	76.202
+Begamangala	12.915	76.757
+Beguru	12.327	76.045
+Bejapura Colony	12.284	76.197
+Bejemaranahalli	12.924	76.274
+Bekka	12.882	76.471
+Bekkalale	12.790	76.967
+Bekkare	12.434	76.076
+Bekya	12.304	76.152
+Belaganahalli	12.099	76.348
+Belagihalli	12.974	76.552
+Belagola	12.393	76.606
+Belaguli	12.627	76.095
+Belagunda	12.144	76.797
+Belale	12.115	76.573
+Belali	12.114	76.573
+Belasinda	12.923	76.389
+Belathur	12.353	76.049
+Belatturu	12.077	76.395
+Belatur	12.550	76.447
+Belaturdoddi	12.628	76.993
+Belaturu	12.331	76.280
+Belaturu	12.550	76.447
+Belavadi	12.338	76.573
+Belavadi	12.372	76.696
+Belavadi	12.667	76.143
+Belhalli	12.411	76.091
+Beli Karpuravalli	12.652	76.116
+Beligana Hebichagrame	12.656	76.415
+Bellale	12.609	76.673
+Bellattur	12.077	76.395
+Bellekere	12.602	76.498
+Belli Betta	12.637	76.448
+Belligere	12.888	76.945
+Bellikoppal	12.945	76.233
+Bellulli	12.430	76.416
+Bellundagere	12.569	76.937
+Bellur Cross	12.963	76.762
+Belluru	12.528	76.948
+Belluru	12.981	76.736
+Belundigere	12.569	76.937
+Belur	12.527	76.949
+Belvata	12.355	76.650
+Bemmatti	12.359	76.006
+Benaganahalli	12.465	76.240
+Benakanahalli	12.228	76.924
+Bendagalli	12.102	76.742
+Bendaravadi	12.005	76.821
+Bendaravadi	12.355	76.911
+Benderawadi	12.005	76.821
+Bendimara Todu	12.012	76.117
+Bendravadi	12.364	76.914
+Beniganhalli	12.465	76.239
+Benkipura	12.256	76.419
+Bennagatte	12.975	76.226
+Bennahatti	12.718	76.789
+Bennavara	12.840	76.934
+Bennegal	12.468	76.003
+Bentekoppal	12.725	76.880
+Besagarahalli	12.639	76.993
+Besagur	12.124	76.010
+Besaguru	12.141	76.022
+Besharamole	12.631	76.930
+Bestara Koppal	12.353	76.528
+Bestarakoppal	12.725	76.923
+Bestarakoppal	12.728	76.872
+Bestarakoppal	12.778	76.932
+Bestarakoppalu	12.728	76.872
+Betkanahalli	12.983	76.074
+Bettad Satanhalli	12.829	76.230
+Bettada Tunga	12.465	76.133
+Bettadabidu	12.208	76.504
+Bettadahalli	12.691	76.055
+Bettadahalli	12.746	76.478
+Bettadahalli	12.854	76.568
+Bettadahalli	12.916	76.680
+Bettadahalli	12.947	76.020
+Bettadahundi	12.073	76.405
+Bettadakote	12.999	76.801
+Bettadamallenahalli	12.812	76.728
+Bettadapura	12.471	76.102
+Bettadasatenahalli	12.830	76.229
+Bettadpur	12.470	76.102
+Bettadpur Hill	12.454	76.116
+Bettaduru	12.369	76.480
+Bettahalli	12.149	76.465
+Bettahalli	12.324	76.896
+Bettahalli	12.427	76.853
+Bettahalli	12.633	76.228
+Bettahalli	12.644	76.784
+Bettahalli	12.890	76.910
+Bettasoge	12.592	76.135
+Bettatur	12.178	76.062
+Bettegaudan	12.482	76.219
+Bettigahahalli	12.583	76.348
+Bevakalu	12.613	76.773
+Bevina Kuppe	12.530	76.681
+Bevinahalli	12.307	76.884
+Bevinahalli	12.485	76.867
+Bevinahalli	12.728	76.364
+Bevinakuppe	12.530	76.681
+Bevukallu	12.612	76.774
+Bhadragaudanakoppal	12.808	76.723
+Bhadrikoppal	12.831	76.765
+Bhairapura	12.220	76.899
+Bhandi Mallenahalli	12.827	76.032
+Bharatavalli	12.972	76.019
+Bharatipura	12.759	76.499
+Bhatrayan Gudi	12.286	76.853
+Bheriya	12.590	76.350
+Bherya	12.589	76.350
+Bhimanahalli	12.187	76.277
+Bhimanahalli	12.433	76.961
+Bhimanahalli	12.777	76.868
+Bhimanahalli	12.827	76.203
+Bhireshvarapura	12.797	76.769
+Bhoganhalli	12.421	76.192
+Bhogayyanahundi	12.125	76.835
+Bhokkahalli	12.147	76.736
+Bhugatahalli	12.291	76.728
+Bhujagainahudi	12.024	76.742
+Bhujaganapura	12.009	76.800
+Bhujavalli	12.426	76.980
+Bhunahalli	12.443	76.086
+Bhusamudra	12.703	76.716
+Bhustenahalli	12.999	76.139
+Bhutanahalli	12.374	76.017
+Bhutanhalli	12.373	76.016
+Bhuvanahalli	12.443	76.086
+Bhuvanahalli	12.469	76.320
+Bhuvanahalli	12.872	76.607
+Bichaganahalli	12.307	76.329
+Bichanahalli	12.536	76.342
+Bichanahalli	12.621	76.795
+Bichanahalli	12.856	76.642
+Bichanahalli	12.975	76.807
+Bichenahalli	12.719	76.419
+Bichenahalli	12.847	76.273
+Bidagal Mudlamatha	12.010	76.394
+Bidagalhundi	12.008	76.379
+Bidagallu	12.008	76.387
+Bidagalu	12.008	76.387
+Bidanahalli	12.347	76.871
+Bidaragodu	12.128	76.596
+Bidaragudu	12.128	76.596
+Bidarahalli	12.353	76.791
+Bidarahalli	12.760	76.358
+Bidarahallihundi	12.353	76.791
+Bidarakatte	12.701	76.846
+Bidarakattepalya	12.969	76.924
+Bidarakere	12.915	76.630
+Bidarakere	12.957	76.075
+Bidarakka	12.638	76.185
+Bidarakote	12.680	76.929
+Bidaramalekoppal	12.768	76.040
+Bidaramolemanganakoppal	12.773	76.963
+Bidarekere	12.957	76.075
+Bidarhalli	12.760	76.358
+Bidarur	12.665	76.043
+Bidaruru	12.665	76.043
+Bidiganahalli	12.898	76.448
+Bijaganahalli	12.309	76.328
+Bijagatta	12.786	76.019
+Bijemaranhalli	12.924	76.274
+Bijjanahalli	12.521	76.660
+Bikanahalli	12.665	76.362
+Bikanahalli	12.852	76.066
+Bikanahalli	12.898	76.110
+Bikkasamudra	12.790	76.575
+Bikkasandra	12.790	76.576
+Bilagale	12.187	76.817
+Bilagere	12.153	76.802
+Bilagerehundi	12.223	76.881
+Bilaguli	12.549	76.813
+Bilagunda	12.487	76.020
+Bilagunda	12.932	76.052
+Bilgunda	12.487	76.021
+Bilidegalu	12.625	76.871
+Bilidegalu Hosuru	12.612	76.872
+Biligahalli	12.973	76.551
+Biligere	12.152	76.802
+Biligere	12.377	76.320
+Biligerehundi	12.223	76.881
+Bilikere	12.335	76.453
+Billanahalli	12.769	76.196
+Billaramanahalli	12.652	76.478
+Billehoshalli	12.196	76.139
+Billena Hosahalli	12.196	76.140
+Billenahalli	12.597	76.740
+Billenahalli	12.646	76.578
+Billenahalli	12.764	76.555
+Billenahalli	12.769	76.196
+Bilugali	12.186	76.818
+Bilur	12.146	76.026
+Biluru	12.151	76.020
+Bindahalli	12.484	76.548
+Bindenahalli	12.767	76.834
+Bindenahalli	12.883	76.349
+Bindiganavale	12.881	76.633
+Bindiganavalemallenahalli	12.879	76.621
+Bindiganavile	12.881	76.633
+Bindikere	12.647	76.659
+Bira Thimmanahalli	12.267	76.149
+Biraganahalli	12.984	76.862
+Biragaudanahalli	12.561	76.866
+Biragonahalli	12.560	76.865
+Birahalli	12.665	76.383
+Biranahalli	12.246	76.237
+Biranahalli	12.452	76.359
+Biranahalli	12.766	76.643
+Biranahalli	12.779	76.299
+Biranahalli	12.831	76.404
+Biranahalli	12.879	76.239
+Biranahalli	12.879	76.540
+Biranhalli	12.247	76.237
+Bird Sanctuary	12.285	76.656
+Birds Watch Tower	12.304	76.676
+Birehundi	12.207	76.851
+Birihundi	12.276	76.541
+Birithundi	12.276	76.541
+Birtammadhali	12.268	76.149
+Birugonahalli	12.984	76.863
+Biruvalli	12.665	76.383
+Bisalahalli	12.630	76.016
+Bisinele	12.912	76.880
+Bitagaudanahalli	12.910	76.262
+Bitagonahalli	12.927	76.877
+Bittagaudanahalli	12.739	76.128
+Bittagaudanahalli	12.986	76.094
+Bittagodanahalli	12.739	76.127
+Bittagodanahalli	12.910	76.262
+Bittagondanahalli	12.986	76.093
+Bochihalli	12.898	76.103
+Bochima Hole	12.150	76.138
+Bogadi	12.301	76.598
+Bogadi	12.750	76.650
+Boganahalli	12.421	76.192
+Bokkahalli	12.148	76.736
+Bokkegaudanadoddi	12.614	76.894
+Bolakyatanahalli	12.815	76.107
+Bolamaranahalli	12.828	76.390
+Bolamaranhalli	12.828	76.390
+Bolanahalli	12.363	76.422
+Bolare	12.780	76.921
+Bolarekoppal	12.780	76.921
+Bolenahalli	12.629	76.726
+Bommadihalli	12.753	76.730
+Bommadihalli	12.766	76.578
+Bommagaudanahalli	12.610	76.517
+Bommalapura	12.529	76.540
+Bommanahalli	12.319	76.939
+Bommanahalli	12.321	76.528
+Bommanahalli	12.545	76.369
+Bommanahalli	12.604	76.132
+Bommanahalli	12.623	76.006
+Bommanahalli	12.665	76.805
+Bommanahalli	12.757	76.891
+Bommanahalli	12.800	76.978
+Bommanahalli	12.859	76.827
+Bommanahalli	12.885	76.061
+Bommanahalli	12.948	76.668
+Bommanahalli	12.962	76.739
+Bommanayakanahalli	12.264	76.828
+Bommanayakanahalli	12.646	76.560
+Bommanayakanahalli	12.687	76.518
+Bommanayakanahalli	12.787	76.650
+Bommanayakanahalli	12.989	76.112
+Bommanaykanahalli	12.687	76.519
+Bommenahalli	12.545	76.368
+Bommenahalli	12.619	76.442
+Bommenahalli	12.674	76.501
+Bommenahalli	12.828	76.492
+Bommenahalli	12.885	76.061
+Bommenahalli	12.900	76.476
+Bommenahalli	12.906	76.546
+Bommenahalli	12.948	76.668
+Bomnayakanahalli	12.786	76.650
+Bonagere	12.826	76.656
+Boppanahalli	12.076	76.369
+Boppanahalli	12.664	76.523
+Boppanahalli	12.754	76.594
+Borapura	12.629	76.700
+Borapura	12.716	76.407
+Bore Koppal	12.349	76.357
+Boregaudanahalli	12.578	76.515
+Boregaudanahalli	12.612	76.625
+Borehosahalli	12.329	76.177
+Borekoppalu	12.472	76.186
+Boremelanakoppal	12.574	76.614
+Boreroppada Kaval	12.248	76.162
+Borikoppal	12.768	76.781
+Brahmadevarahalli	12.753	76.729
+Brindavan Extension	12.340	76.633
+Buchahalli	12.350	76.468
+Buchanahalli	12.350	76.469
+Budahalli	12.284	76.937
+Budanur	12.550	76.948
+Budanur	12.599	76.185
+Budanuru	12.118	76.286
+Budanuru	12.548	76.960
+Budanuru	12.599	76.184
+Buditittu	12.291	76.071
+Bugatana Koppal	12.336	76.904
+Buka	12.940	76.564
+Bukadabetta	12.930	76.547
+Bukahalli	12.527	76.464
+Bukanakere	12.563	76.525
+Bukinakere	12.563	76.525
+Buknahelli	12.517	76.453
+Bunahalli	12.800	76.646
+Bundasettihalli	12.748	76.196
+Buradagunte	12.755	76.766
+Busanadrakoppal	12.712	76.713
+Busandra	12.703	76.715
+Bustenahalli	12.999	76.139
+Butagahalli	12.368	76.855
+Butler Koppal	12.475	76.353
+Buvanahalli	12.470	76.320
+Buvanahalli	12.595	76.510
+Buvanahalli	12.757	76.167
+Buvanahalli	12.773	76.430
+Buvanahalli	12.872	76.607
+Buvanapalya	12.958	76.970
+Buvvanhalli	12.774	76.430
+Byadagere	12.843	76.975
+Byadarabilugali	12.474	76.068
+Byadarahalli	12.504	76.750
+Byadarahalli	12.744	76.212
+Byadarahalli	12.859	76.783
+Byadarahalli	12.875	76.078
+Byadarahalli	12.881	76.573
+Byadarahalli	12.966	76.587
+Byadarahalli	12.997	76.354
+Byadarbilguli Koppal	12.474	76.068
+Byadarhalli	12.448	76.349
+Byadatimmana Koppal	12.437	76.647
+Byaladakere	12.661	76.539
+Byaladakere	12.745	76.998
+Byaladakere	12.975	76.386
+Byalakere	12.836	76.888
+Byalakuppe	12.516	76.057
+Byalaru	12.116	76.628
+Byalaru Hundi	12.039	76.629
+Byaluru	12.116	76.628
+Byaluruhundi	12.039	76.629
+Byaradahalli	12.447	76.348
+Byatahalli	12.193	76.650
+Byatarayanakoppal	12.555	76.617
+Bydarbilguli	12.469	76.076
+Bydrakoppalu	12.621	76.119
+CHANDAGALU	12.479	76.382
+Cajjehosahallikoppal	12.759	76.686
+Chachehundi	12.235	76.720
+Chachpurada Koppalu	12.881	76.133
+Chagajuttahalli	12.492	76.627
+Chagashettihalli	12.492	76.627
+Chagatahalli	12.747	76.741
+Chakahalli	12.094	76.304
+Chakanahalli	12.697	76.880
+Chakanahalli	12.925	76.017
+Chakenahalli	12.820	76.215
+Chakenahalli	12.884	76.244
+Chakenahalli	12.982	76.870
+Chakenahalli	12.989	76.690
+Chakkanhalli	12.819	76.211
+Chakkodanahalli	12.099	76.292
+Chakkur	12.093	76.408
+Chakkuru	12.093	76.408
+Chakodahalli	12.099	76.291
+Challahalli	12.192	76.393
+Challahalli	12.277	76.416
+Challanayakanahalli	12.697	76.909
+Chalrahalli	12.697	76.646
+Chaluvarasina Koppalu	12.436	76.639
+Chalya	12.873	76.539
+Chamadihalli	12.899	76.424
+Chamalapura	12.130	76.673
+Chamalapura	12.188	76.452
+Chamalapura	12.478	76.421
+Chamalapura	12.597	76.925
+Chamalapura	12.961	76.714
+Chamanahalli	12.157	76.383
+Chamanahalli	12.340	76.881
+Chamanahalli Hundi	12.158	76.384
+Chamarajapura	12.297	76.645
+Chamarajapuram	12.299	76.641
+Chamarayanakote	12.556	76.000
+Chamundi	12.267	76.683
+Chamundi Hill	12.272	76.670
+Chamundi Puram	12.267	76.683
+Chamundipuram	12.273	76.671
+Chandagala	12.394	76.699
+Chandagala	12.479	76.383
+Chandagalu	12.394	76.699
+Chandagalu	12.541	76.827
+Chandagiri Koppalu	12.470	76.716
+Chandahalli	12.220	76.986
+Chandanahalli	12.824	76.919
+Chandapura	12.891	76.238
+Chandi Hole	12.161	76.125
+Chandigalu	12.540	76.829
+Chandigalu	12.700	76.908
+Chandra	12.527	76.648
+Chandra Betta	12.861	76.487
+Chandragiri	12.862	76.488
+Chandranahalli	12.605	76.738
+Chandravadi	12.069	76.495
+Chandre	12.527	76.648
+Changravalli	12.859	76.044
+Changravallikoppal	12.867	76.046
+Channahalli	12.359	76.783
+Channamgere	12.523	76.159
+Channammanakoppal	12.746	76.967
+Channanakere	12.461	76.791
+Channangihalli	12.881	76.104
+Channapatna	12.992	76.104
+Channapatnakoppal	12.702	76.569
+Channapattana	12.992	76.104
+Channapillekoppalu	12.358	76.992
+Channappana Koppal	12.434	76.354
+Channapura	12.707	76.749
+Channapura	12.796	76.627
+Channapura	12.832	76.191
+Channapura	12.866	76.090
+Channapura	12.925	76.644
+Channapura	12.968	76.816
+Channarayapatna	12.906	76.388
+Channarayapattana	12.907	76.390
+Channasoge	12.281	76.261
+Channaviregaudana Koppalu	12.338	76.924
+Channegaudanahundi	12.068	76.366
+Channenhalli	12.343	76.064
+Chapparadahalli	12.505	76.053
+Chapparadhalli	12.309	76.027
+Chatnahalli	12.923	76.163
+Chatnahalli Palya	12.279	76.794
+Chatrada Koppal	12.399	76.502
+Chattamgere	12.600	76.584
+Chattanahalli	12.204	76.554
+Chattangere	12.601	76.586
+Chattenahalli	12.650	76.551
+Chattenahalli	12.817	76.909
+Chattenahalli	12.929	76.614
+Chattra Koppalu	12.399	76.502
+Chattram	12.731	76.379
+Chattram	12.859	76.483
+Chaudaganahalli	12.677	76.702
+Chaudahalli	12.039	76.361
+Chaudanahalli	12.791	76.031
+Chaudasamudra	12.666	76.354
+Chaudavalli	12.869	76.034
+Chaudenahalli	12.628	76.493
+Chaudenahalli	12.730	76.430
+Chaudenahalli	12.787	76.037
+Chaudenahalli	12.855	76.758
+Chaudenahalli	12.893	76.291
+Chaudenahalli	12.957	76.345
+Chaudenahalli	12.991	76.424
+Chaudenhalli	12.347	76.072
+Chaudighatta	12.655	76.579
+Chaudikatte	12.228	76.315
+Chaudinahalli	12.850	76.757
+Chauhalli	12.199	76.923
+Chaukahalli	12.425	76.391
+Chaukur	12.292	76.114
+Chaukuru	12.292	76.114
+Chaurayanakoppal	12.595	76.613
+Chauti	12.306	76.053
+Chavhalli	12.199	76.922
+Chelve Arasina Koppal	12.436	76.638
+Chendahalli	12.220	76.987
+Cheniapura	12.683	76.533
+Chennabasayyanahundi	12.218	76.978
+Chennaikan Koppal	12.469	76.107
+Chennangere	12.524	76.158
+Chennangihalli	12.881	76.104
+Chennapalli Koppal	12.359	76.992
+Chennapura	12.661	76.535
+Chennapura	12.925	76.325
+Chennapura	12.958	76.013
+Chennayakagaudanadoddi	12.585	76.978
+Chennenanalli	12.907	76.534
+Chibakhalli	12.452	76.239
+Chibukahalli	12.451	76.239
+Chidaravalli	12.300	76.950
+Chiduravalli	12.300	76.950
+Chigahalli	12.758	76.185
+Chigahalli	12.948	76.173
+Chigalli	12.949	76.173
+Chigaramhalli	12.860	76.229
+Chik Hejjur	12.198	76.178
+Chik Honnur	12.434	76.020
+Chikayarhalli	12.441	76.574
+Chikharohalli	12.435	76.840
+Chikka Abbagalu	12.259	76.974
+Chikka Adaganahalli	12.411	76.350
+Chikka Adanahalli	12.349	76.505
+Chikka Aladahalli	12.975	76.155
+Chikka Arakalagudu	12.778	76.034
+Chikka Arkalgud	12.778	76.034
+Chikka Baganahalli	12.922	76.090
+Chikka Banasavadi	12.618	76.925
+Chikka Basavanahalli	12.965	76.142
+Chikka Belalu	12.371	76.148
+Chikka Belathi	12.840	76.427
+Chikka Bherya	12.609	76.349
+Chikka Bhoganahalli	12.546	76.612
+Chikka Bichanhalli	12.294	76.460
+Chikka Byadarahalli	12.508	76.732
+Chikka Byagatavalli	12.800	76.208
+Chikka Devi Betta	12.017	76.452
+Chikka Gadiganahalli	12.551	76.491
+Chikka Gangavadi	12.666	76.734
+Chikka Ganni	12.845	76.345
+Chikka Gaudanahundi	12.236	76.685
+Chikka Genagere	12.988	76.154
+Chikka Genigere	12.988	76.154
+Chikka Hanasoge	12.528	76.179
+Chikka Haranhalli	12.744	76.541
+Chikka Hasagavi	12.741	76.935
+Chikka Homma	12.023	76.905
+Chikka Honnenahalli	12.982	76.138
+Chikka Hosahalli	12.680	76.489
+Chikka Hunsur	12.296	76.282
+Chikka Jagarahalli	12.759	76.247
+Chikka Jataka	12.915	76.783
+Chikka Kadanur	12.721	76.288
+Chikka Kalale	12.731	76.451
+Chikka Kallukannu	12.333	76.974
+Chikka Kanya	12.184	76.636
+Chikka Kavalandi	12.045	76.792
+Chikka Kottagere	12.713	76.882
+Chikka Kyathanahalli	12.823	76.582
+Chikka Madaganahalli	12.995	76.082
+Chikka Magge	12.679	76.079
+Chikka Malagudu	12.426	76.935
+Chikka Mallenahalli	12.881	76.160
+Chikka Mandagere	12.736	76.357
+Chikka Mandya	12.546	76.896
+Chikka Marali	12.519	76.714
+Chikka Marur	12.552	76.095
+Chikka Mattigatta	12.963	76.370
+Chikka Moduru	12.370	76.270
+Chikka Nayakanahalli	12.851	76.074
+Chikka Padukote	12.184	76.322
+Chikka Sodlur	12.106	76.013
+Chikka Somanahalli	12.793	76.529
+Chikka Tammanahalli	12.552	76.835
+Chikka Tharahalli	12.840	76.417
+Chikka Vaddarakere	12.356	76.120
+Chikka Vaddarkere	12.356	76.120
+Chikka Woddaragudi	12.537	76.375
+Chikka Yachenahalli	12.599	76.446
+Chikka Yagati	12.746	76.803
+Chikkabali	12.667	76.907
+Chikkaballi	12.667	76.906
+Chikkabasavanahalli	12.966	76.141
+Chikkabelalu	12.371	76.148
+Chikkabherya	12.609	76.350
+Chikkabijanahalli	12.294	76.459
+Chikkabilati	12.840	76.427
+Chikkaboganahalli	12.546	76.613
+Chikkabuhalli	12.242	76.931
+Chikkabyadarahalli	12.509	76.733
+Chikkabyagatavalli	12.797	76.198
+Chikkade	12.495	76.703
+Chikkadigenahalli	12.412	76.350
+Chikkadoddi	12.689	76.954
+Chikkagadiganahalli	12.551	76.490
+Chikkagangavadi	12.666	76.734
+Chikkaganni	12.845	76.344
+Chikkagaudanahundi	12.237	76.685
+Chikkagavanahalli	12.769	76.115
+Chikkahalli	12.283	76.730
+Chikkahalli	12.648	76.064
+Chikkaharanahalli	12.744	76.542
+Chikkaharohalli	12.436	76.841
+Chikkahejjuru	12.199	76.178
+Chikkahomma	12.022	76.905
+Chikkahosagavi	12.741	76.934
+Chikkahosahalli	12.680	76.489
+Chikkajataka	12.915	76.783
+Chikkakadanahalli	12.349	76.505
+Chikkakadnur	12.721	76.288
+Chikkakanya	12.184	76.636
+Chikkakavalande	12.047	76.791
+Chikkakereyuru	12.146	76.379
+Chikkakoppal	12.530	76.787
+Chikkakoppalu	12.530	76.787
+Chikkakottagere	12.713	76.882
+Chikkalale	12.731	76.451
+Chikkamalali	12.475	76.147
+Chikkamaligekoppalu	12.352	76.942
+Chikkamandagere	12.744	76.361
+Chikkamarali	12.520	76.714
+Chikkamathighatta	12.964	76.370
+Chikkamulagudu	12.427	76.935
+Chikkana Koppalu	12.709	76.292
+Chikkanahalli	12.198	76.533
+Chikkanahalli	12.404	76.544
+Chikkanahalli	12.470	76.792
+Chikkanahalli	12.561	76.577
+Chikkanahalli	12.597	76.697
+Chikkanahalli	12.749	76.159
+Chikkanahalli	12.774	76.125
+Chikkanahalli	12.850	76.824
+Chikkanahalli	12.900	76.858
+Chikkanahalli	12.952	76.884
+Chikkanahalli	12.982	76.870
+Chikkanahallikoppal	12.569	76.578
+Chikkanandi	12.117	76.521
+Chikkanandi Chamalli	12.116	76.521
+Chikkanayakanahalli	12.541	76.258
+Chikkanayakanahalli	12.851	76.074
+Chikkanayakanahalli	12.967	76.385
+Chikkanerale	12.484	76.049
+Chikkankanahalli	12.335	76.748
+Chikkapalya	12.412	76.768
+Chikkasomanahalli	12.793	76.530
+Chikkatammanahalli	12.557	76.849
+Chikkatarahalli	12.840	76.417
+Chikkavaddaragudi	12.532	76.374
+Chikkavanahalli	12.769	76.115
+Chikkayagati	12.746	76.803
+Chikkayarahalli	12.436	76.587
+Chikkayyana Chattram	12.159	76.683
+Chikkayyana Chhatra	12.160	76.683
+Chikkenahalli	12.850	76.668
+Chikkiranakoppal	12.829	76.724
+Chikkonahalli	12.682	76.477
+Chikkonahalli	12.707	76.985
+Chikkonahalli	12.851	76.668
+Chikkonahalli	12.947	76.542
+Chikkonahallipura	12.941	76.634
+Chikkondanahalli	12.931	76.409
+Chikmalali	12.475	76.148
+Chikmuddanhalli	12.239	76.111
+Chiknayakanhalli	12.541	76.258
+Chiknayakanhalli Koppal	12.530	76.258
+Chiknerle	12.484	76.049
+Chilkunda	12.338	76.187
+Chilladahalli	12.701	76.501
+Chimalpura	12.360	76.347
+Chimli	12.346	76.962
+Chimmili	12.346	76.962
+Chinakurali	12.541	76.601
+Chinavara Kote	12.191	76.017
+Chinchanahalli	12.061	76.825
+Chingarali	12.541	76.601
+Chinnadagudihundi	12.087	76.732
+Chinnagudi Hundi	12.086	76.732
+Chinnahalli	12.933	76.919
+Chinnamballi	12.093	76.830
+Chinnappana Palya	12.167	76.414
+Chinnapura	12.832	76.192
+Chinnayakanahalli	12.419	76.722
+Chinnegaudanakoppal	12.853	76.776
+Chinnenahalli	12.476	76.728
+Chinnenahalli	12.785	76.358
+Chinnenahalli	12.971	76.505
+Chinya	12.705	76.693
+Chiranahalli	12.465	76.370
+Chiranahalli	12.499	76.918
+Chirnahalli	12.499	76.918
+Chitkyatanahalli	12.389	76.255
+Chitta Kyatanahalli	12.389	76.255
+Chittanahalli	12.357	76.063
+Chittanahalli	12.621	76.651
+Chittanahalli	12.771	76.232
+Chittanahalli	12.843	76.653
+Chittanahalli	12.896	76.747
+Chittanahosahalli	12.849	76.313
+Chittarakoppal	12.675	76.259
+Chittenhalli	12.356	76.064
+Chittigaudana Koppal	12.268	76.945
+Chokanahalli	12.543	76.534
+Chokanahalli	12.639	76.824
+Chokkanahalli	12.543	76.534
+Choknahalli	12.639	76.824
+Cholamballi	12.902	76.586
+Cholenahalli	12.377	76.427
+Cholenahalli	12.705	76.194
+Cholenahalli	12.777	76.064
+Cholenahalli	12.779	76.885
+Cholenahalli	12.834	76.311
+Cholenahalli	12.876	76.453
+Cholenahalli	12.902	76.704
+Cholenahalli	12.977	76.650
+Cholenhalli	12.439	76.486
+Choranahalli	12.268	76.730
+Chotnahalli	12.475	76.827
+Chotnahalli	12.659	76.963
+Chottakyatanahalli	12.766	76.718
+Chottakyathanahalli	12.767	76.718
+Chottanahalli	12.474	76.827
+Chottanahalli	12.659	76.963
+Chottanahalli	12.833	76.531
+Christian Koppal	12.411	76.422
+Chuchchalakyaranahalli	12.749	76.399
+Chujjalakyatanahalli	12.752	76.399
+Chunchanahalli	12.061	76.826
+Chunchanakatte	12.504	76.293
+Chunchankatte	12.504	76.294
+Chuncharayana Hundi	12.173	76.474
+Chungadipura	12.035	76.982
+Chunjirayanahundi	12.172	76.474
+Dabbegatta	12.741	76.384
+Dabbeghatta	12.741	76.384
+Dadadahalli	12.009	76.487
+Dadadahalli	12.206	76.648
+Dadadahalli	12.573	76.240
+Dadadahalli	12.622	76.396
+Dadadahalli	12.755	76.089
+Dadadahalli	12.953	76.196
+Dadadakallahalli	12.384	76.482
+Dadadapura	12.401	76.995
+Dadaga	12.959	76.695
+Dadamudika	12.893	76.829
+Dadamudike	12.893	76.829
+Dadigatta	12.863	76.560
+Daggalhundi	12.131	76.490
+Daggammanapalya	12.414	76.755
+Dalagodanahalli	12.695	76.275
+Dalagondanahalli	12.694	76.275
+Dallal	12.315	76.451
+Dallal Koppal	12.309	76.448
+Dallalu	12.315	76.451
+Dallalu Koppalu	12.309	76.448
+Damadahalli	12.487	76.641
+Damaningala	12.799	76.482
+Dammanahalli	12.439	76.822
+Dammanahalli	12.516	76.218
+Dammaningala	12.799	76.482
+Dammankatte	12.014	76.257
+Danagalli	12.232	76.575
+Danayakanahalli	12.873	76.193
+Danayakanakote	12.487	76.452
+Danayakanapura	12.222	76.846
+Danayakanapura	12.619	76.976
+Dandeballa	12.859	76.840
+Dandiganahalli	12.781	76.808
+Dandiganahalli	12.969	76.282
+Dandikere	12.254	76.753
+Dannahalli	12.763	76.349
+Darasaguppe	12.454	76.689
+Darasigatta	12.973	76.348
+Daria Daulat Bagh	12.420	76.697
+Daripura	12.213	76.561
+Dasagalapura	12.794	76.890
+Dasagulapura	12.751	76.547
+Dasana Koppal	12.298	76.580
+Dasanakoppalu	12.299	76.584
+Dasanapura	12.085	76.284
+Dasanapura	12.217	76.195
+Dasanapura	12.223	76.336
+Dasanapura	12.680	76.052
+Dasanapura	12.713	76.080
+Dasanapura	12.998	76.963
+Dasanpur	12.216	76.195
+Dasanur	12.034	76.894
+Dasanuru	12.033	76.894
+Dasarahalli	12.834	76.627
+Dasarahalli	12.888	76.548
+Dasegaudana Koppal	12.360	76.889
+Dasegaudanakoppal	12.584	76.587
+Dasi Koppal	12.306	76.424
+Dasigaudanakoppal	12.504	76.631
+Debburu	12.119	76.642
+Deburu	12.119	76.642
+Degganahalli	12.512	76.422
+Demahalli	12.074	76.932
+Demahalli Mole	12.070	76.935
+Depur	12.462	76.073
+Depura	12.462	76.073
+Desavalli	12.375	76.916
+Desavalli	12.541	76.636
+Deshavalli	12.048	76.973
+Deshavalli	12.375	76.916
+Deshavalli	12.541	76.636
+Desvalli	12.048	76.973
+Devagalli	12.243	76.568
+Devagaudan Koppal	12.334	76.081
+Devagere	12.964	76.429
+Devalapura	12.044	76.379
+Devalapura	12.225	76.701
+Devalapura	12.818	76.868
+Devanur	12.070	76.792
+Devanur	12.142	76.062
+Devanuru	12.069	76.792
+Devanuru	12.141	76.065
+Devaraguddanahalli	12.642	76.287
+Devaraguddenahalli	12.642	76.286
+Devarahalli	12.341	76.467
+Devarahalli	12.649	76.675
+Devarahalli	12.768	76.105
+Devarahalli	12.787	76.445
+Devarahalli	12.844	76.857
+Devarahalli	12.868	76.460
+Devarahusuru	12.765	76.688
+Devaramadahalli	12.849	76.867
+Devaramadihalli	12.849	76.867
+Devaramallanayakanahalli	12.836	76.856
+Devaramavinakere	12.992	76.643
+Devaramuddanahalli	12.747	76.327
+Devaranahalli	12.900	76.050
+Devarasanahalii	12.097	76.690
+Devarasanahalli	12.097	76.691
+Devarayanapalya	12.946	76.927
+Devarayapatna	12.992	76.064
+Devarayapattana	12.587	76.801
+Devarayapattana	12.992	76.065
+Devasthanahosahalli	12.684	76.970
+Devegaudanahundi	12.212	76.806
+Devigaudanakoppal	12.584	76.644
+Devigere	12.964	76.430
+Devihalli	12.832	76.088
+Devihalli	12.965	76.236
+Devihalli	12.968	76.703
+Devikere	12.651	76.654
+Devipura	12.742	76.160
+Devirammanahalli	12.106	76.668
+Devirammanahalli Hundi	12.101	76.661
+Devirammanahundi	12.101	76.661
+Dhanagalli	12.233	76.575
+Dharmapura	12.239	76.381
+Dharmapura	12.795	76.004
+Dharmayyanahundi	12.194	76.892
+Diddahalli	12.502	76.263
+Dindagur	12.932	76.424
+Dindaguru	12.932	76.425
+Dinka	12.514	76.548
+Dinka	12.781	76.463
+Dinka Shettihalli	12.517	76.528
+Divarguddanhundi	12.180	76.999
+Dod Belalu	12.378	76.160
+Dod Halla	12.228	76.187
+Dod Hejjur	12.200	76.189
+Dod Koppal	12.444	76.191
+Dod Vaddarkere	12.363	76.117
+Dodda Abbagalu	12.247	76.966
+Dodda Aladahalli	12.966	76.159
+Dodda Baganahalli	12.920	76.099
+Dodda Basavanahalli	12.978	76.127
+Dodda Bhoganahalli	12.553	76.608
+Dodda Bichanahalli	12.307	76.459
+Dodda Bijanahalli	12.307	76.459
+Dodda Byagatavalli	12.777	76.191
+Dodda Gadiganahalli	12.537	76.516
+Dodda Ganni	12.845	76.363
+Dodda Gaudanakoppal	12.585	76.646
+Dodda Genagere	12.981	76.156
+Dodda Hanasoge	12.545	76.179
+Dodda Hejjuru	12.201	76.189
+Dodda Holegere	12.288	76.641
+Dodda Homma	12.025	76.903
+Dodda Honnenahalli	12.982	76.144
+Dodda Jataka	12.931	76.784
+Dodda Kadanur	12.705	76.295
+Dodda Kallahalli	12.849	76.908
+Dodda Kanya	12.170	76.637
+Dodda Katur	12.176	76.610
+Dodda Kavalande	12.034	76.797
+Dodda Kempana Koppal	12.462	76.329
+Dodda Koppal	12.397	76.403
+Dodda Koppal	12.484	76.261
+Dodda Koppalu	12.484	76.260
+Dodda Kottagere	12.703	76.883
+Dodda Kyathanahalli	12.829	76.576
+Dodda Madaganahalli	12.991	76.074
+Dodda Magge	12.692	76.084
+Dodda Malagudu	12.429	76.920
+Dodda Mallenahalli	12.889	76.161
+Dodda Maragaudanahalli	12.293	76.510
+Dodda Mattigatta	12.949	76.364
+Dodda Nayakanahalli	12.912	76.041
+Dodda Somanahalli	12.790	76.519
+Dodda Tharahalli	12.852	76.418
+Dodda Todu	12.125	76.065
+Dodda Uppala	12.863	76.884
+Dodda Vaddaragudi	12.549	76.378
+Dodda Vaddarakere	12.363	76.118
+Dodda Woddaragudi	12.548	76.378
+Dodda Yachenahalli	12.603	76.419
+Dodda Yachenalli	12.609	76.428
+Dodda Yagati	12.751	76.793
+Doddabagilu	12.248	76.965
+Doddabala	12.860	76.663
+Doddabasavanahalli	12.974	76.139
+Doddabelalu	12.378	76.160
+Doddabyadarahalli	12.504	76.750
+Doddabyagatavalli	12.776	76.191
+Doddagarudanahalli	12.663	76.850
+Doddagaudana Koppalu	12.476	76.129
+Doddagavanahalli	12.761	76.122
+Doddagenigere	12.981	76.155
+Doddaghatta	12.949	76.733
+Doddaguni	12.940	76.842
+Doddahalla Todu	12.020	76.123
+Doddahalli	12.650	76.104
+Doddahalli	12.652	76.324
+Doddahalli Kavalu	12.638	76.322
+Doddaharanahalli	12.777	76.529
+Doddaharohalli	12.448	76.843
+Doddahattihundi	12.294	76.506
+Doddahomma	12.025	76.904
+Doddahonnuru	12.443	76.006
+Doddahundi	12.217	76.574
+Doddajakkanahalli	12.890	76.855
+Doddajataka	12.931	76.785
+Doddakadanuru	12.705	76.295
+Doddakallahalli	12.849	76.908
+Doddakanya	12.169	76.637
+Doddakaturu	12.176	76.610
+Doddakoppal	12.606	76.245
+Doddakoppal	12.867	76.031
+Doddakoppalu	12.187	76.335
+Doddakottagere	12.704	76.884
+Doddakunche	12.865	76.267
+Doddakyatanahalli	12.829	76.577
+Doddamagge	12.692	76.082
+Doddamara Gaudanahalli	12.293	76.510
+Doddamatigatta	12.949	76.365
+Doddamulagudu	12.429	76.921
+Doddanahalli	12.390	76.965
+Doddanahundi	12.203	76.981
+Doddanakatte	12.590	76.473
+Doddanayakanakoppal	12.752	76.061
+Doddanerale	12.475	76.036
+Doddapalya	12.413	76.756
+Doddapura	12.199	76.991
+Doddapura	12.310	76.963
+Doddasomanahalli	12.790	76.518
+Doddatarahalli	12.852	76.418
+Doddayagati	12.751	76.793
+Doddegaudan Koppal	12.476	76.129
+Doddegaudan Koppal	12.500	76.208
+Doddegaudana Koppal	12.308	76.363
+Doddegaudana Koppal	12.350	76.951
+Doddegaudana Koppal	12.439	76.661
+Doddegaudanakoppalu	12.350	76.952
+Doddegaudanakoppalu	12.439	76.661
+Doddenahalli	12.939	76.691
+Dodderi	12.950	76.513
+Doddi	12.528	76.938
+Doddi	12.536	76.906
+Doddi	12.599	76.903
+Doddigatta	12.674	76.671
+Doddihalladakoppal	12.776	76.023
+Dodhalli	12.300	76.165
+Dodharohalli	12.448	76.843
+Dodmuddanhalli	12.268	76.111
+Dodnerle	12.476	76.035
+Dolenahalli	12.647	76.146
+Dolibarikoppal	12.764	76.713
+Dollenahalli	12.647	76.146
+Dombaragudisalu	12.421	76.272
+Donanaghatta	12.616	76.313
+Dorana Hosahalli	12.909	76.050
+Doranahalli	12.390	76.964
+Doranghatta	12.616	76.313
+Dorekere	12.413	76.164
+Dorenahalli	12.745	76.425
+Dornahalli	12.411	76.423
+Dudakanahalli	12.634	76.376
+Dudda	12.608	76.796
+Duddagere	12.251	76.783
+Dudukanahalli	12.634	76.376
+Duggahalli	12.046	76.543
+Dugganahalli	12.414	76.998
+Dugganahalli	12.749	76.571
+Dumgere	12.913	76.197
+Dumma	12.710	76.123
+Dummagere	12.914	76.197
+Dummasandra	12.931	76.802
+Dummi	12.713	76.119
+Dumsandra	12.932	76.802
+Dura	12.146	76.596
+Dwarekere	12.413	76.164
+Dwarekere Koppal	12.406	76.161
+Dyapasandra	12.649	76.890
+Dyavalapura	12.044	76.378
+Dyavalapura	12.225	76.701
+Dyavarahalli	12.341	76.467
+Dyavarayapatna	12.588	76.801
+Dyavasandra	12.979	76.695
+Dyavayyanahundi	12.267	76.627
+Dyavegaudana Koppal	12.491	76.693
+Ebbadi	12.696	76.134
+Echagalli	12.160	76.655
+Echagundla	12.056	76.640
+Edatore	12.138	76.304
+Edeyuru	12.977	76.861
+Ediganahosur	12.782	76.343
+Elachagere	12.017	76.657
+Elebiranahundi	12.204	76.672
+Elechakanahalli	12.504	76.792
+Elegaudana Hundi	12.301	76.824
+Elehundi	12.174	76.278
+Elejagahalli	12.729	76.221
+Elekere	12.468	76.642
+Elemaddanahalli	12.574	76.307
+Elivala	12.358	76.541
+Elleshapura	12.816	76.208
+Endaranahallikoppal	12.893	76.566
+Ennehole Koppalu	12.432	76.648
+Erakanagatta	12.837	76.621
+Erappana Koppal	12.363	76.523
+Eregaudanahalli	12.602	76.644
+Eremanuganahalli	12.529	76.142
+Eswaragaudanahalli	12.201	76.860
+Ettinakatte	12.998	76.041
+Flagstaff Cavalier	12.420	76.687
+French Rocks	12.501	76.674
+Funway	12.295	76.683
+Gabbali	12.593	76.042
+Gabballikavalu	12.585	76.042
+Gabegaudanahalli	12.658	76.570
+Gadde Bindenahalli	12.886	76.399
+Gadde Hosur	12.804	76.297
+Gadde Koppalu	12.864	76.003
+Gaddebinde	12.886	76.399
+Gaddebuvanahalli	12.817	76.778
+Gaddebuvanakoppal	12.817	76.778
+Gaddehalli	12.821	76.394
+Gaddehosahalli	12.942	76.155
+Gaddehoshalli	12.941	76.155
+Gaddehosuru	12.804	76.297
+Gaddehusuru	12.718	76.392
+Gaddige	12.189	76.373
+Gadijogihundi	12.364	76.840
+Gagenahalli	12.299	76.419
+Gajanapalya	12.900	76.958
+Galaganakere	12.469	76.217
+Galaginkere	12.468	76.217
+Galaginkere Koppal	12.472	76.222
+Galavina Attikuppe	12.636	76.339
+Galigekere	12.532	76.403
+Galipura	12.725	76.213
+Gamanahalli	12.434	76.892
+Gammanahalli	12.434	76.893
+Ganadahalli	12.798	76.367
+Ganadalu	12.562	76.830
+Ganadihalli	12.799	76.351
+Ganaganuru	12.131	76.857
+Ganaganurupura	12.129	76.852
+Ganagur	12.169	76.074
+Ganagur Kere	12.179	76.087
+Gananguru	12.470	76.754
+Ganasandra	12.998	76.771
+Gandhanahalli	12.530	76.359
+Gandhanahalli Koppalu	12.527	76.350
+Gandhinagar	12.323	76.665
+Gandiningankoppal	12.759	76.826
+Ganeshapura	12.158	76.317
+Gangada Hosahalli	12.231	76.438
+Gangadahosahalli	12.231	76.438
+Gangadhar Basvanhalli	12.370	76.086
+Gangadihalli	12.853	76.684
+Gangaguru	12.469	76.754
+Ganganahalli	12.722	76.467
+Ganganahalli	12.738	76.689
+Ganganahalli	12.812	76.127
+Ganganakuppe	12.524	76.048
+Gangasamudra	12.777	76.698
+Gangavadi	12.684	76.737
+Gangenahalli	12.723	76.473
+Gangenahalli	12.764	76.415
+Gangenahalli	12.764	76.494
+Gangur	12.583	76.083
+Gangur	12.783	76.177
+Ganguru	12.395	76.205
+Ganguru	12.585	76.083
+Ganguru	12.783	76.176
+Ganiga	12.752	76.883
+Ganigahundi	12.346	76.711
+Ganigana Koppal	12.308	76.873
+Ganigarahosahalli	12.938	76.122
+Ganigarahundi	12.304	76.564
+Ganigarakoppal	12.903	76.062
+Ganjalagodu	12.792	76.151
+Ganjalagodukoppal	12.798	76.149
+Ganjam	12.414	76.706
+Ganjigere	12.526	76.473
+Ganjigere	12.841	76.018
+Ganjikuppahalli	12.698	76.342
+Gantagaudanahalli	12.651	76.870
+Gantagonahalli	12.652	76.871
+Ganur	12.395	76.206
+Garadapura	12.686	76.672
+Garakahalli	12.432	76.829
+Garakahalli	12.693	76.689
+Gargeshvari	12.239	76.895
+Gargeswari	12.239	76.895
+Garigatta	12.785	76.090
+Garighatta	12.785	76.089
+Garighatta	12.847	76.003
+Garudana Koppal	12.443	76.728
+Garudanahalli	12.617	76.145
+Garudanahalli	12.663	76.851
+Garudanahalli	12.894	76.601
+Garudanahalli	12.995	76.822
+Garudanakoppalu	12.617	76.144
+Garudapura	12.889	76.648
+Gattahalli	12.783	76.942
+Gattavadi	12.017	76.781
+Gaudagere	12.395	76.338
+Gaudagere	12.544	76.986
+Gaudagere	12.621	76.895
+Gaudagere	12.632	76.663
+Gaudagere	12.919	76.474
+Gaudagere	12.971	76.956
+Gaudahalli	12.460	76.751
+Gaudamaranhalli	12.912	76.391
+Gaudana Koppalu	12.773	76.962
+Gaudanahalli	12.439	76.310
+Gaudanahalli	12.530	76.359
+Gaudanahundi	12.128	76.547
+Gaudarahalli	12.909	76.711
+Gaudarahalli	12.992	76.609
+Gaudena Halli	12.439	76.310
+Gaudenahalli	12.945	76.056
+Gaudikere	12.252	76.187
+Gauhalli	12.257	76.428
+Gavadagere	12.395	76.338
+Gavi Somanahalli	12.904	76.241
+Gavinahalli	12.761	76.122
+Gavisomanahalli	12.904	76.241
+Gayanahalli	12.556	76.206
+Gayathripuram	12.317	76.676
+Gejagahalli	12.249	76.651
+Gejjaganahalli	12.168	76.840
+Gejjaina Woddargudi	12.213	76.387
+Gejjayyana Vaddaragudi	12.212	76.387
+Gejje Hosahalli	12.747	76.685
+Gejjeganahalli	12.673	76.211
+Gejjegaranahalli	12.932	76.338
+Gejjiganahalli	12.168	76.840
+Gejjiganahalli	12.673	76.212
+Gendegowdara Colony	12.144	76.349
+Gendehosahalli	12.386	76.811
+Gendemulanahundi	12.192	76.669
+Geradad	12.598	76.336
+Geradada	12.598	76.336
+Gerasanahalli	12.382	76.458
+Geresanahalli	12.382	76.458
+Gidadasanahalli	12.548	76.752
+Gidadasanakoppal	12.554	76.760
+Gidavinahosahalli	12.785	76.612
+Gidavinpatna	12.762	76.853
+Gikahalli	12.115	76.715
+Giriyarahalli	12.464	76.554
+Gobragala	12.416	76.804
+Goddanapurahundi	12.140	76.636
+Godde Hosur	12.718	76.392
+Goddelehundi	12.125	76.839
+Godlehundi	12.138	76.838
+Gohalli	12.258	76.428
+Gohalli	12.289	76.554
+Gohalli	12.656	76.266
+Gohalli	12.656	76.297
+Gojjegaudana Koppal	12.292	76.395
+Gokula	12.335	76.628
+Gokulam	12.326	76.628
+Golavadi	12.741	76.256
+Golenahalli	12.934	76.071
+Gollanabidu	12.245	76.485
+Gollarahalli	12.783	76.698
+Gollarahalli	12.799	76.854
+Gollarahatti	12.916	76.794
+Gollarahosahalli	12.990	76.404
+Gollardoddi	12.747	76.767
+Golur	12.115	76.703
+Goluru	12.114	76.703
+Gonakarulu	12.073	76.715
+Gondenahalli	12.939	76.678
+Gondihalli	12.809	76.338
+Gondihalli	12.978	76.848
+Gondihosahalli	12.797	76.017
+Gondimallenahalli	12.821	76.262
+Gonigadde Hadi	12.038	76.067
+Gonnarahalli	12.123	76.771
+Gonnoji Betta	12.098	76.106
+Gopalapura	12.240	76.542
+Gopalapura	12.552	76.888
+Gopalapura	12.934	76.277
+Gopanahalli	12.457	76.971
+Gopanahalli	12.733	76.181
+Gopanahalli	12.853	76.274
+Gopanahalli	12.943	76.072
+Goragodu Kere	12.094	76.094
+Goragundi	12.467	76.409
+Goragundi	12.668	76.169
+Gorahalli	12.496	76.093
+Goravale	12.585	76.846
+Goravanahalli	12.390	76.881
+Goravanahalli	12.758	76.128
+Goravi	12.769	76.539
+Gorhalli	12.496	76.094
+Gorikoppal	12.938	76.682
+Gorur	12.824	76.064
+Gotakahalli	12.685	76.682
+Gottakahalli	12.685	76.682
+Govindaghatta	12.956	76.725
+Govindanahalli	12.281	76.277
+Govindanahalli	12.773	76.391
+Gowripura	12.260	76.369
+Grama	12.985	76.216
+Gubbahalli	12.646	76.364
+Gubbi	12.698	76.163
+Gudaganahalli	12.575	76.433
+Gudaganahalli	12.623	76.580
+Gudaganahalli	12.934	76.160
+Gudaganhalli Koppal	12.479	76.246
+Gudagonahalli	12.665	76.874
+Gudamadanahalli	12.248	76.669
+Gudasettihalli	12.285	76.415
+Guddada Koppal	12.405	76.929
+Guddada Teranya	12.874	76.131
+Guddapura	12.718	76.306
+Guddenahalli	12.662	76.516
+Guddenahalli	12.675	76.220
+Guddenahalli	12.723	76.710
+Guddenahalli	12.893	76.199
+Guddenahalli	12.999	76.081
+Guddenahallikoppal	12.998	76.080
+Guddetala	12.874	76.131
+Guddetalakoppal	12.880	76.133
+Gude Hosahalli	12.812	76.375
+Gudehosahalli	12.672	76.701
+Gudehosahalli	12.812	76.376
+Gudenahalli	12.724	76.709
+Gudi Koppal	12.352	76.915
+Gudibadla Hosahalli	12.551	76.061
+Gudibhadrana Hosahalli	12.551	76.061
+Gudigenahalli	12.666	76.874
+Guduganahalli	12.569	76.426
+Guduganahalli	12.622	76.581
+Gudumanahalli	12.096	76.378
+Gujagonahalli	12.722	76.651
+Gujjagaudanapura	12.159	76.520
+Gujjappanahundi	12.115	76.410
+Gujjegaudanapura	12.159	76.520
+Gujjegaudanapura	12.243	76.568
+Gujjehosahalli	12.747	76.686
+Gujugonahalli	12.722	76.651
+Gulaganjihalli	12.722	76.334
+Gulakai Hosahalli	12.908	76.643
+Gulakayi Hosahalli	12.907	76.643
+Gulamanchanahalli	12.256	76.559
+Gulasinda	12.944	76.387
+Gulenahalli	12.899	76.248
+Gulihonnenahalli	12.925	76.500
+Gulisatenahalli	12.818	76.278
+Gulladapura	12.755	76.278
+Gullahalli	12.858	76.360
+Gullehalli	12.912	76.507
+Gullenahalii	12.912	76.507
+Gulur	12.684	76.945
+Guluru	12.684	76.945
+Guluvina Attiguppe	12.636	76.339
+Gumachanahalli	12.194	76.488
+Gummana Koppal	12.365	76.945
+Gummanahalli	12.544	76.574
+Gummanahalli	12.555	76.218
+Gummanalada Hosahalli	12.633	76.289
+Gundal River	12.121	76.698
+Gundapura	12.717	76.810
+Gundasettihalli	12.907	76.409
+Gundinahalli	12.690	76.997
+Gungrala Chattra	12.393	76.506
+Gungralchatra	12.392	76.507
+Gunja	12.794	76.326
+Gunjevu	12.793	76.325
+Gunjur Betta	12.788	76.315
+Gunnayakanahalli	12.612	76.833
+Guragundi	12.669	76.169
+Guramaranahalli	12.896	76.404
+Gurigaranahalli	12.820	76.456
+Gurikarnahalli	12.819	76.456
+Gurpur	12.202	76.286
+Gurugalamadahalli	12.756	76.780
+Gurupura	12.208	76.282
+Gurur	12.243	76.629
+Guttalu	12.525	76.923
+Guttanahalli	12.783	76.942
+Habaturu	12.305	76.076
+Habbadamaranahalli	12.637	76.838
+Habbanakuppe	12.361	76.188
+Habbattur	12.306	76.076
+Habbatur Koppal	12.311	76.078
+Hadaborekoppal	12.871	76.022
+Hadajana	12.243	76.691
+Hadanagera	12.847	76.882
+Hadanur	12.607	76.549
+Hadanuru	12.607	76.549
+Hadavanahalli	12.838	76.554
+Hadavanahalli	12.847	76.288
+Haddinakallu Betta	12.994	76.789
+Hadenahalli	12.880	76.442
+Hadenahalli	12.941	76.643
+Hadi	12.098	76.057
+Hadinadu	12.170	76.745
+Hadinaru	12.170	76.746
+Haduvanahalli	12.838	76.554
+Hadya	12.111	76.856
+Hadya	12.516	76.230
+Hadya	12.581	76.816
+Hadya	12.684	76.212
+Haganahalli	12.467	76.596
+Hagaranahalli	12.356	76.367
+Haginavalu	12.052	76.577
+Hairige	12.104	76.383
+Hairige	12.279	76.216
+Hajaman Koppal	12.485	76.162
+Hakkimanchanahalli	12.642	76.538
+Halaganahalli	12.525	76.093
+Halagere	12.311	76.266
+Halagere	12.878	76.954
+Halahalli	12.516	76.903
+Halairkoppal	12.546	76.560
+Halalaguna	12.955	76.934
+Halalu	12.958	76.786
+Halamatighatta	12.847	76.464
+Halasahalli	12.937	76.202
+Halasinahalli	12.797	76.503
+Halasinahalli	12.937	76.202
+Halati	12.875	76.781
+Halavara	12.270	76.958
+Hale Attiguppe	12.792	76.498
+Hale Attikuppe	12.791	76.498
+Hale Belagola	12.900	76.491
+Hale Gayyanahundi	12.314	76.749
+Hale Keralapura	12.587	76.158
+Hale Kerlapura	12.587	76.158
+Hale Kuncha	12.863	76.281
+Hale Madapura	12.805	76.351
+Hale Mirle	12.558	76.317
+Halebelagola	12.901	76.491
+Halebid	12.360	76.461
+Halebidu	12.360	76.461
+Halebidu	12.592	76.691
+Halehalli	12.760	76.978
+Halekote	12.847	76.177
+Halekunche	12.863	76.282
+Halenahalli	12.878	76.171
+Halenahalli	12.998	76.251
+Halepete Kanthapura	12.335	76.081
+Halepura	12.013	76.758
+Halepura	12.284	76.392
+Halevaranchi	12.218	76.292
+Haleyur	12.491	76.263
+Haleyur	12.492	76.058
+Haleyur	12.592	76.497
+Halganhalli	12.323	76.166
+Haligehosahalli	12.780	76.564
+Haliyuru	12.491	76.263
+Haliyuru	12.497	76.056
+Halkathundi	12.095	76.856
+Hallada Hosahalli	12.938	76.701
+Hallada Koppal	12.229	76.364
+Hallada Koppalu	12.229	76.364
+Hallada Koppalu	12.443	76.953
+Hallada Manuganahalli	12.269	76.473
+Halladahosahalli	12.938	76.701
+Hallare	12.022	76.580
+Hallegere	12.681	76.908
+Hallegeremole	12.685	76.921
+Halli Maisuru	12.663	76.257
+Halli Mysore	12.658	76.258
+Hallididde	12.168	76.668
+Hallikere	12.286	76.424
+Hallikere Hundi	12.147	76.607
+Hallikerehundi	12.125	76.868
+Hallikerehundi	12.147	76.608
+Hallikoppal	12.728	76.674
+Halsur	12.303	76.125
+Halti	12.875	76.780
+Halumathighatta	12.848	76.456
+Haluvadi	12.485	76.931
+Haluvagalu	12.975	76.062
+Haluvagilu	12.975	76.062
+Hammadihalli	12.660	76.588
+Hammige	12.275	76.178
+Hammige	12.363	76.079
+Hampanahalli	12.893	76.355
+Hampapura	12.029	76.751
+Hampapura	12.122	76.479
+Hampapura	12.350	76.729
+Hampapura	12.491	76.398
+Hampapura	12.565	76.061
+Hampapura	12.640	76.845
+Hampapura	12.754	76.047
+Hampapura	12.945	76.782
+Hampapura	12.958	76.848
+Hanagallu	12.636	76.153
+Hanagallu Hosuru	12.628	76.148
+Hanaganahalli	12.676	76.827
+Hanaganhalli	12.812	76.134
+Hanagodu	12.239	76.189
+Hanahalli	12.006	76.936
+Hanakere	12.570	76.978
+Hanakola	12.297	76.981
+Hanasoge	12.546	76.179
+Hancha	12.271	76.276
+Hancha	12.332	76.714
+Hanchahalli	12.632	76.896
+Hanchihalli	12.885	76.179
+Hanchinakoppal	12.753	76.669
+Hanchipura	12.771	76.904
+Hanchipura	12.831	76.943
+Hanchya	12.271	76.275
+Hanchya	12.332	76.714
+Handalagere	12.896	76.949
+Handalakuppe	12.936	76.990
+Handanahalli	12.313	76.473
+Handavanahalli	12.117	76.649
+Handenahalli	12.784	76.671
+Handinakere	12.999	76.048
+Handitavalli	12.455	76.212
+Handitvalli	12.455	76.212
+Handuvinahalli	12.117	76.649
+Hanemaranahalli	12.675	76.138
+Hangara Bayinahalli	12.402	76.429
+Hangara Hosuru	12.835	76.342
+Hangarahalli	12.408	76.776
+Hangarahalli	12.854	76.165
+Hangaramuddanahalli	12.659	76.352
+Hangod	12.238	76.188
+Hangraboyinahalli	12.403	76.429
+Hanigal	12.628	76.149
+Haniyambadi	12.489	76.902
+Haniyamballi	12.136	76.770
+Hannalu	12.574	76.117
+Hannapura	12.546	76.006
+Hanugahalli	12.066	76.421
+Hanumanahalli	12.552	76.339
+Hanumanahalli	12.820	76.590
+Hanumanahalli	12.839	76.154
+Hanumanakoppal	12.902	76.629
+Hanumanalu	12.367	76.869
+Hanumanapura	12.053	76.862
+Hanumantanagara	12.464	76.706
+Hanumantapura	12.167	76.395
+Hanumantapura	12.953	76.094
+Hanumantpur	12.211	76.186
+Hanumapura	12.925	76.904
+Hanyalu	12.576	76.117
+Hara Somanahalli	12.948	76.457
+Haradanahalli	12.104	76.464
+Haradanahalli	12.582	76.209
+Haradanahalli	12.853	76.198
+Haradanahalli	12.866	76.831
+Haradur	12.493	76.108
+Haradur	12.815	76.154
+Haradurpura	12.806	76.159
+Haraduru	12.493	76.107
+Haradurupura	12.807	76.159
+Haragonahalli	12.690	76.414
+Harakadahalli	12.694	76.790
+Haralabaragur	12.942	76.354
+Haralahalli	12.240	76.229
+Haralahalli	12.401	76.061
+Haralahalli	12.436	76.174
+Haralahalli	12.483	76.679
+Haralahalli	12.490	76.990
+Haralahalli	12.553	76.084
+Haralahalli	12.676	76.566
+Haralahalli	12.731	76.233
+Haralahalli	12.840	76.168
+Haralahalli	12.931	76.652
+Haralahalli	12.959	76.387
+Haralakere	12.739	76.959
+Haralakere	12.784	76.793
+Haralhalli	12.401	76.061
+Haralhalli	12.436	76.174
+Haramballi	12.565	76.376
+Haranahalli	12.499	76.043
+Haranahalli	12.777	76.529
+Harapanahalli	12.777	76.575
+Haratale	12.089	76.625
+Harave	12.411	76.257
+Harave	12.461	76.629
+Harave Mallarajapattana	12.354	76.097
+Haravu	12.461	76.628
+Harihara	12.059	76.013
+Hariharapura	12.615	76.430
+Hariharapura	12.863	76.240
+Harilapur	12.326	76.136
+Harilapura	12.326	76.135
+Harinahalli	12.304	76.181
+Harinahalli	12.512	76.138
+Harinahalli	12.704	76.485
+Harinhalli	12.304	76.181
+Harlahalli	12.240	76.229
+Harnahalli	12.498	76.043
+Harnahalli Koppal	12.490	76.045
+Harohalli	12.169	76.520
+Harohalli	12.321	76.781
+Harohalli	12.403	76.451
+Harohalli	12.493	76.662
+Harohalli	12.750	76.025
+Haropura	12.116	76.348
+Harupura	12.178	76.831
+Harvatti Ukkada	12.472	76.659
+Harve	12.356	76.097
+Hasaganur	12.916	76.014
+Hasagavi	12.734	76.921
+Hasavatti	12.250	76.920
+Hassan Industrial Area	12.970	76.115
+Hasuru	12.541	76.659
+Hathvala	12.112	76.532
+Hatna	12.626	76.771
+Hatna	12.692	76.760
+Hatna	12.981	76.822
+Hatnamane	12.981	76.000
+Hattigerekoppal	12.773	76.063
+Hattimaranahalli	12.670	76.531
+Hatvalu	12.112	76.532
+Hauni Kere	12.248	76.186
+Havinakuppe	12.962	76.048
+Havinamaranahalli	12.763	76.319
+Hebbadi	12.376	76.735
+Hebbadi Hundi	12.373	76.725
+Hebbadihundi	12.373	76.725
+Hebbakavadi	12.444	76.918
+Hebbal	12.464	76.351
+Hebbal Hole	12.172	76.404
+Hebbal Koppal	12.460	76.351
+Hebbalaguppe	12.059	76.391
+Hebbalalu	12.982	76.500
+Hebbale	12.807	76.116
+Hebbale Hole	12.161	76.118
+Hebbalekoppal	12.814	76.114
+Hebbalu	12.351	76.611
+Hebbalu	12.464	76.350
+Hebbalu Kaval	12.459	76.351
+Hebbankuppe	12.205	76.145
+Hebbankuppe	12.361	76.189
+Hebbankuppe Koppal	12.356	76.182
+Hebbasur	12.566	76.199
+Hebsuru	12.566	76.199
+Hebya	12.195	76.697
+Hedatale	12.052	76.736
+Hedathale	12.052	76.737
+Hedathale	12.089	76.626
+Hegatur	12.546	76.022
+Heggadadevanakote	12.088	76.331
+Heggadadevankote	12.088	76.330
+Heggadahalli	12.102	76.598
+Heggadahalli	12.565	76.732
+Heggadahalli	12.685	76.435
+Heggadapura	12.080	76.306
+Heggadathihalli	12.911	76.988
+Heggadatihalli	12.728	76.819
+Heggadattahalli	12.728	76.819
+Heggadihalli	12.565	76.733
+Heggadihalli	12.645	76.664
+Heggadihalli	12.682	76.026
+Heggadihalli	12.941	76.549
+Heggadihalli	12.992	76.184
+Hegganduru	12.251	76.207
+Heggavadi	12.016	76.810
+Heggavadi	12.043	76.954
+Heggavadipura	12.051	76.973
+Heggur	12.370	76.928
+Hegguru	12.369	76.927
+Hejjige	12.125	76.694
+Hejjodlu	12.380	76.373
+Helavarahundi	12.204	76.891
+Hemavathi	12.566	76.453
+Hemavati	12.816	76.046
+Hemavati River	12.512	76.448
+Hemb Halla	12.246	76.051
+Hemmadahalli	12.660	76.587
+Hemmadihalli	12.587	76.507
+Hemmanahalli	12.645	76.501
+Hemmanhalli	12.418	76.481
+Hemmaragala	12.039	76.735
+Hemmeragala	12.038	76.735
+Hemmige	12.275	76.177
+Hemmige	12.363	76.079
+Hemmige	12.507	76.965
+Hemmige Hadi	12.267	76.181
+Hemmigekaloni	12.280	76.174
+Henavenahalli	12.868	76.059
+Heragalli	12.137	76.451
+Heraganahalli	12.473	76.511
+Heraganahalli	12.885	76.038
+Heraganahalli	12.983	76.664
+Heramdasi Koppalu	12.306	76.424
+Hethagonahalli	12.760	76.542
+Hettagonahalli	12.734	76.755
+Hettagonahalli	12.760	76.542
+Hettagondanahalli	12.773	76.145
+Hidava	12.872	76.849
+Hinakallu	12.330	76.602
+Hindagudlu	12.226	76.197
+Hindasahalli	12.745	76.622
+Hindgudlu	12.226	76.192
+Hindlahalli	12.656	76.244
+Hindlahalli	12.709	76.287
+Hinkal	12.330	76.601
+Hippadakere	12.815	76.296
+Hippe	12.821	76.177
+Hiralahalli	12.649	76.526
+Hiralahalli	12.676	76.565
+Hire Belaguli	12.803	76.220
+Hire Belathi	12.851	76.434
+Hire Kalale	12.716	76.459
+Hirebelaguli	12.802	76.220
+Hiregaudanahalli	12.846	76.091
+Hirehalli	12.058	76.282
+Hirehalli	12.136	76.452
+Hirehalli	12.642	76.073
+Hirehalli	12.765	76.179
+Hirehalli	12.888	76.195
+Hirehalli A Colony	12.071	76.262
+Hirehalli B	12.048	76.261
+Hirehalli Koppalu	12.769	76.185
+Hirehallikoppal	12.769	76.185
+Hirekyatanahalli	12.393	76.284
+Hiremalali	12.465	76.150
+Hiremarali	12.519	76.693
+Hirenandi	12.109	76.489
+Hirihalli	12.642	76.072
+Hirihalli	12.943	76.158
+Hirihalli	12.970	76.307
+Hirikalale	12.716	76.458
+Hirikyatanahalli	12.392	76.285
+Hirimalali	12.465	76.150
+Hirisave	12.950	76.577
+Hiritalalu	12.708	76.326
+Hirithalaalu	12.708	76.325
+Hiriyuru	12.210	76.956
+Hitle Aladahalli	12.974	76.250
+Hitnahalli	12.400	76.103
+Hitne Hebbagilu	12.389	76.106
+Hittala Aladahalli	12.975	76.250
+Hittanahalli	12.406	76.973
+Hittane Hebbagal	12.389	76.107
+Hittavalli	12.292	76.836
+Hittuvalli	12.292	76.836
+Hodagatta	12.627	76.951
+Hodagatta	12.666	76.829
+Hodaghatta	12.627	76.951
+Hodaghatta	12.666	76.829
+Hodakahalli	12.737	76.440
+Hodakisettihalli	12.577	76.507
+Hodikahalli	12.737	76.440
+Holagere	12.985	76.191
+Holalagunda	12.955	76.934
+Holalavadi	12.135	76.731
+Holalu	12.553	76.850
+Holalu	12.956	76.237
+Holemaragondanahalli	12.846	76.041
+Holenarasipura	12.785	76.243
+Hombalesiddegaudanadoddi	12.646	76.918
+Hombegaudanakoppal	12.717	76.905
+Hommaragalli	12.121	76.473
+Honaganagalli	12.526	76.598
+Honaganahalli	12.346	76.935
+Honaganahalli	12.527	76.598
+Honaganahalli	12.580	76.901
+Honaganahalli	12.621	76.927
+Honaganahalli Matha	12.585	76.978
+Honagonahalli	12.579	76.901
+Honakere	12.713	76.702
+Hondevihalli	12.961	76.615
+Honemadu	12.661	76.726
+Honemaranahalli	12.675	76.138
+Hongahalli	12.415	76.582
+Hongara Hosur	12.836	76.323
+Hongere	12.948	76.202
+Honnabettada Hosur	12.780	76.738
+Honnaganahalli	12.811	76.089
+Honnagaudanahalli	12.811	76.090
+Honnaikan Koppal	12.475	76.215
+Honnamachanahalli	12.884	76.973
+Honnamarnahalli	12.974	76.606
+Honnapura	12.547	76.005
+Honnasettihalli	12.869	76.339
+Honnashettihalli	12.869	76.343
+Honnashettihalli	12.999	76.592
+Honnavalli	12.768	76.089
+Honnavallikoppal	12.775	76.085
+Honnavara	12.741	76.256
+Honnavara	12.861	76.603
+Honnawara	12.860	76.603
+Honnayakanahalli	12.620	76.927
+Honne Koppal	12.324	76.177
+Honnebettada Hosuru	12.781	76.738
+Honnegaudanahundi	12.004	76.915
+Honnehalli Koppal	12.461	76.181
+Honnekere	12.571	76.978
+Honnekoppalu	12.277	76.335
+Honnemadu	12.661	76.726
+Honnenahalli	12.259	76.228
+Honnenahalli	12.453	76.185
+Honnenahalli	12.556	76.236
+Honnenahalli	12.598	76.172
+Honnenahalli	12.613	76.784
+Honnenahalli	12.649	76.800
+Honnenahalli	12.651	76.507
+Honnenahalli	12.656	76.297
+Honnenahalli	12.699	76.371
+Honnenahalli	12.789	76.474
+Honnenahalli	12.835	76.653
+Honnenahalli	12.886	76.486
+Honnenahalli	12.948	76.554
+Honnenhalli	12.259	76.228
+Honnenhalli	12.454	76.184
+Honniganahalli	12.346	76.935
+Honnur	12.443	76.006
+Honsettihalli	12.998	76.592
+Horalahalli	12.251	76.936
+Horalavadi	12.135	76.731
+Horasomanahalli	12.948	76.457
+Horikoppal	12.909	76.153
+Hos Koppal	12.447	76.157
+Hosa Agrahara	12.559	76.364
+Hosa Kannambadi	12.460	76.575
+Hosa Kirangur	12.440	76.697
+Hosa Kiranguru	12.440	76.697
+Hosa Koppalu	12.768	76.959
+Hosa Penjahalli	12.236	76.248
+Hosa Tirumakudal	12.220	76.902
+HosaKotte	12.277	76.244
+Hosaagrahara	12.565	76.374
+Hosabudanuru	12.551	76.948
+Hosagavi	12.734	76.920
+Hosagode	12.573	76.414
+Hosahalli	12.008	76.337
+Hosahalli	12.090	76.677
+Hosahalli	12.112	76.934
+Hosahalli	12.149	76.274
+Hosahalli	12.233	76.809
+Hosahalli	12.357	76.757
+Hosahalli	12.385	76.811
+Hosahalli	12.408	76.191
+Hosahalli	12.414	76.430
+Hosahalli	12.460	76.412
+Hosahalli	12.523	76.897
+Hosahalli	12.554	76.871
+Hosahalli	12.593	76.094
+Hosahalli	12.616	76.631
+Hosahalli	12.633	76.290
+Hosahalli	12.637	76.807
+Hosahalli	12.679	76.648
+Hosahalli	12.714	76.901
+Hosahalli	12.727	76.166
+Hosahalli	12.801	76.250
+Hosahalli	12.812	76.549
+Hosahalli	12.827	76.140
+Hosahalli	12.852	76.782
+Hosahalli	12.856	76.281
+Hosahalli	12.865	76.500
+Hosahalli	12.897	76.153
+Hosahalli	12.902	76.056
+Hosahalli	12.916	76.266
+Hosahalli	12.933	76.795
+Hosahalli	12.949	76.939
+Hosahalli	12.972	76.850
+Hosahallidoddi	12.678	76.979
+Hosaholalu	12.642	76.480
+Hosahundi	12.250	76.670
+Hosahundi	12.299	76.770
+Hosakannambadi	12.460	76.575
+Hosakere	12.887	76.932
+Hosakipalya	12.966	76.824
+Hosakoppal	12.505	76.768
+Hosakoppal	12.802	76.779
+Hosakoppal	12.871	76.856
+Hosakoppal	12.978	76.115
+Hosakoppalu	12.350	76.189
+Hosakoppalu	12.909	76.500
+Hosakote	12.181	76.788
+Hosakote	12.241	76.849
+Hosakote	12.407	76.489
+Hosakote	12.435	76.248
+Hosakote	12.598	76.685
+Hosakote (Masage)	12.068	76.644
+Hosakote Colony	12.275	76.319
+Hosakote Koppalu	12.440	76.258
+Hosakote Mole	12.188	76.787
+Hosamala	12.002	76.296
+Hosamole	12.033	76.994
+Hosamudlapura	12.577	76.388
+Hosapatna Kote	12.637	76.410
+Hosapura	12.205	76.947
+Hosapura	12.280	76.387
+Hosapura	12.958	76.957
+Hosaramenahalli	12.368	76.417
+Hosavaranchi	12.207	76.305
+Hosayalekere	12.481	76.648
+Hoshalli	12.329	76.177
+Hoshalli	12.392	76.636
+Hoshalli	12.408	76.192
+Hoshalli	12.423	76.046
+Hoskoppal	12.349	76.188
+Hoskote	12.068	76.644
+Hoskote	12.181	76.788
+Hoskote	12.284	76.254
+Hoskote	12.435	76.249
+Hoskote	12.438	76.504
+Hoskote	12.481	76.480
+Hospura	12.032	76.640
+Hospura	12.280	76.388
+Hosuahalli	12.617	76.244
+Hosur	12.000	76.978
+Hosur	12.091	76.694
+Hosur	12.119	76.409
+Hosur	12.121	76.889
+Hosur	12.181	76.889
+Hosur	12.223	76.500
+Hosur	12.322	76.493
+Hosur	12.338	76.356
+Hosur	12.388	76.714
+Hosur	12.447	76.761
+Hosur	12.461	76.936
+Hosur	12.465	76.472
+Hosur	12.478	76.856
+Hosur	12.499	76.268
+Hosur	12.512	76.938
+Hosur	12.529	76.700
+Hosur	12.540	76.659
+Hosur	12.554	76.572
+Hosur	12.601	76.534
+Hosur	12.612	76.872
+Hosur	12.621	76.349
+Hosur	12.643	76.096
+Hosur	12.650	76.394
+Hosur	12.671	76.545
+Hosur	12.723	76.689
+Hosur	12.765	76.688
+Hosur	12.799	76.403
+Hosur	12.875	76.253
+Hosur	12.875	76.659
+Hosur	12.897	76.558
+Hosur	12.913	76.465
+Hosur	12.915	76.496
+Hosur	12.923	76.365
+Hosur	12.942	76.867
+Hosur	12.943	76.252
+Hosur	12.943	76.829
+Hosur	12.956	76.006
+Hosur	12.968	76.526
+Hosur Muddanadoddi	12.635	76.912
+Hosuru	12.091	76.694
+Hosuru	12.231	76.204
+Hosuru	12.298	76.339
+Hosuru	12.352	76.318
+Hosuru	12.388	76.714
+Hosuru	12.499	76.267
+Hosuru	12.529	76.700
+Hosuru	12.923	76.364
+Hosuru	12.943	76.252
+Hosuru	12.956	76.006
+Hosuru Hundi	12.181	76.889
+Hottegaudanakoppal	12.773	76.766
+Hubbanahalli	12.820	76.570
+Hucchalagere	12.535	76.990
+Huchaganne	12.092	76.468
+Huchalagere	12.535	76.990
+Huchanapura	12.274	76.575
+Huchchanakoppalu	12.782	76.219
+Huchipanohegaudanadoddi	12.650	76.924
+Hujekoppal	12.766	76.251
+Hulahalli	12.763	76.267
+Hulakanahundi	12.225	76.942
+Hulangala	12.782	76.117
+Hulegere	12.641	76.636
+Hulenhalli	12.329	76.465
+Huligere	12.641	76.636
+Huligere	12.908	76.524
+Hulihalli	12.902	76.094
+Hulikallu	12.698	76.044
+Hulikere	12.395	76.582
+Hulikere	12.487	76.848
+Hulikere	12.506	76.622
+Hulikere	12.571	76.774
+Hulikere	12.901	76.716
+Hulikere	12.981	76.473
+Hulikere Koppalu	12.563	76.771
+Hulikura	12.041	76.398
+Hulimavu	12.160	76.733
+Hulipura	12.041	76.398
+Hulivana	12.589	76.903
+Hullahalli	12.097	76.555
+Hullahalli	12.718	76.772
+Hullahalli	12.763	76.267
+Hullakere	12.395	76.581
+Hullamballi	12.260	76.997
+Hullangala	12.782	76.117
+Hulle Halu	12.393	76.357
+Hullekere	12.806	76.773
+Hullenahalli	12.330	76.465
+Hullenahalli	12.579	76.805
+Hullenahalli	12.583	76.987
+Hullenahalli	12.651	76.999
+Hullenahalli	12.768	76.817
+Hullenahalli	12.980	76.063
+Hullenahalli	12.989	76.677
+Hullenahalli	12.998	76.250
+Hullenahallidoddi	12.579	76.975
+Hullenahallikoppal	12.589	76.787
+Hullepura	12.019	76.981
+Hullukanahalli	12.369	76.474
+Hullukere	12.478	76.846
+Hulukere	12.506	76.622
+Huluvare	12.907	76.174
+Huluvere	12.907	76.173
+Hulyalu	12.393	76.357
+Hunaganahalli	12.306	76.798
+Hunaganahalli	12.667	76.772
+Hunaganahalli	12.676	76.826
+Hunasagahalli	12.473	76.837
+Hunasahalli	12.396	76.860
+Hunasanahalli	12.397	76.861
+Hunasanahalli	12.472	76.836
+Hunasanahalli	12.583	76.595
+Hunasanalu	12.015	76.693
+Hunasavadi	12.372	76.035
+Hunasavalli	12.998	76.007
+Hunasegala	12.302	76.220
+Hunaseguddakoppal	12.556	76.568
+Hunasehalli	12.039	76.442
+Hunasekoppal	12.525	76.070
+Hunasekuppe	12.021	76.263
+Hunasekuppe	12.309	76.114
+Hunasuru	12.226	76.891
+Hunasvadi	12.372	76.035
+Hundi	12.210	76.849
+Hundimala	12.195	76.323
+Hunjanakere	12.444	76.804
+Hunnavalli	12.407	76.472
+Hunsagal	12.301	76.221
+Hunsekuppe	12.310	76.114
+Hunsikatte Kere	12.036	76.183
+Hunsur	12.226	76.891
+Hunsur	12.304	76.293
+Hunuganahalli	12.307	76.798
+Hunuganahalli	12.667	76.773
+Hura	12.002	76.543
+Huragalavadi	12.699	76.967
+Hurali Borasandra	12.970	76.976
+Hurugalavadi	12.699	76.967
+Husakuru	12.075	76.579
+Husenakhanakoppal	12.748	76.970
+Husenapura	12.396	76.445
+Huskuru	12.075	76.578
+Hutagalli	12.341	76.585
+Huvanahalli	12.955	76.203
+Huvina Koppal	12.355	76.969
+Huvinahalli	12.024	76.442
+Huvinahalli	12.752	76.672
+Huvinahalli	12.833	76.265
+Huvinahalli	12.866	76.704
+Huvinakola	12.024	76.442
+Huvinakoppalu	12.355	76.969
+Huyilalu	12.330	76.552
+Hyakanuru	12.136	76.908
+Hyarane	12.911	76.099
+Ibbadi	12.696	76.134
+Ibbajala	12.112	76.446
+Ibjala	12.112	76.446
+Ichagere	12.620	76.955
+Ichalagatta	12.756	76.722
+Ichalahalli	12.989	76.042
+Ichigere	12.620	76.955
+Ichur	12.434	76.101
+Ichuru	12.434	76.100
+Idigana Hosur	12.782	76.343
+Iggli	12.195	76.828
+Ijjalaghatta	12.756	76.722
+Ikanahalli	12.811	76.436
+Ilavala	12.357	76.541
+Illenahalli	12.569	76.603
+Immavu	12.154	76.713
+Indavala	12.514	76.852
+Indavalu	12.247	76.862
+Indavalu	12.514	76.852
+Indra Betta	12.854	76.485
+Induvalu	12.247	76.862
+Ingalaguppe	12.553	76.673
+Ingalakuppe	12.553	76.673
+Irabanahalli	12.978	76.797
+Irubanahalli	12.978	76.797
+Irukanaghatta	12.838	76.621
+Ishvaragaudanahalli	12.201	76.860
+Itna	12.010	76.408
+Ittagalli	12.282	76.148
+Ittanahalli	12.406	76.972
+Ittigegudu	12.302	76.663
+JP Nagar	12.266	76.647
+Jabagere	12.421	76.340
+Jadaganaikan Koppal	12.487	76.220
+Jadaganakoppalu	12.335	76.368
+Jadaganapura	12.386	76.993
+Jadakanapura	12.386	76.993
+Jagaravalli	12.942	76.282
+Jagatahalli	12.746	76.741
+Jaginakere	12.727	76.539
+Jainahalli	12.584	76.378
+Jakalli	12.049	76.364
+Jakanahalli	12.687	76.223
+Jakanhalli	12.686	76.223
+Jakkanahalli	12.470	76.792
+Jakkanahalli	12.631	76.539
+Jakkanahalli	12.655	76.683
+Jakkanahalli	12.717	76.200
+Jakkanahalli	12.749	76.462
+Jakkanahalli	12.790	76.806
+Jakkanahalli	12.890	76.855
+Jakkanahalli	12.925	76.114
+Jakkavalli	12.822	76.316
+Jaladigere	12.993	76.863
+Jalagere	12.895	76.384
+Jambur	12.991	76.460
+Jamburu Amanikere	12.991	76.460
+Janivara	12.885	76.417
+Janjinahalli	12.958	76.249
+Jannagara	12.875	76.934
+Jannahalli	12.109	76.476
+Jannegaudana Hosahalli	12.581	76.096
+Jannur	12.104	76.891
+Jannuru	12.104	76.891
+Jannuru Hosuru	12.121	76.889
+Jantagalli	12.240	76.730
+Jattihundi	12.293	76.550
+Jattuvanahalli	12.863	76.432
+Javanahalli	12.640	76.744
+Javanahalli	12.922	76.063
+Javanahallikoppal	12.919	76.057
+Javanammanadoddi	12.527	76.980
+Javanikuppe	12.365	76.176
+Javannahalli	12.972	76.727
+Javaranahalli	12.972	76.727
+Javenahalli	12.922	76.063
+Javregaudana Koppal	12.497	76.256
+Jayalakshmipuram	12.322	76.622
+Jayanagara	12.291	76.636
+Jayapura	12.204	76.554
+Jayapura	12.574	76.793
+Jekkahalli	12.049	76.364
+Jekkahalli	12.685	76.000
+Jettihundi	12.294	76.550
+Jigundipatna	12.587	76.884
+Jimarahalli	12.170	76.816
+Jimarhalli	12.170	76.816
+Jinahalli	12.319	76.443
+Jinnagara	12.874	76.934
+Jinnahalli	12.109	76.477
+Jinnathapura	12.866	76.489
+Jinnenahalli	12.854	76.470
+Jinnenahalli	12.985	76.573
+Jisagenahalli	12.862	76.080
+Jittanahalli	12.625	76.165
+Jiyara	12.004	76.324
+Jodi Hariharapura	12.188	76.828
+Jodi Honnenahalli	12.714	76.687
+Jodi Hosuru	12.722	76.689
+Jodi Neralekere	12.783	76.767
+Jodi Thattekere	12.975	76.078
+Joganahalli	12.448	76.071
+Joganhalli	12.448	76.071
+Jogi Hosahalli	12.713	76.017
+Jogiosahalli	12.712	76.016
+Jogipalyadahundi	12.098	76.499
+Jogipura	12.908	76.439
+Jompanahalli	12.174	76.413
+Jothanapura	12.738	76.540
+Jottanapura	12.738	76.540
+Juttanahalli	12.775	76.732
+Juttanahalli	12.882	76.568
+KPC Glass House	12.310	76.648
+Kaalihundi	12.103	76.434
+Kabalagerepura	12.495	76.506
+Kabbalagerepura	12.495	76.506
+Kabbaligere	12.674	76.051
+Kabbanahalli	12.511	76.939
+Kabbani River	12.218	76.909
+Kabbarle	12.807	76.016
+Kabbarlekoppal	12.812	76.015
+Kabbati	12.864	76.109
+Kabbatti	12.864	76.109
+Kabbigerehundi	12.138	76.762
+Kabbinahalli	12.509	76.940
+Kabbinahalli	12.869	76.172
+Kabbinahalli	12.941	76.093
+Kabbinahalli	12.944	76.033
+Kabbinakere	12.936	76.744
+Kabbinakere	12.985	76.601
+Kabbur	12.685	76.303
+Kabburu	12.685	76.303
+Kabini River	12.220	76.907
+Kabla	12.843	76.473
+Kabligere	12.674	76.051
+Kachanayakanahalli	12.974	76.139
+Kachchigere	12.570	76.966
+Kachchonahalli	12.897	76.926
+Kachenahalli	12.864	76.327
+Kachenahalli	12.868	76.755
+Kachenahalli	12.949	76.874
+Kachonhalli	12.221	76.146
+Kachugere	12.497	76.889
+Kachugere	12.571	76.966
+Kachuvinahalli	12.221	76.146
+Kada Hammige	12.822	76.374
+Kadaba	12.581	76.614
+Kadabahalli	12.965	76.637
+Kadaburu	12.041	76.506
+Kadahemmige	12.822	76.374
+Kadajetti	12.005	76.510
+Kadakola	12.193	76.665
+Kadakothanahalli	12.454	76.988
+Kadalagala	12.485	76.962
+Kadalagere	12.666	76.666
+Kadalu	12.937	76.026
+Kadamanchenahalli	12.944	76.791
+Kadamenasa	12.729	76.485
+Kadana Koppalu	12.318	76.351
+Kadanahalli	12.128	76.546
+Kadarahatti	12.867	76.182
+Kadasettihalli	12.916	76.888
+Kadashettihalli	12.916	76.887
+Kadathanalu	12.464	76.668
+Kadavehattihundi	12.221	76.800
+Kadavina Hosahalli	12.575	76.017
+Kadavina Hosahalli	12.804	76.246
+Kadavina Kote	12.795	76.236
+Kadavinabachahalli	12.771	76.339
+Kadavinkote	12.796	76.235
+Kademanuganahalli	12.258	76.139
+Kademanuganhalli	12.258	76.139
+Kadenahalli	12.657	76.666
+Kadenahalli	12.831	76.662
+Kadigere	12.893	76.657
+Kadilavagilu	12.485	76.962
+Kadukottanahalli	12.455	76.988
+Kaduvinahosahalli	12.574	76.017
+Kagaladoddi	12.526	76.975
+Kagapura	12.645	76.573
+Kagepura	12.409	76.955
+Kagepura	12.645	76.573
+Kaggala	12.529	76.222
+Kaggalahalli	12.826	76.974
+Kaggalikoppalu	12.481	76.159
+Kaggalipura	12.272	76.897
+Kaggaluru	12.040	76.552
+Kagganti Kavalu	12.893	76.370
+Kaggare	12.440	76.434
+Kaggere	12.464	76.416
+Kaggere	12.950	76.484
+Kaggere	12.982	76.949
+Kaggundi	12.369	76.111
+Kagli Koppal	12.481	76.159
+Kaglipura	12.272	76.898
+Kahalli	12.162	76.841
+Kaigonahalli	12.718	76.525
+Kaiyamballi	12.244	76.955
+Kajjikoppal	12.660	76.698
+Kakana Kote Safari Centre	12.014	76.257
+Kakanahalli	12.543	76.356
+Kakanahalli	12.827	76.043
+Kakkarahatti	12.073	76.820
+Kakodanahalli	12.729	76.017
+Kal Halla	12.050	76.245
+Kal Halla	12.182	76.106
+Kal Todu	12.011	76.119
+Kala Bochanahalli	12.228	76.133
+Kalabuchahalli	12.227	76.127
+Kaladevanahalli Hosur	12.771	76.747
+Kalahalli	12.316	76.220
+Kalakere	12.430	76.877
+Kalalavadi	12.226	76.619
+Kalale	12.074	76.662
+Kalammana Koppalu	12.599	76.244
+Kalasasana	12.491	76.731
+Kalasettibidu	12.828	76.009
+Kalasiddanahalli	12.352	76.714
+Kalasinda	12.962	76.401
+Kalastavadi	12.380	76.666
+Kalatpura	12.396	76.446
+Kale Timmanhalli	12.316	76.031
+Kalegaudana Koppal	12.339	76.362
+Kalegaudana Koppalu	12.564	76.600
+Kalegaudanahalli	12.563	76.600
+Kalegowdanakoppalu	12.339	76.362
+Kalena	12.232	76.288
+Kalenahalli	12.232	76.287
+Kalenahalli	12.422	76.383
+Kalenahalli	12.445	76.766
+Kalenahalli	12.498	76.822
+Kalenahalli	12.569	76.745
+Kalenahalli	12.608	76.161
+Kalenahalli	12.733	76.399
+Kalenahalli	12.753	76.642
+Kalenahalli	12.767	76.678
+Kalenahalli	12.890	76.387
+Kalenahalli Kavalu	12.845	76.252
+Kalenahalli Koppal	12.422	76.370
+Kalerikoppal	12.888	76.073
+Kalhalli	12.316	76.220
+Kalhalli	12.418	76.240
+Kalhalli	12.473	76.350
+Kalhalli Koppal	12.308	76.223
+Kalihundi	12.063	76.703
+Kalihundi	12.102	76.433
+Kalikoppal	12.779	76.855
+Kalinganahalli	12.970	76.833
+Kalisiddana Hundi	12.352	76.714
+Kalkada	12.292	76.179
+Kalkere	12.379	76.180
+Kalkunda	12.143	76.829
+Kalkuni	12.336	76.942
+Kalkunike	12.315	76.283
+Kalla Saraguru	12.026	76.414
+Kallabetta Kaloni	12.343	76.206
+Kalladakoppal	12.771	76.036
+Kallagere	12.976	76.418
+Kallagundi	12.770	76.636
+Kallahalli	12.137	76.655
+Kallahalli	12.179	76.473
+Kallahalli	12.201	76.582
+Kallahalli	12.460	76.447
+Kallahalli	12.472	76.350
+Kallahalli	12.527	76.877
+Kallahalli	12.533	76.456
+Kallahalli	12.667	76.276
+Kallahalli	12.669	76.513
+Kallahalli	12.904	76.026
+Kallahallikoppal	12.894	76.023
+Kallakere	12.981	76.473
+Kallakeremallenahalli	12.848	76.597
+Kallala Hole	12.051	76.185
+Kallala Todu	12.063	76.135
+Kallambalu	12.006	76.497
+Kallanahalli	12.788	76.905
+Kallanakere	12.772	76.453
+Kallanakere	12.797	76.769
+Kallanathapura	12.765	76.788
+Kallasaraguru	12.026	76.414
+Kallenahalli	12.753	76.641
+Kallenahalli	12.788	76.905
+Kallenahalli	12.852	76.340
+Kallenahalli	12.858	76.255
+Kallenahalli	12.873	76.156
+Kallenahalli	12.895	76.340
+Kallenahalli	12.900	76.248
+Kalli Koppal	12.414	76.339
+Kalli Koppalu	12.414	76.339
+Kalli Muddanahalli	12.572	76.288
+Kalligundi	12.771	76.637
+Kallikoppal	12.926	76.122
+Kallikoppalu	12.772	76.984
+Kallikoppalu	12.787	76.195
+Kallimuddanahalli	12.764	76.163
+Kallinathapura	12.765	76.788
+Kallipura	12.300	76.930
+Kalludevanahalli	12.775	76.758
+Kallukamari	12.834	76.723
+Kallukannu	12.337	76.943
+Kallukere	12.379	76.181
+Kallukombari	12.834	76.723
+Kallukunda	12.143	76.829
+Kallumanti Betta	12.112	76.140
+Kallumanti Halla	12.077	76.169
+Kallur	12.411	76.507
+Kallur	12.751	76.011
+Kallur	12.763	76.071
+Kalluru	12.751	76.011
+Kalluru Naganahalli	12.407	76.513
+Kalmahalli	12.141	76.783
+Kaltodu Halla	12.198	76.002
+Kalvadi	12.225	76.620
+Kalviranakoppal	12.880	76.821
+Kalyanapura	12.519	76.383
+Kalyanigaudan	12.484	76.210
+Kalyanigaudana Koppalu	12.484	76.210
+Kamadihalli	12.937	76.686
+Kamagaudenahalli	12.258	76.199
+Kamahalli	12.116	76.838
+Kamana Koppal	12.348	76.540
+Kamana Koppalu	12.348	76.539
+Kamanahalli	12.612	76.502
+Kamanakere Hundi	12.353	76.691
+Kamanayakanahalli	12.587	76.630
+Kamanhalli	12.366	76.023
+Kamaravadi	12.082	76.945
+Kamaravalli	12.307	76.510
+Kamaravalli	12.880	76.583
+Kamasamudra	12.834	76.184
+Kambadahalli	12.732	76.838
+Kambadahalli	12.868	76.634
+Kambali Timmanakoppal	12.929	76.112
+Kambipura	12.529	76.021
+Kamegaudanhalli	12.258	76.199
+Kamenahalli	12.455	76.428
+Kamenahalli	12.881	76.272
+Kamkarehundi	12.353	76.691
+Kammalapura	12.891	76.135
+Kammanayakanahalli	12.496	76.935
+Kammaravalli	12.306	76.510
+Kammataoura	12.880	76.159
+Kammavarakoppal	12.545	76.584
+Kamnayakanahalli	12.587	76.630
+Kampalapura	12.335	76.159
+Kamplapur	12.336	76.159
+Kanagal	12.315	76.175
+Kanagal	12.374	76.061
+Kanagalu	12.562	76.022
+Kanaganahalli	12.559	76.586
+Kanaganahalli	12.687	76.645
+Kanaganahallikoppal	12.692	76.646
+Kanaganamaradi	12.527	76.730
+Kanaganhalli	12.559	76.586
+Kanagonahalli	12.735	76.673
+Kananakoppalu	12.611	76.142
+Kanave Aladahalli	12.996	76.273
+Kanavekoppal	12.517	76.604
+Kanchagara Koppal	12.462	76.314
+Kanchahalli	12.847	76.646
+Kanchalagodu	12.236	76.585
+Kanchamalli	12.114	76.510
+Kanchanahalli	12.315	76.866
+Kanchanahalli	12.604	76.315
+Kanchanahalli	12.945	76.120
+Kanchenahalli	12.787	76.107
+Kanchinahalli	12.315	76.866
+Kanchinakere	12.546	76.384
+Kanchinakote	12.966	76.775
+Kanchugara Koppalu	12.463	76.314
+Kandali	12.988	76.048
+Kandegala	12.375	76.062
+Kandya	12.644	76.642
+Kanenuru	12.097	76.518
+Kaneyur	12.699	76.065
+Kangal Koppal	12.436	76.681
+Kanive Aladahalli	12.996	76.273
+Kanivekuppalu	12.517	76.604
+Kaniyanahundi	12.239	76.511
+Kaniyaru	12.700	76.065
+Kanjali	12.989	76.048
+Kannaghatta	12.965	76.713
+Kannahalli	12.154	76.968
+Kannahalli	12.871	76.788
+Kannahatti	12.596	76.793
+Kannakalli	12.610	76.142
+Kannali	12.528	76.995
+Kannambadi	12.641	76.299
+Kannayakanahalli	12.267	76.918
+Kannegaudana Koppal	12.299	76.635
+Kannenahalli	12.152	76.402
+Kannenahalli	12.932	76.716
+Kannenur	12.098	76.518
+Kantanahalli	12.866	76.928
+Kantapur	12.334	76.076
+Kantapur	12.573	76.146
+Kantarajapura	12.842	76.498
+Kantarajpura	12.841	76.498
+Kantarajpura	12.848	76.456
+Kante Koppal	12.393	76.413
+Kantegaudana Koppalu	12.393	76.414
+Kantenahalli	12.442	76.392
+Kanthapura	12.573	76.146
+Kanuganahalli	12.504	76.422
+Kanur	12.091	76.038
+Kanur	12.414	76.061
+Kanuru	12.088	76.022
+Kanuru	12.414	76.061
+Kapanahalli	12.585	76.480
+Kaparekoppalu	12.435	76.979
+Kappasoge	12.076	76.505
+Kar Khane	12.073	76.388
+Karabailu	12.962	76.764
+Karadahalli	12.773	76.801
+Karadahalli	12.919	76.725
+Karade	12.675	76.690
+Karadi Mole	12.016	76.959
+Karadikoppal	12.633	76.827
+Karadikoppalu	12.633	76.827
+Karadipura	12.511	76.104
+Karaganahalli	12.912	76.220
+Karagere	12.914	76.805
+Karagondanahalli	12.919	76.022
+Karahalli	12.245	76.963
+Karahalli	12.766	76.697
+Karahatti	12.035	76.697
+Karajirahalli	12.977	76.758
+Karakahalli	12.808	76.004
+Karakanahalli	12.368	76.530
+Karalapura	12.084	76.654
+Karali	12.822	76.098
+Karanahalli	12.672	76.157
+Karasawadi	12.496	76.890
+Karatanahalli	12.665	76.576
+Kardigod	12.370	76.216
+Karehalli	12.673	76.157
+Karehundi	12.115	76.487
+Karekatte	12.698	76.861
+Karekere	12.965	76.259
+Karekere	12.994	76.482
+Karekura	12.418	76.630
+Karekyatanahalli	12.762	76.669
+Karepura	12.099	76.866
+Kargal	12.385	76.259
+Karganahalli	12.912	76.220
+Kari Muddanahalli	12.203	76.378
+Karidevan Koppal	12.350	76.176
+Karigala	12.134	76.434
+Kariganahalli	12.711	76.424
+Kariganahalli	12.920	76.002
+Karighatta	12.425	76.720
+Karigowdana Koppalu	12.768	76.311
+Karigowdana Koppalu	12.948	76.156
+Karihurulikoppalu	12.412	76.930
+Karijirahalli	12.977	76.758
+Karikyatanahalli	12.762	76.669
+Karimadanahalli	12.948	76.410
+Karimalliyana Koppal	12.477	76.107
+Karimuddanahalli	12.203	76.378
+Karle	12.841	76.118
+Karlekavalu	12.832	76.115
+Karmadu	12.107	76.072
+Karnakuppe	12.290	76.161
+Karohatti	12.186	76.908
+Karoti	12.695	76.440
+Karpuravalli	12.581	76.261
+Karpurvalli	12.580	76.262
+Kartala	12.567	76.171
+Kartalu	12.568	76.170
+Kartenahalli	12.666	76.576
+Karya	12.073	76.555
+Karya	12.089	76.867
+Kasalagere	12.802	76.870
+Kasalgere	12.474	76.807
+Kasaranhalli	12.911	76.549
+Kasavanahalli	12.017	76.621
+Kasavanahalli	12.834	76.781
+Kashipura	12.783	76.069
+Kasipura	12.782	76.070
+Kasturahalli	12.998	76.144
+Kasturavalli	12.998	76.145
+Katagihalli	12.990	76.521
+Katharighatta	12.638	76.455
+Katiyalu	12.568	76.094
+Katnahalli	12.471	76.381
+Katnalu	12.471	76.381
+Katnalu	12.579	76.271
+Kattahalli	12.552	76.462
+Kattahalli	12.800	76.192
+Kattaragatta	12.943	76.324
+Kattaraghatta	12.637	76.456
+Kattarighatta	12.943	76.324
+Kattariguppe	12.924	76.849
+Kattavadipura	12.145	76.673
+Kattaya	12.897	76.064
+Kattaya Kaval	12.887	76.073
+Katte Belaguli	12.816	76.192
+Katte Cholenahalli	12.854	76.389
+Katte Hosahalli	12.941	76.049
+Katte Hosur	12.813	76.367
+Katte Hosur	12.824	76.299
+Katte Hosuru	12.815	76.354
+Katte Hunasuru	12.024	76.495
+Katte Hunsur	12.024	76.496
+Katte Koppal	12.361	76.930
+Katte Malalawadi	12.353	76.289
+Kattebelaguli	12.815	76.192
+Kattedoddi	12.543	76.973
+Kattehalli	12.808	76.190
+Kattehosahalli	12.940	76.049
+Kattehundi	12.270	76.490
+Kattekoppalu	12.360	76.929
+Kattekyatanahalli	12.560	76.450
+Kattemalalavadi Koppalu	12.346	76.309
+Kattemanuganahalli	12.070	76.315
+Kattepura	12.610	76.049
+Katteri	12.449	76.599
+Kattigehalli	12.990	76.979
+Kattimallenahalli	12.744	76.037
+Katur	12.074	76.443
+Katuru	12.074	76.443
+Katuru	12.184	76.576
+Katvadipura	12.145	76.673
+Kaudle	12.791	76.933
+Kaushika	12.956	76.143
+Kausika	12.956	76.143
+Kavadahalli	12.711	76.720
+Kavadihalli	12.711	76.720
+Kavalanahalli	12.522	76.125
+Kavalandi	12.032	76.797
+Kavalugundi	12.937	76.835
+Kaverinagara	12.345	76.649
+Kavudavadi	12.062	76.986
+Kayyamballi	12.240	76.955
+Kebbahalli	12.615	76.819
+Kebbahalli	12.631	76.884
+Kebbe Koppalu	12.350	76.357
+Kebbehalli	12.615	76.820
+Kebbehundi	12.229	76.952
+Kebbehundi	12.258	76.910
+Kebbepur	12.000	76.741
+Kebbepura	12.084	76.697
+Kedaga	12.542	76.226
+Kekunda Thodu	12.090	76.000
+Kelaga	12.919	76.717
+Kelaganahalli	12.450	76.165
+Kelaganakoppal	12.982	76.113
+Kelagere	12.918	76.717
+Kelaginakoppalu	12.457	76.134
+Kelganhalli	12.449	76.165
+Kelganhalli Koppal	12.454	76.156
+Kellur	12.434	76.229
+Kelluru	12.434	76.229
+Kelluru	12.763	76.070
+Kembal	12.124	76.585
+Kembalu	12.125	76.586
+Kempammana Hosuru	12.322	76.493
+Kempanahalli	12.379	76.441
+Kempanahundi	12.337	76.749
+Kempanapura	12.013	76.990
+Kempanapura	12.307	76.971
+Kempapura	12.084	76.697
+Kempasiddarahundi	12.142	76.696
+Kempayyanahundi	12.300	76.772
+Kempegaudan Koppal	12.337	76.924
+Kempegaudan Koppal	12.493	76.204
+Kempegaudana Koppal	12.398	76.915
+Kempegaudana Koppal	12.450	76.458
+Kempegaudanahundi	12.242	76.849
+Kempegaudanakoppalu	12.407	76.916
+Kempinakote	12.907	76.499
+Kempinkote	12.907	76.514
+Kenchagonahalli	12.870	76.676
+Kenchalagudu	12.235	76.585
+Kenchanahalli	12.532	76.637
+Kenchanahalli	12.604	76.315
+Kenchanahalli	12.703	76.791
+Kenchanahalli	12.787	76.107
+Kenchatavalli	12.945	76.120
+Kenchatavalli	12.997	76.156
+Kenchattavalli	12.996	76.155
+Kenchegaudanakoppal	12.520	76.857
+Kenchegaudanakoppal	12.851	76.804
+Kendagannapura	12.199	76.369
+Kendana Koppal	12.220	76.915
+Kengara Koppalu	12.436	76.681
+Keninegaudana Koppal	12.463	76.566
+Kennalu	12.474	76.675
+Keragalli	12.283	76.589
+Keragodu	12.551	76.126
+Keragodu	12.637	76.914
+Keragodu	12.719	76.179
+Keralapura	12.582	76.176
+Kerechikkenahalli	12.919	76.393
+Keregodu	12.638	76.914
+Keregodu	12.719	76.179
+Kerehatti	12.187	76.907
+Kerehosahalli	12.631	76.039
+Kerehundi	12.062	76.658
+Keremarkadadoddi	12.638	76.979
+Keremegal Koppal	12.405	76.224
+Keremegal Koppal	12.439	76.881
+Keremegala Koppalu	12.439	76.881
+Keremegalakoppal	12.894	76.809
+Keremegalkoppal	12.568	76.534
+Keremelinapalya	12.964	76.940
+Keremundanakoppal	12.993	76.207
+Kereyuru	12.402	76.350
+Keriyuru	12.402	76.349
+Kerlapura	12.582	76.174
+Kesare	12.356	76.670
+Kesarkere	12.491	76.031
+Kesavanakatte	12.783	76.602
+Kesavapura	12.782	76.140
+Kesavattur	12.661	76.007
+Kesavatturu	12.661	76.007
+Keshavapura	12.782	76.138
+Kestur	12.459	76.301
+Kestur Koppal	12.466	76.301
+Kesturu Koppalu	12.466	76.302
+Kesuvinakatte	12.783	76.602
+Ketahalli	12.187	76.904
+Ketanahalli	12.925	76.179
+Kettavalu	12.639	76.129
+Ketupura	12.299	76.889
+Khandegaudanakoppal	12.788	76.668
+Kharadya	12.675	76.690
+Kharigaudan Katte	12.358	76.339
+Kheddah	12.178	76.090
+Kikkeri	12.763	76.426
+Kilanapura	12.251	76.816
+Kilara	12.599	76.942
+Kilara	12.836	76.953
+Kilari	12.598	76.941
+Kinnarahalli	12.867	76.182
+Kiragadalu	12.959	76.031
+Kiragadlu	12.959	76.032
+Kiragadlukoppal	12.968	76.028
+Kiraganduru	12.512	76.866
+Kiragasuru	12.230	76.877
+Kiragunda	12.120	76.798
+Kiralu	12.227	76.743
+Kiranalli	12.348	76.127
+Kirangandur	12.513	76.866
+Kirangur	12.237	76.203
+Kirangur	12.350	76.020
+Kirangur	12.432	76.699
+Kirangur	12.781	76.988
+Kirangur	12.907	76.916
+Kiranguru	12.237	76.203
+Kiranguru	12.432	76.699
+Kiranguru	12.781	76.987
+Kiranguru	12.907	76.916
+Kirasodlu	12.349	76.339
+Kire Hole	12.119	76.022
+Kire Marali	12.520	76.693
+Kirijaji	12.330	76.296
+Kirisave	12.956	76.582
+Kirnelli	12.348	76.128
+Kirugavalu	12.374	76.949
+Kirugavalu santhemaala	12.358	76.945
+Kittaghatta	12.947	76.860
+Kittane	12.918	76.120
+Kitthane	12.926	76.122
+Kitthane Gadi	12.924	76.132
+Kittur	12.492	76.210
+Kitturu	12.493	76.210
+Kllenahalli	12.940	76.582
+Kochahalli	12.937	76.663
+Kochanahalli	12.195	76.691
+Kodagahalli	12.376	76.825
+Kodagahalli	12.577	76.706
+Kodagahalli	12.682	76.629
+Kodagahalli	12.700	76.784
+Kodagahalli	12.807	76.568
+Kodagahalli	12.895	76.800
+Kodagalli	12.376	76.825
+Kodagihalli	12.661	76.103
+Kodagihalli	12.895	76.800
+Kodagihalli	12.937	76.938
+Kodagu Kaloni	12.234	76.282
+Kodahalli	12.613	76.901
+Kodala	12.594	76.642
+Kodange Todu	12.029	76.068
+Kodaramanahalli	12.880	76.066
+Kodashige	12.124	76.356
+Kodavati	12.795	76.990
+Kodavati	12.958	76.875
+Kodavatti	12.795	76.990
+Kodhalli	12.355	76.082
+Kodi Belagola	12.910	76.487
+Kodichamanahalli	12.139	76.414
+Kodidoddi	12.693	76.959
+Kodigehalli	12.937	76.939
+Kodihalli	12.432	76.204
+Kodihalli	12.571	76.877
+Kodihalli	12.597	76.594
+Kodihalli	12.613	76.900
+Kodihalli	12.691	76.567
+Kodihalli	12.747	76.351
+Kodihalli	12.850	76.953
+Kodihalli	12.851	76.621
+Kodihalli	12.859	76.828
+Kodihalli	12.869	76.290
+Kodihalli	12.906	76.354
+Kodihalli	12.944	76.700
+Kodikoppal	12.722	76.816
+Kodimaranahalli	12.743	76.436
+Kodishettipura	12.482	76.773
+Kodiyala	12.455	76.839
+Kodiyala	12.567	76.330
+Kodluru	12.258	76.252
+Kogilahalli	12.604	76.195
+Kogilavadi	12.301	76.039
+Kogilur	12.450	76.230
+Kogiluru	12.450	76.229
+Kogilvadi	12.301	76.040
+Kokkanaghatta	12.966	76.101
+Kokkarahundi	12.309	76.741
+Kokkarehundi	12.314	76.749
+Koladahundi	12.132	76.490
+Kolagala	12.106	76.409
+Kolagatta	12.339	76.396
+Kolakere Halla	12.100	76.080
+Kolatturu	12.281	76.981
+Kolaturu	12.281	76.980
+Kolavige	12.196	76.158
+Kollangere Betta	12.120	76.112
+Kollegaudanahalli	12.052	76.341
+Kollenahalli	12.853	76.532
+Kolur	12.529	76.197
+Koluru	12.529	76.198
+Komalapura	12.413	76.076
+Komanahalli	12.625	76.460
+Komanahalli	12.694	76.474
+Komarabidu	12.284	76.546
+Komenahalli	12.625	76.460
+Komlapur	12.413	76.077
+Komlapur Koppal	12.421	76.073
+Kommarahalli	12.569	76.898
+Kommerahalli	12.569	76.899
+Konagahalli	12.276	76.945
+Konanahalli	12.533	76.867
+Konanapura	12.011	76.845
+Konanhoshalli	12.192	76.151
+Konanur	12.630	76.050
+Konanur	12.768	76.730
+Konanuru	12.016	76.833
+Konanuru	12.629	76.050
+Konanuru	12.768	76.730
+Konapur	12.657	76.073
+Konapura	12.658	76.073
+Konasale	12.659	76.978
+Konasalu	12.659	76.978
+Konasur	12.442	76.056
+Konasuru	12.442	76.055
+Kondakalli	12.707	76.091
+Kondisiddanakoppal	12.677	76.808
+Konegaudanahundi	12.114	76.304
+Kongahalli	12.023	76.555
+Kongahalli	12.109	76.588
+Kongalabeedu	12.754	76.254
+Kongalabidu	12.754	76.254
+Konganahalli	12.618	76.557
+Kongara Nanjayyana Hundi	12.207	76.665
+Kongarananjanahundi	12.207	76.664
+Kongaravalli	12.948	76.193
+Konkanagatta	12.966	76.101
+Konkanamalligere	12.789	76.918
+Konkanhundi	12.107	76.812
+Kontagahalli	12.933	76.132
+Konthyana Hundi	12.107	76.813
+Koppa	12.693	76.738
+Koppa	12.711	76.957
+Koppa	12.890	76.666
+Koppa	12.998	76.897
+Koppalu	12.254	76.648
+Koppalu	12.589	76.745
+Koppalu	12.820	76.028
+Koppalu	12.911	76.003
+Koppalu	12.966	76.010
+Korapur	12.785	76.000
+Korati	12.900	76.967
+Koratigere	12.681	76.109
+Koratigere	12.745	76.502
+Koratikere	12.680	76.109
+Koratikere	12.745	76.502
+Koratikere Kavalu	12.678	76.122
+Koravanagundi	12.742	76.608
+Koriyatanahalli	12.420	76.903
+Korla Hoshalli	12.372	76.004
+Korlahosahalli	12.374	76.004
+Kosettipura	12.482	76.773
+Kotagahalli	12.738	76.557
+Kotahalli	12.776	76.357
+Kotanahalli	12.938	76.596
+Kotapura	12.843	76.055
+Kotavalu	12.619	76.085
+Kote Kapparavalli	12.663	76.114
+Kote Karpuravalli	12.663	76.114
+Kotebetta	12.846	76.795
+Kotehundi	12.249	76.608
+Kothagala	12.244	76.439
+Kotigana Hosur	12.695	76.358
+Kotigana Hosuru	12.695	76.357
+Kotighalli	12.738	76.557
+Kotikere	12.817	76.055
+Kotmaranhalli	12.772	76.594
+Kotnahalli	12.049	76.261
+Kottagal	12.343	76.234
+Kottagala	12.167	76.952
+Kottageri	12.097	76.049
+Kottanagatta	12.828	76.486
+Kottati	12.472	76.866
+Kottatti	12.472	76.867
+Kottavalli	12.475	76.167
+Kottavalli Koppalu	12.467	76.176
+Kottegala	12.167	76.953
+Kottegala	12.244	76.439
+Kottegala	12.344	76.235
+Kottur	12.069	76.030
+Koturu	12.069	76.027
+Kovalukoppal	12.612	76.590
+Krishnamurtipuram	12.293	76.640
+Krishnapur	12.236	76.959
+Krishnapura	12.386	76.403
+Krishnapura	12.772	76.212
+Krishnapura	12.906	76.782
+Krishnarajanagara	12.439	76.384
+Krishnarajapete	12.666	76.490
+Krishnarajapura	12.033	76.806
+Krishnarajasagara	12.409	76.580
+Krishnarajasagara	12.440	76.383
+Krishnarajpet	12.627	76.556
+Krishnarajpet	12.666	76.488
+Krushnapura	12.237	76.959
+Krushnapura	12.772	76.212
+Krushnapura Koppalu	12.397	76.402
+Kuchahalli	12.937	76.663
+Kuchchunahalli	12.475	76.296
+Kuchchunahalli Kaval	12.489	76.307
+Kudagabalu	12.804	76.919
+Kudakuru	12.441	76.137
+Kudalakuppe	12.572	76.456
+Kudalukuppe	12.451	76.703
+Kudalur	12.624	76.074
+Kudaluru	12.258	76.251
+Kudaluru	12.624	76.074
+Kudanahalli	12.207	76.685
+Kuderu	12.042	76.936
+Kudiniru Maddenahalli	12.212	76.336
+Kudiniru Muddanahalli	12.212	76.336
+Kudkur	12.441	76.138
+Kudkur Koppal	12.451	76.142
+Kudlapura	12.012	76.717
+Kudlukuppe	12.451	76.704
+Kudluru	12.228	76.854
+Kudre Ranganakoppal	12.754	76.263
+Kuduru	12.041	76.936
+Kugaluru	12.011	76.639
+Kukarhalli	12.303	76.629
+Kulangi	12.735	76.006
+Kullana Koppal	12.287	76.894
+Kullana Koppalu	12.287	76.893
+Kullankanahundi	12.145	76.729
+Kullikoppal	12.787	76.195
+Kulume Hosuru	12.618	76.244
+Kulya	12.059	76.405
+Kumarabidu	12.284	76.545
+Kumbar Kere	12.191	76.076
+Kumbara Koppal	12.344	76.624
+Kumbara Koppal	12.401	76.396
+Kumbara Koppalu	12.400	76.397
+Kumbara Koppalu	12.545	76.584
+Kumbarahalli	12.216	76.706
+Kumbarahalli Math	12.212	76.712
+Kumbarahalli Matha	12.212	76.712
+Kumbarahundi	12.121	76.481
+Kumbarakoppal	12.664	76.868
+Kumbenahalli	12.855	76.544
+Kumbenahalli	12.858	76.318
+Kumbhahalli	12.113	76.679
+Kumbrahalli	12.038	76.719
+Kumchakoppalu	12.869	76.258
+Kummarahalli	12.038	76.719
+Kummegaudana Koppal	12.379	76.464
+Kumtur	12.019	76.010
+Kuncha	12.865	76.267
+Kunchahalli	12.847	76.646
+Kunchakoppal	12.869	76.257
+Kundanahalli	12.381	76.036
+Kundanahalli	12.683	76.443
+Kundanhalli	12.382	76.036
+Kundur	12.003	76.482
+Kundur	12.760	76.477
+Kunduru	12.003	76.482
+Kunduru	12.452	76.481
+Kunduru	12.760	76.477
+Kunigalu	12.134	76.394
+Kunkumada Hosuru	12.826	76.274
+Kunkumana Hosur	12.827	76.273
+Kunnapattana	12.013	76.420
+Kunnenahalli	12.624	76.422
+Kuntakur Kere	12.201	76.041
+Kuntanahalli	12.317	76.899
+Kuntanahalli	12.690	76.997
+Kuntankoppal	12.806	76.849
+Kunteri Kere	12.243	76.192
+Kunti Betta	12.508	76.698
+Kuppahalli	12.613	76.646
+Kuppahalli	12.622	76.296
+Kuppahalli	12.675	76.421
+Kuppahalli	12.751	76.691
+Kupparavalli	12.150	76.785
+Kupparvali	12.149	76.785
+Kuppe	12.346	76.402
+Kuppe	12.440	76.258
+Kuppe	12.475	76.261
+Kuppe	12.656	76.183
+Kuppe	12.861	76.949
+Kuppe	12.921	76.789
+Kuppegala	12.219	76.826
+Kupya	12.283	76.823
+Kuradikere	12.904	76.657
+Kurahara Settihalli	12.440	76.713
+Kurahatti	12.554	76.729
+Kurampura	12.436	76.938
+Kurgahalli	12.355	76.577
+Kurgal	12.448	76.096
+Kurgalli	12.353	76.578
+Kurgallu	12.448	76.095
+Kurigaudanahundi	12.301	76.824
+Kurihatti	12.555	76.729
+Kurihundi	12.069	76.536
+Kurikavalu	12.668	76.233
+Kurikoppal	12.610	76.768
+Kurikoppalu	12.610	76.768
+Kurubahalli	12.578	76.297
+Kurubanapura	12.437	76.938
+Kurubara Bettahalli	12.496	76.638
+Kurubara Koppal	12.352	76.560
+Kurubara Shettihalli	12.439	76.713
+Kurubarabettahalli	12.496	76.638
+Kurubaradoddi	12.643	76.912
+Kurubarahalli	12.302	76.679
+Kurubarahalli	12.578	76.296
+Kurubarahalli	12.641	76.555
+Kurubarahalli	12.876	76.312
+Kurubarahalli	12.886	76.149
+Kurubarahosahalli	12.812	76.454
+Kurubarakalenahalli	12.890	76.433
+Kurubarakoppal	12.886	76.829
+Kurubarakoppal	12.983	76.202
+Kurubarasettihalli	12.937	76.871
+Kuruburu	12.163	76.938
+Kurudikere	12.904	76.657
+Kuruhundi	12.128	76.664
+Kuruvanka	12.991	76.387
+Kusegaudanahundi	12.060	76.362
+Kutavadi	12.184	76.369
+Kuturu Kere	12.049	76.094
+Kutvalli	12.474	76.167
+Kutvalli Koppal	12.485	76.167
+Kuvempunagara	12.290	76.629
+Kyataboyanahalli	12.321	76.680
+Kyatanahalli	12.219	76.450
+Kyatanahalli	12.331	76.734
+Kyatanahalli	12.457	76.652
+Kyatanahalli	12.649	76.251
+Kyatanahalli	12.677	76.360
+Kyatanahalli	12.716	76.547
+Kyatanahalli	12.734	76.030
+Kyatanahalli	12.821	76.002
+Kyatanahalli	12.847	76.190
+Kyatanahalli	12.850	76.056
+Kyatanahalli	12.864	76.588
+Kyatanahundi	12.249	76.608
+Kyathamaranahalli	12.321	76.681
+Kyathanahalli	12.846	76.190
+Kyathangere	12.507	76.877
+Lakkana Koppal	12.398	76.370
+Lakkanahalli	12.654	76.045
+Lakkanakoppalu	12.398	76.370
+Lakkappanahalli	12.351	76.420
+Lakkegaudana Koppalu	12.641	76.255
+Lakkegaudanakoppal	12.668	76.579
+Lakkikuppe	12.566	76.216
+Lakkur	12.535	76.125
+Lakkur	12.726	76.254
+Lakkuru	12.536	76.125
+Lakshampura	12.626	76.404
+Lakshampura	12.637	76.434
+Lakshampura	12.775	76.420
+Lakshampura	12.801	76.600
+Lakshampura	12.921	76.268
+Lakshipura	12.531	76.296
+Lakshmana Theertha	12.373	76.410
+Lakshmanapura	12.022	76.633
+Lakshmantirtha River	12.405	76.436
+Lakshmegaudanadoddi	12.479	76.970
+Lakshmipur	12.302	76.066
+Lakshmipur	12.759	76.240
+Lakshmipur	12.869	76.997
+Lakshmipura	12.248	76.249
+Lakshmipura	12.301	76.065
+Lakshmipura	12.323	76.827
+Lakshmipura	12.395	76.651
+Lakshmipura	12.531	76.257
+Lakshmipura	12.637	76.434
+Lakshmipura	12.761	76.238
+Lakshmipura	12.775	76.420
+Lakshmipura	12.801	76.600
+Lakshmipura	12.825	76.018
+Lakshmipura	12.869	76.996
+Lakshmipura	12.970	76.696
+Lakshmipura	12.988	76.752
+Lakshmisagara	12.570	76.653
+Lalanadevanahalli	12.430	76.425
+Lalanahalli	12.435	76.404
+Lalanakere	12.447	76.870
+Lalanakere	12.935	76.627
+Lalandevanahalli	12.430	76.425
+Lalankere	12.367	76.196
+Lalipalya	12.445	76.672
+Lalitadri Park	12.285	76.697
+Lalitadripura	12.276	76.700
+Lanke	12.053	76.461
+Linganapura	12.089	76.921
+Lingapur	12.340	76.005
+Lingapur	12.550	76.601
+Lingapura	12.550	76.601
+Lingapura	12.641	76.119
+Lingapura	12.711	76.438
+Lingaraj Chattram	12.495	76.794
+Lokanahalli	12.816	76.558
+Lokapavani River	12.419	76.714
+Lokasara	12.460	76.923
+Machabayanahalli	12.403	76.375
+Machagaudanahalli	12.737	76.870
+Machagaudanahalli	12.867	76.187
+Machagonahalli	12.523	76.516
+Machagonahalli	12.737	76.871
+Machagondanahalli	12.727	76.001
+Machagondanahalli	12.754	76.070
+Machahalli	12.568	76.783
+Machahalli	12.745	76.522
+Machaholalu	12.611	76.377
+Machalagatta	12.685	76.702
+Machalaghatta	12.685	76.703
+Machanayakanahalli	12.051	76.295
+Machanayakanahalli	12.841	76.610
+Machavalal	12.611	76.377
+Machigondanahalli	12.686	76.188
+Machnayakanhalli	12.841	76.610
+Madaba	12.981	76.357
+Madaba Koppalu	12.973	76.348
+Madagaudanahalli	12.312	76.813
+Madagiri Koppal	12.331	76.363
+Madahalli	12.110	76.779
+Madahalli	12.231	76.227
+Madahalli	12.271	76.523
+Madahalli	12.410	76.297
+Madahalli	12.628	76.312
+Madahalli	12.741	76.640
+Madahalli	12.835	76.808
+Madahalli Koppal	12.309	76.369
+Madahalli Matha	12.302	76.378
+Madakahalli	12.015	76.516
+Madala	12.607	76.812
+Madalahalli	12.841	76.755
+Madana Hadi	12.020	76.086
+Madanahalli	12.092	76.488
+Madanevu	12.901	76.568
+Madappa Gudi	12.381	76.825
+Madapura	12.058	76.553
+Madapura	12.109	76.395
+Madapura	12.214	76.969
+Madapura	12.345	76.280
+Madapura	12.585	76.030
+Madapura	12.720	76.027
+Madapura	12.794	76.344
+Madapura	12.907	76.128
+Madapura Koppalu	12.799	76.352
+Madarahalli	12.069	76.715
+Madarahalli	12.496	76.980
+Madarahalli	12.508	76.593
+Madarahalli	12.585	76.728
+Madavan Hosur	12.260	76.393
+Madavanahalli	12.442	76.369
+Madavanakodi	12.587	76.441
+Madaviranahalli	12.695	76.837
+Madayanur	12.185	76.055
+Madayanur Kere	12.190	76.056
+Maddikyachenahalli	12.595	76.448
+Maddur	12.145	76.474
+Madduru	12.145	76.473
+Madegaudanahundi	12.315	76.813
+Madegaudanakoppal	12.534	76.791
+Madegaudanakoppalu	12.533	76.791
+Madenahalli	12.741	76.640
+Madenahalli	12.763	76.896
+Madenur	12.985	76.247
+Madenuru	12.984	76.248
+Madeswaran Koplu	12.483	76.139
+Madganingayyanahundi	12.300	76.916
+Madgaralingayyana Hundi	12.300	76.916
+Madhavagere	12.260	76.810
+Madhuranahalli	12.562	76.139
+Madhuvanahalli	12.441	76.375
+Madigagere	12.921	76.090
+Madigahalli	12.357	76.847
+Madigaragudisalu	12.333	76.579
+Madigarahosahalli	12.682	76.594
+Madihalli	12.694	76.216
+Madihalli	12.728	76.085
+Madihalli	12.776	76.443
+Madihalli	12.860	76.619
+Madihalli	12.885	76.025
+Madihalli	12.927	76.520
+Madihalli	12.955	76.926
+Madihalli	12.989	76.452
+Madihallikoppal	12.881	76.029
+Madike Hosahalli	12.706	76.065
+Madikehosahalli	12.716	76.063
+Madikepatna	12.504	76.714
+Madrahalli	12.069	76.715
+Madrahalli	12.153	76.957
+Madrahalli	12.393	76.828
+Madrahalli	12.508	76.593
+Madrahalli	12.574	76.525
+Madrahalli	12.585	76.729
+Madranahalli	12.987	76.019
+Maduranahalli	12.561	76.139
+Maduvanahalli	12.442	76.370
+Maduvinakodi	12.601	76.436
+Magadipalya	12.988	76.893
+Magali	12.334	76.062
+Maganahalli	12.386	76.941
+Maggekavalu	12.667	76.054
+Mahadeshwarapura	12.570	76.668
+Mahadeswara Gudi	12.391	76.846
+Mahadevapura	12.265	76.397
+Mahadevapura	12.394	76.777
+Mahantalapura	12.017	76.975
+Mahatittu Todu	12.050	76.154
+Maidanahalli	12.372	76.447
+Maidanahalli	12.372	76.551
+Maigonahalli	12.865	76.690
+Mailambur	12.379	76.296
+Mailamburu	12.379	76.296
+Mailanahalli	12.682	76.580
+Mailarapattana	12.885	76.806
+Majjanahalli	12.811	76.486
+Majjige Halla	12.186	76.023
+Majjigepura	12.408	76.589
+Makaballi	12.635	76.272
+Makal Koppal	12.497	76.207
+Makana Koppal	12.455	76.670
+Makanahalli	12.347	76.853
+Makanahalli	12.362	76.159
+Makanahalli	12.974	76.587
+Makanahalli Koppalu	12.354	76.159
+Makanahundi	12.226	76.680
+Makanapura	12.006	76.599
+Makanhalli	12.276	76.229
+Makanhalli	12.363	76.159
+Makanhalli Koppal	12.353	76.159
+Makavalli	12.635	76.272
+Makavalli	12.697	76.432
+Makavalli	12.828	76.168
+Makavalli Koppalu	12.824	76.162
+Makod	12.397	76.219
+Makodu	12.398	76.219
+Malaganahalli	12.709	76.343
+Malaganahalli	12.950	76.046
+Malaganakere	12.386	76.222
+Malagur	12.799	76.555
+Malaguru	12.801	76.555
+Malakonahalli	12.587	76.582
+Malala Kere	12.061	76.060
+Malalakolli Hadi	12.069	76.070
+Malalavadi	12.353	76.290
+Malalhalli	12.834	76.043
+Malali	12.450	76.300
+Malali	12.932	76.233
+Malalikere	12.741	76.062
+Malalkere	12.741	76.063
+Malanayakanahalli	12.531	76.298
+Malanayakanahalli	12.629	76.194
+Malangi	12.285	76.098
+Malapura	12.291	76.322
+Malara	12.110	76.364
+Malaradahundi	12.103	76.478
+Malasamudra	12.797	76.663
+Malatimmanahalli	12.720	76.135
+Malavanagatta	12.913	76.453
+Malehalli Koppal	12.453	76.824
+Malehundi	12.256	76.875
+Malenahalli	12.476	76.605
+Malenahalli	12.645	76.010
+Malenahalli	12.830	76.058
+Malga Koppal	12.352	76.942
+Malgankere	12.386	76.223
+Malithammanahalli	12.793	76.135
+Maliyuru	12.291	76.998
+Maliyuru	12.340	76.906
+Malkonahalli	12.587	76.582
+Malkundi	12.017	76.555
+Malladevapura	12.853	76.134
+Mallagatta	12.649	76.824
+Mallagaudanahalli	12.929	76.265
+Mallaghatta	12.649	76.824
+Mallahalli	12.016	76.736
+Mallahalli	12.158	76.404
+Mallakanadoddi	12.666	76.993
+Mallana Koppalu	12.889	76.879
+Mallanathapura	12.805	76.877
+Mallanayakana Katte	12.563	76.840
+Mallanayakanahalli	12.629	76.194
+Mallanayakanahalli	12.769	76.652
+Mallanayakanahalli	12.942	76.225
+Mallanayakanakatte	12.563	76.839
+Mallappana Betta	12.918	76.288
+Mallappanahali	12.774	76.266
+Mallappanahalli	12.775	76.266
+Mallappanahalli	12.847	76.105
+Mallappanahalli	12.937	76.082
+Mallappaswami Gudi	12.297	76.903
+Mallapura	12.117	76.772
+Mallapura	12.539	76.095
+Mallapura	12.938	76.950
+Mallaradahundi	12.103	76.479
+Mallarajanahundi	12.173	76.764
+Mallarajapatna	12.605	76.084
+Mallarajapura	12.887	76.710
+Mallarajayyanahundi	12.172	76.764
+Mallarajpatna	12.349	76.098
+Mallasamudra	12.831	76.301
+Mallasandra	12.796	76.663
+Mallasandra	12.924	76.837
+Malledevarapura	12.853	76.134
+Mallegaudana Koppal	12.399	76.557
+Mallegaudana Koppal	12.500	76.738
+Mallegaudana Koppalu	12.400	76.557
+Mallegaudanahalli	12.718	76.722
+Mallegaudanakoppalu	12.471	76.734
+Mallekoppal	12.932	76.394
+Mallenahalli	12.531	76.611
+Mallenahalli	12.572	76.589
+Mallenahalli	12.626	76.741
+Mallenahalli	12.645	76.010
+Mallenahalli	12.672	76.433
+Mallenahalli	12.699	76.562
+Mallenahalli	12.700	76.306
+Mallenahalli	12.703	76.532
+Mallenahalli	12.744	76.247
+Mallenahalli	12.756	76.515
+Mallenahalli	12.780	76.019
+Mallenahalli	12.807	76.755
+Mallenahalli	12.837	76.674
+Mallenahalli	12.874	76.384
+Mallenahalli	12.879	76.621
+Mallenahalli	12.883	76.553
+Mallenahalli	12.912	76.353
+Malleshwarana Betta	12.169	76.456
+Malligahalli	12.111	76.995
+Malliganahalli	12.663	76.243
+Malligepalu	12.923	76.034
+Malligere	12.482	76.944
+Malligere	12.483	76.525
+Malligere	12.564	76.797
+Malligere	12.586	76.873
+Malligere	12.676	76.738
+Malligere	12.748	76.922
+Malligevalu	12.923	76.035
+Mallikere	12.482	76.945
+Mallinathapura	12.340	76.441
+Mallinathapura	12.372	76.048
+Mallinathapura	12.607	76.077
+Mallinathapura	12.805	76.877
+Mallinathpur	12.372	76.049
+Mallipatna Kote	12.209	76.021
+Mallirajapattana	12.604	76.084
+Mallisettihalli	12.918	76.511
+Mallitammanahalli	12.720	76.135
+Mallupura	12.123	76.771
+Malluru	12.134	76.719
+Malluru	12.244	76.553
+Maluganahalli	12.616	76.222
+Maluganahalli	12.657	76.259
+Maluganahalli	12.708	76.343
+Mambahalli	12.564	76.443
+Managanahalli	12.077	76.366
+Managanahalli	12.331	76.486
+Managanahalli	12.657	76.825
+Managanahalli	12.696	76.811
+Managanahalli	12.728	76.262
+Mancha Bayanahalli	12.402	76.321
+Mancha Boyanahalli	12.404	76.374
+Manchabayanahalli	12.401	76.322
+Manchadevanahalli	12.408	76.009
+Manchadevanhalli	12.409	76.010
+Manchagondanahalli	12.866	76.187
+Manchahalli	12.035	76.411
+Manchanahalli	12.500	76.395
+Manchanahalli	12.575	76.578
+Manchanahalli	12.612	76.567
+Manchanaikanahalli	12.051	76.295
+Manchannahalli	12.839	76.057
+Manchapattana	12.755	76.660
+Manche Gowdana Koppalu	12.345	76.612
+Manchegaudana Koppal	12.345	76.612
+Manchenahalli	12.855	76.651
+Manchenahalli	12.893	76.460
+Manchenahalli	12.988	76.437
+Manchibidu	12.673	76.371
+Manchiganahalli	12.871	76.355
+Manchinahalli	12.503	76.402
+Manchipatna	12.755	76.660
+Mandada Koppal	12.395	76.802
+Mandagere	12.728	76.377
+Mandakahalli	12.234	76.651
+Mandakalli	12.235	76.651
+Mandalikanahalli	12.813	76.408
+Mandanahalli	12.146	76.515
+Mandara	12.862	76.018
+Mandi Bettahalli	12.487	76.629
+Mandi Mohalla	12.317	76.654
+Mandibettahalli	12.488	76.631
+Mandiganahalli	12.579	76.368
+Mandihundi	12.207	76.787
+Mandla	12.607	76.812
+Mandya	12.524	76.896
+Mandyakoppa	12.395	76.802
+Mangala	12.000	76.959
+Mangala	12.471	76.904
+Mangala	12.956	76.900
+Mangalapura	12.799	76.262
+Mangalavadi	12.631	76.258
+Mangaluru	12.056	76.510
+Mangana Hosahalli	12.767	76.465
+Mangaravalli	12.897	76.611
+Mangravalli	12.897	76.612
+Manikanahalli	12.702	76.408
+Manikyanahalli	12.619	76.666
+Manikyanahalli	12.709	76.412
+Manikyapura	12.301	76.519
+Manjibidu	12.673	76.372
+Manjunathapura	12.853	76.511
+Mankanahalli	12.531	76.299
+Mannahalli	12.738	76.763
+Mannahallidoddi	12.742	76.752
+Mannehundi	12.224	76.864
+Mantanahalli	12.983	76.706
+Mante Koppal	12.404	76.207
+Manthanhalli	12.869	76.363
+Manti	12.377	76.626
+Manti Hoshalli	12.433	76.064
+Mantikyatahalli	12.296	76.571
+Mantya	12.968	76.910
+Manuganahalli	12.053	76.437
+Manuganahalli	12.332	76.485
+Manuganahalli	12.567	76.038
+Manuganahalli	12.616	76.222
+Manuganahalli	12.697	76.811
+Maraballi	12.172	76.575
+Maraballi	12.621	76.614
+Maraballihundi	12.174	76.570
+Marachakanahalli	12.542	76.786
+Maradahalli	12.622	76.546
+Maradevanahalli	12.539	76.802
+Maradevanahalli	12.950	76.712
+Maradi	12.813	76.076
+Maradihalli	12.987	76.541
+Maradihundi	12.208	76.787
+Maradipura	12.225	76.979
+Maradipura	12.602	76.824
+Maradipura	12.751	76.723
+Maradur	12.505	76.185
+Maraduru	12.345	76.352
+Maraduru	12.505	76.184
+Maragaudanahalli	12.379	76.328
+Maragaudanahalli	12.380	76.868
+Maragaudanahalli	12.424	76.298
+Maragaudanahalli	12.552	76.400
+Maragaudanahalli	12.653	76.944
+Maragaudanahalli	12.810	76.178
+Maragonahalli	12.717	76.502
+Maragonahalli	12.762	76.381
+Maragonahalli	12.971	76.073
+Maragondanahalli	12.379	76.328
+Maragonhalli	12.762	76.381
+Marahalli Mole	12.033	76.993
+Marakallu	12.376	76.978
+Marakonahalli	12.938	76.886
+Maralagala	12.413	76.739
+Maralaiyana Koppal	12.311	76.367
+Maralayana Koppalu	12.310	76.367
+Maralekere	12.667	76.749
+Maraliga	12.674	76.999
+Maralingana Doddi	12.623	76.915
+Maraluru	12.140	76.636
+Maranahalli	12.618	76.822
+Maranaikanahalli	12.783	76.331
+Maranayakanahalli	12.778	76.641
+Maranayakanahalli	12.784	76.331
+Maranayakanahalli	12.877	76.116
+Marangere	12.730	76.942
+Marasarahalli	12.557	76.596
+Marase	12.227	76.668
+Marasettihalli	12.242	76.706
+Marasettihalli	12.828	76.291
+Marashe	12.227	76.668
+Marashettihalli	12.241	76.706
+Marashettihalli	12.828	76.290
+Marasinganahalli	12.421	76.886
+Marasinganahalli	12.457	76.944
+Marasinganahalli	12.749	76.845
+Maratikyatanahalli	12.296	76.570
+Maravalal	12.755	76.135
+Maravalalu	12.750	76.138
+Marballi	12.173	76.572
+Marchahalli	12.125	76.483
+Marchahalli	12.427	76.442
+Marchikoppal	12.770	76.045
+Mardevanahalli	12.950	76.712
+Mardur Koppal	12.495	76.192
+Maregaudan Koppal	12.491	76.159
+Marenahalli	12.680	76.547
+Marenahalli	12.776	76.484
+Marenahalli	12.897	76.178
+Marenahalli	12.899	76.379
+Maresetty halli	12.918	76.511
+Marganahalli	12.381	76.869
+Margonahalli	12.717	76.502
+Margondanahalli	12.714	76.218
+Marigaudanahundi	12.225	76.728
+Marigaudanakoppalu	12.491	76.159
+Marigudi Koppal	12.428	76.370
+Marigudikoppal	12.969	76.080
+Marigudikoppalu	12.968	76.080
+Marilinganadoddi	12.624	76.915
+Marimallegaudana Koppal	12.493	76.256
+Marina Halla	12.095	76.143
+Mariyanadoddi	12.560	76.971
+Mariyanhundi	12.283	76.497
+Markalu	12.377	76.970
+Markonahalli	12.943	76.887
+Markuli	12.928	76.186
+Markuli Kaval	12.923	76.185
+Markulikoppal	12.923	76.185
+Marliga	12.674	76.999
+Marlinganadoddi	12.649	76.992
+Marmahalli	12.621	76.614
+Marnahalli	12.673	76.637
+Marur	12.391	76.271
+Marur	12.731	76.114
+Marur Hole	12.212	76.023
+Maruru	12.390	76.271
+Maruvanahalli	12.997	76.382
+Masagonahalli	12.814	76.652
+Matakere	12.084	76.378
+Matanakoppal	12.757	76.839
+Mathda Koppal	12.419	76.337
+Matigatta	12.905	76.561
+Matighatta	12.905	76.560
+Mattahalli	12.461	76.881
+Mattalavadi	12.223	76.959
+Mattanahalli	12.892	76.007
+Mattanavile	12.929	76.510
+Mattanvale	12.929	76.510
+Mattige	12.743	76.080
+Mattighatta	12.619	76.475
+Mattigodu	12.233	76.038
+Mattigodu	12.594	76.107
+Mattigodu Kere	12.213	76.055
+Mattikere	12.540	76.500
+Mavanakere	12.983	76.025
+Mavanur	12.539	76.217
+Mavanur	12.603	76.058
+Mavanur	12.922	76.258
+Mavanur	12.986	76.022
+Mavanuru	12.540	76.217
+Mavanuru	12.922	76.258
+Mavanuru Betta	12.918	76.287
+Mavattur	12.435	76.299
+Mavatturu	12.435	76.299
+Mavinahalli	12.212	76.537
+Mavinakattekoppal	12.789	76.565
+Mavinakattekoppalu	12.788	76.565
+Mavinakere	12.500	76.481
+Mavinakere	12.755	76.900
+Mavinakere	12.836	76.173
+Mavinakere	12.952	76.771
+Mavinakere	12.991	76.642
+Mavinakere Betta	12.853	76.182
+Mavinkere	12.836	76.173
+Mavinkere Betta	12.853	76.182
+Mayagaudanakoppal	12.669	76.644
+Mayagondanahalli	12.685	76.347
+Mayanan Koppal	12.396	76.675
+Mayannagaudanakoppal	12.813	76.765
+Mayannana Koppalu	12.396	76.675
+Mayannanakoppal	12.509	76.828
+Mayappanahalli	12.666	76.884
+Mayigaudanhalli	12.499	76.241
+Mayigaudnahalli	12.499	76.240
+Mayigonahalli	12.865	76.690
+Megadahalli	12.225	76.935
+Megala Koppal	12.316	76.899
+Megalahundi	12.265	76.895
+Megalakoppalu	12.457	76.128
+Megalapura	12.254	76.809
+Megalapura	12.383	76.551
+Megalhundi	12.265	76.895
+Melahalli	12.323	76.772
+Melajipura	12.001	76.869
+Melapura	12.399	76.723
+Melehalli	12.348	76.110
+Mellahalli	12.348	76.110
+Mellahalli	12.600	76.410
+Mellahalli	12.940	76.243
+Mellahalli	12.940	76.717
+Melukote	12.662	76.650
+Melukotekoppal	12.671	76.659
+Melur	12.506	76.171
+Melur	12.587	76.296
+Meluru	12.507	76.172
+Meluru	12.587	76.297
+Memmon Hole	12.084	76.148
+Menaganahalli	12.728	76.262
+Menagara	12.606	76.720
+Menasi Kyatanahalli	12.415	76.915
+Menasi Kyatharahalli	12.414	76.915
+Metagalli	12.348	76.630
+Metagalli Industrial Area	12.360	76.634
+Meti Kuppe	12.109	76.246
+Metikere	12.967	76.587
+Metikuppe	12.107	76.245
+Metimellihalli	12.947	76.657
+Mettakere	12.414	76.379
+Mettimellahalli	12.946	76.657
+Mikkere	12.398	76.952
+Mirle	12.541	76.324
+Mobbahalli	12.085	76.655
+Mobbahalli	12.101	76.604
+Modachakanahalli	12.559	76.803
+Modikoppal	12.601	76.699
+Modur	12.603	76.520
+Modur Koppal	12.367	76.247
+Moduru	12.361	76.251
+Moduru Koppalu	12.370	76.247
+Mokali	12.732	76.076
+Mole	12.032	76.906
+Mole	12.128	76.929
+Mole	12.160	76.758
+Mole	12.162	76.968
+Mole	12.173	76.790
+Mole	12.650	76.916
+Mole	12.726	76.829
+Molekoppal	12.506	76.858
+Molekoppalu	12.495	76.853
+Molenahalli	12.530	76.611
+Mollenahalli	12.453	76.824
+Mollenahalli	12.571	76.584
+Mollenahalli	12.874	76.383
+Mollenahalli	12.912	76.353
+Mosale	12.901	76.143
+Mosale Hosahalli	12.895	76.161
+Mosale Thimmanahalli	12.907	76.136
+Mosambayanahalli	12.234	76.746
+Mosanabayinahalli	12.234	76.747
+Mosara Halla	12.427	76.609
+Motanayakanahalli	12.673	76.202
+Motha	12.083	76.482
+Motta	12.057	76.311
+Motta	12.083	76.482
+Mottahalli	12.461	76.880
+Mudagandur	12.650	76.810
+Mudaganur	12.695	76.020
+Mudaganuru	12.199	76.169
+Mudahalli	12.170	76.768
+Mudal Koppal	12.492	76.218
+Mudala Koppalu	12.723	76.342
+Mudalabidu	12.572	76.276
+Mudalahippe	12.815	76.296
+Mudalakoppalu	12.312	76.376
+Mudalakoppalu	12.450	76.397
+Mudalu Koppalu	12.492	76.218
+Mudanahalli	12.515	76.562
+Mudanahalli	12.685	76.384
+Mudanahalli	12.818	76.005
+Mudanakoppal	12.740	76.720
+Mudangaduru	12.649	76.810
+Muddahalli	12.051	76.659
+Muddainahundi	12.243	76.448
+Muddanagatta	12.733	76.829
+Muddanaghatta	12.733	76.829
+Muddanahalli	12.079	76.445
+Muddanahalli	12.268	76.111
+Muddanahalli	12.461	76.261
+Muddanahalli	12.485	76.785
+Muddanahalli	12.536	76.571
+Muddanahalli	12.605	76.483
+Muddanahalli	12.650	76.032
+Muddanahalli	12.690	76.111
+Muddanahalli	12.713	76.190
+Muddanahalli	12.762	76.202
+Muddanahalli	12.778	76.154
+Muddanahalli	12.793	76.642
+Muddanahalli	12.820	76.008
+Muddanahalli	12.890	76.043
+Muddanahalli	12.972	76.293
+Muddanahalli	12.989	76.258
+Muddanahalli	12.994	76.482
+Muddanahalli Koppalu	12.262	76.115
+Muddanahallikoppal	12.543	76.563
+Muddayyanahundi	12.180	76.773
+Muddayyanahundi	12.260	76.495
+Muddegaudanahundi	12.222	76.816
+Muddegaudanakoppal	12.861	76.038
+Muddegowdana Doddi	12.413	76.988
+Muddenahatti	12.763	76.895
+Muddigaudanakoppal	12.825	76.770
+Muddubiranahundi	12.199	76.892
+Mudigaudanakoppal	12.738	76.793
+Mudigere	12.528	76.494
+Mudigere	12.606	76.979
+Mudigere	12.783	76.000
+Mudigerekoppal	12.784	76.001
+Mudiguppe	12.618	76.303
+Mudiki Chikkanahalli	12.256	76.826
+Mudikuppa	12.618	76.303
+Mudla Agrahara	12.062	76.925
+Mudla Koppal	12.362	76.468
+Mudla Koppal	12.455	76.399
+Mudlabidu	12.572	76.276
+Mudlapura	12.585	76.390
+Mudlu Koppal	12.312	76.376
+Mudluhundi	12.293	76.775
+Muduganur	12.199	76.169
+Mudukanapura	12.287	76.956
+Mudya	12.740	76.977
+Mugali	12.655	76.087
+Mugaluru	12.655	76.087
+Muganahundi	12.260	76.577
+Muguru	12.130	76.948
+Mukahalli	12.005	76.934
+Mukanahalli	12.319	76.327
+Mukkanahalli	12.626	76.286
+Mukundur	12.827	76.148
+Mukunduru	12.827	76.147
+Mukunduru Hosahalli	12.831	76.140
+Mulakatte	12.849	76.743
+Mule Hosahalli	12.611	76.113
+Mule Hoshalli	12.611	76.113
+Mule Kalenahalli	12.831	76.364
+Mulepetlu	12.422	76.457
+Mullur	12.385	76.235
+Mulluru	12.134	76.720
+Mulluru	12.244	76.552
+Mulluru	12.387	76.369
+Mulpalli Todu	12.050	76.154
+Mulur	12.386	76.369
+Mundagalli	12.184	76.593
+Mundagodu	12.739	76.025
+Mundakadore	12.418	76.763
+Mundanahalli	12.762	76.202
+Mundugadore	12.418	76.763
+Mundur	12.607	76.257
+Munduru	12.607	76.256
+Munjanahalli	12.611	76.340
+Munkunduru Betta	12.854	76.144
+Muntalpura	12.017	76.975
+Murakanahalli	12.512	76.507
+Murakanahalli	12.632	76.505
+Murarnahalli	12.985	76.279
+Murkal	12.126	76.162
+Murudagalli	12.184	76.593
+Musavana Koppal	12.226	76.944
+Muselekoppal	12.607	76.510
+Mushkare	12.184	76.299
+Mutgur	12.449	76.011
+Muthurayana Hosa Halli	12.309	76.189
+Mutrayana Hoshalli	12.309	76.189
+Mutsandra	12.808	76.861
+Mutsandra	12.883	76.826
+Muttagere	12.689	76.777
+Muttaguru	12.449	76.011
+Muttammana Settihalli	12.455	76.721
+Muttammana Shettihalli	12.455	76.721
+Muttanahalli	12.889	76.016
+Muttatti	12.262	76.869
+Muttegere	12.689	76.778
+Muttegere Hatna	12.674	76.772
+Muttige	12.743	76.081
+Muttige	12.897	76.192
+Muttige	12.936	76.015
+Muttige Hirehalli	12.888	76.195
+Muttugada Honnenahalli	12.952	76.498
+Muttur	12.328	76.030
+Mutturayana Hosahalli Kaval	12.303	76.192
+Mutturu	12.328	76.030
+Mutturu Koppalu	12.330	76.014
+Myadarahalli	12.956	76.050
+Myanagara	12.606	76.720
+Mysore Palace	12.306	76.657
+Mysore University Layout	12.266	76.604
+Mysore Zoo	12.301	76.669
+Mysuru	12.305	76.655
+NR Mohalla	12.330	76.664
+Nadabha	12.632	76.505
+Nadaboganahalli	12.635	76.516
+Nadakala Mole	12.025	76.989
+Nadakalamole	12.025	76.989
+Nadanahalli	12.895	76.325
+Nadappanahalli	12.261	76.382
+Nadappanahalli	12.510	76.197
+Nagalagere	12.279	76.936
+Nagalapura	12.787	76.221
+Nagalapura	12.986	76.722
+Nagamangal	12.322	76.211
+Nagamangala	12.323	76.210
+Nagamangala	12.820	76.754
+Naganahalli	12.065	76.294
+Naganahalli	12.332	76.262
+Naganahalli	12.379	76.652
+Naganahalli	12.388	76.686
+Naganahalli	12.408	76.514
+Naganahalli	12.487	76.126
+Naganahalli	12.799	76.907
+Naganahalli	12.874	76.553
+Naganahalli	12.905	76.197
+Naganahalli Hosa Badavane	12.384	76.647
+Naganhalli	12.488	76.126
+Nagar Hole	12.035	76.255
+Nagaragatta	12.444	76.214
+Nagaragatta	12.809	76.504
+Nagaraghatta	12.445	76.214
+Nagaraghatta	12.809	76.504
+Nagarahalli	12.437	76.753
+Nagaranahalli	12.690	76.341
+Nagarle	12.148	76.766
+Nagartahalli	12.251	76.583
+Nagarthahalli	12.251	76.583
+Nagarthi	12.752	76.342
+Nagarti	12.752	76.342
+Nagarur	12.710	76.504
+Nagaruru	12.710	76.504
+Nagasamudra	12.916	76.380
+Nagatavalli	12.964	76.120
+Nagathavalli	12.964	76.119
+Nagathihalli	12.965	76.665
+Nagavala	12.336	76.525
+Nagayanakoppal	12.852	76.480
+Nagayyanahundi	12.389	76.709
+Naguvanahalli	12.387	76.686
+Naigere	12.793	76.081
+Naisinganahalli	12.815	76.540
+Nakanakanahalli	12.914	76.112
+Nalakundi	12.852	76.813
+Nalkundi	12.852	76.813
+Nallahalli	12.583	76.741
+Nallahalli	12.625	76.940
+Nallenahalli	12.607	76.611
+Nallenahalli	12.919	76.353
+Nallur	12.850	76.364
+Nallur Hadi	12.077	76.063
+Nalluru	12.258	76.274
+Nalluru	12.847	76.362
+Nalluru Pala	12.247	76.268
+Nambinayakanahalli	12.696	76.936
+Nambinayakanahallimole	12.694	76.923
+Nanachi Todu	12.031	76.070
+Nandahalli	12.675	76.801
+Nandigunda	12.198	76.808
+Nandigundapura	12.211	76.797
+Nandihalli	12.675	76.801
+Nandipur	12.430	76.146
+Nandipura	12.429	76.146
+Nandipura	12.671	76.389
+Nandipura	12.919	76.435
+Nanikyanahallikoppal	12.628	76.669
+Nanjanagudu	12.119	76.682
+Nanjanayakanahalli	12.149	76.287
+Nanjangud	12.118	76.684
+Nanjapura	12.014	76.501
+Nanjapura	12.253	76.362
+Nanjapura	12.352	76.916
+Nanjegaudanahundi	12.273	76.855
+Nanjenahalli	12.674	76.772
+Nanjundesvara Gudi	12.116	76.695
+Nanjundpur	12.344	76.005
+Narachanahalli	12.555	76.328
+Naragalu	12.745	76.835
+Naragalu	12.864	76.683
+Naraganahalli	12.896	76.747
+Naraganahalli	12.897	76.709
+Naragonahalli	12.617	76.486
+Naragonahalli	12.895	76.640
+Narahalli	12.613	76.714
+Narakyatanahalli	12.264	76.931
+Naralapura	12.347	76.034
+Naranahalli	12.294	76.713
+Naranapura	12.674	76.629
+Naranhalli	12.293	76.714
+Narankere	12.447	76.870
+Narasanakuppe	12.793	76.096
+Narasegowdara Colony	12.183	76.412
+Narasimharaja Puram	12.325	76.664
+Narasimhaswami	12.563	76.915
+Narasimhayankoppal	12.688	76.634
+Narasinakuppe	12.793	76.097
+Narasipura	12.090	76.714
+Narayanadurga	12.713	76.586
+Narayanapura	12.444	76.421
+Narayanapura	12.605	76.627
+Narayanapura	12.816	76.519
+Narayanapura	12.902	76.314
+Nargonahalli	12.617	76.487
+Narihalli	12.982	76.082
+Naripura	12.255	76.985
+Narlapur	12.347	76.034
+Narugondanahalli	12.894	76.640
+Narveli	12.607	76.073
+Natanahalli	12.553	76.306
+Natanahalli	12.585	76.495
+Natanahalli	12.672	76.409
+Natlahalli	12.553	76.306
+Natnahalli	12.673	76.409
+Naulki Hodlu	12.515	76.181
+Navalamaranahalli	12.635	76.573
+Navaluru	12.041	76.643
+Navaluru	12.146	76.862
+Navile	12.604	76.067
+Navile	12.764	76.999
+Navilumaranahalli	12.635	76.573
+Naviluru	12.041	76.643
+Naviluru	12.146	76.861
+Nayakanahalli	12.715	76.763
+Nayakanahalli	12.793	76.584
+Nayakanahalli	12.824	76.132
+Nayakarahalli	12.826	76.123
+Nayamanahalli	12.858	76.162
+Nayasinganahalli	12.814	76.539
+Nazarabad	12.316	76.667
+Nazarbad	12.309	76.666
+Negarle	12.147	76.765
+Negathur	12.208	76.163
+Negatthuru	12.208	76.163
+Negere	12.793	76.081
+Negerekoppal	12.790	76.077
+Neggalahalli	12.676	76.322
+Nelamane	12.470	76.699
+Nelamane	12.778	76.085
+Nelasoge	12.199	76.934
+Nellakkihalli	12.933	76.249
+Nelligere	12.960	76.760
+Nellitalapura	12.063	76.494
+Nellithalupura	12.063	76.494
+Neluvagilu	12.303	76.269
+Nenanuru	12.372	76.992
+Nenur	12.372	76.991
+Neragyatanahalli	12.259	76.973
+Neragyatanahalli	12.264	76.931
+Neralahalli	12.797	76.064
+Neralakere	12.825	76.669
+Neralakere	12.968	76.002
+Neralakere Jodi	12.783	76.767
+Neralakuppe	12.220	76.135
+Nerale	12.036	76.757
+Nerale	12.625	76.189
+Neralekere	12.408	76.867
+Neralekere	12.826	76.670
+Nerlakere	12.408	76.867
+Nerlakuppe	12.220	76.135
+Nerlakuppe	12.396	76.053
+Nerlakuppe Koppal	12.404	76.056
+Nerle	12.035	76.757
+Nettakere	12.959	76.458
+New Yedatore	12.439	76.383
+Nidavani	12.673	76.188
+Nidugumba	12.102	76.035
+Niduvani	12.673	76.188
+Niduvani Koppalu	12.667	76.188
+Nijaganahalli	12.427	76.263
+Nijaganhalli	12.427	76.263
+Nilana Koppal	12.435	76.757
+Nilanahalli	12.581	76.662
+Nilangal	12.425	76.159
+Nilangala	12.425	76.158
+Nilasoge	12.199	76.934
+Nilavadi	12.471	76.020
+Nilavagil	12.671	76.087
+Nilavagilu	12.671	76.087
+Nilkantanahalli	12.889	76.694
+Niluvadi	12.470	76.020
+Niluvadi Koppal	12.470	76.030
+Niluvagalu	12.300	76.269
+Niluvagilu	12.016	76.372
+Niluvagiluhundi	12.022	76.378
+Nimbahalli	12.893	76.356
+Niralahalli	12.797	76.063
+Nishana A Colony	12.005	76.262
+Nitimangala	12.673	76.570
+Nittur	12.130	76.074
+Nitturu	12.126	76.072
+Nodekoppalu	12.506	76.768
+Noranakki	12.882	76.337
+North Gate Palace View	12.307	76.656
+Nugahalli Koppal	12.386	76.932
+Nuggahalli	12.280	76.523
+Nuggahalli	12.536	76.717
+Nuggehalli Koppalu	12.393	76.935
+Nugu River	12.094	76.477
+Nuralakuppe	12.021	76.307
+Nyamanahalli	12.646	76.681
+Nyamanahalli	12.859	76.162
+Oddarmadu Todu	12.112	76.071
+Old Mosque and Garrison Hospital Ruins	12.425	76.677
+Old Town Mysore	12.317	76.652
+Ontiguddakavalu	12.893	76.291
+Ontimane	12.924	76.083
+Padavalapatna	12.811	76.702
+Padawala Marahalli	12.023	76.876
+Padigowdana Koppalu	12.705	76.744
+Padlahundi	12.224	76.573
+Padmanahalli	12.860	76.062
+Padumanahalli	12.859	76.067
+Paduvagere	12.872	76.917
+Paduvala Marahalli	12.022	76.876
+Paduvalahippe	12.819	76.170
+Paduvalapattana	12.812	76.702
+Paduvanahalli	12.882	76.326
+Paduvarahalli	12.319	76.630
+Pagadekallahalli	12.701	76.638
+Pakshirajapura	12.259	76.275
+Palada Halla	12.152	76.085
+Palada Halla	12.155	76.132
+Palagrahara	12.839	76.781
+Palahalli	12.410	76.654
+Palhalli	12.409	76.654
+Pallerayanahalli	12.815	76.972
+Pampina Hosahalli	12.392	76.636
+Panakanahalli	12.540	76.856
+Panchavalli	12.278	76.136
+Panchavalli Gate	12.286	76.135
+Panchegaudanadoddi	12.651	76.925
+Panchvalli	12.279	76.136
+Pandavapura	12.501	76.673
+Pandavapura	12.954	76.172
+Parae Koppal	12.325	76.083
+Parama	12.884	76.503
+Paramanahallikoppal	12.898	76.028
+Parasanahalli	12.922	76.239
+Parasanahalli	12.928	76.057
+Parasayyanahundi	12.252	76.618
+Parasobanahalli	12.738	76.096
+Paregaudanakoppal	12.883	76.814
+Paschima Vahini	12.420	76.673
+Paschima Vahini River	12.400	76.695
+Paschimavahini	12.419	76.671
+Pashupati	12.544	76.202
+Pasupatti	12.544	76.202
+Patnahosahalli	12.783	76.010
+Patnegere	12.548	76.638
+Patta Somanahalli	12.493	76.717
+Pattaladammana Gudi	12.909	76.947
+Pattana	12.941	76.012
+Pattanagere	12.548	76.639
+Pattasomanahalli	12.493	76.718
+Pattehundi	12.309	76.817
+Peddanahalli	12.747	76.275
+Peddanahlli	12.750	76.274
+Peddigondanakoppal	12.705	76.743
+Penjahalli	12.041	76.282
+Penjahalli	12.226	76.244
+Peramanahalli	12.945	76.103
+Peramanahalli	12.975	76.186
+Periyapatna	12.337	76.099
+Pihalli	12.457	76.855
+Pillahalli	12.250	76.764
+Pillenahalli	12.888	76.252
+Piriyapatna	12.335	76.101
+Pirumenahalli	12.945	76.103
+Ponnathapura	12.819	76.037
+Potanahalli	12.868	76.309
+Pujari Koppal	12.490	76.219
+Pujekoppalu	12.773	76.250
+Pumadihalli	12.893	76.550
+Punadahalli	12.394	76.045
+Punadhalli	12.394	76.046
+Punahalli	12.509	76.464
+Pura	12.124	76.494
+Pura	12.477	76.936
+Pura	12.550	76.425
+Pura	12.688	76.471
+Pura	12.821	76.986
+Puradakatte	12.000	76.438
+Puttana Hosahalli	12.781	76.010
+Puttanapalya	12.912	76.952
+Puttegaudana Koppal	12.438	76.657
+Puttegaudanahundi	12.266	76.787
+Puttegaudanapalya	12.311	76.753
+Puttikoppal	12.556	76.790
+Puttikoppalu	12.555	76.790
+Puvanahalli	12.509	76.463
+Puvanhalli	12.486	76.464
+Pyalasamudra	12.862	76.419
+Rabgyaling	12.212	76.261
+Race Course	12.297	76.671
+Rachanahalli	12.519	76.483
+Rachanahalli	12.863	76.471
+Rachenahalli	12.863	76.471
+Rachuru	12.031	76.481
+Raghavanahosur	12.913	76.966
+Raghavanahosuru	12.912	76.964
+Ragibaichanahalli	12.706	76.009
+Ragihalli	12.664	76.340
+Ragihalli	12.961	76.864
+Ragimaruru	12.552	76.095
+Ragimuddanahalli	12.485	76.786
+Ragimuddanahalli	12.536	76.571
+Railway Museum	12.317	76.645
+Raj Granite Industrial Area	12.968	76.112
+Rajagatta	12.998	76.117
+Rajagaudanahundi	12.176	76.269
+Rajaghatta	12.611	76.585
+Rajaghatta	12.999	76.117
+Rajana Bilaguli	12.535	76.064
+Rajana Biluguli	12.534	76.066
+Rajapur	12.320	76.101
+Rajapur	12.928	76.530
+Rajapura	12.332	76.102
+Rajapura	12.835	76.016
+Rajegaudanahundi	12.176	76.269
+Rajendra Nagar	12.341	76.666
+Rajinahalli	12.519	76.484
+Rajuru	12.031	76.481
+Ramachandra Agrahara	12.876	76.648
+Ramadevanahalli	12.914	76.744
+Ramadevara Gudi	12.375	76.827
+Ramagatta	12.824	76.077
+Ramaghatta	12.824	76.076
+Ramakrishna Nagara	12.292	76.615
+Ramanahalli	12.503	76.902
+Ramanahalli	12.730	76.416
+Ramanahalli	12.864	76.002
+Ramanakoppal	12.820	76.534
+Ramanakoppalu	12.820	76.534
+Ramanatha Tunga	12.392	76.136
+Ramanathapura	12.617	76.086
+Ramanathapura Hundi	12.256	76.875
+Ramanathpura	12.611	76.087
+Ramanduru	12.412	76.946
+Ramapatna	12.335	76.324
+Ramapattana	12.335	76.324
+Ramapura	12.695	76.633
+Ramegaudan Kuppe	12.226	76.197
+Ramegaudanapura	12.309	76.991
+Ramena Halli	12.294	76.270
+Ramenahalli	12.014	76.327
+Ramenahalli	12.294	76.270
+Ramenahalli	12.410	76.231
+Ramenahalli	12.599	76.009
+Ramenahalli	12.707	76.176
+Ramenahalli	12.730	76.416
+Ramenahalli	12.746	76.049
+Ramenahalli	12.862	76.854
+Ramenhalli	12.410	76.231
+Rammanahalli	12.346	76.711
+Rampur	12.439	76.672
+Rampura	12.112	76.557
+Rampura	12.439	76.672
+Rampura	12.574	76.256
+Rampura	12.617	76.990
+Ramtirtha	12.013	76.021
+Rangammana Koppal	12.304	76.428
+Ranganathapur	12.324	76.823
+Ranganathapura	12.325	76.823
+Ranganathapura	12.766	76.578
+Ranganathittu Bird Sanctuary	12.424	76.655
+Rangannanakoppal	12.609	76.538
+Rangantittu Bird Sanctuary	12.426	76.656
+Rangappanakoppal	12.665	76.839
+Rangapura	12.744	76.144
+Rangasamudra	12.306	76.831
+Rangaswami Gudi	12.322	76.918
+Rangaswami Temple	12.765	76.564
+Rangayana Koppal	12.352	76.416
+Rangayyanakoppalu	12.352	76.416
+Rangenahalli	12.692	76.330
+Rathnapuri	12.239	76.340
+Ratnahalli	12.365	76.502
+Ravandur	12.412	76.946
+Ravandur	12.435	76.193
+Ravanduru	12.437	76.192
+Ravatanahalli	12.902	76.011
+Rayagaudanahundi	12.216	76.721
+Rayanahalli	12.364	76.377
+Rayanahundi	12.216	76.720
+Rayasamudra	12.696	76.575
+Rayasamudra	12.952	76.011
+Rayashettipura	12.699	76.928
+Rudrapatna	12.596	76.123
+Rudrapattana	12.596	76.123
+Rudregaudana Koppal	12.309	76.357
+Ruins of Thomas de Havilland's Experimental Arch	12.423	76.679
+Sabbanahalli	12.353	76.452
+Sabbanahalli	12.464	76.950
+Sabbanahalli	12.903	76.220
+Sabbanahalli	12.929	76.576
+Sabbanakuppe	12.463	76.732
+Sabbati	12.661	76.024
+Sadagonahalli	12.666	76.466
+Sagani Halla	12.883	76.000
+Sagarakatte	12.425	76.481
+Sakalenahalli	12.909	76.123
+Sakkare	12.513	76.243
+Sakregaudana Koppal	12.405	76.363
+Sakshibidu	12.652	76.381
+Sal Koppal	12.457	76.069
+Salageri	12.759	76.053
+Salakoppal	12.659	76.869
+Salanahundi	12.222	76.579
+Sale Koppal	12.488	76.270
+Sale Koppalu	12.488	76.270
+Salhalli	12.276	76.700
+Salhundi	12.188	76.828
+Saligrama	12.560	76.263
+Salkoppal	12.398	76.207
+Saluhundi	12.273	76.581
+Salundi	12.222	76.579
+Samakahalli	12.734	76.721
+Samasettipura	12.358	76.980
+Sambhudevanapura	12.199	76.996
+Sambhunathapura	12.764	76.048
+Sambravalli	12.592	76.362
+Sambunahalli	12.496	76.649
+Sambunahalli	12.638	76.707
+Sambuvanahalli	12.602	76.851
+Sampahalli	12.575	76.858
+Sampanahalli	12.782	76.898
+Samshettipura	12.355	76.978
+Samudravalli	12.904	76.289
+Samudravalli	12.943	76.311
+Samudravalli	12.959	76.116
+Sanaba	12.573	76.626
+Sanaba	12.859	76.938
+Sanaba	12.974	76.685
+Sanabada Koppalu	12.580	76.640
+Sanabagatta	12.856	76.974
+Sanabaghatta	12.856	76.974
+Sanabinakuppe	12.596	76.256
+Sanabinakuppe	12.748	76.105
+Sandahalli	12.507	76.833
+Sanehalli	12.856	76.513
+Sangapura	12.543	76.429
+Sangapura	12.628	76.614
+Sangapura	12.644	76.731
+Sangapura	12.714	76.640
+Sangarasettihalli	12.510	76.155
+Sangarashettahalli	12.510	76.156
+Sangatavalli	12.918	76.323
+Sanjivanagara	12.168	76.377
+Sanjivapura	12.633	76.643
+Sankahalli	12.541	76.649
+Sankalapura	12.978	76.103
+Sankanahalli	12.593	76.313
+Sankanahalli	12.782	76.209
+Sankanahalli	12.804	76.727
+Sankaranahalli	12.944	76.063
+Sankenapura	12.973	76.933
+Sankhanupura	12.973	76.934
+Sankshihalli	12.776	76.494
+Sanna Hole	12.143	76.072
+Sannahalli	12.129	76.805
+Sannakki Koppal	12.353	76.930
+Sannamalapura	12.131	76.794
+Sannegowdara Koppalu	12.261	76.324
+Sannena Halli	12.349	76.259
+Sannenahalli	12.349	76.259
+Sannenahalli	12.856	76.513
+Sannenahalli	12.913	76.300
+Santapura Hadi	12.015	76.079
+Sante Bachahalli	12.811	76.583
+Sante Kasalgere	12.480	76.890
+Sante Kesalagere	12.480	76.890
+Santebachahalli	12.810	76.583
+Santemarahalli	12.045	76.981
+Santemaruru	12.731	76.115
+Santhe Kere Kodi	12.233	76.353
+Santhe Pete	12.999	76.094
+Santhipura	12.198	76.352
+Sanyasipur	12.383	76.122
+Sanyasipura	12.383	76.122
+Sanyasipura	12.474	76.396
+Sappayyanapura	12.003	76.937
+Sappenahalli	12.958	76.442
+Sappinapura	12.003	76.937
+Saragur	12.558	76.183
+Saragur	12.612	76.036
+Saraguru	12.146	76.753
+Saraguru	12.256	76.502
+Saraguru	12.559	76.183
+Saraguru	12.612	76.038
+Sarahalli	12.749	76.529
+Sarangi	12.732	76.527
+Sarasvatipuram	12.301	76.630
+Sarati Hole	12.042	76.253
+Saravanahalli	12.362	76.383
+Sargur	12.000	76.396
+Sargur	12.257	76.502
+Sarimegakoppalu	12.834	76.753
+Sarimegalakoppal	12.834	76.754
+Sasalpura	12.869	76.369
+Sasalu	12.802	76.449
+Satagahalli	12.330	76.707
+Satagalakoppal	12.942	76.025
+Satagalli	12.331	76.707
+Satanhalli	12.844	76.216
+Satanur	12.558	76.899
+Satanuru	12.557	76.900
+Satenahalli	12.826	76.624
+Satenahalli	12.940	76.140
+Satenahalli	12.948	76.432
+Satgehundi	12.025	76.278
+Sathalli	12.870	76.018
+Sathenahalli	12.940	76.140
+Satigrama	12.440	76.433
+Sattigarahalli	12.845	76.112
+Sattigarahalli Koppalu	12.853	76.112
+Sattigehundi	12.025	76.278
+Sattihalli	12.948	76.142
+Satyagal	12.307	76.138
+Satyagala	12.307	76.138
+Saudenahalli	12.623	76.811
+Sautanahalli	12.450	76.441
+Savakarahundi	12.312	76.567
+Savantanahalli	12.952	76.156
+Savanthanahalli	12.952	76.156
+Savudenahalli	12.623	76.811
+Savve	12.130	76.344
+Sayappanahalli	12.472	76.520
+Sayappanahalli	12.504	76.525
+Senapathihalli	12.309	76.865
+Senapatihalli	12.309	76.864
+Seringapatam	12.423	76.685
+Seringapatam Parade Ground Ruins	12.426	76.682
+Settahalli	12.761	76.744
+Setteppan Koppal	12.445	76.197
+Settigaudanahalli	12.920	76.308
+Settihalli	12.042	76.515
+Settihalli	12.383	76.204
+Settihalli	12.434	76.161
+Settihalli	12.476	76.988
+Settihalli	12.518	76.529
+Settihalli	12.556	76.501
+Settihalli	12.609	76.651
+Settihalli	12.615	76.683
+Settihalli	12.807	76.896
+Settinayakanahalli	12.284	76.533
+Settinayakanakoppal	12.705	76.527
+Settipura	12.889	76.949
+Setuvai	12.427	76.693
+Shabir Nagar	12.314	76.300
+Shambhunahalli	12.496	76.649
+Shambhunahalli	12.602	76.852
+Shambhunahalli	12.638	76.707
+Shambhunathapura	12.777	76.046
+Shambudevanapura	12.199	76.996
+Shanavinakuppe	12.749	76.105
+Shanbhoganahalli	12.599	76.243
+Shanbhoganahalli	12.720	76.800
+Shanbhoganahalli	12.727	76.097
+Shanbhoganahalli	12.733	76.708
+Shanbhoganahalli	12.799	76.014
+Shanbhoganahalli	12.916	76.919
+Shanbhoganhalli	12.792	76.673
+Shankahalli	12.111	76.456
+Shankahalli	12.281	76.446
+Shankaranahalli	12.944	76.064
+Shankaregowdana Koppalu	12.405	76.363
+Shanthi Pura	12.184	76.402
+Shantigrama	12.983	76.217
+Shantipura	12.104	76.326
+Shanubhoganahalli	12.358	76.401
+Sharada Public School	12.286	76.597
+Shegavalu	12.595	76.203
+Shennapura	12.707	76.748
+Shereyuru	12.382	76.395
+Shettahalli	12.041	76.515
+Shettahalli	12.223	76.165
+Shettahalli	12.476	76.987
+Shettahalli	12.762	76.743
+Shettahalli	12.807	76.896
+Shettigaudanahalli	12.920	76.308
+Shettihalli	12.383	76.204
+Shettihalli	12.433	76.161
+Shettihalli	12.754	76.456
+Shettihalli	12.909	76.426
+Shettihalli	12.948	76.142
+Shettinayakanahalli	12.271	76.490
+Shettinayakanahalli	12.284	76.533
+Shettipura	12.889	76.949
+Shettyhalli	12.885	76.020
+Shidlahalli	12.628	76.174
+Shigodu	12.598	76.024
+Shigur	12.423	76.109
+Shigur Koppal	12.426	76.105
+Shiguru	12.423	76.108
+Shilanere	12.629	76.559
+Shilpapura	12.881	76.850
+Shimsha River	12.300	76.233
+Shindenahalli	12.233	76.477
+Shinganahalli	12.602	76.373
+Shingapura	12.669	76.593
+Shingatagere	12.494	76.976
+Shirabillenahalli	12.648	76.577
+Shiradanahalli	12.609	76.099
+Shiramahalli	12.038	76.344
+Shiramalli	12.090	76.576
+Shirangala	12.567	76.002
+Shirenahalli	12.403	76.294
+Shivalli	12.586	76.823
+Shivanahalli	12.851	76.692
+Shivapura	12.659	76.553
+Shivapura	12.738	76.883
+Shivapura	12.892	76.480
+Shivara	12.640	76.954
+Shivayyana Koppalu	12.865	76.133
+Shravanabelagola	12.858	76.487
+Shravananahalli	12.362	76.382
+Shravananahalli	12.726	76.353
+Shravaneri	12.873	76.425
+Shravanuru	12.741	76.328
+Shri Prasanna Krishna Swami Gudi	12.305	76.654
+Shri Shvethavaraha Swami Gudi	12.304	76.656
+Shriraghuramapura	12.692	76.689
+Shrirampura	12.490	76.306
+Shrirangapattana	12.423	76.684
+Shrirangapura	12.995	76.711
+Shyadanahalli	12.375	76.638
+Shyadanahalli	12.478	76.617
+Shyanboganahalli	12.727	76.096
+Shyanuboganahalli	12.720	76.800
+Shyarahalli	12.749	76.529
+Sibahalli	12.657	76.160
+Sidayyanahundi	12.007	76.634
+Siddagaudanakoppal	12.783	76.190
+Siddalahalli	12.628	76.173
+Siddalingapura	12.364	76.661
+Siddana Koppal	12.457	76.342
+Siddana Koppalu	12.456	76.343
+Siddanahundi	12.263	76.904
+Siddapur	12.124	76.228
+Siddapur	12.198	76.020
+Siddapur	12.495	76.764
+Siddapur	12.753	76.420
+Siddapur Hebhalla	12.085	76.347
+Siddapur Todu	12.020	76.100
+Siddapura	12.124	76.227
+Siddapura	12.454	76.326
+Siddapura	12.495	76.764
+Siddapura	12.613	76.014
+Siddapura	12.752	76.420
+Siddapura	12.831	76.030
+Siddaramana Hundi	12.214	76.814
+Siddaramanahundi	12.215	76.814
+Siddayanakoppal	12.518	76.836
+Siddayyana Koppalu	12.520	76.836
+Siddayyanahundi	12.007	76.634
+Siddegaudana Doddi	12.638	76.926
+Siddegaudanadoddi	12.636	76.926
+Siddegaudanakoppal	12.593	76.592
+Siddegaudanakoppal	12.629	76.776
+Sidlahosahalli	12.875	76.042
+Sigadikoppal	12.864	76.135
+Sigadkatte	12.399	76.233
+Sigahalli	12.328	76.512
+Sigalli Koppal	12.328	76.512
+Sigaranahalli	12.861	76.229
+Sigavalu	12.595	76.203
+Sigavalukoppal	12.600	76.222
+Sigehalli	12.941	76.766
+Sigodu	12.598	76.024
+Sigura	12.860	76.120
+Siguru	12.860	76.120
+Sihalli	12.159	76.974
+Sihalli	12.387	76.854
+Silanare	12.629	76.559
+Sindanhalli	12.208	76.178
+Sindenahalli	12.208	76.178
+Sindhaghatta	12.695	76.549
+Sindhavalli	12.198	76.635
+Sindhuvalli	12.053	76.687
+Sindhuvalli	12.197	76.635
+Sindhuvallipura	12.031	76.675
+Sindughatta	12.695	76.549
+Singamaranahalli	12.195	76.433
+Singana Moranahalli	12.196	76.434
+Singanahalli	12.388	76.411
+Singanahalli	12.601	76.380
+Singanahalli	12.738	76.504
+Singanakuppe	12.644	76.265
+Singanapura	12.001	76.977
+Singanpur	12.000	76.977
+Singapatna	12.954	76.091
+Singapattana	12.957	76.086
+Singapura	12.628	76.614
+Singapura	12.669	76.592
+Singapura	12.714	76.640
+Singapura	12.800	76.539
+Singapura	12.819	76.331
+Singaripura	12.067	76.727
+Singenahalli	12.989	76.344
+Singonahalli	12.981	76.914
+Singonahalli Agrahara	12.991	76.917
+Singrigaudana Koppalu	12.606	76.664
+Singrikoppal	12.826	76.727
+Sinsegaudanahalli	12.606	76.664
+Siradanahalli	12.608	76.099
+Siramahalli	12.038	76.344
+Siramahallihundi	12.035	76.344
+Siranahalli	12.604	76.678
+Siranahundi	12.043	76.303
+Sirangala	12.567	76.002
+Sirapapura	12.880	76.850
+Sirenahalli	12.403	76.294
+Siriuru	12.382	76.394
+Sitapura	12.443	76.612
+Sittigarehalli	12.845	76.113
+Sittigarehallikoppal	12.853	76.112
+Sivagaderapura	12.292	76.969
+Sivahalli	12.588	76.822
+Sivahallikoppal	12.602	76.823
+Sivanahalli	12.851	76.692
+Sivanahalli	12.933	76.859
+Sivapur	12.892	76.480
+Sivapura	12.659	76.552
+Sivapura	12.738	76.883
+Sivapura	12.886	76.263
+Sivara	12.641	76.954
+Sogahalli	12.006	76.282
+Sollapura	12.136	76.226
+Sollepur	12.136	76.226
+Sollepura	12.602	76.987
+Sollepura	12.765	76.443
+Somalapura	12.934	76.445
+Somanahalli	12.321	76.341
+Somanahalli	12.474	76.227
+Somanahalli	12.560	76.431
+Somanahalli	12.653	76.201
+Somanahalli	12.715	76.688
+Somanahalli	12.716	76.073
+Somanahalli	12.746	76.876
+Somanahalli	12.750	76.943
+Somanahalli	12.791	76.592
+Somanahalli	12.805	76.323
+Somanahalli Koppal	12.482	76.233
+Somanathanahalli	12.931	76.309
+Somanathapura	12.276	76.883
+Somanathapura	12.578	76.448
+Somarathopura	12.578	76.447
+Somenahalli	12.559	76.430
+Somenahalli	12.661	76.208
+Somenahalli	12.791	76.592
+Somerahalli	12.653	76.202
+Someshvarapura	12.207	76.698
+Somlapura	12.945	76.450
+Somnathpur	12.230	76.181
+Somnathpur	12.276	76.883
+Somnathpur	12.777	76.048
+Sompura	12.557	76.114
+Somvara	12.815	76.022
+Somvarapet	12.446	76.672
+Somvarapete	12.618	76.631
+Sonahalli	12.093	76.293
+Sonahalli	12.129	76.805
+Sonahalli	12.190	76.416
+Sondekoppa	12.923	76.950
+Sorehalli	12.888	76.513
+Sorekaipura	12.928	76.565
+Sosale	12.238	76.912
+Sote Abbur Halla	12.572	76.018
+Sottayyanahundi	12.125	76.839
+Sravana Belgola	12.857	76.489
+Sravana Temple	12.370	76.488
+Sravanahalli	12.726	76.353
+Sravaneri	12.872	76.424
+Sravanur	12.741	76.329
+Srimangaia	12.008	76.009
+Srinivasapura	12.851	76.351
+Srinivasapura Agrahara	12.430	76.711
+Srinivaspur Agrahara	12.430	76.711
+Sriramanahalli	12.745	76.652
+Sriramanahalli	12.787	76.753
+Sriramapura	12.270	76.624
+Srirampura	12.255	76.622
+Srirangapatna	12.423	76.685
+Srirangapura	12.996	76.711
+St. Philomenas Church	12.312	76.658
+Subalur	12.349	76.991
+Subbagaudanakoppal	12.581	76.641
+Subbarayankoppal	12.867	76.612
+Subrayar Koppal	12.441	76.068
+Sugganahalli	12.326	76.752
+Sugganahalli	12.577	76.356
+Sugganahalli	12.816	76.992
+Sugganahalli	12.831	76.463
+Sujjalugadde	12.127	76.095
+Sujjaluru	12.160	76.876
+Sujjaluru	12.349	76.990
+Sukhadhare	12.780	76.652
+Sulagod	12.858	76.004
+Sulagodu	12.308	76.039
+Sulepura	12.207	76.697
+Sulgod	12.308	76.040
+Sulugodu	12.857	76.004
+Sunagahalli	12.510	76.956
+Sunaganahalli	12.761	76.875
+Sundahalli	12.502	76.520
+Sundahalli	12.507	76.833
+Sundahalli	12.870	76.516
+Sundavalu	12.366	76.136
+Sundval	12.365	76.136
+Sunkathonur	12.575	76.719
+Sunkatonnuru	12.573	76.720
+Sunnakallu Hosur	12.794	76.277
+Sunnakallu Hosuru	12.794	76.281
+Sunnakanakoppal	12.564	76.771
+Sunnakoppal	12.579	76.640
+Suragahalli	12.515	76.085
+Suragalli	12.515	76.085
+Surahalli	12.030	76.616
+Suranahalli	12.789	76.255
+Suranahalli	12.947	76.739
+Suthur	12.170	76.797
+Sutturu	12.167	76.797
+Syabalu	12.549	76.300
+Syadanahalli	12.478	76.618
+Tadagavadi	12.442	76.830
+Tagadur	12.585	76.551
+Tagarapura	12.119	76.996
+Tagarapuram	12.119	76.996
+Taggahalli	12.724	76.986
+Talashasana	12.491	76.731
+Talekere	12.705	76.647
+Talemaledoddi	12.639	76.908
+Talemele Doddi	12.639	76.910
+Taluru	12.195	76.608
+Tamadipura	12.272	76.907
+Tamaganahalli	12.881	76.010
+Tamagonahalli	12.880	76.010
+Tammadahalli	12.330	76.257
+Tammadahalli	12.469	76.197
+Tammadhali Koppal	12.460	76.196
+Tammadhalli	12.469	76.197
+Tammadhalli Koppal	12.472	76.187
+Tammadipura	12.273	76.911
+Tammannagaudanakoppal	12.968	76.092
+Tanasi Koppal	12.300	76.619
+Tandalu	12.370	76.342
+Tandasanahalli	12.526	76.852
+Tandasanahalli	12.803	76.952
+Tandavapura	12.168	76.678
+Tandre	12.556	76.172
+Tandre	12.602	76.267
+Tandyadahundi	12.170	76.679
+Tangalagere	12.680	76.889
+Tanniru Halla	12.996	76.081
+Taradele	12.000	76.722
+Taraganahalli	12.070	76.518
+Taraka	12.032	76.263
+Taraka	12.117	76.065
+Taraka River	12.086	76.385
+Taramanakatte	12.769	76.925
+Taranagere	12.689	76.845
+Taranigere	12.689	76.845
+Tarankatte	12.769	76.925
+Tarikal	12.478	76.049
+Tarikallu	12.478	76.048
+Tarikere	12.757	76.961
+Taripur	12.370	76.761
+Taripura	12.370	76.761
+Tatanahalli	12.328	76.124
+Tatanahalli	12.710	76.251
+Tatanhalli	12.329	76.124
+Tattahalli	12.812	76.809
+Tattavalu	12.639	76.129
+Tattekere	12.286	76.238
+Tattekere	12.755	76.024
+Tattekere	12.771	76.662
+Tattekere	12.808	76.276
+Tattekere	12.975	76.078
+Tattekere	12.996	76.842
+Taure Kere	12.225	76.121
+Tavanandi	12.873	76.229
+Tavaragere	12.526	76.909
+Tavare Kere	12.131	76.119
+Tavarekere	12.712	76.843
+Tavarekere	12.821	76.987
+Tavarekere	12.962	76.463
+Tavarekere	12.970	76.749
+Tayuru	12.209	76.837
+Teganahalli	12.710	76.477
+Tejigere	12.876	76.324
+Tejur	12.690	76.248
+Tejur	12.732	76.050
+Tejuru	12.679	76.247
+Tejuru	12.732	76.049
+Tejuru Mayagaudanahalli	12.690	76.247
+Telaganakuppe	12.390	76.069
+Telgankuppe	12.390	76.070
+Telgin Kuppe	12.483	76.200
+Tellanuru	12.105	76.971
+Tendakere	12.594	76.557
+Tendekere	12.594	76.557
+Tenginabhaga	12.719	76.751
+Tenginaghatta	12.754	76.396
+Tengingatta	12.747	76.392
+Tenkala Koppal	12.381	76.445
+Tenkalakoppalu	12.381	76.446
+Tenkanahalli	12.956	76.282
+Tenkanahalli	12.977	76.460
+Tenkanahallli	12.977	76.461
+Teppasandra	12.988	76.997
+Teranya	12.898	76.226
+Ternenahalli	12.628	76.433
+Tevadahalli	12.794	76.296
+Thagaduru	12.095	76.808
+Thaggahalli	12.487	76.936
+Thalur	12.195	76.608
+Thammanerala Kaval	12.188	76.796
+Tharaganahalli	12.070	76.518
+Thari Kallu	12.228	76.357
+Thattekere	12.771	76.662
+Thayagattur	12.822	76.087
+Thayur	12.209	76.837
+The Breach	12.425	76.675
+The Lalitha Mahal Palace	12.298	76.691
+The Largest Tyre of India	12.313	76.652
+Theganahalli	12.710	76.477
+Thelanuru	12.105	76.971
+Thenginaghatta	12.753	76.396
+Thenkalakoppal	12.309	76.357
+Thibbanahalli	12.810	76.885
+Thigolanahalli	12.999	76.701
+Thimmanahalli	12.906	76.136
+Thimmanahalli	12.931	76.007
+Thimmanahalli	12.983	76.033
+Thippanahalli	12.838	76.004
+Thippuru	12.276	76.390
+Thiraganahalli	12.754	76.624
+Thirunenahalli	12.627	76.434
+Thitnahosahalli	12.950	76.680
+Thogaduru	12.096	76.808
+Tholasi	12.797	76.429
+Thoramavu	12.128	76.707
+Thoravalli	12.023	76.932
+Thoravalli	12.027	76.391
+Thoravalli Mole	12.022	76.921
+Thorena Katur	12.184	76.575
+Thoti	12.984	76.552
+Thukkadi Madayyanahundi	12.236	76.711
+Thuppadamadu	12.840	76.727
+Thuraganuru	12.385	76.899
+Tibbanahalli	12.574	76.793
+Tibbanahalli	12.811	76.885
+Tigalanahalli	12.999	76.702
+Tikegondana Koppal	12.405	76.789
+Tilya	12.570	76.668
+Timakapura	12.326	76.070
+Timkapur	12.326	76.070
+Timmalapura	12.968	76.798
+Timmalapura	12.970	76.617
+Timmalapura	12.998	76.315
+Timmanahosuru	12.455	76.934
+Timmanakoppal	12.501	76.737
+Timmegaudanapalya	12.970	76.946
+Tippalapura	12.342	76.262
+Tippana Koppal	12.300	76.890
+Tippapura	12.341	76.263
+Tippapura	12.655	76.737
+Tippur	12.276	76.391
+Tippur	12.493	76.420
+Tippur	12.983	76.902
+Tippuru	12.492	76.420
+Tippuru	12.983	76.901
+Tipus Tomb	12.410	76.714
+Tirmalpur	12.425	76.025
+Tiruganahalli	12.755	76.624
+Tirumakudal	12.223	76.908
+Tirumakudal Narsipur	12.212	76.902
+Tirumakudalu Narasipura	12.213	76.903
+Tirumalapur	12.559	76.627
+Tirumalapura	12.425	76.024
+Tirumalapura	12.504	76.722
+Tirumalapura	12.560	76.627
+Tirumalapura	12.699	76.821
+Tirumalapura	12.790	76.267
+Tirumalasagara Chattra	12.550	76.672
+Titimati	12.225	76.004
+Tittana Hosahalli	12.950	76.681
+Tivadahalli	12.795	76.298
+Tolali	12.855	76.758
+Tolasandra	12.938	76.750
+Tolasi	12.798	76.429
+Tondahalli	12.997	76.657
+Tondalu	12.370	76.342
+Tonnur	12.556	76.642
+Tonnuru	12.556	76.642
+Toravalli	12.023	76.933
+Toravalli	12.027	76.391
+Toravalli	12.091	76.349
+Toravalli Mole	12.023	76.921
+Tore Mallanayakanahalli	12.879	76.876
+Torehalli	12.912	76.905
+Toremallanayakanahalli	12.879	76.876
+Toremavu	12.129	76.707
+Tothalli	12.260	76.441
+Tottavadi	12.179	76.970
+Triveni Circle	12.320	76.691
+Triveni Samgama	12.408	76.721
+Tubakere	12.572	76.961
+Tubinakere	12.495	76.794
+Tubinakere	12.832	76.865
+Tubinakere	12.939	76.915
+Tubinakere	12.948	76.596
+Tulasikomari	12.910	76.858
+Tulasikoppalu	12.358	76.393
+Tulsi Koppal	12.358	76.393
+Tumbakere	12.580	76.954
+Tumbala	12.274	76.857
+Tumbasoge	12.027	76.385
+Tumnerale	12.193	76.797
+Tumneralekaval	12.188	76.796
+Tunduhebbalu	12.245	76.136
+Tunga	12.393	76.135
+Tunga	12.465	76.134
+Tunga Koppal	12.390	76.145
+Tunga Koppal	12.457	76.135
+Tuppadamadu	12.840	76.727
+Turaganahalli	12.934	76.004
+Turaganuru	12.385	76.899
+Turubanahalli	12.905	76.615
+Turuganahalli	12.934	76.005
+Tyagaturu	12.822	76.087
+Tyapenahalli	12.880	76.728
+Tyavalli	12.983	76.184
+Tyavihalli	12.984	76.183
+Uchanahalli	12.653	76.512
+Uchelchannandoddi	12.692	76.977
+Udayagiri	12.325	76.675
+Udburu	12.216	76.597
+Uddinaborekavalu	12.736	76.358
+Uddinamallana Hosuru	12.799	76.403
+Uddur	12.279	76.357
+Uddur	12.737	76.169
+Udduru	12.215	76.596
+Udduru	12.280	76.356
+Udduru	12.737	76.169
+Udduru Hosahalli	12.727	76.166
+Udevepur	12.233	76.122
+Uduvare	12.837	76.079
+Uduvepura	12.233	76.122
+Uganeya	12.023	76.506
+Uginahalli	12.799	76.387
+Ukkalagere	12.286	76.912
+Ulikala	12.805	76.031
+Ulikalakoppal	12.801	76.028
+Ulivala	12.799	76.039
+Ulivala	12.842	76.336
+Ullaganganahalli	12.732	76.733
+Ullenahalli	12.619	76.042
+Ullikoppal	12.779	76.027
+Ullikoppal	12.996	76.244
+Ulpe Todu	12.016	76.110
+Ummadahalli	12.560	76.930
+Ummattur	12.065	76.905
+Ummatturu	12.064	76.907
+Undavadi	12.371	76.365
+Undavadi	12.405	76.557
+Ungara	12.814	76.958
+Ungra	12.814	76.959
+Unnenahalli	12.835	76.276
+Unninahalli	12.835	76.275
+Upanahalli	12.983	76.317
+Upinahalli	12.968	76.340
+Uppahalli	12.973	76.041
+Uppalagere Koppal	12.292	76.993
+Uppaligarahundi	12.139	76.713
+Uppar Koppal	12.342	76.155
+Upparahalli	12.730	76.974
+Upparahalli	12.837	76.759
+Upparahosahalli	12.986	76.193
+Upparakanahalli	12.650	76.853
+Upparakoppal	12.550	76.809
+Upparakoppalu	12.613	76.094
+Uppenahalli	12.081	76.692
+Uppinahalli	12.080	76.692
+Urumara Kasalagere	12.474	76.805
+Urumundma Hosahalli	12.861	76.052
+Uttanahalli	12.247	76.827
+Uttanahalli	12.257	76.686
+Uttenahalli	12.268	76.125
+Uttenahalli	12.851	76.471
+Uttenhalli	12.268	76.125
+Uygonahalli	12.675	76.536
+Uyigaudanahalli	12.310	76.345
+Uyigonahalli	12.675	76.536
+Uyigondanahalli	12.203	76.334
+Uyigondanahalli	12.311	76.345
+Uyigondanahalli Koppalu	12.304	76.428
+Vadavanahosahalli	12.629	76.064
+Vaddambalu	12.251	76.219
+Vaddara Koppalu	12.333	76.912
+Vaddaragudi	12.107	76.336
+Vaddarahalli	12.373	76.466
+Vaddarahalli	12.427	76.451
+Vaddarahalli	12.480	76.178
+Vaddarahalli	12.518	76.632
+Vaddarahalli	12.589	76.101
+Vaddarahalli	12.688	76.141
+Vaddarahalli	12.689	76.422
+Vaddarahalli	12.725	76.810
+Vaddarahalli	12.729	76.698
+Vaddarahalli	12.781	76.428
+Vaddarahalli	12.806	76.059
+Vaddarahalli	12.841	76.437
+Vaddarahalli	12.860	76.295
+Vaddarahalli	12.975	76.401
+Vaddarahalli	12.984	76.750
+Vaddarahundi	12.006	76.845
+Vaddarahundi	12.197	76.850
+Vaddarapalya	12.131	76.457
+Vaddarhalli	12.478	76.179
+Vaddarhoshalli	12.464	76.051
+Vaddrapalya	12.421	76.119
+Vaddrapalya	12.477	76.138
+Vadeera Hosaalli	12.284	76.442
+Vadera Hosahalli	12.464	76.051
+Vaderahalli	12.946	76.811
+Vadesamudra	12.555	76.746
+Vadivanadahosahalli	12.629	76.065
+Vadiyandahalli	12.409	76.798
+Vadlimanuganahalli	12.309	76.162
+Vadlimanuganhalli	12.309	76.162
+Vadrapalya	12.373	76.073
+Vagarahalli	12.967	76.303
+Vajamangala	12.291	76.736
+Valageramenasa	12.694	76.518
+Valagere	12.073	76.610
+Valagere Devarahalli	12.613	76.625
+Valagere Somanahalli	12.934	76.445
+Valagerepura	12.845	76.926
+Valagerepura	12.925	76.770
+Valalekattekoppalu	12.540	76.550
+Valamballi Halla	12.031	76.079
+Valambige	12.815	76.355
+Vani Vilas	12.299	76.650
+Vanivilasa Puram	12.328	76.633
+Varadalapura	12.852	76.090
+Varahalli	12.076	76.804
+Varahanatha Kallahalli	12.530	76.462
+Varahasandra	12.975	76.698
+Varakodu	12.287	76.766
+Varanchi	12.215	76.302
+Varuna	12.267	76.744
+Vasantapura	12.678	76.588
+Vatalu	12.156	76.887
+Vatalupura	12.148	76.895
+Venkatapura	12.946	76.274
+Venkategaudan Koppal	12.385	76.155
+Vijapur	12.767	76.018
+Vijapura	12.764	76.034
+Vijayanagara	12.318	76.593
+Vindhyagiri	12.854	76.485
+Vinobha Colony	12.272	76.311
+Viradevanapura	12.078	76.735
+Viradevara Gudi	12.774	76.898
+Virajipura	12.415	76.937
+Viranahosahalli	12.182	76.209
+Viranhoshalli	12.182	76.209
+Virappadevarahundi	12.245	76.918
+Virappanahalli	12.930	76.065
+Virarajapura	12.415	76.938
+Virasandra	12.889	76.787
+Viredevanapura	12.078	76.734
+Viregaudanahundi	12.085	76.741
+Vishwakarma K	12.194	76.315
+Vithalapura	12.575	76.474
+Vitlapura	12.575	76.474
+Voddambal	12.251	76.219
+Vonti Koppal	12.322	76.632
+Vuduveru	12.837	76.079
+Vyasarajapura	12.257	76.906
+Woddagavanahalli	12.692	76.193
+Woddar Hosahalli	12.284	76.441
+Woddar Koppal	12.477	76.252
+Woddaraballakere	12.672	76.931
+Woddaragudi	12.619	76.381
+Woddarahalli	12.170	76.643
+Woddarahalli	12.518	76.632
+Woddarahalli	12.589	76.101
+Woddarahalli	12.688	76.141
+Woddarahalli	12.689	76.422
+Woddarahalli	12.725	76.810
+Woddarahalli	12.729	76.698
+Woddarahalli	12.739	76.916
+Woddarahalli	12.781	76.428
+Woddarahalli	12.806	76.059
+Woddarahalli	12.826	76.614
+Woddarahalli	12.841	76.437
+Woddarahalli	12.858	76.293
+Woddarahalli	12.862	76.957
+Woddarahalli	12.975	76.401
+Woddarahalli	12.984	76.749
+Woddarahallikoppal	12.543	76.824
+Woddarapalya	12.822	76.190
+Woddarapura	12.927	76.750
+Woddargudi	12.107	76.335
+Woddarhalli	12.309	76.686
+Woddarhalli	12.373	76.466
+Woddarhalli	12.427	76.451
+Woddarhundi	12.006	76.845
+Woddarhundi	12.139	76.475
+Woddarhundi	12.196	76.850
+Woddarkoppal	12.982	76.208
+Woddarpalya	12.096	76.666
+Woddarpalya	12.123	76.458
+Woddarpalya	12.264	76.641
+Woddarpalya	12.270	76.604
+Woddarpalya	12.279	76.794
+Woddarpalya	12.462	76.664
+Wolahere	12.073	76.610
+Yachanahalli	12.399	76.898
+Yachanahalli	12.926	76.920
+Yachanakuppe	12.619	76.157
+Yachegundlu	12.056	76.640
+Yachenahalli	12.399	76.898
+Yachenahalli	12.883	76.386
+Yadadore	12.248	76.884
+Yadaganahalli	12.466	76.969
+Yadahalli	12.023	76.539
+Yadahalli	12.247	76.592
+Yadahalli	12.361	76.889
+Yadahalli	12.423	76.501
+Yadahalli	12.610	76.475
+Yadakola	12.200	76.818
+Yadani	12.810	76.048
+Yadavagiri	12.328	76.639
+Yadavagiri	12.663	76.652
+Yadavanahalli	12.791	76.953
+Yadavanahalli	12.922	76.860
+Yadavani	12.816	76.944
+Yadavanne	12.817	76.944
+Yadegaudanahalli	12.657	76.314
+Yadiyur	12.971	76.863
+Yadur	12.985	76.009
+Yaduru	12.985	76.010
+Yagachaguppe	12.559	76.469
+Yagachi River	12.866	76.024
+Yagadhakuppe	12.560	76.469
+Yagati	12.729	76.147
+Yagatihalli	12.890	76.798
+Yagatihallikoppal	12.891	76.793
+Yalachahalli	12.386	76.522
+Yalachana Halli	12.194	76.409
+Yalachikere	12.979	76.771
+Yaladahalli	12.585	76.065
+Yaladahalli	12.769	76.518
+Yaladahalli	12.795	76.460
+Yaladahalli	12.953	76.743
+Yaladanalli	12.953	76.743
+Yalagatavalli	12.708	76.141
+Yalakkuru	12.030	76.950
+Yalamatturu	12.017	76.343
+Yalanahalli	12.974	76.596
+Yalejagahalli	12.729	76.221
+Yalekoppa	12.979	76.771
+Yaliyur	12.507	76.815
+Yaliyuru	12.507	76.814
+Yaliyuru	12.990	76.332
+Yallenahalli	12.567	76.245
+Yallenahalli	12.721	76.111
+Yamagumba	12.358	76.232
+Yamakara Koppal	12.470	76.717
+Yamgumba	12.358	76.231
+Yandahalli	12.266	76.716
+Yaraganahalli	12.185	76.883
+Yaraganahalli	12.309	76.697
+Yaraganahalli	12.481	76.503
+Yaraganahallil	12.184	76.883
+Yarahalli	12.069	76.357
+Yarahalli	12.516	76.823
+Yarahalli	12.533	76.960
+Yarakuntehundi	12.367	76.792
+Yaramanuganahalli	12.529	76.142
+Yaregaudanahalli	12.602	76.644
+Yarehalli	12.911	76.132
+Yarekoppal	12.802	76.494
+Yashodhara Pura	12.313	76.253
+Yattagadahalli	12.515	76.917
+Yattinakatte	12.998	76.040
+Yechchagahalli	12.160	76.655
+Yedaganahalli	12.466	76.969
+Yedahalli	12.247	76.592
+Yedahalli	12.361	76.886
+Yedahalli	12.430	76.506
+Yedahalli	12.610	76.475
+Yedatore	12.465	76.394
+Yedaturu	12.138	76.304
+Yedegondanahalli	12.656	76.315
+Yedeyur	12.013	76.969
+Yedmuri Falls	12.416	76.594
+Yelachagere	12.017	76.657
+Yelachodi	12.321	76.461
+Yeladahalli	12.584	76.065
+Yeladahalli	12.796	76.460
+Yeladahalli	12.837	76.380
+Yelagatavalli	12.708	76.141
+Yelahalli	12.056	76.526
+Yelamutturu	12.018	76.343
+Yelasapura	12.816	76.207
+Yele Muddanahalli	12.573	76.307
+Yelechakanahalli	12.504	76.793
+Yelehundi	12.118	76.232
+Yelekere	12.468	76.642
+Yeletotadakoppal	12.730	76.917
+Yeliyur	12.990	76.332
+Yellukuru	12.030	76.950
+Yeluhundi	12.170	76.280
+Yemmekatte Koppal	12.485	76.141
+Yenne Hole	12.152	76.723
+Yennehole Koppal	12.432	76.648
+Yenneholerangan Betta	12.786	76.270
+Yeradubadali Halla	12.012	76.160
+Yettagadahalli	12.515	76.918
+Yuvarajas Palace	12.312	76.681

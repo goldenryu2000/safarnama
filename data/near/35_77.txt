@@ -1,0 +1,51 @@
+Apsarasas III	35.556	77.128
+Apsarasas Kangri I	35.536	77.170
+Chong Kumdan Ri I	35.195	77.585
+Chong Kumdan Ri II	35.198	77.539
+Chong Kundam Kangri II	35.195	77.539
+Chongtash	35.057	77.862
+Chongtash camp	35.050	77.889
+Chumikchan	35.098	77.297
+Crane	35.168	77.087
+Daulat Beg Oldi	35.391	77.921
+Dzomsa Col	35.369	77.464
+Gapshan	35.312	77.759
+Gompa	35.056	77.311
+Gonbo	35.030	77.346
+Gyong Kangri	35.136	77.066
+Gyong La	35.174	77.070
+Karakoram Pass	35.513	77.823
+Kumdan Group	35.194	77.538
+La Yongma Ri	35.027	77.148
+Lakshmi	35.463	77.176
+Lharimo	35.320	77.431
+Lhayul	35.088	77.285
+Mahashrung	35.410	77.218
+Mamostong Kangri	35.142	77.577
+Murgo	35.041	77.937
+NJ9842	35.024	77.006
+Padmanabh	35.442	77.181
+Polu	35.414	77.914
+Qizil Langar	35.233	77.978
+Rimo I	35.355	77.368
+Rimo III	35.375	77.362
+Rimo IV	35.378	77.380
+Rimo Mustagh	35.274	77.437
+Samar Lungpa	35.547	77.958
+Saser Brangsa	35.051	77.787
+Saser La	35.037	77.731
+Saser Pass	35.042	77.737
+Shahi Kangri	35.171	77.829
+Shelkar Group	35.308	77.412
+Skyampoche Ri	35.078	77.636
+Skyangpoche	35.024	77.602
+South Terong Group	35.165	77.338
+Teram Kangri I	35.580	77.079
+Teram Kangri II	35.571	77.088
+Teram Kangri III	35.600	77.051
+Terong Kangri	35.399	77.314
+Thangman Kangri	35.148	77.621
+Tsamskangchan	35.191	77.219
+Tutyailak	35.033	77.695
+Warch	35.074	77.338
+Warshi	35.064	77.338

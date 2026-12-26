@@ -1,0 +1,563 @@
+Adhiyang	23.711	69.574
+Adhochhani	23.296	69.356
+Aiyar	23.576	69.208
+Ajapar (Mandvi)	23.130	69.414
+Ajarakhpur	23.233	69.796
+Akadna	23.404	69.405
+Akau	23.773	69.810
+Amarpur	23.317	69.051
+Ambara (Amara)	23.536	69.116
+Ambedham Nagar	23.391	69.726
+Anandpar	23.256	69.353
+Anandsar	23.311	69.358
+Anandsar (Bhuj)	23.226	69.426
+Andhau	23.716	69.865
+Andhau	23.767	69.839
+Angiya Mota	23.340	69.308
+Angiya Nana	23.304	69.286
+Aral Moti	23.452	69.294
+Aral Nani	23.428	69.305
+Arjunvas	23.421	69.682
+Asarani	23.069	69.369
+Ashram Chakar	23.116	69.747
+Babiya	23.019	69.619
+Badi (Palanpur)	23.449	69.586
+Bagpat	23.431	69.212
+Balachod Moti	23.231	69.185
+Balachod Nani	23.232	69.176
+Baladiya	23.098	69.611
+Balapar	23.302	69.067
+Bana	23.722	69.004
+Bandha Nana Mota	23.884	69.714
+Bandhara Mota	23.063	69.719
+Bandhara Nana	23.067	69.731
+Bandia	23.396	69.012
+Bandiya	23.397	69.011
+Bandiyara	23.426	69.009
+Banni	23.700	69.567
+Baukho (Odhejavalo)	23.313	69.593
+Baukho (Samavalo)	23.329	69.597
+Bebar	23.485	69.462
+Beed Gate	23.255	69.676
+Berachiya	23.220	69.063
+Berdo	23.401	69.908
+Beru	23.310	69.261
+Bhachunda	23.201	69.000
+Bhadli	23.318	69.415
+Bhadroi	23.141	69.933
+Bhagadio	23.653	69.246
+Bhagadio Mota	23.689	69.206
+Bhagadio Nanaa	23.635	69.406
+Bhaktinagar	23.250	69.556
+Bhalot	23.044	69.803
+Bhalot	23.442	69.829
+Bharapar	23.129	69.629
+Bharapar (Abdasa)	23.305	69.008
+Bharapar (Nakhatrana)	23.394	69.272
+Bharapur	23.129	69.630
+Bharasar	23.196	69.563
+Bhavanipar (Abdasa)	23.229	69.082
+Bheraiya	23.102	69.388
+Bherandiala	23.659	69.707
+Bhimpar	23.213	69.164
+Bhimsar	23.433	69.381
+Bhirandiyara	23.663	69.706
+Bhitara	23.154	69.191
+Bhitara Mota	23.778	69.445
+Bhitara Mota	23.826	69.241
+Bhojardo	23.593	69.816
+Bhojay	23.009	69.168
+Bhojraj	23.161	69.259
+Bhojraj Vandh	23.147	69.240
+Bhuj	23.247	69.668
+Bhuj (Haripar) (OG)	23.206	69.666
+Bhujiyo Hill	23.245	69.687
+Bhujodi	23.225	69.735
+Bhunjay Moti	23.454	69.024
+Bhunjay Nani	23.473	69.016
+Bhuvad	23.021	69.902
+Bibbar	23.486	69.462
+Biriari	23.196	69.014
+Biriari	23.196	69.142
+Bitta	23.268	69.039
+Boha	23.080	69.154
+Boladi	23.346	69.830
+Budadhro	23.274	69.045
+Chakar	23.094	69.747
+Chandiya	23.089	69.846
+Chandroda	23.010	69.856
+Chapreli	23.305	69.821
+Charakhada	23.466	69.239
+Charopdi Nani	23.207	69.229
+Chavadaka	23.129	69.166
+Chavadka	23.355	69.348
+Chiyasar	23.133	69.149
+Chubdak	23.171	69.885
+Chunadi	23.063	69.542
+Daban	23.345	69.089
+Daddhar Moti	23.714	69.842
+Daddhar Nani	23.697	69.812
+Dadhar Mota	23.711	69.842
+Dador	23.492	69.383
+Dagala	23.300	69.965
+Daha	23.100	69.170
+Dahinsara	23.092	69.519
+Daisara	23.092	69.520
+Danana	23.155	69.284
+Danda Bazaar	23.255	69.671
+Darashadi	23.074	69.414
+Dedhiya Nana-Mota	23.729	69.786
+Deshalpar	23.204	69.441
+Deshalpar (Nakhatrana)	23.461	69.167
+Devaliya	23.028	69.999
+Devisar	23.406	69.331
+Devpar	23.129	69.306
+Devpar (Nakhatrana)	23.293	69.340
+Devsar	23.379	69.321
+Dhamay	23.491	69.226
+Dhamay Navi	23.487	69.218
+Dhana Vara Vada	23.144	69.005
+Dhaneti	23.257	69.919
+Dhavda Mota	23.318	69.321
+Dhavda Nana	23.312	69.319
+Dhonsa	23.323	69.615
+Dhoravar	23.835	69.814
+Dhordo	23.758	69.511
+Dhori	23.433	69.752
+Dhrang	23.393	69.842
+Dhrobana	23.843	69.731
+Dhrobana	23.922	69.741
+Dhufi Moti	23.282	69.006
+Dhunai	23.057	69.494
+Dinara	23.894	69.737
+Dinara Nana	23.889	69.745
+Duja Vandh	23.158	69.021
+Duja Vandh	23.158	69.215
+Dujapar	23.132	69.341
+Dumado	23.850	69.726
+Dumra	23.042	69.043
+Durbargarh Gate	23.254	69.669
+Erandavali	23.869	69.702
+Fachariya	23.001	69.769
+Fajalvandh	23.870	69.819
+Fakirwari	23.210	69.625
+Filon	23.131	69.364
+Fotdi	23.217	69.490
+Fulay (Bhuj)	23.390	69.812
+Fulay (Nakhatrana)	23.529	69.303
+Fulay Attamru (Nakhatrana)	23.562	69.272
+Fulay Mota (Nakhatrana)	23.551	69.271
+Fulay Nana (Nakhatrana)	23.536	69.273
+Fulra Timbo	23.257	69.441
+Gadani	23.539	69.047
+Gadani Attamri	23.554	69.024
+Gadani Attamri	23.562	69.244
+Gadhsisa	23.102	69.342
+Gado	23.251	69.741
+Gajod	23.035	69.568
+Galpadar	23.290	69.765
+Gandher	23.165	69.861
+Gangon Ugamani	23.230	69.297
+Garani	23.537	69.048
+Ghadiado	23.680	69.602
+Godpar	23.117	69.544
+Godpar (Khavda)	23.788	69.774
+Godpar (Sarli)	23.110	69.509
+Godsar (Rakhal)	23.246	69.608
+Gorewali	23.753	69.510
+Gorewali	23.785	69.513
+Guru Safari Loadge	23.376	69.712
+Habay	23.352	69.854
+Hajapar	23.139	69.769
+Hajapar (Abdasa)	23.135	69.051
+Halapar	23.022	69.113
+Hamirpar	23.112	69.881
+Hamla	23.027	69.304
+Harijan Vas	23.672	69.714
+Haripar (Hirapar)	23.435	69.392
+Haripura (Nakhatrana)	23.463	69.513
+Haroda	23.668	69.013
+Harudi	23.148	69.774
+Hingania	23.160	69.164
+Hodka	23.664	69.597
+Jaday	23.309	69.209
+Jadodar	23.368	69.176
+Jadura	23.158	69.691
+Jalu	23.501	69.342
+Jambudi	23.123	69.758
+Jamthada	23.099	69.432
+Jara	23.712	69.019
+Jararwadi	23.675	69.575
+Jarjok	23.143	69.221
+Jatavira	23.457	69.258
+Java Vandh	23.280	69.183
+Jesarvandh	23.165	69.276
+Jesarvandh Paschim	23.161	69.258
+Jethasari	23.248	69.185
+Jhumkha	23.081	69.647
+Jhura	23.435	69.616
+Jikadi	23.336	69.807
+Jinday	23.360	69.328
+Jinjay	23.470	69.194
+Jiyapar	23.198	69.364
+Jodhapar Vandh	23.212	69.193
+Jodhari Vandh	23.132	69.195
+Jumara	23.673	69.077
+Juna	23.776	69.923
+Juna Kunariya	23.788	69.894
+Juna camp	23.439	69.680
+Junachay	23.626	69.025
+Junagiya	23.807	69.916
+Junagiya Purab	23.780	69.924
+Juni Kuran	23.944	69.754
+Juriya	23.435	69.616
+Juriya Purab	23.417	69.612
+Kadhvandh	23.404	69.727
+Kadiya Mota	23.383	69.135
+Kadiya Nana	23.384	69.150
+Kakadbhit	23.273	69.355
+Kalar Vandh	23.149	69.089
+Kali Talavdi	23.284	69.798
+Kalo Dungar	23.934	69.814
+Kalyanpar	23.231	69.593
+Kalyanpar (Nakhatrana)	23.254	69.421
+Kamaguna	23.372	69.560
+Kanaiyabe	23.282	69.987
+Kanajra	23.028	69.689
+Kanakpar	23.180	69.087
+Kanakpar Nana	23.173	69.131
+Kanderai	23.217	69.877
+Kandhay	23.272	69.141
+Kandhoka Vadi	23.173	69.189
+Kanpar (Bhuj)	23.242	69.444
+Karodiya Mota	23.056	69.105
+Karodiya Nana	23.054	69.126
+Kera	23.078	69.597
+Khambhara	23.107	69.941
+Khambhla	23.405	69.222
+Khanae	23.345	69.049
+Khanay	23.344	69.053
+Kharadiya	23.497	69.430
+Kharadiya Nana	23.486	69.428
+Khari	23.789	69.803
+Kharua	23.145	69.121
+Khatri Chowk	23.258	69.673
+Khavda	23.824	69.730
+Khedoi	23.063	69.919
+Khilna	23.318	69.535
+Khirsara (Nakhatrana)	23.458	69.054
+Khirsara (Nava)	23.192	69.315
+Khirsara (Vinjhan)	23.115	69.046
+Khojachora	23.026	69.435
+Khokhra	23.223	69.995
+Khombhadi	23.417	69.117
+Khombhadi Mota	23.411	69.112
+Khombhadi Nana	23.420	69.126
+Khombhdi Nani	23.421	69.126
+Kodki	23.242	69.557
+Kojachora	23.026	69.435
+Kotadi	23.047	69.183
+Kotay	23.391	69.786
+Kotaya	23.042	69.079
+Kotaya	23.422	69.786
+Kotda (Bhuj)	23.125	69.748
+Kotda Athamana	23.110	69.729
+Kotda Jadodar	23.376	69.199
+Kotda Roha	23.143	69.240
+Kotda Tharavada	23.338	69.420
+Kotda Ugamana	23.110	69.750
+Kotdi	23.047	69.182
+Kukma	23.217	69.778
+Kumbhariya	23.012	69.960
+Kunaria Nana Mota	23.397	69.721
+Kunariya Jam	23.828	69.886
+Kundanpar	23.091	69.594
+Kunria	23.403	69.727
+Kunria	23.826	69.888
+Kuran	23.963	69.767
+Kurbai	23.211	69.625
+Kuvathada	23.285	69.459
+Lakhadi	23.266	69.369
+Lakhiyarvira	23.380	69.345
+Lakhond	23.256	69.777
+Lakshmipur (Tara)	23.260	69.411
+Lakshmipur Bhunjay	23.435	69.003
+Ler	23.240	69.796
+Lifara	23.027	69.769
+Lions Nagar	23.235	69.728
+Lodai	23.395	69.890
+Lohariya Mota	23.099	69.868
+Lohariya Nana	23.092	69.885
+Loria	23.425	69.677
+Ludbay	23.606	69.160
+Ludiya	23.811	69.742
+Ludiya village	23.825	69.739
+Ludva	23.100	69.409
+Luna	23.713	69.251
+Luna	23.744	69.305
+Madhapar	23.240	69.708
+Madhapar (CT)	23.236	69.667
+Magwana	23.216	69.366
+Majal	23.236	69.406
+Makanpar	23.328	69.628
+Makda	23.107	69.246
+Makhiana	23.060	69.829
+Makhna	23.267	69.540
+Mamaymora	23.071	69.419
+Mamuara	23.280	69.871
+Mangvana	23.216	69.365
+Manjal	23.236	69.407
+Manjal (Mandvi)	23.032	69.304
+Mankuva (CT)	23.210	69.566
+Mankuwa	23.210	69.568
+Maringana	23.139	69.932
+Maru (Muru) Attamru	23.515	69.143
+Maru Muru	23.506	69.181
+Mathal	23.409	69.178
+Mathalapadar	23.212	69.397
+Mathda	23.046	69.874
+Mathda	23.455	69.874
+Mau Moti	23.105	69.290
+Mau Moti	23.147	69.290
+Mau Nani	23.104	69.294
+Mau Nani	23.143	69.294
+Medisar	23.407	69.494
+Meghpar	23.111	69.563
+Meghpar (Lakhpat)	23.628	69.008
+Meghpar Nana	23.099	69.564
+Mindhiara	23.835	69.873
+Mindiyala	23.058	69.961
+Mirjhapar	23.219	69.634
+Mirjhapar (CT)	23.217	69.632
+Misariyado	23.636	69.786
+Mithdi	23.655	69.486
+Miyani	23.127	69.060
+Mod Bhakhari	23.371	69.601
+Modsar	23.202	69.966
+Mokhana	23.299	69.997
+Moray	23.443	69.150
+Morgar (Nakhatrana)	23.250	69.340
+Morjar	23.320	69.364
+Mothala	23.211	69.133
+Nabhoi	23.142	69.397
+Nabhoi (Bhuj)	23.180	69.383
+Nadapa	23.319	69.906
+Nadapar	23.546	69.095
+Nagalpar (Nakhatrana)	23.338	69.271
+Nagalpar Moti	23.110	69.990
+Nagalpar Nani	23.107	69.997
+Nagar Chakla	23.252	69.670
+Nagiari	23.198	69.484
+Nagiyari	23.203	69.505
+Nagor	23.322	69.731
+Nagor (Abdasa)	23.167	69.001
+Nagrecha	23.021	69.214
+Nagviri	23.507	69.044
+Nakhatrana	23.350	69.265
+Nakhatrana Nana	23.338	69.251
+Nakhtarana	23.337	69.252
+Naliyeri Timbo	23.330	69.953
+Nanavada	23.142	69.028
+Nanavada	23.143	69.277
+Nandhra Mota	23.200	69.185
+Nandhra Nana	23.199	69.227
+Nangarecha	23.021	69.213
+Nangor	23.294	69.725
+Nara	23.653	69.118
+Naranpar (Abdasa)	23.091	69.062
+Naranpar (Nakhatrana)	23.256	69.263
+Naranpar Pasayati	23.118	69.591
+Naranpar Ravli	23.113	69.579
+Naredi	23.182	69.187
+Natharkui	23.318	69.464
+Nava Vas	23.233	69.712
+Netra	23.413	69.054
+Ningal	23.143	69.914
+Nirona	23.465	69.524
+Niruna	23.633	69.517
+Nokhaniya	23.389	69.692
+Notiyar Bhakhari	23.370	69.612
+Odhav Park	23.231	69.769
+Old Kotada	23.346	69.426
+Oriro	23.435	69.502
+Pachham Island	23.867	69.833
+Padhar	23.242	69.824
+Paiya	23.336	69.762
+Palara	23.310	69.686
+Palivad	23.252	69.366
+Pantiya	23.101	69.912
+Pat	23.344	69.008
+Payarko	23.275	69.487
+Pirvadi	23.291	69.531
+Piyoni	23.278	69.182
+Poladiya	23.062	69.232
+Punadi	23.012	69.462
+Purasar	23.294	69.725
+Pyaka	23.046	69.273
+Rajada	23.609	69.060
+Rajday	23.602	69.064
+Rajpar	23.093	69.372
+Rampar (Mandvi)	23.086	69.465
+Rampar Roha	23.268	69.214
+Ramwadi	23.220	69.477
+Ranara Mota	23.299	69.421
+Ranara Nana	23.300	69.391
+Rangaypadar	23.409	69.045
+Rann	23.830	69.521
+Rann Utsav	23.800	69.504
+Rasaliya	23.390	69.099
+Ratadiya (Bhuj)	23.850	69.777
+Ratadiya Mota (Bhuj)	23.849	69.779
+Ratadiya Mota (Nakhatrana)	23.495	69.125
+Ratadiya Nana	23.006	69.271
+Ratamiya	23.419	69.391
+Ratiya	23.263	69.616
+Ratnal	23.187	69.904
+Rava	23.205	69.038
+Ravapar Navavas	23.517	69.041
+Rawapur	23.516	69.041
+Raydhanjar	23.102	69.114
+Raydhanpar	23.300	69.746
+Reha	23.150	69.750
+Reha Mota	23.152	69.756
+Reha Nana	23.137	69.748
+Reladiya Manjal	23.085	69.082
+Reldi	23.212	69.703
+Reldi	23.669	69.729
+Reldi Moti	23.219	69.820
+Reldi Nani	23.222	69.832
+Roha	23.196	69.271
+Roha Taleti	23.197	69.271
+Rudramata	23.376	69.705
+SOS Childrens Village	23.233	69.750
+Sabhrai	23.013	69.112
+Sabhrai Moti	23.017	69.115
+Sabhrai Nani	23.013	69.112
+Sadau Rakhal	23.267	69.485
+Sadhara	23.753	69.861
+Saiyedpar	23.193	69.860
+Sakrai Timbo	23.122	69.796
+Saleman Vandh	23.103	69.025
+Saleman Vandh	23.115	69.172
+Samanda	23.315	69.149
+Samatra	23.191	69.498
+Samparda	23.156	69.968
+Sandalwood Villa	23.228	69.638
+Sangada Timbo	23.344	69.742
+Sangnara	23.306	69.276
+Sanjot Nagar	23.361	69.698
+Sanosara	23.209	69.230
+Sanosara (Bhuj)	23.109	69.698
+Sanyra	23.269	69.341
+Sapar Timbo	23.128	69.645
+Sapeda	23.154	69.967
+Sargu	23.755	69.732
+Sarguara	23.250	69.115
+Sarli	23.097	69.479
+Sarspar	23.349	69.694
+Sedata	23.142	69.631
+Servo	23.615	69.500
+Sherdi	23.026	69.344
+Shervo	23.615	69.499
+Shiva Temple	23.396	69.704
+Shri Hari Nagar	23.215	69.628
+Sinugra	23.096	69.968
+Sisagadh	23.101	69.342
+Sorry	23.016	69.501
+Soyla	23.784	69.777
+Sugariya	23.179	69.956
+Sukhpar	23.216	69.609
+Sukhpar (CT)	23.217	69.608
+Sukhpar Roha	23.215	69.328
+Sukhpar Virani	23.387	69.288
+Sukhsan	23.270	69.302
+Sumarasar (Jatvali)	23.340	69.536
+Sumarasar -Shekhvali	23.435	69.709
+Sumrapor Vandh	23.945	69.758
+Sun city	23.222	69.640
+Sunset Point Kala Dungar	23.937	69.814
+Surajpar	23.129	69.634
+Tal	23.515	69.248
+Tankanasar	23.355	69.534
+Tappar	23.020	69.662
+Tara	23.246	69.405
+Than	23.455	69.360
+Tharavada	23.338	69.403
+Tharavada Mota	23.111	69.822
+Tharavada Nana	23.111	69.833
+Thikariyado	23.751	69.515
+Todiya	23.405	69.149
+Trambau	23.348	69.731
+Traya	23.276	69.740
+Traya Bhakhari	23.306	69.754
+Tropic of Cancer Board	23.500	69.662
+Tuga	23.817	69.872
+Tumbadi Moti	23.001	69.568
+Udhmo	23.800	69.457
+Ugedi	23.465	69.139
+Ukhad Mora	23.245	69.954
+Ukheda	23.349	69.123
+Ulat	23.377	69.458
+Umedpar	23.393	69.912
+Umrapar	23.460	69.209
+Vad	23.656	69.644
+Vada	23.119	69.881
+Vadasar	23.122	69.444
+Vadva	23.165	69.780
+Vadva Bhopavala	23.164	69.349
+Vadva Kanyavala	23.137	69.344
+Vadvara	23.240	69.889
+Vadzar	23.076	69.676
+Vagura	23.010	69.799
+Vagura	23.097	69.774
+Valka Nana	23.584	69.031
+Vamoti Moti	23.302	69.121
+Vamoti Nani	23.314	69.106
+Vamoti Nani	23.314	69.164
+Vamrapadar	23.415	69.459
+Vandh (Mandvi)	23.025	69.401
+Vandh Sim	23.188	69.586
+Vandh Timbo	23.242	69.088
+Vandhay	23.188	69.450
+Vandi Moti	23.049	69.047
+Vang	23.510	69.411
+Vantra	23.380	69.949
+Vantra	23.396	69.981
+Varamseda	23.205	69.341
+Varandi Nani	23.067	69.045
+Varli	23.101	69.807
+Varnora Mota	23.311	69.784
+Varnora Nana	23.320	69.758
+Vatachhad	23.366	69.506
+Vavdi	23.189	69.818
+Vedhar	23.439	69.499
+Vehar	23.306	69.217
+Vehro	23.328	69.461
+Vekra (Mandvi)	23.086	69.458
+Verai	23.338	69.526
+Versalpar	23.181	69.289
+Vibhapar	23.210	69.377
+Vidi	23.066	69.966
+Vigodi	23.496	69.086
+Vijpasar	23.227	69.331
+Vinchhiya	23.306	69.474
+Vinganiya	23.120	69.455
+Vinjhan	23.103	69.025
+Virai	23.329	69.539
+Virani	23.119	69.371
+Virani	23.383	69.267
+Virani Mota	23.382	69.269
+Virani Moti	23.381	69.269
+Virani Nana	23.372	69.261
+Virani Nani	23.371	69.261
+Virkhal	23.336	69.452
+Virkhal	23.356	69.388
+Virkhal	23.820	69.733
+Vithon	23.321	69.350
+Vyara	23.340	69.419
+White Desert	23.830	69.520
+Zizu Timbo	23.101	69.475
+Zura	23.437	69.610
+add	23.181	69.149
+garbi chowk	23.356	69.263
+wooden leker work vadha vakya meran	23.463	69.524

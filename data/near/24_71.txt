@@ -1,0 +1,246 @@
+Achalpur	24.672	71.634
+Agar	24.738	71.728
+Agrawa	24.952	71.544
+Akoriya	24.734	71.285
+Aloli	24.940	71.775
+Amarpura	24.987	71.801
+Amli	24.822	71.696
+Arnay	24.866	71.893
+Arta	24.870	71.133
+Arwa	24.891	71.378
+Asara	24.336	71.390
+Bachwal	24.767	71.061
+Bagsari	24.794	71.595
+Bakhasar	24.765	71.117
+Balera	24.730	71.475
+Bank	24.706	71.547
+Bari	24.870	71.814
+Barrtla	24.383	71.006
+Barsam	24.723	71.807
+Bawarla	24.767	71.658
+Bawarwala	24.731	71.171
+Bediya Goliya	24.911	71.794
+Benap	24.153	71.415
+Berano	24.416	71.008
+Berdi	24.821	71.106
+Bhabhar	24.070	71.598
+Bhadroona	24.810	71.518
+Bhadroona	24.949	71.882
+Bhajna	24.595	71.875
+Bhakasar	24.764	71.118
+Bhakhari	24.434	71.485
+Bhalgaon	24.740	71.085
+Bhanda Ka Golia	24.686	71.620
+Bhanwariya	24.779	71.246
+Bhara	24.876	71.001
+Bharduva	24.228	71.358
+Bharwal	24.711	71.664
+Bhatki	24.704	71.467
+Bhatwas	24.846	71.508
+Bhawatra	24.728	71.387
+Bhootel	24.989	71.936
+Bhordu	24.437	71.748
+Bhorol	24.528	71.542
+Bhowatra	24.728	71.388
+Bhutvasan	24.743	71.955
+Bhuwana	24.695	71.509
+Bichhavadi Golia	24.709	71.604
+Bichhawari	24.741	71.605
+Bijrol Goliya	24.960	71.916
+Bijrol Khera	24.950	71.942
+Bishnoiyon Ki Dhani	24.774	71.483
+Bordia Bet	24.307	71.074
+Brahmanon Ki Dhani	24.702	71.104
+Chaneem	24.960	71.673
+Chaura	24.903	71.882
+Cheetradi	24.926	71.266
+Chhajara	24.730	71.639
+Chhota Bhavana	24.704	71.529
+Chidivav	24.858	71.391
+Chitalwana	24.908	71.660
+Chuncho	24.747	71.025
+Dabal	24.768	71.709
+Dadoosan	24.794	71.662
+Daidarda	24.486	71.736
+Dangra	24.845	71.813
+Danta	24.757	71.885
+Dantiya	24.721	71.565
+Dawal	24.847	71.725
+Dedwa	24.854	71.766
+Deoder	24.112	71.774
+Deora	24.995	71.893
+Dewa	24.826	71.032
+Dhamana	24.811	71.778
+Dhamana Ka Goliya	24.834	71.776
+Dhaneriya	24.926	71.751
+Dhanta	24.818	71.873
+Dheengpura	24.730	71.415
+Dhima	24.462	71.519
+Dhoorwa	24.700	71.701
+Dhurawa	24.910	71.033
+Ditol	24.769	71.721
+Diyodar	24.109	71.774
+Doongri	24.936	71.403
+Doothwa	24.881	71.497
+Dugawa	24.667	71.944
+Duthwa	24.881	71.498
+Duva	24.519	71.905
+Ekal	24.856	71.037
+Fakiron Ka Niwan	24.963	71.075
+Fakiron Ki Verdi	24.835	71.060
+Gangasara	24.977	71.221
+Gangasariya	24.824	71.191
+Gardali	24.683	71.759
+Ghodasar	24.451	71.851
+Ghodha Ka Golta	24.692	71.641
+Gira	24.813	71.261
+Golasan	24.695	71.720
+Goliya Jeewraj	24.913	71.673
+Goliya Kalbi	24.769	71.701
+Goliya Kalbi	24.827	71.643
+Gomi	24.863	71.630
+Gora	24.980	71.282
+Hadecha	24.815	71.660
+Hadetar	24.764	71.835
+Hali Bao	24.992	71.617
+Hariyali	24.875	71.829
+Hathla	24.806	71.067
+Hidwara	24.853	71.661
+Hotigaon	24.880	71.571
+Isrol	24.851	71.608
+Jaisla	24.678	71.585
+Jajoosan	24.753	71.807
+Jakhal	24.857	71.796
+Janvi	24.800	71.546
+Jaton Ka Goliya	24.984	71.838
+Jerol	24.913	71.957
+Jharpa	24.926	71.075
+Jhotra	24.901	71.738
+Jogau	24.989	71.971
+Jordiali	24.634	71.396
+Kachhela	24.791	71.608
+Kamalpura	24.791	71.776
+Kankrej	24.039	71.941
+Kantol	24.733	71.882
+Karban	24.594	71.653
+Karola	24.810	71.795
+Karola Ka Goliya	24.822	71.812
+Keela	24.745	71.691
+Keriya	24.971	71.651
+Kesoori	24.799	71.525
+Kesuri Ka Goliya	24.779	71.515
+Khan	24.859	71.269
+Khane Ji Veri	24.754	71.033
+Khara	24.880	71.982
+Khasarvi	24.800	71.486
+Khavala	24.903	71.286
+Khejariyali	24.775	71.323
+Khijadiawaia Bet	24.216	71.239
+Khirodi	24.951	71.824
+Khoda	24.113	71.934
+Khoda	24.659	71.762
+Kilawa	24.743	71.699
+Kod	24.676	71.683
+Kotada	24.380	71.912
+Kudalia	24.551	71.351
+Kura	24.735	71.914
+Lachhri	24.769	71.809
+Lakhini	24.309	71.820
+Lakhni	24.313	71.821
+Lalpur	24.686	71.691
+Lalpur	24.744	71.069
+Lelava	24.633	71.917
+Liyadra	24.920	71.925
+Looniyasar	24.687	71.847
+Luni River	24.620	71.217
+Madawao	24.874	71.315
+Madha Jageer	24.748	71.838
+Madka	24.295	71.519
+Makdala	24.271	71.751
+Martawa	24.861	71.544
+Medha	24.840	71.526
+Methavi	24.642	71.445
+Mial	24.618	71.750
+Mooli	24.999	71.859
+Mudetha	24.150	71.982
+Nagolri	24.768	71.861
+Nainol	24.699	71.894
+Naldhara	24.732	71.490
+Nara Bet	24.232	71.196
+Nareshwar	24.834	71.561
+Nimbaj	24.842	71.443
+Nimbaj Ka Goliya	24.866	71.427
+Ogala	24.972	71.358
+Padaradi	24.911	71.524
+Paharpura	24.724	71.733
+Paladar	24.688	71.816
+Palri Deoran	24.769	71.959
+Palri Solankriyan	24.804	71.732
+Panchla	24.706	71.916
+Pandhi Ka Niwan	24.962	71.040
+Panthmeda	24.722	71.847
+Parawa	24.899	71.761
+Parbatana Bet	24.257	71.163
+Patwa	24.833	71.468
+Pawaron Ki Dhani	24.835	71.766
+Phagaliya	24.941	71.217
+Pratappura	24.707	71.778
+Pur	24.803	71.890
+Rabariyon Ki Dhani	24.777	71.495
+Radwa	24.777	71.198
+Rajpura	24.827	71.343
+Rajra Ka Goliya	24.767	71.685
+Rampura	24.922	71.612
+Rangwali	24.798	71.146
+Ratanpura	24.895	71.653
+Rataura	24.881	71.606
+Ravel	24.164	71.717
+Ridka	24.731	71.326
+Sagarbao	24.952	71.255
+Sami ji Veri	24.715	71.060
+Sanchor	24.754	71.773
+Sanchor Ka Goliya	24.750	71.753
+Sanchore	24.753	71.772
+Sangarwa	24.874	71.690
+Sankar	24.763	71.993
+Sankariya	24.772	71.381
+Sarnau	24.781	71.941
+Sarwana	24.742	71.524
+Sata	24.818	71.162
+Sediya	24.810	71.976
+Seli	24.993	71.820
+Sewada	24.920	71.743
+Shivpura	24.894	71.579
+Siddheshwar	24.787	71.753
+Siloo	24.658	71.655
+Siloosan	24.903	71.589
+Sinhaniya	24.927	71.148
+Soonthri	24.780	71.430
+Suhagi	24.790	71.102
+Suigam	24.152	71.359
+Sujanpura	24.812	71.454
+Surachand	24.818	71.417
+Surawa	24.675	71.963
+Suthana	24.697	71.587
+Tanpi	24.861	71.475
+Tareesara	24.718	71.148
+Tarla	24.843	71.218
+Teetop	24.706	71.973
+Tembi	24.861	71.521
+Tervada	24.026	71.695
+Tetrol Rathoran	24.982	71.767
+Tharad	24.036	71.421
+Tharad	24.390	71.629
+Theliya	24.918	71.635
+Vajapur	24.191	71.576
+Varanwa	24.755	71.474
+Vatam	24.220	71.836
+Vatawa	24.415	71.097
+Vav	24.364	71.512
+Veriya	24.881	71.319
+Virol Bari	24.639	71.842
+Virol Chhoti	24.636	71.832
+Vishnu Nagar	24.781	71.643
+Vodha	24.873	71.942
+Wandh	24.416	71.093
+kelasha nager	24.680	71.646

@@ -1,0 +1,30 @@
+Bahua	8.019	93.504
+Bompoka Island	8.242	93.236
+Camorta Island	8.133	93.500
+Changua	8.029	93.495
+Chanumia	8.350	93.100
+Chanumla	8.317	93.083
+Enounga	8.017	93.533
+Eoya	8.283	93.100
+Haoin	8.317	93.100
+Hinam	8.250	93.083
+Inaka	8.067	93.533
+Kakana	8.186	93.515
+Kamorta	8.038	93.544
+Keaiya	8.183	93.467
+Kerawa	8.250	93.117
+Koi-hoa	8.200	93.483
+Kola-rue	8.233	93.167
+Laksi	8.217	93.150
+Maru	8.100	93.483
+Moshoit	8.167	93.517
+Nancowry	8.003	93.569
+Pahiala	8.275	93.112
+Poahat	8.250	93.217
+Sanenya	8.467	93.033
+Talarom	8.167	93.450
+Tapiyang	8.067	93.567
+Tarasa Dwip	8.259	93.116
+Tillanchang Dwip	8.500	93.617
+Trinkat Island	8.096	93.579
+Yat-kirana	8.233	93.233

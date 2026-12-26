@@ -1,0 +1,50 @@
+Boizardin La	32.623	79.081
+Bongru La	32.515	79.423
+Chanalung	32.992	79.048
+Charding La	32.533	79.417
+Chisumle	32.649	79.175
+Chisumle Post	32.673	79.169
+Demchik Group 1 (Bayi village)	32.695	79.459
+Demchock Hot Spring	32.684	79.435
+Demchok	32.704	79.447
+Demchok Area	32.748	79.440
+Demchok Hotspring	32.684	79.436
+Demchok Lhari	32.697	79.436
+Gnangsangle	32.741	79.432
+Golog	32.607	79.560
+Gore	32.632	79.566
+Guoluo	32.640	79.527
+Gyungcang	32.880	79.534
+Imis La	32.382	79.026
+Irira	32.641	79.296
+Jamlung	32.670	79.334
+Jamlung	32.705	79.385
+Jamlung La	32.622	79.295
+Jara La	32.783	79.583
+Kale	32.827	79.174
+Kardong	32.744	79.421
+Kargo	32.670	79.404
+Katlay	32.761	79.153
+Khordo Sirpole	32.838	79.305
+Koyul	32.866	79.276
+Koyul	32.880	79.196
+Lagankhel	32.870	79.298
+Lekong Yok	32.797	79.172
+Nindale	32.953	79.235
+Ninza	32.741	79.471
+Nyakmikle	32.798	79.377
+Nyilung Lingmar Ngo Ri	32.603	79.306
+Oga	32.839	79.431
+Photi La	32.760	79.101
+Rato	32.700	79.483
+Rique	32.812	79.010
+Sikarle	32.810	79.316
+Silungle	32.768	79.359
+Sinakle	32.796	79.340
+Tashigang	32.904	79.202
+Tebokarule	32.724	79.445
+Tobokarule	32.979	79.169
+Umling La	32.699	79.284
+Umlung	32.737	79.358
+Umlungzing	32.747	79.380
+Yue La	32.776	79.534

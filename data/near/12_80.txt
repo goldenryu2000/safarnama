@@ -1,0 +1,570 @@
+AGS Colony	12.969	80.260
+Achcharapakkam	12.599	80.096
+Achcharavakkam	12.691	80.130
+Adambakkam	12.982	80.209
+Adanur	12.873	80.047
+Adavilagam	12.628	80.007
+Adhanur	12.872	80.051
+Adigamanallur	12.662	80.167
+Agaram	12.662	80.122
+Agaram	12.884	80.155
+Agaramthen	12.886	80.154
+Alagusamudram	12.645	80.015
+Alambarai	12.268	80.010
+Alapakam	12.894	80.111
+Alapakkam	12.885	80.111
+Alathur	12.693	80.179
+Alattur	12.693	80.179
+Amaippakkam	12.573	80.120
+Amarambedu	12.958	80.019
+Amayampattu	12.648	80.117
+Aminjikarai	12.548	80.102
+Amirdampallam	12.663	80.060
+Ammanambakkam	12.579	80.063
+Ammanampakkam	12.579	80.062
+Ammapettai	12.741	80.130
+Amur	12.667	80.145
+Anakaputhur	12.981	80.130
+Anakaputtur	12.982	80.128
+Andikuppam	12.633	80.115
+Angamampattu	12.526	80.097
+Angur	12.730	80.021
+Angur Reserved Forest	12.730	80.021
+Annamalaiputheri	12.514	80.080
+Arambakkam	12.558	80.141
+Arasankalani	12.878	80.195
+Arasankazhani	12.878	80.196
+Arjuna's Penance	12.618	80.193
+Arunjas Penance Model	12.615	80.192
+Arunkundram	12.640	80.113
+Arunkunram	12.645	80.110
+Arupadaiveedu Temple Beach	12.989	80.270
+Avitherumangalam	12.589	80.026
+Ayappakkam	12.506	80.113
+Beach	12.796	80.249
+Blue Flag Beach	12.802	80.249
+Bommarayapuram	12.504	80.079
+Chembarambakkam Lake Step Viewpoint	12.998	80.079
+Chetpet	12.922	80.020
+Chettinad Enclave	12.942	80.202
+Chettipattu Ramayankuppam	12.705	80.144
+Cheyur	12.352	80.004
+Cheyyur	12.349	80.003
+Chinnakattuppakkam	12.532	80.078
+Chinnavengadu	12.738	80.175
+Chitlapakkam	12.933	80.141
+Chittrambakkam	12.530	80.109
+Cholamandal Artists' Village	12.923	80.252
+Chromepet	12.950	80.136
+Covelong	12.787	80.251
+DGI Layout	12.968	80.259
+Dakshinavarti	12.652	80.141
+Dasarikuppam	12.734	80.064
+David Nagar	12.891	80.028
+Desamugioettal	12.620	80.056
+Devaneri	12.651	80.208
+Dharmaraja Mandapam	12.615	80.192
+ECR Beach View point	12.725	80.232
+EGP Biogas Plant	12.971	80.125
+EGP Office	12.971	80.126
+East Tambaram	12.927	80.131
+Echangadu	12.948	80.184
+Echchur	12.622	80.103
+Echoor	12.622	80.103
+Edaikalindu	12.271	80.016
+Edailyur	12.612	80.023
+Edaiyankuppam	12.710	80.173
+Edaiyur	12.565	80.178
+Edaiyur	12.590	80.008
+Edakunram	12.693	80.102
+Edalyattur	12.528	80.022
+Edayathur	12.528	80.022
+Elango Nagar	12.972	80.252
+Elayanarkuppam	12.514	80.143
+Erumaiyur	12.955	80.082
+Five Celled Rock Cave	12.619	80.191
+Ganesapuram	12.991	80.213
+Ganesh Nagar	12.979	80.258
+Gowriwakkam	12.921	80.162
+Guduvancheri	12.844	80.061
+Guindy National Park	12.998	80.230
+Hanumantapuram	12.727	80.061
+Hanumanthai	12.721	80.003
+Ichchankaranai	12.575	80.069
+Ichchankaranai	12.719	80.025
+Igai	12.601	80.084
+Illalur	12.736	80.160
+Indira Nagar	12.997	80.253
+Injambakkam	12.919	80.251
+Irumbedu	12.951	80.003
+Irumbilicheri	12.514	80.042
+Irumbulichery	12.515	80.042
+Irumbuliyur	12.912	80.109
+Irumpili	12.618	80.065
+Iswaran Kovil	12.695	80.030
+Jalladiampet	12.920	80.202
+Jambukeswaraswami Kovil	12.703	80.133
+Jamleri	12.568	80.050
+Jayachandran Nagar	12.922	80.199
+Kaayar	12.770	80.146
+Kaayar Echangadu	12.785	80.154
+Kachchadimangalam	12.746	80.024
+Kadalur	12.459	80.129
+Kadampadi	12.596	80.148
+Kadaperi	12.934	80.122
+Kadappakkam	12.275	80.009
+Kailasanarayanaswami	12.730	80.191
+Kalakshetra Colony	12.993	80.266
+Kalanippakkam	12.640	80.094
+Kalattipettai	12.987	80.067
+Kalavakkam	12.745	80.195
+Kalivanthapattu	12.775	80.074
+Kallamchavadi	12.953	80.131
+Kalpakkam	12.509	80.157
+Kalpakkam	12.564	80.174
+Kalvoi	12.778	80.108
+Kamarajapuram	12.972	80.122
+Kammarapalaiyam	12.532	80.135
+Kammarpalaiyam	12.532	80.135
+Kamraj nagar	12.984	80.257
+Kanathur	12.853	80.242
+Kandigai	12.850	80.140
+Kangayankuppam	12.633	80.023
+Kangolipettai	12.610	80.065
+Kankolipettai	12.726	80.140
+Kannagappattu	12.735	80.190
+Kannikoil	12.553	80.006
+Karakkamangal	12.866	80.033
+Karanai	12.624	80.141
+Karanai	12.857	80.200
+Karapakkam	12.918	80.231
+Karasangal	12.897	80.044
+Karayambedu	12.805	80.071
+Karayarkuppam	12.588	80.187
+Karikkamedu	12.653	80.166
+Kariperi	12.703	80.053
+Karpagambal Nagar	12.974	80.260
+Karumarapakkam	12.572	80.081
+Karumbakkam	12.704	80.092
+Karungulipallam	12.674	80.187
+Karupankadu	12.594	80.104
+Karuppangadu	12.593	80.108
+Karuppur	12.507	80.023
+Karyarpalaiyam	12.707	80.222
+Kasturiba Nagar	12.997	80.256
+Katrambakkam	12.981	80.018
+Kattakalani	12.658	80.070
+Kattangulathur	12.808	80.030
+Kattankulathur	12.816	80.037
+Kattur	12.736	80.142
+Kavanur	12.996	80.075
+Kaveri Nagar	12.970	80.264
+Kazhipattur	12.822	80.230
+Keelkattalai	12.955	80.185
+Keelur	12.741	80.110
+Keerapakkam	12.828	80.129
+Keerapakkum	12.644	80.041
+Keezhkottaiyur	12.838	80.154
+Kelambakkam	12.787	80.220
+Keneri Mandapam	12.619	80.191
+Keranaipudchcheri	12.847	80.087
+Kilakalani	12.578	80.161
+Kilambakkam	12.874	80.077
+Kilapakkam	12.556	80.036
+Kilappakkam	12.549	80.036
+Kilarkollai	12.422	80.108
+Kilavedu	12.659	80.010
+Kilkattalai	12.957	80.182
+Kilpadappai	12.883	80.031
+Kilur	12.738	80.109
+Kirappakkam	12.644	80.042
+Kodapattinam	12.420	80.117
+Kodikal Mandapam	12.620	80.192
+Kodur	12.414	80.076
+Kodur	12.460	80.101
+Kokkilamedu	12.597	80.184
+Kokkilimedu	12.597	80.184
+Kolapakkam	12.872	80.105
+Kolathur	12.812	80.161
+Kollamedu	12.544	80.050
+Kondamangalam	12.744	80.047
+Kondangi	12.750	80.093
+Konerikkuppam	12.692	80.063
+Koovathur	12.445	80.107
+Kothimangalam	12.609	80.072
+Kotivakkam	12.970	80.258
+Kottamedu	12.721	80.112
+Kottimangalam	12.615	80.084
+Kottivakkam	12.971	80.262
+Kovalam	12.788	80.251
+Kovalam Point	12.784	80.255
+Kovilambakkam	12.941	80.180
+Kovilancheri	12.882	80.170
+Kovilanchery	12.881	80.169
+Krishnankaranai	12.692	80.217
+Kuduperambakkam	12.539	80.109
+Kulipantandalam	12.624	80.114
+Kullattur	12.942	80.195
+Kumizhi	12.800	80.123
+Kundrathur	12.996	80.097
+Kunnappattu	12.645	80.139
+Kunnattur	12.570	80.156
+Kunnavakkam	12.553	80.069
+Kunnavakkam	12.713	80.011
+Kuppam	12.556	80.174
+Kurumugai	12.566	80.028
+Kuttavakkam	12.626	80.170
+Kuvattur	12.445	80.107
+Lake Flats	12.370	80.055
+Lakshmanaperumal Nagar	12.972	80.262
+Lathur	12.479	80.011
+Lattur	12.518	80.100
+MGR Nagar	12.894	80.042
+Madambakkam	12.852	80.047
+Madambakkam	12.906	80.159
+Madayattur	12.703	80.146
+Madipakkam	12.961	80.200
+Mahabalipuram	12.620	80.194
+Mahindra World City	12.734	80.011
+Mahishamadhini Cave	12.615	80.192
+Mailai	12.706	80.109
+Malaipattu	12.925	80.008
+Mamallapuram City	12.623	80.195
+Mamallapuram Shore temple	12.617	80.199
+Mamavettu	12.641	80.175
+Mambakkam	12.836	80.169
+Manamai	12.588	80.150
+Manamathi	12.656	80.118
+Manampathi	12.658	80.117
+Mangalam	12.598	80.069
+Manimangalam	12.917	80.041
+Mannavedu Devadanam	12.635	80.126
+Mannivakkam	12.891	80.064
+Mantasantakuppam	12.718	80.062
+Mappedu	12.889	80.138
+Maraimalai Nagar	12.796	80.027
+Maraimalai Nagar Industrial Area	12.784	80.025
+Maraimalainagar	12.798	80.025
+Maruderi	12.745	80.076
+Medavakkam	12.920	80.187
+Meddappakkam	12.917	80.194
+Meenambakkam	12.987	80.173
+Meenava Kuppam	12.968	80.265
+Melakottaiyur	12.846	80.148
+Melakuppam	12.604	80.133
+Melappattu	12.636	80.092
+Meleripakkam	12.655	80.007
+Melkanakkampattu	12.649	80.105
+Melur	12.653	80.023
+Melur	12.737	80.095
+Merkandai	12.526	80.118
+Mettukuppam	12.629	80.019
+Mettukuppam	12.744	80.184
+Mettupalaiyam	12.737	80.055
+Mettuteruvu	12.715	80.188
+Meyyur	12.530	80.166
+Modaiyur	12.577	80.023
+Moovarasampettai	12.969	80.183
+Mudichchur	12.911	80.069
+Mudichur	12.915	80.069
+Mulacheri	12.856	80.174
+Mullalinattam	12.675	80.007
+Mullikolattur	12.577	80.096
+Mullikulathur	12.577	80.096
+Mullipakkam	12.681	80.084
+Muthamizh Nagar	12.970	80.144
+Muttigainallankuppam	12.594	80.055
+Muttukaadu	12.826	80.242
+Naduvakkarai	12.548	80.068
+Nallambakkam	12.842	80.123
+Nallampettai	12.612	80.145
+Nallattur	12.507	80.095
+Nallur	12.582	80.121
+Nallur	12.959	80.031
+Namma Tambaram	12.937	80.138
+Nandambakkam	12.980	80.064
+Nandhivaram	12.838	80.068
+Nandimantangal	12.618	80.125
+Nanganallur	12.980	80.185
+Nanmangalam	12.938	80.175
+Narappakkam	12.600	80.033
+Narasankuppam	12.565	80.120
+Narayanapuram	12.942	80.208
+Natham	12.575	80.113
+Nathavedu	12.548	80.152
+Nattamkariyacheri	12.578	80.115
+Navalur	12.594	80.043
+Navalur	12.846	80.227
+Nedungundram	12.880	80.109
+Neelamangalam	12.856	80.042
+Neelankarai	12.945	80.257
+Neikuppi	12.553	80.127
+Nellikkuppam	12.750	80.105
+Nellikuppam	12.749	80.106
+Nelvay	12.505	80.020
+Nelvay	12.626	80.095
+Nemali	12.728	80.230
+Nemalikuppam	12.718	80.231
+Nemmali	12.666	80.020
+Nerumbur	12.522	80.067
+New Colony	12.969	80.258
+Niradi	12.546	80.112
+Nookampalayam	12.884	80.202
+Noothanchery	12.897	80.170
+Oddarpalaiyam	12.675	80.146
+Okkiyampet	12.931	80.232
+Olakkannesvara Temple	12.615	80.192
+Old Pallavaram	12.963	80.167
+Opattur	12.848	80.018
+Oragadam	12.646	80.065
+Orathur	12.848	80.017
+Orattur	12.672	80.050
+Othivakkam	12.791	80.095
+Otteri	12.664	80.091
+Ottiambakkam	12.861	80.192
+Ottiyanbakkam	12.862	80.192
+PTC Colony	12.934	80.236
+Pachaimalai	12.946	80.127
+Padappai	12.888	80.022
+Padur	12.805	80.224
+Paiyanur	12.649	80.172
+Pakkam	12.533	80.053
+Pakkam	12.726	80.097
+Pakshitirtham	12.604	80.059
+Palanthandalam	12.960	80.070
+Palar River	12.466	80.152
+Palavakkam	12.960	80.256
+Palavantangai	12.987	80.188
+Palkalai Nagar	12.966	80.259
+Pallavaram	12.965	80.145
+Pallavaram Hill	12.972	80.161
+Pallijkarani	12.933	80.202
+Pallikaranai	12.930	80.208
+Pallinattam	12.662	80.208
+Pammal	12.976	80.136
+Panaiyur	12.888	80.245
+Panangottur	12.795	80.003
+Panankattuchcheri	12.501	80.091
+Panchapandava Mandapam	12.618	80.193
+Panchapandavar Malai	12.970	80.167
+Pandur	12.537	80.038
+Panjantirutti	12.654	80.144
+Pattaravakkam	12.704	80.010
+Pattarrankalani	12.530	80.073
+Pattavanankuppam	12.688	80.221
+Pattikkadu	12.593	80.107
+Pattipulam	12.687	80.215
+Pavunjur	12.446	80.005
+Payanoor	12.636	80.174
+Pazhavanthangal	12.988	80.189
+Pebble Beach	12.900	80.254
+Pedappai	12.885	80.022
+Perambakkam	12.528	80.100
+Perikattupakkam	12.542	80.088
+Periyairumbedu	12.679	80.064
+Periyaputteri	12.696	80.050
+Periyavippedu	12.665	80.079
+Perumaleri	12.608	80.154
+Perumathunallur	12.818	80.080
+Perumbakkam	12.907	80.199
+Perumbedu	12.558	80.052
+Perungalathur	12.905	80.088
+Perungudi	12.971	80.242
+Perungulathur	12.898	80.096
+Perunkalattu	12.918	80.082
+Peruntandalam	12.703	80.062
+Pettai	12.608	80.068
+Pidari	12.618	80.189
+Pillaiyar Kovil	12.718	80.065
+Polichalur	12.989	80.142
+Ponmar	12.857	80.171
+Poonthandalam	12.965	80.049
+Porundavakkam	12.671	80.146
+Porundavakkam	12.685	80.042
+Potheri	12.818	80.038
+Pudupakkam	12.810	80.202
+Pudupattanam	12.509	80.150
+Pudupattinam	12.499	80.158
+Pudur	12.680	80.083
+Pulikaducheri	12.690	80.040
+Pulikkunram	12.619	80.082
+Puliyur	12.610	80.097
+Pulleri	12.654	80.026
+Pundi	12.682	80.101
+Punjeri	12.616	80.176
+Punnappattu	12.529	80.121
+Puntandalam	12.531	80.139
+Pushpagiri	12.918	80.024
+Puyiluppai	12.697	80.089
+Puzhuthivakkam	12.969	80.206
+Radha Nagar Chromepet	12.952	80.145
+Radhakrishnan Nagar	12.994	80.259
+Rajakilpakkam	12.918	80.154
+Rama Malal	12.739	80.086
+Ramalinga Nagar	12.977	80.252
+Ramanuja Mandapam	12.617	80.192
+Ramayapuram	12.563	80.120
+Rathinamangalam	12.859	80.132
+Rayalpattu	12.697	80.092
+Rayamangalam	12.676	80.102
+Reddikuppam	12.698	80.063
+Rentakattalai	12.994	80.116
+Reserved Forest	12.826	80.187
+Retro Surf Club	12.619	80.197
+Road to b	12.795	80.241
+Rudrakoti	12.602	80.062
+SSM Nagar	12.892	80.117
+Sadanandapuram	12.897	80.110
+Sadras	12.525	80.161
+Salamangalam	12.887	80.003
+Salur	12.592	80.001
+Saluvankuppam	12.657	80.205
+Samathuvapuram	12.890	80.042
+Santanampattu	12.657	80.128
+Santhakuppam	12.719	80.065
+Santoshapuram	12.916	80.174
+Sattamangalam	12.507	80.011
+Secretariat Colony	12.938	80.244
+Selaiyu	12.921	80.137
+Selaiyur	12.918	80.138
+Sembakkam	12.702	80.130
+Sembakkam	12.927	80.160
+Semmancheri	12.863	80.227
+Semmencherry	12.863	80.229
+Sengadu	12.747	80.185
+Senneri	12.700	80.050
+Senni	12.922	80.080
+Settippattu	12.926	80.026
+Sevur	12.507	80.038
+Shakti Nagar	12.945	80.241
+Shanmuga Nagar	12.897	80.063
+Shastri Nagar	12.997	80.260
+Sholinganallur	12.898	80.231
+Singaperumal Koil	12.761	80.004
+Singapperumalkovil	12.759	80.007
+Sinnairumbedu	12.668	80.066
+Sinnavippedu	12.661	80.075
+Sirianmodunattam	12.644	80.001
+Sirudavur	12.684	80.159
+Sirukalathur	12.996	80.076
+Sirukunram	12.721	80.080
+Sirumathur	12.896	80.016
+Sirunkundram	12.732	80.096
+Siruseri	12.837	80.203
+Siruvanjur	12.834	80.000
+Sithalapakkam	12.889	80.187
+Sivaram	12.952	80.240
+Sokandi	12.635	80.009
+Solaikuppam	12.527	80.143
+Somangalam	12.951	80.039
+Sonalur	12.831	80.176
+Soorakuppam	12.559	80.053
+South Entrance	12.614	80.191
+Sozhanthangal	12.773	80.163
+Sri Krishna Enclave	12.973	80.265
+Srinivasa Nagar	12.975	80.260
+Srinivasapuram	12.972	80.260
+Subarayapettai	12.688	80.053
+Subrahmanyaswami	12.620	80.197
+Subrahmanyaswami	12.726	80.188
+Suradimangalam	12.529	80.086
+Syed Alisher Tomb	12.720	80.024
+TTDC Boat House	12.352	80.062
+TVS Green Hills	12.891	80.112
+Taiyur	12.774	80.194
+Talabur	12.851	80.216
+Talambedu	12.627	80.028
+Tambaram	12.925	80.115
+Tandalam	12.709	80.192
+Tandarai	12.661	80.048
+Taramani	12.985	80.240
+Tarmapuri	12.735	80.114
+Tattalur	12.575	80.036
+Teachers Colony	12.983	80.266
+Tenmelpakkam	12.739	80.019
+Tenur	12.693	80.009
+Teppanambattu	12.522	80.036
+Thaiyur	12.777	80.199
+Tharamani	12.979	80.241
+Tharapakkam	12.995	80.127
+Tharavur	12.983	80.055
+Thazhambur	12.849	80.209
+Thirukazhukundram	12.602	80.059
+Thirumudivakkam	12.965	80.082
+Thiruneermalai	12.963	80.114
+Thiruporur	12.726	80.190
+Thiruvanchery	12.896	80.140
+Thiruvanmiyur	12.986	80.264
+Thiruvidanthai	12.762	80.244
+Thondamanallur	12.473	80.037
+Thoraipakkam	12.950	80.241
+Tiger Cave	12.656	80.208
+Timmur	12.565	80.003
+Tirmurthy Cave	12.620	80.193
+Tirukkalikkunram	12.608	80.055
+Tirumudipakkam	12.964	80.081
+Tirunilai	12.654	80.092
+Tirupporur	12.726	80.190
+Tirurageswaram	12.999	80.095
+Tirusulam	12.974	80.167
+Tiruvadisulam	12.697	80.030
+Tiruvalluvar Nagar	12.977	80.263
+Tiruvanmiyur	12.985	80.260
+Tunjam	12.660	80.020
+Ullagaram	12.977	80.197
+Unamancherri	12.860	80.107
+Unamaucheri	12.861	80.107
+Urapakkam	12.864	80.072
+Uthandi	12.869	80.247
+Uttandi	12.869	80.243
+VGP Santhanammal Nagar	12.921	80.169
+Vadakadampadi	12.611	80.149
+Vadakandigai	12.745	80.161
+Vadakkupattu	12.604	80.073
+Vadakkuppattu	12.604	80.073
+Vadakkuvayalur	12.505	80.024
+Vadamelpakkam	12.818	80.008
+Vadanemali	12.746	80.239
+Vadanemelli	12.736	80.228
+Vadanemmeli	12.746	80.239
+Valarkunram	12.690	80.068
+Valmikanathar	12.607	80.191
+Valmiki Nagar	12.980	80.265
+Valuvadur	12.563	80.012
+Vandalur	12.892	80.083
+Vannanthurai	12.997	80.262
+Varadarajapuram	12.906	80.068
+Varaha Mandapam / Cave	12.618	80.192
+Vasavasamudram	12.507	80.129
+Vazhuthalambedu	12.973	80.099
+Vazhuvathur	12.571	80.018
+Vedagiriswami	12.607	80.056
+Veerakuppam	12.592	80.001
+Veerapuram	12.555	80.095
+Velachcheri	12.982	80.223
+Velachery	12.977	80.221
+Vellapandal	12.555	80.025
+Vembedu	12.748	80.142
+Vengadamangalam	12.865	80.153
+Vengaivasal	12.900	80.176
+Vengaivasal Panchayat office	12.900	80.172
+Vengambakkam	12.549	80.143
+Vengambakkam	12.868	80.127
+Vengappakkam	12.548	80.141
+Vengavasal	12.899	80.169
+Venguleri	12.696	80.185
+Vengur	12.735	80.114
+Venkatapuram	12.994	80.091
+Venkateshwara Nagar	12.967	80.261
+Venpurushanattam	12.602	80.185
+Venugopalaswami Kovil	12.713	80.010
+Vilaagam	12.539	80.016
+Vilagam	12.539	80.015
+Vinoba Nagar	12.914	80.128
+Virakuppam	12.613	80.013
+Viralapakkam	12.707	80.095
+Virapuram	12.555	80.094
+Virapuram	12.740	80.000
+Vittalapuram	12.514	80.142
+West Tambaram	12.928	80.109
+dr.ambedhkar road	12.991	80.144

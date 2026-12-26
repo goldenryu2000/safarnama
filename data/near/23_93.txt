@@ -1,0 +1,89 @@
+Aihol	23.933	93.983
+Aisih	23.976	93.641
+Bapi	23.728	93.448
+Behiang	23.989	93.553
+Biale	23.243	93.127
+Biate	23.249	93.121
+Bulfek	23.500	93.398
+Bulfekzawl	23.317	93.365
+Champhai	23.479	93.320
+Dolhkhel	23.188	93.405
+East Lungdar	23.201	93.085
+Farkawn	23.079	93.295
+Haiciin	23.960	93.434
+Haimual (New)	23.375	93.413
+Hmawngkawn (new)	23.175	93.400
+Hmawngzawl	23.719	93.185
+Hnahlan	23.697	93.382
+Kawlbem	23.871	93.307
+Kawlkulh	23.616	93.083
+Kawlkulk	23.618	93.083
+Kelkang	23.404	93.319
+Khawbung	23.172	93.220
+Khawdungsei	23.976	93.214
+Khawhai	23.378	93.128
+Khawlian	23.996	93.127
+Khawthlir	23.633	93.000
+Khawzawl	23.522	93.186
+Khengman	23.958	93.543
+Kholel range	23.977	93.134
+Khuangleng	23.307	93.289
+Khuathlir	23.290	93.389
+Lamzawl	23.818	93.206
+Leilet	23.119	93.382
+Leitham	23.243	93.271
+Lenikot	23.905	93.792
+Lennakot	23.907	93.800
+Letha	23.933	93.900
+Lianhna (New)	23.347	93.409
+Luagphunllan	23.758	93.305
+Lungdar	23.213	93.084
+Lungpho	23.381	93.001
+Lungphunlian	23.758	93.305
+Lungreng Tlang	23.062	93.063
+Mualkawi	23.421	93.333
+Murlen	23.660	93.285
+Nauzuarzo Tlang	23.838	93.255
+Neihdawn	23.506	93.241
+Ngente	23.540	93.445
+Ngopa	23.885	93.211
+Ngur	23.538	93.374
+North Vanlaiphai	23.132	93.065
+Pallavi	23.087	93.140
+Pamcheng	23.726	93.238
+Pharthlang	23.503	93.426
+Phuaibuang	23.926	93.122
+Phullen	23.849	93.045
+Phunte	23.256	93.409
+Rapung	23.683	93.202
+Rihkhawdar	23.327	93.394
+Rihkhawdar	23.363	93.390
+Saichal	23.719	93.068
+Selam	23.804	93.292
+Selawn	23.089	93.390
+Sihpek	23.910	93.890
+Suangbem	23.966	93.375
+Suangpuilawn	23.949	93.040
+Teikhang	23.949	93.302
+Thansial	23.911	93.965
+Tiangsam	23.461	93.360
+Tlanglo	23.008	93.337
+Tonjang	23.992	93.559
+Tualcheng	23.725	93.304
+Tuapui	23.588	93.244
+Tuipialzang	23.948	93.490
+Tuisen	23.529	93.174
+Vancheng	23.437	93.046
+Vanglai	23.955	93.553
+Vantaiphai	23.130	93.063
+Vapar	23.619	93.350
+Vapar Tlang	23.621	93.290
+Vaphai	23.148	93.325
+Yangdung	23.981	93.793
+Zawngin	23.903	93.018
+Zawsei	23.169	93.202
+Zimpi	23.422	93.423
+Zimte	23.435	93.411
+Zokhawthar	23.366	93.384
+Zotlang	23.446	93.339
+Zuchhip	23.477	93.153

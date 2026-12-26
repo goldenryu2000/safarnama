@@ -1,0 +1,314 @@
+Abad Gangadharpur	21.977	88.351
+Achintya Nagar	21.812	88.441
+Agnimari Char	21.981	88.089
+Akshyanagar	21.865	88.206
+Amirpur	21.999	88.344
+Amrabati	21.574	88.260
+Bagdanga	21.670	88.207
+Baikuntapur	21.890	88.528
+Bakkhali	21.561	88.267
+Baliara	21.627	88.212
+Bamanagar	21.840	88.267
+Bamankhali	21.824	88.121
+Banashyam Nagar	21.797	88.427
+Bangaduni Island	21.574	88.867
+Bangaduni River	21.581	88.810
+Bankimnagar	21.695	88.144
+Baradanagar	21.956	88.483
+Baradapur	21.752	88.316
+Baratala River	21.624	88.174
+Beguakhali	21.662	88.056
+Belpukuria	21.989	88.217
+Bhagabatpur	21.732	88.318
+Bhairabitala	21.999	88.261
+Bhairabnagar	21.993	88.264
+Bhajna	21.953	88.317
+Bhubaneshwari	21.941	88.532
+Bhubaneshwari Char	21.924	88.526
+Bhubannagar	21.857	88.222
+Bidya River	21.933	88.700
+Bijaybati	21.589	88.276
+Binodpur	21.903	88.537
+Bisalakshmipur	21.636	88.130
+Bishalakshmipur	21.835	88.235
+Bishnupur	21.701	88.079
+Bishnupur	21.839	88.410
+Biswanathpur	21.856	88.378
+Bob Island	21.574	88.861
+Brojaballabpur	21.709	88.354
+Budhakhali	21.826	88.212
+Bulcherry Island	21.566	88.509
+Buraburir Tat	21.634	88.398
+Burge Island	21.903	88.490
+Canopy trail	21.989	88.757
+Chakrabera Garh	21.974	88.003
+Chamta Island	21.866	88.889
+Chandipur	21.704	88.062
+Chandipur	21.931	88.255
+Chandkhali Island	21.850	88.983
+Chemagari	21.660	88.135
+Chemagari Hat	21.684	88.119
+Chhoto Banashyam Nagar	21.783	88.400
+Chintamanipur	21.853	88.323
+Chitranagar	21.997	88.268
+Chotahardi Island	21.746	88.732
+Collectorganj	21.816	88.167
+Companir Char	21.813	88.146
+Cromalian Island	21.743	88.200
+Dakshin Chandanpiri	21.668	88.294
+Dakshin Chandranagar	21.688	88.260
+Dakshin Durgapur	21.685	88.216
+Dakshin Durgapur	21.943	88.361
+Dakshin Gangadharpur	21.976	88.321
+Dakshin Gobindapur	21.827	88.364
+Dakshin Gopalnagar	21.806	88.318
+Dakshin Jaykrishnapur	21.962	88.402
+Dakshin Kashinagar	21.849	88.473
+Dakshin Kasiabad	21.876	88.348
+Dakshin Lakshminarayanpur	21.768	88.340
+Dakshin Madhusudanpur	21.977	88.309
+Dakshin Mahendrapur	21.816	88.381
+Dakshin Raypur	21.973	88.368
+Dakshin Shibganj	21.782	88.363
+Dakshin Sibpur	21.854	88.365
+Dakshin Surendraganj	21.671	88.396
+Dalhousie Island	21.627	88.743
+Damkal	21.913	88.472
+Darikautala	21.970	88.298
+Daspur	21.705	88.413
+Debichak	21.836	88.372
+Debimathurapur	21.771	88.156
+Debipur Gurguria	21.966	88.525
+Debnagar	21.722	88.224
+Debnibas	21.608	88.275
+Dhablat	21.648	88.102
+Dhaspara	21.804	88.133
+Dia Island	21.825	88.276
+Digambarpur	21.935	88.386
+Dublat	21.639	88.132
+Durbachati	21.817	88.302
+Durgagobindopur	21.808	88.345
+Durganagar	21.787	88.252
+Durgapur	21.793	88.227
+Dwariknagar	21.720	88.264
+Fedric Island	21.565	88.281
+Fraserganj	21.582	88.258
+Fraserganj	21.617	88.267
+Ganesnagar	21.787	88.234
+Ganespur	21.889	88.207
+Ganga Sagar	21.639	88.077
+Gangadharpur	21.846	88.294
+Gangapur	21.741	88.415
+Gangasagar	21.660	88.078
+Gayadham	21.863	88.384
+Ghoramara	21.914	88.129
+Ghoramara Island	21.913	88.130
+Gobardhanpur	21.614	88.398
+Gobindadebpur	21.993	88.293
+Gobindapur	21.791	88.158
+Gobindapur	21.972	88.261
+Gobindapur Abad	21.702	88.373
+Gobindarampur	21.857	88.245
+Gona River	21.629	88.938
+Gopalnagar	21.906	88.280
+Goyamara	21.780	88.085
+Guasuba River	21.614	88.895
+Gurudaspur	21.931	88.366
+Halliday Island	21.665	88.631
+Haradhanpur	21.746	88.140
+Harendranagar	21.871	88.320
+Harikrishnapur	21.785	88.299
+Harinbari	21.744	88.096
+Harinbhanga Island	21.956	88.965
+Haripur	21.631	88.283
+Henry's Island	21.579	88.289
+Heramba Gopalpur	21.865	88.448
+Hesamabad	21.914	88.305
+Indra Narayanpur	21.906	88.381
+Indraprastha	21.849	88.381
+Indrapur	21.658	88.398
+Iswaripur	21.745	88.273
+Jagannath Chak	21.919	88.441
+Jagindrapur	21.829	88.378
+Jambudwip	21.586	88.181
+Jameson Island	21.810	88.269
+Jammu Island	21.584	88.184
+Jatar Deul	21.988	88.489
+Jhilla River	21.975	88.926
+Kabasgadi Island	21.846	88.184
+Kachubaria	21.841	88.134
+Kailaspur	21.917	88.422
+Kakdwip	21.876	88.185
+Kalinagar	21.885	88.177
+Kamalpur	21.710	88.118
+Kamdebnagar	21.849	88.341
+Kamdebpur	21.831	88.427
+Kankandighi	21.981	88.465
+Kaorakhali	21.988	88.398
+Kasiabad	21.888	88.355
+Kasinagar	21.917	88.189
+Kastala	21.868	88.133
+Kautala	21.984	88.292
+Kaylapara	21.757	88.155
+Kedarpur	21.879	88.414
+Khan Saheber Abad	21.741	88.120
+Khas Ramkarerchhar	21.765	88.116
+Khasimara	21.926	88.116
+Kirtankhali	21.699	88.097
+Kishori Nagar	21.734	88.332
+Kisorimohanpur	21.874	88.517
+Koaberia	21.922	88.278
+Krishnadaspur	21.736	88.394
+Krishnanagar	21.778	88.091
+Krishnapur	21.830	88.319
+Kshetra Mohanpur	21.746	88.358
+Kuemuri	21.890	88.457
+Kultali	21.900	88.400
+Kumarapara	21.973	88.434
+Kumarpur	21.854	88.410
+Kusumtala	21.656	88.216
+Lakshmi Janardanpur	21.840	88.450
+Lakshminarayanpur	21.981	88.283
+Lakshmipasha	21.998	88.243
+Lakshmipur	21.817	88.404
+Lakshmipur	21.946	88.160
+Lakshmipur	21.965	88.250
+Lakshmipur Abad	21.564	88.256
+Lohachara	21.894	88.102
+Lohachara Char	21.899	88.109
+Lot-118	21.856	88.561
+Lot-120	21.936	88.572
+Lot-121	21.964	88.592
+Lot-124	21.964	88.656
+Lot-125	21.988	88.677
+Lothian Island	21.651	88.325
+Madanganj	21.748	88.258
+Madhab Nagar	21.786	88.345
+Madhusudan Chak	21.930	88.436
+Madhusudanpur	21.956	88.166
+Madhya Gurguria	21.986	88.552
+Magra Hat	21.683	88.070
+Mahabatnagar	21.901	88.404
+Maharajaganj	21.627	88.270
+Mahendra Nagar	21.790	88.319
+Mahendraganj	21.790	88.126
+Maheshpur	21.866	88.414
+Mahisani Island	21.651	88.210
+Mahishamari	21.680	88.059
+Maipit	21.919	88.549
+Malaya	21.992	88.307
+Manasadwip 2Nd Portion	21.697	88.122
+Mandirtala	21.814	88.112
+Manmathapur	21.873	88.278
+Meherpur	21.944	88.333
+Mouchar Island	21.716	88.496
+Mousani	21.700	88.198
+Mousuni Island	21.652	88.213
+Mrinalnagar	21.886	88.295
+Mrityunjoynagar	21.742	88.159
+Muri Ganga	21.828	88.154
+Nadabhanga	21.776	88.224
+Nagendraganj	21.779	88.147
+Nagendrapur	21.932	88.471
+Nakali	21.988	88.272
+Namkhana	21.758	88.234
+Nandakumarpur	21.940	88.412
+Naraharipur	21.752	88.081
+Naranpur	21.951	88.426
+Narayanganj	21.743	88.216
+Narayani Abad	21.682	88.084
+Narayanpur	21.766	88.257
+Narendrapur	21.939	88.433
+Natendrapur	21.689	88.077
+Nebutala	21.930	88.228
+Nilerat	21.985	88.309
+Nischinta Pur	21.990	88.217
+Pancha Mukhani Island	21.986	88.824
+Parbatipur	21.904	88.372
+Parque Nacional Sundarbans	21.898	88.896
+Paschim Dwarakapur	21.772	88.321
+Paschim Jatar Deul	21.994	88.484
+Paschim Sridharpur	21.922	88.370
+Paschim Sripatinagar	21.818	88.475
+Paschim Surendra Nagar	21.798	88.288
+Pathar Pratima	21.791	88.354
+Patharpratima	21.792	88.356
+Patharpratima Island	21.773	88.337
+Patibania	21.627	88.234
+Patibania Island	21.666	88.255
+Phatikpur	21.818	88.249
+Phulbari	21.867	88.133
+Phuldubi	21.795	88.102
+Piprakhali	21.989	88.358
+Plat G 6Th Portion	21.615	88.416
+Plot 6Th Portion (Khas)	21.715	88.319
+Plot L Southern Portion	21.664	88.450
+Purandarpur	21.876	88.224
+Purba Chintamonipur	21.854	88.431
+Purba Dwarokapur	21.891	88.430
+Purba Gurguria	21.979	88.571
+Purba Jatar Deul	21.981	88.495
+Purba Shridharpur	21.931	88.493
+Purba Sripatinagar	21.818	88.486
+Purba Surendranagar	21.876	88.466
+Purna Chandrapur	21.912	88.340
+Purrusottampur	21.677	88.109
+Radha Krishnapur	21.724	88.070
+Radhakrishna Nagar	21.842	88.324
+Radhanagar	21.691	88.238
+Rajnagar	21.664	88.243
+Rajnagar Srinathgram	21.811	88.231
+Rajrajeshwaripur	21.866	88.370
+Rakhalpur	21.753	88.439
+Rakshaskhali	21.745	88.372
+Ramchandranagar	21.938	88.292
+Ramchandrapur	21.956	88.298
+Ramdebpur	21.992	88.297
+Ramganga	21.810	88.377
+Ramgopalpur	21.896	88.332
+Ramkrishnapur	21.802	88.158
+Ramnagar Abad	21.881	88.381
+Ramratanpur	21.920	88.218
+Ramtanunagar	21.974	88.170
+Rudranagar	21.727	88.100
+Sagar	21.648	88.057
+Sagar Island	21.744	88.118
+Sagar Madhabpur	21.844	88.366
+Sankiberia	21.961	88.281
+Sapkhali	21.845	88.122
+Saptamukhi River	21.593	88.313
+Sarasberia	21.995	88.322
+Satyadaspur	21.712	88.413
+Shibpur	21.612	88.260
+Sibkalinagar	21.931	88.178
+Sibnagar	21.769	88.414
+Sibnagar	21.952	88.288
+Sibnagar Abad	21.729	88.244
+Sibpur	21.649	88.119
+Sibrampur	21.661	88.264
+Sikarpur	21.810	88.162
+Sikarpur Island	21.791	88.182
+Simulbaria	21.992	88.285
+Sitarampur	21.639	88.414
+Sitarampur	21.966	88.201
+Sridhar Nagar	21.727	88.441
+Srikrishnagar	21.970	88.271
+Srinagar	21.961	88.218
+Srinarayanpur	21.926	88.316
+Sumatinagar	21.718	88.148
+Suparbhanga Island	21.880	88.096
+Suryanagar	21.975	88.191
+Susni Island	21.597	88.246
+Taktipur Abad	21.898	88.251
+Taranagar	21.897	88.316
+Thangara	21.886	88.248
+Upendra Nagar	21.782	88.453
+Uttar Chandanpiri	21.691	88.280
+Uttar Chandranagar	21.991	88.182
+Uttar Durgapur	21.930	88.311
+Uttar Gopalnagar	21.831	88.332
+Uttar Kasiabad	21.905	88.355
+Uttar Mahendrapur	21.916	88.371
+Uttar Surendraganj	21.695	88.406
+Uttarabad	21.986	88.317
+Watch Tower	21.989	88.756

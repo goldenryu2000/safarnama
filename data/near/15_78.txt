@@ -1,0 +1,1627 @@
+AP State Tourism Boating Park	15.790	78.112
+Abbas Nagar	15.799	78.035
+Abdullapuram	15.002	78.106
+Abdullapuram	15.713	78.536
+Acchampeta	15.541	78.950
+Achchempeta	15.702	78.940
+Adda Konda	15.614	78.961
+Addutla	15.708	78.768
+Adimurtipalle	15.200	78.895
+Aditya Nagar	15.803	78.023
+Agraharam	15.469	78.587
+Ahalyapuram	15.416	78.358
+Ahobilam	15.134	78.675
+Akaveedu	15.564	78.943
+Akavidu	15.563	78.943
+Akkalareddipalle	15.365	78.891
+Akkapalle	15.515	78.962
+Akkarampalle	15.022	78.387
+Akkayampalle	15.023	78.388
+Akkemgundia	15.006	78.865
+Akkisiddapalle	15.064	78.984
+Akkisiddupalle	15.065	78.984
+Akkivaripalle	15.102	78.957
+Akulamarayanapalle	15.033	78.873
+Akulanarayanapalle	15.034	78.873
+Akumalla	15.161	78.204
+Alaganur	15.739	78.398
+Alaganuru	15.739	78.398
+Alampur	15.880	78.135
+Alamur	15.140	78.585
+Alamur	15.458	78.320
+Alamuru	15.139	78.585
+Alamuru	15.458	78.320
+Alavakonda	15.138	78.235
+Aliyabad Tanda	15.289	78.007
+Allagadda	15.133	78.513
+Allagadda	15.692	78.412
+Allinagaram	15.410	78.045
+Allur	15.126	78.347
+Allur	15.867	78.213
+Alluru	15.126	78.347
+Alluru	15.867	78.212
+Alugu Vagu	15.323	78.352
+Alugu Vagu	15.394	78.367
+Amadala	15.251	78.294
+Ambapuram	15.386	78.094
+Ambarapuram	15.526	78.106
+Ambavaram	15.397	78.894
+Amidala Konda	15.992	78.780
+Amidalapadu	15.958	78.048
+Amkalammapalle	15.216	78.887
+Ammireddinagaram	15.212	78.469
+Anandapuram	15.845	78.447
+Anantapuram	15.855	78.643
+Anjaiahnagar	15.947	78.340
+Anjanayaswami	15.483	78.010
+Ankabhupalapuram	15.671	78.937
+Ankabhupalem	15.671	78.937
+Ankalammapalle	15.217	78.885
+Ankireddipalle	15.027	78.050
+Ankireddipalle	15.283	78.899
+Annavaram	15.239	78.167
+Anumalavidu	15.458	78.995
+Anumanapalle	15.489	78.969
+Anumanavid	15.458	78.995
+Anumulapalle	15.489	78.969
+Anupur	15.407	78.375
+Anupuru	15.406	78.375
+Appalapuram	15.334	78.308
+Appanapalle	15.287	78.615
+Aratitalala Konda	15.985	78.754
+Araveeti Kota	15.578	78.926
+Aravitikota	15.578	78.926
+Ardavidu	15.677	78.960
+Arjunapuram	15.228	78.475
+Arora Nagar	15.797	78.044
+Asudapuram	15.775	78.016
+Atchampeta	15.541	78.950
+Atchampeta	15.702	78.940
+Atmakur	15.881	78.587
+Atmakuru	15.885	78.582
+Avulavani Toka	15.298	78.680
+Ayalur Mitta	15.447	78.513
+Ayaluru	15.444	78.521
+Ayyalur	15.444	78.521
+Ayyavari Kodur	15.527	78.535
+Ayyavaripalle	15.024	78.004
+Ayyavaripalle	15.316	78.998
+Ayyavaripalle	15.983	78.218
+Ayyavaripalli	15.686	78.541
+Babanagar	15.406	78.471
+Babanagaram	15.488	78.485
+Bachapuram	15.173	78.535
+Bachepalle	15.090	78.619
+Badarapuram	15.566	78.074
+Badineni Palle	15.276	78.965
+Badinenipalle	15.276	78.965
+Badrapuram	15.928	78.553
+Bainapalle	15.207	78.617
+Bainapalle	15.337	78.931
+Bainapalle	15.365	78.859
+Bairlutygudem	15.866	78.709
+Balapalapalle	15.458	78.109
+Balapalapalli	15.458	78.108
+Balapanur	15.508	78.396
+Balapanuru	15.508	78.395
+Balapuram	15.536	78.072
+Balarajupalle	15.033	78.926
+Balavengammanagar	15.318	78.433
+Balayapalle	15.068	78.890
+Balijapalle	15.059	78.982
+Balijepalle	15.059	78.983
+Banaganapalle	15.321	78.225
+Bandariapalle	15.012	78.054
+Bandi Atmakur	15.581	78.524
+Bandi Atmakuru	15.581	78.523
+Bandi Metta	15.556	78.185
+Bandi Tandrapadu	15.758	78.065
+Bandinayunipalem	15.951	78.589
+Banditandrapadu	15.758	78.065
+Banganapalle	15.318	78.227
+Bangar Pet	15.833	78.035
+Bangayapalle	15.260	78.956
+Bannur	15.730	78.225
+Bannur	15.867	78.416
+Bannuru	15.729	78.226
+Bapananthapuram	15.856	78.586
+Basanapalle	15.011	78.927
+Basavapuram	15.410	78.630
+Basavapuram	15.872	78.061
+Basayya Bhavi	15.484	78.649
+Baswapur	15.871	78.061
+Bathalur	15.246	78.505
+Battalurupadu	15.338	78.220
+Battuluru	15.244	78.505
+Bavapuram	15.258	78.981
+Bayyapu Kodur	15.522	78.548
+Bechiraku	15.056	78.017
+Bedusu Palle	15.248	78.965
+Bedusupalle	15.247	78.965
+Beeravolu	15.364	78.582
+Beeravolu	15.421	78.273
+Belum	15.113	78.123
+Belum Caves	15.102	78.112
+Betamcherla	15.451	78.148
+Bethamcherla	15.452	78.147
+Bettudata Konda	15.706	78.774
+Bhairanpalle	15.901	78.151
+Bhairapur	15.885	78.057
+Bhairavapuram	15.686	78.037
+Bhairavapuram	15.885	78.057
+Bhanumukkala	15.312	78.228
+Bhanumukkala	15.825	78.558
+Bhaskarapuram	15.896	78.364
+Bhavapuram	15.259	78.982
+Bheemavaram	15.533	78.503
+Bheemawaram	15.970	78.113
+Bheemunipadu	15.219	78.360
+Bhimavaram	15.971	78.113
+Bhimunipadu	15.219	78.361
+Bhiravapuram	15.686	78.038
+Bhogasamudram	15.013	78.008
+Bhojanam	15.642	78.526
+Bhupana Guntla	15.404	78.980
+Bhupanaguntla	15.404	78.980
+Bhupanapadu	15.461	78.360
+Bijinavemula	15.258	78.298
+Bijinavemula	15.900	78.272
+Bijinivemula	15.257	78.298
+Bijinivemula	15.926	78.247
+Bilakala Gudur	15.686	78.441
+Bilakalaguduru	15.685	78.440
+Bilam	15.113	78.123
+Billalapuram	15.492	78.518
+Billasurgam Caves	15.435	78.185
+Biravolu	15.364	78.582
+Biravolu	15.422	78.275
+Boddurampalle	15.256	78.967
+Bodduvanipalle	15.657	78.036
+Bodemmanur	15.071	78.411
+Bodemmanuru	15.071	78.411
+Bodi Tippa	15.248	78.850
+Bogeswaram Gudi	15.606	78.418
+Boinapalle	15.337	78.932
+Boinapalle	15.365	78.859
+Bollavaram	15.487	78.546
+Bollavaram	15.649	78.401
+Bollavaram	15.830	78.234
+Bollimidikuruva Konda	15.853	78.950
+Bollu Palle	15.703	78.935
+Bollupalle	15.702	78.934
+Bommilingam	15.792	78.969
+Bondaladinne	15.196	78.235
+Bondeladinne	15.196	78.235
+Bongaramma Bodu	15.161	78.825
+Boyala Tadipatri	15.007	78.169
+Boyalakuntla	15.395	78.579
+Boyalatatipatri	15.007	78.169
+Boyanapalle	15.540	78.131
+Boyanapalli	15.540	78.130
+Boyanapeta	15.701	78.330
+Boyarevula	15.688	78.568
+Brahmanakotkur	15.815	78.200
+Brahmanakotukuru	15.815	78.200
+Brahmanapalle	15.133	78.938
+Brahmanapalle	15.245	78.999
+Brahmanapalle	15.321	78.930
+Brahmanapalle	15.423	78.397
+Brahmanapalle	15.650	78.246
+Brahmanaplle	15.322	78.930
+Brindavanam	15.247	78.476
+Budamapalle	15.254	78.963
+Buddanagar	15.793	78.481
+Budhavarapeta	15.822	78.047
+Bugga	15.009	78.017
+Bugga Bhavi	15.601	78.381
+Bugga Vagu	15.428	78.347
+Bugganipalle	15.474	78.175
+Bugganipalle	15.670	78.370
+Bugganipalli	15.475	78.175
+Bugganipalli Cement Nagar	15.486	78.196
+Bujanur	15.668	78.437
+Bujanuru	15.668	78.437
+Bukkapur	15.928	78.134
+Bukkapuram	15.381	78.036
+Bukkapuram	15.476	78.565
+Bukkapuram	15.608	78.083
+Bukkapuram	15.928	78.135
+Burrareddipalle	15.216	78.445
+Burujupalle	15.331	78.868
+Burujupalle Tanda	15.330	78.850
+Byrapuram	15.785	78.333
+Cement Nagar	15.503	78.207
+Chabolu	15.435	78.495
+Chadarampenta	15.969	78.598
+Chagatur	15.917	78.160
+Chagaturu	15.930	78.233
+Chakarajuvemula	15.225	78.436
+Chakravarthulapalle	15.062	78.598
+Chakravatulapalle	15.062	78.599
+Chama Konda	15.963	78.961
+Chanamasettipalla	15.573	78.174
+Chandalur	15.222	78.544
+Chandamama Kuppa	15.230	78.822
+Chandluru	15.222	78.544
+Chandrareddipalle	15.349	78.928
+Chanugondla	15.143	78.165
+Chapirevula	15.454	78.435
+Chattireddipalle	15.357	78.907
+Chautkuru	15.724	78.226
+Chavuta Vagu	15.399	78.369
+Chelambasavayapalle	15.317	78.986
+Chelima	15.357	78.664
+Chelima	15.441	78.702
+Chelima Konda	15.286	78.821
+Chelimabhavi	15.048	78.804
+Chelimapaya Konda	15.208	78.949
+Chelimella	15.866	78.494
+Chellapadu	15.996	78.248
+Chenambasavaripalle	15.317	78.987
+Chenchugudem	15.773	78.971
+Chenchugudem	15.879	78.994
+Chenchuta Konda	15.119	78.729
+Chennakkapalle	15.660	78.340
+Chennampalle	15.017	78.125
+Chennampalle	15.209	78.169
+Chennamsetti Palle	15.573	78.174
+Chennareddipalle	15.068	78.958
+Chennavaram	15.012	78.953
+Chennupalle	15.188	78.931
+Chennur	15.379	78.555
+Chennuru	15.378	78.555
+Chentsugudem	15.837	78.857
+Chentsugudem	15.870	78.930
+Chentsugudem	15.871	78.897
+Chentsugudem	15.879	78.994
+Cherakucherla	15.779	78.332
+Cherlokotturu	15.305	78.114
+Cherlopalle	15.166	78.096
+Cherlopalle	15.384	78.991
+Cheruvupalle	15.405	78.263
+Chevulapalem	15.255	78.908
+Chikkudutigela Kattava	15.142	78.774
+Chilakala	15.523	78.396
+Chilakaloor	15.232	78.518
+Chilakaluru	15.232	78.517
+Chillamanipenta	15.244	78.692
+Chilrinenipalle	15.150	78.614
+Chimalatipalle	15.668	78.982
+Chindukuru	15.633	78.441
+Chinna Ahobilam	15.133	78.674
+Chinna Bodhanam	15.044	78.550
+Chinna Devalapuram	15.651	78.594
+Chinna Kambaloor	15.296	78.586
+Chinna Kopperla	15.305	78.333
+Chinna Mudyalapadu	15.959	78.048
+Chinna Tandrapadu	15.764	78.060
+Chinnabodanam	15.043	78.550
+Chinnaerra Konda	15.040	78.822
+Chinnagani Palle	15.525	78.937
+Chinnaganipalle	15.525	78.937
+Chinnakambaluru	15.297	78.586
+Chinnakolumalapalle	15.464	78.015
+Chinnakolumalapalli	15.464	78.015
+Chinnakopperla	15.305	78.333
+Chinnakottala	15.470	78.527
+Chinnamandlakonda	15.503	78.179
+Chinnamantralamma	15.836	78.857
+Chinnamaruru	15.974	78.148
+Chinnampalle	15.720	78.260
+Chinnarajupalem Tanda	15.338	78.059
+Chinnareddipalle	15.068	78.958
+Chinnatandrapadu	15.763	78.060
+Chinnavenurula	15.012	78.263
+Chinnavenuturla	15.012	78.263
+Chinta Kommadinne	15.063	78.534
+Chintagudapasela Konda	15.826	78.787
+Chintakommadinne	15.064	78.534
+Chintakunta	15.152	78.488
+Chintakunta	15.232	78.309
+Chintakunta	15.398	78.438
+Chintalacheruvu	15.619	78.289
+Chintalamani Metta	15.553	78.211
+Chintalapalle	15.050	78.999
+Chintalapalle	15.588	78.126
+Chintalapalle	15.737	78.286
+Chintalayapalle	15.020	78.105
+Chintamani Konda	15.133	78.963
+Chintapalli	15.588	78.126
+Chintavanipalle	15.351	78.900
+Chinthala	15.962	78.999
+Cholla veedu	15.525	78.944
+Chollavidu	15.525	78.944
+Chowtakur	15.724	78.226
+Cornakottala	15.232	78.165
+Daddanala	15.292	78.356
+Dakshina Kottala	15.327	78.615
+Damagatla	15.812	78.223
+Dandanpuram	15.845	78.014
+Danielpuram	15.471	78.485
+Danthera palle	15.279	78.892
+Dantilapalle	15.279	78.891
+Dantiralla Kuvva	15.817	78.995
+Dantlavanipenta	15.030	78.615
+Dara Kanama	15.509	78.143
+Deebaguntla	15.387	78.504
+Desaboyanapalle	15.122	78.611
+Devamada	15.829	78.117
+Devanagaram	15.253	78.889
+Devanur	15.728	78.259
+Devanuru	15.727	78.259
+Devara Konda	15.102	78.998
+Devara Konda	15.252	78.640
+Devara Konda	15.905	78.836
+Devara Kuppa	15.265	78.791
+Devarayapuram	15.147	78.489
+Dibaguntla	15.387	78.503
+Diguvakalvatala	15.040	78.338
+Diguvakalvatsla	15.040	78.338
+Diguvametta	15.395	78.829
+Diguvapadu	15.772	78.183
+Diguvatamballapalle	15.142	78.914
+Dinnedevarapadu	15.772	78.036
+Disichirutala Thanda	15.346	78.849
+Doddampalle	15.303	78.890
+Doddipadu	15.572	78.223
+Doddipadu	15.822	78.090
+Doddipalle	15.303	78.889
+Dona Konda	15.287	78.780
+Donakonda	15.667	78.998
+Dondakayaia Kuvva	15.828	78.997
+Dorakottalu	15.122	78.661
+Dornipadu	15.207	78.449
+Dudekulapalle	15.197	78.908
+Dudyala	15.882	78.542
+Dulalakuruva Konda	15.900	78.773
+Dulamvaripalle	15.095	78.911
+Dupadu	15.747	78.003
+Durgam Bhavi	15.559	78.302
+Durvesi	15.570	78.424
+Dwarakacharla	15.338	78.975
+Dwarakacherla	15.338	78.975
+Dwarakanagaram	15.506	78.544
+Eastern Ghats	15.010	78.771
+Edamakallu	15.290	78.993
+Edavalli	15.398	78.995
+Edavula Konda	15.092	78.850
+Eddula Konda	15.890	78.939
+Eddulapenta Konda	15.652	78.855
+Eddulatoka Konda	15.866	78.884
+Edurupadu	15.926	78.478
+Eggoni	15.163	78.283
+Egimani Kattava	15.774	78.894
+Eguva Ramapuram	15.150	78.905
+Eguvacherlopalle	15.895	78.966
+Eguvapottireddipalle	15.355	78.967
+Eguvatamballapalle	15.146	78.907
+Elaka Konda	15.046	78.703
+Ellavattula	15.343	78.605
+Emampur	15.895	78.100
+Emboy	15.560	78.117
+Enigadimudu	15.630	78.786
+Eplmaru Kuppa	15.140	78.799
+Ernapadu	15.544	78.571
+Erra Cheruvu	15.123	78.630
+Erra Konda	15.095	78.671
+Erra Konda	15.265	78.673
+Erra Konda	15.693	78.990
+Erragudi	15.384	78.164
+Erragudidinne	15.257	78.522
+Erraguduru	15.832	78.523
+Erraguntla	15.282	78.511
+Erramala Hills	15.469	78.077
+Erramatam	15.995	78.419
+Errlamatur	15.180	78.128
+Eti Avalatandrapadu	15.849	78.058
+Eti Avalatanrapadu	15.849	78.058
+Gachumetta	15.547	78.301
+Gadageri Bodu	15.158	78.855
+Gaddam Konda	15.499	78.875
+Gaddamakulapalli	15.274	78.144
+Gaddamankampatte	15.275	78.145
+Gadede Dona	15.658	78.378
+Gadidemadugu	15.780	78.145
+Gadigarevula	15.619	78.437
+Gadikota	15.258	78.909
+Gadivemula	15.679	78.422
+Gaggatur	15.385	78.365
+Gaggaturu	15.384	78.366
+Gajulapalle	15.405	78.619
+Galeru River	15.285	78.590
+Gali Chennaiah Palem	15.616	78.584
+Gali Konda	15.029	78.775
+Gali Konda	15.294	78.737
+Galikonda Dadi	15.375	78.755
+Gall Konda	15.229	78.734
+Gall Konda	15.472	78.763
+Gamgam Palli	15.453	78.983
+Ganapuram	15.915	78.386
+Gandaleru River	15.360	78.587
+Gandhi Sevasadan	15.460	78.615
+Gandhinagaram	15.256	78.453
+Ganganapalle	15.057	78.909
+Ganganapalle	15.453	78.983
+Gangavaram	15.423	78.565
+Gangayapalle	15.180	78.897
+Gani	15.666	78.316
+Gannapuram	15.474	78.469
+Gannepalle	15.751	78.965
+Gantavaram	15.487	78.981
+Gargeyapuram	15.780	78.145
+Garigala Konda	15.869	78.813
+Garla	15.013	78.695
+Garla Vagu	15.082	78.683
+Garumanukonda	15.532	78.180
+Gathapetula Konda	15.642	78.979
+Gattimanikonda	15.532	78.179
+Gautavaram	15.319	78.615
+Gazula Konda	15.107	78.700
+Gazulapalle	15.404	78.618
+Ghulam Nabipeta	15.253	78.267
+Ghulamaliabad	15.334	78.064
+Giddalur	15.086	78.255
+Giddalur	15.378	78.927
+Giddaluru	15.086	78.256
+Godiganuru	15.004	78.602
+Godigenuru	15.005	78.602
+Gokavaram	15.936	78.504
+Gokuladinne	15.264	78.195
+Gollagutta	15.406	78.194
+Gollapalle	15.383	78.605
+Gollavanichelike Bodu	15.235	78.769
+Gonampalle	15.285	78.616
+Gonavaram	15.435	78.325
+Gondimalla	15.206	78.354
+Gondiparla	15.827	78.065
+Gondumali	15.914	78.173
+Gontuvaripalie	15.062	78.896
+Gopalapuram	15.193	78.484
+Gopalunipalle	15.272	78.994
+Gopanapalle	15.271	78.994
+Gopavaram	15.434	78.576
+Gopavarampalle	15.184	78.931
+Gorakallu	15.565	78.411
+Gorukallu	15.565	78.411
+Gorumanukonda Tanda	15.513	78.179
+Gospadu	15.356	78.418
+Govindapalle	15.063	78.362
+Govindapalle	15.353	78.522
+Govindinne	15.261	78.404
+Govindinne	15.283	78.335
+Govindinne	15.405	78.197
+Govindpalle	15.352	78.523
+Gowthavaram	15.487	78.982
+Grandhivaramle	15.654	78.446
+Grandivemula	15.654	78.446
+Gubagundam	15.173	78.509
+Gudempalli Thanda	15.600	78.201
+Gudipadu	15.732	78.239
+Gulam Nabipeta	15.253	78.267
+Gulamaliabad	15.334	78.063
+Gulapalle	15.419	78.165
+Gulladurthi	15.162	78.354
+Gulladurti	15.162	78.353
+Gullasingavaram	15.248	78.161
+Gumiri Thanda	15.622	78.249
+Gumparamandinne	15.267	78.480
+Gumperumanudinne	15.267	78.479
+Gundam Konda	15.494	78.864
+Gundimalla	15.925	78.163
+Gundla Konda	15.449	78.845
+Gundla Konda	15.932	78.866
+Gundla Singavaram	15.249	78.160
+Gundlabrahmeswaram	15.667	78.750
+Gundu Konda	15.854	78.994
+Gundupapala	15.326	78.381
+Guni Konda	15.266	78.816
+Guni Konda	15.338	78.660
+Guni Konda	15.582	78.893
+Guni Konda	15.826	78.942
+Gunikunta Bodu	15.970	78.913
+Gunjalapadu	15.191	78.303
+Guntanala	15.381	78.377
+Guntapalle	15.231	78.941
+Gunthanala	15.382	78.378
+Guntuvaripalle	15.062	78.896
+Gunzalapadu	15.192	78.304
+Gurrala Konda	15.444	78.909
+Gurtapalle	15.231	78.942
+Guruvanipalle	15.077	78.017
+Guttapadu	15.665	78.165
+Gutupalle	15.426	78.046
+Guvvalakunta	15.951	78.577
+Hajibpuram	15.492	78.573
+Hajibupuram	15.492	78.571
+Hanumantaraidu	15.435	78.017
+Hanumantaraya Kottala	15.443	78.118
+Hanumantharayakottala	15.442	78.118
+Harapanna	15.248	78.080
+Harivaram	15.169	78.366
+Hatreddipalle	15.357	78.907
+Hindri River	15.820	78.063
+Hissesurapalla	15.235	78.907
+Hothramandinne	15.211	78.229
+Hotramandinne	15.210	78.230
+Husainapuram	15.630	78.184
+Husainpuram	15.383	78.203
+Husainpuram	15.445	78.045
+Husainpuram	15.629	78.184
+Hussainpuram	15.381	78.208
+Idala Konda	15.158	78.754
+Idala Konda	15.609	78.848
+Idamakallu	15.290	78.993
+Iduia Bodu	15.278	78.736
+Igvannapalle	15.288	78.913
+Iiiuru Kottapeta	15.277	78.257
+Illurukothapalle	15.277	78.258
+Ilussainpuram	15.446	78.045
+Imampur	15.895	78.101
+Indireswaram	15.903	78.630
+Injedu	15.087	78.416
+Ippachela Toka	15.051	78.761
+Irla Konda	15.856	78.778
+Iruku Sela	15.626	78.433
+Isakapalle	15.367	78.579
+Iskagundam	15.598	78.813
+Iskala	15.858	78.524
+Isranayak Tanda	15.204	78.018
+Itikala	15.049	78.096
+Itikyala	15.049	78.097
+Itkyalpadu	15.977	78.000
+Jaativartapalle	15.038	78.994
+Jadduvaripalle	15.935	78.450
+Jalakanur	15.699	78.330
+Jalakanuru	15.699	78.330
+Jallivani Pullala Cheruvu	15.499	78.922
+Jallivaripullalacheruvu	15.499	78.922
+Jambuladiane	15.180	78.520
+Jambuladinne	15.180	78.519
+Jambuladinne	15.251	78.211
+Jammimanu Kottala	15.741	78.462
+Jangalapalle	15.007	78.506
+Jangalijari Konda	15.679	78.787
+Jangampadu	15.893	78.192
+Jarlapadu	15.889	78.174
+Jativani Konda	15.209	78.783
+Jayarampuram	15.422	78.886
+Jeenepalle	15.283	78.468
+Jemullapalle	15.198	78.891
+Jillela	15.351	78.470
+Jillella	15.351	78.470
+Jillella	15.393	78.322
+Jinepalle	15.283	78.468
+Jinnepalle Kottala	15.279	78.460
+Jirupadu	15.593	78.444
+Joharapuram	15.814	78.061
+Joladarasi	15.253	78.340
+Jonnalarasi Kuppa	15.202	78.810
+Jotivaripalle	15.038	78.994
+Julepalle	15.385	78.434
+Junurvai	15.152	78.050
+Junutula	15.152	78.051
+Jupadu	15.861	78.385
+Jupadu Bungalow	15.864	78.385
+Jutur	15.855	78.447
+Jwalapuram	15.321	78.139
+Jyothi	15.061	78.796
+KVR Garden Colony	15.829	78.044
+Kadamalakalva	15.530	78.583
+Kadarabad	15.797	78.087
+Kadumur	15.760	78.230
+Kadumuru	15.760	78.230
+Kaipa	15.322	78.276
+Kaipa Vagu	15.290	78.341
+Kakanur	15.568	78.519
+Kakaravada	15.051	78.423
+Kakarawada	15.050	78.423
+Kalasapadu	15.108	78.941
+Kalavandalapadu	15.748	78.195
+Kalavapalle	15.450	78.965
+Kalenayak Tanda	15.317	78.040
+Kallabavapuram	15.839	78.181
+Kallur	15.800	78.032
+Kalluru	15.816	78.029
+Kalluru	15.961	78.231
+Kalugotla	15.285	78.349
+Kalugotla	15.617	78.051
+Kaluru	15.348	78.375
+Kalva	15.622	78.200
+Kalvabugga	15.605	78.174
+Kalvatala	15.057	78.141
+Kamalapuri	15.199	78.250
+Kamatiakunta	15.565	78.044
+Kambalapalle	15.841	78.506
+Kaminenipalle	15.340	78.493
+Kammamonipalle	15.151	78.614
+Kammavaripalle	15.039	78.237
+Kammavaripalli	15.039	78.237
+Kampamalla	15.203	78.373
+Kanagiripalle	15.244	78.029
+Kanakadripalle	15.047	78.071
+Kanala	15.120	78.287
+Kanala	15.424	78.454
+Kanalapalle	15.378	78.500
+Kanama Konda	15.318	78.789
+Kanantula Konda	15.425	78.795
+Kanchi Palle	15.362	78.883
+Kanchipalle	15.362	78.882
+Kanchupadu	15.965	78.040
+Kanchuralla Bodu	15.458	78.778
+Kandikayapalle	15.487	78.243
+Kandikayapalli	15.487	78.244
+Kannamadakala	15.703	78.188
+Kanupulapalle	15.283	78.261
+Kappala Vagu	15.450	78.421
+Kapulapalle	15.283	78.261
+Karakala	15.634	78.123
+Karanamvaripalle	15.094	78.965
+Karatala Konda	15.192	78.735
+Karimaddala	15.607	78.507
+Karivena	15.855	78.557
+Karnamvaripalle	15.094	78.966
+Kasipur	15.864	78.101
+Kasipuram	15.131	78.195
+Katavani Kunta Palli	15.357	78.118
+Katikavanikunta	15.372	78.116
+Katteragandla	15.009	78.958
+Kattiarallapalle	15.300	78.957
+Kattirallapalle	15.300	78.957
+Kattula Konda	15.788	78.831
+Kattuladevara Konda	15.841	78.827
+Kavuluru	15.491	78.390
+Kesavapuram	15.073	78.959
+Kesavapuram	15.521	78.010
+Kesinayanipalle	15.079	78.170
+Ketavaram	15.741	78.157
+Kethavaram	15.742	78.157
+Khajipet	15.716	78.294
+Khajipuram	15.131	78.195
+Kistampalli	15.286	78.973
+Kodachela Kuppa	15.075	78.784
+Koddara Badara	15.309	78.554
+Koilakuntla	15.231	78.318
+Koilkuntla	15.231	78.317
+Kokkerancha	15.913	78.471
+Kolimi Konda	15.515	78.792
+Kolimigundla	15.076	78.108
+Kollabavapuram	15.839	78.181
+Kollamvagumetta	15.536	78.313
+Kolumalapalle	15.477	78.129
+Kolumula Toka	15.319	78.688
+Kolumulapalle	15.478	78.129
+Komarolu	15.558	78.157
+Komativani Bhavi	15.719	78.861
+Kommanenipalle	15.152	78.613
+Kommanuru	15.304	78.909
+Kommunuru	15.304	78.908
+Kommurikottala	15.434	78.082
+Komuruikottala	15.434	78.082
+Konapuram	15.253	78.129
+Konda Eru	15.625	78.764
+Kondajutur	15.546	78.406
+Kondajuturu	15.546	78.407
+Kondamanayanipalle	15.137	78.043
+Kondamandavanipalle	15.137	78.044
+Kondamayapalle	15.256	78.590
+Kondampalle	15.085	78.608
+Kondapeta	15.092	78.916
+Kondapeta	15.383	78.909
+Kondapuram	15.196	78.469
+Kondasunkesula	15.055	78.303
+Kondrajupalle	15.001	78.918
+Kondupalle	15.112	78.459
+Konededu	15.487	78.323
+Koneru	15.935	78.109
+Konetammapalle	15.854	78.205
+Kongala Veedu	15.354	78.926
+Kongalavidu	15.354	78.925
+Konidedu	15.486	78.323
+Konidela	15.926	78.284
+Kontalapadu	15.646	78.147
+Koppalakunta Kottala	15.274	78.447
+Koratamaddi	15.578	78.440
+Korindatoka Kuppa	15.210	78.922
+Korrapolur	15.702	78.422
+Korrapoluru	15.702	78.422
+Kortikunta	15.581	78.026
+Kota Konda	15.364	78.684
+Kotakandukuru	15.088	78.544
+Kotakonda	15.364	78.625
+Kotapadu	15.055	78.197
+Kotapadu	15.320	78.485
+Kotha Kandukur	15.088	78.543
+Kotha Kota	15.319	78.858
+Kothapalle	15.374	78.040
+Kothula Motu	15.734	78.875
+Kotta Bhanakacharla	15.802	78.536
+Kotta Bhavi	15.202	78.843
+Kotta Jillelapadu	15.884	78.185
+Kotta Kazipet	15.709	78.299
+Kotta Ramapuram	15.823	78.568
+Kotta Uppaluru	15.073	78.936
+Kottaburuzupalle	15.331	78.867
+Kottakota	15.319	78.857
+Kottala	15.004	78.971
+Kottala	15.068	78.509
+Kottala	15.341	78.609
+Kottala	15.374	78.091
+Kottala	15.441	78.178
+Kottala	15.464	78.516
+Kottala	15.559	78.424
+Kottala	15.571	78.217
+Kottala	15.648	78.273
+Kottala	15.654	78.165
+Kottalachampalle	15.014	78.950
+Kottalacheruvu	15.951	78.617
+Kottalapalle	15.364	78.580
+Kottapalle	15.018	78.613
+Kottapalle	15.073	78.936
+Kottapalle	15.135	78.324
+Kottapalle	15.232	78.164
+Kottapalle	15.238	78.582
+Kottapalle	15.269	78.429
+Kottapalle	15.373	78.040
+Kottapalle	15.400	78.945
+Kottapalle	15.511	78.528
+Kottapalle	15.583	78.936
+Kottapalle	15.946	78.546
+Kottapeta	15.159	78.285
+Kottapeta	15.434	78.002
+Kottapeta	15.837	78.045
+Kottapeta	15.944	78.163
+Kottavengupalle	15.800	78.078
+Kottoru	15.246	78.588
+Kottur	15.246	78.588
+Kottur	15.370	78.617
+Kotturu	15.369	78.618
+Kotturu	15.394	78.352
+Kotturu	15.407	78.456
+Kotturu	15.583	78.936
+Kotula Mora	15.198	78.985
+Kotula Motu	15.843	78.959
+Krishnagiri	15.321	78.108
+Krishnampalle	15.286	78.973
+Krishnamrajupalle	15.354	78.966
+Krishnamsettipalle	15.369	78.884
+Krishnapuram	15.084	78.587
+Krishnapuram	15.296	78.422
+Krishnapuram	15.595	78.044
+Krishnapuram	15.758	78.487
+Krishnapuram	15.885	78.643
+Krishnaraopeta	15.867	78.433
+Krishnareddi Bhavi	15.486	78.031
+Krishtipadu	15.195	78.366
+Kristam Setti Palle	15.370	78.884
+Kristipadu	15.195	78.368
+Kristnapuram	15.596	78.044
+Kudavelli	15.940	78.228
+Kudupa Konda	15.907	78.863
+Kudurumamilla	15.449	78.832
+Kulluru	15.348	78.375
+Kundamayapalle	15.068	78.040
+Kunti	15.440	78.724
+Kunukuntla	15.190	78.039
+Kurapenta Konda	15.847	78.920
+Kuriki Bodu	15.137	78.761
+Kurnool	15.831	78.043
+Kurra Vagu	15.408	78.377
+Kurukunda	15.922	78.583
+Kyapa	15.322	78.276
+Kyatur	15.976	78.085
+Kyaturu	15.975	78.085
+Lakshampalle	15.038	78.274
+Lakshmaiah Thanda	15.640	78.341
+Lakshmi Nagar	15.813	78.041
+Lakshmipalle	15.038	78.274
+Lalapet	15.214	78.534
+Lambadi Huts	15.433	78.875
+Lambadi Penta	15.204	78.018
+Lambadi Thanda	15.059	78.616
+Lampakonda Toka	15.005	78.723
+Laxmapuram	15.906	78.338
+Lengala Konda	15.126	78.795
+Lingala	15.325	78.373
+Lingalapalle	15.575	78.086
+Lingalapalli	15.576	78.086
+Lingam Dinne	15.109	78.481
+Lingamavai	15.921	78.083
+Lingamayapalle	15.197	78.587
+Lingambadi	15.276	78.177
+Lingambadu	15.277	78.177
+Lingamdinne	15.085	78.287
+Lingamdinne	15.109	78.482
+Linganavai	15.921	78.084
+Lingapuram	15.235	78.897
+Lingapuram	15.617	78.567
+Lingapuram	15.821	78.403
+Lingareddi Palle	15.291	78.969
+Lingareddipalle	15.077	78.975
+Lingareddipalle	15.291	78.969
+Lingareddipalle	15.389	78.972
+Lingasanipalle	15.958	78.206
+Loddipalle	15.685	78.065
+Lokki	15.608	78.869
+Lokki Konda	15.543	78.828
+Lokkiramapuram	15.043	78.018
+Machinenipalle	15.257	78.566
+Madananlapuram	15.017	78.075
+Madanantapuram	15.017	78.075
+Madanantapuram	15.228	78.973
+Madarisupalle	15.326	78.170
+Madasupalli	15.327	78.170
+Maddipenta	15.726	78.798
+Madduleni Konda	15.858	78.839
+Maddur	15.426	78.384
+Maddur	15.748	78.484
+Madduru	15.425	78.383
+Madduru	15.748	78.484
+Madhavaram	15.665	78.533
+Madupuram	15.532	78.048
+Mahadevapuram	15.390	78.626
+Mahanandi	15.470	78.618
+Mahanandipalle	15.092	78.960
+Mahdlem	15.865	78.328
+Maikal Tippa	15.500	78.792
+Malametta	15.549	78.267
+Malasela Bhavi	15.544	78.337
+Malavanipeta	15.341	78.605
+Maligandla Konda	15.274	78.716
+Mallamma Sela	15.521	78.396
+Mallareddipalle	15.236	78.990
+Mallareddiredanagaram	15.137	78.495
+Mallavanipalle	15.569	78.105
+Mallepula Vara	15.692	78.022
+Mallni Konda	15.764	78.797
+Malluvaripalle	15.128	78.945
+Malyala	15.888	78.239
+Mamidalapadu	15.854	78.015
+Mamidimanu Chelima	15.187	78.709
+Mamidimanu Chelima	15.426	78.696
+Mamidonipalle	15.671	78.383
+Mamillapalle	15.096	78.966
+Manchalakatta	15.680	78.351
+Mandaloor	15.192	78.529
+Mandaluru	15.192	78.529
+Mandlavanipalli	15.569	78.104
+Mandlem	15.861	78.327
+Mangalapalle	15.692	78.110
+Mangalapalli	15.692	78.110
+Mangampeta	15.310	78.089
+Mangampeta Tanda	15.293	78.061
+Mangapalle	15.102	78.263
+Mannanayak Tanda	15.209	78.036
+Manti Konda	15.039	78.769
+Manti Konda	15.150	78.741
+Mantralamma Pass	15.875	78.862
+Marakapuram	15.036	78.991
+Maria Konda	15.344	78.690
+Markapuram	15.036	78.991
+Markem Bodu	15.583	78.824
+Marrikunta	15.521	78.065
+Marrimakulapalle	15.292	78.076
+Marrimanu Kuppa	15.228	78.786
+Marripalle	15.100	78.584
+Marukunta	15.521	78.065
+Masamasidu	15.846	78.022
+Masapeta	15.754	78.200
+Maseedupuram	15.411	78.524
+Masidupuram	15.411	78.524
+Mayalur	15.105	78.359
+Mayaluru	15.106	78.360
+Medaravanibhavi	15.202	78.672
+Medpalli	15.543	78.087
+Meedivemula	15.672	78.101
+Meerapuram	15.337	78.168
+Metta	15.447	78.901
+Mettupalle	15.241	78.116
+Middela	15.051	78.923
+Middelu	15.051	78.923
+Midivemula	15.672	78.102
+Miduthuru	15.770	78.289
+Miduturu	15.770	78.290
+Mikkinenipalle	15.065	78.270
+Military Colony	15.791	78.099
+Minnapuram	15.461	78.500
+Mirapuram	15.337	78.168
+Mirjapuram	15.091	78.139
+Mitnala	15.396	78.393
+Mittakandala	15.803	78.475
+Mittalapalle	15.121	78.611
+Mittamidepalle	15.352	78.905
+Mittamidi Lingapuram	15.935	78.520
+Mittamidipalle	15.246	78.991
+Mittamidipalle	15.352	78.905
+Mittapalle	15.120	78.610
+Mittapalle	15.311	78.245
+Mittapuram	15.263	78.333
+Modam Palle	15.367	78.906
+Modampalle	15.367	78.906
+Modarupalle	15.501	78.992
+Mogalai Uppalur	15.299	78.362
+Moktampuram	15.305	78.983
+Mondikattagudem	15.615	78.602
+Morripandiri Konda	15.628	78.854
+Moru Konda	15.741	78.958
+Motakalapalle	15.407	78.540
+Mothukur	15.664	78.559
+Mottu Palle	15.254	78.963
+Mottupalle	15.256	78.967
+Motukulapalle	15.407	78.541
+Muchalapuri	15.153	78.279
+Muchchatlesswara	15.408	78.112
+Muchchelapuri	15.153	78.279
+Muchumarri	15.970	78.306
+Muddamvaripalle	15.042	78.973
+Muddavaram	15.499	78.098
+Muddireddipalle	15.112	78.990
+Mudduletiswami	15.359	78.090
+Mudigedu	15.187	78.264
+Mudigodu	15.187	78.263
+Mudireddipalle	15.111	78.990
+Mudumvaripalle	15.043	78.973
+Muduvagulu	15.487	78.693
+Mukkamalla	15.159	78.256
+Mukthapuram	15.305	78.983
+Mukundapuram	15.162	78.614
+Mulapalle	15.040	78.920
+Mulapalle	15.220	78.982
+Mulasagaram	15.474	78.469
+Munagala	15.539	78.453
+Munagalapadu	15.858	78.002
+Mundla Padu	15.330	78.900
+Mundlapadu	15.330	78.899
+Munglpadu	15.859	78.002
+Murvakonda	15.961	78.286
+Musalayyacheruvu	15.493	78.070
+Musalimadugu	15.984	78.442
+Musalreddipalle	15.108	78.954
+Mushta Palle	15.847	78.621
+Muthaloor	15.178	78.569
+Muthyalapadu	15.039	78.597
+Muttaluru	15.177	78.568
+Muttamedapalle	15.246	78.991
+Muttivani Tippa	15.627	78.800
+Mutyalamma Konda	15.766	78.858
+Mutyalapadu	15.040	78.599
+Muzaffar Nagar	15.801	78.022
+NCC Nagar	15.798	78.038
+Nagalooty	15.797	78.242
+Nagaluti	15.797	78.242
+Nagamallakunta	15.411	78.012
+Nagarajupalle	15.028	78.431
+Nagarajupalle	15.043	78.070
+Nagireddipalle	15.040	78.387
+Nagireddipalle	15.161	78.520
+Nagireddipalle	15.265	78.570
+Nagulavaram	15.212	78.591
+Nagulavaram	15.386	78.466
+Nainalappaswami	15.010	78.377
+Nakkaladinne	15.209	78.545
+Nalagondapalle	15.082	78.969
+Nalla Konda	15.066	78.825
+Nalla Vagu	15.308	78.337
+Nallagandupalle	15.082	78.969
+Nallagatla	15.215	78.502
+Nallaguntla	15.322	78.934
+Nallaguntla	15.865	78.918
+Nallakalva	15.834	78.593
+Nallatimmayapalle	15.236	78.475
+Nallavagupalle	15.160	78.505
+Nallavagupalle	15.178	78.552
+Namatirtam	15.096	78.595
+Nandanapalle	15.790	78.092
+Nandavaram	15.374	78.280
+Nandavaram	15.424	78.319
+Nandikanama Pass	15.396	78.679
+Nandikotkur	15.856	78.270
+Nandikunta	15.904	78.561
+Nandimpalle	15.236	78.476
+Nandipadu	15.037	78.157
+Nandipalle	15.453	78.547
+Nandivargam	15.423	78.318
+Nandyal	15.474	78.481
+Nandyal Tank	15.489	78.503
+Nandyala	15.485	78.485
+Nannur	15.719	78.086
+Naramamalu Konda	15.990	78.890
+Narapureddi Kottala	15.002	78.973
+Narasannapalle	15.045	78.921
+Narasapuram	15.052	78.932
+Narasapuram	15.172	78.576
+Narasapuram	15.541	78.005
+Narasepalle	15.131	78.363
+Narasimhunipalle	15.290	78.976
+Narava	15.358	78.958
+Naravareddikottala	15.004	78.973
+Narayana Konda	15.104	78.792
+Narayanapalle	15.668	78.954
+Narayanapuram	15.649	78.588
+Narlapaya Konda	15.816	78.867
+Narnuru	15.715	78.083
+Narsepalle	15.131	78.364
+Narsimhareddipalle	15.081	78.379
+Natla Kothur	15.225	78.256
+Natlakotturu	15.225	78.256
+Nayampalle	15.710	78.284
+Nayanalappa Konda	15.011	78.377
+Nayanipalle	15.038	78.869
+Nayanipalle	15.087	78.077
+Nayunipalli	15.038	78.868
+Nehru Nagar	15.966	78.282
+Nehrunagaram	15.379	78.469
+Nelampadu	15.008	78.524
+Neradi Sela	15.577	78.388
+Neralla Vagu	15.415	78.258
+Neravada	15.491	78.375
+Nerawada	15.491	78.376
+Neredu Konda	15.522	78.844
+Nichchenametla	15.237	78.150
+Nichenametla	15.237	78.150
+Nilalpuram	15.186	78.881
+Nilapuram	15.186	78.881
+Nilimani Kuvva	15.788	78.913
+Nilugondla	15.247	78.225
+Nunepalle	15.465	78.485
+Nunepalli	15.455	78.479
+Nutalabhavi	15.170	78.682
+Nutanapalle	15.777	78.087
+Obalampalle	15.137	78.551
+Obalapuram	15.060	78.959
+Obalapuram	15.302	78.876
+Obujapuramtanda	15.288	78.866
+Obulampalle	15.138	78.551
+Obulapuram	15.060	78.958
+Obulapuram	15.302	78.877
+Obuleshunipenta	15.669	78.810
+Ontijerri Konda	15.785	78.806
+Onugudisa Thanda	15.045	78.627
+Orvakal	15.685	78.177
+Orvakal Rock Garden	15.692	78.152
+Owk	15.209	78.117
+Pachcharla	15.404	78.714
+Pachcherla	15.403	78.719
+Pacherla Vagu	15.395	78.368
+Padakandla	15.141	78.522
+Paddagummani Konda	15.639	78.293
+Padidempadu	15.812	78.095
+Padigapadu	15.124	78.384
+Padigepadu	15.124	78.384
+Pagidyala	15.935	78.338
+Paibagala	15.616	78.355
+Paipalem	15.787	78.229
+Pairati Konda	15.163	78.700
+Palakaleru	15.596	78.147
+Palakolanu	15.595	78.147
+Palamotu Konda	15.554	78.972
+Palasagaram	15.121	78.530
+Palem Cheruvu	15.967	78.595
+Paleru Vanka	15.299	78.351
+Palkur	15.414	78.250
+Paluguntipalle	15.480	78.963
+Paluguttapalle	15.480	78.963
+Palur	15.004	78.444
+Paluru	15.003	78.444
+Pamileru River	15.101	78.708
+Pamileti Narasimhaswami	15.092	78.741
+Pamireddipalle	15.079	78.187
+Pamulapadu	15.839	78.492
+Pamulapalle	15.402	78.920
+Panchalingala	15.864	78.020
+Pandillapalle	15.295	78.615
+Pandipadu	15.793	78.017
+Pandlapuram	15.344	78.255
+Pandurangapuram	15.440	78.433
+Pangadi	15.924	78.833
+Panidempadu	15.812	78.095
+Paniem	15.518	78.349
+Panyam	15.508	78.344
+Papampalle	15.134	78.430
+Papasanikottala	15.460	78.073
+Papayapalle	15.044	78.371
+Papineni Palle	15.680	78.934
+Papinenipalle	15.680	78.934
+Papireddipalle	15.024	78.944
+Papludubyyannaswami	15.319	78.809
+Paramatur	15.625	78.524
+Parayapalle	15.190	78.483
+Parnapalle	15.557	78.534
+Parumanchala	15.797	78.391
+Pasupala	15.775	78.076
+Pasupula	15.328	78.018
+Pasupula	15.775	78.077
+Pasupula Tanda	15.332	78.033
+Pasurapadu	15.374	78.428
+Pasurupadu	15.373	78.428
+Patakandukuru	15.089	78.495
+Patanagaram	15.357	78.118
+Patapadu	15.329	78.159
+Pataramapuram	15.119	78.935
+Patha Kandukur	15.089	78.496
+Pathapadu	15.329	78.159
+Pathapullagummi	15.622	78.029
+Payakattu	15.454	78.270
+Payalapalle	15.271	78.944
+Payalapalle	15.414	78.928
+Pedachama	15.938	78.936
+Pedda Ahobilam	15.125	78.735
+Pedda Bodhanam	15.039	78.544
+Pedda Bodu	15.225	78.960
+Pedda Chintakunta	15.152	78.487
+Pedda Devalapuram	15.643	78.548
+Pedda Emmanur	15.069	78.431
+Pedda Kambaloor	15.303	78.614
+Pedda Konda	15.248	78.671
+Pedda Konda	15.888	78.865
+Pedda Konda	15.931	78.977
+Pedda Kopperla	15.297	78.329
+Pedda Motam	15.801	78.913
+Pedda Tekur	15.731	78.003
+Pedda Vagu	15.334	78.257
+Peddabodanam	15.039	78.544
+Peddachama	15.936	78.930
+Peddacheruvu	15.970	78.838
+Peddaerra Konda	15.038	78.810
+Peddakambaluru	15.302	78.614
+Peddakopperla	15.297	78.329
+Peddamanti Konda	15.799	78.787
+Peddamanti Konda	15.859	78.869
+Peddamantralamma	15.882	78.895
+Peddamudiyam	15.012	78.451
+Peddanagani Konda	15.065	78.758
+Peddapayalapalle	15.401	78.920
+Peddarajapalem	15.325	78.051
+Peddarajupalem	15.325	78.051
+Peddatekuru	15.731	78.003
+Peddaventhurla	15.026	78.247
+Peddaventurla	15.026	78.247
+Peddaya Konda	15.777	78.757
+Peddayammanuru	15.069	78.430
+Penchikalapalle	15.734	78.499
+Penchikalapalli	15.734	78.499
+Pendalapuram	15.343	78.255
+Pendekallu	15.537	78.056
+Pendlimarri	15.079	78.960
+Perayapalle	15.191	78.483
+Pernikala	15.085	78.065
+Perur	15.274	78.536
+Peruru	15.274	78.536
+Perusomala	15.059	78.208
+Perusomula	15.058	78.208
+Pesaravayi	15.653	78.485
+Pesurutla Konda	15.731	78.756
+Petnikota	15.085	78.062
+Pidugupalle	15.059	78.968
+Pikkilivanipalle	15.496	78.043
+Pikkilivanipalli	15.496	78.042
+Pikkillapalle	15.141	78.030
+Pikkillapalle Tanda	15.141	78.030
+Pillangoli Konda	15.527	78.828
+Pillangolla Konda	15.193	78.695
+Pinnampalle	15.719	78.260
+Pinnapuram	15.588	78.267
+Pirusabpeta	15.767	78.275
+Pittigunta	15.064	78.960
+Pochupalle	15.242	78.971
+Podilekondapalle	15.356	78.965
+Podili Konda Palle	15.356	78.966
+Polur	15.534	78.436
+Poluru	15.534	78.436
+Ponnapuram	15.461	78.500
+Porumamilla	15.009	78.989
+Potamsettipalle	15.500	78.975
+Pothireddypadu	15.888	78.420
+Pothulapadu	15.902	78.419
+Pottipadu	15.187	78.357
+Poyalapalle	15.271	78.944
+Pratakota	15.914	78.366
+Pratakota	15.950	78.383
+Pudicherla	15.726	78.132
+Pudur	15.853	78.147
+Puduru	15.847	78.139
+Pulatala	15.828	78.074
+Pulatota	15.827	78.074
+Pulatota Kottala	15.297	78.496
+Pulimaddi	15.539	78.462
+Pullagummi	15.617	78.028
+Pullagurapalle	15.255	78.604
+Pullareddipalle	15.116	78.946
+Pullareddypalle	15.116	78.946
+Puricherla	15.726	78.132
+Pusulur	15.425	78.405
+Pusuluru	15.425	78.405
+Putsakayyalapalle	15.037	78.387
+Putsakayyapalle	15.038	78.387
+Puttapaya Konda	15.165	78.982
+Puttupalle	15.496	78.574
+Racherla	15.463	78.966
+Ragavarajupuram	15.249	78.143
+Raghavarajupalle	15.044	78.074
+Raghavarajupuram	15.249	78.143
+Ragimanupodu Konda	15.340	78.799
+Rahimanpuram	15.405	78.052
+Raitunagar	15.449	78.476
+Rajanagaram	15.249	78.463
+Rajupalem	15.131	78.945
+Rajupalem	15.325	78.973
+Rajupeta	15.360	78.885
+Rallakotturu	15.289	78.198
+Ram Nagar	15.812	78.052
+Rama Tirtham	15.441	78.285
+Ramabhadrapalle	15.079	78.236
+Ramachandrapuram	15.185	78.459
+Ramakrishnapuram	15.014	78.185
+Ramakrishnapuram	15.416	78.224
+Ramallakota	15.573	78.001
+Ramamurtinagar	15.377	78.412
+Ramapuram	15.138	78.116
+Ramapuram	15.149	78.905
+Ramapuram	15.220	78.604
+Ramapuram	15.391	78.069
+Ramapuram	15.506	78.042
+Ramapuram	15.592	78.556
+Ramasamudram	15.826	78.458
+Ramatheertham	15.442	78.285
+Ramavaram	15.284	78.125
+Ramavaripalle	15.264	78.955
+Ramireddypalem	15.078	78.187
+Rampadu	15.029	78.946
+Rampalle	15.036	78.530
+Rangapuram	15.410	78.075
+Rangapuram	15.724	78.970
+Rangareddipalle	15.388	78.972
+Rangaswami	15.439	78.008
+Rangaswami	15.515	78.869
+Rangaswami	15.621	78.318
+Rasullada	15.559	78.424
+Rasulpeta	15.513	78.383
+Rasulupeta	15.513	78.383
+Ravulapalle	15.319	78.968
+Rayamalpuram	15.527	78.462
+Rayapadu	15.362	78.375
+Reddicherla	15.229	78.990
+Reddipalle	15.107	78.228
+Reddipalle	15.174	78.895
+Reddipalle	15.222	78.599
+Reddivarijambuladinne	15.040	78.443
+Regadigudur	15.713	78.478
+Regadiguduru	15.713	78.478
+Renupalle	15.304	78.967
+Repalle	15.547	78.080
+Repalli	15.548	78.080
+Revanur	15.302	78.372
+Revanuru	15.301	78.372
+Ridugupalle	15.059	78.968
+Right Muni Madugu	15.562	78.352
+Rittigunta	15.065	78.960
+Rollampadu	15.866	78.136
+Rollapadu	15.736	78.364
+Rollapenta	15.890	78.807
+Roza	15.842	78.038
+Rudravaram	15.242	78.604
+Rudravaram	15.558	78.108
+Rudravaram	15.757	78.089
+Rudravaram	15.850	78.469
+Rupamagudi	15.099	78.384
+Rupanagudi	15.099	78.384
+Rustumnagaram	15.668	78.981
+Rutupalle	15.304	78.966
+Sadukollam	15.329	78.176
+Sagudi Konda	15.215	78.668
+Sakunala	15.664	78.239
+Saleem Nagar	15.484	78.474
+Sali Bodu	15.511	78.860
+Salipuram	15.991	78.054
+Salla Vagu	15.697	78.409
+Sambavaram	15.413	78.495
+Sandrapodu	15.322	78.780
+Sangapatnam	15.153	78.141
+Sanjamala	15.148	78.299
+Sanjeevarao Peta	15.282	78.894
+Sanjemula	15.147	78.299
+Sanjivanagar Thanda	15.869	78.686
+Sanjivaraopeta	15.282	78.893
+Sankalapuram	15.330	78.275
+Sankarenipalle	15.950	78.353
+Sankavaram	15.049	78.983
+Sankhavaram	15.050	78.984
+Santajuturu	15.626	78.534
+Santhajutur	15.626	78.536
+Santhanikota	15.894	78.208
+Sarafarajapuram	15.548	78.028
+Sarparajapuram	15.548	78.029
+Sarvaipalle	15.091	78.461
+Sarvayapalle	15.091	78.461
+Satanikota	15.915	78.209
+Satyanarayanapuram	15.363	78.464
+Saudaradinne	15.237	78.301
+Sekunala	15.665	78.240
+Sembalapuram	15.532	78.121
+Shankalapuram	15.533	78.121
+Shantinagaram	15.263	78.509
+Shantinilayam	15.813	78.510
+Shayapalle	15.523	78.942
+Shivaram Kottala	15.395	78.420
+Shotrium Chennampalle	15.017	78.125
+Shrinivasapuram	15.328	78.440
+Shripatiraopeta	15.896	78.625
+Siddamurthypalle	15.092	78.946
+Siddanagatta	15.574	78.061
+Siddangatta	15.574	78.061
+Siddapuram	15.857	78.663
+Siddepalle	15.859	78.624
+Siddhamurtipalle	15.092	78.946
+Singampalle	15.224	78.892
+Singanapalle	15.178	78.153
+Singarajupalle	15.955	78.478
+Singaraya Konda	15.139	78.689
+Singaraya Konda	15.147	78.929
+Singarayapalle	15.135	78.925
+Singavaram	15.120	78.149
+Singavaram	15.574	78.575
+Singavaram	15.847	78.117
+Sirideddipalle	15.784	78.082
+Sirvel	15.160	78.587
+Sirvel	15.321	78.534
+Sitaramapuram	15.285	78.036
+Sitaramapuram	15.439	78.551
+Sitaramapuram	15.528	78.124
+Sitarampuram	15.528	78.124
+Sitarampuram	15.751	78.124
+Sitrampuram	15.284	78.038
+Sivappa Nagar	15.809	78.023
+Sivapuram	15.214	78.192
+Sivapuram	15.960	78.498
+Sivarampuram	15.437	78.552
+Sivavaram	15.214	78.191
+Smc Vanamulapadu	15.965	78.315
+Solipuram	15.950	78.210
+Somapuram	15.386	78.053
+Somapuram	15.713	78.422
+Somayajulapalle	15.583	78.179
+Somayajupalle	15.570	78.582
+Somyajulapalle	15.583	78.179
+Sopumadi	15.233	78.048
+Soulderdinne	15.237	78.301
+Southkottala	15.327	78.614
+Sreerangapuram	15.340	78.617
+Sri Rama Nagar	15.811	78.042
+Srinagaram	15.466	78.609
+Sriramnagar	15.371	78.442
+Srirangapuram	15.340	78.618
+Styavolu	15.400	78.983
+Subbareddypalem	15.447	78.440
+Sudda Bodu	15.179	78.975
+Suddamalla	15.115	78.367
+Suddapalle	15.063	78.492
+Sudi Bodu	15.658	78.807
+Sudireddipalle	15.785	78.082
+Sugal Penta	15.292	78.061
+Sugalimetta	15.477	78.520
+Sugalimetta	15.536	78.313
+Sukkala Ghattu	15.552	78.872
+Sultanpur	15.873	78.161
+Sultanpuram	15.222	78.609
+Sunkesula	15.129	78.189
+Sunkesula	15.743	78.304
+Suravari Palle	15.263	78.969
+Suravaripalle	15.263	78.969
+Surepalle	15.235	78.907
+Surikasula	15.129	78.189
+Tadakanapalle	15.719	78.037
+Tadugu	15.114	78.828
+Takkasela	15.979	78.038
+Talamudipi	15.694	78.379
+Tallalingamdinne	15.198	78.599
+Tallallngamdlone	15.198	78.600
+Tallapalle	15.319	78.898
+Tambadapalle	15.276	78.223
+Tambalapalle	15.060	78.990
+Tamballapalli	15.276	78.223
+Tammadapalle	15.475	78.552
+Tammarajupalle	15.548	78.230
+Tampalapalle	15.060	78.990
+Tamullapalle	15.198	78.891
+Tangadancha	15.857	78.357
+Tangaturu	15.349	78.346
+Tangutoor	15.349	78.345
+Tapasikonda	15.462	78.055
+Tarigopula	15.839	78.417
+Tartur	15.845	78.316
+Tatipadu	15.875	78.390
+Tekka	15.420	78.496
+Tekula Dadi	15.008	78.809
+Telecom Nagar	15.798	78.050
+Tellapadu	15.095	78.907
+Tellapdu	15.096	78.907
+Tellapuri	15.361	78.383
+Telugu Peta	15.487	78.483
+Thadakanapalle	15.718	78.037
+Thakkasila	15.978	78.039
+Thammadapalle	15.475	78.552
+Thammarajupalle	15.548	78.230
+Thellatippa	15.407	78.945
+Thimma Puram	15.406	78.949
+Thimmanapalle	15.168	78.603
+Thimmanayunipeta	15.021	78.159
+Thimmapuram	15.400	78.300
+Thimmapuram	15.488	78.574
+Thimmapuram	15.787	78.353
+Thippayapalle	15.662	78.219
+Thodendlapalle	15.030	78.585
+Thogarchedu	15.449	78.419
+Thudicherla	15.765	78.451
+Thudumuladinne	15.088	78.318
+Thukiah	15.420	78.496
+Thukiah	15.477	78.484
+Thummala Bayalu	15.962	78.932
+Thummalamenta	15.028	78.023
+Thummalur	15.871	78.430
+Thurimella	15.523	78.985
+Timmamma	15.435	78.660
+Timmamma Konda	15.471	78.679
+Timmanapalle	15.169	78.603
+Timmanapalli	15.660	78.583
+Timmanayanipeta	15.020	78.159
+Timmapuram	15.400	78.300
+Timmapuram	15.406	78.949
+Timmapuram	15.489	78.574
+Timmapuram	15.532	78.048
+Tippanapalle	15.065	78.566
+Tippareddipalle	15.198	78.588
+Tippayapalle	15.662	78.219
+Tirripadu	15.591	78.444
+Tirumalamadappaswami	15.185	78.994
+Tirumalandhaswami	15.344	78.817
+Tirupathipalle	15.363	78.999
+Todendlapalle	15.029	78.585
+Togarchedu	15.449	78.419
+Tripurapuram	15.366	78.984
+Tudumaladinne	15.088	78.318
+Tummala Kottala	15.341	78.610
+Tummalabayalu	15.962	78.932
+Tummalapalle	15.246	78.913
+Tummalapenta	15.028	78.023
+Tummalaperna	15.026	78.024
+Tungabhadra River	15.912	78.197
+Tungabhadra River	15.966	78.252
+Turimella	15.523	78.985
+Tuvvapalle	15.220	78.604
+Udumalpuram	15.473	78.439
+Udumalpuram (R)	15.473	78.439
+Umapatinagar	15.312	78.407
+Undavelli	15.942	78.038
+Undutla	15.602	78.333
+Ungala	15.870	78.478
+Uppaladadiya	15.757	78.196
+Uppalapad	15.388	78.882
+Uppalapadu	15.170	78.044
+Uppalapadu	15.388	78.882
+Uppalapadu	15.636	78.114
+Uppalapadu	15.921	78.201
+Uppalur	15.069	78.939
+Uppaluru	15.069	78.939
+Uppaluru	15.300	78.362
+Upparapalle	15.360	78.889
+Upparavanipalle	15.360	78.885
+Uppu Vagu	15.549	78.300
+Ura Konda	15.240	78.928
+Ura Konda	15.621	78.905
+Ura Konda	15.801	78.950
+Ura Sela	15.573	78.376
+Urinarave Konda	15.669	78.775
+Utakuru	15.951	78.141
+Utkur	15.952	78.125
+Utla Konda	15.042	78.723
+Utla Vagu	15.103	78.676
+Uyyala Wada	15.217	78.895
+Uyyalavada	15.102	78.397
+Uyyalavada	15.217	78.894
+Uyyalavada	15.631	78.075
+Uyyalawada	15.631	78.075
+Vabalapuram	15.186	78.115
+Vabalapuram	15.704	78.032
+Vadamanu	15.850	78.211
+Vaddagandla	15.517	78.383
+Vaddagundla	15.517	78.383
+Vaddamanu	15.851	78.211
+Vadduiavagupalle	15.426	78.997
+Vaddulavagupalle	15.425	78.997
+Vadla Ramapuram	15.918	78.610
+Vajragiri	15.300	78.078
+Vakkara Vagu	15.822	78.030
+Vallampadu	15.317	78.344
+Valullapuram	15.705	78.032
+Vama Konda	15.016	78.674
+Vama Konda	15.174	78.968
+Vamasamudram	15.725	78.038
+Vanala	15.744	78.457
+Vanamuchela Konda	15.093	78.782
+Vanikamdinne	15.288	78.483
+Vanikemdinne	15.288	78.483
+Vanteddipalle	15.036	78.433
+Vanteddupalle	15.036	78.433
+Vantivelagala	15.336	78.393
+Varakuru	15.685	78.178
+Varikunta	15.051	78.865
+Vasantapuram	15.200	78.226
+Vasanthapuram	15.200	78.226
+Vasarasidu	15.846	78.022
+Vathela Vagu	15.452	78.390
+Veduria Konda	15.186	78.779
+Veduria Konda	15.452	78.799
+Vedurla Kalava	15.332	78.609
+Vedurla Konda	15.307	78.743
+Veepanagandla	15.824	78.303
+Velagalapalle	15.259	78.590
+Velagalapaya	15.769	78.935
+Velagatur	15.250	78.302
+Velagaturu	15.250	78.302
+Velaturu	15.954	78.181
+Vellupalli	15.423	78.893
+Velpanur	15.699	78.511
+Velugodu	15.720	78.573
+Vemilapadu	15.241	78.192
+Vempenta	15.775	78.521
+Vemulapad	15.300	78.918
+Vemulapadu	15.241	78.192
+Vemulapadu	15.301	78.918
+Vengalampalle	15.266	78.882
+Vengalareddipalle	15.407	78.888
+Vengampalle	15.050	78.465
+Vengampalle	15.207	78.621
+Venkalagiri	15.524	78.080
+Venkannareddipeta	15.527	78.575
+Venkarampalle	15.997	78.238
+Venkatagiri	15.523	78.080
+Venkatapuram	15.309	78.513
+Venkatapuram	15.341	78.988
+Venkatapuram	15.357	78.864
+Venkatapuram	15.361	78.248
+Venkatapuram	15.484	78.432
+Venkatapuram	15.549	78.179
+Venkatapuram	15.885	78.656
+Venkateshvaranagar	15.238	78.460
+Venkateswara Bodu	15.954	78.876
+Venkayyapalle	15.800	78.078
+Vennam Palle	15.303	78.977
+Vennampalle	15.303	78.977
+Vettamusalipalle	15.237	78.906
+Vidyanagar	15.780	78.461
+Vijaynagar	15.255	78.494
+Viramushilapalle	15.237	78.906
+Viranna Konda	15.628	78.996
+Virapuram	15.942	78.562
+Virareddipalle	15.322	78.499
+Virayapalle	15.543	78.087
+Vitlapuram	15.358	78.307
+Vittapuram	15.358	78.306
+Vobalapuram	15.186	78.115
+Votikunta Kottala	15.403	78.411
+Vuppala	15.759	78.196
+YSR Nagar	15.503	78.466
+Yadavada	15.119	78.567
+Yadawada	15.119	78.567
+Yaganti	15.350	78.141
+Yagantipalle	15.328	78.188
+Yaggon	15.163	78.281
+Yagnannapalle	15.288	78.913
+Yallupalle	15.423	78.893
+Yalluru	15.307	78.456
+Yambayi	15.559	78.117
+Yanakandla	15.360	78.208
+Yangamma Cheruvu Thanda	15.565	78.365
+Yannakondla	15.359	78.208
+Yapaldevipadu	15.995	78.130
+Yaparlapadu	15.651	78.003
+Yeguva Cherlo Palle	15.894	78.966
+Yellavathula	15.343	78.606
+Yerra Kuntla Chenchugudem	15.969	78.592
+Yerragudi	15.384	78.164
+Yerragundla	15.283	78.510
+Yerragunta	15.564	78.487
+Yerraguntalatanda	15.098	78.650
+Yerraguntla	15.564	78.487
+Yesunadhapuram	15.131	78.507
+Zangalapalle	15.007	78.506
+shilpa nagar	15.454	78.442

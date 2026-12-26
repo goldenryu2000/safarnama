@@ -1,0 +1,37 @@
+Aboti Brahmin Vadi	22.244	68.973
+Beach Point	22.235	68.966
+Bhimrana	22.394	68.997
+Chhachhi	22.967	68.994
+Dhunvai	22.988	68.985
+Dwarka	22.242	68.967
+Dwarka Beach	22.237	68.963
+Dwarka Scenic Point	22.235	68.965
+Ghanshyam Nagar	22.247	68.967
+Gomti Ghat Dwarka	22.237	68.968
+Gomti River	22.235	68.965
+Gomti River Viewpoint	22.236	68.968
+Hazrat Ashaba	22.280	68.948
+Hutnabani	22.291	68.951
+KM Horizon Point	22.238	68.958
+Kachchigadh	22.328	68.955
+Kankawati River	22.971	68.962
+Makanpur	22.337	68.971
+Moghal	22.387	68.995
+Mojap	22.362	68.979
+Mojap sunsat point	22.366	68.961
+New Shivrajpur	22.331	68.952
+Pandava Wells	22.236	68.969
+Rampara	22.248	68.977
+Rupen Bandar	22.264	68.957
+Sanabani	22.298	68.947
+Sea View point n1	22.238	68.962
+Sea View point n2	22.238	68.962
+Sea View point n3	22.237	68.963
+Sea View point n4	22.237	68.964
+Sea View point n5	22.236	68.964
+Shivrajpur	22.328	68.956
+Shivrajpur Beach	22.335	68.956
+Varwala	22.289	68.964
+Vasai	22.320	68.999
+Vrujdham	22.249	68.959
+Warlin	22.290	68.965

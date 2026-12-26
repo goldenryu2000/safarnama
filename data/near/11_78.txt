@@ -1,0 +1,5464 @@
+AD Colony	11.597	78.639
+AD Street	11.431	78.024
+ATC Nanban Nagar	11.453	78.167
+AValavanthi	11.075	78.265
+Aathumedu	11.448	78.069
+Abhinavam	11.662	78.471
+Abhinimangalam	11.066	78.669
+Abinavam	11.662	78.471
+Abinimangalam	11.065	78.668
+Achankuttaipatti	11.755	78.293
+Achankuttapatty Colony	11.754	78.296
+Achavadi	11.317	78.307
+Achchanguttaippatti	11.753	78.296
+Achchavadi	11.317	78.307
+Adaikkampatti	11.165	78.685
+Adanur	11.061	78.573
+Adanur	11.185	78.999
+Adhanur	11.185	78.999
+Adikarappatti	11.934	78.394
+Adimalaippatti	11.565	78.258
+Adimalaiputhur	11.769	78.302
+Adivaaram	11.715	78.178
+Adiyalur	11.698	78.622
+Adukkam	11.397	78.466
+Adukkampatti	11.220	78.340
+Adukkampudukkombai Colony	11.343	78.456
+Aduvambali	11.272	78.379
+Aduvangudu	11.270	78.382
+Aduvankuttupatty	11.271	78.379
+Agaraharam	11.441	78.193
+Agarakottalam	11.791	78.981
+Agaram	11.385	78.013
+Agaram	11.412	78.940
+Agaya Ganga	11.268	78.393
+Agrahara Natta Mangalam	11.684	78.280
+Agrahara Nattamangalam	11.389	78.120
+Agrahara Uduppam	11.332	78.159
+Agrahara Urakkarai	11.118	78.420
+Agrahara Valappadi	11.654	78.399
+Agrahara Valavandi	11.075	78.265
+Agraharam	11.013	78.522
+Agraharam	11.088	78.006
+Agraharam	11.439	78.183
+Agraharam	11.610	78.574
+Agraharam	11.682	78.280
+Agraharam Nattamangalam	11.389	78.120
+Agraharanattam	11.670	78.507
+Agraharapulaveri	11.606	78.106
+Agraharavasudevanur	11.604	78.830
+Agrapuram	11.858	78.070
+Aiyinapuram	11.108	78.929
+Ajjampatti	11.928	78.269
+Akhilanakottappatti	11.857	78.375
+Akhilandampatti	11.065	78.507
+Akkalampatti	11.318	78.076
+Akkaraikavarapatti	11.282	78.380
+Akkaraikkadu	11.444	78.066
+Akkaraimpalayam	11.142	78.104
+Akkaraipatty	11.470	78.062
+Akkaraippatti	11.470	78.061
+Akkaraippatti	11.993	78.710
+Akkaraivalavu	11.249	78.367
+Akkaraivalavu	11.349	78.368
+Akkaraivalavu	11.374	78.327
+Akkaraiyampalaiyam	11.151	78.103
+Akkaraiyui	11.893	78.217
+Akkarapalaiyam	11.762	78.868
+Akkarappatti	11.793	78.475
+Akkiampatti	11.265	78.234
+Akkichettipalaiyam	11.607	78.543
+Akkichettipalayam	11.607	78.544
+Aladipatti	11.800	78.376
+Aladipatty	11.800	78.376
+Alaganampatty	11.822	78.027
+Alaganpatti	11.821	78.031
+Alagapuram	11.436	78.140
+Alagapuram	11.618	78.550
+Alagapuram	11.686	78.148
+Alagapuram	11.887	78.918
+Alagapuri	11.197	78.441
+Alagapuri	11.337	78.892
+Alaguperumalpatti	11.000	78.545
+Alamarattur	11.257	78.598
+Alambadi	11.259	78.829
+Alambalam	11.570	78.874
+Alambalam	11.774	78.925
+Alampalaiyam	11.003	78.014
+Alampalayam	11.003	78.014
+Alampalayam	11.532	78.112
+Alampalayam Kuttathottam	11.111	78.131
+Alamparappu	11.045	78.061
+Alampatti	11.079	78.224
+Alampatti	11.111	78.134
+Alangadi	11.809	78.505
+Alanganatham	11.186	78.256
+Alanganattam	11.185	78.255
+Alangattuppudur	11.297	78.057
+Alangattuppudur	11.490	78.156
+Alankakattur	11.572	78.009
+Alankattupudur	11.297	78.057
+Alankuttai	11.651	78.273
+Alanur	11.981	78.751
+Alapuram Eri	11.974	78.375
+Alaripatti	11.745	78.573
+Alarippatti	11.357	78.414
+Alathur	11.136	78.845
+Alattudaiyanpatti	11.211	78.467
+Alattur	11.136	78.845
+Alattur	11.415	78.962
+Alattur	11.801	78.947
+Alatturnadu	11.348	78.412
+Alavadi	11.282	78.405
+Alavadi	11.349	78.285
+Alavadi	11.350	78.411
+Alavaipatty	11.497	78.101
+Alavay Malai	11.470	78.119
+Alavaypatti	11.497	78.101
+Alayakavundanpalaiyam	11.271	78.115
+Alayur	11.885	78.478
+Aleripatti	11.357	78.414
+Aligirinattam	11.631	78.476
+Aliyanilaippatti	11.236	78.391
+Aliyapuram	11.017	78.281
+Allalapuram	11.299	78.115
+Allikuttai	11.674	78.197
+Allippatti	11.675	78.197
+Alundalippur	11.050	78.913
+Amaiparai	11.092	78.124
+Amarasur	11.015	78.978
+Amaravati	11.100	78.456
+Amaravati	11.172	78.419
+Amaravatisalai	11.172	78.419
+Ambayeepalayam	11.161	78.379
+Ambayipalaiyam	11.160	78.380
+Ambedkar Nagar	11.528	78.617
+Ambedkar Nagar	11.891	78.075
+Ambethkar Nagar	11.408	78.734
+Ammaiyagaram	11.618	78.846
+Ammakalattur	11.599	78.967
+Ammampalaiyam	11.212	78.622
+Ammampalaiyam	11.618	78.435
+Ammampalayam	11.599	78.638
+Amman Nagar	11.592	78.635
+Ammangudi	11.037	78.374
+Ammankovil Colony	11.083	78.860
+Ammanpalaiyam	11.780	78.891
+Ammapalaiyam	11.075	78.605
+Ammapalaiyam	11.212	78.623
+Ammapalaiyam	11.218	78.740
+Ammapalaiyam	11.599	78.639
+Ammapalaiyam	11.681	78.121
+Ammapalaiyam	11.829	78.549
+Ammapalaiyam	11.971	78.397
+Ammapalaiyampudur	11.399	78.121
+Ammapalayam	11.217	78.740
+Ammapalayam pudur	11.400	78.121
+Ammapatti	11.047	78.039
+Ammapatti	11.114	78.601
+Ammapet	11.659	78.181
+Ammapet Lake	11.654	78.185
+Ammapettai	11.658	78.183
+Ammapettai	11.790	78.866
+Ammayi Malai	11.459	78.656
+Anaiayampatty pudur	11.494	78.684
+Anaikalmedu	11.585	78.625
+Anaikalpatty	11.000	78.243
+Anaikattpalayam	11.452	78.154
+Anaikattu pudur	11.407	78.267
+Anaikattupudur	11.477	78.449
+Anaikkad	11.881	78.276
+Anaikkalpatti	11.000	78.243
+Anaikkaraikottalam	11.797	78.993
+Anaimaduvu	11.997	78.849
+Anaimaduvu River	11.696	78.437
+Anaimedu	11.742	78.410
+Anaipadi	11.099	78.939
+Anaipady	11.099	78.939
+Anaipalayam	11.410	78.037
+Anaipalayam	11.431	78.174
+Anaipalayam	11.555	78.370
+Anaipalayam Hr Colony	11.429	78.171
+Anaipalayam Pallar Colony	11.433	78.174
+Anaipattiyancolony	11.496	78.164
+Anaippalaiyam	11.410	78.037
+Anaippalaiyam	11.429	78.171
+Anaiyampatti	11.497	78.655
+Anaiyampatty	11.497	78.655
+Anandagoundampalayam	11.522	78.105
+Anangadu	11.349	78.284
+Anankadu	11.341	78.288
+Ananthakrishnarayasamudram	11.412	78.162
+Anbu Nagar	11.235	78.175
+Anbu nagar	11.466	78.165
+Andagalore Gate	11.445	78.158
+Andagalur	11.445	78.158
+Andapuram	11.065	78.226
+Andavar Nagar	11.210	78.183
+Andi Malai	11.973	78.757
+Andikuttai	11.534	78.370
+Andipalayam	11.100	78.109
+Andipatti	11.127	78.379
+Andipatti pudur	11.213	78.103
+Andipatty	11.210	78.107
+Andipatty	11.544	78.041
+Andippalaiyam	11.100	78.109
+Andippatti	11.127	78.379
+Andippatti	11.210	78.106
+Andippatti	11.287	78.001
+Andippatti	11.519	78.069
+Andippatti	11.645	78.092
+Andippatti	11.995	78.676
+Andiyur	11.749	78.420
+Angamuthu Nagar	11.667	78.328
+Angiyam	11.183	78.443
+Anichampalayam	11.101	78.020
+Aniyapuram	11.142	78.153
+Aniyapuram pudur	11.140	78.164
+Aniyapurampudur	11.139	78.165
+Aniyar AD Colony	11.290	78.074
+Aniyarkulandaipalaiyam	11.272	78.059
+Anjakadu	11.580	78.001
+Anjalam	11.078	78.395
+Anjalam Melur	11.086	78.380
+Anjuttampalaiyam	11.162	78.000
+Anna Nagar	11.214	78.198
+Anna Nagar	11.531	78.404
+Anna Nagar	11.585	78.622
+Anna Nagar	11.638	78.569
+Anna Nagar	11.686	78.223
+Anna Nagar	11.876	78.062
+Anna Nagar Colony	11.672	78.312
+Anna nagar	11.265	78.016
+Anna nager	11.470	78.462
+Annadanappatti	11.645	78.143
+Annai Sathya Nagar	11.567	78.623
+Annai sathya nagar	11.552	78.003
+Annamalai Gounder Kadu	11.668	78.224
+Annamalainagar	11.191	78.188
+Annamalaipatty	11.534	78.121
+Annamalaippatti	11.534	78.122
+Annamangalam	11.326	78.795
+Annanagar	11.043	78.472
+Annanagar	11.275	78.163
+Annanagar	11.288	78.113
+Annanagar	11.319	78.178
+Annanagar	11.371	78.086
+Annanagar	11.423	78.047
+Annanagar	11.459	78.607
+Annanagar	11.467	78.226
+Annanagar	11.477	78.195
+Annanagar	11.534	78.444
+Annanagar -H	11.028	78.069
+Annapuram	11.501	78.680
+Annathanapatti	11.642	78.141
+Anukkur	11.332	78.864
+Anumanandal	11.581	78.937
+Anuppur	11.724	78.332
+Appammasamudram	11.610	78.574
+Appanaickenoor	11.284	78.077
+Appanaickenpatty	11.437	78.211
+Appanallur	11.040	78.368
+Appananallur	11.034	78.390
+Appanayakkanpatti	11.437	78.212
+Appanayakkanur	11.218	78.064
+Appanayakkanur	11.254	78.049
+Appanayakkanur	11.283	78.090
+Appapalaiyam	11.509	78.014
+Appinaickenpalayam	11.211	78.063
+Aragalur	11.561	78.789
+Araikkalapatti	11.231	78.335
+Araiyapuram	11.017	78.281
+Aramanaikkadu	11.804	78.245
+Aramanur	11.770	78.306
+Aramattanpalaiyam	11.482	78.104
+Arampundi	11.772	78.663
+Arana	11.804	78.606
+Aranarai	11.229	78.850
+Arangam	11.803	78.299
+Aranganur	11.799	78.003
+Arangasivan Kundru	11.328	78.311
+Arangoor	11.004	78.358
+Arangur	11.005	78.358
+Arapileswarankovil	11.265	78.390
+Arapilipatti	11.245	78.448
+Arappallipatti	11.244	78.448
+Arasalur	11.309	78.784
+Arasamarathu kadu	11.646	78.565
+Arasamarattur	11.871	78.225
+Arasambattu	11.845	78.744
+Arasambattu	11.895	78.857
+Arasampalaiyam	11.442	78.220
+Arasampalaiyam	11.446	78.081
+Arasampalayam	11.446	78.082
+Arasampatti	11.293	78.399
+Arasampatty	11.293	78.403
+Arasanatham	11.077	78.196
+Arasanatham	11.564	78.491
+Arasanattam	11.077	78.196
+Arasanattam	11.772	78.564
+Arasanattam	11.924	78.497
+Arasankudi	11.556	78.965
+Arasapalayam	11.442	78.220
+Arasapalayam Harijan colony	11.439	78.220
+Arasar	11.505	78.599
+Arasaripallam	11.939	78.042
+Arassarambattu	11.876	78.978
+Arattiagraharam	11.555	78.764
+Aravankattur	11.004	78.111
+Aravankattur	11.055	78.212
+Aravankattur	11.080	78.116
+Araychchi	11.101	78.467
+Araychi	11.102	78.467
+Ardhanaripalaiyam	11.189	78.000
+Arikavundanpatti	11.445	78.273
+Aripalapatty	11.238	78.387
+Arisipalaiyam	11.659	78.145
+Arisipalayam	11.666	78.142
+Ariya Gaundan Nad	11.955	78.770
+Ariyakavundanpatti	11.445	78.272
+Ariyakavundanpatti	11.635	78.023
+Ariyakavundanpatti Pudur	11.454	78.291
+Ariyakkavundanpatti	11.668	78.100
+Ariyalur	11.926	78.998
+Ariyampalaiyam	11.615	78.473
+Ariyampalayam	11.530	78.021
+Ariyanthuthur	11.163	78.126
+Ariyanur	11.596	78.082
+Ariyaperumanur	11.782	78.949
+Ariyur	11.097	78.132
+Ariyur Kaspa	11.309	78.381
+Ariyur Patty	11.227	78.005
+Ariyurnadu	11.309	78.381
+Ariyurpatti	11.226	78.005
+ArjunaUdaiyar Kadu	11.669	78.216
+Arthanaripalayam	11.189	78.000
+Arugangadu	11.351	78.420
+Arugangattanur	11.020	78.077
+Aruir Solakkadu	11.306	78.358
+Arul Nagar	11.413	78.081
+Arumadal	11.265	78.936
+Arumaikaranpudur	11.040	78.058
+Arumbavur	11.380	78.730
+Arumugathan KV	11.934	78.203
+Arunthathiyar Colony	11.531	78.616
+Arunthathiyar Street	11.266	78.231
+Arunthathiyar Street	11.706	78.234
+Arunuthumalai	11.781	78.347
+Arunuttumalai	11.781	78.347
+Arur	11.097	78.211
+Arur	11.884	78.946
+Arur South	11.087	78.214
+Arur pudur	11.100	78.219
+Aruvangadu	11.351	78.420
+Aruvangadu	11.387	78.308
+Aruvangadu	11.883	78.658
+Aruvangattuppudur	11.081	78.116
+Aruvankadu	11.006	78.480
+Aruvankadu	11.387	78.307
+Aruvankadu	11.809	78.568
+Asakkadu	11.262	78.379
+Asakkattupatti	11.263	78.379
+Asambur	11.805	78.222
+Atanurpati	11.691	78.409
+Athanur	11.500	78.135
+Athappampalayam	11.327	78.003
+Athappampatti	11.474	78.021
+Athipalaganur	11.478	78.176
+Athiyappampalayam	11.258	78.087
+Athumedu	11.704	78.216
+Attanur	11.501	78.136
+Attanurpatti	11.690	78.409
+Attanurpudur	11.501	78.140
+Attappampalaiyam	11.327	78.003
+Attappampatti	11.482	78.025
+Attaripatti	11.760	78.638
+Attavanaikottampadi	11.627	78.541
+Attayampatti	11.532	78.051
+Attayyampatti	11.569	78.148
+Atti Nad	11.402	78.593
+Attikkuli	11.963	78.784
+Attimarattuvalavu	11.795	78.643
+Attippadi	11.859	78.738
+Attiyur	11.802	78.222
+Attiyur	11.933	78.984
+Attukaranpatti	11.003	78.542
+Attur	11.600	78.596
+Attur	11.854	78.143
+Attur Ghat	11.837	78.171
+Attuvalavu	11.773	78.547
+Atur	11.857	78.141
+Avalnaickenpatty	11.285	78.185
+Avalur	11.929	78.679
+Avalur	11.972	78.780
+Avanasippatti	11.424	78.000
+Avaraikadu	11.408	78.349
+Avaramkattur	11.850	78.370
+Avarankattur	11.020	78.077
+Avarankorai	11.481	78.312
+Avinasipatti	11.420	78.008
+Avurikkadu	11.408	78.349
+Ayakkuttaipalaiyam	11.298	78.032
+Ayalpatti	11.542	78.348
+Ayalpatti Ghat	11.510	78.343
+Ayampudur	11.278	78.067
+Ayannan Kattu Valavu	11.793	78.011
+Ayattakuttai	11.397	78.001
+Ayeepalayam	11.423	78.123
+Ayeethakuttai	11.393	78.006
+Ayenapatty	11.001	78.367
+Ayilpatty	11.543	78.349
+Ayilpatty RF	11.529	78.349
+Ayilpatty katuukuttai	11.524	78.350
+Ayilur	11.179	78.887
+Ayinappatti	11.000	78.367
+Ayinapuram	11.108	78.929
+Ayinarpalaiyam	11.501	78.815
+Ayipalaiyam	11.423	78.123
+Ayipalaiyam	11.510	78.146
+Ayodhiyapatinam	11.671	78.232
+Ayodhyapattanam	11.675	78.241
+Ayyakattupalayam	11.298	78.033
+Ayyalur	11.178	78.887
+Ayyampalaiayam	11.104	78.536
+Ayyampalaiyam	11.062	78.034
+Ayyampalaiyam	11.064	78.175
+Ayyampalaiyam	11.104	78.536
+Ayyampalaiyam	11.130	78.109
+Ayyampalaiyam	11.238	78.138
+Ayyampalaiyam	11.486	78.231
+Ayyampudur	11.278	78.066
+Ayyampudur	11.355	78.155
+Ayyanarpalaiyam	11.616	78.585
+Ayyanarpalayam	11.501	78.815
+Ayyarpalayam	11.339	78.713
+Ayyarsalai	11.350	78.127
+BC Colony	11.011	78.090
+Badarpettai	11.198	78.523
+Badarpettai	11.374	78.492
+Bail Nadu	11.381	78.337
+Bairnattam	11.943	78.299
+Balakrishnanpatti	11.239	78.486
+Balamurugan Koil Vattam	11.656	78.217
+Balanaickanpatty	11.123	78.285
+Balanayakkanpatti	11.123	78.284
+Balappuram	11.008	78.219
+Bama colony	11.364	78.956
+Bandarasettippatti	11.999	78.240
+Bangaram	11.681	78.902
+Bears Hill	11.764	78.206
+Beemanaickanur	11.150	78.237
+Beemarapatti	11.489	78.000
+Bellakadu	11.353	78.423
+Belukkurichchi	11.386	78.254
+Belukurichi	11.383	78.250
+Belur	11.707	78.413
+Bharathi Nagar	11.205	78.169
+Bharathi Nagar	11.594	78.623
+Bharathi Nagar	11.862	78.129
+Bharathiar Nagar	11.222	78.183
+Bhimanayakkanpalaiyam	11.776	78.537
+Bhutakkal	11.276	78.584
+Bodakkal	11.276	78.584
+Bodanayakkanpatti	11.424	78.210
+Bodhupatti	11.221	78.144
+Bodinaickenpatty	11.433	78.208
+Bodinayakanpatti	11.204	78.253
+Bodinayakkanpatti	11.203	78.253
+Bodinayakkanpatti	11.656	78.110
+Bodivarai Malai	11.905	78.443
+Boduppatti	11.220	78.144
+Bolekadu	11.410	78.316
+Bombanpalli	11.778	78.025
+Bommakkuttaimedu	11.300	78.168
+Bommampatty	11.290	78.106
+Bommanapadi	11.150	78.772
+Bommanappadi	11.150	78.772
+Bommanayakkanpalaiyam	11.227	78.059
+Bommanpatti	11.287	78.054
+Bommapattiyanur	11.787	78.071
+Bommasamudram	11.202	78.217
+Bommasamudram	11.294	78.258
+Bommayampatti	11.897	78.120
+Bommiampatty	11.897	78.120
+Bommiampatty Combai	11.912	78.129
+Bommidi	11.982	78.245
+Bomminaickenpalayam	11.227	78.059
+Bomminaickenpalayam AR	11.229	78.060
+Bomminayakkanpatti	11.682	78.055
+Boomithanam	11.336	78.685
+Bootha Kattu Valavu	11.828	78.014
+Boothanatham	11.985	78.366
+Bothakkadu	11.919	78.291
+Bothanattam	11.984	78.366
+Botu Malai	11.871	78.468
+Boyankadu	11.429	78.099
+Boyarcolony	11.456	78.143
+Brahmadesam	11.309	78.899
+Brahmakundam	11.991	78.927
+Brammadesam	11.310	78.900
+Bruns Colony	11.023	78.996
+Burikal	11.978	78.042
+Cauvery Peak	11.870	78.250
+Cave	11.814	78.216
+Celon Colony	11.306	78.941
+Ceylon Colony	11.680	78.255
+Chakkepilappatti	11.208	78.364
+Chandangirayi	11.394	78.328
+Chandirampalayam	11.511	78.042
+Chandragiri	11.093	78.186
+Chandrapillaivalasai	11.707	78.388
+Chandrasekarapuram	11.430	78.182
+Chatramanai	11.169	78.780
+Chattramanai	11.169	78.780
+Chekkampatti	11.892	78.486
+Chekkankadu	11.386	78.008
+Chekkupatti	11.265	78.040
+Chellambattu	11.846	78.854
+Chellappanpatti	11.310	78.169
+Chellappanpatti	11.407	78.218
+Chellappillaikuttai	11.708	78.073
+Chellarampalayam	11.001	78.033
+Chellipalayam	11.319	78.003
+Chengalpatti	11.238	78.448
+Chennagiri	11.536	78.068
+Chennampalayam	11.427	78.110
+Chenrayapalaiyam	11.637	78.335
+Cheriyappattu	11.811	78.682
+Cheriyappattu	11.975	78.776
+Chettapalaiyam	11.937	78.250
+Chettichipalayam	11.515	78.001
+Chettikkadu	11.396	78.306
+Chettikulam	11.135	78.775
+Chettippatti	11.761	78.057
+Chettippatti	11.804	78.095
+Chettippatti	11.992	78.452
+Chettiyampalaiyam	11.330	78.004
+Chettiyampalayam	11.335	78.002
+Chettiyar kadu	11.554	78.014
+Chettiyur	11.449	78.390
+Chetturu	11.856	78.011
+Chidambarapatti AD Colony	11.231	78.205
+Chidambarappatti	11.237	78.212
+Chidamparapatti Deventhirar	11.228	78.215
+Chikkampatti	11.983	78.198
+Chikklichchippalaiyam	11.497	78.009
+Chinna	11.319	78.566
+Chinna	11.363	78.615
+Chinna Agraharam	11.690	78.299
+Chinna Andipatty	11.814	78.041
+Chinna Aranganur	11.799	78.001
+Chinna Ayyampalaiyam	11.237	78.147
+Chinna Chittur	11.314	78.594
+Chinna Elachipalayam	11.369	78.003
+Chinna Gollappatti	11.501	78.038
+Chinna Iluppur	11.275	78.691
+Chinna Kakkaveri	11.465	78.252
+Chinna Kalarayan Nad	11.827	78.646
+Chinna Kalippatti	11.499	78.010
+Chinna Kallappatti	11.702	78.170
+Chinna Kalpalaiyam	11.433	78.109
+Chinna Karadur	11.428	78.577
+Chinna Karugudi	11.150	78.438
+Chinna Kavundapuram	11.663	78.283
+Chinna Krishnapuram	11.652	78.423
+Chinna Kudimaduvu	11.840	78.412
+Chinna Madur	11.803	78.310
+Chinna Manayakkanpalaiyam	11.728	78.383
+Chinna Mangalam	11.347	78.597
+Chinna Manjavadi	11.821	78.356
+Chinna Nagalur	11.816	78.087
+Chinna Nagur	11.363	78.615
+Chinna Pakkalam	11.319	78.566
+Chinna Palamalai	11.222	78.680
+Chinna Pallamparai	11.274	78.284
+Chinna Pusinikkuli	11.413	78.364
+Chinna Salem	11.634	78.874
+Chinna Seeragapadi	11.582	78.052
+Chinna Sekkadi	11.436	78.352
+Chinna Selambai	11.918	78.688
+Chinna Selampatti	11.091	78.565
+Chinna Sholaikanni	11.239	78.318
+Chinna Siragappadi	11.577	78.056
+Chinna Taligai	11.265	78.078
+Chinna Thirupathi	11.679	78.175
+Chinna Tiruppati	11.834	78.030
+Chinna Tolur	11.143	78.134
+Chinna Vadagampatti	11.891	78.146
+Chinna Vadagampatty	11.891	78.146
+Chinna Vadugappatti	11.002	78.056
+Chinna Varagur	11.436	78.342
+Chinna Velampatti	11.207	78.442
+Chinna Velampatti	11.815	78.390
+Chinna Velampatty	11.803	78.379
+Chinnachekkadi	11.436	78.352
+Chinnachellampatti	11.092	78.567
+Chinnagoundanur	11.382	78.182
+Chinnagoundanur	11.955	78.208
+Chinnagoundapuram	11.660	78.263
+Chinnakalangani	11.336	78.168
+Chinnakalipalaiyam	11.029	78.044
+Chinnakalipalayam	11.005	78.140
+Chinnakalipatti	11.498	78.001
+Chinnakaramankadu	11.392	78.336
+Chinnakarasapalayam	11.111	78.077
+Chinnakarattur	11.429	78.578
+Chinnakarichchipalaiyam	11.111	78.076
+Chinnakavanur	11.955	78.207
+Chinnakkapalayam	11.407	78.243
+Chinnakkavur	11.186	78.231
+Chinnakollapatti	11.704	78.170
+Chinnakonappampatti	11.093	78.398
+Chinnamadurai	11.470	78.361
+Chinnamanaickanpatti Harijan colony	11.399	78.218
+Chinnamanaickenpatti	11.217	78.039
+Chinnamanali	11.394	78.084
+Chinnamanali Ad St	11.394	78.089
+Chinnamanayakkanpatti	11.217	78.048
+Chinnamangalam	11.347	78.596
+Chinnamangalam	11.357	78.410
+Chinnamankod	11.838	78.636
+Chinnamareddipalaiyam	11.008	78.770
+Chinnammapet	11.671	78.189
+Chinnamudalippatti	11.244	78.177
+Chinnamutlu	11.336	78.652
+Chinnamuttulu	11.336	78.652
+Chinnanur	11.687	78.226
+Chinnaorattai	11.037	78.029
+Chinnapalamalai	11.221	78.680
+Chinnapallamparai	11.274	78.284
+Chinnapeddampatti	11.127	78.168
+Chinnaperumapatti	11.222	78.225
+Chinnapethampatti	11.129	78.166
+Chinnappanaickenpatty	11.414	78.221
+Chinnasalem	11.635	78.881
+Chinnasittappatti	11.080	78.156
+Chinnasolakkanni	11.250	78.313
+Chinnatambipalaiyam	11.069	78.171
+Chinnatambipalaiyam	11.447	78.004
+Chinnathaligai	11.265	78.078
+Chinnathambipalayam	11.069	78.171
+Chinnathirupathy	11.832	78.029
+Chinnathottipatty	11.387	78.135
+Chinnatiruppati	11.722	78.801
+Chinnavadugapatti	11.002	78.056
+Chinnavalavu	11.736	78.745
+Chinnavallam	11.285	78.651
+Chinnavallipalayam	11.041	78.050
+Chinnavaniyanur	11.779	78.070
+Chinnavarapalayam	11.059	78.072
+Chinnavedapatty	11.710	78.222
+Chinnaveppanatham	11.193	78.189
+Chinneri AR street	11.571	78.007
+Chinnerikadu	11.853	78.108
+Chinnur Colony	11.817	78.001
+Chintamani	11.778	78.013
+Chinthamaniyur	11.778	78.012
+Chinthampatty	11.050	78.354
+Chithamooppampalayam	11.424	78.103
+Chithiraipatti	11.013	78.470
+Chithuranipatti	11.280	78.351
+Chittali	11.255	78.976
+Chittampatti	11.736	78.622
+Chittanmuppanpalaiyam	11.421	78.105
+Chittanpatty kuttai	11.441	78.567
+Chittanur	11.672	78.088
+Chittappatti	11.006	78.213
+Chitteri	11.539	78.920
+Chitteri	11.891	78.510
+Chitteri Hills	11.896	78.500
+Chockalingapuram	11.069	78.855
+Chokkalingapuram	11.078	78.822
+Chokkanathapuram	11.116	78.545
+Chokkanathapuram	11.247	78.832
+Chokkanathapuram	11.594	78.537
+Chokkanur	11.474	78.720
+Cholambattu	11.843	78.922
+Cholampallam	11.673	78.102
+Chottaiyur	11.046	78.005
+Cinna Muthalai Patti	11.245	78.173
+Dadagapatti	11.634	78.152
+Dagam Tirttapuram	11.598	78.835
+Dalavaipatti	11.661	78.083
+Dalavaippatti	11.891	78.079
+Dalavaypalaiyam	11.057	78.050
+Dalavaypatti	11.622	78.516
+Dalmia	11.717	78.120
+Damani Kombai	11.896	78.362
+Dandayudhapanisvami Kovil	11.137	78.789
+Danishpet	11.858	78.138
+Darapuram	11.788	78.048
+Dasamuttiram	11.849	78.079
+Dasanaickenpati	11.607	78.143
+Dasanaickenpatty	11.706	78.233
+Dasanur	11.888	78.017
+Dasinayakkanpatti	11.609	78.144
+Datra	11.966	78.160
+Dattadripuram	11.349	78.119
+Dattadripuram	11.580	78.863
+Deevattipatty	11.870	78.085
+Deevattipatty Harijan colony	11.869	78.088
+Demapatnam	11.509	78.349
+Devagay	11.319	78.376
+Devagiri	11.034	78.197
+Devanur	11.100	78.445
+Devanur	11.786	78.764
+Devanur Nadu	11.229	78.390
+Devanur Pudur	11.109	78.437
+Devarappampatti	11.094	78.513
+Devarayappatti	11.094	78.513
+Devarayappatti	11.160	78.451
+Devarayapuram	11.153	78.314
+Devendrar Street	11.386	78.250
+Devipalaiyam	11.161	78.044
+Deviyakurichchi	11.591	78.730
+Dharapuram	11.787	78.048
+Dhasasamuthiram	11.855	78.073
+Dial Malai	11.957	78.383
+Dinduvalavu	11.291	78.342
+Divattipatti	11.865	78.086
+Dr.MGR Nagar	11.577	78.649
+Duriyalakkadu	11.432	78.337
+Eachampatti	11.135	78.718
+Eachampatty	11.579	78.516
+Eachankadu	11.307	78.796
+Eachankadu	11.331	78.115
+Eachankadu	11.470	78.012
+Eachankattupudur	11.240	78.209
+Eachaodi	11.457	78.445
+Eachavari	11.119	78.229
+Eachavari.P	11.186	78.215
+Eadapady	11.436	78.657
+East Kattur	11.410	78.142
+East Malayala Street	11.491	78.304
+East Palapatty	11.295	78.178
+East chithirapuram	11.136	78.423
+Eastvalasu	11.530	78.150
+Echankadu	11.682	78.199
+Edappadi	11.436	78.657
+Edappakkadu	11.368	78.342
+Edappulinadu	11.375	78.349
+Edateruvu	11.627	78.570
+Edavakkalpatty	11.243	78.329
+Edayapatti	11.364	78.216
+Edayapatty	11.370	78.213
+Edayapatty	11.381	78.142
+Edumalai	11.051	78.723
+Eduttavaynattam	11.806	78.827
+Ekkampali	11.420	78.352
+Elachipalayam	11.386	78.012
+Elamathipatti	11.250	78.383
+Elambalur	11.266	78.882
+Elampillai	11.605	78.007
+Elanagar	11.306	78.045
+Elanangampali	11.366	78.437
+Elandayari	11.673	78.719
+Elangiyam	11.302	78.401
+Elangiyampatty	11.302	78.401
+Elankadu	11.381	78.057
+Elanthakkadu	11.319	78.082
+Elanthalapatty	11.142	78.691
+Elanthamadaipudur	11.001	78.284
+Elathur	11.879	78.068
+Elattur	11.703	78.017
+Elattur	11.876	78.062
+Elayampalayam	11.362	78.015
+Elayampalayam	11.362	78.047
+Elayapuram	11.309	78.101
+Elephants Tooth	11.742	78.206
+Eleyattur	11.705	78.708
+Eliyattur	11.715	78.881
+Elizapatti	11.717	78.270
+Ellaikattur	11.091	78.088
+Ellaikkattur	11.091	78.089
+Ellaikkirai	11.250	78.349
+Ellaimedu	11.014	78.104
+Ellaimedu	11.098	78.054
+Ellaippalaiyam	11.178	78.117
+Ellaiyur	11.054	78.098
+Ellakiraipatty	11.304	78.354
+Ellampalaiyam	11.295	78.051
+Ellampalayam	11.296	78.052
+Ellankiraipatty	11.250	78.349
+Ellapalayam	11.189	78.110
+Ellapalayam	11.438	78.141
+Ellapalayam	11.486	78.017
+Elluppalli	11.772	78.541
+Elmattur	11.747	78.004
+Elumur	11.291	78.993
+Eluppaiyur	11.075	78.606
+Elur	11.354	78.106
+Elurpatti	11.022	78.285
+Eluvampatti	11.212	78.238
+Emapper	11.724	78.959
+Enadi	11.797	78.024
+Enathi	11.797	78.024
+Eragudi	11.187	78.503
+Eraiyampatti	11.286	78.123
+Eraiyur	11.360	78.979
+Eramanadipatty	11.310	78.385
+Eramanayakkanur	11.312	78.119
+Eranapuram	11.245	78.097
+Eranapuram Puthur	11.259	78.109
+Erankadu	11.702	78.223
+Erappareddiyur	11.839	78.008
+Erataimarathankoil	11.062	78.099
+Eravar	11.655	78.948
+Erayampatty	11.286	78.122
+Erayasamuthiram	11.206	78.889
+Erichakadu	11.280	78.341
+Erichanadi	11.311	78.410
+Erikadu	11.382	78.228
+Erikkadu	11.255	78.634
+Erikkadu	11.289	78.478
+Erikkattuvalavu	11.851	78.079
+Eripudur	11.693	78.286
+Eriputhur	11.693	78.286
+Eriputhur	11.708	78.215
+Erivalavu	11.795	78.600
+Erivalavu	11.885	78.578
+Ernapuram	11.245	78.097
+Ernapuram Pudur	11.241	78.104
+Errachinnampatti	11.563	78.090
+Erramanayakkanpalaiyam	11.545	78.135
+Errankulipatti	11.274	78.399
+Errankuttai	11.577	78.460
+Erugampatti	11.751	78.674
+Erukkalankattu Pudhur AR Street	11.418	78.083
+Erukkalankuttai	11.406	78.024
+Erukkampattu	11.875	78.746
+Erumaikadai	11.876	78.530
+Erumaipatti	11.919	78.012
+Erumaippatti	11.147	78.290
+Erumaippatti	11.265	78.629
+Erumanayakkanpatti	11.088	78.095
+Erumapalaiyam	11.632	78.170
+Erumapalayam	11.643	78.168
+Erumapatti	11.147	78.292
+Erumapatty	11.549	78.379
+Erumbur	11.817	78.684
+Erumiyampatti	11.976	78.440
+Erumpatti	11.549	78.381
+Eruvaypatnam	11.764	78.891
+Ervadipettampatti	11.558	78.112
+Esanai	11.299	78.830
+Eswaramoorthi Palayam	11.569	78.396
+Ethapur	11.662	78.476
+Ettadiparai	11.361	78.435
+EttalKadu	11.951	78.113
+Ettapur	11.662	78.476
+Ettikuttai	11.539	78.176
+Ettirappatti	11.708	78.720
+Fairlands	11.676	78.143
+Fort	11.653	78.156
+Gajacombai	11.197	78.266
+Gajalnaickanur	11.372	78.226
+Gajalnaickenpatti	11.594	78.149
+Ganapathipalayam	11.023	78.110
+Ganapathipalayam	11.035	78.169
+Ganapathipalayam	11.090	78.104
+Ganapatipalaiyam	11.008	78.206
+Ganapatipalaiyam	11.034	78.170
+Ganapatipalaiyam	11.046	78.020
+Ganapatipalaiyam	11.091	78.104
+Gandhi Nagar	11.122	78.229
+Gandhi Nagar	11.366	78.727
+Gandhi Nagar	11.533	78.610
+Gandhi Nagar	11.561	78.542
+Gandhi Nagar	11.641	78.264
+Gandhi Nagar	11.669	78.538
+Gandhi Nagar	11.696	78.209
+Gandhi Nagar	11.743	78.336
+Gandhi Nagar colony SC colony	11.001	78.025
+Gandhi Puram	11.594	78.651
+Gandhi puram	11.491	78.573
+Gandhinagar	11.090	78.675
+Gandhinagar	11.878	78.127
+Ganesapuram	11.015	78.487
+Ganesapuram	11.082	78.112
+Ganesapuram	11.216	78.173
+Ganeshapuram	11.282	78.248
+Ganga Nagar	11.216	78.190
+Ganganaickenpatti	11.095	78.161
+Ganganayakkanpatti	11.095	78.161
+Ganganipatti	11.129	78.174
+Gangarapalaiyam	11.336	78.021
+Gangarupalayam	11.336	78.021
+Gangavalli	11.500	78.645
+Garudamangalam	11.083	78.921
+Giddanapatti	11.971	78.191
+Gollappatti	11.504	78.042
+Gollobinaikanur	11.819	78.002
+Gopalapuram	11.573	78.461
+Gorimedu	11.695	78.164
+Goundampalayam	11.447	78.171
+Goundampalayam	11.454	78.006
+Goundampalayam	11.460	78.570
+Goundanpudur	11.008	78.128
+Goundanur	11.269	78.198
+Gounderpalayam	11.349	78.680
+Govinda Goundanur	11.842	78.052
+Govindakavundanur	11.839	78.064
+Govindampalaiyam	11.062	78.056
+Govindampalaiyam	11.531	78.830
+Govindampalayam	11.384	78.172
+Govindankadai	11.823	78.510
+Govindapalaiyam	11.384	78.172
+Govindapuram	11.040	78.311
+Govindapuram	11.165	78.592
+Govindapuram	11.282	78.839
+Govindapuram	11.971	78.176
+Govindarajapalayam	11.551	78.483
+Govindhapuram	11.971	78.176
+Green Hill	11.847	78.213
+Gudalur	11.921	78.783
+Gudamalai	11.461	78.591
+Gudaram	11.961	78.719
+Gugai	11.643	78.151
+Gundakallur	11.663	78.220
+Gundakalvalavu	11.885	78.711
+Gundalmadduvu	11.975	78.332
+Gundiyapattu	11.841	78.678
+Gundukattanur	11.848	78.016
+Gundunikaspa	11.360	78.433
+Gundur	11.244	78.614
+Gundur	11.748	78.200
+Gundur	11.800	78.042
+Gundurnadu	11.333	78.414
+Guruswamipalaiyam	11.429	78.134
+Guruvala	11.436	78.299
+Guruvaliyur	11.832	78.056
+Guruvareddiyur	11.879	78.037
+Guruvireddiyur	11.798	78.075
+Guruvireddiyur	11.882	78.038
+Hanuman Ghat	11.499	78.325
+Hastampatti	11.674	78.158
+Hasthampatti	11.676	78.158
+Hawthorn	11.819	78.245
+Honey Rock	11.835	78.254
+Ichampatti	11.081	78.589
+Ichampatti	11.292	78.506
+Ichampatti	11.413	78.271
+Ichangudi	11.307	78.796
+Ichchampatti	11.081	78.589
+Ichchampatti	11.227	78.772
+Ichchampatti	11.292	78.506
+Ichchampatti	11.413	78.271
+Ichchampatti	11.579	78.515
+Ichchampattinattam	11.134	78.717
+Ichchangadu	11.884	78.668
+Ichchankadu	11.815	78.575
+Ichchankovilpatti	11.113	78.205
+Ichchavari	11.117	78.263
+Ichchavari	11.188	78.216
+Idaiyappatti	11.025	78.512
+Idaiyappatti	11.371	78.213
+Idaiyappatti	11.380	78.143
+Idaiyappatti	11.753	78.491
+Idappukadu	11.368	78.343
+Idavakkal	11.242	78.326
+Idivilundanpudur	11.551	78.483
+Ilachchipalaiyam	11.387	78.012
+Ilaiyampalaiyam	11.362	78.048
+Ilaiyampalaiyam	11.369	78.007
+Ilaiyapuram	11.309	78.101
+Ilampillai	11.607	78.007
+Ilandalaippatti	11.138	78.692
+Ilaneri	11.306	78.046
+Ilanthopu	11.674	78.205
+Ilavadi	11.640	78.825
+Ilavadi	11.841	78.208
+Illuppaikudi	11.150	78.989
+Illuppili	11.362	78.015
+Illupuli	11.351	78.016
+Iluppainattam	11.516	78.757
+Iluppaiyur	11.065	78.634
+Iluppakkudi	11.150	78.989
+Iluppur	11.180	78.417
+Indali	11.687	78.932
+Indhira Nagar	11.274	78.899
+Indhira Nagar	11.397	78.730
+Indira Colony	11.074	78.455
+Indira Nagar	11.068	78.142
+Indira Nagar	11.310	78.234
+Indira Nagar	11.552	78.632
+Indira Nagar	11.662	78.233
+Indira Nagar	11.706	78.255
+Indira Nagar	11.844	78.066
+Indiranagar	11.513	78.413
+Indra Colony	11.074	78.456
+Indra Nagar	11.184	78.177
+Indra Nagar	11.575	78.645
+Indra Nagar	11.596	78.466
+Indra nagar	11.479	78.463
+Innad	11.875	78.718
+Iraiyur	11.210	78.929
+Iraiyur	11.362	78.981
+Iranguli	11.274	78.399
+Iriyur	11.600	78.999
+Irulapatty	11.334	78.212
+Irulappatti	11.333	78.212
+Irulappatti	11.945	78.410
+Irur	11.129	78.835
+Iruttanai	11.232	78.027
+Iruttanai Pudur	11.226	78.027
+Iruttanaipudur	11.225	78.027
+Isalahalli	11.973	78.028
+Isandai	11.621	78.932
+Isankadu	11.733	78.068
+Ishwaryam Garden	11.674	78.204
+Isvaramurtipalaiyam	11.569	78.395
+Ittutturai	11.278	78.398
+Iyampalayam	11.063	78.177
+Iyyanar Palayam	11.615	78.584
+JS Garden	11.672	78.205
+Jadamangalam	11.112	78.381
+Jadaya Gaundan Nad	11.778	78.723
+Jagajeevaaram Colony	11.460	78.219
+Jakkamanur	11.218	78.063
+Jalagandapuram	11.699	78.309
+Jalluttu	11.631	78.244
+Jambadai	11.092	78.269
+Jambumadai	11.093	78.269
+Jambumadai	11.128	78.390
+Jambunatham	11.866	78.227
+Jambunathapuram	11.040	78.503
+Jandakattimedu	11.544	78.255
+Jangalahalli	11.960	78.287
+Jangalapuram	11.161	78.227
+Jangamanaickenpatti	11.202	78.042
+Jangamanaickenpatty	11.289	78.111
+Jangamanayakkampatti	11.290	78.112
+Jangamanayakkanpatti	11.202	78.042
+Jangamasamudram	11.445	78.464
+Jaragu	11.998	78.023
+Jarugumalai	11.615	78.197
+Javlikuppam	11.864	78.869
+Jawagar Nagar	11.673	78.196
+Jayamkondam	11.022	78.527
+Jayamkondan	11.023	78.528
+Jayanthicolony	11.315	78.171
+Jedarpalaiyam	11.368	78.083
+Jedarpalaiyam	11.432	78.250
+Jedarpalayam	11.369	78.084
+Jelluttu	11.937	78.527
+Jembuttumalai	11.542	78.299
+Jeyanthi colony	11.470	78.894
+Jodukuli	11.905	78.053
+Johnsonpet	11.671	78.162
+Jolly kottai	11.972	78.203
+Jolly kottai boyer street	11.970	78.199
+Jothipuram	11.524	78.640
+KK Manickam	11.533	78.027
+KK Manickam AR street	11.542	78.033
+KK Manickam HC	11.541	78.029
+KKV Nagar	11.182	78.156
+KR Thoppur	11.679	78.009
+Kaalichettipatti	11.152	78.252
+Kachchiperumalnattam	11.752	78.912
+Kachchirayapalaiyam	11.775	78.865
+Kadagal	11.230	78.769
+Kadaivalavu	11.253	78.372
+Kadakal pudur	11.128	78.170
+Kadakkalpudur	11.250	78.202
+Kadambai Kadu	11.632	78.257
+Kadambakkurichchi	11.068	78.071
+Kadambalam	11.305	78.420
+Kadambankurichi	11.067	78.071
+Kadambur	11.423	78.721
+Kadambur	11.502	78.603
+Kadampatti	11.696	78.008
+Kadandapatti	11.402	78.177
+Kadangambattu	11.910	78.932
+Kadanthapatti	11.402	78.177
+Kadappalli	11.281	78.136
+Kadattur	11.736	78.879
+Kadhapalli	11.281	78.137
+Kadiranallur	11.390	78.195
+Kadiripuram	11.963	78.309
+Kadiyampatti	11.619	78.007
+Kadiyampatti	11.872	78.096
+Kadugamarattur	11.870	78.227
+Kadupatti	11.002	78.252
+Kadupattu	11.839	78.682
+Kaduppangulam	11.220	78.359
+Kaduvanur	11.944	78.953
+Kaikalathur	11.480	78.856
+Kaikalattur	11.478	78.858
+Kailasampalayam	11.480	78.238
+Kailasapalaiyam	11.481	78.237
+Kaippatti	11.106	78.593
+Kaiyankodai	11.410	78.306
+Kakambadi	11.765	78.242
+Kakapalaiyam	11.549	78.008
+Kakkangkuttai	11.529	78.113
+Kakkapalayam	11.558	78.010
+Kakkaveri	11.449	78.222
+Kakkayan KV	11.865	78.025
+Kakkayan Kadu	11.886	78.088
+Kal Pongul Malai	11.883	78.759
+Kalaimagal South Valavu	11.437	78.006
+Kalaiznar Colony	11.636	78.331
+Kalakampadi	11.745	78.555
+Kalakka Malai	11.984	78.815
+Kalakkad	11.949	78.746
+Kalampatti	11.880	78.834
+Kalangani	11.336	78.173
+Kalappalaiyam	11.361	78.001
+Kalappanaiyakkanpatti	11.328	78.244
+Kalappanayakkanpatti	11.328	78.244
+Kalappanayakkanpattipudur	11.329	78.250
+Kalar Kadu	11.805	78.048
+Kalarampatti	11.200	78.742
+Kalarampatti	11.422	78.212
+Kalarampatti	11.599	78.462
+Kalarampatty	11.449	78.182
+Kalarampatty Hr Colony	11.497	78.240
+Kalarkadu	11.426	78.227
+Kalasamudram	11.585	78.851
+Kalasappadi	11.914	78.487
+Kalathupatti	11.011	78.470
+Kalattavalavu	11.376	78.357
+Kalattuppatti	11.006	78.472
+Kalattur	11.135	78.693
+Kalattur	11.400	78.930
+Kalchinayakkanpatti	11.290	78.189
+Kalichettipatti Pudur	11.149	78.255
+Kalichettippatti	11.152	78.252
+Kaligoundanur	11.874	78.150
+Kalikadu	11.809	78.620
+Kalimedu	11.081	78.054
+Kalimettur	11.841	78.025
+Kalinayakkanur	11.275	78.080
+Kalingamudaiyampatti	11.148	78.562
+Kalingamudaiyanpatti	11.148	78.562
+Kalingappatti	11.128	78.398
+Kalipalaiyam	11.136	78.087
+Kalipalayam	11.135	78.087
+Kalipettai	11.859	78.365
+Kalippatti	11.106	78.594
+Kalippatti	11.517	78.040
+Kalippatti	11.767	78.011
+Kalisettiyur	11.660	78.513
+Kaliyampatti	11.090	78.579
+Kaliyankadu	11.150	78.138
+Kaliyapuram	11.957	78.393
+Kalkarai	11.056	78.951
+Kalkattanur	11.487	78.069
+Kalkurichchi	11.407	78.267
+Kalkurichi	11.402	78.257
+Kalla Malai	11.512	78.166
+Kalladippatti	11.052	78.570
+Kallakkurichchi	11.740	78.959
+Kallakurichi	11.734	78.959
+Kallakuruchi	11.741	78.964
+Kallanatam	11.669	78.817
+Kallanatham	11.605	78.629
+Kallanattam	11.605	78.628
+Kallanattam	11.622	78.440
+Kallangattupudur	11.229	78.002
+Kallangulam	11.495	78.199
+Kallanguttu	11.223	78.459
+Kallanguttu	11.442	78.263
+Kallanguttur	11.218	78.463
+Kallankad	11.617	78.574
+Kallankadu	11.363	78.101
+Kallankadu	11.419	78.068
+Kallankattupudur	11.229	78.002
+Kallankulam	11.495	78.199
+Kallankulam Ar St	11.497	78.200
+Kallapatti	11.436	78.724
+Kallappatti	11.436	78.724
+Kallar River	11.405	78.960
+Kallar River	11.459	78.599
+Kallar River	11.656	78.453
+Kallathukadu	11.479	78.380
+Kallattuppatti	11.840	78.356
+Kallerikkuppam	11.835	78.972
+Kalleripatti	11.678	78.453
+Kalleripatty	11.558	78.378
+Kalli Vattam	11.705	78.230
+Kalliankadu	11.150	78.137
+Kallikadu	11.859	78.105
+Kallikkadu	11.294	78.036
+Kallikkudi	11.105	78.515
+Kallimedu	11.081	78.054
+Kallipalayam	11.014	78.029
+Kallipatti	11.054	78.300
+Kallippalaiyam	11.014	78.029
+Kallipparai	11.942	78.716
+Kallippatti	11.055	78.300
+Kalliyarai	11.357	78.365
+Kalltatukombai	11.274	78.447
+Kallukattu	11.531	78.538
+Kallukkattu	11.531	78.538
+Kallupalayam	11.433	78.113
+Kalluppatti	11.063	78.293
+Kallur	11.692	78.633
+Kallurpatti	11.015	78.253
+Kallurpatti	11.737	78.021
+Kalnad	11.860	78.517
+Kalnettu	11.952	78.720
+Kalpadi	11.192	78.921
+Kalpadi	11.784	78.790
+Kalpaganur	11.633	78.540
+Kalpaganur Pudur	11.639	78.536
+Kalpalayam	11.433	78.113
+Kalpara	11.092	78.368
+Kalparapatti	11.585	78.027
+Kalrayan Hills	11.854	78.636
+Kalrayan Nad	11.731	78.593
+Kalrayan Vattam	11.698	78.225
+Kalruppatti	11.015	78.253
+Kalyanagiri	11.685	78.443
+Kalyani	11.402	78.138
+Kalyani Kudi Street	11.402	78.138
+Kalyanpatti	11.090	78.578
+Kamachi Nagar	11.111	78.040
+Kamakkapalaiyam	11.546	78.756
+Kamakshipuram	11.181	78.530
+Kamalapuram	11.029	78.329
+Kamalapuram	11.068	78.298
+Kamalapuram	11.768	78.060
+Kamalapuram Pudur	11.021	78.335
+Kamanaickenur	11.189	78.198
+Kamanayakkanur	11.189	78.198
+Kamappatti	11.751	78.046
+Kamaraj Colony	11.663	78.311
+Kamaraj Nagar	11.070	78.143
+Kamaraj Nagar	11.231	78.183
+Kamaraj Nagar	11.441	78.150
+Kamaraj Nagar	11.591	78.558
+Kamaraj Nagar	11.631	78.624
+Kamaraj Nagar	11.652	78.567
+Kamaraj nagar	11.890	78.070
+Kamarajapuram	11.433	78.023
+Kamarajapuram	11.621	78.334
+Kamarajapuram	11.735	78.423
+Kamarajapuram	11.935	78.058
+Kamarajar Nagar	11.219	78.174
+Kamarajar Nagar Colony	11.662	78.198
+Kamarajnagar	11.007	78.073
+Kambakkal Malai	11.391	78.573
+Kambalai	11.970	78.575
+Kambathurpatti	11.117	78.177
+Kambatturpatti	11.117	78.177
+Kambinayakkanpatti	11.683	78.101
+Kambur	11.309	78.609
+Kammalappatti	11.590	78.289
+Kammatteruvu	11.293	78.237
+Kamraj Nagar	11.321	78.809
+Kanackampalayam	11.277	78.093
+Kanagagiri colony	11.552	78.004
+Kanakagiri	11.540	78.004
+Kanakanur	11.759	78.424
+Kanakkamadai	11.383	78.000
+Kanakkampalaiyam	11.277	78.093
+Kanamangulam	11.224	78.358
+Kanampalaiyam	11.487	78.083
+Kanankadu	11.964	78.980
+Kanappadi	11.258	78.598
+Kanattur	11.278	78.664
+Kanattur	11.309	78.583
+Kanattur	11.704	78.774
+Kanavaipatti	11.177	78.153
+Kanavaipudur	11.928	78.183
+Kanavay	11.201	78.802
+Kanavaypatti	11.177	78.153
+Kanavaypatti	11.180	78.233
+Kanavaypatti	11.468	78.350
+Kanavaypudur	11.928	78.183
+Kandamattal	11.467	78.952
+Kandampalaiyam	11.183	78.072
+Kandampalayam	11.184	78.072
+Kandampatti	11.657	78.120
+Kandarakulamanikkam	11.542	78.029
+Kandasamy Pudur	11.549	78.486
+Kandasamypudur	11.377	78.066
+Kandaswamipudur	11.549	78.486
+Kandhampatty	11.650	78.121
+Kandhapuri	11.211	78.206
+Kandhasamy Kovil	11.853	78.041
+Kandipalaiyam	11.333	78.094
+Kandipalayam	11.333	78.094
+Kanganipatti	11.151	78.522
+Kanganippatti	11.129	78.174
+Kanganippatti	11.152	78.522
+Kanganur	11.683	78.032
+Kangappadi	11.770	78.698
+Kangayanur	11.827	78.080
+Kangeyampalatam	11.549	78.028
+Kangiyanur	11.828	78.081
+Kaniyamur	11.649	78.918
+Kanja Malai	11.617	78.058
+Kanjamalai	11.617	78.059
+Kanjampatti	11.128	78.346
+Kanjampatti	11.285	78.411
+Kanjanaickenpatti	11.828	78.049
+Kanjanaickenpatty Harijan Colony	11.789	78.031
+Kanjanaickenur	11.378	78.194
+Kanjanayakkanpatti	11.829	78.052
+Kanjeri	11.835	78.134
+Kanjipuram	11.356	78.623
+Kanjirimalai	11.345	78.534
+Kankatti Ala	11.823	78.415
+Kannadi Tattampatti	11.951	78.399
+Kannaiyankadu	11.377	78.179
+Kannale	11.700	78.697
+Kannampalayam	11.487	78.083
+Kannankurichchi	11.697	78.179
+Kannankuruchi	11.696	78.177
+Kannanur	11.073	78.969
+Kannanur	11.082	78.547
+Kannapadi	11.106	78.717
+Kannapady	11.895	78.185
+Kannappadi	11.106	78.718
+Kannappadi	11.895	78.185
+Kannarappatti	11.060	78.212
+Kanniyavalavu	11.707	78.614
+Kannur	11.938	78.712
+Kannurpatti	11.380	78.188
+Kanoorpatty	11.381	78.187
+Kappaiuttu	11.489	78.342
+Kappaluthu	11.489	78.342
+Kapparathan Vattam	11.700	78.232
+Karadianur	11.488	78.171
+Karadichittur	11.829	78.876
+Karadippatti	11.317	78.126
+Karadippatti	11.618	78.454
+Karadippatti	11.683	78.428
+Karadippattti	11.681	78.430
+Karadiyanur	11.488	78.171
+Karadiyur	11.847	78.195
+Karadukal	11.729	78.074
+Karai	11.134	78.880
+Karai Kadu	11.725	78.244
+Karaikkal	11.523	78.419
+Karaikurichi	11.357	78.183
+Karaikurichi pudur	11.358	78.177
+Karaimedu	11.201	78.648
+Karaimedu	11.559	78.498
+Karaipottanar River	11.317	78.251
+Karakkoor	11.369	78.016
+Karakurichchi	11.357	78.183
+Karakuttipalayam	11.514	78.042
+Karalakadu	11.519	78.347
+Karalampadugai	11.249	78.056
+Karalavali	11.023	78.426
+Karammangadu	11.398	78.336
+Karangadu	11.676	78.611
+Karangalur	11.966	78.133
+Karangkaradu	11.718	78.116
+Karanur	11.724	78.930
+Karapalakadu	11.567	78.108
+Karappadi	11.984	78.582
+Karappudayanpatti	11.286	78.501
+Karatharajapalayam	11.573	78.480
+Karattampatti	11.064	78.601
+Karattupalayam	11.347	78.015
+Karattupalayam	11.515	78.065
+Karattupalayam	11.532	78.118
+Karattupatti	11.266	78.181
+Karattupatty	11.442	78.187
+Karattuppalaiyam	11.351	78.016
+Karattuppatti	11.015	78.246
+Karattuppatti	11.175	78.228
+Karattupudur	11.336	78.030
+Karattur	11.168	78.531
+Karattur	11.237	78.033
+Karattur	11.285	78.125
+Karatupatti	11.175	78.229
+Karavalli	11.328	78.320
+Karavallikkombai	11.329	78.321
+Karayankadu	11.271	78.329
+Karayanpudur	11.282	78.167
+Karayanthiurpudur	11.442	78.141
+Kargudi	11.148	78.435
+Karikalan	11.496	78.467
+Karikali	11.167	78.463
+Karikaranur	11.908	78.281
+Karipappanur	11.294	78.186
+Karipatti	11.664	78.283
+Karipatty	11.664	78.283
+Kariyamanikkam	11.008	78.731
+Kariyampalaiyam	11.383	78.042
+Kariyampalayam	11.390	78.047
+Kariyampatti	11.453	78.370
+Kariyanpatty	11.454	78.370
+Kariyanur	11.486	78.891
+Kariyaperumal pudur	11.212	78.251
+Karkoodalpatty	11.500	78.352
+Karkudalpatti	11.500	78.352
+Karmoorpatty	11.266	78.358
+Karnakai Malai	11.397	78.607
+Karpagam	11.717	78.211
+Kartanur	11.782	78.085
+Karukalapalaiyam	11.554	78.058
+Karukalpatty Agraharam	11.428	78.049
+Karukkalvadi	11.671	78.013
+Karukkampatti	11.899	78.461
+Karukkumadai	11.013	78.203
+Karukkuvalavu	11.410	78.053
+Karumagoundampalayam	11.378	78.040
+Karumakavundanpalaiyam	11.379	78.041
+Karumandurai	11.826	78.627
+Karumantorai	11.825	78.629
+Karumapuram	11.667	78.283
+Karumur	11.266	78.358
+Karunampattu	11.862	78.661
+Karunanithi Nagar	11.662	78.282
+Karundalakurichchi	11.544	78.911
+Karungadu	11.027	78.232
+Karungali Kuttu	11.819	78.437
+Karungalipalaiyam	11.183	78.039
+Karungalipalayam	11.183	78.040
+Karungalippatti	11.546	78.587
+Karungalkad	11.763	78.172
+Karungalpalaiyam	11.810	78.079
+Karungalpalayam	11.281	78.173
+Karungalpatti	11.268	78.000
+Karungalpatti	11.428	78.049
+Karungalpatti	11.546	78.352
+Karungoorampalayam	11.348	78.079
+Karunguli	11.593	78.974
+Karungumarapalaiyam	11.348	78.079
+Karupampatti	11.244	78.461
+Karupattipalayam	11.230	78.132
+Karuppakavundanur	11.654	78.091
+Karuppampalaiyam	11.030	78.124
+Karuppampalayam	11.031	78.124
+Karuppampatti	11.126	78.468
+Karuppampatti	11.162	78.535
+Karuppampatti	11.167	78.431
+Karuppanampatti	11.762	78.021
+Karuppanapatti	11.003	78.393
+Karuppanappatti	11.003	78.393
+Karuppankadu	11.293	78.614
+Karuppattipalaiyam	11.230	78.132
+Karuppur	11.720	78.092
+Karuttalpattu	11.779	78.655
+Karuttuppatti	11.827	78.029
+Karuvalli	11.842	78.031
+Karuvankadu	11.284	78.585
+Karuvattan Kadu	11.684	78.228
+Karvalli	11.841	78.030
+Kasi Nagar	11.647	78.235
+Kaspapatti oorpuram	11.272	78.403
+Kasthuri Colony	11.726	78.275
+Kasthuripatty	11.143	78.334
+Kasturippatti	11.060	78.481
+Kasturippatti	11.142	78.334
+Katarampatti	11.639	78.163
+Kathagoundanoor	11.561	78.391
+Kathakaparai	11.246	78.351
+Kathakavundanur	11.561	78.391
+Kathiripatty	11.763	78.296
+Kathivadampallam	11.303	78.161
+Kattagaparai	11.246	78.351
+Kattaikkadu	11.967	78.686
+Kattaiyan Kadu	11.399	78.054
+Kattakkadu	11.441	78.669
+Kattamarapalayam	11.113	78.049
+Kattan kallur	11.849	78.054
+Kattanachchampatti	11.474	78.189
+Kattanampatti	11.067	78.559
+Kattanandal	11.668	78.970
+Kattangattupatty	11.238	78.391
+Kattankattuppatti	11.238	78.391
+Kattapalli	11.223	78.491
+Kattapomman Nagar	11.230	78.214
+Kattappatti	11.224	78.492
+Kattipalaiyam	11.317	78.036
+Kattipalayam	11.316	78.033
+Kattipalayam	11.406	78.045
+Kattirikkai Malai	11.842	78.808
+Kattirippatti	11.757	78.510
+Kattirippatti	11.763	78.296
+Kattirippatti	11.988	78.619
+Kattu Salaikal	11.074	78.148
+Kattukkottai	11.603	78.670
+Kattupalayam	11.289	78.041
+Kattupalayam	11.319	78.052
+Kattupaliputhur	11.682	78.312
+Kattupillayar koil	11.063	78.145
+Kattuppalaiyam	11.153	78.008
+Kattuppalaiyam	11.307	78.055
+Kattuppalaiyam	11.406	78.045
+Kattuppalaiyam	11.464	78.053
+Kattur	11.047	78.110
+Kattur	11.073	78.146
+Kattur	11.130	78.262
+Kattur	11.295	78.109
+Kattur	11.410	78.142
+Kattur	11.439	78.065
+Kattur	11.442	78.110
+Kattur	11.452	78.181
+Kattur	11.481	78.270
+Kattur	11.558	78.044
+Kattur	11.564	78.359
+Kattur	11.675	78.067
+Kattur	11.701	78.266
+Kattur	11.782	78.043
+Kattur	11.801	78.641
+Kattur	11.807	78.009
+Kattur	11.833	78.048
+Katturu	11.776	78.045
+Katturu	11.808	78.012
+Kattusalai	11.256	78.203
+Kattuvalavoo	11.431	78.003
+Kattuvalavu	11.599	78.156
+Kattuvalavu	11.792	78.005
+Kattuvalavu	11.816	78.651
+Kattuvannanjur	11.883	78.921
+Kattuveppilaippatti	11.650	78.351
+Kaurmalai	11.988	78.306
+Kavakkaranpatti	11.121	78.289
+Kavakkarappatti	11.045	78.727
+Kavakkarappatti	11.120	78.289
+Kavaraippatti	11.294	78.388
+Kavarampatti	11.026	78.245
+Kavarapatty	11.294	78.387
+Kavarappanai	11.398	78.785
+Kaveripatti	11.137	78.506
+Kaverippatti	11.137	78.506
+Kavettipatti	11.209	78.138
+Kaviundan KV	11.794	78.017
+Kaviyam	11.732	78.724
+Kavulpalayam	11.233	78.918
+Kavundanpalaiyam	11.139	78.127
+Kavundanpalaiyam	11.209	78.510
+Kavundanpalaiyam	11.447	78.171
+Kavundanpalaiyam	11.454	78.006
+Kavundanpatti	11.956	78.408
+Kavundanpudur	11.009	78.128
+Kavundanpudur	11.121	78.179
+Kavundanur	11.024	78.212
+Kavundanur	11.828	78.045
+Kavurukkalpatti	11.649	78.334
+Kedamalai	11.547	78.272
+Keddamalai	11.547	78.272
+Kedu Nayakkanpatti Pudur	11.952	78.234
+Keel Eachavari	11.151	78.182
+Keel Palapatti	11.090	78.074
+Keel Tholur	11.142	78.133
+Keelachakrapalayam	11.036	78.117
+Keelakanavai	11.201	78.801
+Keelakkarai	11.302	78.833
+Keelakottam	11.042	78.554
+Keelamedu	11.072	78.615
+Keelamedu	11.119	78.294
+Keelavari	11.660	78.580
+Keelbailam	11.377	78.334
+Keeleri	11.357	78.365
+Keelkalur	11.369	78.299
+Keelpappanam	11.378	78.319
+Keelpoosanikulipatty	11.413	78.363
+Keelsathambur	11.158	78.070
+Keelsengadu	11.281	78.404
+Keelsengadu	11.337	78.299
+Keelsolakadu	11.302	78.350
+Keelur	11.530	78.225
+Keeraikadu	11.366	78.435
+Keeraikkadu	11.365	78.394
+Keerakuttai	11.427	78.331
+Keerambur	11.197	78.088
+Keeranur	11.398	78.984
+Keeranur	11.533	78.141
+Keeripatti	11.538	78.483
+Keezhkalpoondi	11.429	78.953
+Kelayur	11.829	78.309
+Kembiyampatti	11.116	78.543
+Kemmampatty	11.397	78.191
+Kendirangamanpatty	11.435	78.209
+Kenipalam	11.028	78.439
+Kenippallam	11.031	78.449
+Keriyalur	11.818	78.716
+Kerlambadi	11.847	78.768
+Kesariyur	11.052	78.209
+Kheelmathadivalavu	11.351	78.391
+Kichipalaiyam	11.611	78.267
+Kidangudaiyambattu	11.881	78.949
+Kidar	11.674	78.673
+Kidaram	11.050	78.178
+Kil Alatti	11.840	78.729
+Kil Arasur	11.013	78.983
+Kil Avari	11.662	78.606
+Kil Kandikkollai	11.773	78.718
+Kil Karai	11.306	78.632
+Kil Kidar	11.670	78.663
+Kil Kunnupatti	11.124	78.647
+Kil Kunnuppatti	11.125	78.647
+Kil Madur	11.757	78.730
+Kil Mulipatti	11.786	78.685
+Kil Nilaiyur	11.909	78.717
+Kil Perumampalaiyam	11.155	78.086
+Kil Pudur	11.494	78.684
+Kil Puliyur	11.299	78.965
+Kil Pundi	11.725	78.619
+Kil Solaikkadu	11.301	78.349
+Kil Tombe	11.515	78.522
+Kil Tottiyapatti	11.011	78.473
+Kil Tottiyappatti	11.012	78.473
+Kil Valappadi	11.791	78.739
+Kil Valasam	11.530	78.149
+Kil Venniyur	11.780	78.680
+Kiladukuli	11.874	78.683
+Kilakadu	11.805	78.461
+Kilakadu	11.836	78.620
+Kilakkadai	11.146	78.045
+Kilakkottai	11.343	78.181
+Kilakku palayam	11.537	78.017
+Kilakkuvadi	11.151	78.637
+Kilakkuvalavu	11.295	78.391
+Kilakoor	11.028	78.064
+Kilakuttai	11.343	78.181
+Kilankadu	11.291	78.041
+Kilapalayam	11.361	78.001
+Kilappatti	11.194	78.513
+Kilapuliyur	11.299	78.964
+Kilinjanattam	11.017	78.357
+Kiliyanur	11.057	78.532
+Kiliyur	11.791	78.195
+Kilkalpundi	11.431	78.947
+Kilpatti	11.008	78.693
+Kilpatti	11.194	78.513
+Kilur	11.530	78.225
+Kilur	11.615	78.200
+Kilvalavu	11.810	78.591
+Kinattur	11.278	78.664
+Kindakadu	11.746	78.203
+Kiraikkadu	11.367	78.396
+Kiraikkadu	11.367	78.435
+Kiraippatti	11.800	78.422
+Kirakad	11.800	78.256
+Kirambur	11.167	78.626
+Kirambur	11.196	78.089
+Kirangadu	11.271	78.329
+Kiranur	11.527	78.163
+Kirayur	11.069	78.133
+Kiripalli	11.965	78.772
+Kiripatti	11.240	78.454
+Kirippatti	11.062	78.553
+Kirippatti	11.536	78.490
+Kitchan Kattu valavu	11.941	78.194
+Kitchipalayam	11.650	78.166
+Koaraikadu	11.479	78.166
+Kodaimatti	11.721	78.789
+Kodakkaranaickanur	11.350	78.139
+Kodambu	11.513	78.173
+Kodanampatti	11.195	78.643
+Kodangippatti	11.134	78.269
+Kodangippatti	11.167	78.455
+Kodatikattu	11.817	78.726
+Kodikkalpudur	11.194	78.225
+Kodundurai	11.825	78.741
+Kodungal	11.364	78.568
+Kodur	11.253	78.040
+Kodurpatti	11.051	78.538
+Koil palayam	11.527	78.024
+Kokkalai	11.376	78.053
+Kokkarappatti	11.981	78.446
+Kokkarasellipudur	11.195	78.126
+Kokkaraselliyur	11.195	78.126
+Kolagur	11.866	78.192
+Kolakkanatham	11.119	78.952
+Kolakkudi	11.029	78.386
+Kolakkumedu	11.442	78.338
+Kolandaapalayam	11.272	78.059
+Kolankondai	11.465	78.031
+Kolanthapalayam	11.255	78.041
+Kolathukadu	11.355	78.429
+Kolathupalayam	11.325	78.128
+Kolathupalayam	11.390	78.089
+Kolathur	11.086	78.131
+Kolathur	11.111	78.978
+Kolathuvalavu	11.357	78.011
+Kolattukkombai	11.732	78.356
+Kolavangiray	11.277	78.396
+Kolikanavai	11.636	78.311
+Kolikkadu	11.798	78.190
+Kolingipatti	11.426	78.152
+Kolinjambadi	11.604	78.122
+Kolinjambadi	11.770	78.217
+Kolinjippatti	11.426	78.152
+Kolisangampatty	11.037	78.251
+Kolisingampatti	11.036	78.250
+Kollaimalai	11.375	78.313
+Kollankadu	11.520	78.097
+Kollankottai	11.950	78.121
+Kollapatty	11.672	78.075
+Kollappatti	11.130	78.566
+Kollar Street	11.885	78.094
+Kolli Hills	11.333	78.333
+Kolli hills waterfalls	11.265	78.389
+Kollikudi	11.105	78.515
+Kollukattipalayam	11.251	78.095
+Komali Vattam	11.730	78.270
+Komaliyur	11.015	78.470
+Komaliyur	11.767	78.030
+Komaragoundanur	11.276	78.190
+Komarapalayam	11.084	78.068
+Komarapalayam	11.426	78.130
+Komarapalayam	11.541	78.135
+Kombai	11.523	78.382
+Kombai	11.998	78.099
+Kombai Kadu	11.658	78.212
+Kombai Kadu	11.850	78.043
+Kombai Nad	11.231	78.655
+Kombai pudur	11.185	78.655
+Kombaikadu	11.515	78.129
+Kombaikkadu	11.793	78.221
+Komberi Kadu	11.714	78.231
+Kombur	11.812	78.346
+Kombur	11.889	78.548
+Kombutukki	11.853	78.303
+Konagalapatti	11.966	78.146
+Konagappadi	11.686	78.006
+Konakkad	11.802	78.690
+Konamaduvu	11.586	78.231
+Konamparappu	11.185	78.142
+Konampatti	11.845	78.081
+Konampatty	11.845	78.081
+Konampatty boyer street	11.849	78.083
+Konangal Malai	11.998	78.727
+Konangipatty	11.135	78.270
+Konanur	11.265	78.230
+Konappadai	11.177	78.565
+Konappampatti	11.096	78.389
+Konar street	11.320	78.930
+Kondakal Parai	11.706	78.781
+Kondakkattur	11.314	78.013
+Kondalampatti	11.631	78.125
+Kondamanaickanpatty	11.257	78.217
+Kondamanaickenur	11.322	78.185
+Kondamanayakkanpatti	11.257	78.217
+Kondamanayakkanpatti	11.710	78.177
+Kondamanayakkanur	11.322	78.183
+Kondampatti	11.321	78.111
+Kondampatti medu	11.265	78.193
+Kondampatty	11.322	78.111
+Kondankattur	11.315	78.017
+Kondappanaickenpatti	11.709	78.177
+Kondayampalli	11.458	78.525
+Kondayanur	11.822	78.161
+Kondichettipatti	11.201	78.163
+Kondichettippatti	11.201	78.163
+Konekarankottai	11.990	78.200
+Koneripalaiyam	11.260	78.856
+Koneripalayam	11.261	78.856
+Koneripatti	11.189	78.451
+Konerippatti	11.189	78.450
+Konerippatti	11.450	78.506
+Konerippatti	11.455	78.195
+Kongalamman kovil	11.450	78.282
+Kongampatti	11.005	78.261
+Kongarapatty	11.966	78.146
+Kongippatti	11.168	78.449
+Kongupatti	11.859	78.022
+Konnaiyar	11.399	78.027
+Konreddiyur	11.882	78.041
+Konur	11.175	78.074
+Koochakiraipatti	11.266	78.332
+Koochikalpudur	11.227	78.190
+Koodacheri	11.217	78.019
+Kooduthurai	11.088	78.047
+Koolamedu	11.488	78.588
+Koolamedu AD colony	11.488	78.589
+Koolipatti	11.210	78.202
+Koonavelampatti pudur	11.448	78.149
+Koonavelampatty pudur	11.449	78.141
+Koopittampalayam	11.301	78.018
+Kootathupatty	11.716	78.318
+Koothagoundampalayam	11.424	78.001
+Koothampoondi	11.308	78.008
+Koothanur	11.122	78.803
+Koppampalaiyam	11.031	78.103
+Koppampalayam	11.031	78.103
+Koppampatti	11.294	78.496
+Koppampatti	11.427	78.110
+Koppampatty	11.424	78.114
+Koppanteruvu	11.613	78.124
+Koraiyar	11.331	78.689
+Koraiyar	11.498	78.323
+Koraiyaru	11.331	78.689
+Korakkavadi	11.469	78.912
+Koramaduttuvalavu	11.782	78.666
+Korathupatti	11.698	78.210
+Kosavampalayam	11.441	78.007
+Kosavampatti	11.001	78.336
+Kosavampatty	11.180	78.232
+Kosavampatty	11.327	78.157
+Kosavan Kuttai	11.719	78.238
+Kosavankuttai	11.313	78.300
+Kossavanur	11.274	78.200
+Kotangai Malai	11.956	78.484
+Kothampadi	11.627	78.540
+Kothampadi AD colony	11.628	78.542
+Kothampadi Pudur	11.624	78.535
+Kothampalayam	11.379	78.029
+Kothukaran kadu	11.550	78.014
+Kothumalai kadu	11.701	78.323
+Kothur	11.261	78.011
+Kothurpatti	11.048	78.538
+Kottai	11.223	78.162
+Kottaikavundanpatti	11.720	78.069
+Kottaikkadu	11.926	78.490
+Kottaikkavundanpatti	11.708	78.083
+Kottaipalaiyam	11.259	78.490
+Kottaippalaiyam	11.370	78.074
+Kottaippalaiyam	11.453	78.049
+Kottaipudur	11.568	78.006
+Kottaiyan Kadu	11.813	78.381
+Kottaiyur	11.159	78.552
+Kottaiyur	11.985	78.265
+Kottakattanur	11.491	78.055
+Kottakkadu	11.774	78.580
+Kottakkalpalaiyam	11.268	78.012
+Kottalur	11.893	78.031
+Kottamedu	11.814	78.049
+Kottampatti	11.067	78.508
+Kottampatti	11.115	78.571
+Kottampatti	11.311	78.071
+Kottanampalaiyam	11.134	78.033
+Kottanampalayam	11.134	78.033
+Kottanayakkanpattipudur	11.952	78.234
+Kottanchedu	11.791	78.274
+Kottankallur	11.822	78.026
+Kottanur	11.504	78.984
+Kottapalayam	11.370	78.067
+Kottapalayam	11.452	78.048
+Kottapalayam Muthaliyar Street	11.454	78.050
+Kottappalaiyam	11.075	78.118
+Kottappalaiyam	11.259	78.490
+Kottappatti	11.983	78.671
+Kottappatti Pass	11.844	78.569
+Kottaputtur	11.764	78.707
+Kottarai	11.177	78.982
+Kottarakkunnu	11.354	78.670
+Kottarakunnu	11.354	78.670
+Kottattur	11.104	78.674
+Kottavadi	11.680	78.433
+Kottayur	11.744	78.279
+Kottipuram	11.777	78.070
+Kovil Mulipatti	11.792	78.673
+Kovil patti	11.111	78.162
+Kovilmodu	11.769	78.202
+Kovilpaarai	11.113	78.122
+Kovilpalaiyam	11.060	78.101
+Kovilpalaiyam	11.232	78.919
+Kovilpalayam	11.060	78.101
+Kovilpatti	11.110	78.165
+Kovilpudur	11.745	78.588
+Kovilur	11.261	78.385
+Kovipady	11.888	78.198
+Krishnampudur	11.665	78.189
+Krishnapuram	11.031	78.349
+Krishnapuram	11.072	78.481
+Krishnapuram	11.176	78.603
+Krishnapuram	11.228	78.529
+Krishnapuram	11.244	78.122
+Krishnapuram	11.379	78.791
+Krishnapuram	11.470	78.617
+Krishnapuram	11.569	78.889
+Kuchchakkirai	11.266	78.332
+Kuchchikkadu	11.471	78.234
+Kuchchikkadu	11.836	78.962
+Kuchchippalaiyam	11.205	78.046
+Kuchchukkalpudur	11.230	78.188
+Kuchipalayam	11.205	78.045
+Kudachcheri	11.216	78.020
+Kudattuppatti	11.717	78.318
+Kudhiraichinnampatty	11.412	78.205
+Kudikkadu	11.161	78.916
+Kudikkadu	11.307	78.976
+Kudikkadu	11.325	78.878
+Kudikkadu	11.485	78.903
+Kudikkadu	11.519	78.949
+Kudikkadu	11.716	78.995
+Kudikkadu	11.722	78.927
+Kudiraichchandal	11.728	78.916
+Kudiraichinnampatti	11.412	78.204
+Kudukuduthanur	11.028	78.075
+Kudukuduttanur	11.028	78.075
+Kudumalai	11.461	78.591
+Kuduturai	11.088	78.047
+Kugaiyur	11.527	78.857
+Kukattippatti	11.992	78.477
+Kulakkalnattam	11.120	78.953
+Kulakkudi	11.024	78.386
+Kulakkumedu	11.442	78.338
+Kulamedu	11.488	78.588
+Kulamkondai	11.465	78.031
+Kulandapalaiyam	11.255	78.041
+Kulathukuli	11.262	78.362
+Kulathupalayam	11.017	78.218
+Kulathupalayam	11.122	78.163
+Kulathuvalavu	11.376	78.357
+Kulattukkadu	11.355	78.429
+Kulattukuli	11.262	78.362
+Kulattuppalaiyam	11.004	78.103
+Kulattuppalaiyam	11.016	78.219
+Kulattuppalaiyam	11.122	78.164
+Kulattuppalaiyam	11.217	78.042
+Kulattuppalaiyam	11.315	78.012
+Kulattuppalaiyam	11.325	78.128
+Kulattur	11.086	78.131
+Kulattur	11.111	78.978
+Kulattur	11.900	78.940
+Kulavakirai	11.277	78.396
+Kulikadu	11.344	78.129
+Kulikkadu	11.234	78.323
+Kulipatti	11.219	78.321
+Kulippatti	11.207	78.200
+Kulippatti	11.216	78.323
+Kulivalavu	11.330	78.360
+Kulla goundanur	11.883	78.026
+Kullakavundanur	11.707	78.232
+Kullakavundanur	11.725	78.087
+Kullakkavundanur	11.883	78.026
+Kullamanayakkanpatti	11.408	78.198
+Kullampalaiyam	11.313	78.002
+Kullampalayathanur	11.216	78.034
+Kullampatti	11.692	78.260
+Kullampatti	11.818	78.579
+Kullampatty	11.692	78.260
+Kullanariyanur	11.892	78.031
+Kullandikadu	11.425	78.277
+Kullappanaickenpatty	11.408	78.198
+Kullappanayakkanur	11.570	78.213
+Kulpundiyan Kudikkadu	11.499	78.948
+Kumankurichchi	11.785	78.643
+Kumaragiri	11.643	78.185
+Kumarakavundanpatti	11.276	78.191
+Kumarandipalaiyam	11.301	78.007
+Kumarandipalayam	11.292	78.002
+Kumarapalaiyam	11.083	78.016
+Kumarapalaiyam	11.083	78.067
+Kumarapalaiyam	11.157	78.960
+Kumarapalaiyam	11.425	78.131
+Kumarapalaiyam	11.701	78.442
+Kumaraswamiyur	11.690	78.392
+Kumaraswamypatti	11.667	78.159
+Kumaravelipalayam	11.363	78.080
+Kumaripalaiyam	11.056	78.148
+Kumaripalayam	11.056	78.148
+Kumbakottai	11.446	78.420
+Kumbapadi	11.362	78.366
+Kumbappadi	11.362	78.367
+Kumbarappatti	11.965	78.283
+Kumbupadi	11.857	78.652
+Kumbuppadi	11.808	78.287
+Kummanaickenur	11.434	78.213
+Kummanayakkanpalaiyam	11.123	78.087
+Kummanayakkanur	11.433	78.209
+Kunavelampatti	11.449	78.141
+Kundaiamodaku	11.855	78.484
+Kundakkadu	11.287	78.595
+Kundalamaduvu	11.974	78.333
+Kundankalpalaiyam	11.058	78.181
+Kundiyapattu	11.841	78.678
+Kundumanippatti	11.045	78.284
+Kunduni kadu	11.357	78.427
+Kunduni sengadu	11.353	78.428
+Kunduninadu	11.361	78.435
+Kundur	11.720	78.625
+Kunjampalaiyam	11.185	78.090
+Kunjampalaiyam	11.377	78.065
+Kunjampalayam	11.185	78.089
+Kunjampalayam	11.397	78.065
+Kunjanur	11.374	78.206
+Kunjayur	11.022	78.194
+Kunkumapuram	11.031	78.532
+Kunnangalpudur	11.320	78.069
+Kunnankalpudur	11.315	78.073
+Kunnathur	11.083	78.155
+Kunnattur	11.083	78.154
+Kunnikkattur	11.062	78.052
+Kunnipalaiyam	11.086	78.083
+Kunnipalayam	11.086	78.082
+Kuppachchikavundanur	11.035	78.069
+Kuppachchipalaiyam	11.027	78.113
+Kuppachchipalaiyam	11.113	78.026
+Kuppachchipalaiyam	11.409	78.065
+Kuppagirai	11.984	78.211
+Kuppagoundanoor	11.312	78.081
+Kuppambalayam	11.176	78.211
+Kuppampalaiyam	11.179	78.208
+Kuppampalaiyam	11.217	78.136
+Kuppampalayam	11.179	78.207
+Kuppampalayam	11.217	78.137
+Kuppanayakkanur	11.303	78.232
+Kuppankallur	11.863	78.034
+Kuppankottai	11.963	78.202
+Kuppanur	11.743	78.285
+Kuppanur	11.980	78.262
+Kuppichipalayam	11.409	78.065
+Kuppittanpalaiyam	11.301	78.018
+Kuppuchipalayam	11.027	78.113
+Kuppuchipalayam	11.113	78.026
+Kuppuchiyagoundanur	11.034	78.070
+Kuppunaickanur	11.863	78.033
+Kuppur	11.785	78.062
+Kuppur	11.791	78.651
+Kural	11.566	78.855
+Kurangathupalam	11.515	78.345
+Kurangunadi	11.366	78.351
+Kurangunadu	11.366	78.351
+Kuravankadu	11.847	78.056
+Kuravanur	11.849	78.080
+Kuravar colony	11.616	78.544
+Kurichchi	11.309	78.707
+Kurichchi	11.728	78.410
+Kurichi	11.309	78.707
+Kurichi	11.728	78.410
+Kurinji Nagar	11.208	78.164
+Kurukkalampalayam	11.514	78.012
+Kurukkampalaiyam	11.050	78.001
+Kurukkapuram	11.353	78.057
+Kurukkapuram	11.438	78.142
+Kurukkupuram	11.353	78.057
+Kurukkupuram Ar St	11.352	78.061
+Kuruman kadu	11.828	78.059
+Kurumba Gaundan Nad	11.869	78.710
+Kurumbakovilur	11.665	78.180
+Kurumbalur	11.235	78.801
+Kurumbalur	11.994	78.806
+Kurumbapalaiyam	11.185	78.954
+Kurumbapalayam	11.185	78.954
+Kurumbapatti	11.109	78.532
+Kurumbapatti	11.145	78.216
+Kurumbapattiyankottai	11.965	78.014
+Kurumbappatti	11.782	78.155
+Kurur	11.147	78.754
+Kuruvakkadu	11.774	78.417
+Kuruvaliyur	11.831	78.059
+Kuruvankanni	11.044	78.361
+Kuruvvakadu	11.774	78.418
+Kusa Malai	11.695	78.128
+Kusappadi	11.875	78.851
+Kusavampatti	11.219	78.181
+Kusavankuttai	11.313	78.300
+Kusavanpatti	11.327	78.157
+Kutlampaarai	11.132	78.100
+Kuttaikadu	11.433	78.008
+Kuttakadu	11.684	78.233
+Kuttakkadu	11.428	78.337
+Kuttaladampatti	11.529	78.176
+Kuttaladampatty	11.529	78.176
+Kuttamookkanpatty	11.411	78.109
+Kuttamparai	11.132	78.101
+Kuttamudi	11.308	78.008
+Kuttamukkampatti	11.411	78.110
+Kuttang Malai	11.909	78.771
+Kuttanur	11.122	78.804
+Kuttarangan patti	11.383	78.237
+Kutti Kaaradu	11.452	78.435
+Kuttikadu	11.516	78.360
+Kuttikarampalaiyam	11.250	78.020
+Kuttikkarampalayam	11.261	78.020
+Kuttranganpatti	11.383	78.237
+Kuttukkirai	11.276	78.402
+Kuttumuttal	11.836	78.281
+Kuyavan Kadu	11.673	78.230
+Lachchiyam	11.662	78.964
+Lachchumuttu	11.831	78.742
+Ladapuram	11.236	78.746
+Laddivadi	11.163	78.175
+Laddivadi	11.437	78.766
+Ladduvadi	11.163	78.175
+Lakkaiyampalaiyam	11.224	78.142
+Lakkamanaickenpatty	11.234	78.206
+Lakkamanayakkanpatti	11.223	78.225
+Lakkapuram	11.376	78.115
+Lakkayampatti	11.361	78.141
+Lakkiampatty	11.362	78.140
+Lakkinayakkanpatti	11.990	78.880
+Lakshmanapuram	11.327	78.583
+Lakshmanapuram	11.490	78.897
+Lakshmanapuram	11.833	78.357
+Lalnaka Tanda	11.975	78.185
+Lambadi Tanda	11.884	78.586
+Lambadi Tanda	11.963	78.123
+Lane colony	11.940	78.198
+Lathuvadi	11.291	78.020
+Lattivadi	11.292	78.013
+Lingareddiyur	11.866	78.007
+Lokkur	11.921	78.165
+Lokkur Railway Colony	11.929	78.174
+Lokur	11.921	78.166
+Loorthu Nagar	11.669	78.277
+Lutheroet	11.766	78.210
+MGR Colony	11.303	78.898
+MGR Colony	11.424	78.125
+MGR Nagar	11.280	78.893
+MGR Nagar	11.332	78.284
+MGR Nagar	11.446	78.421
+MGR Nagar	11.717	78.239
+MGR Nager	11.471	78.619
+Madakasampatti	11.149	78.121
+Madakovilpatti	11.255	78.335
+Madavachoheri	11.793	78.884
+Madayankattupudur	11.361	78.023
+Madesampalaiyam	11.173	78.003
+Madevi	11.293	78.875
+Madhakovil	11.255	78.336
+Madhan Kadu	11.857	78.067
+Madiyampatti	11.495	78.053
+Maduraiveerancolony	11.497	78.167
+Madurapuri	11.134	78.585
+Magalippatti	11.015	78.281
+Mahadevi	11.147	78.402
+Mahadevi Pudur	11.150	78.384
+Mahatma Gandhi Nagar	11.268	78.863
+Maikkalnayakkanpatti	11.068	78.262
+Mailampatti	11.756	78.008
+Mailappatti	11.797	78.232
+Mailpurakkadu	11.474	78.003
+Majaragollappatti	11.668	78.074
+Makkal Malai	11.955	78.616
+Makkalpudur	11.332	78.136
+Maladaipattu	11.820	78.722
+Malaikkadal	11.136	78.788
+Malaipatty	11.047	78.340
+Malaipriyampalayam	11.548	78.011
+Malaiveppankuttai	11.349	78.271
+Malaiyalappatti	11.455	78.402
+Malaiyalappatti	11.542	78.329
+Malaiyampalaiyam	11.057	78.041
+Malaiyampatti	11.501	78.256
+Malaiyampatty	11.554	78.513
+Malaiyanur	11.513	78.994
+Malaiyappanagar	11.140	78.404
+Malakadu	11.366	78.599
+Malakkanur	11.712	78.039
+Malatangi	11.903	78.610
+Malaveppankuttai	11.348	78.271
+Malayalapatti	11.340	78.663
+Malayalapatty	11.455	78.402
+Malayalatheru	11.205	78.261
+Malayampalayam	11.536	78.169
+Malayampatty	11.501	78.256
+Malayampatty Ar colony	11.498	78.256
+Malayappanagar	11.161	78.879
+Malkunjan Malai	11.813	78.455
+Mallaikadu	11.445	78.114
+Mallampalaiyam	11.032	78.137
+Mallampalaiyam	11.066	78.192
+Mallampalayam	11.033	78.136
+Mallampalayam	11.069	78.192
+Mallankadu	11.365	78.599
+Mallapuram	11.938	78.875
+Mallapuram	11.982	78.248
+Mallapuram Ghat	11.896	78.163
+Mallasamudram	11.490	78.032
+Mallasamudram Melmugam	11.482	78.033
+Malliakarai	11.571	78.499
+Mallimodaga	11.585	78.279
+Mallipachchampatti	11.110	78.166
+Mallipadi	11.769	78.773
+Malliyakarai	11.568	78.495
+Mallumachampatti	11.110	78.166
+Mallur	11.544	78.141
+Malpalli	11.426	78.619
+Malur	11.748	78.014
+Malvay	11.049	78.963
+Malvay Kannanur	11.074	78.969
+Mamanandal	11.756	78.954
+Mamandur	11.523	78.902
+Mamangam	11.691	78.116
+Mamanji	11.797	78.530
+Mamarapatti	11.484	78.037
+Mamarappatti	11.484	78.037
+Mamarathu Kadu	11.663	78.275
+Mamarathupatti	11.068	78.166
+Mamarathur	11.812	78.100
+Mamarattuppatti	11.023	78.254
+Mamarattuppatti	11.068	78.166
+Mamarattur	11.812	78.100
+Mambarai	11.874	78.497
+Mamparagundam	11.810	78.664
+Mamudi	11.501	78.057
+Mamundi	11.503	78.070
+Manakkadu	11.675	78.162
+Manali	11.374	78.072
+Manalkadu	11.467	78.095
+Manalodai	11.252	78.697
+Manalur	11.992	78.216
+Manappalli	11.083	78.103
+Manathi	11.289	78.044
+Manatti	11.290	78.041
+Manbarai	11.022	78.594
+Mandakkadu	11.552	78.330
+Mandiyur	11.741	78.742
+Mangacholipalaiyam	11.004	78.038
+Mangade	11.851	78.543
+Mangala medu	11.092	78.054
+Mangalakottai	11.979	78.170
+Mangalam	11.050	78.480
+Mangalam	11.247	78.330
+Mangalam	11.347	78.954
+Mangalam	11.358	78.411
+Mangalam	11.879	78.233
+Mangalam Pudur	11.053	78.488
+Mangalam Tekkumedu	11.039	78.483
+Mangalampatty	11.247	78.337
+Mangalapuram	11.221	78.467
+Mangalapuram	11.568	78.380
+Mangan kadu	11.643	78.528
+Manganur	11.836	78.055
+Mangappatti	11.392	78.503
+Mangappatti Pudur	11.390	78.495
+Mangappattipudur	11.390	78.495
+Mangocholipalayam	11.004	78.039
+Mangoon	11.173	78.748
+Manguppai	11.690	78.079
+Manickampalayam	11.333	78.012
+Manikattipudur	11.265	78.091
+Manikavelur	11.152	78.334
+Manikkampalaiyam	11.323	78.009
+Manikkapuram	11.100	78.456
+Manikkapuram	11.233	78.590
+Manipudhur	11.151	78.136
+Manivilundan	11.600	78.717
+Manivilundan Malai	11.731	78.818
+Maniyagaranpudur	11.191	78.129
+Maniyakaranur	11.246	78.082
+Maniyakaranur	11.846	78.012
+Maniyakkaranur	11.846	78.009
+Maniyampalaiyam	11.879	78.667
+Maniyangalipatti	11.079	78.140
+Maniyankalipatti	11.081	78.141
+Maniyankurichchi	11.074	78.794
+Maniyankurichi	11.074	78.794
+Maniyanur	11.631	78.138
+Maniyarampudur	11.191	78.129
+Manjakkuttai	11.816	78.234
+Manjakuttai view point	11.807	78.235
+Manjalpatti	11.284	78.404
+Manjamppatti	11.607	78.252
+Manjanaickanoor	11.302	78.129
+Manjanaickenur	11.245	78.080
+Manjanayakkanur	11.245	78.079
+Manjani	11.556	78.632
+Manjanur	11.444	78.102
+Manjaputtur	11.860	78.954
+Manjavadi Ghat	11.794	78.326
+Manjinayakkanur	11.302	78.129
+Manjini	11.556	78.632
+Manjula House	11.460	78.194
+Mankanikadu	11.958	78.168
+Mankaradu	11.200	78.260
+Mankombu	11.960	78.790
+Mankuppai	11.697	78.093
+Manmalai	11.373	78.523
+Manmalai	11.826	78.849
+Manmalai Nudupatty	11.405	78.521
+Manmalai palakadu	11.446	78.553
+Manmangalam	11.026	78.065
+Mannadipalaiyam	11.322	78.019
+Mannadipalayam	11.322	78.018
+Mannankuli	11.300	78.338
+Mannarpalaiyam	11.610	78.401
+Mannarpalaiyam	11.692	78.200
+Mannarpalayam	11.691	78.200
+Mannayakkanpatti	11.672	78.392
+Mannur	11.725	78.530
+Mannur	11.831	78.506
+Manparchi	11.650	78.670
+Manthaimedu	11.646	78.265
+Manthopu Arunthathiyar Street	11.429	78.002
+Manuvakattupalayam	11.483	78.008
+Mapuli KV	11.799	78.014
+Marachchippatti	11.032	78.281
+Marachippatti	11.032	78.281
+Maradi	11.242	78.501
+Maragoundanputhur	11.837	78.079
+Marakkavundanur	11.837	78.079
+Marakkottai	11.818	78.005
+Marakottai	11.819	78.005
+Maramangalam	11.837	78.304
+Maramareddipalaiyam	11.046	78.783
+Marampalaiyam	11.424	78.037
+Marampatti	11.064	78.205
+Marampatti	11.272	78.108
+Marampatti	11.941	78.391
+Maranaickenur	11.359	78.141
+Marappakavundanpudur	11.092	78.139
+Marappampalaiyam	11.348	78.031
+Marappampalayam	11.350	78.023
+Marappanaickenpatti	11.271	78.108
+Marappanur	11.092	78.139
+Marapparai	11.412	78.057
+Maravanatham	11.392	78.908
+Maravanattam	11.386	78.906
+Maravanattam	11.663	78.875
+Maravanattam Malai	11.670	78.856
+Maravaneri	11.664	78.163
+Maravapalaiyam	11.141	78.023
+Mariamman Nagar	11.639	78.590
+Mariappan Nagar	11.668	78.330
+Marigoundampalayam	11.038	78.107
+Marikavundampalaiyam	11.037	78.107
+Markalampatti	11.984	78.390
+Marudai	11.260	78.644
+Marudampatti	11.049	78.222
+Marudangulam	11.339	78.419
+Marudati	11.170	78.843
+Marudhadi	11.170	78.842
+Marukalpatti	11.084	78.566
+Marukkalampatti	11.084	78.566
+Marukkampalaiyam	11.298	78.071
+Marukkanampatty	11.298	78.071
+Marulayyanpalaiyam	11.534	78.070
+Marupatti	11.265	78.191
+Marurpatti	11.265	78.191
+Maruthampatti	11.050	78.221
+Maruthampattypudur	11.044	78.219
+Maruthankulam	11.284	78.348
+Maruthankulam	11.339	78.419
+Maruthi Nagar	11.211	78.180
+Maruvathur	11.210	78.954
+Maruvattur	11.197	78.614
+Maruvattur	11.210	78.954
+Masakkalanur	11.861	78.001
+Masakkalipatty	11.480	78.154
+Masakkalippatti	11.480	78.154
+Masinaickenpatti	11.667	78.228
+Masinayakkanpatti	11.667	78.228
+Massabielle Mountain	11.953	78.298
+Mathadivalavu	11.278	78.401
+Mathiyampatty	11.497	78.052
+Mattadi	11.278	78.401
+Mattaparai	11.841	78.800
+Mattaparaipudur	11.271	78.133
+Mattapparaipudur	11.271	78.133
+Mattigaikurichchi	11.751	78.912
+Mattiyadi	11.351	78.391
+Mattukaranur	11.834	78.092
+Mattukkaranpudur	11.834	78.092
+Mattupudur	11.330	78.016
+Mattur	11.655	78.422
+Mattur	11.794	78.862
+Matturutti	11.547	78.449
+Matturuttu	11.547	78.449
+Mattuvelampatti	11.490	78.108
+Mavalingai	11.123	78.756
+Mavalingai	11.419	78.818
+Mavar	11.430	78.444
+Mavilangai	11.124	78.756
+Mavilangai	11.419	78.817
+Mavilankadu	11.326	78.086
+Mavilippatti	11.066	78.471
+Mavur	11.431	78.440
+Mavureddipalaiyam	11.166	78.016
+Mavureddipatti	11.331	78.053
+Mavuttu	11.843	78.329
+Mayambadi	11.370	78.572
+Mayampadi	11.742	78.790
+Mayampady	11.370	78.572
+Mayilakkulam	11.330	78.590
+Meenatchipuram	11.051	78.597
+Megalaiyur	11.072	78.048
+Mekalandurai	11.229	78.318
+Mekkalampatti	11.274	78.399
+Mekkalnayakkanpatti	11.068	78.264
+Mekkanikkadu	11.375	78.331
+Mekkinikadu	11.375	78.330
+Mekkipillaiyur	11.591	78.555
+Mekkulandai	11.222	78.331
+Mel Alatti	11.837	78.724
+Mel Arasur	11.022	78.959
+Mel Eachavari	11.151	78.176
+Mel Kalingam	11.281	78.376
+Mel Kandikkollai	11.774	78.713
+Mel Kidar	11.675	78.669
+Mel Konangudi	11.390	78.698
+Mel Kovilur	11.872	78.308
+Mel Kunnupatti	11.132	78.637
+Mel Kunnuppatti	11.137	78.637
+Mel Madur	11.757	78.717
+Mel Mulipatti	11.788	78.668
+Mel Nilaiyur	11.903	78.713
+Mel Parali	11.121	78.179
+Mel Parigam	11.801	78.780
+Mel Pattu	11.842	78.954
+Mel Puliyur	11.266	78.767
+Mel Pundi	11.723	78.613
+Mel Tholur	11.139	78.128
+Mel Tombe	11.512	78.517
+Mel Tottiyapatti	11.014	78.463
+Mel Tottiyappatti	11.014	78.464
+Mel Turuppatti	11.745	78.698
+Mel Valappadi	11.791	78.727
+Mel Valasam	11.527	78.145
+Mel Velampatti	11.205	78.439
+Mel Venniyur	11.769	78.681
+Mel menur	11.388	78.324
+Melachakrapalayam	11.035	78.113
+Melacombai	11.414	78.402
+Meladukuli	11.866	78.671
+Melakadu	11.731	78.340
+Melakkadu	11.496	78.384
+Melakkarai	11.036	78.716
+Melakkottam	11.066	78.370
+Melakottam	11.046	78.512
+Melamadu	11.006	78.412
+Melambur	11.713	78.687
+Melamedu	11.126	78.279
+Melamutti	11.843	78.654
+Melapatti	11.121	78.078
+Melapatti	11.150	78.195
+Melapatti	11.377	78.233
+Melapatty	11.217	78.006
+Melapettaipalayam	11.074	78.118
+Melappatti	11.152	78.188
+Melapuliyur	11.265	78.767
+Melavalavu	11.335	78.367
+Melaveethi	11.148	78.244
+Mele Poosanikulipatty	11.405	78.362
+Melkalingam	11.281	78.376
+Melkalpundi	11.438	78.943
+Melkalur	11.374	78.303
+Melkombai	11.415	78.403
+Melnariyappanur	11.618	78.810
+Melpachcheri	11.703	78.756
+Melpalapatti	11.092	78.066
+Melpatti	11.121	78.078
+Melpatti	11.217	78.007
+Melpatti	11.377	78.233
+Melsalappatti	11.052	78.372
+Melsengadu	11.281	78.401
+Melur	11.049	78.175
+Melur	11.086	78.380
+Melur	11.101	78.646
+Melur	11.178	78.412
+Melur	11.202	78.597
+Melur	11.207	78.817
+Melur	11.253	78.384
+Melur	11.255	78.671
+Melur	11.351	78.216
+Melur	11.543	78.211
+Melur	11.613	78.197
+Melur	11.657	78.938
+Melur	11.679	78.391
+Melur	11.865	78.262
+Melvanjarai	11.360	78.585
+Melvellam	11.727	78.571
+Membatti	11.149	78.545
+Menasi	11.975	78.364
+Menisi	11.976	78.365
+Menur	11.388	78.324
+Merkkupudur	11.198	78.006
+Merkupudur	11.198	78.006
+Merkur	11.026	78.062
+Methakai Malai	11.737	78.808
+Metharamadevi	11.229	78.219
+Methinagar	11.024	78.063
+Mettala	11.512	78.343
+Mettalak Kadu	11.807	78.377
+Mettu	11.498	78.940
+Mettu Street	11.437	78.047
+Mettu Vanjarai	11.360	78.585
+Mettucheri	11.392	78.932
+Mettukadu	11.349	78.041
+Mettukadu	11.459	78.206
+Mettukadu	11.530	78.017
+Mettukattampalaiyam	11.439	78.101
+Mettukattampalayam	11.439	78.101
+Mettukkadu	11.394	78.368
+Mettukkadu	11.459	78.205
+Mettukkadu	11.856	78.490
+Mettukkattur	11.046	78.198
+Mettupalaiyam	11.166	78.454
+Mettupalayam	11.063	78.060
+Mettupalayam	11.354	78.919
+Mettupalayam	11.389	78.058
+Mettupalayam P	11.179	78.016
+Mettupatti	11.112	78.261
+Mettupatti	11.668	78.311
+Mettupatti Thathanur	11.680	78.243
+Mettupatty	11.522	78.385
+Mettupatty Colony	11.664	78.308
+Mettupatty Puthur	11.657	78.320
+Mettuppalaiyam	11.063	78.059
+Mettuppalaiyam	11.168	78.449
+Mettuppalaiyam	11.354	78.919
+Mettuppalaiyam	11.388	78.058
+Mettuppalaiyam	11.403	78.097
+Mettuppalaiyam	11.435	78.764
+Mettuppalaiyam	11.481	78.044
+Mettuppalaiyam	11.766	78.867
+Mettuppatti	11.108	78.232
+Mettuppatti	11.668	78.312
+Mettuppatti	11.680	78.243
+Mettur	11.046	78.198
+Mettur	11.077	78.628
+Mettur	11.092	78.208
+Mettur	11.138	78.620
+Mettur	11.150	78.177
+Mettur	11.210	78.001
+Mettur	11.212	78.829
+Mettur	11.251	78.780
+Mettur	11.252	78.473
+Mettur	11.318	78.312
+Mettur	11.369	78.725
+Mettur	11.462	78.900
+Mettur	11.519	78.664
+Mettur	11.542	78.161
+Mettur	11.583	78.537
+Mettur	11.594	78.417
+Mettur	11.652	78.104
+Mettur	11.836	78.024
+Mettutheru	11.810	78.001
+Mettuvalavu	11.435	78.002
+Mettuvalavu	11.770	78.552
+Mettuvilaram	11.215	78.385
+Meyyampatti	11.149	78.545
+Meyyanur	11.672	78.133
+Mgr Nagar	11.507	78.176
+Mgr Nagar	11.618	78.564
+Millath Nagar	11.405	78.932
+Minakshippatti	11.066	78.530
+Minattampatti	11.040	78.305
+Minnakkal	11.533	78.086
+Minnampalli	11.000	78.118
+Minnampalli	11.145	78.083
+Minnampalli	11.313	78.185
+Minnampalli	11.416	78.093
+Minnampalli	11.674	78.270
+Minukkunathampatty	11.393	78.217
+Mission Settlement	11.277	78.341
+Mithikundu	11.331	78.286
+Miyanteruvu	11.646	78.102
+Mochampatti	11.039	78.188
+Modavankovil	11.748	78.640
+Modupatti	11.739	78.063
+Mohamadpatinam	11.342	78.785
+Mohan Nagar	11.666	78.052
+Mohanur	11.061	78.139
+Mokur	11.769	78.939
+Molagoundanpatti	11.103	78.154
+Molagoundanur	11.089	78.113
+Molaikarattur	11.847	78.140
+Molaiyanur	11.938	78.345
+Molakaratur	11.848	78.140
+Molakavundanpudur	11.103	78.154
+Molakuttu Malai	11.790	78.428
+Molanur	11.817	78.667
+Molapalayam	11.408	78.229
+Molayanoor	11.938	78.345
+Mollapudur	11.465	78.542
+Mooalapallipatty	11.485	78.310
+Mooka pudur	11.477	78.434
+Mookanur	11.752	78.279
+Mookkanur	11.858	78.047
+Moolakadu	11.553	78.389
+Moolakadu - Thottikadu	11.455	78.360
+Moolakannipatty	11.241	78.323
+Moolakkadu	11.488	78.152
+Moolakurichi	11.430	78.394
+Moolasolai	11.361	78.357
+Moolavalavupatty	11.248	78.366
+Moolimangalam	11.038	78.002
+Moollapalayam	11.338	78.022
+Moondrukottai Kadu	11.646	78.291
+Moongileripatty	11.844	78.017
+Moongilkuthu	11.695	78.236
+Moongilpadi	11.741	78.113
+Moongilpatti	11.118	78.146
+Moorthinaickenpatty	11.305	78.146
+Moorthipatti	11.218	78.029
+Morangam	11.435	78.072
+Morappan kadu	11.641	78.547
+Morappankad	11.642	78.547
+Morasapatti	11.738	78.544
+Moruppatti	11.164	78.450
+Morur	11.950	78.207
+Mosapalikadu	11.504	78.055
+Motha Malai	11.865	78.813
+Mottaiyampalaiyam	11.186	78.025
+Mottaiyampalayam	11.187	78.025
+Mottaiyanur	11.852	78.732
+Mottampatti	11.744	78.683
+Mottampatti	11.918	78.779
+Mottanteruvu	11.717	78.021
+Mottudeviyampalaiyam	11.667	78.435
+Mottupatti	11.867	78.382
+Mottuppatti	11.605	78.617
+Mottur	11.583	78.537
+Mottur	11.650	78.067
+Mottur	11.698	78.216
+Mottur	11.742	78.563
+Mottur	11.788	78.016
+Mottur	11.827	78.046
+Mottur	11.877	78.265
+Mottur	11.879	78.016
+Moturu	11.875	78.013
+Mudakupatty	11.435	78.551
+Mudalaipatti	11.256	78.165
+Mudalippatti	11.016	78.288
+Mudupali	11.335	78.366
+Muhammadpatnam	11.342	78.785
+Mukareddippatti	11.948	78.414
+Mukkakavundanpallam	11.044	78.271
+Mukkanur	11.553	78.161
+Mukkanur	11.752	78.279
+Mukkanur	11.858	78.047
+Mukkanur	11.940	78.921
+Mukkarapalaiyam	11.354	78.738
+Mukkuttippalaiyam	11.558	78.130
+Mulai Sittilingi	11.906	78.630
+Mulaichcholai	11.361	78.358
+Mulaikattu Rajampalaiyam	11.174	78.122
+Mulaikkadu	11.344	78.415
+Mulaikkurichchi	11.430	78.394
+Mulaipallippatti	11.496	78.303
+Mulaipogadi	11.777	78.581
+Mulakkadu	11.231	78.668
+Mulakkadu	11.978	78.841
+Mulakkanappadi	11.261	78.607
+Mulakkulli	11.241	78.323
+Mulappalaiyam	11.407	78.229
+Mulappudur	11.465	78.542
+Mulavalavu	11.250	78.383
+Muliyur	11.851	78.206
+Mullai Nagar	11.208	78.169
+Mullampatti Salai	11.272	78.162
+Mullikkad	11.883	78.563
+Mullikkad	11.922	78.544
+Mullikkadu	11.908	78.338
+Mullikkulam	11.354	78.569
+Mullippadi	11.003	78.400
+Mullukurichchi	11.447	78.402
+Mullukurichi	11.447	78.401
+Mulluvadi	11.599	78.609
+Munakaursindu	11.915	78.848
+Munchavadi	11.412	78.161
+Mundachchedu	11.859	78.231
+Mundagambadi	11.781	78.198
+Mungapatti	11.781	78.644
+Mungilaripatti	11.843	78.017
+Mungilpadi	11.634	78.847
+Mungilpadi	11.741	78.113
+Mungilpatti	11.019	78.196
+Mungilpatti	11.117	78.146
+Muniappampalayam	11.444	78.067
+Muniyappanur	11.025	78.136
+Munjanur	11.444	78.102
+Munnattam	11.040	78.305
+Munnuttupalaiyam	11.045	78.033
+Munsip Thottam	11.518	78.065
+Munukattampalaiyam	11.483	78.008
+Murampalakadu	11.459	78.580
+Murappanpatti	11.759	78.035
+Murarbad	11.826	78.947
+Murtinayakkanpatti	11.304	78.135
+Murtipalaiyam	11.032	78.018
+Murtippatti	11.218	78.029
+Murugam	11.552	78.555
+Murugampatti	11.640	78.038
+Murugan Nagar	11.209	78.209
+Murukkangudi	11.319	78.991
+Murukur	11.173	78.569
+Murungai	11.044	78.213
+Murungai kalattur	11.060	78.258
+Murungaikalattur	11.057	78.236
+Murungapatti	11.366	78.491
+Murungapatti	11.418	78.181
+Murungappatti	11.430	78.182
+Musiri	11.321	78.095
+Mutagapatti	11.246	78.227
+Muthaiyahnallur	11.000	78.507
+Muthalaipatti	11.264	78.168
+Muthammavoor	11.294	78.101
+Muthampattiyar kottam	11.005	78.474
+Muthanampalayam	11.392	78.108
+Muthanampatty	11.873	78.097
+Muthiyankuli	11.332	78.406
+Muthudayarpalayam	11.322	78.157
+Muthugapatty	11.245	78.227
+Muthukalipatti Arasu Colony	11.471	78.169
+Muthukalipatty	11.464	78.169
+Muthukalipatty Old Ar colony	11.459	78.167
+Muthukumaran Nagar	11.409	78.166
+Muthunaickanur	11.366	78.220
+Muthunaickenpatti	11.713	78.033
+Muthur	11.101	78.102
+Muttaiyapalaiyam	11.313	78.483
+Muttakavundanur	11.632	78.482
+Muttal	11.640	78.646
+Muttal	11.671	78.698
+Muttampatti	11.657	78.374
+Muttanampalaiyam	11.392	78.108
+Muttanapatti	11.876	78.098
+Muttanchetti	11.132	78.311
+Muttanchetty	11.133	78.310
+Muttanur Pudur	11.589	78.226
+Muttappudaiyampalaiyam	11.321	78.156
+Muttarajapuram	11.175	78.400
+Muttayyampalaiyam	11.111	78.630
+Muttiyampalaiyam	11.111	78.630
+Muttiyanallur	11.000	78.507
+Muttukalpatti	11.464	78.169
+Muttunayakkanpatti	11.713	78.032
+Muttur	11.102	78.102
+Mutturajapuram	11.175	78.401
+My Office	11.658	78.137
+NGGO Colony	11.245	78.170
+Nachchipalaiyam	11.420	78.092
+Nachchippatti	11.402	78.154
+Nachchippatti	11.515	78.077
+Nachchippudur	11.337	78.260
+Nachchur	11.297	78.189
+Nachchuvairanur	11.765	78.005
+Nachipalayam	11.420	78.092
+Nachipatti	11.648	78.245
+Nachipatty	11.515	78.077
+Nachipatty Arunthathiyar street	11.512	78.073
+Nachipudur	11.337	78.261
+Nadachiyur	11.698	78.218
+Nadar Street	11.503	78.003
+Nadavayal	11.379	78.353
+Nadduvalavu	11.889	78.482
+Nadesan Colony	11.668	78.314
+Nadu Madur	11.755	78.723
+Nadu Mulipatti	11.788	78.673
+Naducombai	11.329	78.307
+Nadukkombai	11.330	78.307
+Nadumedu	11.204	78.031
+Nadupalayam	11.424	78.087
+Naduparappu	11.320	78.310
+Nadupatti	11.109	78.144
+Nadupatti	11.268	78.199
+Nadupatti	11.794	78.640
+Nadupatti	11.809	78.593
+Nadupatty	11.091	78.192
+Nadupatty	11.303	78.176
+Nadupatty	11.396	78.217
+Nadupatty	11.490	78.095
+Nadupatty Aramathampalayam	11.482	78.105
+Nadupatty Devendhar street	11.487	78.094
+Naduppalaiyam	11.424	78.087
+Naduppatti	11.014	78.467
+Naduppatti	11.109	78.142
+Naduppatti	11.256	78.602
+Naduppatti	11.267	78.199
+Naduppatti	11.303	78.177
+Naduppatti	11.489	78.095
+Naduppatti	11.610	78.259
+Naduppatti	11.801	78.066
+Naduppatti	11.843	78.368
+Naduppatti	11.881	78.092
+Naduppatty	11.881	78.092
+Naduppirappu	11.320	78.310
+Nadupudur	11.221	78.047
+Nadur	11.431	78.077
+Nadur	11.438	78.625
+Nadur	11.518	78.012
+Nadur	11.909	78.290
+Nadur	11.976	78.261
+Naduthottam	11.214	78.120
+Naduthottiyam	11.027	78.354
+Naduvalavu	11.335	78.365
+Naduvalavu	11.348	78.411
+Naduvalavu	11.370	78.330
+Naduvalavu	11.527	78.218
+Naduvalur	11.098	78.652
+Naduvalur	11.522	78.664
+Naduvaneri mettukadu	11.575	78.001
+Naduvaneri pudur	11.589	78.007
+Naduvayal	11.381	78.354
+Naduvur	11.352	78.216
+Nagadichchanpatti	11.784	78.091
+Nagaiyampatti	11.464	78.480
+Nagalapuram	11.147	78.671
+Nagalur	11.705	78.604
+Nagalur	11.840	78.210
+Nagamanayakkampatti	11.138	78.519
+Nagamanayakkanpatti	11.139	78.518
+Nagamanickanur	11.362	78.219
+Naganallur	11.328	78.482
+Nagapatnam	11.543	78.417
+Nagappamudalipudur	11.018	78.182
+Nagarajapuram	11.207	78.187
+Nagaram	11.331	78.983
+Nagaramalai	11.711	78.143
+Nagarpalaiyam	11.431	78.083
+Nagarpalayam	11.431	78.083
+Nagayanallur	11.020	78.235
+Nagayanallur	11.329	78.482
+Nagayyanallur	11.030	78.263
+Nagiyampatty	11.463	78.480
+Nagur	11.287	78.729
+Naicken combai	11.386	78.373
+Naickenpalayam	11.245	78.005
+Naickenur	11.196	78.193
+Naikadipudur	11.304	78.072
+Nainakadu	11.857	78.098
+Nainamalai pallipatty	11.304	78.200
+Nainamuttu	11.823	78.674
+Nainar Malai	11.320	78.203
+Nainar Palayam	11.546	78.587
+Nakka Malai	11.420	78.652
+Nakkamanpatti	11.234	78.390
+Nakkampatti	11.234	78.390
+Nakkaselam	11.161	78.722
+Nakkavalavu	11.880	78.693
+Nakksalem	11.161	78.721
+Nalagondapalaiyam	11.516	78.049
+Nalikkalpatti	11.602	78.134
+Nallagoundampalayam	11.231	78.059
+Nallagoundampalayam	11.319	78.033
+Nallagoundampalayam	11.511	78.052
+Nallagoundan Theru	11.824	78.049
+Nallakannipatti	11.087	78.608
+Nallakavundankottayi	11.822	78.047
+Nallakavundanpalaiyam	11.119	78.008
+Nallakavundanpalaiyam	11.231	78.059
+Nallakavundanpalaiyam	11.318	78.034
+Nallakavundanpalaiyam	11.592	78.014
+Nallakavundanpudur	11.166	78.163
+Nallakumarampalaiyam	11.044	78.104
+Nallakumarapalayam	11.045	78.104
+Nallamathi	11.355	78.617
+Nallamatti	11.354	78.618
+Nallamatti	11.384	78.552
+Nallamattikombai	11.268	78.452
+Nallampalaiyam	11.396	78.041
+Nallampalayam Ar St	11.397	78.040
+Nallampatti	11.657	78.055
+Nallanayakkanpatti	11.143	78.381
+Nallappanayakkanppatti	11.144	78.381
+Nallasellipalaiyam	11.035	78.174
+Nallasellipalayam	11.037	78.172
+Nallattur	11.737	78.906
+Nallavannipatti	11.087	78.607
+Nallayagoundanpudur	11.165	78.164
+Nallayampatti	11.105	78.185
+Nallendrapuram	11.053	78.714
+Nalligoundampudur	11.218	78.132
+Nallikkavundanpudur	11.217	78.131
+Nallipalayam	11.239	78.149
+Nallippalaiyam	11.239	78.149
+Nalliyampalaiyam	11.051	78.005
+Nalliyampalaiyam	11.127	78.626
+Nalliyampatti	11.076	78.562
+Nallur	11.073	78.899
+Nallur	11.175	78.196
+Nallur	11.191	78.020
+Nallur	11.454	78.753
+Nallur	11.868	78.013
+Nallur	11.873	78.274
+Nallur P	11.192	78.020
+Namagiripettai	11.456	78.268
+Namaiyur	11.326	78.975
+Namakkal	11.190	78.125
+Namakkal	11.219	78.168
+Namasivayapuram	11.680	78.898
+Nambakkurichchi	11.059	78.868
+Nambakkurichi	11.060	78.869
+Nammangadu	11.879	78.616
+Namperumal Palayam	11.417	78.079
+Nanapparappu	11.058	78.021
+Nanappatti	11.012	78.265
+Nanappattti	11.012	78.265
+Nandilingampatti	11.115	78.544
+Nandilingampettai	11.118	78.543
+Nangarai	11.397	78.559
+Nangur	11.460	78.975
+Nanjai Edaiyar	11.099	78.035
+Nanjai Idaiyar	11.098	78.035
+Nanjai Pugalur	11.038	78.002
+Nanniyur	11.075	78.085
+Nanniyur Pudur	11.060	78.083
+Narai Malai	11.970	78.854
+Naraikinaru	11.492	78.407
+Naraikinaru Pirivu	11.486	78.379
+Naraikkinaru	11.492	78.408
+Naraiyur	11.552	78.941
+Naranamangalam	11.150	78.866
+Naranappatti	11.712	78.762
+Narasimhapudur	11.364	78.257
+Narasimman Pudur	11.364	78.257
+Narasingapuram	11.229	78.590
+Narasingapuram	11.448	78.733
+Narasingapuram	11.606	78.574
+Narasothipatti	11.686	78.129
+Naravalur	11.247	78.052
+Naravalur Pudur	11.253	78.050
+Narayana Thathanur	11.694	78.220
+Narayanagoundampalayam	11.376	78.185
+Narayanapalaiyam	11.400	78.677
+Narayanapuram SC Colony	11.953	78.223
+Narikkalkaradu	11.506	78.094
+Narikkuravar Colony	11.613	78.644
+Naripady	11.411	78.563
+Narippadi	11.411	78.564
+Nariyankadu	11.400	78.353
+Narttanchedu	11.806	78.285
+Narttanchedu	11.879	78.245
+Nataraja Gopalapuram	11.639	78.579
+Nathakadu	11.155	78.949
+Nathakadu	11.274	78.237
+Nathakkadu	11.101	78.719
+Nathamedu	11.113	78.205
+Nathamedu	11.391	78.204
+Nathamedu	11.509	78.008
+Nathukulipatty	11.314	78.407
+Nattakkadu	11.102	78.719
+Nattakkadu	11.440	78.802
+Nattakkarai	11.583	78.777
+Nattakkudu	11.155	78.949
+Nattam	11.011	78.282
+Nattamangalam	11.398	78.111
+Nattambali	11.732	78.739
+Nattamedu	11.391	78.204
+Nattarmangalam	11.140	78.798
+Nattarmangalam	11.621	78.946
+Nattavelampatti	11.226	78.442
+Nattukuli	11.315	78.408
+Navakkadu	11.385	78.341
+Navakkurichchi	11.608	78.757
+Naval Nagar	11.003	78.070
+Navaladipatty	11.156	78.368
+Navaladippatti	11.156	78.368
+Navalpatti	11.571	78.364
+Navalpatty	11.571	78.365
+Navalpatty Kattur	11.564	78.358
+Navalur	11.269	78.772
+Navalur	11.523	78.741
+Navalur	11.843	78.681
+Navamangalam	11.320	78.159
+Navani	11.371	78.138
+Navani Pallipatty	11.366	78.130
+Navapmedu	11.538	78.039
+Navarkkadu	11.393	78.354
+Navithan thottam	11.213	78.020
+Nayakkankombai	11.386	78.372
+Nayakkanpalaiyam	11.244	78.005
+Nayakkanur	11.177	78.188
+Nayandipudur	11.580	78.361
+Nayikutti	11.864	78.599
+Nayinarpalaiyam	11.578	78.917
+Naykadikkumpudur	11.303	78.072
+Naykuppam	11.678	78.841
+Nedumanur	11.844	78.912
+Nedungapatti	11.241	78.369
+Nedungapulipatty	11.247	78.366
+Nedungapullipatti	11.245	78.374
+Nedungur	11.063	78.825
+Neduvasal	11.215	78.909
+Nehru Nagar	11.065	78.147
+Nehru Nagar	11.422	78.075
+Nehru Nagar	11.444	78.191
+Nehru Nagar	11.665	78.283
+Nehru Nagar	11.674	78.202
+Nehuru Nagar	11.506	78.383
+Neikathukuttai	11.475	78.338
+Neikkarampalayam	11.357	78.063
+Neikkaranpatti	11.111	78.149
+Neikkarapatti	11.622	78.106
+Neikuppai	11.361	78.869
+Neilvasal	11.351	78.556
+Neimankade	11.871	78.488
+Nelliripatti	11.753	78.654
+Nellukulipatty	11.282	78.407
+Nenankarai	11.397	78.559
+Nerkonam	11.432	78.838
+Nerkunam	11.432	78.839
+Nerkunam colony	11.413	78.847
+Nerur	11.002	78.150
+Nesakkulam	11.291	78.661
+Nesavalar Colony	11.607	78.623
+Nethaji Nagar	11.206	78.178
+Nethimedu	11.641	78.134
+Nevurikkadu	11.393	78.354
+New Ghat	11.773	78.190
+New Mottur	11.476	78.417
+New colony	11.794	78.030
+Neykarappatti	11.112	78.148
+Neykkarappatti	11.623	78.106
+Neykkulam	11.056	78.840
+Neykulam	11.057	78.840
+Neykuppai	11.362	78.869
+Neyvanattam	11.814	78.976
+Neyvasal	11.351	78.557
+Neyyamalai	11.787	78.477
+Nilavarapatti	11.606	78.153
+Nilavarappatti	11.608	78.150
+Nilayampatti	11.079	78.386
+Nilayangattuppudur	11.256	78.108
+Niliyampatti	11.079	78.386
+Niranjipatti	11.702	78.085
+Nirmullikkuttai	11.711	78.354
+Nochalippatti	11.286	78.588
+Nochchikkadu	11.396	78.342
+Nochchippatti	11.126	78.114
+Nochchiyam	11.214	78.854
+Nochiam	11.214	78.853
+Nochipalayam	11.000	78.020
+Nochipatti	11.126	78.114
+Nochipatty	11.402	78.155
+Nochipatty	11.648	78.245
+Nochippallam	11.012	78.297
+Nonanganur	11.856	78.359
+Noothappur	11.464	78.825
+North Arunthathiyar Street	11.298	78.237
+North Valavu	11.436	78.002
+Nova Nagar	11.398	78.994
+Nulattukombai	11.560	78.243
+Nuttappur	11.463	78.825
+Odachchalpatti	11.994	78.495
+Odai kattupudur	11.341	78.586
+Odaikkadu	11.293	78.405
+Odaikkadu	11.343	78.571
+Odaiyur	11.029	78.128
+Odakkadu	11.293	78.405
+Odakkattur	11.032	78.181
+Odapalayam	11.060	78.161
+Odappalaiyam	11.060	78.161
+Odavankadu	11.751	78.599
+Odayarpatti	11.666	78.214
+Oddampatti	11.233	78.574
+Oddanpatti	11.233	78.574
+Oddapatty	11.658	78.254
+Oddappatti	11.621	78.511
+Oddappatti	11.660	78.263
+Oddateruvu	11.790	78.082
+Oddateruvu	11.800	78.042
+Oddppatti	11.622	78.510
+Odduppatti	11.994	78.255
+Odhiyam	11.217	78.993
+Odiyam	11.217	78.993
+Odiyattur	11.547	78.663
+Oduvampatti	11.328	78.606
+Oduvampatti	11.348	78.529
+Oduvankurichchi	11.446	78.247
+Oduvankurichi	11.445	78.247
+Okkarai	11.215	78.533
+Olagadaiyambattu	11.932	78.928
+Olagamkattan	11.704	78.925
+Olagiyanallur	11.620	78.970
+Olaipadi	11.626	78.499
+Olaippadi	11.626	78.499
+Olaippalaiyam	11.100	78.049
+Olaippalaiyam	11.364	78.122
+Olaippatti	11.108	78.115
+Olakkur	11.893	78.050
+Olapalayam	11.365	78.122
+Olapatti	11.108	78.115
+Olapatty	11.475	78.087
+Olappalayam	11.101	78.050
+Olavakkodu	11.853	78.225
+Old Chokkanathapuaram AD Colony	11.597	78.546
+Old Ghat	11.757	78.198
+Old Mottur	11.470	78.423
+Old Suramangalam	11.675	78.106
+Olurappatti	11.126	78.036
+Omakavundanpatti	11.792	78.035
+Omalur	11.743	78.047
+Omandur	11.029	78.669
+Omayanur	11.735	78.083
+Ombathukottai	11.313	78.506
+Ondi Mamarathupatty	11.858	78.003
+Ondimamaruttuppatti	11.858	78.004
+Ondiveeranur	11.826	78.002
+Ondiviranur	11.826	78.002
+Onpathampalai kadu	11.496	78.375
+Oomagoundampatty	11.793	78.035
+Oomathankadu	11.394	78.324
+Oondikadai	11.583	78.436
+Oor goundan kottai	11.865	78.018
+Oorkalingam	11.288	78.381
+Oormalaikaspa	11.333	78.414
+Oormudipatti	11.216	78.323
+Oorpuram	11.284	78.352
+Oorpuram	11.302	78.302
+Oorpuram	11.347	78.412
+Oorpuram	11.353	78.374
+Oorpuram	11.398	78.309
+Oorpuramalaapadi	11.349	78.393
+Oorpuramkaspapatty	11.238	78.333
+Orandi valasu	11.559	78.471
+Orangur	11.496	78.959
+Orathupatty	11.332	78.123
+Orattur	11.059	78.980
+Oravandur	11.029	78.162
+Oruvandur	11.030	78.162
+Oruvandur Puthur	11.028	78.174
+Osakarayan Oothu	11.420	78.288
+Osarappalli	11.276	78.532
+Othaiyathur	11.547	78.663
+Othaiyur	11.116	78.197
+Othaiyurpudur	11.112	78.195
+Othakadai	11.382	78.306
+Othalakadu	11.459	78.564
+Othambiam	11.420	78.592
+Ottaiyur	11.114	78.198
+Ottakkattumadu	11.375	78.482
+Ottakulam	11.057	78.062
+Ottakulampudur	11.236	78.193
+Ottankadu	11.330	78.098
+Ottapatty	11.550	78.366
+Ottukkadu	11.808	78.266
+Oviyampalaiyam	11.160	78.033
+Oyanguli	11.273	78.401
+Oyankulipatty	11.273	78.401
+Paalapalayam	11.441	78.147
+Pachadu	11.715	78.582
+Pachagoudanur	11.338	78.010
+Pachagoundampatty	11.447	78.348
+Pachaiperumalpatti	11.211	78.459
+Pachal	11.407	78.168
+Pachapalli	11.442	78.210
+Pachapelattivalavu	11.835	78.680
+Pachchaimalai Hills	11.360	78.611
+Pachchaiperumalpatti	11.210	78.460
+Pachchal	11.408	78.168
+Pachchanampatti	11.746	78.027
+Pachchappali	11.443	78.210
+Pachcheri	11.903	78.796
+Pachchudaiyanpalaiyam	11.434	78.266
+Pachchudaiyanpatti	11.289	78.220
+Pachohuru	11.817	78.072
+Pachudaiyampalayam	11.433	78.266
+Pachudayampatti	11.289	78.220
+Pachudayampatti pudur	11.277	78.224
+Padachcholai	11.350	78.367
+Padaittaiyankuttai	11.305	78.244
+Padaiyachiur	11.674	78.448
+Padaiyachiyur	11.674	78.447
+Padalur	11.092	78.827
+Padamudipalaiyam	11.134	78.020
+Padarampallam	11.730	78.865
+Padasolai	11.350	78.367
+Padhangi	11.477	78.859
+Pagadappadi	11.469	78.796
+Pagadappadi	11.780	78.634
+Pagalpatti	11.701	78.054
+Pagalvadi	11.081	78.597
+Pagoda Point	11.767	78.239
+Painiyapuram	11.620	78.393
+Paithur	11.536	78.575
+Paithur I ward	11.552	78.594
+Paithur Pudur	11.530	78.602
+Paittur	11.536	78.575
+Paiyurankottai	11.903	78.031
+Pakalpatti	11.702	78.057
+Pakkam	11.947	78.958
+Pakkampadi	11.554	78.837
+Pakkanam	11.927	78.810
+Pakkattupudur	11.412	78.356
+Pakkiri Kadu	11.699	78.213
+Pakkulam	11.379	78.361
+Palaiya Maravanattam	11.393	78.908
+Palaiyam	11.082	78.534
+Palaiyam	11.193	78.560
+Palaiyam	11.231	78.809
+Palaiyam	11.282	78.738
+Palaiyam	11.469	78.798
+Palaiyanur	11.673	78.084
+Palaiyanur	11.866	78.967
+Palaiyapalaiyam	11.219	78.245
+Palaiyapalappattu	11.885	78.833
+Palaiyapallapalaiyam	11.474	78.021
+Palaiyapudur	11.013	78.585
+Palaiyasiruvangur	11.825	78.995
+Palaiyavalavu	11.834	78.656
+Palaiyavenppanam	11.193	78.190
+Palaiyur	11.028	78.725
+Palaiyur	11.041	78.118
+Palaiyur	11.319	78.563
+Palaiyur	11.343	78.831
+Palakkadu	11.259	78.052
+Palakkadu	11.398	78.654
+Palakkadu	11.445	78.553
+Palakkadu	11.752	78.235
+Palakottai	11.870	78.593
+Palaku Parai	11.692	78.752
+Palamandiu	11.556	78.000
+Palamapuram	11.019	78.012
+Palamarathu	11.365	78.580
+Palambadi	11.260	78.922
+Palamedu	11.448	78.055
+Palamedu	11.855	78.150
+Palamedu AD Street	11.457	78.051
+Palamedu AR Street	11.455	78.052
+Palamedupudur	11.455	78.058
+Palampatti	11.178	78.240
+Palamputtur	11.014	78.584
+Palandiyur	11.662	78.521
+Palaniappanur	11.413	78.232
+Palaniappnur ar Colony	11.413	78.236
+Palanigoundanoor	11.041	78.214
+Palanimuthunagar	11.083	78.016
+Palaninaickenur	11.304	78.135
+Palanithinnipatty pudur	11.498	78.123
+Palaniyappanur	11.413	78.232
+Palaniyapuri	11.609	78.535
+Palanthinnipatty	11.494	78.115
+Palantinnippatti	11.494	78.115
+Palapadiyan KV	11.826	78.050
+Palapallikombai	11.871	78.155
+Palapatti	11.006	78.560
+Palapatti	11.091	78.069
+Palapatti	11.179	78.240
+Palapatti	11.402	78.334
+Palapatty	11.352	78.210
+Palapatty	11.704	78.314
+Palappalaiyam	11.442	78.147
+Palappatti	11.091	78.071
+Palappatti	11.295	78.178
+Palappatti	11.404	78.335
+Palar	11.302	78.691
+Palarambattu	11.798	78.878
+Palarpatti	11.044	78.069
+Palathankari east	11.442	78.677
+Palathankari west	11.442	78.675
+Palattangarai	11.442	78.677
+Palavali	11.390	78.387
+Palaya Arangur	11.002	78.359
+Palaya Viralipatti	11.126	78.727
+Palayam	11.395	78.078
+Palayam	11.470	78.797
+Palayapalayam	11.220	78.246
+Palayur	11.319	78.563
+Palikadu	11.802	78.029
+Palikadu New Colony	11.799	78.029
+Pallakadu	11.420	78.078
+Pallakadu	11.529	78.651
+Pallakadu	11.651	78.537
+Pallakadu	11.703	78.278
+Pallakattupudur	11.375	78.159
+Pallakkadu	11.376	78.017
+Pallakkadu	11.387	78.074
+Pallakkadu	11.529	78.650
+Pallakkadu	11.869	78.033
+Pallakkattuppudur	11.375	78.160
+Pallakkudi	11.015	78.523
+Pallakkudi	11.081	78.547
+Pallakkuli	11.233	78.321
+Pallakulipatti	11.234	78.322
+Pallakumarapalaiyam	11.221	78.102
+Pallapalaiyam	11.241	78.000
+Pallapalaiyam	11.418	78.016
+Pallapalayam	11.242	78.000
+Pallapatti	11.659	78.134
+Pallappatti	11.660	78.137
+Pallar Colony	11.891	78.080
+Pallar St	11.829	78.072
+Pallar Street	11.822	78.048
+Pallarpalayam	11.418	78.016
+Pallarpalayam	11.482	78.025
+Pallatadanur	11.712	78.373
+Pallateruvu	11.669	78.512
+Pallathur	11.721	78.266
+Pallathuvalavu	11.264	78.356
+Pallattu Vanjarai	11.353	78.588
+Pallattukadu	11.455	78.422
+Pallattuvalavu	11.264	78.356
+Pallikadu	11.763	78.352
+Pallikattupatty	11.321	78.421
+Pallikkadu	11.321	78.421
+Pallikkadu	11.763	78.353
+Pallikondarama Malai	11.989	78.749
+Pallikoodathanur	11.691	78.220
+Pallinattam	11.007	78.501
+Pallipatti	11.316	78.105
+Pallipatti	11.387	78.255
+Pallipatti	11.478	78.029
+Pallipatty	11.701	78.243
+Pallipidinkipalayam	11.320	78.109
+Pallippalaiyam	11.524	78.837
+Pallippatti	11.304	78.201
+Pallippatti	11.320	78.109
+Pallippatti	11.366	78.130
+Pallippatti	11.701	78.243
+Pallippatti	11.940	78.402
+Pallippatti	11.948	78.281
+Pallipudur	11.278	78.223
+Palvarapatty	11.044	78.069
+Pamadai	11.133	78.064
+Pambarapatty	11.784	78.025
+Panaimadal	11.718	78.477
+Panaimarathupati	11.576	78.158
+Panaimarathupatti	11.079	78.134
+Panaiyandur	11.517	78.924
+Panakattur	11.750	78.009
+Panakattur	11.892	78.020
+Panamarathupatty	11.030	78.345
+Panamarathupatty	11.617	78.574
+Panamarattuppatti	11.029	78.345
+Panamarattuppatti	11.079	78.134
+Panamarattuppatti	11.562	78.165
+Panamgirai	11.374	78.342
+Panamkanni	11.386	78.339
+Panampatti	11.340	78.663
+Panampatti	11.755	78.627
+Pananchadu	11.297	78.374
+Panangadu	11.067	78.387
+Panangattur	11.485	78.003
+Panangiray	11.374	78.342
+Panangur	11.189	78.944
+Pananjat	11.297	78.374
+Panankadu	11.121	78.129
+Panankadu	11.421	78.258
+Panankadu	11.422	78.139
+Panankadu	11.498	78.202
+Panankattur	11.076	78.189
+Pandagapadi Harijan colony	11.412	78.857
+Pandagapady	11.392	78.862
+Pandagappadi	11.392	78.862
+Pandalam	11.896	78.928
+Pandaripuram	11.069	78.360
+Pandian nagar	11.968	78.217
+Panditakaranpudur	11.046	78.057
+Pandiyankuppam	11.657	78.838
+Pandiyaru	11.336	78.297
+Panduthakaranpudur	11.049	78.055
+Pannaigoundanur	11.378	78.163
+Pannandurai	11.348	78.379
+Pannappatti	11.829	78.073
+Pannappatty	11.829	78.074
+Pannippadi	11.743	78.766
+Papambadi	11.958	78.427
+Papareddiyur	11.921	78.018
+Papasamudram	11.020	78.389
+Papinayakkanpatti	11.273	78.161
+Papinayakkanpatti	11.779	78.557
+Papireddippatti	11.918	78.369
+Pappachettippatti	11.824	78.037
+Pappakavundanur	11.763	78.029
+Pappanaickenkadu	11.651	78.258
+Pappangiray	11.318	78.395
+Pappankarai	11.312	78.840
+Pappankiraipatty	11.318	78.395
+Pappankuttai AR Street	11.451	78.010
+Pappanuttu	11.377	78.316
+Pappapatti	11.060	78.391
+Papparappatti	11.532	78.061
+Pappattimulai	11.946	78.852
+Pappattinattam	11.059	78.391
+Pappichettipatty	11.824	78.032
+Pappichettipatty Ar Street	11.824	78.037
+Pappinaickenpatty	11.273	78.165
+Pappinaickenpatty	11.306	78.112
+Pappireddipatti	11.914	78.367
+Paraikadu	11.659	78.219
+Paraikkadu Devendirar Street	11.512	78.013
+Paraivalavu	11.384	78.341
+Parakkalpudur	11.436	78.144
+Parali	11.116	78.186
+Paramanattam	11.827	78.962
+Paramathi	11.155	78.021
+Paramathi Velur	11.108	78.009
+Paramati	11.154	78.021
+Parameshwar	11.716	78.056
+Paranattarmangalam	11.622	78.127
+Parapatty	11.429	78.214
+Parappatti	11.585	78.128
+Parappatti	11.772	78.008
+Parara	11.555	78.158
+Parasavalavu	11.887	78.559
+Parateruvu	11.599	78.590
+Parateruvu	11.654	78.505
+Parateruvu	11.699	78.175
+Parateruvu	11.892	78.583
+Parattaikavundanpudur	11.266	78.233
+Parattal	11.290	78.712
+Paravaiyarpatty	11.321	78.389
+Paravar	11.321	78.390
+Paravattuppatti	11.269	78.385
+Parigam	11.798	78.818
+Parigam	11.967	78.002
+Parukkancheri	11.979	78.756
+Paruthikadu	11.735	78.272
+Paruthimudipatty	11.271	78.375
+Paruthipalli	11.434	78.025
+Paruttimudi	11.271	78.375
+Paruttippalli	11.434	78.025
+Pasarikombai	11.290	78.456
+Paspatipalaiyam	11.052	78.104
+Pasumbalur	11.428	78.889
+Pasupathipalayam	11.053	78.104
+Patiyur	11.361	78.609
+Pattakurichchi	11.486	78.947
+Pattanam	11.473	78.211
+Pattangirai	11.411	78.347
+Pattanur	11.658	78.094
+Pattathaiyankuttai	11.305	78.244
+Pattimedu	11.664	78.631
+Pattippadi	11.811	78.196
+Pattivalavu	11.697	78.607
+Pattukanampatti	11.871	78.382
+Pattutturai	11.593	78.746
+Pavalam	11.925	78.876
+Pavankaradu	11.589	78.137
+Pavarkkadu	11.370	78.348
+Pavithiram	11.141	78.363
+Pavithirampudur	11.145	78.381
+Pavittiram	11.141	78.363
+Payattamparai	11.070	78.465
+Payittandurai	11.701	78.873
+Pazhathottam	11.468	78.543
+Peddakkavur	11.312	78.139
+Peddanayakkanpalaiyam	11.651	78.509
+Peddanayakkanpatti	11.474	78.367
+Peddipatti	11.099	78.573
+Pedduppatti	11.099	78.572
+Peelvadi	11.270	78.958
+Pekkadu	11.287	78.596
+Pelakad	11.813	78.310
+Pelakkadu	11.353	78.423
+Pelapady	11.774	78.383
+Pelappadi	11.349	78.393
+Pelattur	11.785	78.265
+Pennappadi	11.851	78.753
+Peraiyur	11.400	78.964
+Perakambi	11.098	78.756
+Perali	11.232	78.951
+Peramandampalayam	11.112	78.105
+PeramandampalayamPudhur	11.114	78.109
+Peramanur	11.264	78.227
+Peramavur	11.263	78.227
+Perambalur	11.236	78.869
+Perambur	11.937	78.823
+Perandur	11.733	78.550
+Perappansolai	11.420	78.433
+Pereri	11.910	78.537
+Peria combai	11.417	78.406
+Periachekkadi	11.443	78.362
+Periakumbanur	11.866	78.007
+Periavaragurcombai	11.432	78.337
+Perinjur	11.819	78.646
+Perivallipalayam	11.037	78.048
+Periya Chittur	11.320	78.598
+Periya Iluppur	11.281	78.692
+Periya Kallappatti	11.694	78.169
+Periya Kallarguttu	11.223	78.459
+Periya Kalpalaiyam	11.436	78.099
+Periya Kambur	11.303	78.601
+Periya Karadur	11.422	78.573
+Periya Kavundapuram	11.639	78.266
+Periya Krishnapuram	11.655	78.431
+Periya Kudimaduvu	11.856	78.418
+Periya Kurichchi	11.436	78.408
+Periya Kurukkai	11.037	78.826
+Periya Madur	11.808	78.312
+Periya Malai	11.521	78.332
+Periya Malai	11.996	78.790
+Periya Mangalam	11.347	78.614
+Periya Manjavadi	11.828	78.361
+Periya Nachippatti	11.014	78.242
+Periya Nagalur	11.814	78.081
+Periya Nagur	11.367	78.604
+Periya Pakkalam	11.328	78.565
+Periya Pallamparai	11.277	78.284
+Periya Panamalai	11.203	78.682
+Periya Pusinikkuli	11.405	78.362
+Periya Sekkadi	11.443	78.361
+Periya Selambai	11.914	78.692
+Periya Sholaikanni	11.249	78.315
+Periya Tolur	11.142	78.131
+Periya Vadagampatti	11.884	78.145
+Periya Velampatti	11.205	78.439
+Periya Velampatti	11.804	78.385
+Periya colony	11.364	78.217
+Periyagoundampalayam	11.233	78.070
+Periyagoundampalayam pudur	11.233	78.060
+Periyagoundampatty	11.290	78.151
+Periyagoundanur	11.874	78.018
+Periyagoundapuram	11.639	78.267
+Periyakad	11.886	78.280
+Periyakalipalaiyam	11.013	78.141
+Periyakalipalayam	11.012	78.141
+Periyakaramankadu	11.393	78.335
+Periyakarasapalayam	11.113	78.064
+Periyakarattur	11.422	78.573
+Periyakarichchipalaiyam	11.113	78.063
+Periyakavundanpalaiyam	11.233	78.070
+Periyakavundanpatti	11.290	78.151
+Periyakavundanur	11.873	78.019
+Periyakkadu	11.877	78.224
+Periyakollapatti	11.688	78.168
+Periyakolliyur	11.955	78.995
+Periyakombai	11.416	78.406
+Periyakovilur youth hostel	11.261	78.385
+Periyakulam	11.303	78.242
+Periyakurichi	11.437	78.408
+Periyakurukkai	11.037	78.826
+Periyamanali	11.375	78.073
+Periyamangalam	11.347	78.614
+Periyamangalam	11.358	78.411
+Periyamangalam	11.505	78.007
+Periyammapalaiyam	11.398	78.985
+Periyammapalayam East	11.403	78.736
+Periyammapalayam West	11.406	78.729
+Periyampalaiyam	11.403	78.736
+Periyanachchippatti	11.015	78.246
+Periyanagur	11.367	78.605
+Periyanattam	11.780	78.788
+Periyandipatty	11.809	78.038
+Periyaorattai	11.040	78.033
+Periyapakalam	11.330	78.565
+Periyapalaiyam	11.242	78.024
+Periyapalamalai	11.204	78.682
+Periyapalayampatti	11.242	78.024
+Periyapallamparai	11.277	78.284
+Periyapatti	11.216	78.147
+Periyapatti	11.804	78.018
+Periyapatty	11.804	78.019
+Periyappatti	11.987	78.427
+Periyar	11.438	78.187
+Periyar	11.468	78.453
+Periyar Samathuvapuram	11.018	78.293
+Periyar nagar	11.476	78.617
+Periyasitampatti	11.088	78.157
+Periyasolakanni	11.248	78.322
+Periyasvami Kovil	11.175	78.827
+Periyathottipatty	11.391	78.145
+Periyavadagampatty	11.885	78.145
+Periyavadagarai	11.391	78.829
+Periyavadakkarai	11.391	78.827
+Periyavadugapatti	11.008	78.054
+Periyavalavu	11.755	78.621
+Periyavalavu	11.806	78.657
+Periyavarapalayam	11.055	78.073
+Periyavelampatty	11.806	78.384
+Periyaveppanatham	11.186	78.195
+Periyaveppanattam	11.186	78.195
+Periyeri	11.568	78.797
+Periyur	11.054	78.207
+Periyur	11.235	78.121
+Periyurpatty	11.228	78.382
+Peruchalinatham AR	11.587	78.003
+Peruchchamedu	11.980	78.779
+Peruganur	11.008	78.769
+Perukkampalaiyam	11.290	78.053
+Perukkampalayam	11.287	78.055
+Perumablipatty	11.346	78.097
+Perumagoundampalayam	11.437	78.243
+Perumagoundampatty	11.340	78.079
+Perumakavundanpatti	11.340	78.079
+Perumakkavundanpalaiyam	11.437	78.243
+Perumal Kovil	11.711	78.797
+Perumal Malai	11.145	78.633
+Perumal Malai	11.924	78.803
+Perumal Malai	11.971	78.784
+PerumalKovilMedu	11.356	78.166
+Perumalmalai	11.146	78.632
+Perumalmalai Adivaram	11.152	78.628
+Perumalnattam	11.952	78.758
+Perumalpalaiyam	11.008	78.444
+Perumalpalaiyam	11.211	78.583
+Perumalpalaiyam	11.622	78.447
+Perumalpalaiyam	11.674	78.308
+Perumalpalaiyam	11.704	78.433
+Perumalpalaiyam	11.711	78.237
+Perumalpalayam	11.121	78.832
+Perumalpatti	11.200	78.219
+Perumalpatti	11.281	78.328
+Perumampalaiyam	11.155	78.081
+Perumampalaiyam	11.251	78.230
+Perumampalayam	11.155	78.071
+Perumampalayam East	11.154	78.079
+Perumampatti	11.640	78.074
+Perumanapatti	11.523	78.012
+Perumandapalaiyam	11.112	78.106
+Perumangalam	11.614	78.995
+Perumanur	11.681	78.220
+Perumapalaiyam	11.121	78.832
+Perumapalayam	11.251	78.230
+Perumapalayam I ward hindu street	11.674	78.308
+Perumapalayam II ward AD Street	11.674	78.313
+Perumapalayam III ward AD Street	11.671	78.314
+Perumaparappupatty	11.223	78.387
+Perumapatti	11.200	78.219
+Perumapatti	11.280	78.326
+Perumapatty East	11.193	78.224
+Perumapatty Pudur	11.192	78.226
+Perumbalippatti	11.345	78.098
+Perumpallam	11.831	78.006
+Perumparappu	11.222	78.389
+Perumparappu	11.328	78.606
+Perunganur	11.120	78.420
+Perungarai	11.283	78.339
+Perungiraipatti	11.366	78.381
+Perungiray	11.283	78.338
+Perunila	11.492	78.871
+Perur	11.015	78.523
+Peruvalappur	11.016	78.872
+Petadampatti	11.986	78.467
+Pethakkavoor	11.312	78.138
+Pethanaikenpalayam	11.652	78.510
+Pethanur	11.575	78.011
+Pettaipalaiyam	11.069	78.126
+Pettanaickenpatty	11.474	78.368
+Pettanur	11.639	78.923
+Pettapalayam	11.071	78.128
+Pettasamudram	11.586	78.885
+Philippakuttai	11.488	78.367
+Pichampalayam	11.546	78.164
+Pichchanattam	11.818	78.960
+Pidaramangalam	11.024	78.220
+Pidaripatti	11.396	78.169
+Pidarippatti	11.391	78.167
+Pilamarattur	11.364	78.580
+Pilandur	11.290	78.416
+Pilanthurpatty	11.290	78.415
+Pilappadi	11.773	78.383
+Pilikkalpalayam	11.148	78.066
+Pilikkilipalaiyam	11.147	78.066
+Pillaikalathur	11.178	78.028
+Pillaipalaiyam	11.184	78.423
+Pillaiyarmadi	11.405	78.450
+Pillaiyarpalaiyam	11.344	78.774
+Pillakalattur	11.178	78.029
+Pillanallur	11.430	78.132
+Pillangulam	11.517	78.856
+Pillapalaiyam	11.184	78.423
+Pillapanaikenur	11.424	78.177
+Pillartturai	11.125	78.451
+Pillayar Palayam	11.488	78.579
+Pillayar kovil colony	11.419	78.224
+Pillayarpalayam	11.341	78.778
+Pilleri	11.778	78.261
+Pillur	11.199	78.022
+Pilvadi	11.269	78.957
+Pimbalur	11.401	78.900
+Pinnampatty	11.208	78.364
+Pinnanur	11.431	78.806
+Pirakambi	11.098	78.756
+Pirakarai Nadu	11.401	78.315
+Pirandagam	11.249	78.031
+Piranthagam	11.249	78.032
+Pirmattal Malai	11.927	78.854
+Piryinampatti	11.211	78.361
+Podambil	11.283	78.367
+Podambilpatty	11.283	78.367
+Podangam	11.380	78.180
+Polkadu	11.410	78.316
+Pombarappattu	11.786	78.912
+Ponakattur	11.893	78.022
+Pondai	11.270	78.651
+Ponkurichchi	11.430	78.120
+Ponkurichi	11.440	78.120
+Ponmalai Nagar	11.683	78.277
+Ponnagaram	11.331	78.984
+Ponnambalam	11.067	78.546
+Ponnambalampatti	11.067	78.546
+Ponnammapet	11.665	78.176
+Ponnammapettai	11.664	78.173
+Ponnar Sankar Nagar	11.216	78.160
+Ponnarampatti	11.613	78.393
+Ponnavarai	11.334	78.559
+Ponneri	11.154	78.273
+Ponneripatti	11.132	78.075
+Ponnusangampatti	11.072	78.527
+Ponparappipatty	11.536	78.125
+Ponparappippatti	11.522	78.105
+Ponvila nagar	11.213	78.182
+Poochinaickenpatti	11.173	78.233
+Poolambadi	11.412	78.714
+Poolamedu	11.161	78.046
+Poolampalayam	11.024	78.037
+Poolampalayam colony	11.022	78.042
+Poolanchery	11.073	78.395
+Poomarathur	11.874	78.203
+Poondipalayam	11.059	78.167
+Poondipalayam	11.062	78.220
+Poonga Nagar	11.225	78.155
+Poonnangadu	11.063	78.383
+Poosaliyur	11.552	78.448
+Poosari patti pudur	11.232	78.014
+Poosarikadu	11.444	78.016
+Poosarikadu	11.704	78.236
+Poosarikadu Devendrar Street	11.462	78.005
+Poosaripalayam	11.465	78.228
+Poosaripannaiyur	11.076	78.287
+Poosaripatty	11.229	78.021
+Poosaripatty	11.716	78.335
+Poosaripatty	11.838	78.063
+Poovanur	11.741	78.272
+Poranikkadu	11.275	78.360
+Porasalpatti	11.475	78.058
+Porasalpatty	11.475	78.058
+Porasapalaiyam	11.250	78.115
+Porasapalayam	11.250	78.116
+Porpadakurichchi	11.693	78.954
+Poruppam	11.876	78.786
+Pottanam	11.293	78.204
+Pottaneri	11.689	78.001
+Pottireddipatty	11.168	78.272
+Pottireddippatti	11.166	78.271
+Pottiyam	11.756	78.796
+Pottukkadu	11.769	78.236
+Powerkadu	11.370	78.348
+Poykkunam	11.872	78.887
+Poyyeri	11.047	78.163
+Poyyeri	11.110	78.030
+Poyyeripalaiyam	11.266	78.067
+Prakash Nagar	11.925	78.175
+Prospect Point	11.774	78.197
+Puchchinayakkanpatti	11.180	78.237
+Pudalatti	11.238	78.516
+Pudanchandai	11.323	78.174
+Pudanteruvu	11.592	78.053
+Pudhu Colony AR Street	11.469	78.022
+Pudhu Naduvalur	11.210	78.834
+Pudhu Viralipatti	11.131	78.735
+Pudhuammapalayam	11.140	78.715
+Pudhuattur	11.225	78.772
+Pudhur	11.337	78.669
+Pudhuvalavu Nadar Street	11.454	78.046
+Pudhuvellur	11.191	78.791
+Pudu Arangur	11.006	78.358
+Pudu Chettippatti	11.756	78.075
+Pudu Palapatty	11.408	78.407
+Pudu Palayam	11.651	78.579
+Pudu Sattanur	11.221	78.820
+Pudu Tyaganur	11.553	78.780
+Pudu Udayampatty	11.611	78.569
+Pudu Velur	11.191	78.791
+PuduVellantheru	11.365	78.215
+Puduammapalaiyam	11.163	78.686
+Puduchchattram	11.385	78.162
+Puducombai	11.283	78.287
+Pudugaipudur	11.362	78.033
+Pudukkombai	11.243	78.278
+Pudukkottai	11.162	78.258
+Pudukkulam	11.047	78.372
+Pudukkuruchi	11.134	78.865
+Pudukottai mariamman koil	11.831	78.062
+Pudukottai street	11.837	78.065
+Pudukudiyan Kottai	11.826	78.057
+Pudukurichchi	11.135	78.865
+Pudumangalam	11.035	78.533
+Pudumavaru	11.429	78.449
+Pudunaduvalur	11.212	78.832
+Pudupalayam	11.016	78.088
+Pudupalayam S	11.276	78.020
+Pudupallapalaiyam	11.486	78.022
+Pudupatty	11.376	78.099
+Pudupatty Nagar	11.570	78.540
+Puduppaattu	11.968	78.899
+Puduppalaippatti	11.893	78.833
+Puduppalaiyam	11.017	78.088
+Puduppalaiyam	11.066	78.205
+Puduppalaiyam	11.141	78.110
+Puduppalaiyam	11.480	78.195
+Puduppalaiyam	11.647	78.399
+Puduppatti	11.032	78.560
+Puduppatti	11.152	78.212
+Puduppatti	11.222	78.514
+Puduppatti	11.376	78.098
+Puduppatti	11.496	78.271
+Puduppatti	11.964	78.416
+Puduppettai	11.961	78.910
+Pudur	11.001	78.284
+Pudur	11.020	78.335
+Pudur	11.028	78.176
+Pudur	11.044	78.221
+Pudur	11.053	78.005
+Pudur	11.053	78.488
+Pudur	11.057	78.285
+Pudur	11.059	78.084
+Pudur	11.096	78.352
+Pudur	11.112	78.194
+Pudur	11.126	78.527
+Pudur	11.138	78.243
+Pudur	11.151	78.384
+Pudur	11.181	78.530
+Pudur	11.185	78.655
+Pudur	11.194	78.197
+Pudur	11.213	78.103
+Pudur	11.230	78.564
+Pudur	11.234	78.480
+Pudur	11.263	78.167
+Pudur	11.266	78.781
+Pudur	11.275	78.073
+Pudur	11.283	78.856
+Pudur	11.287	78.584
+Pudur	11.294	78.698
+Pudur	11.312	78.966
+Pudur	11.314	78.522
+Pudur	11.337	78.669
+Pudur	11.341	78.586
+Pudur	11.344	78.114
+Pudur	11.383	78.062
+Pudur	11.387	78.890
+Pudur	11.414	78.730
+Pudur	11.418	78.075
+Pudur	11.435	78.129
+Pudur	11.455	78.058
+Pudur	11.455	78.262
+Pudur	11.484	78.218
+Pudur	11.498	78.123
+Pudur	11.507	78.977
+Pudur	11.516	78.699
+Pudur	11.529	78.602
+Pudur	11.539	78.964
+Pudur	11.549	78.430
+Pudur	11.561	78.768
+Pudur	11.570	78.533
+Pudur	11.583	78.219
+Pudur	11.588	78.149
+Pudur	11.593	78.671
+Pudur	11.595	78.702
+Pudur	11.611	78.569
+Pudur	11.633	78.105
+Pudur	11.635	78.988
+Pudur	11.639	78.537
+Pudur	11.661	78.447
+Pudur	11.673	78.150
+Pudur	11.693	78.734
+Pudur	11.725	78.350
+Pudur	11.738	78.486
+Pudur	11.753	78.007
+Pudur	11.775	78.301
+Pudur	11.777	78.093
+Pudur	11.779	78.560
+Pudur	11.832	78.025
+Pudur	11.839	78.648
+Pudur	11.903	78.031
+Pudur	11.915	78.544
+Pudur	11.925	78.756
+Pudur	11.992	78.431
+Pudur	11.993	78.249
+Pudur	11.995	78.471
+Pudur A.R. Colony	11.497	78.009
+Pudur Malaiyampatty	11.456	78.225
+Pudurkodampatti	11.710	78.001
+Pudurpalappatti	11.408	78.407
+Puduvalavu	11.247	78.366
+Puduvalavu	11.283	78.288
+Puduvalavu	11.288	78.407
+Puduvalavu	11.341	78.288
+Puduvalavu	11.349	78.414
+Puduvalavu	11.369	78.328
+Puduvalavu	11.430	78.335
+Puduvalavu	11.777	78.661
+Puduvalavu	11.979	78.615
+Puduvellatteruvu	11.365	78.218
+Pugalur	11.076	78.004
+Pugalur Agraharam	11.088	78.006
+Pukkiravari	11.631	78.990
+Pulaimedu	11.161	78.046
+Pulambadi	11.412	78.714
+Pulampalaiyam	11.023	78.038
+Pulancheri	11.070	78.368
+Pulapundi	11.876	78.771
+Pulavakkal	11.315	78.223
+Pulavakkalpalayam	11.313	78.227
+Pulavampalaiyam	11.310	78.088
+Pulavampalayam	11.310	78.088
+Pulavapalaiyam	11.200	78.107
+Pulavarpalayam	11.200	78.107
+Puliampatty	11.368	78.386
+Puliankadu	11.319	78.312
+Pulikarambalur	11.463	78.963
+Pulivalam	11.016	78.635
+Pulivavadi	11.279	78.407
+Puliyamarathupatti	11.248	78.018
+Puliyampatti	11.050	78.318
+Puliyampatti	11.132	78.637
+Puliyampatti	11.156	78.096
+Puliyampatti	11.368	78.386
+Puliyampatti	11.383	78.633
+Puliyampatti	11.396	78.130
+Puliyampatti	11.732	78.058
+Puliyampatti	11.758	78.609
+Puliyandorai	11.756	78.688
+Puliyanjolai	11.267	78.444
+Puliyankad	11.811	78.249
+Puliyankadu	11.319	78.313
+Puliyankurichchi	11.506	78.798
+Puliyantope	11.844	78.033
+Puliyapudi	11.827	78.711
+Puliyur	11.834	78.238
+Pullachcheri Malai	11.993	78.771
+Pullachchupatti	11.340	78.052
+Pullachipatti	11.341	78.052
+Pullachipatti Ar St	11.343	78.053
+Pullagoundampatty	11.340	78.004
+Pullakavundanpatti	11.335	78.005
+Pullakumarapalayam	11.221	78.102
+Pullamanayakkanur	11.315	78.174
+Pullamanickanur	11.315	78.175
+Pullyur Malai	11.855	78.243
+Pumalaipuram	11.077	78.419
+Pumanur	11.741	78.272
+Pumarattur	11.874	78.203
+Punachchi	11.225	78.654
+Punachi	11.225	78.654
+Punavari	11.334	78.559
+Punavasal	11.520	78.714
+Punayanur	11.928	78.340
+Pundi	11.612	78.851
+Pundikkadu	11.861	78.643
+Pundipalaiyam	11.059	78.167
+Pundipalaiyam	11.062	78.220
+Pungamaduvu	11.800	78.446
+Pungampatti	11.397	78.331
+Pungampatty	11.397	78.331
+Pungavadi	11.530	78.615
+Pungaverikottam	11.006	78.565
+Punjaipudupalayam	11.313	78.002
+Pusappadi	11.634	78.820
+Pusaripalaiyam	11.465	78.228
+Pusaripattipudur	11.229	78.020
+Pusarippatti	11.716	78.334
+Pusarippatti	11.837	78.062
+Pusariyur	11.551	78.448
+Puthiragoundampalayam	11.651	78.480
+Puthu Colony	11.662	78.315
+Puthu Karuvalli	11.844	78.034
+Puthuchathiram	11.387	78.162
+Puthukombai	11.241	78.274
+Puthupatti	11.497	78.272
+Puthupatty	11.617	78.327
+Puthur	11.298	78.084
+Puthur	11.312	78.965
+Puthurpatti	11.299	78.336
+Puttai	11.896	78.887
+Puttakkal	11.257	78.369
+Puttanampatti	11.067	78.687
+Puttandur	11.788	78.928
+Puttanur	11.583	78.027
+Puttirakavundanpalaiyam	11.653	78.480
+Puttirambattu	11.958	78.899
+Puttur	11.149	78.255
+Puttur	11.288	78.703
+Puttur	11.298	78.084
+Puttur	11.299	78.336
+Puttur	11.300	78.596
+Puttur	11.624	78.782
+Puttur	11.801	78.250
+Puttur	11.864	78.214
+Puvarasan Malai	11.891	78.750
+RC Chettipatti	11.761	78.054
+RM Avenue	11.672	78.207
+Rackipatty	11.786	78.037
+Ragavendrapuram	11.663	78.328
+Ragippatti	11.786	78.038
+Raguraman Jagadeesan	11.475	78.738
+RajaGoundanur	11.380	78.161
+Rajagopalapuram	11.445	78.785
+Rajagoundanpudur	11.092	78.092
+Rajakavundanur	11.264	78.204
+Rajampalaiyam	11.161	78.069
+Rajampalaiyam	11.184	78.110
+Rajapalaiyam	11.433	78.811
+Rajapalaiyam	11.488	78.080
+Rajapalaiyam	11.618	78.423
+Rajapalayam	11.508	78.356
+Rajeev Ganthi Nagar	11.257	78.879
+Rajiv Gandhi Nagar	11.011	78.096
+Rajiv Gandhi Nagar	11.562	78.636
+Rajiv Gandhi Nagar	11.661	78.288
+Rajiv Nagar	11.652	78.309
+Rakkanur	11.755	78.028
+Rakkipatty Kattur	11.786	78.039
+Rakkodu	11.792	78.615
+Ram Nagar	11.708	78.334
+Ramagoundanur	11.152	78.076
+Ramagoundanur	11.870	78.140
+Ramagoundanur	11.889	78.028
+Ramakavundanur	11.152	78.077
+Ramakirishnapuram	11.666	78.261
+Ramakrishnapuram	11.674	78.225
+Ramalingapuram	11.664	78.260
+Ramamoorthi Nagar	11.968	78.233
+Ramamoorthy Nagar	11.689	78.559
+Ramanadhapuram Pudur	11.295	78.260
+Ramanaickanpalayam	11.629	78.560
+Ramanaickanpalayam AD colony	11.629	78.563
+Ramanaickenpalayam	11.088	78.095
+Ramanaickenpatty	11.417	78.187
+Ramanathampuram	11.331	78.171
+Ramanathapuram	11.275	78.638
+Ramanathapuram	11.295	78.260
+Ramanathapuram	11.486	78.742
+Ramanathapuram	11.508	78.426
+Ramanathapuram	11.514	78.585
+Ramanathapuram	11.544	78.987
+Ramanathapuram	11.618	78.555
+Ramanathapuram	11.707	78.876
+Ramanayakkanpalaiyam	11.629	78.562
+Ramanayakkanpatti	11.417	78.187
+Ramapuram	11.437	78.004
+Ramapurampudur	11.230	78.168
+Ramarajapuram	11.868	78.957
+Ramasamy goundanur	11.093	78.116
+Ramasamygoundanur	11.054	78.203
+Ramaseshapuram	11.616	78.692
+Ramashapuram	11.357	78.163
+Ramaswamikavundanpudur	11.056	78.201
+Ramaswamikavundanur	11.093	78.116
+Ramaudayanur	11.160	78.198
+Ramavishwapuram	11.620	78.688
+Ramayeepatty	11.399	78.188
+Ramayipatti	11.398	78.188
+Rameshwarapatti	11.011	78.081
+Rameswarappatti	11.011	78.081
+Ramji Nagar	11.420	78.935
+Ramudaiyanur	11.159	78.198
+Ranganathapuram	11.203	78.597
+Ranganathapuram	11.220	78.818
+Ranganathapuram	11.441	78.549
+Ranganathapuram	11.784	78.967
+Ranganur	11.727	78.397
+Ranganur	11.849	78.009
+Rangappanaickenpalayam	11.234	78.090
+Rangappanayakkanpalaiyam	11.236	78.091
+Rangappanayakkanpalaiyam	11.587	78.460
+Rangappanur	11.837	78.052
+Rangappanur	11.967	78.884
+Rangnur	11.853	78.001
+Ranjangudi	11.346	78.943
+Ranjankudi	11.347	78.943
+Rasagoundanur	11.264	78.205
+Rasakoilkadu	11.033	78.167
+Rasampalayam	11.161	78.068
+Rasampalayam	11.178	78.117
+Rasapalayam	11.483	78.080
+Rasapudur	11.201	78.251
+Rasi Nagar	11.689	78.550
+Rasipalaiyam	11.073	78.154
+Rasipalayam	11.073	78.154
+Rasipur	11.307	78.112
+Rasipuram	11.026	78.529
+Rasipuram	11.461	78.185
+Rasipurathan KV	11.858	78.057
+Ravattanallur	11.966	78.922
+Rayapalaiyam	11.517	78.951
+Rayapalaiyam	11.637	78.914
+Rayappa Nagar	11.401	78.936
+Rayappanur	11.605	78.814
+Rayarpalaiyam	11.487	78.721
+Rayasamudram	11.999	78.952
+Reddicolony	11.307	78.239
+Reddikuttai	11.876	78.154
+Reddipatti	11.210	78.217
+Reddippatti	11.210	78.217
+Reddippatti	11.587	78.024
+Reddipudur	11.344	78.160
+Reddiyapatti	11.198	78.478
+Reddiyappatti	11.198	78.478
+Reddiyur	11.681	78.134
+Reddiyur	11.788	78.087
+Reddiyur	11.861	78.042
+Renganathapuram	11.221	78.817
+Rettaiyampatti	11.112	78.223
+Rettamalai Santhu	11.294	78.830
+Rettapudi Pudur	11.591	78.269
+Rettayampatti	11.112	78.223
+Rettikotte	11.881	78.567
+Rottukadai	11.744	78.282
+Rudrakshakombai	11.214	78.429
+Rudumangalam	11.035	78.532
+SRV Garden	11.452	78.163
+Sadaiyambattu	11.753	78.920
+Sadaiyanur	11.092	78.200
+Sadasivapuram	11.561	78.678
+Sadayanur	11.093	78.200
+Sakkampatti	11.104	78.486
+Sakkaraipatti	11.279	78.344
+Sakkarampalayam	11.388	78.033
+Sakkattamruttu Kombai	11.853	78.415
+Sakkilipatti	11.002	78.296
+Sakkilitankal	11.871	78.514
+Sakkiray	11.278	78.345
+Sakthi Nagar	11.304	78.264
+Sakthi Nagar	11.440	78.160
+Sakthi Nagar	11.574	78.385
+Sakthi Nagar	11.656	78.232
+Salaikkadu	11.066	78.471
+Salaikkadu	11.200	78.431
+Salaipalaiyam	11.286	78.015
+Salaippatti	11.026	78.212
+Salaippatti	11.070	78.467
+Salaippatti	11.101	78.453
+Salaippatti	11.218	78.228
+Salaiur	11.230	78.203
+Salaiyoor	11.287	78.000
+Salaiyur	11.295	78.217
+Salakadu	11.421	78.415
+Salakantapuram	11.698	78.309
+Salakkadu	11.070	78.471
+Salakkadu	11.269	78.332
+Salakkadu	11.304	78.361
+Salakkadu	11.384	78.407
+Salakkadu	11.421	78.415
+Salalaikkadu	11.173	78.436
+Salan Kadu	11.772	78.348
+Salapalayam	11.219	78.227
+Salapalayam	11.287	78.015
+Salappatti	11.054	78.378
+Salappatty	11.001	78.492
+Salapur	11.801	78.230
+Salavalasai	11.958	78.262
+Salem	11.655	78.158
+Salem view	11.764	78.206
+Salur	11.910	78.405
+Samakkal	11.373	78.356
+Samathuvapuram	11.022	78.064
+Samathuvapuram	11.117	78.250
+Samathuvapuram	11.271	78.868
+Samathuvapuram	11.522	78.641
+Sambamedu	11.198	78.240
+Sambanayakkanpatti	11.699	78.070
+Sambapulikadu	11.471	78.374
+Sambari	11.371	78.588
+Sami Malai	11.876	78.467
+Saminathapuram	11.016	78.868
+Samiyapuram	11.890	78.379
+Sammakkal	11.373	78.356
+Sampakkadu	11.389	78.012
+Sampapalipudur	11.461	78.396
+Samudrakad	11.765	78.251
+Samudrakad	11.824	78.243
+Sanar pudur	11.495	78.185
+Sanarpalaiyam	11.332	78.010
+Sanarteruvu	11.604	78.559
+Sandaipettaipudur	11.218	78.161
+Sandaiyur Attayyampatti	11.560	78.152
+Sandanappatti	11.016	78.584
+Sandangirai	11.392	78.324
+Sandanur KV	11.838	78.039
+Sandumalai	11.818	78.472
+Sanekavundanur	11.738	78.119
+Sangampatti	11.179	78.539
+Sanippatti	11.152	78.043
+Sanjeevipuram	11.054	78.306
+Sanjiviriyanpatti	11.634	78.152
+Sankarampalaiyam	11.005	78.105
+Sankarampalaiyam	11.054	78.160
+Sankarampalayam	11.054	78.160
+Sankaranpalayam	11.005	78.103
+Sankarapuram	11.887	78.917
+Sannarpalayam	11.332	78.010
+Santhaiputhur	11.836	78.025
+Sanyasi Karadu	11.806	78.208
+Sanyasigundu	11.640	78.181
+Sappayapuram	11.519	78.069
+Sappayapuram A.R Colony	11.520	78.071
+Saradamangalam	11.060	78.950
+Saravanapuram	11.242	78.724
+Sarkar Gollappatti	11.673	78.079
+Sarkar Manappalli	11.083	78.103
+Sarkar Nattamangalam	11.399	78.112
+Sarkar Nattamangalam	11.687	78.299
+Sarkar Nattarmangalam	11.687	78.299
+Sarkar Uduppam	11.325	78.145
+Sarkar Valappadi	11.657	78.402
+Sarkar Valavandi	11.113	78.092
+Saruttarajapalaiyam	11.573	78.480
+Sarvay	11.568	78.709
+Sashthripuram	11.324	78.665
+Sathanaickanoor	11.316	78.182
+Sathanavadi	11.363	78.901
+Sathankulam	11.064	78.096
+Sathanur	11.154	78.976
+Sathiya Nagar	11.371	78.075
+Sathiyamangalam	11.694	78.252
+Sathya Colony	11.688	78.254
+Sathya Colony	11.691	78.203
+Sathya Nagar	11.449	78.432
+Sathya Nagar	11.476	78.042
+Sattagoundampudur	11.302	78.060
+Sattaikavundanpudur	11.302	78.057
+Sattambadi	11.062	78.993
+Sattanavadi	11.363	78.900
+Sattanur	11.076	78.654
+Sattanur	11.154	78.976
+Sattanur	11.219	78.824
+Sattanur	11.744	78.645
+Sattanur	11.785	78.700
+Sattappadi	11.538	78.695
+Sattur	11.791	78.073
+Sattur	11.856	78.011
+Saturbhagam	11.050	78.966
+Satyamangalam	11.698	78.255
+Satyanathapuram	11.452	78.722
+Saundarivallippalaiyam	11.910	78.907
+Savudapuram	11.476	78.088
+Savulpatty Kottai	11.959	78.196
+Savuripalaiyam	11.497	78.069
+Sayakkadu	11.315	78.012
+Sayakkadupudur	11.316	78.017
+Sbm Compound	11.277	78.338
+Sedaikavundanur	11.640	78.181
+Sedapattipudur	11.299	78.144
+Sedappatti	11.299	78.144
+Seduriyan Kadu	11.798	78.373
+Seelanaickenpatti	11.623	78.144
+Seeliampatty	11.571	78.520
+Seeliampatty AD Colony	11.571	78.524
+Seeliampatty Pudur	11.571	78.533
+Seeraappalli	11.455	78.245
+Seeradimoolai	11.391	78.434
+Seerikadu	11.731	78.283
+Seervarpatty	11.233	78.021
+Seethakadu	11.417	78.027
+Seethakkadu	11.129	78.159
+Seethakkadu	11.381	78.014
+Seethapatti	11.006	78.213
+Segadupatty	11.229	78.393
+Sekkadinattam	11.095	78.343
+Sekkadippatti	11.717	78.445
+Sekkangattur	11.388	78.032
+Sekkaramedu	11.587	78.647
+Sekkarapatti	11.397	78.061
+Sekkarapatti	11.952	78.091
+Sekkarappatti	11.397	78.062
+Sekkuparaipatti	11.282	78.321
+Sekkupatty	11.265	78.040
+Selaiyur	11.295	78.673
+Selambagoundampalayam	11.292	78.013
+Selambagoundampalayam	11.412	78.091
+Selambakavundanpalaiyam	11.290	78.019
+Selambakavundanpalaiyam	11.412	78.091
+Selattanpatti	11.663	78.095
+Sellaipalaiyam	11.069	78.586
+Sellandi valasu	11.842	78.057
+Sellappampatty	11.310	78.169
+Sellappampatty Colony	11.405	78.217
+Sellaraipalaiyam	11.001	78.033
+Sellayipalaiyam	11.069	78.585
+Selliampalayam	11.513	78.351
+Selliampalayam	11.614	78.560
+Selligoundampudur	11.210	78.248
+Sellipalaiyam	11.022	78.415
+Sellipalaiyam	11.043	78.168
+Sellipalaiyam	11.150	78.322
+Sellipalaiyam	11.319	78.002
+Sellipalayam	11.043	78.168
+Sellipalayam	11.151	78.322
+Sellipalayam	11.261	78.185
+Sellipatty	11.286	78.422
+Sellippalaiyam	11.210	78.612
+Sellippalaiyam	11.261	78.186
+Sellippatti	11.286	78.422
+Selliyamman Nagar	11.666	78.327
+Selliyammapalaiyam	11.614	78.560
+Selliyampalaiyam	11.203	78.845
+Selliyampalaiyam	11.612	78.791
+Selliyampalaiyam	11.683	78.273
+Selliyampalayam	11.202	78.845
+Selliyampalayam	11.684	78.272
+Selliyayeepalayam	11.346	78.185
+Selliyayipalaiyam	11.347	78.185
+Selur	11.212	78.337
+Selur	11.749	78.633
+Selur	11.836	78.582
+Selur Kaspa	11.212	78.337
+Selur Madu	11.218	78.325
+Seluvampatti	11.260	78.121
+Selvanathapuram	11.292	78.896
+Sembagoundanur	11.225	78.086
+Sembakavundanpudur	11.072	78.203
+Sembakavundanur	11.071	78.203
+Sembakurichchi	11.580	78.948
+Sembakurichchi	11.780	78.901
+Sembaparaipudur	11.257	78.176
+Sembaraki	11.755	78.599
+Sembarambattu	11.888	78.891
+Sembarappudur	11.256	78.183
+Semberi	11.371	78.588
+Sembiyanur	11.942	78.252
+Sembulichampatti	11.256	78.660
+Sembulichchanpatti	11.257	78.660
+Sembur	11.319	78.586
+Sembur	11.711	78.642
+Sembuttupatti	11.337	78.364
+Seminangadu	11.392	78.336
+Semmadai	11.012	78.072
+Semmadapalaiyam	11.074	78.026
+Semmamkattupudur	11.287	78.053
+Semmampatti	11.417	78.152
+Semmandapatti	11.498	78.080
+Semmandapatti	11.789	78.025
+Semmandapatty	11.497	78.080
+Semmandapatty	11.789	78.025
+Semmandapatty Devendhar street	11.492	78.087
+Semmandappatti	11.223	78.387
+Semmankadu	11.475	78.385
+Semmankulampudur	11.348	78.118
+Semmattanpatti	11.819	78.048
+Semmedu	11.279	78.332
+Semmeduru	11.823	78.231
+Semmenkadu	11.398	78.336
+Semparaipudur	11.256	78.183
+Sempoothuvalavu	11.337	78.364
+Senai Nagar	11.680	78.205
+Senapadi	11.021	78.144
+Senappadi	11.021	78.144
+Senappanallur	11.139	78.541
+Senappanallur Pudur	11.131	78.541
+Sendakavundanur	11.829	78.037
+Sendamangalam	11.281	78.235
+Sendarappatti	11.437	78.521
+Sendareddiyur	11.920	78.015
+Sendittu	11.808	78.296
+Sendrayareddiyur	11.919	78.018
+Sengadu	11.283	78.408
+Sengadu	11.337	78.299
+Sengadu	11.369	78.355
+Sengadu	11.431	78.460
+Sengadu	11.782	78.230
+Sengakattu	11.401	78.524
+Sengalattuppadi	11.897	78.239
+Sengaligoundanur	11.270	78.203
+Sengalikavundanur	11.270	78.203
+Sengalpalaiyam	11.035	78.038
+Sengan KV	11.559	78.005
+Sengandipalaiyam	11.280	78.146
+Sengandipalayam	11.279	78.143
+Sengapalli	11.095	78.062
+Sengapalli	11.283	78.131
+Sengarai	11.375	78.353
+Sengattanur	11.001	78.017
+Sengattanur	11.062	78.026
+Sengattupatti	11.198	78.646
+Sengattupatti	11.311	78.587
+Sengattuppatti	11.310	78.587
+Sengattupudur	11.755	78.586
+Sengattur	11.315	78.713
+Sengattur	11.759	78.303
+Sengodampalaiyam	11.321	78.133
+Sengodampalaiyam	11.408	78.036
+Sengodampalayam	11.263	78.105
+Sengodampalayam	11.321	78.133
+Sengodampalayam	11.406	78.042
+Sengodapalaiyam	11.263	78.105
+Sengonam	11.270	78.917
+Sengunam	11.270	78.918
+Senguttai	11.469	78.589
+Senjeri	11.238	78.828
+Senkadu	11.369	78.355
+Senkattupatty	11.352	78.423
+Senkuttai	11.560	78.532
+Senkuttai	11.714	78.299
+Sennakkalpudur	11.078	78.124
+Sentharapatti	11.438	78.521
+Sepankuli	11.762	78.598
+Seperumal Kottai	11.819	78.049
+Seppankulam	11.220	78.351
+Seradimalai	11.391	78.434
+Serakapillaiyur	11.822	78.088
+Sergudi	11.054	78.418
+Sergudi Nadar Colony	11.072	78.435
+Serkampalatti	11.380	78.350
+Serkkalur	11.952	78.779
+Serukarampatti	11.198	78.554
+Serukaranpatti	11.198	78.553
+Serukkalai	11.280	78.004
+Serukkampatti	11.104	78.486
+Seruvampatti	11.382	78.089
+Servaikarampatti	11.041	78.250
+Servampatty	11.382	78.089
+Sesha Malai	11.523	78.119
+Seshasamudram	11.839	78.895
+Sethagam	11.377	78.581
+Sethukadaipatty	11.332	78.358
+Sethupilapatti	11.263	78.315
+Setta Palayam Gandhi Nagar	11.934	78.242
+Setta Palayam Malayala Street	11.938	78.249
+Settakam	11.378	78.582
+Settichipalaiyam	11.515	78.001
+Settikadu	11.394	78.310
+Settipatti	11.730	78.006
+Settuppala	11.263	78.315
+Settuppatti	11.244	78.405
+Settur	11.686	78.739
+Sevagoundampalayam	11.339	78.145
+Sevakavundanpalaiyam	11.336	78.144
+Sevampalaiyam	11.591	78.036
+Sevandampalaiyam	11.081	78.191
+Sevandampatti	11.115	78.449
+Sevanthampalayam	11.082	78.191
+Sevanthipalayam	11.065	78.091
+Sevantpalaiyam	11.065	78.090
+Sevanur	11.688	78.012
+Sevindippatti	11.032	78.334
+Sevinthipatty	11.030	78.334
+Sevitturangampatti	11.094	78.171
+Sevitturangapatti	11.096	78.172
+Shanamangalam	11.059	78.789
+Shanarpudur	11.649	78.184
+Shembattu	11.916	78.742
+Shenapuram	11.710	78.741
+Shevapet	11.652	78.147
+Shevapettai	11.650	78.141
+Shevarayan	11.813	78.220
+Shobanapuram	11.284	78.522
+Sholaikaradu	11.830	78.223
+Shundappanad	11.834	78.734
+Siddharkovil	11.622	78.027
+Sidevimangalam	11.112	78.801
+Sigalarapatty	11.885	78.038
+Sigalarappatti	11.885	78.039
+Siganadi	11.334	78.408
+Sikkadu	11.277	78.697
+Sikkanampatti	11.793	78.058
+Sikkattambur	11.200	78.557
+Sikkupparai	11.282	78.321
+Silaiyur	11.295	78.674
+Siliyampatti	11.570	78.519
+Silleri	11.373	78.368
+Silnayakkanpatti	11.623	78.143
+Siluvaippatti	11.044	78.991
+Siluvampatti AR	11.271	78.116
+Siluvampatty	11.261	78.116
+Silvarpatti	11.232	78.021
+Sindampatti	11.045	78.350
+Singagoundanpudur	11.099	78.147
+Singakavundanpudur	11.099	78.147
+Singalandapuram	11.106	78.588
+Singalandapuram	11.416	78.223
+Singanur	11.684	78.067
+Singiliancombai	11.534	78.423
+Singilipatti	11.196	78.158
+Singilippatti	11.196	78.158
+Singilippatti	11.283	78.077
+Singiliyankombai	11.534	78.423
+Singipuram	11.625	78.407
+Sintayur	11.049	78.097
+Sinthampatty	11.013	78.522
+Sinthayur	11.049	78.097
+Sirappalli	11.454	78.245
+Sirucholampatti	11.004	78.576
+Siruganpur	11.160	78.928
+Siruganur	11.015	78.793
+Sirugudal	11.286	78.936
+Sirugudi	11.010	78.678
+Sirukalappur	11.045	78.900
+Sirukanbur	11.161	78.928
+Sirukkampilathi	11.380	78.350
+Sirukudal	11.287	78.935
+Sirumalai	11.795	78.359
+Sirumangalam	11.622	78.995
+Sirunattam	11.187	78.573
+Sirunavalur	11.212	78.488
+Sirunila	11.459	78.852
+Sirupakkam	11.547	78.986
+Sirusolampatti	11.004	78.577
+Siruvachchur	11.191	78.868
+Siruvachchur	11.564	78.491
+Siruvachchur	11.638	78.756
+Siruvachur	11.191	78.869
+Siruvangur	11.752	78.978
+Siruvattur	11.636	78.953
+Siruvayalur	11.153	78.740
+Siruvayalur	11.350	78.878
+Sitheri	11.890	78.510
+Sitlampatti	11.568	78.316
+Sittakkadu	11.239	78.468
+Sittalarai	11.003	78.425
+Sittantangal	11.935	78.903
+Sittanur	11.648	78.008
+Sitteri	11.546	78.800
+Sittilingi	11.910	78.619
+Sittitarai	11.003	78.425
+Sittur	11.424	78.954
+Sittur Nadu	11.405	78.357
+Siva Nagar	11.481	78.423
+Sivadapuram	11.648	78.109
+Sivaganga puram	11.665	78.551
+Sivagangaipuram	11.722	78.345
+Sivalingapuram	11.659	78.266
+Sivanaickenpatty	11.210	78.242
+Sivanathapuram	11.950	78.341
+Sivanayakkanpatti	11.210	78.242
+Sivapuram	11.929	78.934
+Sivaswamipuram Extension	11.667	78.152
+Sivathapuram	11.652	78.103
+Siviampalayam	11.230	78.215
+Siviyampalaiyam	11.043	78.070
+Siviyampalaiyam	11.229	78.219
+Siviyampalayam	11.043	78.070
+Sobanapuram	11.283	78.523
+Sodankuli	11.228	78.328
+Sodankulipatty	11.232	78.317
+Sokkanadapuram	11.594	78.537
+Solaikkadu	11.306	78.358
+Solaikottai	11.817	78.045
+Solaimatti	11.300	78.624
+Solakkadu	11.310	78.349
+Solampatti	11.018	78.431
+Solankiraipatty	11.234	78.318
+Solavanthipatty	11.239	78.388
+Soliya Malai	11.942	78.762
+Soltitti	11.286	78.675
+Soludaipatty	11.276	78.402
+Soludaiyappatti	11.275	78.403
+Soludayampatty	11.349	78.211
+Solur	11.872	78.232
+Somampatti	11.609	78.417
+Somanampatti	11.418	78.042
+Somanampatty	11.418	78.042
+Somandaputhur	11.283	78.855
+Somandarkudi	11.759	78.933
+Sonaikarai Malai	11.807	78.800
+Sonaikarai Odai	11.799	78.939
+Sonappadi	11.810	78.155
+Soolakkalpudur	11.458	78.391
+Soorakkapalayam	11.196	78.076
+Soorakuttai	11.488	78.395
+Soorampatti	11.063	78.193
+Sorapillaivalavu	11.394	78.328
+Sotapilathi	11.388	78.314
+Sothankuttupatty	11.292	78.384
+Sottaiyanpudur	11.151	78.127
+Sottangudu	11.292	78.384
+Sottayanpudur	11.151	78.127
+Sowripalayam	11.497	78.069
+Sowthapuram	11.477	78.088
+Sowthapuram Aramathampalayam	11.477	78.094
+Sri Nagar	11.472	78.164
+Sri Ram nagar	11.084	78.108
+Sri Vaari Garden	11.679	78.186
+Srinivasapuram	11.044	78.108
+Sripuram	11.026	78.741
+Sripuram Pudur	11.026	78.740
+Sriranganur	11.062	78.622
+Steel Plant Colony	11.659	78.036
+Subbanaickenur	11.241	78.084
+Subbanayakkanur	11.062	78.301
+Sukkainpatti	11.716	78.263
+Sukkampatti	11.102	78.206
+Sukkampatti	11.715	78.263
+Suklampattikombai	11.336	78.449
+Sulangurichi	11.818	78.614
+Sulankurichchi	11.737	78.598
+Sulavandipatti	11.238	78.388
+Sulikurichchi	11.919	78.559
+Sullukkuli	11.362	78.388
+Sullukuli	11.362	78.388
+Sultanpettai	11.113	78.009
+Sundaikkattuppatti	11.332	78.409
+Sundakadu	11.402	78.343
+Sundakapatti	11.888	78.121
+Sundakattupatty	11.332	78.409
+Sundakkadu	11.402	78.343
+Sundakkamapalayam	11.165	78.055
+Sundakkampalaiyam	11.165	78.055
+Sundangipalaiyam	11.443	78.079
+Sundangipalayam	11.443	78.080
+Sundapanai	11.132	78.002
+Sungakarampatti	11.218	78.052
+Suraikkaypatti	11.875	78.183
+Surakkapalaiyam	11.198	78.090
+Suramangalam	11.675	78.119
+Surampatti	11.046	78.414
+Surampatti	11.062	78.193
+Suranattam	11.964	78.664
+Surattur	11.141	78.614
+Suriagoundampalayam	11.486	78.022
+Suripatty	11.360	78.028
+Suriya Malai	11.545	78.106
+Suriyagadai	11.929	78.567
+Suryapatti	11.362	78.033
+Swami Malai	11.879	78.800
+Swamy Nagar	11.251	78.164
+Swarnapuri	11.674	78.139
+Sweta Nadi	11.382	78.809
+Tachchur	11.445	78.999
+Tachchur	11.699	78.962
+Tadampatti	11.891	78.576
+Tadanur	11.686	78.241
+Tadanur	11.737	78.262
+Tagarappudur	11.458	78.544
+Tailakavundanur	11.819	78.002
+Takarai	11.677	78.831
+Takkai	11.399	78.949
+Tal Kovilur	11.875	78.317
+Talaichcholai	11.784	78.251
+Talaivasal	11.585	78.756
+Talaivaypatti	11.622	78.516
+Talaiyariyur	11.777	78.020
+Talakere	11.720	78.598
+Talakkarai	11.406	78.335
+Talamalai	11.078	78.322
+Talamalaippatti	11.068	78.266
+Talambadi	11.299	78.155
+Talar	11.305	78.695
+Talavaippadi	11.504	78.557
+Talavampalaiyam	11.413	78.062
+Taligai	11.260	78.065
+Talikatti Malai	11.950	78.602
+Talpachcheri	11.697	78.757
+Taludalappatti	11.038	78.719
+Talugai	11.375	78.482
+Talugai River	11.250	78.509
+Talur	11.247	78.679
+Talurkadu	11.778	78.398
+Talutalai	11.376	78.745
+Talvellam	11.739	78.570
+Tamaiyanur	11.631	78.435
+Tambai	11.323	78.930
+Tambapadi	11.342	78.426
+Tambiranpatti	11.209	78.807
+Tamkalur	11.879	78.382
+Tammampatti	11.441	78.489
+Tammanayakkanpatti	11.610	78.129
+Tammanayakkanur	11.255	78.026
+Tammanayakkanur	11.369	78.204
+Tammangalipalaiyam	11.248	78.084
+Tanattakulam	11.272	78.384
+Tanattampatti	11.348	78.136
+Tandakavundanur	11.181	78.185
+Tandakavundanur	11.365	78.235
+Tandakkavundanpudur	11.555	78.370
+Tandakkavundanur	11.557	78.390
+Tandalai	11.009	78.544
+Tandanur	11.723	78.466
+Tandavampatti	11.107	78.466
+Tandavarayapuram	11.595	78.539
+Tanduvadampalaiyam	11.215	78.039
+Tanganagar	11.251	78.441
+Tanmag	11.755	78.130
+Tannasikavundanur	11.023	78.021
+Tanneerpantal	11.481	78.623
+Tannikkulam	11.304	78.618
+Tannimatti	11.285	78.345
+Tannimatti	11.394	78.343
+Tannippallam	11.277	78.648
+Tannippallam	11.304	78.618
+Tannirpandalkadu	11.475	78.302
+Tannirpandalpalaiyam	11.008	78.098
+Tanrapalani Colony	11.081	78.850
+Tatagappatti	11.639	78.152
+Tatampalaiyam	11.027	78.014
+Tatampatti	11.241	78.209
+Tatampatti	11.668	78.200
+Tatandipatti	11.293	78.402
+Tatankombai	11.305	78.304
+Tatayyangarpatti	11.370	78.169
+Tatayyanpatti	11.776	78.052
+Tattanguttai	11.191	78.100
+Tattankottaiyanpudur	11.498	78.159
+Tattarapalaiyam	11.250	78.064
+Tattayyangarpettai	11.124	78.449
+Tattipalaiyam	11.165	78.090
+Tavadippattu	11.822	78.894
+Tavittuppalaiyam	11.044	78.118
+Tavittuppalaiyam	11.070	78.051
+Tavittuppalaiyam	11.090	78.004
+Tavuttuppatti	11.071	78.576
+Tavuttuppatti	11.120	78.541
+Taylors Saddle	11.808	78.213
+Tekappatti	11.717	78.796
+Tekkalpatti	11.941	78.580
+Tekkambattu	11.992	78.760
+Tekkampattu	11.839	78.671
+Tekkanampatti	11.935	78.687
+Tekkapattu	11.748	78.613
+Tekkiyur	11.099	78.585
+Telanganur	11.697	78.250
+Telliyangudu	11.286	78.385
+Tembadi	11.316	78.698
+Tembara Nad	11.310	78.585
+Ten Acre colony	11.662	78.560
+Ten Chettiyandal	11.695	78.878
+Ten Kiranur	11.718	78.977
+Ten Malai	11.632	78.293
+Ten Ponparappi	11.619	78.835
+Ten Siruvallur	11.611	78.945
+Ten Torasalur	11.654	78.977
+Tenangudu	11.267	78.374
+Tengalpalaiyam	11.500	78.165
+Tengiyanattam	11.723	78.870
+Tenkal	11.554	78.301
+Tenkumarai	11.551	78.714
+Tennaimarattuppalaiyam	11.410	78.053
+Tennampillaiyur	11.619	78.493
+Tennangudupalaiyam	11.614	78.589
+Tenparai Malai	11.463	78.682
+Tenur	11.088	78.716
+Tenur	11.344	78.385
+Teppakkadu	11.752	78.208
+Terani	11.103	78.869
+Teranippalaiyam	11.089	78.879
+Terku Nalliyampatti	11.021	78.554
+Terku Turuppatti	11.735	78.704
+Terkumadevi	11.160	78.937
+Terkupudur	11.221	78.047
+Terpuli	11.703	78.741
+Tettukkadu	11.352	78.248
+Tevaiyur	11.329	78.934
+Thagarapudur	11.458	78.544
+Thaikkal	11.399	78.949
+Thaila Avenue	11.691	78.230
+Thailagoundanur	11.821	78.001
+Thailanur	11.694	78.234
+Thakarakottayaii	11.404	78.335
+Thalai Nagar	11.375	78.753
+Thalakkirai	11.406	78.335
+Thalamalai hills	11.079	78.322
+Thalambadi	11.300	78.155
+Thalavaipatty	11.886	78.076
+Thalavaipatty Kombai	11.901	78.084
+Thalavam palayam	11.413	78.062
+Thalavapalayam	11.063	78.046
+Thalayariyur	11.778	78.025
+Thaligai	11.260	78.067
+Thalur	11.781	78.395
+Thaluthalai	11.376	78.745
+Thambai	11.324	78.929
+Thambapadi	11.342	78.425
+Thambirampatti	11.209	78.807
+Thammampatti	11.442	78.486
+Thammanaickanur	11.370	78.204
+Thammanaickenpatti	11.256	78.026
+Thammanaickenpatty	11.424	78.211
+Thammankalipalayam	11.248	78.084
+Thanathampatti	11.342	78.133
+Thandagoundampalayam	11.558	78.390
+Thandagoundampudur	11.552	78.376
+Thandagoundanur	11.182	78.185
+Thandagoundanur	11.365	78.235
+Thandavarayapuram	11.591	78.554
+Thanduvadampatti	11.215	78.040
+Thannasigoundanpudur	11.022	78.021
+Thanneerpandalpalayam	11.008	78.098
+Thannerpandalpudur	11.005	78.004
+Thannimathi	11.396	78.340
+Thasankadu	11.505	78.098
+Thasankadu	11.540	78.010
+Thataravur	11.966	78.160
+Thatchankadu	11.362	78.009
+Thatchenkadu	11.455	78.078
+Thatchenkadu	11.505	78.108
+Thathaiyangarpatty	11.370	78.168
+Thathaiyangarpet	11.121	78.450
+Thathampalayam	11.027	78.014
+Thathampatti	11.237	78.212
+Thathampatti	11.668	78.202
+Thathancombai	11.305	78.304
+Thathanur	11.686	78.241
+Thathathiripuram	11.350	78.118
+Thathipalayam	11.165	78.091
+Thattankuttai	11.192	78.099
+Thattankuttai	11.431	78.185
+Thattarapalayam	11.250	78.063
+Thavalapatty	11.504	78.557
+Thavuttupalayam	11.090	78.004
+The Lake	11.784	78.210
+Thedavur	11.494	78.697
+Theerthampalayam	11.089	78.116
+Theerthampalayam Salai	11.084	78.119
+Thegavaipatty	11.319	78.378
+Thekambattu	11.840	78.670
+Thenankuttupatty	11.267	78.374
+Thendurpatty	11.312	78.414
+Thengalpalayam	11.500	78.165
+Thennamarathu palayam	11.417	78.054
+Thennankudi palayam	11.613	78.589
+Thennankudi palayam AD colony	11.615	78.589
+Thennarasur	11.008	78.978
+Thenur	11.089	78.715
+Thenurpatti colony	11.346	78.388
+Thenurpatty	11.344	78.384
+Theppakulakadu	11.460	78.434
+Therani	11.104	78.869
+Therkathiyankadu	11.889	78.102
+Therkku Seethapatti	11.078	78.153
+Therkku kottam	11.116	78.422
+Therkkukadu	11.442	78.037
+Therkkupati	11.437	78.183
+Therkkuthottam	11.294	78.085
+Therku Kadu	11.661	78.300
+Therku Kottai	11.341	78.217
+Therku Valavu	11.286	78.068
+Therkumadavi	11.161	78.937
+Therkupudur	11.484	78.231
+Thermuttikattuvalavu	11.862	78.077
+Thethu Kadu	11.789	78.352
+Thethukadu	11.352	78.248
+Thevaiur	11.329	78.934
+Thevattikattupatty	11.331	78.416
+Thevvaipatty	11.352	78.216
+Thillainagar	11.385	78.082
+Thillaipuram	11.217	78.164
+Thimmanaickenpatty	11.586	78.462
+Thimmipalayam	11.455	78.026
+Thindamangalam	11.225	78.079
+Thindamangalam pudur	11.217	78.074
+Thindurpatti	11.291	78.342
+Thingal Sandai	11.666	78.270
+Thinnappatty	11.815	78.096
+Thippakanpatti	11.304	78.157
+Thippireddiyur	11.862	78.042
+Thipramadevi	11.136	78.240
+Thipramadevi Agaragaram	11.133	78.239
+Thirukudalpatty	11.326	78.414
+Thirumalaigiri	11.654	78.076
+Thirumalaipatty	11.335	78.222
+Thiruneellakandapuram	11.400	78.019
+Thirupeir	11.260	78.801
+Thiruthalaiyur South	11.029	78.544
+Thiruvakavundanur	11.667	78.123
+Thiruvaladurai	11.419	78.942
+Thiruvalakkuruchi	11.105	78.845
+Thiruvalluvar Colony	11.225	78.162
+Thiruvalluvar Nagar	11.290	78.064
+Thiruvekatapuram	11.467	78.031
+Thiruvetriyur	11.028	78.555
+Thittakiraipatty	11.232	78.348
+Thoganatham	11.207	78.200
+Thokkathampalayam	11.222	78.115
+Tholur	11.142	78.131
+Thonamedu	11.445	78.151
+Thondamandurai	11.361	78.755
+Thondapady	11.353	78.841
+Thondipatty	11.340	78.072
+Thondipatty Pudur	11.341	78.073
+Thondippatti	11.340	78.072
+Thoosur	11.200	78.229
+Thoppapatty	11.429	78.246
+Thoppupatty	11.395	78.223
+Thoppur	11.099	78.151
+Thoppur	11.349	78.216
+Thorattikadu	11.385	78.016
+Thotiyapatti	11.095	78.726
+Thottakkorpatty	11.369	78.147
+Thottamudaiyampatty	11.169	78.332
+Thottathuvalavu	11.386	78.341
+Thottiampatti	11.442	78.199
+Thottikadu	11.384	78.309
+Thottipalayam	11.243	78.047
+Thottipalayam	11.379	78.125
+Thottipatti	11.038	78.179
+Thottipatti	11.151	78.188
+Thottipatti	11.194	78.119
+Thottipatty	11.376	78.183
+Thottivalasu	11.525	78.163
+Thottiyantheru	11.220	78.042
+Thottiyanur	11.869	78.054
+Thottiyapatty	11.450	78.077
+Thottiyapatty Arunthathiyar Street	11.447	78.079
+Thottiyar Street	11.238	78.256
+Thulasimaniyur	11.695	78.223
+Thulukkanur	11.601	78.626
+Thumbal	11.780	78.518
+Thumbalam	11.030	78.430
+Thumbalpatty	11.448	78.437
+Thummankurichi	11.233	78.113
+Thundukattur	11.363	78.026
+Thunduperumalpalayam	11.023	78.024
+Thuraiyur	11.152	78.596
+Thuthikulam	11.316	78.236
+Thuthipalayam	11.290	78.048
+Thuvarapalayam	11.046	78.087
+Thuvarapallam	11.344	78.383
+Tidavur	11.494	78.697
+Timmanandal	11.889	78.953
+Timmanayakkanpudur	11.036	78.247
+Timmanur Nadu	11.241	78.346
+Timmapuram	11.654	78.837
+Timminayakkampatti	11.587	78.444
+Timmipalaiyam	11.455	78.025
+Tindamangalam	11.225	78.080
+Tindamangalam	11.746	78.013
+Tindur	11.311	78.415
+Tinnampatti	11.817	78.093
+Tinnanur	11.050	78.638
+Tinnanur	11.237	78.338
+Tippampatti	11.568	78.201
+Tipparamahadevi	11.136	78.240
+Tiranipalaiyam	11.089	78.878
+Tiranur	11.625	78.138
+Tirukkanagur	11.805	78.913
+Tirumala Namasamudram	11.645	78.505
+Tirumalagiri	11.655	78.076
+Tirumalainamasamudram	11.101	78.021
+Tirumalaippatti	11.354	78.220
+Tirumanimukta Nadi	11.605	78.999
+Tirumanimuttar Nadi	11.088	78.042
+Tirumanur	11.577	78.333
+Tirupatikavundanur	11.679	78.083
+Tiruppattur	11.037	78.772
+Tiruppayyarnattam	11.259	78.800
+Tiruppulinadu	11.353	78.375
+Tiruttalaiyur	11.037	78.546
+Tiruvakavundanur	11.666	78.121
+Tiruvalakkurichchi	11.105	78.845
+Tiruvalandurai	11.419	78.942
+Tiruvengadapuram	11.020	78.329
+Tiruvenkatapuram	11.020	78.329
+Tittachcheri	11.437	78.762
+Tittakkarai	11.226	78.337
+Tittampalaiyam	11.089	78.114
+Tivettippatti	11.331	78.416
+Tokkattampalaiyam	11.222	78.115
+Tolekkunnu	11.398	78.347
+Tolnur	11.966	78.390
+Toltukki	11.958	78.516
+Toludur	11.410	78.995
+Toluprpatti	11.024	78.313
+Tolur	11.693	78.060
+Tolur Karadu	11.161	78.140
+Tolurpatti	11.025	78.314
+Toluvantangal	11.941	78.972
+Tombaranattam	11.908	78.904
+Tondamandurai	11.361	78.755
+Tondappadi	11.352	78.841
+Tongalutu	11.892	78.435
+Tonganur	11.927	78.344
+Tonur	11.266	78.681
+Toppappatti	11.428	78.246
+Toppatti	11.395	78.223
+Toppur	11.100	78.151
+Toppur	11.680	78.009
+Toppur	11.940	78.057
+Toppur Ghat	11.976	78.054
+Torangur	11.689	78.681
+Tottakkurichchi	11.071	78.031
+Tottakkurpatti	11.368	78.148
+Tottappadi	11.602	78.885
+Tottikkadu	11.384	78.310
+Tottipalaiyam	11.378	78.123
+Tottipatti	11.450	78.077
+Tottivappatti	11.002	78.296
+Tottiyam	11.688	78.891
+Tottiyanur	11.799	78.091
+Tottiyanur	11.858	78.055
+Tottiyapalaiyampatti	11.242	78.047
+Tottiyapatti	11.037	78.179
+Tottiyapatti	11.095	78.726
+Tottiyapatti	11.194	78.119
+Tottiyavalasai	11.525	78.163
+Tottutorai	11.824	78.604
+Tukkiyampalaiyam	11.680	78.399
+Tulaiyanattam	11.049	78.494
+Tulukkanur	11.601	78.627
+Tumbai	11.905	78.782
+Tumbal	11.780	78.519
+Tumbal River	11.759	78.497
+Tumbalam	11.030	78.430
+Tumbalpatti	11.448	78.437
+Tumbalpatti	11.578	78.261
+Tumbarappatti	11.979	78.807
+Tumbatulipatti	11.640	78.055
+Tumbippadi	11.808	78.078
+Tummangurichchi	11.232	78.111
+Tunduperumapalaiyam	11.023	78.024
+Tuppanur	11.839	78.008
+Turaimangalam	11.229	78.890
+Turaiyur	11.150	78.599
+Turaiyur Puduppatti	11.032	78.561
+Turinjipatti	11.971	78.269
+Turinjippatti	11.971	78.268
+Turur	11.861	78.797
+Turuttippalaiyam	11.291	78.048
+Tusur	11.200	78.229
+Tuttikulam	11.316	78.237
+Tuvaraipalaiyam	11.046	78.087
+Tuvaraippallam	11.344	78.383
+Twins Peak	11.777	78.238
+Tyagampatti	11.746	78.116
+Tyaganur	11.559	78.781
+Tyagarajapuram	11.902	78.904
+Udaiyarpalaiyam	11.572	78.371
+Udayakulampudur	11.056	78.285
+Udayanur	11.238	78.200
+Udayapatti	11.665	78.212
+Udayar Palayam	11.573	78.371
+Udayarappan Karadu	11.721	78.258
+Udayarpalayam	11.510	78.349
+Uddandampatti	11.157	78.466
+Udumbiam	11.432	78.758
+Udumbiyam	11.430	78.760
+Ukkalur	11.090	78.876
+Ulamedu	11.355	78.175
+Ulavukattuvalavu	11.352	78.397
+Ulipuram	11.469	78.459
+Ulipurampudur	11.477	78.434
+Ulkombai	11.848	78.157
+Ullur	11.063	78.573
+Ulparuppu	11.393	78.304
+Uluparappu	11.392	78.303
+Umaiyampatti	11.497	78.017
+Umaiyapuram	11.631	78.467
+Umallangadu	11.393	78.324
+Umayampatti	11.942	78.075
+Umayanpatti	11.498	78.017
+Umbalikkampatti	11.903	78.111
+Umblickampatty	11.902	78.110
+Umblickampatty Kombai	11.908	78.129
+Unankalpatti	11.094	78.183
+Unankovilpatti	11.094	78.172
+Unantangal	11.451	78.381
+Unanthangal	11.447	78.385
+Unathur	11.665	78.789
+Unattur	11.665	78.789
+Unjapalayam	11.123	78.050
+Unjapalayam	11.347	78.123
+Unjappalaiyam	11.123	78.050
+Unniyur	11.002	78.176
+Uppar River	11.759	78.496
+Upparapatti	11.933	78.037
+Upparappatti	11.933	78.037
+Uppathupallam	11.023	78.293
+Uppiliyapuram	11.264	78.514
+Uppliyapuram	11.264	78.514
+Uppodipudur	11.460	78.480
+Uppupattipudur	11.170	78.028
+Uppur	11.727	78.650
+Urakkarai	11.135	78.418
+Urambu	11.524	78.381
+Urandivalasu	11.559	78.471
+Urangani	11.914	78.905
+Uraparam	11.398	78.309
+Urkalingam	11.289	78.380
+Urmudi	11.214	78.325
+Urpuram	11.311	78.318
+Urudaiyampatti	11.155	78.459
+Urukavundanur	11.865	78.018
+Uthamacholapuram	11.613	78.104
+Uthigapalayam	11.251	78.010
+Uthirakidikaval	11.345	78.257
+Uthumedu	11.688	78.540
+Uthupulikadu	11.540	78.383
+Uthuvari	11.103	78.245
+Uttakkadu	11.763	78.684
+Uttamacholapuram	11.614	78.104
+Uttangarai	11.610	78.431
+Uttattur	11.073	78.856
+Uttipalaiyam	11.251	78.010
+VIP Nagar	11.461	78.172
+VRRS puram	11.320	78.895
+Vaaikkal Pattarai	11.670	78.184
+Vachchatti	11.966	78.471
+Vada Settiyandal	11.868	78.939
+Vada Siruvallur	11.885	78.934
+Vadagur	11.815	78.751
+Vadagurpatty	11.240	78.318
+Vadakarampundi	11.447	78.930
+Vadakkadu	11.405	78.313
+Vadakkalapudhur	11.168	78.173
+Vadakkalapudur	11.167	78.173
+Vadakkamandal	11.774	78.865
+Vadakkanandal	11.774	78.867
+Vadakkanandal	11.782	78.835
+Vadakkemedu	11.140	78.327
+Vadakku Nalliyampatti	11.025	78.553
+Vadakku Turuppatti	11.741	78.705
+Vadakkukadu	11.468	78.044
+Vadakkumadevi	11.293	78.875
+Vadakkumedu	11.181	78.217
+Vadakkupalaiyam	11.323	78.043
+Vadakkupatti	11.248	78.077
+Vadakkuppatti	11.198	78.500
+Vadakkur	11.238	78.327
+Vadakkus Seethapatti	11.087	78.157
+Vadakkusalai	11.345	78.003
+Vadakkutheerthampalayam	11.091	78.114
+Vadakkuvallipalaiyam	11.041	78.050
+Vadakkuveli	11.084	78.548
+Vadakumarai	11.564	78.716
+Vadakuttampatti	11.639	78.429
+Vadamalaippatti	11.139	78.472
+Vadampattu	11.726	78.225
+Vadapadi	11.539	78.937
+Vadavathur	11.099	78.285
+Vadavattur	11.099	78.285
+Vadivelpalaiyam	11.061	78.015
+Vadugam	11.491	78.247
+Vadugampalayam	11.526	78.094
+Vadugapalayam	11.323	78.043
+Vadugapatti	11.018	78.171
+Vadugapatti	11.257	78.232
+Vadugapattipudur	11.010	78.063
+Vadugapatty	11.118	78.245
+Vadugappatti	11.008	78.055
+Vadugappatti	11.018	78.171
+Vadugappatti	11.118	78.246
+Vadugappatti	11.258	78.232
+Vadugappatti	11.913	78.534
+Vadugar street	11.073	78.079
+Vadugatteruvu	11.073	78.079
+Vagurampatti	11.182	78.179
+Vagurampatty	11.182	78.179
+Vaiayappamalai pudur	11.418	78.075
+Vaidiyakavundanpudur	11.661	78.447
+Vaidyanathapuram	11.132	78.290
+Vaidyanathapuram	11.437	78.970
+Vaidyanathapuram	11.623	78.630
+Vaikala karai	11.648	78.558
+Vaikkarai	11.150	78.537
+Vairapalikadu	11.496	78.301
+Vairaperumalpatti	11.240	78.450
+Vairichettipalaiyam	11.288	78.489
+Vaithathanur	11.737	78.263
+Vaithiyanatha Puram	11.623	78.630
+Vaiyalampadi	11.828	78.778
+Vaiyanaickanur	11.378	78.135
+Vaiyappamalai	11.415	78.081
+Vaiyapuri Combai	11.904	78.134
+Valacombi	11.410	78.458
+Valagapattu	11.845	78.678
+Valaiyakkaranpudur	11.040	78.024
+Valaiyamadevi	11.571	78.648
+Valaiyambattu	11.854	78.968
+Valaiyappatti	11.124	78.229
+Valaiyappatti	11.272	78.491
+Valaiyeduppu	11.080	78.477
+Valaiyur	11.019	78.717
+Valaiyur	11.069	78.780
+Valaiyur	11.308	78.722
+Valaiyur South	11.013	78.717
+Valakkadu	11.387	78.304
+Valakkaranur	11.710	78.225
+Valakkombai	11.410	78.458
+Valakkudi	11.384	78.448
+Valakkuli	11.939	78.814
+Valakuttappatti	11.547	78.117
+Valappurnadu	11.272	78.403
+Valasaikallippatti	11.453	78.641
+Valasaivalavu	11.813	78.671
+Valasaiyur	11.703	78.252
+Valasakkal	11.453	78.641
+Valasiramani	11.125	78.358
+Valaukuparai	11.080	78.309
+Valavandi	11.022	78.491
+Valavandi	11.805	78.264
+Valavandinadu	11.285	78.353
+Valavanthi combai	11.325	78.316
+Valavanthinadu	11.277	78.357
+Valayakaranur	11.706	78.218
+Valayamadevi	11.572	78.648
+Valayapatti	11.125	78.228
+Valayapatti	11.410	78.268
+Valetottam	11.981	78.547
+Valikandapuram	11.318	78.919
+Valkadu	11.312	78.306
+Valkaradu	11.567	78.626
+Valkuli	11.386	78.405
+Vallapuram	11.305	78.905
+Valley View	11.892	78.238
+Vallianaipatty	11.374	78.206
+Valliapampatti	11.158	78.103
+Vallimarudam	11.508	78.945
+Vallipalaiyam	11.037	78.048
+Vallipuram	11.207	78.126
+Valliyappampalaiyam	11.037	78.087
+Valliyappampalayam	11.037	78.086
+Valliyappampatti Pudur	11.157	78.107
+Valliyur kottai	11.918	78.023
+Valluvarnagar	11.128	78.286
+Valvakki	11.759	78.044
+Valvelputtur	11.094	78.238
+Van Nad	11.296	78.690
+Vanakkarampudur	11.365	78.154
+Vanakkaranpudur	11.366	78.154
+Vanapuram	11.514	78.557
+Vanarampatty	11.286	78.170
+Vanavaram	11.514	78.557
+Vanavaratti	11.653	78.988
+Vandagappadi	11.733	78.680
+Vandalappadi	11.220	78.351
+Vandinatham	11.416	78.008
+Vandinattam	11.416	78.007
+Vangal	11.040	78.117
+Vangal Agraharam	11.044	78.124
+Vangal Pazhaiyur	11.044	78.118
+Vaniyambadi	11.556	78.093
+Vaniyandal	11.783	78.984
+Vanjikkuli	11.956	78.807
+Vannamparai	11.334	78.216
+Vannanjur	11.765	78.946
+Vannankaradu	11.495	78.053
+Vannarampoondi	11.404	78.927
+Vannarampoondi colony	11.416	78.925
+Vannarampundi	11.404	78.928
+Vannathurai	11.280	78.398
+Vannatturai	11.281	78.401
+Varadagoundanur	11.860	78.145
+Varadakavundanur	11.860	78.145
+Varadakavundanur	11.862	78.361
+Varadappanur	11.634	78.971
+Varadarajapuram	11.068	78.723
+Varadarajapuram	11.130	78.323
+Varadarajapuram	11.198	78.647
+Varagampadi	11.643	78.221
+Varagupady	11.156	78.902
+Varaguppadi	11.156	78.902
+Varagur	11.148	78.347
+Varagur	11.632	78.769
+Varagur	11.899	78.957
+Varakuppai	11.021	78.926
+Varam	11.712	78.658
+Varapalayam	11.207	78.061
+Varappalaiyam	11.056	78.073
+Varappalaiyam	11.208	78.061
+Varateri Kadu	11.679	78.251
+Varatharajapuram	11.130	78.322
+Vargaur	11.145	78.348
+Varumbali	11.642	78.219
+Varuthampatti	11.287	78.217
+Vasalur	11.258	78.318
+Vasalurpatty	11.258	78.318
+Vasantapuram	11.178	78.186
+Vasanthapuram	11.179	78.186
+Vasikkavundanur	11.974	78.285
+Vathiyur	11.851	78.146
+Vattakavundanpudur	11.061	78.206
+Vattakkadu	11.329	78.088
+Vattateruvu	11.697	78.166
+Vattavardana	11.982	78.409
+Vattiyur	11.854	78.144
+Vavelputhur	11.094	78.237
+Vayakadu	11.680	78.232
+Vaylaur	11.140	78.391
+Vayyanayakkanur	11.384	78.131
+Vazhapadi	11.656	78.402
+Vazhuthu	11.779	78.401
+Vedakuttampatti	11.652	78.087
+Vedambiyam	11.420	78.592
+Vedapatti	11.710	78.218
+Vedappatti	11.562	78.231
+Vedikkaranteruvu	11.592	78.127
+Veemanur	11.691	78.222
+Veerachiyur	11.892	78.201
+Veeraganur	11.476	78.738
+Veeraganurpatty	11.221	78.307
+Veeraiyankadu	11.449	78.080
+Veerakaranpudur	11.367	78.202
+Veerampatty	11.389	78.213
+Veeranam	11.685	78.215
+Veerapandi	11.588	78.077
+Veeripalayam	11.170	78.201
+Veeriyan Thanda	11.971	78.191
+Veesanam	11.244	78.196
+Veesareddiyur	11.846	78.009
+Veetuvampalayam	11.210	78.084
+Velagapattu	11.845	78.678
+Velagoundampalayam	11.385	78.170
+Velagoundampalayam	11.590	78.008
+Velagoundampatti	11.288	78.068
+Velakavundanpalaiyam	11.396	78.169
+Velakavundanpatti	11.288	78.068
+Velakavundanpatti	11.431	78.016
+Velampalaiyam	11.435	78.235
+Velampalayam	11.434	78.235
+Velampatti	11.163	78.382
+Velampatti	11.207	78.442
+Velampatti	11.700	78.731
+Velampatti	11.745	78.324
+Velampatti	11.767	78.626
+Velampatti	11.945	78.542
+Velanampalayam	11.431	78.016
+Velanelli	11.921	78.836
+Velangutu Malai	11.868	78.441
+Velankuttai	11.482	78.335
+Velanur	11.874	78.603
+Velanur	11.999	78.685
+Velappan koil	11.549	78.008
+Velaraikadu	11.392	78.315
+Velarikkadu	11.370	78.577
+Velarikkadu	11.388	78.314
+Velarikkadu	11.876	78.759
+Velayudampalaiyam	11.043	78.111
+Velayudampalaiyam	11.076	78.002
+Velayudampalaiyam	11.095	78.536
+Velayudhampalaiyam	11.095	78.537
+Velayuthampalayam	11.070	78.002
+Velikadu	11.383	78.448
+Velimadurai	11.975	78.539
+Veliyanur	11.049	78.578
+Vellaichittai Malai	11.702	78.832
+Vellaikarattuppatti	11.259	78.029
+Vellaikavundantirur	11.662	78.110
+Vellaikkadu	11.857	78.251
+Vellaikkal Kuttu	11.838	78.442
+Vellaikkal Malai	11.853	78.466
+Vellaiyampalaiyam	11.223	78.014
+Vellaiyankaradu	11.539	78.142
+Vellaiyur	11.481	78.776
+Vellakalmedu	11.287	78.751
+Vellakkadai	11.846	78.237
+Vellakkalpatti	11.053	78.703
+Vellakkalpatti	11.223	78.008
+Vellakkalpatti	11.260	78.029
+Vellakkalpatti	11.470	78.264
+Vellakkalpatty	11.223	78.008
+Vellakkalpatty	11.703	78.103
+Vellakkattuvalavu	11.810	78.610
+Vellakkuli	11.331	78.393
+Vellakulipatty	11.331	78.393
+Vellalagundam	11.629	78.328
+Vellalakundam	11.628	78.328
+Vellalapatti	11.030	78.469
+Vellalapatti	11.406	78.264
+Vellalapatti Pudur	11.351	78.482
+Vellalapatty	11.331	78.119
+Vellalappatti	11.030	78.469
+Vellalappatti	11.071	78.207
+Vellalappatti	11.133	78.364
+Vellalappatti	11.140	78.019
+Vellalappatti	11.331	78.119
+Vellalappatti	11.373	78.155
+Vellalappatti	11.726	78.453
+Vellalappatti	11.750	78.103
+Vellalappatti	11.928	78.034
+Vellalateruvu	11.637	78.128
+Vellamuthur	11.210	78.874
+Vellanur	11.207	78.816
+Vellapillaiyar Koil	11.509	78.100
+Vellappampatti	11.928	78.033
+Vellar	11.818	78.694
+Vellarikkadu	11.226	78.359
+Vellekavundanpalaiyam	11.596	78.036
+Vellimalai	11.800	78.711
+Velliyampatti	11.768	78.655
+Velliyampatty	11.709	78.278
+Velliyanur Keelakottam	11.050	78.589
+Vellur	11.187	78.788
+Velluvadi	11.470	78.909
+Velluvadi colony	11.460	78.907
+Velrarikadu	11.369	78.578
+Velur	11.108	78.001
+Velur	11.187	78.788
+Velur	11.817	78.180
+Vemanur	11.690	78.222
+Vembadithalam	11.567	78.011
+Vemmanampali	11.389	78.405
+Vempagoundampudur	11.549	78.429
+Venbavur	11.388	78.830
+Vendalapadi	11.220	78.359
+Vendur	11.901	78.761
+Vengadattanur	11.210	78.638
+Vengadu	11.884	78.735
+Vengaimandalam	11.001	78.577
+Vengaiyappatti	11.287	78.584
+Vengakurichchi	11.801	78.631
+Vengalam	11.373	78.781
+Vengalur	11.958	78.726
+Vengamettu Pudur	11.193	78.033
+Vengamudi	11.324	78.576
+Venganur	11.396	78.780
+Venganur	11.775	78.079
+Vengayapalayam	11.450	78.232
+Vengayapalayam Hr Colony	11.450	78.236
+Vengayappalaiyam	11.451	78.232
+Vengayappatti	11.016	78.327
+Venkadasamuthiram	11.928	78.349
+Venkamudi	11.324	78.575
+Venkatachalapuram	11.043	78.568
+Venkatachalapuram	11.254	78.522
+Venkatammalsamudram	11.202	78.509
+Venkatampettai	11.779	78.889
+Venkatasamudram	11.928	78.349
+Venkatesapuram	11.153	78.580
+Venkateshapuram	11.153	78.580
+Venmaninagar	11.115	78.357
+Vennandur	11.515	78.091
+Veppadi	11.382	78.645
+Veppadi	11.891	78.215
+Veppady	11.382	78.646
+Veppady palakadu	11.398	78.654
+Veppalai Muddampatti	11.973	78.172
+Veppamarathur	11.289	78.093
+Veppamarattur	11.284	78.091
+Veppamaruttuppatti	11.752	78.038
+Veppampatti	11.361	78.087
+Veppampattipudur	11.362	78.088
+Veppampundi	11.532	78.774
+Veppanatham Pudur	11.201	78.186
+Veppanattam	11.649	78.770
+Veppankadu	11.223	78.102
+Veppantattai	11.340	78.823
+Veppanthattai	11.340	78.822
+Veppila Kuttai	11.563	78.448
+Veppilaikuttai	11.564	78.448
+Veppilaippatti	11.583	78.349
+Vettaiyakavundanpudur	11.195	78.174
+Vettakavundanpudur	11.059	78.199
+Vettalaikavundanur	11.745	78.076
+Vettambadi	11.233	78.204
+Vettampadi	11.232	78.204
+Vettayagoundampudur	11.195	78.174
+Vettukadu	11.350	78.255
+Vettukkadu	11.349	78.256
+Vettukkattuppudur	11.121	78.012
+Vettuvalmadu	11.341	78.690
+Vettuvampalaiyam	11.101	78.088
+Vettuvampalaiyam	11.210	78.084
+Vettuvampalayam	11.101	78.088
+Vignesh Nagar	11.472	78.156
+Vijayagopalapuram	11.163	78.856
+Vijayanagaram	11.970	78.235
+Vijayapuram	11.353	78.736
+Vijayarangashanmugasundarapuram	11.320	78.895
+Vijiyapuram	11.459	78.556
+Vilambar	11.696	78.981
+Vilampatty	11.745	78.324
+Vilampatty Colony	11.743	78.322
+Vilamputtur	11.210	78.874
+Vilankadu	11.338	78.287
+Vilaripalaiyam	11.599	78.411
+Villaisaliyur	11.270	78.172
+Villipalaiyam	11.189	78.040
+Villipalayam	11.189	78.039
+Villitti	11.935	78.732
+Villiyappanpatti	11.157	78.107
+Vilvanur	11.748	78.490
+Vimanayakkanur	11.164	78.238
+Vinaitheerthapuram	11.321	78.177
+Vinaitirttapuram	11.660	78.921
+Virabhayankaram	11.539	78.873
+Virabommanpatti	11.389	78.213
+Viraganur	11.476	78.736
+Viraganurpatti	11.221	78.307
+Virakvundanur	11.643	78.493
+Viralikkadu	11.232	78.348
+Viralipattipalaiyur	11.126	78.726
+Viralipattipudur	11.131	78.735
+Viralipatty	11.114	78.272
+Viramachampatti	11.120	78.531
+Viramachchampatti	11.120	78.540
+Viranam	11.687	78.214
+Virapandi	11.576	78.073
+Virasamipudur	11.595	78.150
+Viriyur	11.876	78.964
+Visalakshiammalsamudram	11.155	78.512
+Visalakshiyammalsamudram	11.155	78.513
+Visalakshiyammalsamudram	11.249	78.484
+Visanam	11.244	78.196
+Visareddiyur	11.843	78.008
+Visuvakudi	11.332	78.784
+Viswakudi	11.331	78.781
+Vittamanaickenpatty	11.258	78.197
+Vittappanayakkanpatti	11.258	78.197
+Vizhuthupatti	11.955	78.337
+Wearers Colony	11.109	78.443
+West Kattur	11.411	78.136
+West Malayala Street	11.494	78.311
+West Palapatty	11.298	78.174
+West Pananthoppu	11.630	78.555
+Westvalasu	11.527	78.145
+Yeraiyursamudram	11.207	78.890
+Yercaud	11.785	78.208
+Yercaud Hills	11.788	78.240
+Yerrakottai	11.983	78.189
+chinna melur	11.080	78.377
+ettigoundanpudur	11.287	78.169
+kadambalampatti	11.305	78.420
+karadipatty	11.317	78.126
+karidayur view point	11.839	78.190
+keeraiyur	11.030	78.122
+kummanaickanur	11.357	78.211
+kuravar colony	11.480	78.676
+pillaiyarmathi	11.405	78.450
+poyyerimedu	11.408	78.036
+poyyeripalayam	11.266	78.067
+pulavarpalayam AR	11.193	78.106
+salakkadu	11.158	78.458
+selliyayeepalayam	11.443	78.246
+sithali	11.255	78.975
+sivajiNagar	11.234	78.180
+siviyampalayam AR Colony	11.229	78.215
+thottiyamandai	11.542	78.167

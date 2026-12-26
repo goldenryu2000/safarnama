@@ -1,0 +1,218 @@
+Aliabad Pari	35.019	76.131
+Ameerabad	35.000	76.519
+Amin braq BC	35.385	76.445
+Angelus	35.849	76.491
+Azeemabad	35.041	76.067
+Balagrong	35.285	76.397
+Balghar	35.237	76.187
+Baltoro Kangri	35.646	76.666
+Baltoro Kangri II	35.638	76.672
+Baltoro Kangri III	35.632	76.681
+Baltoro Kangri IV	35.633	76.678
+Baltoro Kangri V	35.631	76.693
+Barah Broq k2 view point	35.121	76.228
+Barah Valley	35.194	76.286
+Barah waterfall	35.190	76.277
+Beatrice	35.507	76.523
+Beautiful flower blossom	35.213	76.262
+Biale Kangri	35.802	76.238
+Biarchedi	35.689	76.398
+Bilafond La	35.392	76.949
+Bondit Peak	35.340	76.273
+Brakk Na Brakk	35.333	76.468
+Brakk Truc	35.335	76.489
+Braqhor	35.204	76.581
+Broad Peak	35.814	76.566
+Broad Peak Central	35.820	76.567
+Broad Peak North	35.832	76.556
+Broq	35.418	76.076
+Broqpa	35.339	76.140
+Burnag Kangri	35.859	76.833
+Changmah	35.429	76.482
+Chaqchan Mosque	35.156	76.330
+Charkun	35.084	76.968
+Choghu Gurding	35.170	76.079
+Chogolisa	35.613	76.574
+Chongtar Kangri	35.917	76.428
+Choricho	35.729	76.089
+Chuchuri	35.069	76.966
+Chulung	35.114	76.885
+Chulung La	35.020	76.991
+Chumik Kangri	35.209	76.989
+Chundo	35.317	76.151
+Concordia	35.742	76.512
+Crystal lake Sogha	35.208	76.294
+Daghoni	35.247	76.198
+Daltar	35.360	76.129
+Dawo	35.055	76.503
+Drifika Peak	35.426	76.458
+Dumsum	35.205	76.593
+Dunsa	35.411	76.088
+Durbin Kangri I	35.996	76.767
+Gagorig	35.320	76.150
+Gamba Brodas	35.278	76.177
+Gamba Khani	35.142	76.697
+Gamba Pari	35.020	76.129
+Gasherbrum I	35.725	76.698
+Gasherbrum I South	35.702	76.692
+Gasherbrum II	35.758	76.653
+Gasherbrum II East	35.755	76.668
+Gasherbrum III	35.760	76.642
+Gasherbrum IV	35.762	76.616
+Gasherbrum V	35.730	76.614
+Gasherbrum VI	35.709	76.632
+Gasherbrum VII	35.739	76.601
+Gengma Brodas	35.288	76.172
+Ghagulu	35.141	76.754
+Gharbochong village	35.147	76.326
+Gharkun	35.077	76.972
+Ghawari	35.183	76.057
+Ghazi Thang	35.151	76.466
+Ghent Kangri	35.518	76.800
+Ghent Kangri 2	35.528	76.809
+Ghorkun Pari	35.023	76.137
+Ghowari	35.175	76.090
+Ghursay	35.219	76.422
+Gintha Ghowari	35.178	76.106
+Gohori	35.090	76.015
+Goma	35.149	76.791
+Goma Ghulti	35.149	76.796
+Gomba Baltaro	35.344	76.135
+Gondogoro Pass	35.653	76.476
+Gondogoro Ri	35.672	76.405
+Great Spires	35.688	76.111
+Great Trango Tower	35.757	76.201
+Great Trango Tower NE	35.759	76.202
+Gulshan-e-Kabir	35.194	76.529
+Gyari	35.229	76.855
+Gyong	35.157	76.959
+Haldi	35.252	76.420
+Haldi Cones	35.271	76.430
+Harangus	35.316	76.153
+Harikon	35.218	76.116
+Heldi	35.137	76.704
+Hilal Abad	35.091	76.041
+Hilalabad Valley	35.093	76.039
+Honboro Peak	35.443	76.212
+Humbrok	35.456	76.335
+Hushe	35.450	76.358
+Ilford Peak	35.345	76.490
+Iski	35.144	76.758
+Kaberi Kangri	35.592	76.605
+Kachordas Kuro	35.187	76.088
+Kamango	35.048	76.070
+Kanchinokla	35.244	76.315
+Kanday	35.387	76.369
+Kapura Peak	35.430	76.511
+Karmanding	35.289	76.702
+Kezhen Peak	35.926	76.174
+Khaney	35.326	76.380
+Khani	35.141	76.700
+Khansar Kuro	35.190	76.069
+Khaplu	35.163	76.344
+Khar	35.155	76.436
+Kharfaq	35.191	76.182
+Kharko Garbong	35.237	76.244
+Kharokha	35.251	76.214
+Khasho	35.271	76.175
+Khashogun	35.263	76.176
+Khasholing	35.396	76.096
+Khasomic	35.377	76.121
+Khasormik	35.404	76.095
+Khorkondo	35.303	76.745
+Khoro	35.251	76.180
+Khumil Gri	35.642	76.546
+Kondus	35.265	76.671
+Konith	35.147	76.681
+Krabathung	35.255	76.178
+Kruksum East	35.823	76.193
+Kruksum North	35.821	76.171
+Kruksum South	35.812	76.167
+Kunis	35.208	76.126
+Kuro	35.184	76.078
+Lachat	35.263	76.639
+Laila Peak	35.591	76.412
+Link Sar	35.448	76.600
+Lobsang Spire	35.770	76.288
+Lodas	35.358	76.129
+Louton	35.069	76.053
+Lunkha	35.095	76.469
+Machulo	35.242	76.398
+Machulo La pass (4300m)	35.271	76.344
+Madhupur	35.091	76.009
+Malbroq	35.076	76.092
+Mandik	35.143	76.687
+Mandu Kangri	35.648	76.277
+Marble Peak	35.774	76.486
+Marzigone	35.293	76.388
+Masherbrum	35.643	76.308
+Masherbrum (K1) Viewpoint	35.155	76.415
+Mingulo broq	35.377	76.422
+Mitre Peak	35.726	76.498
+Moses Peak	35.074	76.214
+Moses peak k2 view point	35.164	76.268
+Mt Hardinge	35.633	76.790
+Murkun	35.029	76.114
+Mustagh	35.840	76.251
+Muztagh Tower	35.828	76.360
+Nakpo Kangri	35.805	76.649
+Namika	35.465	76.458
+Naram	35.296	76.887
+Nayser Brakk	35.497	76.496
+Negrotto Pass	35.862	76.503
+Old wooden bridge and modern car bridge	35.148	76.325
+Paiju Peak	35.715	76.117
+Palit	35.138	76.698
+Parangus	35.303	76.164
+Pari	35.024	76.128
+Praqpa Kangri	35.830	76.434
+Raisha	35.183	76.438
+SKP Iqbal Home	35.387	76.369
+Saith	35.140	76.724
+Saling	35.189	76.371
+Saltoro Kangri	35.400	76.847
+Saltoro Kangri II	35.406	76.847
+Seeno	35.203	76.499
+Shah Sultan	35.415	76.086
+Sherpi Kangri	35.472	76.784
+Shipton Spire	35.762	76.103
+Sia Kangri	35.663	76.761
+Sia La	35.581	76.791
+Silver Throne	35.580	76.777
+Singhi Kangri	35.599	76.983
+Skil Brum	35.853	76.427
+Skyang Kangri	35.924	76.565
+Snow Dome	35.613	76.598
+Sogha	35.186	76.325
+Surmo	35.153	76.444
+Taghari	35.325	76.153
+Talis	35.266	76.391
+Tarkari	35.158	76.435
+Thagus	35.214	76.464
+Thallay	35.310	76.157
+Thanda Parbat	35.425	76.508
+Thanna	35.248	76.221
+The Hawk	35.548	76.868
+Tholdi	35.211	76.478
+Thoqsikhar mosque and viewpoint	35.151	76.330
+Tolti	35.028	76.093
+Trango Castle	35.745	76.208
+Trango II	35.778	76.181
+Trango Monk	35.767	76.184
+Trango Pulpit	35.757	76.205
+Trango Ri	35.785	76.176
+Trango Tower	35.771	76.191
+Tranzong	35.249	76.226
+Twins	35.737	76.583
+Uli Biaho Tower	35.741	76.148
+Urdok I	35.705	76.729
+Urdok II	35.688	76.746
+Urdok III	35.682	76.758
+View of Haldi cones	35.169	76.347
+West Muztagh pass	35.853	76.142
+Yarkhore	35.323	76.154
+Youchung	35.159	76.403
+Yougu village colorful houses	35.185	76.159
+Yugo	35.185	76.159
+Yulskill	35.240	76.243
+small hideout	35.168	76.246

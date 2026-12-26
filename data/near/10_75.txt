@@ -1,0 +1,282 @@
+Adhikaripadi	10.741	75.973
+Agalad	10.645	75.985
+Airyur	10.629	75.998
+Ajithappadi	10.867	75.967
+Alangattukavu	10.822	75.992
+Alattiyur	10.864	75.939
+Alinchuvadu	10.930	75.932
+Althara	10.673	75.995
+Ammayath SC Colony	10.847	75.992
+Anantavur	10.906	75.984
+Andathode	10.679	75.968
+Angakaran Kshetram	10.989	75.971
+Anjukudi	10.948	75.878
+Annantavur	10.900	75.987
+Annara	10.901	75.914
+Aravancheri	10.906	75.958
+Arikkad	10.943	75.934
+Athalur	10.833	75.978
+Athani	10.761	75.967
+Athirssheri	10.973	75.957
+Ayankalam	10.842	75.996
+Ayilakkad	10.769	75.987
+Ayirani	10.931	75.985
+Ayirur	10.698	75.965
+Ayyaya	10.965	75.921
+Ayyaya Road	10.956	75.930
+BP-ANGADI BYPASS	10.889	75.930
+Bhagavathi Ambalam	10.850	75.919
+Bhagavathi Ambalmn	10.857	75.935
+Bnagavathi Kshetram	10.978	75.976
+Chali Bazar	10.942	75.975
+Changuvetty	10.999	75.992
+Chembra	10.935	75.920
+Chennara	10.835	75.929
+Cheriyamundam	10.942	75.948
+Cheriyaparappur	10.851	75.960
+Cherupunna	10.833	75.920
+Cherusola	10.978	75.990
+Cheruvannur	10.928	75.966
+Cheruvattur	10.940	75.920
+Cheruvaya	10.691	75.985
+Cheruvaylkkara	10.792	75.967
+Chetyam kinar	10.983	75.958
+Chilavil	10.962	75.937
+Churangara	10.974	75.923
+Codacal	10.864	75.971
+College Padi	10.998	75.988
+East Bazar	10.920	75.927
+Edakkanad	10.819	75.917
+Edakkara	10.640	75.993
+Edakkazhiyur	10.636	75.988
+Edakkulam	10.877	75.988
+Edarikkod	10.995	75.981
+Edekkara	10.673	75.971
+Elampulavu	10.928	75.941
+Eramangalam	10.716	75.978
+Eranellur	10.975	75.896
+Erikkamanna	10.780	75.946
+Ezhur	10.911	75.937
+Gramam	10.721	75.946
+Hajippadi	10.970	75.907
+Hanuman Ambalam	10.852	75.946
+Iringavur	10.924	75.954
+Iswaramangalam	10.790	75.961
+Ittilakkal	10.956	75.931
+Izhuvattirutti	10.777	75.944
+Jumath Palli	10.731	75.947
+Kadagassheri	10.850	75.994
+Kadancheri	10.826	75.991
+Kadavanad	10.755	75.936
+Kadikkad	10.671	75.980
+Kadungallur	10.924	75.972
+Kadungathukundu	10.940	75.976
+Kaimalassheri	10.846	75.931
+Kaippakancheri	10.944	75.988
+Kaithappuram	10.982	75.905
+Kakkasherikunnath SC Colony	10.847	75.973
+Kaladittara	10.889	75.990
+Kalat Ambalam	10.940	75.888
+Kalat Kadapram	10.942	75.880
+Kallur	10.837	75.996
+Kalpakancheri	10.939	75.989
+Kalur	10.804	75.931
+Kamancheri	10.828	75.935
+Kandalur	10.926	75.947
+Kanmanam	10.909	75.982
+Kannamkulam	10.883	75.942
+Kannirakkod	10.902	75.952
+Kanniramukku	10.769	75.965
+Kanniramukku River	10.733	75.937
+Kanur	10.884	75.901
+Karakkad	10.760	75.966
+Karathur	10.873	75.957
+Karattur	10.863	75.962
+Karinkapara	10.983	75.944
+Karinkappara	10.988	75.938
+Karugattirutti	10.764	75.946
+Kavappura	10.973	75.947
+Kavu Kshetram	10.957	75.987
+Kazhinnikkara	10.864	75.953
+Kelappuram	10.960	75.908
+Keraladhiswarapuram	10.954	75.888
+Klari	10.983	75.988
+Kodancheri Palli	10.732	75.965
+Kololambu	10.761	75.990
+Konallur	10.894	75.994
+Korad	10.979	75.908
+Kott - Illathapadam	10.926	75.926
+Kotta	10.926	75.927
+Kottattara	10.795	75.953
+Kottattur	10.702	75.975
+Koyappalli Ambalam	10.705	75.991
+Kumaramangalam	10.920	75.933
+Kunnath Palli	10.743	75.985
+Kunnummal Ambalam	10.725	75.977
+Kurukkol	10.943	75.964
+Kuruva	10.980	75.970
+Kuruvattissery	10.973	75.906
+Kuruvattissheri	10.974	75.907
+Kuttammakkal	10.853	75.929
+Kuttayi	10.849	75.901
+Kuttippala	10.967	75.961
+Kuttur	10.896	75.964
+Manalamkunnu	10.657	75.985
+Manalipouzha	10.990	75.926
+Mangalam	10.845	75.917
+Mangattiri	10.890	75.923
+Mangattur	10.812	75.989
+Mannalamkunnu Beach	10.658	75.969
+Marancheri	10.742	75.972
+Maranchery	10.734	75.975
+Maravancheri	10.832	75.990
+Maravantha	10.822	75.930
+Mattanur	10.828	75.918
+Mattur	10.827	75.974
+Meenadathoor	10.939	75.911
+Mele Kozhichena	10.997	75.960
+Minadattur	10.939	75.908
+Moochikkadav	10.735	75.997
+Moonnam Moola	10.946	75.911
+Mukkala	10.740	75.971
+Muthur	10.899	75.943
+Muvvangara	10.855	75.990
+Nalkavala	10.988	75.944
+Nallaparamba	10.913	75.968
+Nannambra	10.992	75.908
+Nariparambu	10.819	75.967
+Naripparamba	10.811	75.966
+Neithallur	10.798	75.966
+Nerala	10.956	75.963
+Niramaruthur	10.925	75.896
+North Muthur	10.913	75.930
+Omachchapuzha	10.975	75.942
+Ozhur	10.964	75.907
+Pacchattiri	10.887	75.904
+Padiyam	10.866	75.903
+Pagara	10.958	75.924
+Palappetty	10.699	75.960
+Pallappuram	10.775	75.933
+Pallara	10.879	75.972
+Pallippuram	10.835	75.949
+Pan Bazar	10.921	75.927
+Panambad	10.750	75.962
+Panangattur	10.988	75.891
+Pananthara	10.672	75.979
+Pandavur	10.919	75.980
+Pandimuttom	10.987	75.904
+Parassheri	10.874	75.935
+Paravannangadi	10.893	75.898
+Paravannur	10.925	75.987
+Parengath	10.956	75.909
+Pariyapuram	10.891	75.908
+Parottakkal	10.948	75.962
+Pathirapalli Ambalam	10.818	75.991
+Paverikkara	10.867	75.944
+Payyanangadi	10.925	75.931
+Pazhanni	10.734	75.955
+Perichagam	10.736	75.965
+Perincheri	10.974	75.936
+Perinthallur	10.837	75.949
+Perintirutti	10.836	75.915
+Perumanna	10.992	75.954
+Perumdissheri	10.718	75.971
+Perumpadappu	10.699	75.988
+Perumpaduppa	10.702	75.986
+Perumparamba	10.801	75.996
+Polpakkara	10.797	75.983
+Ponmundam	10.957	75.956
+Ponnani	10.780	75.919
+Ponnani River	10.787	75.912
+Ponnazhikkara	10.790	75.989
+Pookaitha view point	10.750	75.943
+Poongottukulam	10.909	75.920
+Porur	10.922	75.908
+Pottanur	10.813	75.974
+Pottanur	10.902	75.962
+Pottanur Todu	10.787	75.969
+Poyilassheri	10.876	75.945
+Pukkarattara	10.761	75.994
+Pulluni	10.859	75.923
+Pullur	10.908	75.948
+Punnamana	10.853	75.923
+Punnattirutti	10.782	75.937
+Punnayur	10.661	75.976
+Purangu	10.752	75.962
+Purattur	10.810	75.916
+Puthanpally	10.702	75.985
+Puthentheru	10.960	75.895
+Puthiyaponnani	10.762	75.938
+Puthu Ponnani	10.746	75.933
+Puthuppalli	10.808	75.940
+Puthutirittu	10.708	75.957
+Puttur	10.968	75.974
+Puzhampuram	10.784	75.959
+Rayirimangalam	10.982	75.879
+Samatha Nagar	10.951	75.962
+Siva Kshetram	10.966	75.940
+Siva Kshetram	10.975	75.988
+Subramanniayya Kshetram	10.987	75.985
+TRIBE 666	10.789	75.938
+Talakkad	10.885	75.931
+Talakkadattur	10.945	75.940
+Talakkottur	10.972	75.919
+Talamunda	10.780	75.997
+Talukkara	10.865	75.927
+Tanalur	10.952	75.910
+Tandilakkara	10.860	75.929
+Tandilam	10.821	75.983
+Tanniyurnagaram	10.983	75.869
+Tanur	10.978	75.876
+Taru Kadapram	10.914	75.893
+Tavanoor	10.841	75.991
+Tavanur	10.844	75.979
+Tekkummuri	10.715	75.995
+Tekkummuri	10.896	75.924
+Tekkumuri	10.895	75.980
+Tennala	10.993	75.935
+Tevalappuram	10.889	75.934
+Teyyangad	10.775	75.940
+Thalakkadathur	10.934	75.935
+Thayyala	10.993	75.917
+Thazhe Kozhichena	10.999	75.958
+Thekkankuttur	10.900	75.959
+Thirunavaya	10.875	75.985
+Thirunnavaya	10.866	75.985
+Tirunnavaya	10.870	75.970
+Tirur	10.917	75.924
+Tirur River	10.794	75.912
+Tirutti	10.871	75.978
+Tiruttikkundayur	10.805	75.993
+Tomaiakkavu	10.926	75.912
+Tozhanur	10.963	75.991
+Trikkandiyur	10.909	75.920
+Trippalur	10.836	75.983
+Triprangod	10.855	75.942
+Trittallur	10.815	75.932
+Tuyyam	10.783	75.982
+Unniyal Beach	10.918	75.882
+Vailathur	10.954	75.945
+Vairankode	10.886	75.976
+Valamaruthur	10.831	75.934
+Valavannur	10.954	75.969
+Vallilapuzha	10.937	75.930
+Vaniyannur	10.918	75.948
+Vanneri	10.693	75.987
+Varambanala	10.941	75.969
+Varanakkara	10.911	75.959
+Vattathani	10.953	75.899
+Veerachery pady	10.960	75.963
+Veliiyangod	10.725	75.949
+Veliyangod	10.735	75.944
+Veliyankode	10.731	75.947
+Vellachal	10.964	75.928
+Vellamassheri	10.871	75.925
+Velliri	10.782	75.929
+Velliyamburam	10.995	75.903
+Vemanna	10.876	75.911
+Vengalur	10.887	75.953
+Vettam	10.864	75.905
+Vishnu Kshetram	10.982	75.950
+kalluvettupara	10.984	75.988
+misariya thatha	10.764	75.930

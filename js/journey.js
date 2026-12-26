@@ -27,11 +27,11 @@ function Road({ step, reach, go }) {
   </div>`;
 }
 
-export function Journey({ old, seed, draft, onSave, onCancel, onPick, onPlace, mapTap, setDirty, say }) {
+export function Journey({ old, seed, day, draft, onSave, onCancel, onPick, onPlace, mapTap, setDirty, say }) {
   const [step, setStep] = useState(draft?.step ?? 0);
   const [place, setPlace] = useState(draft ? draft.place : old ? { name: old.place, state: old.state, lat: old.lat, lng: old.lng } : seed);
   const [photos, setPhotos] = useState(() => (old?.photos ?? []).map((id) => ({ id })));
-  const [f, setF] = useState(draft?.f ?? { title: old?.title ?? '', date: old ? old.date : localDay(), story: old?.story ?? '', tips: old?.tips ?? '' });
+  const [f, setF] = useState(draft?.f ?? { title: old?.title ?? '', date: old ? old.date : day || localDay(), story: old?.story ?? '', tips: old?.tips ?? '' });
   const [adding, setAdding] = useState(0), [saving, setSaving] = useState(false), [missing, setMissing] = useState(false);
   const dateTouched = useRef(!!old || !!draft), placeNow = useRef(place), search = useRef(), alive = useRef(true), edited = useRef(false), heading = useRef(), story = useRef(), moved = useRef(false);
   placeNow.current = place;
@@ -100,7 +100,7 @@ export function Journey({ old, seed, draft, onSave, onCancel, onPick, onPlace, m
     place ? 'So this is where you went' : 'Where did the road take you?', 'When were you there?', 'What did you see?',
     `Tell the story${place ? ` of ${place.name}` : ''}`, 'What should the next traveller know?'][step];
 
-  return html`<form class="editor" onSubmit=${(e) => { e.preventDefault(); if (wait) return; last ? save() : go(step + 1); }}
+  return html`<form class="sheet editor" onSubmit=${(e) => { e.preventDefault(); if (wait) return; last ? save() : go(step + 1); }}
     onDragOver=${(e) => e.preventDefault()} onDrop=${(e) => { e.preventDefault(); addFiles([...e.dataTransfer.files].filter((x) => x.type.startsWith('image/'))); }}>
     <${Road} step=${step} reach=${place ? 4 : 0} go=${go} />
     <button type="button" class="round leave" aria-label="Leave" onClick=${onCancel}><${Icon} n="close" /></button>
@@ -146,7 +146,7 @@ export function Journey({ old, seed, draft, onSave, onCancel, onPick, onPlace, m
 /** The end of the journey: a postcard with a fresh stamp. */
 export function Arrival({ m, count, isNew, from, distance, onClose }) {
   return html`<div class="postcard">
-    ${m.photos[0] ? html`<${Photo} id=${m.photos[0]} size="full" />` : html`<svg class="scene" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#ff9a62" d="M0 0h400v220H0z" /><circle cx="290" cy="110" r="38" fill="#ffe9a8" /><path fill="#c2527a" d="M0 150C60 90 100 90 150 140 210 60 260 70 320 130 350 110 380 112 400 126V220H0z" /><path fill="#0e7c8b" d="M0 184C90 150 170 190 250 176 320 164 360 176 400 170V220H0z" /></svg>`}
+    ${m.photos[0] ? html`<${Photo} id=${m.photos[0]} size="full" />` : html`<svg class="scene" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path style="fill:var(--lit)" d="M0 0h400v220H0z" /><circle cx="290" cy="110" r="38" fill="#ffe9a8" /><path style="fill:var(--strong)" d="M0 150C60 90 100 90 150 140 210 60 260 70 320 130 350 110 380 112 400 126V220H0z" /><path style="fill:var(--sea)" d="M0 184C90 150 170 190 250 176 320 164 360 176 400 170V220H0z" /></svg>`}
     <div class="stamp" aria-hidden="true"><b>${m.state}</b><span>${m.place !== m.state ? m.place : 'India'}</span><span>${niceDate(m.date)}</span></div>
     <div class="note"><h2>${isNew ? `${m.state} is now on your map` : 'Another safarnama written'}</h2>
       <p>${isNew ? (count === 1 ? 'Your first of 36 states and territories.' : `That makes ${count} of 36 states and territories.`) : `You keep going back to ${m.state}.`}

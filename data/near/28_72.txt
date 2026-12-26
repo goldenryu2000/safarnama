@@ -1,0 +1,152 @@
+Aaduri	28.420	72.790
+Akasar	28.158	72.149
+Akasar	28.429	72.476
+Akasar	28.562	72.431
+Akhoosar	28.184	72.097
+Amarpura	28.258	72.852
+Anandgarh	28.517	72.289
+Anandgarh	28.763	72.981
+Angnao	28.102	72.778
+Angneu	28.101	72.778
+Annewala	28.260	72.090
+Ashapura	28.201	72.658
+Balhar	28.395	72.380
+Ballar	28.395	72.380
+Bandhka	28.361	72.528
+Bandli	28.133	72.429
+Barsalpur	28.186	72.246
+Beriwala	28.705	72.622
+Bhaloori	28.099	72.532
+Bhaluri	28.140	72.449
+Bhanaothala	28.370	72.997
+Bhanawatawala	28.371	72.995
+Bhawanipura	28.208	72.949
+Bhoorasar	28.320	72.264
+Bhurasar	28.362	72.219
+Bhuttawala a Kuan	28.230	72.713
+Bijeri	28.215	72.498
+Bikaneri	28.183	72.437
+Bikendri	28.184	72.437
+Birsilpur	28.186	72.245
+Birwana	28.413	72.977
+Bisnoi Ka Bera	28.000	72.736
+Chak 1 CDY	28.100	72.596
+Chak 2-3 BD	28.191	72.685
+Chak 3 AM	28.140	72.580
+Chak 8 A M	28.137	72.535
+Chhagoliya	28.451	72.789
+Chhilan	28.135	72.301
+Chhilan	28.176	72.938
+Daiali Dhani	28.066	72.940
+Dand Khurd	28.266	72.536
+DandKalan	28.151	72.396
+Dandi	28.621	72.909
+Dandi Dhani	28.241	72.654
+Dantaur	28.442	72.508
+Dattohar	28.444	72.507
+Deli Talai	28.311	72.659
+Dhani Abdulillahwali	28.339	72.428
+Dharnidharnagar (6 BD)	28.219	72.697
+Dhihanwala	28.359	72.552
+Dhodha	28.523	72.938
+Dhurasar	28.271	72.108
+Dinpur	28.221	72.500
+Fatuwala	28.071	72.038
+Ganeshwala	28.435	72.663
+Ganga Jali	28.488	72.682
+Gangli	28.487	72.653
+Ghulam Aliwala	28.582	72.294
+Gogliwala	28.438	72.841
+Gokal	28.128	72.391
+Gokulgarh	28.435	72.292
+Gulamwala	28.258	72.558
+Guluwala	28.678	72.478
+Hamuwala	28.616	72.533
+Hanumannagar	28.347	72.753
+Hindupura (8 CDY)	28.183	72.632
+Jagasar	28.310	72.432
+Jatwala	28.010	72.015
+Jerriwala	28.823	72.589
+Jodasar	28.305	72.620
+Kabrawala	28.244	72.186
+Kakrala	28.588	72.899
+Kakrala	28.612	72.976
+Kandharli	28.041	72.330
+Karanpura	28.553	72.869
+Karnisar	28.274	72.343
+Khajuwala	28.707	72.594
+Kheersar	28.487	72.722
+Kumtharonwala	28.455	72.717
+Kund	28.410	72.607
+Laddasar	28.375	72.767
+Larawala	28.360	72.328
+Loonkhan	28.672	72.946
+Madho	28.671	72.687
+Makeri	28.400	72.681
+Manganwala	28.347	72.315
+Mankasar	28.042	72.475
+Miranwala	28.334	72.512
+Modiya	28.226	72.384
+Mugrala	28.418	72.836
+Nada Gaon	28.245	72.783
+Nadiya	28.129	72.425
+Nara	28.254	72.800
+Nasooma	28.297	72.384
+Nasuma	28.284	72.386
+Naushehra	28.608	72.661
+Nokha	28.122	72.969
+Nokha Daiya	28.122	72.969
+Noor Mohammad Ka Dhadhala	28.563	72.695
+Pahalwan Ka Bera	28.554	72.758
+Parbati	28.273	72.609
+Pavliwala	28.741	72.557
+Phalanwali	28.582	72.824
+Phulsar	28.850	72.966
+Poogal	28.511	72.810
+Porawali	28.428	72.575
+Pugal	28.509	72.809
+RD 29	28.366	72.796
+RD 50	28.282	72.829
+RD 670	28.454	72.971
+RD 682	28.436	72.933
+RD 730	28.327	72.865
+RD 820	28.152	72.694
+Ramai	28.440	72.865
+Ramal	28.440	72.892
+Ramra	28.365	72.662
+Ramsar	28.301	72.915
+Ramsar Patta Poogal	28.302	72.918
+Ranawala	28.588	72.900
+Ranawala	28.628	72.865
+Randheesar	28.124	72.894
+Randisar	28.124	72.894
+Ranisar	28.558	72.804
+Ranisar	28.607	72.728
+Ranjitpura	28.017	72.125
+Raowala	28.132	72.200
+Rawalotan Ka Tala	28.017	72.125
+Rawla Mandi	28.847	72.887
+Sachu	28.221	72.031
+Sadewala Nadiya	28.312	72.588
+Sakhi	28.960	72.876
+Sammewala	28.349	72.565
+Sanjarwala	28.735	72.699
+Sarangsar	28.517	72.600
+Sawaiwala	28.305	72.483
+Sekhra	28.785	72.803
+Shankhala Ki Dhani	28.106	72.485
+Shastrinagar	28.030	72.376
+Sheroowala	28.117	72.615
+Sheruwala	28.176	72.524
+Shukdevpura	28.172	72.714
+Siasar	28.470	72.948
+Siasar	28.600	72.548
+Siyasar Chaugan	28.584	72.569
+Siyasar Chaugan	28.621	72.469
+Soorasar	28.361	72.934
+Sujasar	28.787	72.797
+Suraja	28.068	72.817
+Tanwarawala	28.269	72.395
+Tharoosar	28.525	72.990
+Tharusar	28.524	72.988
+Vakra	28.496	72.513

@@ -1,0 +1,1204 @@
+Aadnar	19.789	80.943
+Aakmeta	19.833	80.645
+Aaldand	19.846	80.688
+Abanpalli	19.472	80.323
+Abanpalli M	19.473	80.321
+Abapur	19.908	80.072
+Adange	19.631	80.461
+Adangepalli	19.754	80.143
+Adapalli	19.155	80.448
+Adawalli	19.040	80.778
+Adugwahi	19.898	80.371
+Adwada	19.097	80.998
+Adwara	19.146	80.545
+Adwara Nala	19.155	80.535
+Agugwahi	19.898	80.371
+Aheri	19.413	80.004
+Ahiri	19.414	80.004
+Ahiri Zamindari	19.621	80.574
+Akalanka	19.126	80.776
+Akera	19.306	80.313
+Akera Buzurg	19.621	80.275
+Akera Buzurg Tola	19.609	80.261
+Akera Chhota	19.617	80.300
+Akera Khurd	19.616	80.296
+Akera Nadi	19.680	80.250
+Akeratola	19.616	80.304
+Aldandi	19.387	80.319
+Aldandi (s)	19.577	80.296
+Aldandi M	19.388	80.319
+Alenga	19.665	80.263
+Alenga	19.934	80.354
+Alenga (s)	19.577	80.436
+Alengatola	19.656	80.279
+Allapalli	19.430	80.061
+Alwara	19.076	80.648
+Ambatpalli	19.593	80.043
+Ambeli	19.105	80.749
+Ambeli Nala	19.099	80.750
+Amjar Nala	19.182	80.483
+Anjadi	19.964	80.672
+Annapur	19.074	80.446
+Apapalli	19.514	80.009
+Arenda	19.382	80.269
+Arepalli	19.147	80.417
+Arewada	19.457	80.612
+Ariyanpara	19.018	80.923
+Arkapalli	19.132	80.194
+Arkapalli	19.135	80.164
+Asa	19.231	80.279
+Asa M	19.232	80.277
+Asali (m)	19.067	80.270
+Asawandi	19.879	80.274
+Asli	19.067	80.273
+Assundi	19.867	80.283
+Ataav	19.501	80.703
+Bade Kakler	19.082	80.475
+Badebethiya	19.856	80.618
+Badekakled	19.083	80.474
+Badere	19.233	80.720
+Balli	19.375	80.527
+Bamanpalli	19.264	80.392
+Bamarpatti	19.266	80.390
+Bande	19.935	80.543
+Bande (m)	19.623	80.328
+Bandemarka	19.144	80.742
+Bandeparre	19.145	80.726
+Bandia River	19.237	80.386
+Bandukpalli	19.645	80.012
+Bangobhodiya	19.834	80.670
+Bara Gundam	19.050	80.522
+Baraswada	19.650	80.044
+Bari Karakeli	19.176	80.727
+Barla Doda	19.057	80.556
+Barsewada	19.647	80.181
+Barsewada (m)	19.648	80.180
+Basaguda	19.269	80.441
+Basapuram	19.097	80.046
+Basguda	19.271	80.440
+Bater	19.736	80.264
+Batilgad	19.940	80.598
+Battal Nala	19.261	80.636
+Bawanchuva	19.938	80.123
+Becharam	19.023	80.863
+Beda Nala	19.160	80.706
+Bedare	19.232	80.722
+Bedobedkot	19.710	80.950
+Bejhurpalli	19.029	80.001
+Bejur	19.431	80.534
+Belgall	19.910	80.604
+Beloda	19.821	80.647
+Bemanarpaguta	19.247	80.000
+Benoor	19.822	80.602
+Besewada	19.652	80.561
+Bethia Chhote	19.851	80.633
+Bhadbhidi	19.882	80.007
+Bhamaragad	19.415	80.591
+Bhamragarh	19.412	80.585
+Bhangarampeta	19.219	80.362
+Bhapda	19.969	80.471
+Bhatpai	19.321	80.639
+Bhatpar	19.331	80.655
+Bhatparturri	19.320	80.664
+Bhattapalli	19.078	80.693
+Bhendi Kanhar	19.997	80.305
+Bhingidar	19.995	80.717
+Bhukutola	19.792	80.643
+Bhumkan	19.889	80.482
+Bhumkari	19.889	80.483
+Bhurbusi	19.923	80.645
+Bhuri	19.180	80.825
+Bhusewada	19.413	80.699
+Bidri	19.502	80.247
+Bilaspur	19.879	80.013
+Binaguda M	19.485	80.835
+Bod Metta	19.261	80.686
+Bodmetha	19.559	80.423
+Bolepalli	19.705	80.133
+Bolepalli Tola	19.710	80.131
+Bori	19.441	80.326
+Bori	19.705	80.592
+Boria	19.348	80.477
+Boriya	19.364	80.499
+Botanfundi	19.456	80.399
+Botanphundi	19.455	80.399
+Botlacheru	19.520	80.057
+Budange	19.342	80.626
+Budonge	19.344	80.624
+Burgi	19.721	80.423
+Burgi	19.755	80.625
+Burgi (s)	19.512	80.330
+Burka	19.909	80.663
+Burkameta Vagu	19.092	80.432
+Busi Dhora	19.576	80.640
+CHOTEBETHIYA	19.854	80.637
+Chahpalli	19.986	80.416
+Chakllewada	19.230	80.182
+Chandanweli (s)	19.672	80.151
+Chandanwelli	19.675	80.155
+Chandra	19.386	80.359
+Chandra S	19.389	80.358
+Channabodi	19.993	80.461
+Channagadal Gutta	19.013	80.086
+Chardarha	19.942	80.609
+Chatapalli	19.059	80.673
+Chattapalli	19.058	80.675
+Chaudampalli	19.353	80.273
+Cheda	19.080	80.223
+Cheerepalli	19.333	80.148
+Chembha Nadi	19.750	80.176
+Chenna Nadi	19.559	80.015
+Chennabodi	19.994	80.462
+Cherpalli	19.199	80.410
+Cherpalli S	19.395	80.019
+Chhote Kakler	19.111	80.473
+Chhotebodali	19.191	80.760
+Chhotekakled	19.112	80.472
+Chhotepotenar	19.037	80.871
+Chhotetumnar	19.023	80.881
+Chhoti Karakeli	19.191	80.715
+Chichekatta	19.909	80.599
+Chichela	19.568	80.039
+Chichoda	19.365	80.441
+Chinager	19.061	80.728
+Chinger	19.063	80.727
+Chintagudam	19.040	80.484
+Chintarevu	19.177	80.373
+Chitekanhar	19.994	80.095
+Chitveli	19.169	80.347
+Chitweli	19.168	80.343
+Choahpalli	19.986	80.415
+Chokhewada	19.867	80.339
+Chpalwada Chak	19.820	80.044
+Chuknitapilli	19.600	80.317
+Churini Nadi	19.836	80.432
+Dadet Nala	19.195	80.632
+Daguntola	19.757	80.575
+Damaram	19.072	80.569
+Damrancha	19.236	80.365
+Darba	19.370	80.623
+Darbha	19.067	80.860
+Darpanguda	19.822	80.015
+Davil Vagu	19.073	80.485
+Dechali	19.030	80.263
+Deoqanda Nadi	19.573	80.659
+Deshbandhugram	19.679	80.034
+Desli	19.030	80.257
+Devapur	19.986	80.129
+Devda	19.718	80.298
+Devda	19.751	80.075
+Devpadi	19.685	80.554
+Dewda	19.982	80.139
+Dhamaram	19.095	80.119
+Dhekani	19.933	80.097
+Dhobaguda	19.813	80.280
+Dhobe	19.333	80.933
+Dhodarbeda	19.709	80.971
+Dhodraj	19.411	80.638
+Dhondraj	19.410	80.638
+Dhotometa	19.999	80.644
+Dhudme	19.339	80.534
+Dhusguda	19.791	80.352
+Dobaguda	19.413	80.607
+Dobhur	19.509	80.630
+Dobri Nadi	19.499	80.233
+Dodapara	19.017	80.959
+Doddi (m)	19.664	80.227
+Dodepalli	19.447	80.013
+Dodger	19.089	80.243
+Dodi	19.646	80.241
+Dodimarka	19.041	80.597
+Doditola	19.664	80.230
+Dodum	19.107	80.907
+Dodur	19.723	80.507
+Doke	19.110	80.536
+Doke	19.156	80.600
+Dringi	19.548	80.732
+Dubbaguda	19.250	80.374
+Dubbaguda	19.412	80.608
+Duddaguda	19.250	80.372
+Dudepalli	19.437	80.455
+Dudme	19.069	80.333
+Dumme	19.589	80.215
+Dumme Nadi	19.590	80.250
+Dungpura Nala	19.085	80.478
+Durepalli	19.268	80.608
+Dutta	19.748	80.938
+Duyalmadgu Nadi	19.250	80.340
+Echli	19.272	80.432
+Edapalli	19.155	80.450
+Ehnar	19.740	80.995
+Ekansur	19.740	80.236
+Ekansur (s)	19.739	80.234
+Elchil	19.515	80.158
+Elgandrara	19.041	80.566
+Elgur	19.528	80.064
+Elgur Navegaon	19.535	80.069
+Elgurtola	19.525	80.082
+Enchora	19.354	80.581
+Eragadda	19.082	80.102
+Erasgondi	19.066	80.651
+Ergarh	19.095	80.191
+Esli Fort	19.300	80.433
+Etadhurmi	19.566	80.510
+Etapalli	19.598	80.227
+Fandivaya	19.249	80.435
+Farasnar	19.289	80.602
+Farsabeda	19.442	80.943
+Farsegarh	19.043	80.664
+Fodewada	19.530	80.811
+Fulgundam	19.078	80.492
+Gad A hiri	19.399	80.000
+Gadadapalli	19.903	80.299
+Gadeli	19.556	80.401
+Gaderi	19.849	80.256
+Gadmiripara	19.079	80.837
+Galaguda	19.385	80.603
+Gamur	19.346	80.397
+Gandara Nadi	19.176	80.173
+Gandham Nala	19.076	80.695
+Garanji	19.822	80.195
+Gardewada	19.683	80.570
+Gardhapalli	19.902	80.299
+Garewada	19.146	80.332
+Garewada	19.355	80.724
+Gartawahi	19.995	80.520
+Gartul	19.190	80.428
+Gatta	19.702	80.030
+Gatta (s)	19.631	80.529
+Gattaguda (s)	19.638	80.514
+Gattapali	19.545	80.666
+Gattapalli	19.105	80.707
+Gattapalli	19.412	80.365
+Gattapolli	19.104	80.709
+Gattepalli	19.414	80.362
+Gattepalli (s)	19.761	80.241
+Gattpalli	19.888	80.505
+Gawaheti	19.988	80.162
+Geda	19.686	80.206
+Ghodagaon	19.985	80.663
+Ghodaghat	19.824	80.655
+Ghotanbeda	19.925	80.425
+Ghotesur	19.851	80.421
+Ghotsur	19.851	80.422
+Gilanguda	19.613	80.513
+Girdawara	19.690	80.567
+Godaldand	19.875	80.600
+Godnugur	19.288	80.604
+Golabandari	19.827	80.063
+Golaguda	19.386	80.602
+Golakaraji	19.251	80.116
+Gomani	19.576	80.052
+Gomni	19.575	80.055
+Gongwada	19.338	80.681
+Goomree	19.966	80.287
+Gopnar	19.488	80.706
+Gorguta	19.580	80.497
+Gorindgaon	19.119	80.107
+Gornur	19.344	80.397
+Gotanch	19.961	80.903
+Gotpadi	19.365	80.648
+Gottulwada	19.924	80.426
+Govindgaon	19.108	80.118
+Gudra	19.143	80.938
+Gudram	19.861	80.456
+Gudunjur	19.598	80.539
+Gumadi M	19.966	80.287
+Gumdi	19.966	80.288
+Gundam	19.876	80.436
+Gundam Nala	19.039	80.526
+Gundapara	19.129	80.756
+Gundapuri	19.182	80.534
+Gundapuri	19.503	80.382
+Gundenhur	19.433	80.763
+Gundera S	19.140	80.149
+Gundru Hill	19.147	80.052
+Gundurwahi	19.545	80.639
+Gunjar	19.321	80.723
+Gupkasa	19.458	80.674
+Gurha	19.606	80.509
+Gurja	19.327	80.279
+Gurja Bk	19.329	80.277
+Gurja Bk	19.447	80.203
+Gurja Nadi	19.312	80.301
+Gurungur	19.608	80.545
+Gurupalli	19.569	80.207
+Guta Kachhar	19.965	80.965
+Gutta	19.630	80.533
+Gutta Nadi	19.651	80.548
+Guttamangi	19.127	80.836
+Guttamarka	19.133	80.559
+Hachbodi	19.705	80.590
+Haladwahi	19.864	80.025
+Haladwahi tola	19.866	80.017
+Haledandi	19.502	80.691
+Halewara	19.758	80.313
+Halver	19.507	80.559
+Hanapalli	19.969	80.409
+Handpaili	19.969	80.410
+Hawalbars	19.874	80.560
+Hedri	19.591	80.369
+Hemalkasa	19.428	80.573
+Hetalkasa	19.721	80.122
+Hetalkasa Nadi	19.746	80.130
+Hetar Kassa	19.690	80.403
+Hidur	19.464	80.631
+Hidur	19.907	80.702
+Hinbhatti	19.451	80.242
+Hindbhatti	19.401	80.619
+Hindewada	19.426	80.666
+Hindur	19.729	80.621
+Hindur (m)	19.465	80.629
+Hingmeta	19.225	80.753
+Hingum	19.108	80.976
+Hitapadi	19.446	80.646
+Hodri	19.458	80.715
+Horadi	19.756	80.894
+Hordi	19.459	80.713
+Hurh Dhora	19.609	80.505
+Hurraguwali	19.204	80.775
+Iagur	19.383	80.714
+Ichanguda	19.381	80.494
+Indirapara	19.036	80.840
+Indravati River	19.000	80.281
+Irakapolli	19.173	80.681
+Irakdumme(m)	19.392	80.458
+Irapagutta	19.133	80.459
+Irapanar	19.399	80.672
+Irapanar (s)	19.400	80.670
+Irapanartola	19.412	80.668
+Irkedumme	19.390	80.459
+Irpagutta	19.133	80.459
+Irpanaar	19.804	80.443
+Irpanar	19.803	80.443
+Irpanpalli	19.994	80.401
+Isamundi	19.484	80.400
+Italnar	19.583	80.410
+Italwada	19.322	80.619
+Italwadaturri	19.319	80.611
+Itapalli	19.599	80.230
+Itapallitola	19.605	80.239
+Jabeli	19.931	80.612
+Jaganguda	19.049	80.259
+Jaigur	19.082	80.868
+Jajawandi	19.652	80.521
+Jajawanditola	19.663	80.535
+Jakha	19.189	80.742
+Jalha Nadi	19.615	80.525
+Jambiyazora	19.623	80.490
+Jamgaon	19.982	80.179
+Janavahi	19.267	80.346
+Jangam Kurul	19.896	80.008
+Jangla	19.001	80.943
+Jappi	19.993	80.352
+Jaragudam	19.159	80.382
+Jaramarka	19.165	80.764
+Jaramongia	19.112	80.990
+Jarawandi	19.996	80.441
+Jareguda	19.159	80.381
+Jarewada	19.592	80.483
+Jarewadatola	19.595	80.475
+Jarva	19.188	80.742
+Jaweli Bk (s)	19.902	80.386
+Jeppi	19.993	80.352
+Jeveli Buzurg	19.902	80.386
+Jeveli Khurd	19.787	80.459
+Jevli	19.586	80.188
+Jhamela	19.309	80.074
+Jharawar	19.778	80.970
+Jharedarba	19.371	80.605
+Jhareguda	19.349	80.521
+Jharewada	19.604	80.329
+Jharoguda	19.399	80.598
+Jhingutola	19.952	80.565
+Jhoreguda	19.401	80.590
+Jhuri	19.853	80.297
+Jhuri Nadi	19.709	80.315
+Jijawandi	19.777	80.419
+Jimmalgatta S	19.102	80.152
+Jinjgaon	19.339	80.434
+Jiramtarai	19.973	80.970
+Jitam Falls	19.062	80.317
+Jivangadda	19.622	80.230
+Jiwangatta	19.622	80.228
+Jogana	19.962	80.006
+Joganguda	19.048	80.261
+Joganguram	19.046	80.247
+Jonavahi	19.264	80.346
+Jujawundi	19.653	80.522
+Jumia River	19.611	80.500
+Junawar	19.780	80.618
+Jurhan mehda	19.889	80.690
+Juwi	19.388	80.629
+Kachaler	19.438	80.262
+Kachler	19.437	80.263
+Kachler	19.749	80.383
+Kadar	19.707	80.934
+Kalakutni	19.871	80.652
+Kalgundapara	19.037	80.982
+Kalwada	19.323	80.618
+Kamke	19.776	80.351
+Kamke Alias Ghotsur	19.776	80.351
+Kamlapur	19.196	80.191
+Kammasur	19.041	80.249
+Kanchanguda	19.810	80.692
+Kandadi	19.846	80.672
+Kandadi	19.988	80.429
+Kandar	19.469	80.360
+Kandli	19.988	80.430
+Kandodi	19.468	80.361
+Kandoli (s)	19.471	80.359
+Kandri	19.983	80.433
+Kangebaras	19.901	80.991
+Kanhalgaon (m)	19.896	80.324
+Kanhargaon	19.831	80.475
+Kanhargaon	19.896	80.324
+Kapvancha	19.276	80.263
+Karakeli Nala	19.204	80.747
+Karakoda	19.813	80.466
+Karampalli	19.459	80.574
+Karancha	19.111	80.052
+Karem	19.536	80.199
+Karka	19.898	80.345
+Karka Bk	19.821	80.429
+Karka Buzurg	19.821	80.429
+Karkawada	19.352	80.584
+Karkawaya	19.374	80.547
+Karkeli	19.191	80.716
+Karpanphundi	19.508	80.355
+Karparsi	19.592	80.666
+Karrem	19.890	80.406
+Karrem (m)	19.890	80.407
+Karremarka	19.031	80.651
+Karrepara	19.025	80.654
+Kasansur	19.388	80.498
+Kasansur	19.838	80.353
+Kasurwahi	19.942	80.382
+Katgaon	19.988	80.847
+Katlami Tola	19.724	80.153
+Katrangatt	19.500	80.433
+Katur	19.098	80.693
+Kavatharam	19.291	80.241
+Kawande	19.280	80.716
+Kedmarra	19.390	80.415
+Kedmarra (s)	19.390	80.414
+Kehakapri	19.384	80.499
+Kehkabeda	19.976	80.871
+Kerpal	19.244	80.633
+Kerpe	19.245	80.633
+Ketulnar	19.038	80.835
+Khamka Nadi	19.699	80.554
+Khandala	19.288	80.164
+Khandi	19.512	80.483
+Khandi	19.870	80.604
+Kharadguda	19.973	80.152
+Khari Nadi	19.651	80.549
+Khaspara	19.079	80.464
+Khaspara Aalparas	19.860	80.962
+Khaspara Gattakal	19.937	80.939
+Khaspara Keskodi	19.921	80.962
+Khedegaon	19.855	80.754
+Kishtapur	19.081	80.208
+Kisnar	19.608	80.207
+Kisnartola	19.622	80.204
+Kistapur	19.539	80.064
+Kiyar	19.471	80.589
+Kiyar (s)	19.470	80.588
+Kodape	19.491	80.472
+Kodekasa	19.280	80.324
+Kodekassa	19.278	80.326
+Kodepalli	19.196	80.682
+Kodhoor	19.769	80.636
+Kodigaon	19.569	80.029
+Kodka	19.035	80.992
+Kodsepalli	19.290	80.297
+Kodsepalli M	19.276	80.261
+Kodsepalli s	19.038	80.265
+Kodshalgudam	19.212	80.189
+Koelibeda	19.960	80.989
+Kohaka	19.956	80.347
+Kohindul	19.890	80.317
+Kohka	19.956	80.347
+Kohkabanda	19.946	80.360
+Koholamarka	19.164	80.230
+Koholamarka Nadi	19.146	80.218
+Koianguda	19.418	80.563
+Koilibeda	19.962	80.992
+Koindul	19.889	80.317
+Koinwadsa	19.668	80.597
+Koker Nadi	19.191	80.400
+Kokera	19.171	80.470
+Kolapalli M	19.312	80.015
+Kondamtola	19.881	80.284
+Kondavahi	19.483	80.221
+Kondewahi	19.843	80.241
+Kondroji	19.019	80.927
+Konwasi	19.662	80.608
+Kopanjari	19.088	80.669
+Kopenjarri	19.089	80.668
+Koraskodo	19.773	80.965
+Koreli Bk	19.419	80.290
+Koreli Buzurg	19.418	80.289
+Koreli Kh	19.408	80.262
+Koreli Khurd	19.406	80.262
+Korepalli	19.308	80.227
+Kormuta	19.095	80.811
+Kornar (m)	19.714	80.355
+Korowaya	19.456	80.978
+Kosapalli	19.426	80.183
+Kosphund	19.454	80.482
+Kosphundi	19.451	80.483
+Kotalkonda Kh	19.843	80.398
+Kotar Nadi	19.203	80.166
+Kothari	19.867	80.380
+Kothi	19.541	80.619
+Kothi	19.728	80.334
+Kothi S	19.547	80.615
+Kothri	19.867	80.380
+Kotmi	19.870	80.259
+Kotmitola	19.872	80.242
+Kotrapal	19.000	80.986
+Kottakonda	19.843	80.398
+Kottakondatola	19.856	80.393
+Koyanguda	19.420	80.561
+Koyar	19.411	80.740
+Kringalmasvi	19.940	80.757
+Krishnapur Welgur	19.539	80.062
+Krisnar S	19.482	80.614
+Kristnapuram	19.073	80.217
+Krusnar	19.481	80.615
+Kucher	19.380	80.687
+Kucher (m)	19.530	80.508
+Kudkeli	19.423	80.401
+Kudri	19.685	80.338
+Kugler	19.309	80.676
+Kujmeka Nadi	19.583	80.588
+Kuka Metta	19.485	80.649
+Kuka Nadi	19.750	80.128
+Kukametta	19.440	80.684
+Kukamettatola	19.433	80.682
+Kukeli	19.773	80.388
+Kukeli (m)	19.773	80.388
+Kumarguda	19.444	80.544
+Kumbali Jhori	19.300	80.485
+Kumharpara	19.089	80.792
+Kundam Nala	19.193	80.575
+Kundi Nadi	19.560	80.150
+Kundum	19.759	80.454
+Kundum Dhora Nadi	19.522	80.241
+Kunjemarka	19.590	80.529
+Kunnum Vagu	19.092	80.433
+Kupral	19.052	80.636
+Kuprel	19.053	80.635
+Kurenar	19.856	80.500
+Kurrum	19.654	80.595
+Kurumpalli	19.288	80.349
+Kurumpalli	19.291	80.296
+Kurumpalli	19.654	80.307
+Kusansur	19.350	80.504
+Kutgu	19.203	80.175
+Kuthegaon	19.984	80.071
+Kutru	19.093	80.790
+Kuwakodi	19.477	80.874
+Laheri	19.442	80.730
+Laheri (s)	19.444	80.729
+Laheri Nadi	19.442	80.671
+Lakameta Hill	19.179	80.082
+Lakhalguda	19.282	80.432
+Lakhanguda	19.098	80.199
+Lanka	19.242	80.762
+Lankalguda	19.281	80.432
+Lankapara	19.242	80.761
+Lanzi (s)	19.685	80.273
+Laskar	19.468	80.693
+Lichanguda	19.383	80.490
+Lingampalli	19.157	80.175
+Lingampatli	19.156	80.183
+Loha H. S.	19.016	80.193
+Maachpalli	19.920	80.684
+Machali	19.596	80.077
+Machiunchar	19.715	80.644
+Machli	19.834	80.043
+Madapalli Nadi	19.083	80.021
+Madaram	19.009	80.017
+Maddumadgu	19.233	80.307
+Madeamgaon	19.813	80.092
+Madepur	19.303	80.651
+Madveli	19.313	80.408
+Magdandi	19.877	80.350
+Mahala	19.974	80.785
+Mahki Nala	19.138	80.586
+Mailaram	19.547	80.077
+Majhipalli	19.152	80.362
+Maji Mendri	19.286	80.688
+Makalkoti Metta	19.350	80.717
+Makepalli Chak No 1	19.825	80.072
+Makkepalli	19.669	80.173
+Malampadi	19.613	80.391
+Malampalli	19.099	80.046
+Malampodur	19.426	80.695
+Malanga	19.320	80.733
+Malangatta	19.982	80.360
+Malengatta	19.982	80.361
+Malkabeda	19.440	80.995
+Mallampodhur	19.427	80.694
+Malmeta	19.449	80.976
+Mami	19.310	80.139
+Mandar	19.246	80.319
+Mandem	19.028	80.652
+Manden	19.045	80.644
+Mandimarka	19.070	80.772
+Mandoli	19.933	80.265
+Mandra	19.254	80.330
+Mandra S	19.254	80.298
+Manewara	19.839	80.440
+Mangapetha	19.086	80.798
+Manger (s)	19.587	80.383
+Mangigaon	19.841	80.008
+Mangutha	19.459	80.282
+Manguthga (m)	19.458	80.280
+Mani Rajaram	19.299	80.401
+Manjhikutni	19.890	80.657
+Manne Rajaram	19.277	80.371
+Maraknar	19.561	80.643
+Maralpur	19.082	80.289
+Marampalli	19.316	80.438
+Marbeda	19.794	80.640
+Mardahur	19.525	80.437
+Mardkuhi	19.695	80.567
+Marka Nadi	19.560	80.159
+Markabeda	19.753	80.973
+Markachua	19.928	80.658
+Markaguda	19.801	80.310
+Markal	19.548	80.326
+Markaltola	19.526	80.329
+Markanar	19.943	80.466
+Markanar	19.946	80.985
+Markapara	19.935	80.606
+Markur	19.224	80.597
+Markur Nala	19.201	80.575
+Marlam	19.109	80.574
+Maroda	19.967	80.572
+Marpalli	19.091	80.037
+Marpalli	19.101	80.146
+Marpalli	19.601	80.197
+Marrigudam	19.132	80.164
+Marrigudam	19.452	80.093
+Marwada	19.034	80.453
+Marwada Vagu	19.084	80.441
+Matawada	19.499	80.994
+Matiyapara	19.834	80.992
+Mattigudem	19.000	80.271
+Matwada	19.026	80.962
+Mausamtola	19.841	80.526
+Maveli	19.692	80.301
+Medhari	19.912	80.325
+Medhri	19.912	80.326
+Medpal	19.073	80.873
+Medpalli	19.088	80.158
+Medpalli	19.417	80.627
+Medpalli S	19.402	80.223
+Mehda	19.885	80.674
+Mehdi Hill	19.586	80.576
+Mekawahi	19.931	80.477
+Mendhari	19.818	80.509
+Merpalli	19.083	80.150
+Merpalli	19.416	80.628
+Metanar	19.739	80.963
+Michagunda	19.311	80.283
+Michbeda	19.515	80.967
+Michgunda	19.310	80.285
+Mindi	19.946	80.903
+Minkhori Dhora	19.562	80.625
+Mirchepara Keskodi	19.928	80.964
+Mirdapalli	19.305	80.705
+Mirdapallitola	19.301	80.693
+Mirgurwancha	19.507	80.600
+Mirkal	19.392	80.194
+Modaske	19.657	80.479
+Modumadgu	19.190	80.144
+Modumodgu M	19.234	80.306
+Mohandi	19.606	80.562
+Moharli	19.616	80.002
+Mohnar	19.848	80.889
+Mohurli	19.617	80.000
+Mokela	19.372	80.378
+Morawahi	19.987	80.372
+Moredpad	19.509	80.729
+Morekhandi	19.741	80.634
+Morimadgu	19.200	80.618
+Morkhandi rith	19.753	80.054
+Morli	19.664	80.357
+Mormetta	19.333	80.723
+Mormetta Gadi	19.337	80.736
+Mosam	19.331	80.044
+Muchchiler	19.033	80.721
+Mucheler	19.034	80.719
+Muchhliyo Nala	19.254	80.536
+Mukabeli	19.088	80.543
+Mukadi	19.621	80.081
+Mukapullee	19.825	80.071
+Mukaram	19.124	80.677
+Mukhampalli	19.055	80.269
+Mukram	19.123	80.679
+Mulchera	19.680	80.005
+Munar	19.979	80.951
+Mungbeda	19.787	80.863
+Murakinar	19.140	80.694
+Murangal	19.415	80.725
+Murdoda	19.939	80.658
+Murhapadara	19.830	80.821
+Murka Dhora	19.558	80.570
+Murkanar	19.561	80.650
+Murkinar	19.136	80.693
+Murmuri	19.958	80.027
+Mursulnap	19.796	80.851
+Murumbhushi	19.596	80.654
+Murunbada	19.783	80.802
+Murwada	19.686	80.619
+Murwara	19.679	80.624
+Musali	19.163	80.750
+Musaramguda S	19.835	80.310
+Musfari	19.875	80.984
+Muspadi	19.423	80.714
+Musparsi	19.777	80.884
+Musramguda	19.835	80.310
+Musthusa	19.211	80.391
+Musughat	19.982	80.766
+Mutenadi	19.827	80.848
+Mutnur	19.914	80.108
+Muttapur	19.030	80.271
+Muttentoda	19.807	80.866
+Nag Dhara Nadi	19.569	80.135
+Nagaldand	19.887	80.586
+Nagepalli M	19.432	80.047
+Nagulpadi	19.670	80.333
+Naier	19.247	80.270
+Naigundam	19.221	80.294
+Nainer	19.252	80.276
+Nainguda	19.875	80.295
+Nairer	19.252	80.273
+Nakapara	19.167	80.397
+Nalli Kuver	19.007	80.677
+Nander	19.620	80.425
+Nandigaon	19.296	80.067
+Naranur	19.720	80.246
+Nargunda M	19.517	80.530
+Narnur	19.720	80.248
+Nautara Tukum	19.975	80.000
+Navegaon	19.866	80.227
+Nawegaon	19.802	80.015
+Nayapara	19.877	80.965
+Nelangur	19.679	80.910
+Nelgunda	19.330	80.697
+Nendwadi	19.506	80.459
+Nendwadi	19.714	80.495
+Netajinagar	19.870	80.001
+Netikakled	19.264	80.517
+Netikakler	19.263	80.519
+Netiwada	19.283	80.478
+Nidde	19.952	80.615
+Nimdar Tola	19.916	80.003
+Nugur	19.244	80.744
+Odasanporka	19.206	80.674
+Ogra	19.953	80.606
+Ondari	19.190	80.557
+Orchakorai	19.703	80.985
+Orchameta	19.706	80.979
+Orchha	19.804	80.414
+Orsanporka	19.205	80.675
+PV 100 Jairamnagar	19.850	80.533
+PV 101	19.859	80.555
+PV 102 Krishnanagar	19.851	80.516
+PV 103	19.861	80.499
+PV 104	19.838	80.494
+PV 105	19.810	80.463
+PV 106	19.814	80.459
+PV 107 Shaktinagar	19.813	80.449
+PV 108	19.817	80.457
+PV 109	19.815	80.456
+PV 110	19.816	80.470
+PV 111	19.812	80.469
+PV 123 Indrapuri	19.952	80.694
+PV 124 Avinashnagar	19.993	80.696
+PV 38	19.999	80.614
+PV 43 Jaishri Nagar	19.991	80.680
+PV 44 Vanshreenagar	19.974	80.677
+PV 45 Jankinagar	19.981	80.643
+PV 62	19.899	80.671
+PV 64	19.955	80.708
+PV 65	19.974	80.700
+PV 70	19.986	80.710
+PV 71-72	19.974	80.719
+PV 73 Laxmipur	19.963	80.621
+PV 74	19.969	80.583
+PV 75 Bhawanipur	19.977	80.571
+PV 76 Krishnanagar	19.955	80.564
+PV 78	19.951	80.575
+PV 79	19.941	80.566
+PV 80 Haridaspur	19.949	80.548
+PV 82 Vijaynagar	19.936	80.527
+PV 83	19.913	80.527
+PV 84 Shankarnagar	19.927	80.487
+PV 85 Radhapur	19.920	80.471
+PV 86 Netajinagar	19.896	80.503
+PV 88 Raghunathpur	19.888	80.565
+PV 89	19.877	80.595
+PV 90 Hanumannagar	19.866	80.596
+PV 91	19.866	80.625
+PV 92	19.849	80.639
+PV 93	19.824	80.646
+PV 95	19.758	80.638
+PV 96	19.755	80.617
+PV 98 Dayanagar	19.826	80.547
+Paalnadi	19.954	80.565
+Pada tola	19.902	80.007
+Padamkot	19.783	80.735
+Paddapara	19.799	80.572
+Pademata	19.430	80.925
+Padenga	19.915	80.480
+Padur	19.545	80.566
+Padyantola	19.889	80.291
+Paidi	19.926	80.225
+Paima	19.474	80.259
+Paima (s)	19.474	80.257
+Paiman Nadi	19.646	80.000
+Pakurkala	19.798	80.628
+Pal Devi	19.094	80.585
+Palahur	19.427	80.866
+Palaspur	19.813	80.055
+Pale Wagu	19.009	80.021
+Palekassa	19.268	80.302
+Palle	19.357	80.330
+Palli	19.375	80.529
+Palliturri	19.373	80.536
+Pallo Metta	19.297	80.728
+Palsegundi	19.176	80.467
+Palsigundi	19.176	80.469
+Pamajiguda (s)	19.599	80.444
+Pamlagotam River	19.404	80.584
+Panawar	19.832	80.549
+Pandewahi (s)	19.574	80.234
+Pandhari Bhatar	19.923	80.060
+Pangud	19.749	80.889
+Panthewahi	19.574	80.236
+Paragoma	19.217	80.536
+Parainar	19.358	80.693
+Paralkot	19.790	80.680
+Paralkot River	19.406	80.580
+Paralnar	19.447	80.950
+Parasnar	19.373	80.549
+Paratuiri Nadi	19.694	80.610
+Pargama Kurdum	19.253	80.536
+Parhabati	19.067	80.211
+Parkeli	19.122	80.848
+Parli	19.277	80.372
+Parpamguda	19.813	80.320
+Parsalgondi	19.584	80.423
+Parsalgondi (s)	19.579	80.327
+Partabpur	19.991	80.734
+Partampalli	19.370	80.478
+Partappur	19.989	80.734
+Pasewada	19.270	80.459
+Patakutru	19.122	80.813
+Patigam Nadi	19.084	80.190
+Patigam Nadi	19.228	80.181
+Pattigaon	19.123	80.221
+Pattigaon M	19.302	80.159
+Pavilasanpeth	19.927	80.023
+Pavilasanpeth tola	19.919	80.029
+Pawimuranda	19.935	80.078
+Payam	19.101	80.344
+Pedigundam Nadi	19.559	80.015
+Pendulwahi	19.928	80.393
+Pengunda	19.309	80.490
+Pengunda	19.367	80.673
+Pengundatola	19.325	80.488
+Penkaram	19.027	80.693
+Penkram	19.027	80.689
+Penkudur	19.054	80.496
+Penkudur	19.287	80.470
+Penukuduru	19.059	80.493
+Perkabatti	19.073	80.225
+Perkabhati S	19.076	80.220
+Permilli	19.389	80.292
+Permilli Vagu	19.499	80.234
+Peta	19.016	80.268
+Peta	19.210	80.358
+Peta	19.793	80.320
+Petha	19.089	80.842
+Petha	19.634	80.309
+Petta	19.793	80.320
+Phandivaya	19.249	80.436
+Pharsegarh	19.042	80.662
+Phokur	19.483	80.449
+Pidiyakot	19.763	80.868
+Pidmili	19.525	80.567
+Pikaldodi	19.165	80.014
+Pilloor	19.012	80.494
+Pilur	19.011	80.496
+Pindigundam	19.482	80.204
+Pindkasa	19.888	80.539
+Pindumpal	19.005	80.865
+Pipli	19.731	80.413
+Piplitola	19.745	80.422
+Pirmalbhatti	19.499	80.877
+Piteksa	19.438	80.664
+Podengada	19.464	80.600
+Pokharpara	19.079	80.875
+Pokur	19.485	80.449
+Polam Nadi	19.216	80.163
+Ponodwaya	19.024	80.770
+Potegaon	19.997	80.145
+Potlapali Rith	19.030	80.016
+Poyarkothi	19.528	80.634
+Pudoauka Dhora	19.518	80.580
+Pudur	19.558	80.563
+Pulcher	19.582	80.750
+Pulgundam	19.078	80.493
+Pulgundam	19.711	80.175
+Pulligudam	19.713	80.174
+Pulod	19.133	80.871
+Pumbali	19.298	80.494
+Pumur	19.802	80.342
+Pun Dhora	19.561	80.625
+Punaguda	19.548	80.227
+Purnoor	19.781	80.335
+Purnur	19.803	80.342
+Pursuguda	19.806	80.073
+Pus Nadi	19.528	80.622
+Pus Wagu	19.020	80.022
+Puske	19.648	80.445
+Puski	19.610	80.059
+Puskoti	19.699	80.541
+Puskoti River	19.699	80.554
+Puskotitola	19.722	80.534
+Puslanka	19.173	80.800
+Pusukpalli	19.371	80.037
+Pusumpalli	19.591	80.450
+Ragiguda	19.289	80.425
+Ragiuda	19.291	80.424
+Rajamunda	19.832	80.673
+Rajaram	19.275	80.154
+Rajoli	19.993	80.168
+Rajpalli	19.093	80.146
+Rakawaya	19.747	80.919
+Rala Wag	19.233	80.064
+Ralapalli	19.154	80.398
+Ramantola	19.783	80.528
+Ramayyapetha	19.469	80.093
+Rampur S	19.446	80.000
+Ranibodali	19.086	80.715
+Ranipodur	19.436	80.646
+Rapalli	19.306	80.351
+Rapeli	19.307	80.350
+Rasambel	19.037	80.683
+Raspalli	19.084	80.150
+Rawanpalli	19.948	80.058
+Rawnadi	19.761	80.915
+Raygatta	19.271	80.135
+Raynar	19.737	80.963
+Recha	19.963	80.437
+Reche	19.963	80.437
+Redhora	19.727	80.623
+Regadi	19.777	80.122
+Regri	19.859	80.316
+Rekabatola	19.754	80.513
+Rekabhatal	19.717	80.572
+Rekanar	19.942	80.311
+Rekapal	19.771	80.969
+Reknar	19.943	80.311
+Reknar (s)	19.554	80.358
+Rela	19.317	80.458
+Rengabada	19.764	80.978
+Rengadadi	19.986	80.635
+Rengadandi	19.741	80.360
+Rengawahi	19.714	80.247
+Rengawahi	19.763	80.638
+Rengawaya	19.181	80.620
+Repanpalli	19.189	80.166
+Rompalli	19.002	80.031
+Ropi	19.929	80.365
+Rotoria Nadi	19.169	80.177
+Rumalkassa	19.253	80.347
+Sadakpara Pratappur	19.987	80.737
+Safimarka	19.035	80.492
+Sagmeta	19.075	80.543
+Sahadongri	19.881	80.630
+Sakanapalli	19.008	80.836
+Sakangatta	19.363	80.195
+Salepalli	19.050	80.568
+Salhipara	19.935	80.621
+Salihapara	19.983	80.980
+Sambalpur	19.963	80.950
+Sandra	19.178	80.396
+Sandra S	19.352	80.016
+Sangam	19.963	80.706
+Sapmarka	19.035	80.492
+Sarkheda	19.974	80.450
+Sarkhera	19.974	80.450
+Sarpanchapara	19.150	80.415
+Saver	19.915	80.536
+Seda	19.080	80.215
+Sewari	19.804	80.392
+Shankarpur	19.531	80.054
+Shivlingpuram	19.476	80.002
+Sida	19.064	80.235
+Sillakambam Hill	19.158	80.068
+Sinbhatti	19.952	80.484
+Sinda M	19.069	80.246
+Sindh Bhatti	19.952	80.485
+Sipanpalli	19.337	80.368
+Sirkondal Madago	19.009	80.026
+Sohagaon	19.976	80.504
+Somanpalli	19.055	80.692
+Somanpalli	19.093	80.692
+Sonitola	19.967	80.580
+Sudagundam	19.069	80.040
+Suddagudam	19.068	80.053
+Sundra	19.180	80.396
+Sunsugutta	19.111	80.587
+Surayapalli	19.272	80.156
+Surgaon	19.752	80.221
+Surjagad	19.606	80.407
+Surjagarh	19.600	80.417
+Surjagarhtola	19.608	80.423
+Tadgaon	19.421	80.477
+Tadguda	19.352	80.235
+Tadguda	19.644	80.541
+Tadguda	19.979	80.166
+Tadhoor	19.862	80.591
+Tadiguda	19.966	80.390
+Tadmed	19.064	80.751
+Tadobeda	19.753	80.971
+Tadogunda	19.435	80.964
+Tadohur	19.609	80.904
+Tadomar	19.586	80.954
+Tadpali	19.702	80.259
+Tadwayli	19.746	80.601
+Takemeta	19.913	80.629
+Talwada	19.402	80.139
+Tamada	19.673	80.241
+Tamadatola	19.694	80.243
+Targura	19.650	80.543
+Tarjar Nala	19.178	80.483
+Tarmendri	19.120	80.657
+Tarmer	19.067	80.750
+Tatigudam	19.207	80.182
+Tatigudam	19.549	80.249
+Tatkundam	19.547	80.249
+Teka	19.969	80.352
+Tekameta	19.109	80.429
+Tekameta	19.607	80.955
+Tekameta Gutta	19.097	80.411
+Tekampalli	19.396	80.047
+Tekka	19.969	80.352
+Tekla	19.253	80.732
+Tekla	19.459	80.554
+Tekmeta	19.110	80.427
+Telitekla	19.167	80.815
+Terlagarh	19.909	80.444
+Thadbai	19.750	80.583
+Thanbodi	19.478	80.022
+Thigal Nala	19.176	80.507
+Timaram	19.082	80.019
+Timaram M	19.287	80.080
+Timaram S	19.278	80.079
+Timram	19.078	80.030
+Tiralgarh	19.909	80.444
+Tirkameta	19.473	80.521
+Tirkametta	19.464	80.534
+Tirkatola	19.825	80.389
+Titoda (s)	19.616	80.463
+Todgatta	19.736	80.588
+Todiguda	19.965	80.389
+Todka	19.011	80.284
+Todka M	19.011	80.282
+Todka S	19.016	80.280
+Todsa (s)	19.643	80.283
+Todsatola	19.650	80.269
+Toka Jeveli	19.799	80.476
+Tokajabeli	19.821	80.472
+Toke	19.575	80.969
+Tonder	19.191	80.325
+Tonder Orai	19.160	80.342
+Toyanar	19.340	80.930
+Toynar	19.579	80.612
+Triveni Sangam Viewpoint	19.406	80.579
+Tudako	19.783	80.956
+Tumargunda Bk	19.570	80.262
+Tumarkondi	19.596	80.624
+Tumeradi	19.820	80.972
+Tumerigonda	19.270	80.646
+Tumra Kondi	19.614	80.636
+Tumrikasa	19.436	80.220
+Tumritola	19.801	80.576
+Tunkiharia Nadi	19.181	80.174
+Turemarka	19.505	80.827
+Turunga Nadi	19.124	80.200
+Turuoghut	19.734	80.592
+Udanpur	19.969	80.928
+Udera (s)	19.544	80.293
+Uderatola	19.538	80.312
+Udewi	19.626	80.578
+Uliya	19.805	80.572
+Umanur M	19.055	80.073
+Umanur S	19.061	80.065
+Umargatta	19.957	80.460
+Umunur	19.050	80.083
+Urawpara	19.823	80.643
+Urchampalli	19.007	80.674
+Urpanjoor	19.914	80.629
+Usa Nadi	19.565	80.143
+Usebeda	19.382	80.884
+Utam Hill	19.189	80.044
+Vandoli	19.943	80.495
+Vandoll	19.943	80.495
+Vasamundi	19.611	80.183
+Vateli (s)	19.459	80.432
+Vatell	19.680	80.506
+Vedampalli	19.455	80.226
+Venasartola	19.839	80.334
+Venasur	19.839	80.333
+Vengdur	19.461	80.470
+Vikaspalli	19.808	80.128
+Virampalli	19.131	80.188
+Virapuram Vagu	19.157	80.359
+Visamundi	19.507	80.410
+Wabapenda	19.715	80.900
+Wadacha	19.804	80.415
+Wadvi	19.629	80.576
+Waghejhari	19.809	80.296
+Waghezari (s)	19.808	80.296
+Wala	19.699	80.918
+Wala	19.991	80.898
+Walmagad	19.700	80.433
+Wamgatur	19.747	80.572
+Wangeturi	19.752	80.565
+Wategatta	19.757	80.288
+Wateli	19.456	80.432
+Wayanar	19.241	80.678
+Welgur S	19.528	80.064
+Wengnur	19.766	80.196
+Woodera	19.522	80.282
+Yadaddami	19.580	80.514
+Yechali S	19.273	80.430
+Yedampalli	19.120	80.105
+Yedampalli	19.133	80.203
+Yedampalli	19.990	80.280
+Yedanur	19.939	80.052
+Yedasgondi	19.574	80.459
+Yedranga	19.086	80.163
+Yedranga Vagu	19.000	80.257
+Yelachil	19.516	80.156
+Yellaram	19.018	80.250
+Yemali	19.503	80.280
+Yenikabanda	19.132	80.093
+Yeragadda	19.075	80.108
+Yeramnar tola	19.338	80.311
+Yermanar	19.336	80.296
+Yetawahi	19.813	80.280
+Yetawahi	19.863	80.246
+Zarewada	19.602	80.326
+Zuri	19.857	80.311
+Zurri S	19.853	80.297

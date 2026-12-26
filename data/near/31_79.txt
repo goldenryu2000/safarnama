@@ -1,0 +1,29 @@
+Balbala	31.023	79.434
+Balbala West	31.021	79.413
+Chirbas Parbat	31.035	79.053
+Jadhang	31.182	79.044
+Jadhang	31.230	79.070
+Kalidhang	31.044	79.022
+Ma-na Shan-kou	31.068	79.417
+Mana Pass	31.070	79.415
+Matri	31.014	79.071
+Muling La	31.216	79.301
+Neelang	31.113	79.005
+Nelang	31.108	79.007
+Nelang Valley	31.122	79.030
+Nilapani	31.113	79.155
+Pulam Sumda	31.306	79.130
+Saraswati Parvat I	31.032	79.503
+Saraswati Parvat II	31.015	79.508
+Sarup Choti	31.151	79.312
+Sonam	31.233	79.117
+Sri Kailas West	31.007	79.130
+Sri kailas	31.017	79.179
+Sumla	31.364	79.132
+Tara	31.047	79.370
+Thaga La	31.451	79.105
+Tinktia Changdum	31.331	79.154
+Tirpani	31.276	79.107
+Trimukhi East	31.051	79.208
+Trimukhi Parbat	31.035	79.198
+Tsang Chok La	31.341	79.229

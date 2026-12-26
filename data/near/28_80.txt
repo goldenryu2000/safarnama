@@ -1,0 +1,185 @@
+Aliganj	28.110	80.593
+Ambara	28.237	80.554
+Ambhoj	28.851	80.084
+Athara Nambar Pillar	28.827	80.077
+Babathan	28.870	80.080
+Babathan Bazaar	28.870	80.079
+Badkapurwa Chok Charra	28.486	80.925
+Baibaha	28.759	80.254
+Baijudada	28.650	80.364
+Bailband	28.965	80.093
+Baisakha	28.662	80.348
+Baisakhi	28.643	80.396
+Banbasa	28.994	80.072
+Banbasa Barrage	28.997	80.112
+Banbirpur	28.404	80.974
+Banbirpur	28.435	80.933
+Banda	28.241	80.108
+Bankeyganj	28.157	80.415
+Baragaon	28.049	80.070
+Baraiya	28.703	80.348
+Belaha	28.470	80.974
+Belauri	28.680	80.339
+Belauri Bajar	28.682	80.362
+Beldadi	28.776	80.271
+Bhader	28.159	80.583
+Bhagatpur	28.473	80.963
+Bhira	28.332	80.491
+Bhuda	28.730	80.274
+Bhuda Chauraha	28.726	80.272
+Bhudagaudi	28.729	80.285
+Bhura	28.004	80.826
+Bhurakot	28.674	80.358
+Bhursakunda	28.733	80.340
+Bijua	28.271	80.603
+Bilsan	28.976	80.068
+Buddhanagar Dodhara	28.867	80.074
+Chadani	28.960	80.088
+Chakiyakunda	28.737	80.326
+Chakki Bajar Dodhara	28.866	80.082
+Chandan Chauky	28.542	80.769
+Chauda Bigaha	28.633	80.383
+Chauraha	28.705	80.566
+Dakshinpur	28.476	80.921
+Deokali	28.294	80.048
+Deuralighat	28.850	80.070
+Devisthan	28.901	80.069
+Dhakka Chadar	28.673	80.349
+Dhami Toll	28.839	80.075
+Dhangadhi	28.703	80.567
+Dinapur Nala	28.631	80.388
+Doda Nadi	28.584	80.536
+Dodhara Chandani	28.889	80.089
+Duduwaphata	28.454	80.982
+Dudwa	28.510	80.672
+Dulhi	28.152	80.966
+Dumli	28.680	80.349
+Gadaniyagaudi	28.724	80.302
+Gandharpur	28.004	80.026
+Ganeshman Chok Charra	28.481	80.931
+Gaudi	28.770	80.230
+Gaudi Tol	28.469	80.926
+Gauri Phanta	28.683	80.555
+Ghungchiai	28.450	80.083
+Godam tol	28.490	80.962
+Gola Gokarannath	28.075	80.472
+Haidarabad	28.046	80.418
+Haldughat	28.934	80.088
+Hattibojha	28.699	80.360
+Himmatpur	28.498	80.911
+Huddi Nadi	28.978	80.053
+Hunainath Toll	28.922	80.085
+Hurdaiya	28.856	80.084
+Jamania	28.641	80.053
+Jamunaghadi	28.886	80.067
+Janakbasti	28.650	80.436
+Jangilath	28.847	80.092
+Jawalpur	28.466	80.982
+Jhawalpur	28.457	80.987
+Jhutha Nala	28.637	80.635
+Jogbuda Nadi	28.829	80.105
+Kabirganj	28.532	80.383
+Kabirpur Kasganja	28.371	80.075
+Kalika Bajar	28.653	80.452
+Kalinagar	28.625	80.081
+Kalkatta	28.721	80.312
+Kamaiya Mukti Basti	28.499	80.962
+Kamalsa Toll	28.922	80.088
+Kanaiyapur	28.455	80.996
+Kanjabojh	28.879	80.067
+Kanjbhoj	28.869	80.068
+Kanpur	28.738	80.307
+Kauwakheda	28.453	80.989
+Khairani	28.633	80.378
+Khairhana	28.683	80.353
+Khairighat	28.751	80.281
+Khajuwa	28.713	80.309
+Kharwania	28.189	80.959
+Khular	28.203	80.270
+Khutar	28.203	80.270
+Khutiya Nadi	28.638	80.649
+Kistighat	28.876	80.075
+Krisna Hat Bajar	28.907	80.093
+Krisnanagar	28.910	80.084
+Kukra	28.195	80.452
+Kuthia	28.369	80.692
+Kutiya Kabhar	28.828	80.096
+Kutiya Kabhar Dhobhan	28.837	80.093
+Lalbojhi	28.474	80.960
+Lalitpur	28.587	80.742
+Latthaghat	28.914	80.098
+Lisani	28.833	80.089
+Madho Tanda	28.623	80.121
+Maduwachat	28.919	80.085
+Mailani	28.291	80.343
+Majhagai	28.350	80.691
+Manjhra	28.587	80.414
+Manjhra Kalan	28.617	80.391
+Manpur	28.125	80.819
+Mataiya	28.656	80.406
+Mathillo Jhilmila	28.790	80.232
+Mohanpur	28.253	80.245
+Motipur	28.355	80.921
+Motipur	28.674	80.383
+Muhammdpur Kaimi	28.000	80.145
+Mujaha	28.464	80.980
+Mujawa	28.461	80.985
+Nadha	28.534	80.000
+Nahil	28.124	80.046
+Narainpur J	28.499	80.144
+Naurangagau	28.693	80.482
+Naya Richha	28.689	80.364
+Nayangaun	28.873	80.091
+Nayangaun Jagalat	28.882	80.087
+Nighasan	28.235	80.860
+Nimpur	28.581	80.720
+Nuklipur	28.614	80.689
+Pachhilipatti	28.730	80.266
+Pachui	28.706	80.314
+Palia Kalan	28.431	80.581
+Paulaha	28.689	80.335
+Pawayan	28.066	80.103
+Phatiya	28.644	80.412
+Phulbari	28.630	80.699
+Phulbihar	28.074	80.801
+Powayan	28.067	80.097
+Premnagar	28.675	80.351
+Prithivipur	28.473	80.928
+Puliyapur	28.480	80.938
+Purano Bhansar	28.953	80.086
+Puranobas	28.887	80.081
+Puranpur	28.513	80.147
+Pyara Nala	28.555	80.516
+Rakehti	28.216	80.908
+Rauleshwar Tole	28.780	80.280
+Razaganj	28.025	80.571
+Richha	28.678	80.370
+Sabalpur	28.409	80.188
+Sadakghat	28.720	80.291
+Salghari Khola	28.576	80.543
+Saraswati Toll	28.923	80.084
+Sarkhana	28.413	80.604
+Sherpur Kalan	28.512	80.188
+Shivanagar	28.738	80.298
+Shivanagar	28.920	80.061
+Simaldada	28.757	80.265
+Singahi	28.311	80.906
+Singahi Kalan	28.311	80.898
+Siradhani Basti	28.486	80.933
+Sisamdadi	28.752	80.275
+Sukumbasi Basti	28.499	80.963
+Sukumbasi Tol	28.642	80.431
+Sundarnagar	28.837	80.069
+Sundarpur	28.150	80.367
+Sutiya Nala	28.651	80.321
+Tallo Jhilmila	28.775	80.220
+Tatarpur	28.041	80.834
+Tedhuwa	28.648	80.372
+Thekipur	28.478	80.977
+Tikunia	28.375	80.984
+Tin Namber Jogbudha	28.909	80.066
+Tirkaulia	28.467	80.487
+Tisan	28.729	80.311
+Udara	28.041	80.958
+forest	28.627	80.525
+forest	28.834	80.162

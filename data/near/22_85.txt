@@ -1,0 +1,4517 @@
+Abangtangi Buru	22.639	85.155
+Abhaipur	22.341	85.134
+Abhaypur	22.337	85.135
+Abhiramtoli	22.515	85.133
+Abru	22.674	85.855
+Achu	22.597	85.824
+Adalpirhi	22.992	85.653
+Adgundi	22.639	85.685
+Adhikari	22.072	85.797
+Aguruah	22.360	85.394
+Aherbera	22.589	85.496
+Aikuti	22.246	85.534
+Aita	22.554	85.874
+Ajodhaya	22.685	85.734
+Akir	22.810	85.326
+Akodatoli	22.589	85.042
+Alangkel	22.956	85.203
+Algadih	22.472	85.168
+Aliajardin	22.618	85.010
+Ama	22.925	85.030
+Amandiritola	22.979	85.866
+Amarganj	22.483	85.323
+Ambai Marcha	22.059	85.825
+Ambatola	22.520	85.026
+Ambatoli	22.586	85.044
+Ambatoli	22.706	85.037
+Ambatoli	22.784	85.107
+Ambatoli	22.829	85.139
+Ambatoli	22.893	85.128
+Ambatoli	22.950	85.193
+Ambatoli	22.963	85.240
+Ambatoli	22.967	85.122
+Ambia	22.420	85.342
+Ambulba	22.903	85.514
+Amda	22.139	85.829
+Amda	22.739	85.813
+Amdiha	22.266	85.714
+Amita	22.585	85.823
+Amjharan	22.505	85.312
+Amjora	22.190	85.693
+Amlatola	22.543	85.951
+Amrai	22.530	85.477
+Amrai	22.627	85.746
+Amrubeda	22.882	85.513
+Ananddih	22.778	85.799
+Anandpur	22.069	85.637
+Anandpur	22.468	85.171
+Anbatoli	22.581	85.082
+Andhari	22.149	85.907
+Anekesukratola	22.733	85.165
+Angardiha	22.223	85.908
+Angardiha	22.435	85.873
+Angarpada	22.019	85.802
+Angria	22.814	85.374
+Anidih	22.811	85.321
+Anjedbera	22.494	85.601
+Ankolkuti	22.688	85.772
+Ankua	22.310	85.258
+Ankua Buru	22.332	85.226
+Ankua Nadi	22.305	85.263
+Antabera	22.957	85.772
+Antanda	22.878	85.304
+Aola	22.072	85.898
+Apadih	22.891	85.434
+Arahanga	22.896	85.842
+Arahasa	22.477	85.447
+Arahasa	22.595	85.916
+Arahassa	22.751	85.002
+Aranga	22.759	85.575
+Arangapar	22.077	85.614
+Arjanpur	22.592	85.409
+Arjunbila	22.597	85.965
+Arwakocha	22.374	85.248
+Arwan	22.758	85.707
+Asainka	22.084	85.522
+Asanpat	22.122	85.747
+Asantalia	22.596	85.517
+Asantalia	22.697	85.598
+Asantalia	22.732	85.793
+Asura	22.131	85.961
+Asura	22.467	85.824
+Asura	22.744	85.869
+Asva	22.668	85.995
+Atodih	22.565	85.956
+Atra	22.918	85.603
+Babaria	22.292	85.541
+Babudih	22.936	85.919
+Babutoli	22.989	85.815
+Bada Barabil	22.112	85.387
+Badani	22.880	85.583
+Badea	22.699	85.813
+Badetoli	22.761	85.138
+Badgaon	22.030	85.030
+Badidih	22.878	85.387
+Badidih	22.900	85.439
+Badidih	22.987	85.347
+Badrasahi	22.057	85.389
+Badul	22.956	85.901
+Badulungtoli	22.683	85.030
+Baduri	22.433	85.912
+Baduri	22.558	85.861
+Bageabera	22.182	85.746
+Bageakutiburu	22.270	85.248
+Baghai	22.976	85.640
+Baghchata	22.480	85.211
+Baghia	22.683	85.105
+Baghiya	22.680	85.101
+Baghmara	22.754	85.651
+Baghraidih	22.774	85.895
+Baghuahuri	22.689	85.946
+Bagiaburu	22.152	85.957
+Bagichatola	22.993	85.285
+Bagma	22.963	85.316
+Bagre	22.911	85.441
+Bagri	22.911	85.441
+Bagu	22.758	85.206
+Bagunbasa	22.516	85.824
+Baguraulamtoli	22.609	85.064
+Bagurdih	22.903	85.680
+Bagusaring	22.656	85.777
+Bahada	22.234	85.528
+Bahamba	22.864	85.481
+Baharia	22.082	85.896
+Bahburu	22.768	85.165
+Bahda	22.568	85.081
+Baheratoli	22.982	85.098
+Bahonda	22.839	85.502
+Bai Buru	22.851	85.474
+Bai Tuibir	22.526	85.837
+Baiburu	22.133	85.591
+Baiburu	22.173	85.775
+Baida	22.135	85.973
+Baida	22.288	85.979
+Baidmara	22.604	85.533
+Baidnathpur	22.779	85.817
+Baihatu	22.128	85.582
+Baihatu	22.232	85.313
+Baihatu	22.232	85.919
+Baihatu	22.366	85.658
+Baihatu	22.417	85.441
+Baihatu	22.446	85.878
+Baihatu	22.475	85.660
+Baihatu	22.508	85.739
+Baihatu	22.565	85.856
+Baihatu	22.580	85.775
+Baihatu	22.648	85.837
+Baihatu	22.728	85.634
+Baijoro	22.637	85.536
+Baijusai	22.044	85.786
+Baikanki	22.587	85.869
+Baikera	22.592	85.397
+Bailbera	22.620	85.405
+Bainbera	22.287	85.990
+Bainka	22.653	85.662
+Bainsor	22.518	85.008
+Baipi	22.020	85.868
+Baipi	22.472	85.616
+Baipi	22.556	85.581
+Baipiri	22.731	85.574
+Baisai	22.104	85.876
+Baisai	22.540	85.706
+Baisai	22.611	85.756
+Baisatoli	22.615	85.034
+Baiurabahal	22.237	85.024
+Balabandha	22.685	85.889
+Balagunda	22.100	85.367
+Balaipos	22.590	85.482
+Balaitoli	22.803	85.017
+Balamgara	22.853	85.496
+Balampur	22.098	85.646
+Balandia	22.251	85.809
+Balanga	22.990	85.368
+Balangkel	22.801	85.083
+Balbera	22.904	85.800
+Baldeopur	22.830	85.985
+Baldungri	22.464	85.195
+Balgi	22.889	85.250
+Balia	22.386	85.340
+Baliadi	22.238	85.639
+Baliadih	22.802	85.488
+Baliam	22.146	85.004
+Baliapada	22.111	85.873
+Baliaposi	22.122	85.783
+Baliband	22.228	85.926
+Balidaskand	22.157	85.939
+Balidih	22.532	85.910
+Balikera	22.848	85.519
+Balipani	22.731	85.549
+Baliposi	22.687	85.927
+Baljod	22.053	85.138
+Baljori	22.101	85.079
+Baljori	22.294	85.734
+Baljori	22.554	85.453
+Balka	22.233	85.662
+Ballam Buru	22.136	85.002
+Balo	22.952	85.225
+Balohindigiburu	22.274	85.272
+Balrampur	22.774	85.888
+Balraposi	22.007	85.977
+Balsasai	22.056	85.625
+Baluburu	22.424	85.881
+Balugaria	22.661	85.836
+Bamai Buru	22.062	85.168
+Bamai Buru	22.142	85.044
+Bamai Buru	22.608	85.353
+Bamaiburu	22.133	85.548
+Baman Buru	22.849	85.677
+Bamandih	22.967	85.916
+Bamantoli	22.818	85.068
+Bamarda	22.914	85.291
+Bambaisai	22.321	85.602
+Bambo	22.710	85.728
+Bamda	22.839	85.544
+Bamehatu	22.416	85.956
+Bamhni	22.957	85.243
+Bamiabasa	22.495	85.763
+Bamnam	22.817	85.174
+Bamni Nadi	22.694	85.582
+Bamnigutu Nadi	22.685	85.710
+Bamra	22.981	85.732
+Bana Binj	22.635	85.747
+Bana Sanjo	22.429	85.923
+Banabir	22.426	85.981
+Banabira	22.890	85.009
+Banagutu	22.020	85.810
+Banai	22.835	85.091
+Banai Nadi	22.827	85.191
+Banaikela	22.751	85.789
+Banaikera	22.085	85.621
+Banaitola	22.932	85.037
+Banalata	22.268	85.342
+Banalata	22.726	85.596
+Banamgutu	22.627	85.835
+Banamgutu	22.748	85.593
+Banamhatu	22.377	85.969
+Banapiri	22.883	85.442
+Banasai	22.040	85.810
+Banasai	22.739	85.520
+Banatoli	22.748	85.019
+Banda Rangrui	22.629	85.736
+Bandabera	22.394	85.583
+Bandadih	22.525	85.914
+Bandadih	22.589	85.494
+Bandagutu	22.656	85.843
+Bandahaocha	22.963	85.509
+Bandapari	22.799	85.105
+Bandatoli	22.493	85.058
+Banddih	22.725	85.990
+Bande	22.954	85.277
+Bandgaon	22.865	85.328
+Bandhadipa	22.497	85.058
+Bandhatoli	22.855	85.009
+Bandhdi	22.922	85.932
+Bandhdih	22.883	85.361
+Bandhdih	22.909	85.673
+Bandhna	22.569	85.154
+Bandhtoli	22.342	85.210
+Bandhtoli	22.655	85.009
+Bandhtoli	22.994	85.228
+Bandhugara	22.959	85.514
+Bandhutoli	22.341	85.170
+Bandhutoli	22.546	85.128
+Bandhutoli	22.755	85.083
+Bandhutoli	22.807	85.092
+Bandi	22.771	85.644
+Bandi Mamla	22.805	85.360
+Bandijahir	22.788	85.533
+Bandijari	22.442	85.677
+Bandiram	22.779	85.846
+Bando Kumba	22.684	85.382
+Bandobera	22.833	85.565
+Bandodih	22.666	85.578
+Bandolohar	22.764	85.765
+Bandu	22.678	85.136
+Bandu	22.736	85.934
+Bandu	22.959	85.154
+Bandua	22.616	85.934
+Bandudih	22.914	85.833
+Bandudunku	22.758	85.091
+Bandugara	22.959	85.514
+Bandujara	22.962	85.615
+Bandunasa	22.410	85.157
+Bangorkel	22.839	85.273
+Bangrasai	22.712	85.543
+Bangrisai	22.709	85.513
+Bangteltoli	22.771	85.062
+Bangurdih	22.748	85.762
+Bangurkia	22.405	85.315
+Baniakera	22.482	85.739
+Baniduar Buru	22.505	85.497
+Banjikusum	22.700	85.587
+Banjira	22.597	85.479
+Banjira	22.637	85.339
+Bankadih	22.862	85.578
+Bankama	22.831	85.448
+Bankati	22.009	85.745
+Bankati	22.133	85.685
+Bankati	22.675	85.987
+Bankdar	22.149	85.917
+Banki	22.352	85.465
+Banki	22.678	85.016
+Banki	22.954	85.598
+Banki Nadi	22.364	85.396
+Banki Nadi	22.680	85.040
+Bankitapi	22.777	85.610
+Banko	22.034	85.582
+Banko	22.062	85.091
+Banko Nadi	22.085	85.656
+Banksai	22.574	85.902
+Banksai	22.772	85.917
+Banmalipur	22.698	85.627
+Bans Dungri	22.903	85.980
+Banskata	22.093	85.658
+Banskata	22.627	85.375
+Banskona	22.513	85.045
+Banspahari	22.653	85.018
+Banspani	22.146	85.730
+Banstoli	22.591	85.009
+Banstoli	22.830	85.055
+Banstoli	22.941	85.092
+Bantia	22.934	85.434
+Banua	22.587	85.470
+Banum Gara	22.903	85.543
+Baogutu	22.855	85.613
+Bapra Nadi	22.868	85.866
+Baptadih	22.939	85.580
+Bara Amra	22.998	85.908
+Bara Aruwan	22.820	85.783
+Bara Bana	22.640	85.917
+Bara Bandi	22.869	85.765
+Bara Bankou	22.578	85.671
+Bara Belma	22.040	85.885
+Bara Chakri	22.754	85.742
+Bara Chiru	22.621	85.838
+Bara Doana	22.649	85.977
+Bara Gidi	22.530	85.982
+Bara Guira	22.541	85.747
+Bara Guli	22.344	85.989
+Bara Jamboni	22.182	85.950
+Bara Jhinkpani	22.386	85.723
+Bara Kankra	22.730	85.972
+Bara Kata	22.077	85.935
+Bara Kesal	22.731	85.178
+Bara Koita	22.439	85.897
+Bara Kuchia	22.470	85.717
+Bara Kundarjhor	22.282	85.515
+Bara Kurma	22.738	85.701
+Bara Lagia	22.523	85.700
+Bara Lisia	22.387	85.741
+Bara Lota	22.640	85.780
+Bara Mirgilindi	22.290	85.696
+Bara Nadi	22.993	85.601
+Bara Nanda	22.217	85.611
+Bara Pokhria	22.364	85.976
+Bara Pukharia	22.518	85.778
+Bara Pungsia	22.310	85.706
+Bara Purnapani	22.475	85.691
+Bara Ramloi	22.183	85.024
+Bara Runju	22.304	85.922
+Bara Segoi	22.874	85.735
+Bara Supaisai	22.728	85.721
+Bara Tengrani	22.682	85.912
+Barabasa	22.476	85.637
+Barabil	22.086	85.536
+Barabil	22.310	85.935
+Baradih	22.979	85.963
+Baradih	22.991	85.898
+Baradih	22.999	85.831
+Baradopa	22.754	85.494
+Baragaon	22.781	85.901
+Barahsai	22.771	85.806
+Barai	22.413	85.435
+Baraibir	22.561	85.493
+Baraiburu	22.164	85.368
+Baraiburu	22.226	85.739
+Baraiburu	22.364	85.260
+Baraiburu	22.763	85.258
+Baraila	22.508	85.344
+Baraitoli	22.836	85.095
+Barajamda	22.164	85.408
+Barakanka	22.041	85.797
+Baramsal	22.738	85.763
+Barandia	22.528	85.733
+Barang Buru	22.619	85.149
+Baratoli	22.806	85.015
+Baratoli	22.878	85.045
+Baratoli	22.961	85.060
+Barbera	22.544	85.081
+Barbil	22.112	85.387
+Barbil	22.711	85.906
+Barchamgutu	22.347	85.206
+Barda	22.671	85.664
+Barda	22.889	85.111
+Bardadih	22.413	85.902
+Bardi	22.094	85.557
+Bardih	22.488	85.048
+Bardih	22.548	85.933
+Bardih	22.591	85.966
+Bardih	22.762	85.812
+Bardih	22.765	85.759
+Bardih	22.822	85.875
+Baredih	22.874	85.519
+Baredih	22.916	85.716
+Baredih	22.980	85.631
+Barehdihtola	22.971	85.598
+Bargi	22.991	85.495
+Bargidih	22.922	85.488
+Bargiput	22.850	85.820
+Barhabinda	22.988	85.988
+Barhai	22.560	85.930
+Barhai	22.621	85.974
+Barhakata	22.676	85.573
+Barhampokri	22.135	85.722
+Barhmatand	22.706	85.962
+Bari	22.534	85.411
+Bari	22.865	85.360
+Baribera	22.948	85.609
+Baridih	22.839	85.386
+Baridih	22.869	85.470
+Barijol	22.571	85.841
+Barikir	22.874	85.413
+Baring	22.693	85.117
+Barinijkel	22.978	85.466
+Baripi	22.609	85.730
+Barjdih	22.858	85.412
+Barjo	22.708	85.081
+Barjo	22.821	85.259
+Barkaduli	22.618	85.002
+Barkand	22.326	85.978
+Barkani	22.763	85.657
+Barkatoli	22.962	85.209
+Barkela	22.915	85.329
+Barketoli	22.943	85.082
+Barki	22.311	85.890
+Barkimara	22.284	85.939
+Barkuli	22.991	85.107
+Barkundia	22.496	85.871
+Barla	22.071	85.692
+Barmita	22.163	85.798
+Barnatoli	22.714	85.028
+Barodatoli	22.932	85.551
+Barpani	22.560	85.173
+Barpos	22.438	85.208
+Barsira	22.878	85.898
+Barta	22.335	85.569
+Bartoli	22.636	85.037
+Bartoli	22.686	85.054
+Bartoli	22.830	85.022
+Bartoli	22.862	85.221
+Bartoli	22.877	85.131
+Bartoli	22.900	85.163
+Bartoli	22.929	85.351
+Bartoli	22.951	85.298
+Bartoli	22.988	85.195
+Bartoli	22.998	85.315
+Baru	22.894	85.788
+Baru Gutu	22.509	85.795
+Baru Uriring	22.722	85.223
+Barubera	22.976	85.560
+Barubura	22.201	85.556
+Barudih	22.866	85.461
+Barudih	22.952	85.448
+Baruhatu	22.864	85.589
+Baruhatu	22.893	85.701
+Baruhatu	22.911	85.402
+Barukundi	22.649	85.529
+Barukuti	22.563	85.705
+Barupiri	22.998	85.360
+Barusai	22.129	85.810
+Barusai	22.151	85.987
+Barusai	22.160	85.871
+Barusai	22.208	85.911
+Barusai	22.262	85.728
+Barusai	22.385	85.875
+Barutoa	22.426	85.606
+Barutola	22.855	85.501
+Basa	22.620	85.738
+Basadih	22.903	85.370
+Basagutu	22.062	85.995
+Basahatu	22.139	85.950
+Basahatu	22.276	85.685
+Basahatu	22.385	85.832
+Basahatu	22.587	85.780
+Basahatu	22.679	85.793
+Basakuti	22.506	85.794
+Basakuti	22.638	85.729
+Basalur Buru	22.250	85.851
+Basangiri	22.799	85.235
+Basasai	22.198	85.752
+Basasai	22.357	85.834
+Basdebpur	22.025	85.521
+Basdeopur	22.083	85.697
+Bashudih	22.867	85.691
+Basiakocha	22.943	85.782
+Basilemba	22.858	85.215
+Basira	22.159	85.680
+Basitika	22.065	85.501
+Baski	22.058	85.902
+Baski	22.203	85.763
+Baski	22.907	85.104
+Bastapur	22.003	85.567
+Basudebpur	22.715	85.927
+Basutoli	22.873	85.159
+Basutoli	22.944	85.773
+Batasai	22.347	85.868
+Batiasai	22.355	85.657
+Batideritoli	22.555	85.024
+Batidih	22.672	85.920
+Batigutu	22.442	85.951
+Batisai	22.038	85.963
+Batma	22.435	85.147
+Bawais	22.446	85.697
+Bayang	22.810	85.771
+Bdchamhatu	22.667	85.727
+Begnadih	22.689	85.938
+Begnadih	22.749	85.871
+Begun	22.621	85.550
+Beherabindha	22.579	85.408
+Behra	22.558	85.262
+Belbera	22.906	85.848
+Beldartoli	22.776	85.058
+Belkidura	22.649	85.074
+Belkidura Nadi	22.660	85.060
+Belpos	22.524	85.441
+Belposi	22.115	85.672
+Belsiagarh	22.773	85.116
+Benatangar	22.687	85.533
+Benbera Kushtia	22.883	85.859
+Bengra Nadi	22.485	85.963
+Bera	22.564	85.344
+Bera Duia	22.312	85.336
+Bera Duia	22.503	85.465
+Bera Gangda	22.308	85.405
+Bera Hundru	22.498	85.397
+Bera Ichinda	22.492	85.166
+Bera Irge	22.752	85.026
+Bera Kaim	22.682	85.302
+Bera Kasai	22.541	85.239
+Bera Kenduda	22.523	85.088
+Bera Lumin	22.650	85.098
+Bera Nadi	22.545	85.245
+Bera Raika	22.286	85.465
+Bera Tulunda	22.493	85.100
+Bera Uriring	22.730	85.226
+Beradih	22.991	85.478
+Beramundui	22.158	85.887
+Berasai	22.570	85.534
+Bergamdih	22.898	85.657
+Beritoli	22.874	85.012
+Beritoli	22.986	85.013
+Betajhori	22.067	85.907
+Betbai	22.576	85.861
+Bhadria	22.554	85.239
+Bhagabandh	22.006	85.961
+Bhagabila	22.271	85.921
+Bhagiberna	22.388	85.173
+Bhairatoli	22.666	85.055
+Bhaktauli	22.549	85.251
+Bhaliadih	22.707	85.659
+Bhaliadih	22.736	85.557
+Bhalubasa	22.697	85.614
+Bhalubasa	22.707	85.975
+Bhaludungri	22.470	85.162
+Bhaluk	22.972	85.925
+Bhalukpahari	22.814	85.992
+Bhalupani	22.539	85.962
+Bhalurangi	22.571	85.487
+Bhamarpani	22.031	85.936
+Bhandartoli	22.573	85.010
+Bhandartoli	22.649	85.049
+Bhandartoli	22.870	85.119
+Bhandra	22.871	85.336
+Bhanghtoli	22.978	85.801
+Bhanjiulti	22.860	85.516
+Bharandia	22.726	85.492
+Bharbharia	22.323	85.931
+Bharnia	22.813	85.613
+Bharsudih	22.942	85.393
+Bhelaidih	22.786	85.966
+Bhelwatoli	22.881	85.079
+Bhetia	22.427	85.828
+Bhonda	22.167	85.830
+Bhondarisai	22.663	85.929
+Bhondgaon	22.092	85.584
+Bhongaon	22.032	85.228
+Bhoya	22.678	85.812
+Bhubut Pass	22.363	85.077
+Bhud	22.720	85.199
+Bhuinadih	22.995	85.786
+Bhurkuli	22.590	85.942
+Bhurkuli	22.729	85.900
+Bhurkunda	22.835	85.713
+Bhursa	22.628	85.962
+Bhursabera	22.718	85.042
+Bhursudih	22.956	85.595
+Bhurudih	22.980	85.664
+Bhutnasa	22.607	85.419
+Bhuyan Deogaon	22.720	85.499
+Bicha Buru	22.625	85.191
+Bicha Buru	22.655	85.395
+Bicha Buru	22.824	85.441
+Bicha Gutu	22.642	85.797
+Bichaburu	22.148	85.771
+Bichaburu	22.289	85.779
+Bichaburutoli	22.680	85.096
+Bichagutu	22.225	85.585
+Bichagutu	22.404	85.967
+Bichasai	22.290	85.799
+Bichatola	22.476	85.007
+Bidal Buru	22.717	85.479
+Biddiri	22.376	85.803
+Biddiri	22.813	85.704
+Bidiri	22.830	85.644
+Bidrisai	22.542	85.474
+Bijabasa	22.456	85.977
+Bijadih	22.592	85.974
+Bijai	22.755	85.989
+Bijai Nadi	22.651	85.617
+Bijai Nadi	22.707	85.500
+Bijaigiri	22.956	85.829
+Bijaisai	22.158	85.964
+Bijar	22.866	85.681
+Bijatola	22.376	85.109
+Bikrampur	22.575	85.455
+Bikrampur	22.701	85.945
+Bikuli	22.263	85.691
+Bila	22.498	85.447
+Bilaititola	22.649	85.457
+Bimasai	22.025	85.898
+Bimasai	22.146	85.949
+Bimasai	22.200	85.659
+Bimburu	22.772	85.366
+Binda	22.910	85.287
+Binda Sarjam	22.802	85.694
+Bindadiri	22.854	85.261
+Bindi Rangrui	22.641	85.733
+Bindisai	22.246	85.715
+Bingburu	22.417	85.938
+Bingrauli Buru	22.824	85.531
+Bingtopang	22.457	85.770
+Bingwa	22.804	85.468
+Binika	22.570	85.480
+Binj	22.696	85.789
+Binjo	22.435	85.110
+Bipalkuda	22.321	85.094
+Biramchanderpur	22.719	85.901
+Biramke	22.997	85.198
+Biratoli	22.880	85.171
+Birbanki	22.891	85.514
+Birda	22.796	85.297
+Birdadih	22.770	85.933
+Birjhutola	22.523	85.041
+Birkel	22.685	85.240
+Birnibera	22.763	85.019
+Birsatoli	22.793	85.128
+Birsatoli	22.967	85.450
+Birsingh	22.468	85.648
+Birsinghdih	22.941	85.556
+Birsinghsai	22.027	85.959
+Birsorra	22.864	85.406
+Birta	22.914	85.085
+Biruli	22.527	85.052
+Biruli Ghat	22.535	85.066
+Birwatoli	22.950	85.307
+Bishanpur	22.980	85.212
+Bishnupaduka	22.682	85.924
+Biskata	22.049	85.925
+Bisna Buru	22.841	85.517
+Bisrampur	22.554	85.959
+Bisrampur	22.844	85.021
+Bistampada	22.658	85.534
+Bistampur	22.649	85.957
+Bistompur	22.444	85.784
+Bita	22.557	85.945
+Bititola	22.738	85.227
+Bitkulsia	22.139	85.065
+Biwan	22.328	85.301
+Boatoli	22.977	85.457
+Bobonga	22.800	85.390
+Bodhtoli	22.515	85.120
+Bodikucha Gara	22.692	85.207
+Bodorasai	22.706	85.856
+Boeka	22.591	85.543
+Boesatoli	22.898	85.282
+Boka Gara	22.503	85.737
+Bokamaratoli	22.554	85.064
+Bokhatoli	22.624	85.030
+Bokolotoli	22.563	85.060
+Boktoli	22.747	85.132
+Bolani	22.113	85.336
+Bolanikhodan	22.113	85.336
+Bonai	22.463	85.649
+Bondia	22.286	85.335
+Bondolgutu	22.533	85.697
+Bondral	22.225	85.024
+Bonga Buru	22.601	85.735
+Bonga Buru	22.677	85.348
+Bonga Buru	22.796	85.377
+Bongaburu	22.094	85.544
+Bongahuru	22.771	85.246
+Bongasindri	22.404	85.991
+Bongasiu	22.431	85.333
+Bonjosai	22.215	85.529
+Bonjsai	22.424	85.899
+Boradoro	22.720	85.658
+Boranga	22.368	85.163
+Bordihi	22.705	85.542
+Boreta	22.467	85.110
+Borkela	22.557	85.690
+Borkesri	22.000	85.710
+Borobil	22.592	85.782
+Borodore	22.539	85.725
+Boroe	22.693	85.084
+Borotika	22.571	85.191
+Bosokera	22.865	85.700
+Bramini Buru	22.238	85.081
+Brindaban	22.553	85.419
+Budah	22.919	85.533
+Budepata	22.891	85.595
+Budhaburu	22.288	85.276
+Budhadih	22.820	85.535
+Budhamara	22.008	85.713
+Budu	22.989	85.031
+Buhta	22.570	85.748
+Buhura	22.206	85.897
+Buhuta	22.569	85.733
+Bujusai	22.210	85.814
+Bukasai	22.201	85.637
+Bundu	22.351	85.394
+Bundumamel	22.902	85.238
+Bunumda	22.429	85.102
+Bunumda	22.672	85.849
+Bunumlata	22.331	85.885
+Burabasa	22.437	85.934
+Burahuri	22.388	85.214
+Burapa Buru	22.653	85.484
+Burguan	22.388	85.348
+Burha Kaman	22.149	85.640
+Burhadih	22.957	85.835
+Buribil	22.486	85.125
+Buribura	22.898	85.743
+Burigora	22.641	85.583
+Burigutu	22.772	85.870
+Burikaen	22.872	85.535
+Burima	22.884	85.346
+Buritopa	22.749	85.812
+Buriuli	22.686	85.369
+Burju	22.994	85.330
+Burjudih	22.818	85.860
+Burka	22.988	85.128
+Burramdih	22.952	85.309
+Bursuan	22.245	85.030
+Bursupiri	22.903	85.633
+Buru Baljori	22.290	85.754
+Buru Duia	22.510	85.485
+Buru Goilkera	22.647	85.290
+Buru Hundru	22.505	85.388
+Buru Ichinda	22.484	85.150
+Buru Kaim	22.688	85.305
+Buru Kasai	22.556	85.231
+Buru Kenduda	22.537	85.073
+Buru Lumin	22.653	85.114
+Buru Marcha	22.270	85.841
+Buru Nalita	22.817	85.668
+Buru Raika	22.284	85.483
+Buru Sasangda	22.117	85.283
+Buru Siringsia	22.323	85.687
+Buru Tulunda	22.506	85.095
+Burudih	22.629	85.956
+Burudih	22.746	85.865
+Burudih	22.791	85.537
+Burudih	22.808	85.677
+Burudih	22.940	85.574
+Burudih	22.973	85.787
+Burudih	22.980	85.430
+Burugara	22.904	85.592
+Buruhadah	22.978	85.362
+Buruhatu	22.088	85.819
+Buruhatu	22.162	85.768
+Buruhatu	22.179	85.975
+Buruhatu	22.200	85.601
+Buruhatu	22.399	85.684
+Buruhatu	22.497	85.855
+Buruhatu	22.559	85.691
+Buruhatu	22.561	85.776
+Buruhatu	22.897	85.784
+Buruhatu	22.919	85.353
+Buruhatu	22.937	85.832
+Buruikuti Buru	22.565	85.612
+Burujol	22.581	85.841
+Buruma	22.938	85.322
+Burungkel	22.669	85.188
+Burunglohar	22.744	85.765
+Burusai	22.205	85.574
+Burusai	22.356	85.885
+Burusigu	22.976	85.777
+Burutoli	22.869	85.161
+Butisai	22.033	85.744
+Butisal	22.037	85.755
+Chacha	22.695	85.753
+Chadri Buru	22.821	85.936
+Chagra	22.884	85.537
+Chaibasa	22.550	85.802
+Chainpur Khas	22.671	85.693
+Chaipagara	22.345	85.624
+Chaipi	22.883	85.366
+Chaitanpur	22.798	85.995
+Chaitanpur	22.871	85.857
+Chakamtodang	22.755	85.272
+Chaki	22.773	85.405
+Chakia	22.991	85.149
+Chakradharpur	22.676	85.629
+Chakri	22.180	85.861
+Chakrobasa	22.556	85.777
+Chakunda	22.906	85.259
+Chalgi	22.435	85.723
+Chalgida	22.668	85.077
+Chalkad	22.869	85.464
+Chamakpur	22.021	85.483
+Chamkoduria	22.636	85.866
+Champa Gara Nadi	22.842	85.122
+Champaba	22.773	85.301
+Champad	22.857	85.765
+Champila	22.156	85.949
+Champua	22.067	85.666
+Chamratoli	22.758	85.100
+Chamratoli	22.978	85.278
+Chamrudih	22.756	85.827
+Chanan Nadi	22.950	85.104
+Chandagutu	22.933	85.332
+Chandan Khiri	22.524	85.926
+Chandarpur	22.996	85.133
+Chandbaria	22.198	85.924
+Chandedih	22.908	85.719
+Chanderjarki	22.714	85.600
+Chandia Buru	22.536	85.549
+Chandipos	22.593	85.438
+Chandiposi	22.534	85.432
+Chandri	22.669	85.671
+Chandru Buru	22.904	85.948
+Chandura	22.965	85.531
+Chandusai	22.165	85.960
+Chankusai	22.529	85.659
+Charadih	22.955	85.421
+Charai	22.581	85.893
+Chararapa	22.449	85.683
+Chararda Buru	22.256	85.878
+Charbandi	22.475	85.145
+Chari Buru	22.255	85.922
+Chari Buru	22.644	85.710
+Charibasa	22.396	85.932
+Chartola	22.544	85.028
+Chatakpur	22.928	85.179
+Chatamburu	22.271	85.315
+Chatamhutub	22.925	85.434
+Chatamkocha	22.939	85.895
+Chatamsal	22.929	85.565
+Chatma	22.821	85.390
+Chatradih	22.912	85.320
+Chatrisai	22.071	85.879
+Chatuburu	22.262	85.408
+Chatudatola	22.904	85.773
+Chatuhasa	22.894	85.670
+Chauke	22.619	85.951
+Chaulibasa	22.956	85.955
+Chaunradih	22.568	85.996
+Chaurarapa	22.416	85.122
+Chauthatoli	22.909	85.169
+Chayadih	22.989	85.754
+Chendea	22.598	85.722
+Chendo Nadi	22.113	85.649
+Chengarjor Nadi	22.953	85.081
+Chengdubi	22.694	85.893
+Chengre	22.796	85.141
+Chetansika	22.557	85.706
+Chetauli	22.822	85.481
+Chhankata	22.586	85.448
+Chhapardan	22.366	85.127
+Chhata Nadi	22.928	85.054
+Chhatarbanda	22.010	85.191
+Chherianar	22.047	85.681
+Chhitaitoli	22.882	85.027
+Chhopi Nadi	22.954	85.080
+Chhota Amda	22.744	85.807
+Chhota Aruwan	22.817	85.797
+Chhota Bana	22.638	85.933
+Chhota Bandi	22.867	85.761
+Chhota Bankou	22.569	85.650
+Chhota Belma	22.030	85.897
+Chhota Chakri	22.747	85.751
+Chhota Doana	22.644	85.972
+Chhota Gidi	22.519	85.980
+Chhota Guntia	22.603	85.771
+Chhota Kankra	22.720	85.962
+Chhota Kesal	22.811	85.217
+Chhota Koita	22.436	85.891
+Chhota Kuira	22.537	85.532
+Chhota Kurna	22.420	85.180
+Chhota Lagia	22.507	85.713
+Chhota Luia	22.390	85.508
+Chhota Lunti	22.117	85.897
+Chhota Lupung	22.666	85.950
+Chhota Mirgilindi	22.285	85.688
+Chhota Murda	22.475	85.957
+Chhota Nagra	22.236	85.304
+Chhota Paharpur	22.659	85.993
+Chhota Pokhria	22.369	85.992
+Chhota Raikhomon	22.138	85.907
+Chhota Ramloi	22.213	85.033
+Chhota Runju	22.321	85.919
+Chhota Segoi	22.873	85.742
+Chhota Tengrani	22.688	85.913
+Chhotkaduil	22.631	85.017
+Chichigara	22.965	85.348
+Chilabera	22.655	85.628
+Chilku	22.789	85.864
+Chilma	22.588	85.908
+Chimi Kunti	22.374	85.710
+Chimihatu	22.582	85.866
+Chimisai	22.393	85.843
+Chimisai	22.457	85.879
+Chimra	22.046	85.572
+Chingida	22.770	85.516
+Chingijari	22.507	85.622
+Chipibandih	22.986	85.688
+Chirabera	22.700	85.090
+Chiramatha	22.462	85.130
+Chirchi	22.446	85.911
+Chirchi Nadi	22.494	85.939
+Chirgal	22.979	85.757
+Chiria	22.311	85.276
+Chiriagot	22.149	85.982
+Chiriapahari	22.380	85.998
+Chiriapahari	22.427	85.813
+Chirkubera	22.815	85.322
+Chirobera	22.221	85.049
+Chiru	22.668	85.839
+Chirubasa	22.387	85.953
+Chirubera	22.650	85.620
+Chirudih	22.745	85.723
+Chirudih	22.927	85.392
+Chirudih	22.985	85.768
+Chirung	22.622	85.119
+Chitadih	22.788	85.965
+Chitan	22.926	85.428
+Chitan Dahanga	22.856	85.218
+Chitapiri	22.931	85.006
+Chitimiti	22.406	85.937
+Chitir	22.585	85.273
+Chitpil	22.799	85.540
+Chittimitti	22.585	85.694
+Chmpabaha	22.880	85.137
+Choenhatu	22.623	85.789
+Chogosai	22.089	85.856
+Choka	22.962	85.969
+Chokediri	22.355	85.941
+Cholebasa	22.399	85.979
+Chonapada	22.096	85.680
+Chondordih	22.895	85.369
+Chopai Buru	22.697	85.397
+Choradih	22.890	85.791
+Chorak Pathar	22.823	85.966
+Choramba	22.868	85.519
+Chorgi	22.301	85.335
+Chorka Dungri	22.403	85.218
+Choya	22.408	85.820
+Chuada	22.361	85.738
+Chuba	22.749	85.076
+Chudiauli	22.814	85.484
+Chuklu	22.902	85.541
+Chukri	22.806	85.251
+Chukru	22.937	85.015
+Chumdibli	22.943	85.631
+Chunddih	22.989	85.964
+Chura	22.981	85.565
+Churdag	22.853	85.149
+Churdagtoli	22.704	85.063
+Churdahtoli	22.794	85.040
+Churgi	22.955	85.124
+Churgui	22.659	85.740
+Churuin	22.684	85.755
+Churulkir	22.440	85.579
+Churuya	22.828	85.654
+Chutiasai	22.237	85.652
+Chuzangda	22.736	85.480
+Dabgo Buru	22.626	85.620
+Dabra Buru	22.261	85.948
+Dadadih	22.899	85.490
+Dadimara	22.717	85.997
+Dadio	22.720	85.306
+Dadka Gara	22.555	85.255
+Dadtola	22.992	85.294
+Dahu	22.788	85.072
+Dahutoli	22.842	85.015
+Daibo	22.967	85.711
+Daimar	22.664	85.173
+Dakadihi	22.494	85.979
+Dakuasai	22.146	85.525
+Dakuditoli	22.615	85.097
+Dalagutu	22.330	85.678
+Dalaikela	22.520	85.412
+Dalaikela	22.756	85.777
+Dalbhanga	22.888	85.682
+Dalgaram	22.936	85.992
+Daliamarchatoli	22.734	85.036
+Dalki	22.609	85.565
+Dalki	22.720	85.597
+Daloi	22.514	85.419
+Dalsai	22.109	85.552
+Damadiri	22.842	85.768
+Damrea	22.922	85.337
+Damudarpur	22.241	85.683
+Damudarsai	22.039	85.854
+Damudarsai	22.070	85.816
+Damudih	22.734	85.545
+Damupur	22.048	85.516
+Danauli	22.209	85.557
+Danda	22.657	85.627
+Dandtoli	22.681	85.056
+Dandtoli	22.997	85.172
+Dandukocha	22.904	85.411
+Dangil	22.853	85.571
+Dangli	22.835	85.485
+Dango	22.827	85.697
+Dangoaposi	22.169	85.589
+Dangobasa	22.306	85.229
+Dangordih	22.984	85.675
+Dangurpi	22.558	85.746
+Danguwapasi	22.169	85.588
+Danta Buru	22.093	85.143
+Danti	22.690	85.661
+Daobera	22.117	85.642
+Daogara	22.946	85.335
+Dapaldaroli	22.611	85.002
+Dara	22.460	85.907
+Dara Nadi	22.993	85.801
+Daraikocha	22.704	85.982
+Darang	22.751	85.280
+Darbila	22.213	85.780
+Darbo	22.522	85.356
+Darda	22.970	85.866
+Darhtoli	22.917	85.038
+Darhtoli	22.955	85.024
+Darida	22.973	85.821
+Darima	22.430	85.854
+Darkada	22.804	85.586
+Darkada	22.813	85.310
+Darla	22.996	85.209
+Darposi	22.050	85.744
+Darposi	22.078	85.666
+Darposi	22.377	85.926
+Dasaidih	22.757	85.905
+Dasauri	22.935	85.614
+Dasrusai	22.361	85.890
+Dastoli	22.877	85.019
+Dauberaburu	22.934	85.715
+Daudih	22.813	85.489
+Daudongoa	22.392	85.716
+Daugada	22.914	85.421
+Dauhrang	22.838	85.452
+Daujat Buru	22.853	85.531
+Dausokoe	22.453	85.636
+Dautoli	22.872	85.000
+Dautumba	22.359	85.235
+Deai	22.707	85.369
+Debrasai	22.218	85.734
+Dehuridih	22.553	85.919
+Dehuridih	22.698	85.925
+Dehuridih	22.784	85.815
+Dekela	22.942	85.344
+Delgapara	22.042	85.844
+Deliamarcha	22.568	85.820
+Delisud	22.915	85.209
+Deltoia	22.787	85.111
+Demkapada	22.326	85.902
+Demuholi	22.374	85.230
+Dengsargi	22.696	85.529
+Deo Nadi	22.396	85.587
+Deo River	22.372	85.383
+Deogaon	22.097	85.631
+Deogaon	22.455	85.999
+Deogaon	22.689	85.639
+Deogirisahi	22.732	85.902
+Deojhari	22.266	85.984
+Deojhori	22.113	85.985
+Deojhori	22.301	85.663
+Deoli	22.741	85.849
+Deoposi	22.247	85.666
+Deorisai	22.316	85.400
+Deposai	22.746	85.698
+Derang	22.845	85.138
+Deruan	22.485	85.309
+Deswali Nadi	22.589	85.113
+Deswar Pahar	22.936	85.680
+Dewa	22.664	85.335
+Dewanbir	22.562	85.513
+Dewatola	22.883	85.132
+Dewridih	22.997	85.619
+Dhadkidih	22.724	85.569
+Dhadkidih	22.738	85.978
+Dhadkidih	22.764	85.884
+Dhadkidih	22.779	85.998
+Dhadkidih	22.826	85.813
+Dhadkidih	22.917	85.936
+Dhalabani	22.594	85.459
+Dhanapali	22.330	85.108
+Dhanapali Village	22.326	85.109
+Dhangaon	22.626	85.662
+Dhansari	22.139	85.841
+Dhanudihi	22.571	85.966
+Dhanyatiri	22.067	85.754
+Dharamdih	22.767	85.814
+Dharamdiha	22.655	85.896
+Dharamsai	22.605	85.636
+Dhaunthatola	22.532	85.035
+Dhipasai	22.092	85.714
+Dhipasai	22.219	85.646
+Dhipasai	22.660	85.879
+Dhoba	22.982	85.542
+Dhobadhobin	22.065	85.941
+Dhobadia	22.564	85.550
+Dhobadiha	22.695	85.901
+Dhobanara	22.749	85.592
+Dhobasai	22.763	85.568
+Dhobatama	22.885	85.990
+Dhobil	22.256	85.298
+Dhobila	22.289	85.957
+Dhobisoso	22.990	85.048
+Dhodrobaru	22.476	85.091
+Dholadih	22.503	85.962
+Dholadih	22.632	85.912
+Dhudrauli	22.756	85.112
+Dhunaburu	22.909	85.997
+Dhunadih	22.869	85.672
+Dhuripada	22.579	85.986
+Diankel	22.930	85.111
+Didsai	22.784	85.837
+Digarsahi	22.742	85.910
+Digbartoli	22.661	85.050
+Digha	22.227	85.075
+Dighi	22.691	85.980
+Dighi	22.813	85.293
+Dighi	22.844	85.377
+Dighiposi	22.081	85.832
+Digri	22.833	85.020
+Digri	22.925	85.086
+Diguarsai	22.357	85.891
+Diku Balkand	22.208	85.823
+Diku Ponga	22.227	85.243
+Dilasai	22.006	85.871
+Dilsurjam	22.883	85.553
+Diltagatoli	22.983	85.318
+Dimbukel	22.879	85.099
+Dimbutoli	22.970	85.163
+Dimda	22.842	85.329
+Dinai	22.971	85.897
+Dinashasan	22.490	85.999
+Dinatoli	22.832	85.126
+Dinatoli	22.840	85.180
+Dinatoli	22.966	85.444
+Dinda Buru	22.138	85.124
+Dinda Matkam Buru	22.153	85.226
+Dindakuar	22.083	85.901
+Dindakuar	22.237	85.581
+Dindapai	22.665	85.344
+Dindiburu	22.030	85.924
+Dipa	22.429	85.196
+Dipasai	22.049	85.780
+Diribsila	22.381	85.168
+Dirigo	22.115	85.914
+Diringatoli	22.966	85.105
+Diriora	22.835	85.884
+Dirisai	22.401	85.911
+Dirlang	22.959	85.934
+Dirtara Nadi	22.752	85.734
+Disusai	22.268	85.697
+Diuridih	22.997	85.619
+Divbera	22.932	85.518
+Dobakhera	22.902	85.985
+Doborosai	22.551	85.835
+Dobrobasa	22.401	85.985
+Dodarda	22.860	85.629
+Dodari	22.319	85.330
+Dodari Buru	22.718	85.252
+Doengar	22.840	85.055
+Dokata	22.383	85.919
+Dokata	22.401	85.725
+Dolandih	22.723	85.913
+Dolandih	22.747	85.945
+Dolda	22.912	85.411
+Dolda	22.982	85.325
+Doldari	22.692	85.025
+Dolki	22.517	85.230
+Domari Tola	22.962	85.587
+Domboro	22.681	85.761
+Domjori	22.793	85.986
+Domodih	22.983	85.786
+Domra	22.748	85.554
+Domtoli	22.364	85.155
+Dongakata	22.014	85.513
+Dongakata	22.375	85.207
+Dongasai	22.142	85.982
+Dongasai	22.188	85.953
+Donkahatu	22.530	85.849
+Dopai	22.651	85.746
+Doraa	22.974	85.581
+Doriya	22.974	85.581
+Dorkhajharia	22.912	85.189
+Doro	22.824	85.804
+Duarparam	22.758	85.567
+Duarsai	22.285	85.534
+Duarsini Buru	22.750	85.476
+Dubmusai	22.650	85.893
+Dubrajpur	22.965	85.986
+Dudamarcha	22.472	85.481
+Dudhi	22.727	85.948
+Dudhkundi	22.675	85.698
+Dudjori	22.210	85.804
+Dudkundi	22.801	85.421
+Dudpani	22.223	85.818
+Dudri	22.965	85.280
+Dudur	22.832	85.246
+Dudurta	22.233	85.005
+Dugni	22.758	85.977
+Dugunia	22.452	85.302
+Duhuri	22.178	85.902
+Duia	22.317	85.347
+Duikasai	22.745	85.629
+Duinansai	22.248	85.795
+Dukaisai	22.338	85.977
+Dukhiadih	22.787	85.757
+Dukri	22.806	85.636
+Dukurdih	22.356	85.226
+Dulartoli	22.836	85.119
+Dulbaiang	22.973	85.360
+Dulki	22.459	85.741
+Dulkiburu	22.126	85.568
+Dulma Buru	22.667	85.477
+Dulmi	22.930	85.979
+Dumang Siring	22.416	85.845
+Dumangdiri	22.864	85.159
+Dumardih	22.986	85.876
+Dumardiha	22.688	85.996
+Dumardiha	22.694	85.680
+Dumardiha	22.735	85.552
+Dumaria	22.503	85.416
+Dumaria	22.571	85.017
+Dumbari	22.804	85.366
+Dumbartoli	22.800	85.013
+Dumbartoli	22.848	85.055
+Dumbaru	22.814	85.339
+Dumbibasa	22.533	85.681
+Dumbisai	22.547	85.816
+Dumirta	22.081	85.337
+Dumirta	22.356	85.149
+Dumirta	22.500	85.117
+Dumirtatoli	22.502	85.114
+Dumloi	22.317	85.137
+Dumpripada	22.734	85.591
+Dumria	22.197	85.784
+Dumurdia	22.536	85.858
+Dumurdih	22.103	85.562
+Dumurjoa	22.290	85.617
+Dunduchu	22.454	85.692
+Dundupiri	22.949	85.407
+Dungijharia	22.521	85.064
+Dungijharia Nadi	22.674	85.018
+Dungo Kata Nadi	22.724	85.817
+Dungratoli	22.878	85.003
+Dunumgutu	22.277	85.717
+Dura	22.637	85.343
+Durdungi	22.758	85.125
+Durdurda	22.779	85.510
+Duriam	22.816	85.634
+Durirta	22.022	85.629
+Durirta	22.148	85.607
+Durirta	22.364	85.730
+Duruabasa	22.569	85.751
+Duruadih	22.086	85.606
+Durudih	22.973	85.410
+Durula	22.374	85.698
+Durusai	22.737	85.731
+Eburah	22.979	85.342
+Echkeng	22.633	85.861
+Edelbera	22.618	85.525
+Edelbera	22.665	85.694
+Elajangi	22.899	85.524
+Elihasa	22.854	85.516
+Erkora	22.788	85.316
+Ermera	22.953	85.062
+Etiasa	22.869	85.510
+Etkedih	22.986	85.403
+Etre	22.884	85.312
+Gagamarcha	22.821	85.704
+Gaiadih	22.870	85.325
+Gaigai	22.904	85.353
+Gaira	22.503	85.920
+Gaisuti	22.599	85.901
+Gajgaon	22.757	85.157
+Gajgaon	22.989	85.265
+Gajidih	22.761	85.610
+Gajimakutiburu	22.259	85.273
+Gajpur	22.526	85.427
+Gajubasa	22.470	85.795
+Gajudih	22.759	85.859
+Galetoli	22.856	85.006
+Galubasa	22.616	85.784
+Galudih	22.776	85.732
+Galugutu	22.160	85.878
+Gamaria	22.084	85.729
+Gamaria	22.427	85.356
+Gamaria	22.655	85.752
+Gamharia	22.973	85.540
+Ganaloya	22.982	85.246
+Gandamara	22.693	85.734
+Gandekeda	22.801	85.200
+Gandi Buru	22.553	85.557
+Gandimundi	22.822	85.447
+Gandkida	22.174	85.926
+Gandkida	22.820	85.531
+Gandpur	22.764	85.832
+Ganduratoli	22.882	85.180
+Gangabasa	22.494	85.815
+Gangai Buru	22.193	85.219
+Gangda	22.303	85.399
+Gangda Lor	22.390	85.522
+Gangemundi	22.334	85.765
+Gangidih	22.620	85.918
+Gangira	22.977	85.223
+Gango	22.981	85.799
+Gangokocha	22.910	85.973
+Gangpur	22.130	85.727
+Gangudih	22.813	85.844
+Ganjhutoli	22.628	85.043
+Ganjhutoli	22.697	85.017
+Ganjia	22.450	85.883
+Ganjra	22.526	85.715
+Ganjudih	22.960	85.516
+Ganmor	22.448	85.263
+Ganti Buru	22.587	85.648
+Gaoburu	22.195	85.628
+Gaoburu	22.395	85.491
+Gaodighia	22.164	85.589
+Gara Rajabasa	22.619	85.765
+Garahatu	22.139	85.993
+Garahatu	22.354	85.884
+Garahatu	22.486	85.843
+Garahatu	22.487	85.725
+Garahatu	22.659	85.793
+Garahatu	22.823	85.092
+Garai	22.828	85.025
+Garai	22.914	85.321
+Garamda Buru	22.729	85.314
+Garaparamhatu	22.341	85.883
+Garasai	22.120	85.889
+Garatola	22.894	85.676
+Garatoli	22.670	85.087
+Gardisai	22.665	85.826
+Garganji	22.994	85.051
+Garhatoli	22.882	85.012
+Garhsidam	22.780	85.122
+Garhtola	22.527	85.036
+Gariaduba	22.124	85.698
+Garjai Buru	22.231	85.555
+Gasar	22.966	85.467
+Gaugutu	22.303	85.902
+Gaurangdih	22.730	85.959
+Gaurbera	22.940	85.230
+Gaurhundra	22.086	85.501
+Gaurtoli	22.512	85.155
+Gedum	22.958	85.021
+Gelealor	22.749	85.681
+Gelua	22.868	85.594
+Gendtoli	22.878	85.125
+Gendung	22.328	85.204
+Gerai	22.754	85.252
+Geredih	22.798	85.600
+Gerenda	22.967	85.179
+Gerenda	22.972	85.141
+Geresai	22.537	85.987
+Getatoli	22.941	85.242
+Getelbera	22.929	85.887
+Ghagara Nadi	22.558	85.477
+Ghagarbeda	22.048	85.752
+Ghagarbera	22.046	85.755
+Ghaghari	22.934	85.252
+Ghaghra	22.884	85.537
+Ghagi	22.736	85.996
+Ghagra	22.413	85.216
+Ghagra	22.503	85.893
+Ghagra	22.681	85.513
+Ghagra	22.693	85.664
+Ghagri	22.599	85.804
+Ghagri	22.848	85.375
+Ghagri	22.955	85.858
+Ghandih	22.899	85.680
+Ghansara	22.918	85.276
+Ghasitoli	22.886	85.040
+Ghasitoli	22.987	85.819
+Ghatkuri	22.303	85.393
+Gholandia	22.014	85.153
+Ghorabanda	22.037	85.860
+Ghorabandha	22.027	85.863
+Ghoraduba	22.537	85.375
+Ghoralang	22.766	85.915
+Ghulamsai	22.055	85.775
+Gidibasang	22.426	85.907
+Giridharpur	22.010	85.579
+Giru	22.693	85.216
+Girupani	22.901	85.654
+Gitikendu	22.277	85.600
+Gitil Nadi	22.945	85.010
+Gitilata	22.729	85.741
+Gitilbera	22.883	85.423
+Gitilbera	22.942	85.485
+Gitilberatola	22.998	85.593
+Gitildiri	22.905	85.212
+Gitilpi	22.116	85.610
+Gitilpi	22.347	85.879
+Gitilpi	22.511	85.808
+Gitilpi	22.544	85.527
+Gitiluli	22.604	85.115
+Gitiluli	22.770	85.488
+Gititader	22.444	85.928
+Goai	22.794	85.434
+Gobardhan	22.058	85.843
+Gobardhansai	22.041	85.984
+Gobindpur	22.082	85.663
+Gobindpur	22.383	85.177
+Gobindpur	22.615	85.567
+Gobindpur	22.738	85.890
+Gobrogaon	22.104	85.672
+Gobru Pahar	22.000	85.378
+Gochudih	22.366	85.226
+Godongkocha	22.872	85.409
+Godori	22.088	85.647
+Goer	22.698	85.113
+Gogagutu	22.981	85.693
+Gohira	22.541	85.289
+Gohirabera	22.506	85.150
+Goilkera	22.508	85.378
+Goipai	22.793	85.361
+Goiri	22.829	85.379
+Gokultoli	22.570	85.135
+Golasai	22.619	85.518
+Golkera	22.630	85.601
+Golkera	22.798	85.070
+Golmunda	22.596	85.497
+Gombharia	22.088	85.805
+Gomeahatu	22.541	85.840
+Gomiadih	22.905	85.727
+Gomiburu	22.881	85.369
+Gondai	22.698	85.823
+Gondamara	22.597	85.994
+Gondasai	22.587	85.454
+Gondpur	22.490	85.185
+Gondra	22.874	85.096
+Gonosai	22.151	85.613
+Gontura	22.991	85.510
+Gopalpur	22.717	85.757
+Gopalpur	22.720	85.556
+Gopalpur	22.761	85.596
+Gopalpur	22.811	85.923
+Gopaltola	22.883	85.478
+Gopapur	22.054	85.580
+Gopidih	22.763	85.827
+Gopinathpur	22.736	85.661
+Gopinathpur	22.763	85.808
+Gopinathpur	22.801	85.985
+Gopla	22.921	85.141
+Gopur	22.364	85.177
+Gora Nadi	22.876	85.696
+Goratoli	22.979	85.287
+Gordih	22.966	85.942
+Gorra	22.628	85.050
+Gorsod	22.793	85.064
+Gosaindih	22.998	85.601
+Goshartoli	22.845	85.229
+Goshartoli	22.861	85.151
+Gota Amba	22.538	85.483
+Gotai	22.692	85.793
+Gotampi	22.488	85.685
+Gotompi	22.505	85.693
+Gotsereng	22.172	85.948
+Gowaltoli	22.977	85.047
+Gua	22.214	85.388
+Guabera	22.727	85.844
+Gudlupiri	22.874	85.185
+Gudri	22.688	85.209
+Gufu	22.925	85.126
+Guibera	22.576	85.569
+Guigam	22.618	85.584
+Guira	22.531	85.743
+Gujritola	22.971	85.923
+Gulia	22.515	85.947
+Gulia Murda	22.480	85.946
+Gulisai	22.232	85.504
+Gulka Pokhria	22.501	85.803
+Gulkahatu	22.448	85.755
+Gulruan	22.527	85.264
+Gulu	22.572	85.088
+Gulu	22.879	85.266
+Guma	22.270	85.082
+Gumandih	22.705	85.948
+Gumandih	22.781	85.962
+Gumandih	22.962	85.728
+Gumdadih	22.770	85.707
+Gumdapokhar	22.411	85.978
+Gumphuburu	22.329	85.260
+Gumpila	22.720	85.074
+Gumpila	22.930	85.238
+Gumpu	22.860	85.769
+Gumpuru	22.905	85.300
+Gumua	22.441	85.757
+Gumua Gara	22.532	85.783
+Gunadih	22.715	85.969
+Gundiposi	22.495	85.716
+Gundipua	22.499	85.821
+Gundiuli	22.528	85.193
+Gundori	22.610	85.197
+Gunja	22.813	85.628
+Gunjadi	22.971	85.932
+Gunjaghara	22.010	85.210
+Gunjauli	22.932	85.465
+Gunjutoli	22.987	85.780
+Gunti	22.922	85.620
+Guntia	22.672	85.707
+Guphu	22.929	85.130
+Gura	22.395	85.804
+Guradih	22.765	85.906
+Gurasai	22.057	85.800
+Guratoli	22.890	85.157
+Gurgaon	22.116	85.803
+Gurgaon	22.485	85.188
+Gurgudiri	22.879	85.686
+Gurgurchuan	22.957	85.206
+Gurguria	22.582	85.550
+Gurhmi	22.971	85.262
+Guria	22.978	85.127
+Guriapi	22.145	85.973
+Gurjuadi	22.708	85.782
+Gurlupada	22.751	85.818
+Gurlupiri	22.848	85.456
+Gurma	22.971	85.863
+Gurulipiri	22.837	85.512
+Gutibaru	22.984	85.747
+Gutigara	22.956	85.341
+Gutijharan	22.155	85.010
+Gutijharan Nadi	22.146	85.000
+Gutuhatu	22.300	85.696
+Gutuhatu	22.451	85.705
+Gutuhatu	22.479	85.751
+Gutuhatu	22.666	85.718
+Gutuhatu	22.851	85.119
+Gutuhatu	22.915	85.721
+Gutusai	22.567	85.423
+Gutusai	22.708	85.934
+Habanghatu	22.844	85.598
+Habo	22.894	85.191
+Haditoli	22.967	85.448
+Hadur	22.784	85.668
+Hakagoi	22.404	85.230
+Hakahata	22.322	85.401
+Hakata Gara	22.653	85.613
+Haki Chapat	22.767	85.267
+Halamtoli	22.730	85.120
+Halang Buru	22.633	85.132
+Halmad	22.705	85.404
+Hamsada	22.025	85.807
+Hamsada	22.265	85.482
+Hamsada Nadi	22.334	85.303
+Handibhanga	22.085	85.682
+Hangraburu	22.281	85.744
+Hanjidtoli	22.707	85.116
+Hanridih	22.887	85.361
+Hansa	22.995	85.278
+Hansda	22.757	85.850
+Hapat	22.778	85.287
+Hapi	22.143	85.945
+Hapugutu	22.198	85.745
+Haralma	22.881	85.430
+Haram Buru	22.597	85.252
+Harango Buru	22.599	85.694
+Harasuku	22.763	85.113
+Haratoli	22.798	85.014
+Haratoli	22.807	85.493
+Harba	22.972	85.712
+Harbagarh	22.959	85.688
+Hardalu	22.708	85.990
+Hardiatola	22.982	85.618
+Hardimaha Buru	22.225	85.990
+Hariharpur	22.003	85.552
+Hariharpur	22.007	85.505
+Harila	22.484	85.826
+Harimara	22.624	85.529
+Haripi	22.375	85.844
+Harira	22.497	85.734
+Harisai	22.754	85.850
+Harivanja	22.810	85.834
+Harjora	22.789	85.557
+Harna	22.725	85.874
+Harni	22.826	85.371
+Harni Gara	22.767	85.352
+Harobasa	22.505	85.721
+Harta	22.545	85.171
+Hartahatu	22.396	85.607
+Hartatoli	22.766	85.135
+Haruakhamon	22.090	85.841
+Harue	22.967	85.545
+Hat Gamaria	22.271	85.742
+Hat Gamharia	22.271	85.742
+Hat Matkam	22.487	85.836
+Hathekocha	22.922	85.882
+Hathia	22.712	85.626
+Hathiburu	22.682	85.706
+Hathimara	22.688	85.883
+Hathiora	22.035	85.176
+Hati Siring	22.493	85.966
+Hatia	22.753	85.914
+Hatikeltoli	22.567	85.002
+Hatiluka Buru	22.575	85.413
+Hatimanda	22.473	85.848
+Hatimanda	22.488	85.723
+Hatinghore	22.605	85.047
+Hatnabera	22.249	85.514
+Hatnabera	22.455	85.835
+Hatnabera	22.629	85.975
+Hatnabera	22.821	85.601
+Hatnabera	22.909	85.754
+Hatnada	22.636	85.032
+Hatnada	22.768	85.112
+Hatnada	22.821	85.227
+Hatnada	22.843	85.313
+Hatnada	22.860	85.928
+Hatnalodang	22.760	85.690
+Hatujola	22.283	85.401
+Hatumundi	22.856	85.253
+Hautoli	22.673	85.095
+Hebentoli	22.660	85.105
+Hedih	22.983	85.442
+Hemromdih	22.985	85.430
+Hendeburu	22.098	85.698
+Hendediri	22.259	85.292
+Hensa	22.730	85.913
+Hensal	22.545	85.925
+Henua	22.341	85.342
+Heperburu	22.004	85.848
+Hepsel	22.989	85.702
+Heremda	22.820	85.345
+Heremda	22.977	85.882
+Herma	22.504	85.939
+Hesaband	22.528	85.654
+Hesabera	22.359	85.687
+Hesadi	22.468	85.898
+Hesadi	22.784	85.352
+Hesakocha	22.924	85.934
+Hesapi	22.106	85.759
+Hesapi	22.255	85.633
+Heselberel	22.007	85.822
+Heselburu	22.352	85.441
+Heselgutu	22.073	85.947
+Heselkuti	22.130	85.712
+Heselkuti	22.820	85.658
+Heselpata	22.094	85.719
+Hessabera	22.558	85.144
+Hessapiri	22.929	85.536
+Hetgora	22.970	85.333
+Hijia	22.590	85.613
+Hindusai	22.744	85.773
+Hirabandh	22.714	85.603
+Hiri	22.858	85.452
+Hirni falls	22.808	85.365
+Hirung	22.619	85.278
+Hisabera	22.919	85.239
+Hitachindgitoli	22.695	85.089
+Ho Balkand	22.191	85.822
+Hoburu	22.334	85.320
+Hochar	22.896	85.472
+Hohundra	22.090	85.502
+Hoinlor	22.672	85.369
+Holonguli	22.229	85.231
+Hon Gara	22.509	85.891
+Hontopa	22.523	85.188
+Hor Lor	22.619	85.822
+Horo	22.566	85.321
+Horomoto	22.054	85.291
+Horomutu	22.054	85.290
+Hotor	22.933	85.133
+Hoyohatu	22.796	85.558
+Huangdih	22.847	85.274
+Hulsetoli	22.603	85.063
+Hundi	22.988	85.891
+Hundura	22.054	85.739
+Hurangda	22.642	85.878
+Hurangda	22.719	85.520
+Hurangda	22.773	85.587
+Hurangda	22.846	85.858
+Hurda	22.499	85.038
+Hurdupsai	22.225	85.760
+Huringdih	22.761	85.880
+Hurpi	22.579	85.068
+Hurua	22.967	85.545
+Husir	22.931	85.166
+Hutup Gara	22.984	85.077
+Hutupsud	22.137	85.529
+Hututua	22.593	85.215
+Hututua	22.758	85.097
+Icha	22.552	85.911
+Icha	22.974	85.037
+Ichaburu	22.146	85.624
+Ichadih	22.878	85.716
+Ichadih	22.880	85.828
+Ichadih	22.970	85.407
+Ichadih	22.974	85.494
+Ichagutu	22.748	85.283
+Ichagutu	22.854	85.361
+Ichagutu Buru	22.114	85.136
+Ichahatu	22.546	85.557
+Ichahatu	22.636	85.692
+Ichahatu	22.729	85.529
+Ichahatu	22.833	85.493
+Ichahatu	22.850	85.761
+Ichakoti	22.369	85.652
+Ichakuti	22.059	85.850
+Ichakuti	22.151	85.510
+Ichakuti	22.368	85.832
+Ichakuti	22.418	85.976
+Ichakuti	22.468	85.851
+Ichakuti	22.517	85.746
+Ichakuti	22.602	85.596
+Ichakuti	22.604	85.895
+Ichapi	22.016	85.768
+Ichapi	22.041	85.937
+Ichapi	22.252	85.741
+Ichapi	22.447	85.902
+Ichapiri	22.451	85.194
+Ichapiri	22.981	85.714
+Ichapur	22.450	85.805
+Ichinda	22.674	85.641
+Idalbera	22.864	85.234
+Idaldih	22.950	85.321
+Idalhurung	22.904	85.460
+Ili Gara	22.522	85.906
+Ilidih	22.669	85.653
+Iligara	22.332	85.749
+Iligara	22.505	85.904
+Indipiri	22.893	85.317
+Indkata	22.692	85.596
+Indkuri	22.464	85.756
+Indura	22.706	85.470
+Iohakuti	22.897	85.536
+Ipi	22.143	85.926
+Ipilsingi	22.373	85.825
+Irgetoli	22.672	85.134
+Isaitola	22.869	85.414
+Itakudar	22.741	85.941
+Itam	22.842	85.078
+Itar	22.141	85.864
+Itar	22.702	85.650
+Itar Baljori	22.184	85.545
+Iti	22.863	85.297
+Iti	22.926	85.350
+Itidih	22.924	85.356
+Itihassa	22.754	85.608
+Itihassa	22.803	85.293
+Jadabdih	22.754	85.716
+Jadburu	22.138	85.642
+Jadudih	22.506	85.954
+Jadudih	22.994	85.776
+Jagannathpur	22.001	85.553
+Jagannathpur	22.077	85.623
+Jagannathpur	22.221	85.639
+Jagannathpur	22.713	85.961
+Jagarnathpur	22.768	85.892
+Jagda	22.394	85.695
+Jagda	22.417	85.632
+Jagda	22.876	85.337
+Jagdatola	22.816	85.526
+Jagtapur	22.729	85.769
+Jaharbera	22.121	85.532
+Jaherbera	22.841	85.237
+Jahirdih	22.784	85.515
+Jahirpi	22.246	85.695
+Jahumtiburu	22.302	85.300
+Jaiardih	22.909	85.827
+Jaidobera	22.973	85.676
+Jaintgarh	22.072	85.673
+Jaipbirabera	22.828	85.540
+Jaipur	22.250	85.726
+Jaipur	22.528	85.892
+Jairampiri	22.953	85.416
+Jajoli	22.869	85.574
+Jalangatoli	22.794	85.097
+Jalangtoli	22.599	85.063
+Jalartudang	22.897	85.277
+Jalasar	22.789	85.168
+Jalasar	22.847	85.254
+Jalatoli	22.620	85.024
+Jalda	22.572	85.684
+Jaldar	22.385	85.937
+Jalmadi	22.769	85.125
+Jalmai	22.808	85.191
+Jalmai	22.822	85.354
+Jalpo	22.934	85.754
+Jamali	22.304	85.112
+Jamarposi	22.019	85.783
+Jamarposi	22.179	85.892
+Jambai Buru	22.102	85.208
+Jambela	22.584	85.137
+Jambira	22.372	85.372
+Jambohal	22.767	85.996
+Jambui	22.590	85.717
+Jamda	22.175	85.429
+Jamda Buru	22.854	85.930
+Jamdah	22.851	85.749
+Jamdaha	22.998	85.954
+Jamdalak	22.051	85.591
+Jamdi	22.185	85.640
+Jamdi	22.282	85.670
+Jamdi	22.499	85.299
+Jamdi	22.601	85.987
+Jamdih	22.700	85.685
+Jamerda Buru	22.854	85.938
+Jamjoi	22.667	85.358
+Jamjui	22.296	85.552
+Jamkojori	22.301	85.962
+Jamkundia	22.103	85.522
+Jamkundia	22.254	85.315
+Jamongarhatoli	22.738	85.041
+Jampani	22.106	85.557
+Jampuda	22.871	85.589
+Jampura	22.932	85.643
+Jamra	22.867	85.269
+Jamraburu	22.392	85.322
+Jamsara	22.885	85.666
+Jamtai	22.481	85.033
+Jamtai	22.736	85.244
+Jamtiril	22.583	85.219
+Jamtoli	22.693	85.033
+Jamtoli	22.856	85.109
+Jamtoli	22.912	85.091
+Jamtoli	22.982	85.186
+Jamtuti	22.742	85.629
+Jamuda	22.130	85.554
+Jamuda	22.152	85.858
+Jangi Buru	22.228	85.964
+Jangiburu	22.320	85.798
+Jangkuda	22.969	85.707
+Janko	22.716	85.456
+Jankopai	22.734	85.377
+Janoa	22.663	85.520
+Janta	22.794	85.647
+Janta	22.964	85.934
+Jantalbera	22.654	85.618
+Janti Gara	22.737	85.182
+Janumbera	22.712	85.816
+Janumpidi	22.907	85.831
+Janumpiri	22.911	85.375
+Jaobera	22.415	85.853
+Japno	22.967	85.750
+Japud	22.887	85.419
+Japut	22.832	85.117
+Jaragoda	22.895	85.769
+Jaraikela	22.317	85.133
+Jaraitoli	22.760	85.109
+Jarakel	22.606	85.395
+Jarakel	22.693	85.243
+Jarakel	22.755	85.339
+Jarakel	22.864	85.071
+Jarapokhar	22.383	85.574
+Jaratoli	22.356	85.135
+Jaratoli	22.357	85.204
+Jaratoli	22.777	85.050
+Jarbera	22.963	85.435
+Jargo	22.961	85.781
+Jaria	22.940	85.218
+Jaripada	22.089	85.758
+Jarka	22.718	85.574
+Jarkandi	22.774	85.174
+Jarkatala	22.747	85.827
+Jarkatoli	22.913	85.077
+Jarki	22.714	85.571
+Jarko Nadi	22.985	85.547
+Jarpat Gara	22.044	85.981
+Jarutola	22.322	85.159
+Jata Buru	22.572	85.643
+Jatandi	22.857	85.618
+Jatangbi	22.250	85.749
+Jatanpur	22.023	85.655
+Jatara Gara	22.631	85.379
+Jatarma	22.759	85.223
+Jate	22.661	85.322
+Jate	22.923	85.263
+Jatesereng	22.518	85.392
+Jatibah	22.771	85.042
+Jatisiring	22.083	85.995
+Jatra Buru	22.095	85.177
+Jatragutu	22.240	85.593
+Jattua	22.861	85.524
+Jaubera	22.478	85.250
+Jawaibera	22.863	85.533
+Jawajanjir	22.817	85.712
+Jaypur	22.751	85.593
+Jebdih	22.982	85.883
+Jenadih	22.984	85.587
+Jenasai	22.724	85.659
+Jenasai	22.731	85.725
+Jereidaburu	22.254	85.392
+Jerimungra	22.040	85.574
+Jetia	22.262	85.556
+Jhajhara	22.782	85.568
+Jhakrasai	22.513	85.436
+Jhalak	22.540	85.970
+Jhaliamara	22.583	85.420
+Jhaliaposi	22.655	85.920
+Jhanda Buru	22.176	85.026
+Jhanda Buru	22.712	85.120
+Jharbera	22.036	85.997
+Jharbera	22.065	85.025
+Jharbera	22.242	85.055
+Jhargaon	22.053	85.379
+Jhargaon	22.534	85.435
+Jhariatoli	22.852	85.003
+Jharnasa	22.508	85.409
+Jhatnitola	22.965	85.087
+Jhilruan	22.509	85.460
+Jhingamarcha	22.606	85.461
+Jhinkpani	22.422	85.746
+Jhirjhor	22.326	85.481
+Jhobri	22.966	85.924
+Jhoratoli	22.839	85.111
+Jhoratoli	22.875	85.073
+Jhoratoli	22.914	85.061
+Jhumpra	22.609	85.404
+Jhunjki	22.846	85.887
+Jibanbadi	22.686	85.634
+Jibasai	22.359	85.913
+Jibilong	22.903	85.016
+Jijida	22.894	85.425
+Jikilata	22.310	85.656
+Jikilota	22.832	85.286
+Jiling Buru	22.569	85.616
+Jiling Buru	22.741	85.445
+Jilingbera	22.931	85.710
+Jilingburu	22.697	85.878
+Jilingburu	22.874	85.196
+Jilingburu	22.909	85.148
+Jilingda	22.794	85.798
+Jilingda	22.882	85.795
+Jilinggutu	22.610	85.185
+Jilingkel	22.976	85.425
+Jilingsereng	22.813	85.149
+Jilkula	22.562	85.271
+Jilugara	22.833	85.480
+Jimidartoli	22.896	85.001
+Jinkabera	22.630	85.366
+Jintugara	22.214	85.657
+Jirai	22.469	85.998
+Jirai	22.788	85.382
+Jirai Nadi	22.448	85.972
+Jiring	22.903	85.583
+Jirpani	22.141	85.583
+Jitali	22.952	85.561
+Joalibhanga	22.050	85.951
+Joda	22.025	85.424
+Joddiha	22.576	85.937
+Joddiha	22.669	85.907
+Jogibera	22.687	85.609
+Jogidaru	22.512	85.672
+Joginanda	22.128	85.610
+Jogirdhar	22.072	85.510
+Jogisoso	22.990	85.059
+Jogodih	22.887	85.697
+Johantoli	22.773	85.130
+Jojo	22.765	85.943
+Jojobera	22.942	85.526
+Jojobir	22.721	85.151
+Jojoda	22.604	85.145
+Jojoda	22.633	85.441
+Jojoda	22.684	85.497
+Jojoda Nadi	22.283	85.332
+Jojodatoli	22.575	85.004
+Jojodih	22.777	85.777
+Jojodih	22.971	85.558
+Jojogutu	22.459	85.245
+Jojohatu	22.203	85.943
+Jojohatu	22.513	85.632
+Jojohatu	22.530	85.673
+Jojohatu	22.563	85.728
+Jojokurma	22.735	85.693
+Jojosai	22.115	85.526
+Jojotola	22.539	85.034
+Jojotola	22.889	85.780
+Jojotoli	22.859	85.231
+Jojowalitoli	22.745	85.104
+Joluburu	22.324	85.357
+Jomro	22.662	85.535
+Jondasai	22.203	85.926
+Jonkosason	22.690	85.856
+Jopno	22.878	85.550
+Jora Pokhria	22.376	85.882
+Jorapokhar	22.411	85.765
+Jorapokhari	22.589	85.457
+Jorapokhri	22.014	85.572
+Jordiha	22.721	85.746
+Jordiha	22.773	85.982
+Joripada	22.054	85.609
+Joro	22.636	85.322
+Joro	22.731	85.645
+Joro Sarjam	22.828	85.777
+Jorobari	22.507	85.063
+Jorobari	22.513	85.216
+Jorponda	22.483	85.046
+Joteasai	22.103	85.724
+Jotratoli	22.977	85.014
+Joyasai	22.168	85.606
+Jugidih	22.788	85.708
+Jugnatoli	22.558	85.067
+Juitoli	22.766	85.105
+Juldiha	22.162	85.731
+Junbani	22.557	85.972
+Junbani Nuton	22.551	85.972
+Juradih	22.981	85.652
+Jurgu	22.926	85.976
+Jurguria	22.658	85.950
+Jurkidih	22.985	85.638
+Jurmu	22.880	85.290
+Jutta	22.504	85.992
+Kabragutu	22.509	85.685
+Kabrisiling	22.772	85.004
+Kada Jamuda	22.127	85.552
+Kadajaint	22.097	85.772
+Kadalbera	22.477	85.882
+Kadaldih	22.840	85.484
+Kadaldih	22.869	85.392
+Kadalkecha	22.495	85.320
+Kadalsukua	22.356	85.418
+Kadambera	22.792	85.915
+Kadamdiha	22.151	85.880
+Kadamdiha	22.533	85.530
+Kadamdiha	22.659	85.948
+Kadamdiha	22.744	85.911
+Kadamdiha	22.779	85.824
+Kadamtoli	22.500	85.053
+Kadamtoli	22.598	85.011
+Kadkusan	22.924	85.526
+Kadoari	22.123	85.874
+Kadokara	22.095	85.657
+Kaida	22.480	85.265
+Kaida	22.613	85.723
+Kaida	22.816	85.642
+Kaida Buru	22.609	85.715
+Kaika	22.823	85.274
+Kain	22.586	85.097
+Kainbanki	22.590	85.083
+Kainsua	22.424	85.447
+Kainua	22.474	85.729
+Kairom	22.513	85.285
+Kajurda	22.990	85.082
+Kajuria	22.428	85.345
+Kakobera	22.952	85.951
+Kakuita	22.274	85.632
+Kalai Buru	22.609	85.614
+Kalaia	22.168	85.612
+Kalaia	22.213	85.847
+Kalaidih	22.743	85.723
+Kalajor	22.866	85.962
+Kalapathar	22.673	85.960
+Kalet	22.867	85.138
+Kalia Nadi	22.303	85.014
+Kalikabera	22.721	85.545
+Kalimati	22.264	85.760
+Kalkalgutu	22.070	85.902
+Kamai	22.607	85.132
+Kamalpur	22.784	85.940
+Kamarbasa	22.592	85.925
+Kamarbera	22.356	85.239
+Kamargaon	22.690	85.196
+Kamarhatu	22.529	85.797
+Kamarmundi	22.798	85.660
+Kamigara	22.798	85.528
+Kamirda	22.832	85.624
+Kamonia	22.111	85.633
+Kamra	22.900	85.121
+Kamrora	22.716	85.326
+Kamrora	22.744	85.190
+Kanakloya	22.921	85.035
+Kanaroia	22.655	85.048
+Kanatoli	22.817	85.106
+Kanchanpur	22.025	85.649
+Kanchanpur	22.782	85.923
+Kandadih	22.821	85.882
+Kandajori	22.766	85.393
+Kandangbasa	22.599	85.762
+Kandari	22.999	85.683
+Kandarkera	22.081	85.702
+Kandegutu	22.392	85.951
+Kandeon	22.769	85.382
+Kander	22.890	85.395
+Kanderkuti	22.880	85.832
+Kandesai	22.257	85.710
+Kandetoli	22.602	85.056
+Kandi	22.573	85.144
+Kandir	22.890	85.395
+Kanjahri	22.834	85.452
+Kankarda	22.486	85.118
+Kanki	22.594	85.872
+Kankosi	22.522	85.871
+Kankrapat	22.076	85.596
+Kankusi	22.853	85.230
+Kansora	22.705	85.482
+Kanta	22.502	85.005
+Kantabartoli	22.688	85.136
+Kantabila	22.097	85.757
+Kantamandi	22.080	85.881
+Kantasimla	22.006	85.920
+Kanunum	22.827	85.229
+Kanupur	22.059	85.529
+Kanusai	22.090	85.888
+Kaparia	22.984	85.594
+Kapariya	22.984	85.594
+Kaplang	22.853	85.733
+Kaporsai	22.555	85.818
+Kara	22.445	85.349
+Karagaria	22.139	85.686
+Karaiatoli	22.836	85.441
+Karaikela	22.706	85.538
+Karalor	22.861	85.744
+Karamburu	22.312	85.636
+Karampada	22.066	85.226
+Karampoda	22.065	85.226
+Karamta Buru	22.667	85.416
+Karandagora	22.716	85.878
+Karanja	22.926	85.352
+Karanjadih	22.819	85.542
+Karanjia	22.097	85.856
+Karanjia	22.109	85.739
+Karanjia	22.194	85.730
+Karanjia	22.254	85.576
+Karanjtoli	22.897	85.272
+Karanjtoli	22.926	85.156
+Karanjtoli	22.977	85.041
+Karanjtoli	22.978	85.144
+Karanjtoli	22.997	85.004
+Karanka	22.853	85.238
+Karanti Buru	22.892	85.961
+Karantola	22.940	85.102
+Karantoli	22.857	85.108
+Karatoli	22.980	85.304
+Karbarapi	22.335	85.668
+Kareasai	22.345	85.874
+Kareda	22.564	85.129
+Karedatoli	22.713	85.016
+Karerango	22.937	85.731
+Kari	22.699	85.253
+Kariahatu	22.467	85.627
+Kariamba	22.411	85.620
+Kariasindri	22.441	85.942
+Karika	22.832	85.353
+Karima	22.401	85.632
+Karjoli	22.580	85.656
+Karka Laugar	22.822	85.367
+Karkasam	22.922	85.452
+Karkata	22.562	85.724
+Karkata	22.824	85.768
+Karkata	22.841	85.365
+Karkatatoli	22.852	85.209
+Karkouli	22.833	85.546
+Karla	22.784	85.310
+Karla	22.785	85.611
+Karlajori	22.582	85.763
+Karmaba	22.661	85.486
+Karo River	22.496	85.219
+Karo River	22.615	85.202
+Karodih	22.816	85.483
+Karodih	22.864	85.340
+Karotol	22.904	85.065
+Karra	22.859	85.547
+Karra	22.903	85.003
+Karsakola	22.197	85.763
+Karu	22.790	85.294
+Karudih	22.905	85.375
+Karuntia Buru	22.728	85.365
+Karwa	22.847	85.344
+Kasea	22.300	85.385
+Kasia	22.424	85.990
+Kasia	22.477	85.771
+Kasida	22.583	85.947
+Kasidih	22.848	85.921
+Kasijoa	22.545	85.566
+Kasijora	22.347	85.124
+Kasipur	22.362	85.215
+Kasipur	22.729	85.570
+Kasipur	22.730	85.867
+Kasira	22.011	85.594
+Kasira	22.162	85.699
+Kasmar	22.855	85.458
+Kasmar	22.972	85.102
+Kaspur	22.112	85.894
+Kasrauli	22.850	85.565
+Kasruan	22.542	85.422
+Katadih	22.830	85.873
+Kataguju	22.672	85.964
+Katakara	22.479	85.380
+Katamba	22.445	85.478
+Katanga	22.617	85.905
+Katepara	22.213	85.698
+Katharjorah	22.192	85.050
+Katiasai	22.198	85.549
+Katidiri	22.226	85.576
+Katidiri	22.830	85.240
+Katigutu	22.562	85.837
+Katikora	22.224	85.542
+Katingkei	22.839	85.040
+Katingkel	22.625	85.233
+Katingkel	22.835	85.358
+Katingkel	22.916	85.314
+Katlahesa	22.890	85.568
+Katsdih	22.887	85.672
+Katui	22.883	85.493
+Katwa	22.683	85.588
+Katwa	22.863	85.308
+Katwan	22.782	85.856
+Kawasai	22.401	85.834
+Kebetkura	22.560	85.533
+Kebra	22.569	85.309
+Kechrogarhatoli	22.601	85.022
+Kedaljhora	22.975	85.305
+Kedardih	22.953	85.955
+Kedlakocha	22.884	85.984
+Kelendeh	22.483	85.802
+Kelo	22.825	85.099
+Kenbaid	22.463	85.405
+Kendari	22.422	85.082
+Kendmundi	22.607	85.859
+Kendo	22.684	85.634
+Kendoposi	22.466	85.798
+Kendposi	22.295	85.719
+Kendtoli	22.928	85.107
+Kendua	22.156	85.621
+Kendua	22.757	85.934
+Kendusai	22.645	85.792
+Kenjra	22.413	85.671
+Kenke	22.774	85.665
+Kentai	22.741	85.348
+Kentra	22.498	85.362
+Keondgaratoli	22.605	85.075
+Keondtoli	22.597	85.077
+Keongutu	22.508	85.041
+Keora	22.915	85.379
+Kera	22.741	85.562
+Kera Khas	22.736	85.567
+Kerabir	22.658	85.435
+Kerahari	22.351	85.865
+Kerahassa	22.801	85.281
+Kerauratoli	22.901	85.096
+Kerdke	22.824	85.181
+Kerugot	22.530	85.943
+Kesal	22.891	85.264
+Keshargaria	22.586	85.934
+Keshargaria	22.615	85.991
+Kesna	22.055	85.873
+Kesna	22.123	85.830
+Kesumdih	22.699	85.884
+Ketalbera	22.943	85.880
+Khairboni	22.615	85.978
+Khairhuri	22.672	85.550
+Khairpal	22.119	85.777
+Khairpal Nadi	22.094	85.767
+Khajuria	22.071	85.852
+Khajurtoli	22.895	85.036
+Khakhatoli	22.696	85.054
+Khaksi	22.836	85.106
+Khamardih	22.727	85.795
+Khanda	22.789	85.269
+Khanda Buru	22.886	85.759
+Khandadhoa	22.339	85.875
+Khandkori	22.179	85.963
+Kharimati	22.561	85.419
+Kharsawan	22.791	85.831
+Kharuagaratoli	22.760	85.029
+Kharwatoli	22.578	85.034
+Kharwatorang	22.944	85.404
+Khas Pokhria	22.371	85.978
+Khasra Dora Nadi	22.994	85.247
+Khatanga	22.815	85.067
+Khatanga	22.961	85.412
+Khatangbera	22.480	85.016
+Khatangbera	22.527	85.059
+Khatangbera	22.529	85.158
+Khatangjharla	22.815	85.010
+Khatkhura	22.638	85.055
+Khejurda	22.832	85.835
+Khendra Buru	22.053	85.025
+Khenduposi	22.708	85.909
+Kheria Tangar	22.401	85.878
+Kheriaghar	22.297	85.912
+Kherkai	22.905	85.034
+Kherwartoli	22.792	85.014
+Khijurtoli	22.939	85.223
+Khorband	22.235	85.863
+Khudadih	22.972	85.955
+Khudibir	22.791	85.126
+Khudih	22.762	85.989
+Khudipir	22.747	85.780
+Khudposi	22.410	85.184
+Khunta	22.519	85.761
+Khunta	22.637	85.825
+Khuntagaratoli	22.787	85.040
+Khunti	22.616	85.884
+Khunti	22.956	85.974
+Khuntiapada	22.067	85.687
+Khuntpai	22.529	85.362
+Khuntpani	22.624	85.721
+Khurba	22.876	85.459
+Khuridih	22.992	85.916
+Khutagara	22.721	85.019
+Kiarchalam	22.536	85.686
+Kiarchalam	22.704	85.842
+Kichinda	22.673	85.199
+Kilum	22.827	85.266
+Kinjriminjri	22.340	85.949
+Kiri	22.637	85.871
+Kiri Buru	22.067	85.250
+Kiri Buru	22.083	85.350
+Kiriburu	22.105	85.295
+Kiriburu Hilltop	22.075	85.277
+Kirsup Kareda	22.640	85.102
+Kirtandih	22.984	85.839
+Kishanpur	22.741	85.592
+Kishanpur	22.787	85.120
+Kisnapur	22.720	85.774
+Kisnatoli	22.622	85.040
+Kisutoli	22.939	85.151
+Kita	22.516	85.962
+Kita	22.723	85.893
+Kita	22.808	85.279
+Kita	22.836	85.319
+Kitabandutoli	22.667	85.126
+Kitadih	22.944	85.590
+Kitahatu	22.301	85.688
+Kitahatu	22.626	85.764
+Kitakotondang	22.307	85.600
+Kitapi	22.519	85.461
+Kitapihatu	22.252	85.308
+Kitapir	22.714	85.538
+Kitapiri	22.905	85.349
+Koa	22.949	85.396
+Kocha	22.731	85.784
+Kocha	22.809	85.428
+Kocha	22.862	85.097
+Kocha Baredih	22.899	85.787
+Kochada	22.724	85.048
+Kochadatoli	22.737	85.054
+Kochahatu	22.988	85.606
+Kochang	22.825	85.464
+Kochangtoli	22.973	85.537
+Kochapur	22.598	85.549
+Kochra	22.267	85.664
+Koco Rama	22.771	85.530
+Kodalidhua	22.044	85.989
+Kodangkel	22.855	85.300
+Kodolibad	22.168	85.234
+Koelagaratoli	22.809	85.033
+Koeltodang	22.621	85.633
+Koenara	22.877	85.076
+Kohipat	22.507	85.053
+Koijanigarha	22.974	85.803
+Koil	22.964	85.429
+Koina Nadi	22.369	85.189
+Koinjoli	22.516	85.146
+Kointa	22.042	85.625
+Koira	22.779	85.929
+Kojrong	22.982	85.387
+Kokatoli	22.614	85.049
+Kokcho	22.465	85.913
+Kokea	22.961	85.160
+Kokerama	22.242	85.047
+Kokorbo	22.830	85.330
+Kokorkocha	22.967	85.408
+Kokroburu	22.681	85.709
+Kolaisai	22.210	85.632
+Kolaisai	22.232	85.670
+Kolamda	22.938	85.262
+Kolbamdi	22.471	85.147
+Kolbonga	22.309	85.196
+Kolchakra	22.691	85.626
+Kolda	22.770	85.186
+Koleda	22.548	85.113
+Kolhan Estate	22.194	85.122
+Kolhutoli	22.866	85.009
+Koljomro	22.666	85.531
+Kolka	22.236	85.636
+Kolkera	22.742	85.570
+Kolpotka	22.361	85.094
+Kolsai	22.063	85.657
+Koltoli	22.346	85.218
+Koltoli	22.372	85.158
+Koltuka	22.693	85.492
+Komai	22.837	85.555
+Koman	22.815	85.288
+Komang	22.562	85.281
+Komang	22.930	85.141
+Komari	22.605	85.605
+Komdi	22.714	85.172
+Komdih	22.557	85.914
+Komdih	22.617	85.963
+Komordungi	22.217	85.878
+Komsai	22.615	85.244
+Konaina	22.476	85.274
+Konamarcha	22.855	85.984
+Konap	22.605	85.004
+Konbirkeltoli	22.650	85.087
+Kondakel	22.819	85.081
+Konderkocha	22.918	85.903
+Kondoa	22.410	85.743
+Kondra	22.042	85.514
+Kondra Nadi	22.033	85.511
+Kongera Gara	22.073	85.747
+Kongera River	22.057	85.677
+Kongsia	22.841	85.296
+Konkoa	22.595	85.535
+Konkoa Nadi	22.095	85.654
+Konkua	22.711	85.485
+Konskel	22.651	85.193
+Konslapos	22.227	85.628
+Kontala	22.709	85.777
+Kontari	22.809	85.304
+Konwa	22.917	85.251
+Kopa	22.784	85.370
+Kope	22.629	85.879
+Kopikocha	22.940	85.381
+Korai	22.038	85.200
+Korai Nadi	22.036	85.185
+Korakel	22.962	85.268
+Koranga	22.858	85.493
+Korangkel	22.625	85.093
+Koranjo	22.707	85.557
+Korasai	22.265	85.702
+Koriposi	22.002	85.905
+Korkel	22.670	85.066
+Korkotdih	22.736	85.983
+Korla	22.981	85.129
+Korwa	22.941	85.553
+Korwadih	22.913	85.729
+Koryadih	22.905	85.661
+Kosedih	22.972	85.940
+Kosunap	22.994	85.806
+Kota	22.904	85.333
+Kotachara	22.145	85.804
+Kotagara	22.734	85.390
+Kotam	22.994	85.860
+Kotamati	22.373	85.326
+Kotamati	22.934	85.620
+Kotanger	22.801	85.016
+Kotargara	22.538	85.249
+Kotarichora	22.608	85.988
+Kotaripos	22.074	85.586
+Kotasakhaguti	22.905	85.338
+Kotgarh	22.212	85.528
+Kothadih	22.999	85.735
+Kothatoli	22.874	85.023
+Kotia	22.712	85.261
+Kotingta	22.197	85.540
+Kotinsera	22.938	85.077
+Kotko	22.200	85.528
+Koto	22.836	85.215
+Kotoalsai	22.716	85.715
+Kotro Gara	22.184	85.508
+Kotsa	22.811	85.552
+Kotsan	22.642	85.670
+Koutuka Gara	22.687	85.028
+Kowadih	22.853	85.279
+Koyongsar	22.875	85.235
+Koyongsartoli	22.873	85.257
+Kuanrdahi	22.835	85.996
+Kuapara	22.075	85.745
+Kuarsai	22.259	85.678
+Kubasa	22.958	85.806
+Kubasai	22.011	85.872
+Kubasal	22.964	85.826
+Kubatoli	22.904	85.163
+Kuchai	22.723	85.805
+Kuchai	22.839	85.740
+Kuchai Nadi	22.723	85.831
+Kuchaibera	22.702	85.016
+Kuchibera	22.186	85.551
+Kuchusai	22.660	85.782
+Kuda	22.995	85.395
+Kuda Buru	22.641	85.456
+Kudabamsada	22.580	85.126
+Kudabasa	22.431	85.942
+Kudabera	22.646	85.757
+Kudabera	22.713	85.366
+Kudaburu	22.636	85.470
+Kudada	22.575	85.228
+Kudadadi	22.959	85.612
+Kudadih	22.834	85.367
+Kudadih	22.974	85.428
+Kudagadi	22.032	85.560
+Kudahamsadu	22.373	85.632
+Kudahatu	22.086	85.967
+Kudahatu	22.135	85.658
+Kudahatu	22.227	85.905
+Kudahatu	22.324	85.683
+Kudahatu	22.371	85.667
+Kudahatu	22.829	85.632
+Kudamsada	22.237	85.570
+Kudapi	22.072	85.567
+Kudapi	22.445	85.848
+Kudapurti	22.999	85.461
+Kudarsai	22.103	85.793
+Kudarsai	22.694	85.922
+Kudarsai	22.790	85.849
+Kudasai	22.044	85.698
+Kudasai	22.212	85.836
+Kudasing	22.711	85.784
+Kudasud	22.953	85.330
+Kudatoli	22.908	85.126
+Kudda	22.943	85.827
+Kuddadih	22.891	85.795
+Kuhatu	22.848	85.513
+Kuia	22.242	85.729
+Kuiatta	22.843	85.467
+Kuidburu	22.504	85.848
+Kuidsai	22.152	85.557
+Kuilamba	22.999	85.626
+Kuilsuta	22.360	85.443
+Kuira	22.543	85.509
+Kuituka	22.780	85.641
+Kujabera	22.909	85.476
+Kuji Buru	22.083	85.163
+Kuji Lor	22.110	85.171
+Kujiamba	22.999	85.626
+Kuju	22.567	85.888
+Kukarkata	22.097	85.915
+Kukradih	22.709	85.568
+Kukrubaru	22.713	85.373
+Kukruburu	22.786	85.313
+Kukrusud	22.082	85.974
+Kukso Buru	22.719	85.432
+Kukurbhuka	22.099	85.685
+Kula	22.498	85.422
+Kulaburu	22.183	85.761
+Kulaburu	22.498	85.908
+Kulachaki Nadi	22.829	85.754
+Kulaiburu	22.185	85.227
+Kulaidakoti Pass	22.276	85.208
+Kulap	22.732	85.091
+Kulapothit	22.858	85.515
+Kulawa	22.135	85.952
+Kulbai	22.054	85.917
+Kulburu	22.888	85.378
+Kulda	22.840	85.258
+Kulde	22.933	85.071
+Kuldiha	22.443	85.815
+Kuldiha	22.701	85.975
+Kulhai	22.828	85.052
+Kulhara	22.811	85.041
+Kuli	22.675	85.895
+Kulipiri	22.915	85.335
+Kulli Buru	22.246	85.104
+Kulpu Buru	22.232	85.163
+Kulugutu	22.475	85.987
+Kulunda	22.621	85.500
+Kumar	22.842	85.262
+Kumar Buru	22.044	85.094
+Kumardih	22.110	85.833
+Kumarlong	22.712	85.579
+Kumarmunda	22.351	85.099
+Kumarsai	22.205	85.777
+Kumartoli	22.975	85.797
+Kumartondang	22.375	85.354
+Kumbadi	22.472	85.857
+Kumbakuti	22.458	85.685
+Kumbi Gara	22.733	85.194
+Kumbia	22.293	85.326
+Kumdih	22.551	85.282
+Kumdih Buru	22.546	85.268
+Kumdila	22.828	85.260
+Kumhar Lota	22.650	85.792
+Kumhardih	22.864	85.224
+Kumhartoli	22.983	85.328
+Kumhir	22.024	85.201
+Kumirta	22.195	85.519
+Kumirta	22.195	85.847
+Kumirta Nadi	22.275	85.432
+Kumram	22.464	85.940
+Kumram	22.607	85.878
+Kumrasol	22.605	85.945
+Kumsungtola	22.748	85.180
+Kundantoli	22.773	85.108
+Kundarkonatoli	22.550	85.056
+Kundbera	22.500	85.778
+Kundia Marcha	22.817	85.750
+Kundiadhar	22.152	85.835
+Kundiamarcha	22.806	85.743
+Kundiasai	22.131	85.602
+Kundiasai	22.248	85.673
+Kundnugutu	22.512	85.696
+Kundrijori	22.165	85.670
+Kundrugutu	22.295	85.824
+Kundrugutu	22.554	85.686
+Kundrugutu	22.764	85.353
+Kundruhatu	22.607	85.758
+Kunjadih	22.742	85.746
+Kunkaipi	22.179	85.919
+Kunkalsai	22.355	85.889
+Kunmun	22.793	85.222
+Kuntakata	22.112	85.829
+Kunwantoli	22.917	85.162
+Kuparsa	22.735	85.881
+Kupui	22.599	85.570
+Kuranga	22.866	85.503
+Kurapiri	22.816	85.657
+Kuri	22.844	85.414
+Kuria	22.844	85.414
+Kurit Buru	22.862	85.397
+Kurjoli	22.677	85.476
+Kurki	22.946	85.279
+Kurkutia	22.458	85.441
+Kurkuttoli	22.918	85.044
+Kurli	22.957	85.986
+Kurmadih	22.974	85.346
+Kurmipotka	22.367	85.094
+Kurmunda	22.805	85.655
+Kurna	22.437	85.174
+Kursi	22.520	85.881
+Kursi	22.822	85.183
+Kursonpur	22.087	85.573
+Kursonpur	22.791	85.925
+Kurtabera	22.379	85.105
+Kurubera	22.956	85.928
+Kurulia Number One	22.705	85.618
+Kurulia Number Two	22.695	85.632
+Kurumbada	22.854	85.520
+Kurunga	22.858	85.493
+Kuruttoli	22.655	85.081
+Kusambandi	22.023	85.754
+Kushnapur	22.700	85.551
+Kushnupur	22.653	85.911
+Kusmita	22.152	85.746
+Kusmunda	22.177	85.798
+Kusnopur	22.785	85.963
+Kustuia	22.677	85.784
+Kusumpur	22.117	85.813
+Kusumtola	22.530	85.036
+Kusumtoli	22.577	85.041
+Kusumtoli	22.665	85.050
+Kusumtoli	22.729	85.080
+Kusumtoli	22.858	85.021
+Kusumtoli	22.916	85.141
+Kutachauli	22.990	85.726
+Kutamtoli	22.943	85.208
+Kuti Buru	22.922	85.775
+Kutibera	22.879	85.184
+Kutipi	22.635	85.376
+Lababai Gara	22.917	85.556
+Labenta	22.406	85.343
+Labo	22.958	85.529
+Laboda	22.953	85.789
+Laboda	22.964	85.733
+Lachhiramdih	22.973	85.553
+Ladhuradih	22.800	85.480
+Ladibhosratola	22.518	85.159
+Ladradih	22.814	85.957
+Ladubasa	22.482	85.770
+Ladubasa	22.511	85.861
+Ladurasia	22.786	85.601
+Ladusai	22.163	85.614
+Ladusai	22.259	85.731
+Lagiasai	22.537	85.455
+Lagura	22.823	85.379
+Lajora	22.481	85.404
+Lakarbadi	22.786	85.996
+Lakhanbad	22.703	85.676
+Lakhandih	22.841	85.801
+Lakhandih	22.858	85.871
+Lakhipai	22.095	85.735
+Lakhmipos	22.566	85.464
+Lakhmipur	22.350	85.214
+Lakhmipur	22.394	85.185
+Lakhodih	22.755	85.921
+Lakshmiposhi	22.679	85.996
+Lakshmiposi	22.750	85.572
+Lakshmipur	22.687	85.974
+Lalatoli	22.949	85.231
+Lalauli	22.824	85.492
+Lalbazar	22.790	85.854
+Laldih	22.978	85.636
+Lamaburi	22.794	85.238
+Lamdar	22.671	85.357
+Lamjhori	22.277	85.930
+Lampahesa	22.269	85.591
+Lamtar	22.762	85.332
+Landukaburu	22.370	85.274
+Landusai	22.186	85.780
+Langratola	22.508	85.161
+Lanji	22.813	85.572
+Lapaibera	22.875	85.943
+Lapang	22.089	85.577
+Lapsa	22.806	85.725
+Lapsa Buru	22.797	85.736
+Lapta	22.810	85.755
+Lapuabasa	22.456	85.761
+Larauli	22.841	85.306
+Lasodikir	22.728	85.693
+Latakel	22.648	85.043
+Latar Dahanga	22.852	85.216
+Latar Jamboni	22.184	85.943
+Latar Kundarjhor	22.272	85.509
+Latarsika	22.555	85.712
+Latauli	22.891	85.176
+Latetoli	22.756	85.099
+Laturatoli	22.853	85.132
+Launkatoli	22.884	85.097
+Lawadih	22.859	85.584
+Lawjora	22.721	85.677
+Lebed	22.944	85.515
+Ledaburu	22.468	85.372
+Leilor	22.316	85.165
+Leilor Nadi	22.331	85.127
+Lembera	22.293	85.335
+Lengdih	22.983	85.918
+Letartoli	22.917	85.004
+Liangi	22.810	85.246
+Lidiam	22.038	85.941
+Ligirda Buru	22.131	85.150
+Lilipur	22.842	85.222
+Limda	22.887	85.281
+Lipeta Buru	22.206	85.226
+Lipsir	22.987	85.458
+Lipunga	22.250	85.430
+Lisimoti	22.366	85.610
+Lo	22.345	85.297
+Loa	22.776	85.028
+Loahatu	22.061	85.952
+Loahatu	22.459	85.930
+Loahatu	22.793	85.394
+Loajagda Mamla	22.804	85.361
+Loapi	22.224	85.609
+Loari	22.174	85.764
+Loari	22.205	85.869
+Loasai	22.200	85.842
+Loasai	22.350	85.960
+Loasokra	22.532	85.147
+Loasokra	22.645	85.000
+Loatandir	22.431	85.960
+Lobo	22.958	85.529
+Loboda	22.965	85.639
+Lodha	22.572	85.913
+Lodhma	22.974	85.836
+Lododih	22.732	85.677
+Loguntola	22.527	85.021
+Lohagara	22.835	85.030
+Lohagarha	22.836	85.030
+Lohaharang	22.868	85.550
+Lohajimi	22.827	85.133
+Loharda	22.653	85.690
+Lokehatu	22.576	85.854
+Lokesai	22.018	85.889
+Lokesai	22.220	85.576
+Longa	22.851	85.443
+Longabera	22.606	85.105
+Longabera	22.740	85.293
+Longkata	22.859	85.380
+Lonjo	22.631	85.480
+Lorai	22.646	85.333
+Lorponda	22.468	85.097
+Losarda	22.060	85.318
+Losodtoli	22.666	85.138
+Lota	22.641	85.555
+Lota	22.763	85.345
+Lota	22.770	85.421
+Lota Pahar	22.623	85.570
+Lotaburu	22.825	85.551
+Lotahorang	22.909	85.523
+Lotahumbatoli	22.768	85.019
+Lowadih	22.947	85.316
+Lowaria	22.663	85.606
+Lowatoli	22.892	85.234
+Ludamkel	22.930	85.299
+Ludubera	22.843	85.571
+Ludumkel	22.962	85.034
+Lugara	22.031	85.056
+Lukadda	22.844	85.485
+Lukud Buru	22.670	85.439
+Lumbai	22.875	85.331
+Lunkai	22.885	85.685
+Lunti	22.134	85.888
+Lupung	22.664	85.956
+Lupungdih	22.895	85.684
+Lupunggutu	22.541	85.773
+Lupunghatu	22.372	85.835
+Lupunghatu	22.980	85.536
+Lupungkel	22.805	85.172
+Lupungkuti	22.687	85.756
+Lupungpi	22.209	85.752
+Lupungpirhi	22.873	85.510
+Lutuburu	22.316	85.375
+Machabera	22.898	85.946
+Madanjahir	22.598	85.471
+Madhatu	22.893	85.448
+Madheaposi	22.032	85.685
+Madho	22.287	85.104
+Madhudih	22.994	85.762
+Madhukamdih	22.817	85.482
+Madhukamdih	22.898	85.987
+Madhukamdih	22.976	85.687
+Madhukandih	22.963	85.652
+Madhupur	22.354	85.147
+Madhupur	22.578	85.458
+Madhupur	22.722	85.972
+Madhupur	22.817	85.990
+Madkam Biri	22.592	85.887
+Madkambera	22.708	85.576
+Madkambera	22.743	85.489
+Madkamdih	22.835	85.492
+Madkamhatu	22.533	85.802
+Madkamhatu	22.613	85.592
+Madkamtoli	22.893	85.046
+Madkobera	22.637	85.813
+Madukamhatu	22.869	85.656
+Madura	22.756	85.186
+Maghehatu Nadi	22.099	85.226
+Maghua	22.445	85.989
+Magudih	22.962	85.418
+Magurda	22.746	85.674
+Maha Buru	22.150	85.189
+Maha Buru	22.220	85.852
+Mahaburu	22.314	85.775
+Mahaburu	22.347	85.414
+Mahadebhuta	22.706	85.703
+Mahadebpur	22.814	85.951
+Mahadeo Sal Gara	22.557	85.275
+Mahadeotoli	22.945	85.219
+Mahali Murup	22.756	85.881
+Mahalipokhar	22.020	85.770
+Mahalisai	22.749	85.862
+Maharaodatoli	22.919	85.216
+Mahato Deogaon	22.718	85.492
+Mahatra	22.017	85.109
+Mahisabera	22.588	85.476
+Mahisbera	22.450	85.162
+Mahitpur	22.799	85.952
+Mahliburu	22.934	85.507
+Mahlitopa	22.407	85.144
+Mahtisai	22.243	85.637
+Mahtoli	22.573	85.007
+Mahtotoli	22.511	85.166
+Mahtotoli	22.671	85.013
+Mahtotoli	22.979	85.796
+Mahuatoli	22.678	85.024
+Mahuatoli	22.739	85.012
+Mahuatoli	22.787	85.055
+Mahuatoli	22.826	85.107
+Mahuatoli	22.838	85.020
+Mahuatoli	22.856	85.096
+Mahuatoli	22.874	85.005
+Mahuatoli	22.959	85.331
+Mahuatoli	22.993	85.159
+Mahudi	22.149	85.527
+Mahulbarai	22.529	85.458
+Mahuldih	22.681	85.997
+Mahuldiha	22.236	85.686
+Mahuldiha	22.378	85.180
+Mahuldiha	22.573	85.462
+Mahuldiha	22.702	85.871
+Mahulkocha	22.897	85.978
+Mahulpani	22.707	85.677
+Mailbera	22.863	85.352
+Mailchingi	22.936	85.442
+Maildih	22.965	85.353
+Mailgandi	22.796	85.248
+Mailigaratoli	22.560	85.002
+Mailkuti	22.875	85.438
+Maillor	22.975	85.615
+Mailpi	22.643	85.429
+Mailpir	22.793	85.543
+Mailpir	22.800	85.617
+Mailpiri	22.953	85.434
+Mainagadatoli	22.566	85.024
+Maisarpur	22.035	85.637
+Majgaon	22.536	85.917
+Majhatoli	22.710	85.083
+Majhgaon	22.095	85.882
+Majhgora	22.969	85.330
+Majhi	22.973	85.799
+Majibera	22.029	85.813
+Majri	22.694	85.662
+Majur Dimba	22.602	85.753
+Makramdih	22.979	85.938
+Makranda	22.300	85.123
+Makundpur	22.044	85.566
+Makundpur	22.719	85.907
+Maliada	22.950	85.301
+Maliru	22.314	85.942
+Malor	22.907	85.173
+Maluka	22.190	85.668
+Maluti	22.900	85.450
+Mamail	22.759	85.261
+Mamarla	22.963	85.130
+Mamla	22.798	85.350
+Mamuripani	22.012	85.946
+Manasai	22.168	85.618
+Manbir	22.267	85.992
+Mandarsai	22.697	85.620
+Mandarudih	22.970	85.338
+Mandrusai	22.799	85.825
+Mangalburu	22.319	85.307
+Mangalpur	22.069	85.612
+Mangapat	22.018	85.924
+Mangora	22.964	85.676
+Mangratoli	22.756	85.078
+Mangratoli	22.888	85.174
+Mangudih	22.667	85.889
+Mangudih	22.794	85.782
+Manhatu	22.842	85.040
+Manhatu	22.963	85.116
+Manhurang	22.869	85.446
+Maniber	22.917	85.517
+Manibera	22.910	85.496
+Manidih	22.749	85.778
+Manikbazar	22.721	85.948
+Manikdih	22.948	85.953
+Manikpur	22.021	85.726
+Manikpur	22.116	85.658
+Manitola	22.538	85.012
+Manjhari	22.336	85.929
+Manjhilatoli	22.757	85.051
+Mankidih	22.984	85.601
+Manko	22.242	85.015
+Manmani	22.994	85.086
+Manmaru	22.744	85.343
+Manoharpur	22.375	85.192
+Manpur	22.366	85.200
+Manrada	22.200	85.905
+Mansatoli	22.851	85.011
+Mantotoli	22.681	85.100
+Manuatoli	22.792	85.124
+Mara Susun	22.829	85.537
+Marang Buru	22.133	85.162
+Marang Gara	22.755	85.024
+Marang Guntia	22.610	85.769
+Marang Lagia	22.658	85.732
+Marang Ponga	22.229	85.238
+Marangbera	22.937	85.497
+Marangburu	22.943	85.464
+Maranggada	22.143	85.570
+Maranggundui	22.805	85.266
+Maranghatu	22.830	85.722
+Marangsai	22.397	85.877
+Marangtoli	22.973	85.298
+Marani	22.510	85.020
+Marcha	22.884	85.004
+Mardhan	22.996	85.780
+Margaon	22.969	85.239
+Maricha	22.036	85.774
+Maridih	22.877	85.372
+Marikel	22.561	85.019
+Marla	22.827	85.410
+Maromjanga	22.893	85.783
+Marsuan	22.020	85.504
+Masabila	22.115	85.720
+Massibera	22.954	85.958
+Masurikudar	22.583	85.459
+Mat Buru	22.645	85.311
+Matagara	22.874	85.313
+Matagutu	22.444	85.775
+Matgutu	22.147	85.700
+Mathrapos	22.450	85.175
+Mathurapur	22.053	85.622
+Mathutoli	22.606	85.034
+Matkamburu	22.427	85.424
+Matkamhatu	22.619	85.723
+Matkamsai	22.182	85.967
+Matkamtoli	22.869	85.492
+Matko Buru	22.605	85.296
+Matkoduar Pass	22.450	85.400
+Matloigong	22.873	85.351
+Matuda	22.900	85.877
+Mauda	22.320	85.958
+Mauda	22.493	85.745
+Mauda	22.734	85.783
+Mednisai	22.351	85.207
+Meghahatuburu	22.072	85.269
+Mendisoya	22.524	85.276
+Meral Ikir	22.468	85.086
+Merambir	22.785	85.018
+Meramgutu	22.865	85.320
+Meramhonar	22.364	85.895
+Merelchandi	22.996	85.827
+Merki	22.613	85.919
+Merlepi	22.228	85.851
+Mermenda	22.596	85.178
+Mermera	22.664	85.595
+Milpi	22.462	85.612
+Milusai	22.016	85.715
+Mirgi	22.645	85.942
+Mirgisingra	22.040	85.538
+Mirudih	22.979	85.957
+Mithitoli	22.663	85.054
+Mitkora	22.998	85.039
+Mogotoli	22.854	85.192
+Mohalburu	22.741	85.575
+Mohansai	22.554	85.466
+Mohuldiha	22.145	85.873
+Mohupada	22.082	85.026
+Mokrahatu	22.351	85.633
+Mokuti	22.850	85.487
+Moladih	22.789	85.786
+Monoatai	22.524	85.071
+Moradih	22.766	85.669
+Morang	22.485	85.143
+Morasai	22.558	85.752
+Moratoli	22.600	85.069
+Moratoli	22.855	85.195
+Mosotola	22.536	85.157
+Mosotoli	22.823	85.113
+Motaidih	22.890	85.692
+Muchia	22.878	85.465
+Muchigaon	22.056	85.686
+Mudadih	22.836	85.859
+Mudiri	22.988	85.975
+Muftipathar	22.486	85.201
+Mugadighia	22.151	85.580
+Muhudih	22.540	85.896
+Mujunia	22.629	85.402
+Mukrumdih	22.939	85.843
+Mukundpur	22.490	85.258
+Mulda	22.479	85.973
+Muldiha	22.178	85.714
+Muldiha	22.481	85.230
+Mumiknali	22.906	85.993
+Munbera	22.969	85.414
+Munda	22.977	85.796
+Munda Kanki	22.596	85.870
+Mundadeo	22.767	85.724
+Mundasai	22.146	85.513
+Mundasai	22.340	85.870
+Mundatand	22.798	85.972
+Mundatoli	22.525	85.143
+Mundatoli	22.637	85.037
+Mundatoli	22.693	85.028
+Mundatoli	22.713	85.089
+Mundatoli	22.829	85.083
+Mundatoli	22.852	85.239
+Mundatoli	22.925	85.127
+Mundatoli	22.927	85.169
+Mundatoli	22.976	85.818
+Mundiedel	22.705	85.609
+Mundri	22.634	85.389
+Munduam	22.114	85.995
+Munduedel	22.510	85.773
+Mundui	22.080	85.721
+Munemadkam	22.887	85.211
+Mungra	22.251	85.648
+Mungra Nadi	22.350	85.615
+Mungrusai	22.162	85.545
+Mungrutoli	22.569	85.140
+Munisai	22.361	85.308
+Murchitola	22.727	85.138
+Murgidih	22.947	85.376
+Murhatu	22.634	85.576
+Murhatu	22.635	85.745
+Murhu	22.971	85.283
+Murkum	22.641	85.893
+Murkuntoli	22.738	85.125
+Murlapar	22.141	85.615
+Murtandang	22.422	85.974
+Murud	22.933	85.339
+Murudih	22.902	85.676
+Murugdih	22.921	85.920
+Murum	22.589	85.893
+Murumbura	22.403	85.533
+Murumburu	22.854	85.320
+Murumdih	22.622	85.997
+Murumdih	22.872	85.658
+Murup	22.757	85.892
+Musuriburu	22.364	85.538
+Mutugora	22.907	85.666
+Nachalda	22.662	85.459
+Nachalkocha	22.860	85.512
+Nackbera	22.817	85.514
+Naekbeda	22.974	85.711
+Nagadungri	22.880	85.973
+Naiksai	22.697	85.912
+Naiktoli	22.844	85.041
+Nakahasa	22.575	85.872
+Naksara	22.101	85.808
+Nakti	22.721	85.503
+Nalita	22.806	85.664
+Namsili	22.980	85.407
+Nandatoli	22.985	85.204
+Nandiasai	22.561	85.698
+Nandpur	22.377	85.216
+Nandpur	22.512	85.434
+Nandpur	22.703	85.537
+Nandua	22.461	85.988
+Nanduburu	22.007	85.751
+Nangalkata	22.080	85.088
+Nankatoli	22.769	85.028
+Naraindih	22.767	85.899
+Naraindih	22.799	85.905
+Narainpur	22.091	85.556
+Narainpur	22.744	85.998
+Naranbera	22.847	85.869
+Naranga	22.161	85.847
+Naranga	22.569	85.459
+Naranga	22.675	85.705
+Naranga	22.858	85.435
+Narangabasa	22.362	85.925
+Narangasai	22.179	85.932
+Naranpur	22.718	85.819
+Narda Nadi	22.983	85.560
+Nargadsai	22.470	85.943
+Narhatutoli	22.661	85.074
+Narkagara	22.848	85.431
+Narodih	22.704	85.939
+Narsanda	22.083	85.785
+Narsanda	22.544	85.539
+Narsanda	22.563	85.780
+Narsinghpat Buru	22.517	85.546
+Narsinghpur	22.149	85.715
+Narupada	22.691	85.563
+Nashrai	22.587	85.727
+Natadih	22.711	85.968
+Natidi	22.703	85.902
+Natosai	22.141	85.527
+Nawabandh	22.537	85.025
+Nawabasa	22.810	85.536
+Nawada	22.786	85.492
+Nawadih	22.288	85.118
+Nawadih	22.359	85.161
+Nawadih	22.483	85.180
+Nawadih	22.659	85.915
+Nawadih	22.764	85.851
+Nawadih	22.823	85.901
+Nawadih	22.865	85.262
+Nawadih	22.898	85.613
+Nawadih	22.960	85.652
+Nawadihbera	22.890	85.815
+Nawagaon	22.053	85.235
+Nawagaon	22.055	85.859
+Nawagaon	22.108	85.017
+Nawagaon	22.184	85.669
+Nawagaon	22.244	85.585
+Nawagaon	22.389	85.781
+Nawagaon Nadi	22.086	85.001
+Nawagarh	22.996	85.798
+Nawatola	22.541	85.024
+Nawatoli	22.508	85.048
+Nawatoli	22.538	85.123
+Nawatoli	22.565	85.040
+Nawatoli	22.570	85.179
+Nawatoli	22.869	85.017
+Nawatoli	22.938	85.173
+Nawatoli	22.972	85.053
+Nawatoli	22.987	85.177
+Nayadih	22.747	85.953
+Nayadih	22.759	85.828
+Nayasai	22.743	85.861
+Nazam Ruia	22.233	85.781
+Nepalsai	22.353	85.831
+Neuti	22.011	85.986
+Nichinti	22.343	85.964
+Nichintpur	22.198	85.675
+Nichintpur	22.677	85.988
+Nichintpur	22.750	85.571
+Nichitpur	22.906	85.070
+Nichlakocha	22.905	85.571
+Nijkel	22.983	85.466
+Nilaigot	22.617	85.467
+Nilchakar	22.291	85.975
+Nilmohanpur	22.750	85.964
+Nimdih	22.507	85.762
+Nimdih	22.523	85.932
+Nimdih	22.542	85.797
+Nimdih	22.707	85.939
+Nimdih	22.852	85.634
+Nimdih	22.944	85.826
+Nimdih	22.975	85.829
+Nirsingtoli	22.676	85.089
+Nisankpur	22.708	85.956
+Nischintpur	22.718	85.791
+Noabera	22.844	85.899
+Noadihi	22.718	85.864
+Noagaon	22.523	85.452
+Noagaon	22.675	85.949
+Noagaon	22.763	85.770
+Noagura	22.674	85.913
+Noamundi	22.161	85.506
+Nongra	22.326	85.648
+Nonokocha	22.880	85.566
+Notundih	22.974	85.937
+Nuadih	22.701	85.989
+Nuagaon	22.003	85.728
+Nuagaon	22.036	85.654
+Nuiya Buru	22.110	85.247
+Numdih	22.523	85.932
+Nunguri	22.547	85.583
+Nurda	22.327	85.734
+Nuru	22.923	85.841
+Nutandi	22.935	85.914
+Nutondih	22.931	85.989
+Oalong	22.896	85.690
+Olangartoli	22.634	85.078
+Olidih	22.986	85.823
+Olmukot	22.754	85.238
+Omda	22.539	85.105
+Ondada	22.820	85.242
+Onesai	22.186	85.966
+Ongarbira Buru	22.574	85.719
+Ongatoli	22.978	85.031
+Onharkocha	22.607	85.218
+Opudih	22.970	85.318
+Oranga	22.571	85.290
+Orebura Nadi	22.256	85.113
+Orikel	22.898	85.345
+Ororai River	22.010	85.680
+Osangi	22.589	85.151
+Osangitoli	22.663	85.086
+Oskeya	22.967	85.237
+Otadiri	22.594	85.575
+Otar	22.651	85.548
+Otar	22.726	85.620
+Pachaisai	22.165	85.526
+Padampur	22.109	85.636
+Padampur	22.362	85.706
+Padampur	22.673	85.588
+Padampur	22.721	85.933
+Padampur	22.762	85.797
+Padampur	22.792	85.576
+Padampur	22.807	85.931
+Padapar	22.150	85.541
+Paddih	22.972	85.912
+Pagaridih	22.785	85.718
+Pahan	22.924	85.374
+Pahantola	22.473	85.002
+Pahantola	22.501	85.048
+Pahantoli	22.479	85.028
+Pahantoli	22.533	85.131
+Pahantoli	22.576	85.010
+Pahantoli	22.591	85.076
+Pahantoli	22.625	85.028
+Pahantoli	22.673	85.032
+Pahantoli	22.705	85.045
+Pahantoli	22.808	85.466
+Pahantoli	22.812	85.095
+Pahantoli	22.827	85.132
+Pahantoli	22.852	85.241
+Paharbhanga	22.461	85.844
+Pahardia	22.502	85.197
+Paharpur	22.674	85.882
+Paigam	22.915	85.989
+Paikir Gara	22.432	85.490
+Painsiraburu	22.302	85.361
+Paira	22.949	85.151
+Pakartoli	22.839	85.000
+Pakartoli	22.849	85.103
+Pakartoli	22.918	85.150
+Pakartoli	22.967	85.184
+Pakertola	22.543	85.025
+Pakhnatola	22.522	85.030
+Pakila	22.827	85.575
+Pakna	22.922	85.029
+Pakritoli	22.965	85.011
+Palasdih	22.782	85.967
+Palisai	22.392	85.597
+Palna	22.949	85.943
+Palrantoli	22.882	85.094
+Pampara	22.521	85.849
+Pampra	22.684	85.900
+Panarol	22.816	85.978
+Panchananpur	22.089	85.545
+Pancho	22.558	85.763
+Panchpai	22.302	85.152
+Pandakata	22.765	85.711
+Pandida	22.817	85.851
+Pandra	22.718	85.923
+Pandrasali	22.309	85.990
+Pandrasali	22.629	85.792
+Pandu Buru	22.845	85.638
+Pandua	22.653	85.133
+Pandua	22.721	85.840
+Panduaburu	22.007	85.889
+Pandubadi	22.732	85.619
+Pandubir	22.543	85.688
+Panduburu	22.394	85.129
+Panduda	22.903	85.779
+Pandudera	22.759	85.481
+Panduki	22.086	85.863
+Pandupata	22.643	85.772
+Panga	22.325	85.827
+Pangula	22.943	85.354
+Panputuria	22.029	85.704
+Pansuan	22.617	85.392
+Panta	22.476	85.313
+Panta	22.744	85.566
+Papalta Buru	22.115	85.256
+Paparidi	22.684	85.856
+Paparihatu	22.343	85.884
+Paparisai	22.395	85.896
+Papirda	22.951	85.647
+Papkoda	22.441	85.352
+Papra	22.002	85.935
+Paprasereng Nadi	22.835	85.178
+Par Pakna	22.915	85.028
+Parahamsada	22.124	85.986
+Paralbadi	22.736	85.758
+Paralposi	22.707	85.899
+Param	22.878	85.491
+Parambera Nadi	22.876	85.696
+Paramdih	22.908	85.440
+Paramdih	22.973	85.633
+Parampancho	22.570	85.764
+Pararpos	22.502	85.225
+Parasa	22.080	85.743
+Parasu	22.891	85.428
+Parchar	22.939	85.474
+Pardandih	22.758	85.700
+Pardhandih	22.653	85.904
+Parea	22.770	85.393
+Paredih	22.311	85.126
+Parganaitdih	22.800	85.871
+Parho	22.677	85.036
+Paria	22.698	85.698
+Paria	22.899	85.670
+Parka	22.969	85.904
+Parmadih	22.789	85.808
+Paro	22.675	85.037
+Parobera	22.042	85.730
+Parol	22.411	85.349
+Parria	22.941	85.163
+Parsa	22.092	85.865
+Parsa	22.307	85.971
+Parsa	22.576	85.473
+Parsabahal	22.702	85.524
+Parsanda	22.961	85.793
+Parsi	22.375	85.960
+Parspai	22.067	85.960
+Parsuan	22.670	85.684
+Parsubera	22.724	85.483
+Parusai	22.406	85.856
+Pasea	22.223	85.634
+Pasea	22.287	85.583
+Pasea	22.669	85.746
+Paslabera	22.970	85.373
+Pasobera	22.915	85.433
+Pasubera	22.385	85.233
+Pasubera	22.466	85.893
+Pasubera	22.542	85.661
+Pasuhatu	22.613	85.755
+Pata Jaint	22.104	85.688
+Patahatu	22.150	85.992
+Patahatu	22.221	85.688
+Patahatu	22.331	85.898
+Patahatu	22.426	85.821
+Patahatu	22.551	85.789
+Patahatu	22.557	85.519
+Patahatu	22.629	85.429
+Patahatu	22.660	85.802
+Patahela	22.897	85.631
+Patahesel	22.704	85.888
+Pataloa	22.272	85.705
+Patarbasa	22.348	85.225
+Patarmaburu	22.165	85.653
+Patarsai	22.186	85.976
+Patasai	22.363	85.886
+Patasai	22.401	85.873
+Patatarab	22.470	85.583
+Patatiril	22.493	85.021
+Patatoli	22.983	85.150
+Pathanmara	22.655	85.883
+Pathratola	22.980	85.751
+Pathratoli	22.993	85.111
+Pathrichata	22.921	85.500
+Patiar	22.573	85.207
+Patka	22.573	85.924
+Patnia	22.494	85.242
+Patpat	22.841	85.810
+Patpur	22.932	85.189
+Patradih	22.887	85.628
+Patradih	22.909	85.356
+Patragutu	22.205	85.621
+Patraoyur	22.930	85.111
+Patrapali	22.362	85.035
+Patrapusi	22.711	85.855
+Patratoli	22.517	85.097
+Patratoli	22.951	85.238
+Patratoli	22.960	85.744
+Patratoli	22.964	85.139
+Patsaidih	22.985	85.650
+Patung	22.380	85.400
+Patung Gara	22.127	85.812
+Patung Nadi	22.384	85.399
+Patungburu	22.429	85.390
+Pauinpi	22.284	85.647
+Pedidih	22.904	85.419
+Pepselpa Buru	22.236	85.508
+Pertol	22.466	85.700
+Pesam	22.761	85.083
+Petaidih	22.988	85.769
+Petapeti	22.560	85.632
+Peter	22.515	85.114
+Peteta	22.255	85.519
+Petoi	22.867	85.127
+Phagu	22.044	85.685
+Phaniga	22.838	85.211
+Phata Tangar	22.353	85.992
+Phata Tangar Chhota	22.359	85.993
+Phatka	22.840	85.188
+Pheruaghag Falls	22.835	85.164
+Phulbari	22.297	85.151
+Phulhatu	22.562	85.802
+Phuljhari Nadi	22.815	85.189
+Phulkani	22.736	85.610
+Piakuli	22.915	85.815
+Pichua	22.141	85.565
+Pidul	22.809	85.096
+Pilihamsada	22.566	85.300
+Pilka	22.346	85.979
+Pindigisindri	22.372	85.894
+Pinding	22.730	85.199
+Pingu	22.798	85.403
+Pinguburu	22.354	85.382
+Pirihatu	22.993	85.416
+Piritola	22.885	85.242
+Pirki	22.746	85.790
+Pitamsai	22.430	85.894
+Pithortoli	22.892	85.125
+Pithortoli	22.954	85.018
+Pitigara	22.552	85.186
+Pochahatu	22.270	85.366
+Podamoi Nadi	22.054	85.058
+Pohrakocha	22.930	85.896
+Pokam	22.106	85.673
+Pokamba	22.525	85.228
+Pokhardan	22.407	85.170
+Pokharia	22.012	85.802
+Pokharia	22.177	85.886
+Pokhripi	22.233	85.601
+Pokoa	22.644	85.608
+Ponduli	22.034	85.272
+Pongra	22.708	85.498
+Pora	22.480	85.997
+Poradih	22.735	85.957
+Poradih	22.863	85.998
+Poradiha	22.744	85.839
+Porahat	22.598	85.437
+Porahat Estate	22.555	85.268
+Poranger	22.797	85.183
+Porhi Buru	22.510	85.498
+Porka	22.870	85.418
+Porloyang	22.674	85.799
+Poromhatu	22.417	85.563
+Porotoli	22.839	85.007
+Porotoli	22.904	85.113
+Posar	22.627	85.029
+Posea	22.998	85.305
+Posoita	22.430	85.287
+Potka	22.672	85.640
+Potka	22.734	85.864
+Poto	22.894	85.406
+Potobera	22.611	85.445
+Potobera	22.709	85.748
+Potobera	22.936	85.532
+Potra	22.002	85.637
+Pradhanpali	22.343	85.110
+Puha	22.628	85.889
+Pukhriburu	22.369	85.503
+Pukhuria	22.599	85.958
+Pukria	22.190	85.687
+Pukripi	22.397	85.862
+Pukuria	22.315	85.501
+Punasi	22.718	85.607
+Pundasaburu	22.340	85.444
+Pundiari	22.466	85.832
+Pungila Buru	22.708	85.354
+Puniburi	22.844	85.757
+Punipada	22.603	85.549
+Punisur	22.873	85.594
+Puranadih	22.975	85.897
+Purchiasai	22.406	85.873
+Purda	22.345	85.901
+Purna Chaibasa	22.534	85.787
+Purnadih	22.066	85.179
+Purnadih	22.247	85.602
+Purnapani	22.020	85.100
+Purnapani	22.045	85.746
+Purnapani	22.233	85.617
+Purnapani	22.356	85.187
+Purnapani	22.382	85.131
+Purnapani	22.767	85.053
+Purnapanitoli	22.578	85.181
+Purnapanitoli	22.682	85.076
+Purnatoli	22.993	85.821
+Purnia	22.199	85.690
+Purnia	22.419	85.919
+Purnia	22.532	85.857
+Purnia	22.670	85.768
+Purtidighia	22.165	85.569
+Purtisai	22.049	85.861
+Purustampur	22.085	85.582
+Pusalota	22.631	85.563
+Pusihaka	22.984	85.792
+Putgaon	22.063	85.703
+Putgaon	22.066	85.549
+Putida	22.592	85.766
+Putida	22.764	85.177
+Putisia	22.322	85.970
+Putkaltoli	22.953	85.162
+Putkaltoli	22.978	85.100
+Putkarsai	22.172	85.907
+Putkarsai	22.234	85.763
+Putsai	22.597	85.888
+Putulpir	22.754	85.755
+Putunga	22.579	85.108
+Rabangda	22.332	85.180
+Rabo	22.939	85.583
+Radusai	22.327	85.883
+Ragda Buru	22.082	85.187
+Raghoi	22.614	85.540
+Raghunathpur	22.010	85.606
+Raghunathpur	22.010	85.698
+Raghunathpur	22.180	85.705
+Raghunathpur	22.417	85.201
+Raghunathpur	22.495	85.807
+Raghunathpur	22.498	85.431
+Raghunathpur	22.607	85.961
+Raghunathpur	22.782	85.986
+Raghunathpur	22.848	85.907
+Ragonoe	22.935	85.411
+Ragra Buru	22.664	85.265
+Ragragi	22.660	85.870
+Ragrakacha	22.514	85.874
+Ragri	22.710	85.668
+Ragto	22.699	85.404
+Ragun Gara	22.018	85.080
+Raiam	22.566	85.230
+Raibera	22.263	85.090
+Raibera	22.476	85.297
+Raibera	22.672	85.554
+Raiberatoli	22.588	85.018
+Raiberatoli	22.616	85.079
+Raida	22.956	85.793
+Raida Buru	22.631	85.261
+Raidih	22.452	85.208
+Raidih	22.792	85.900
+Raidih	22.794	85.822
+Raidih	22.915	85.981
+Raidipa	22.800	85.047
+Raiganga	22.203	85.621
+Raigara	22.700	85.376
+Raijama	22.873	85.833
+Raijama Buru	22.866	85.825
+Raika	22.276	85.439
+Raikapat	22.339	85.150
+Raikera	22.533	85.031
+Raikera	22.909	85.009
+Raikhomon	22.127	85.909
+Raikola	22.392	85.864
+Raikora	22.023	85.696
+Raikora	22.399	85.179
+Raimunda	22.775	85.131
+Rairuan	22.376	85.377
+Raisomtoli	22.678	85.062
+Raitodang	22.943	85.425
+Raitoli	22.851	85.056
+Raitoli	22.985	85.098
+Raiuhatu	22.619	85.756
+Rajabasa	22.099	85.672
+Rajabasa	22.321	85.425
+Rajabasa	22.523	85.996
+Rajabasa	22.690	85.933
+Rajabasa	22.725	85.754
+Rajabassa	22.777	85.400
+Rajadera	22.777	85.074
+Rajadera	22.973	85.791
+Rajamaria	22.205	85.544
+Rajanka	22.428	85.737
+Rajaparam	22.703	85.566
+Rajbijaypur	22.688	85.550
+Rajgaon	22.587	85.492
+Rajgaon	22.682	85.200
+Rajgaon	22.712	85.940
+Rajia	22.022	85.619
+Rakhasai	22.538	85.417
+Raksi	22.041	85.074
+Ralibera	22.133	85.996
+Ralibera	22.298	85.954
+Ramaibasa	22.758	85.527
+Ramaihatu	22.539	85.841
+Ramaisai	22.500	85.832
+Ramaisal	22.821	85.721
+Rambadih	22.912	85.427
+Rambauli	22.821	85.478
+Rambera	22.465	85.967
+Ramchandarpos	22.598	85.458
+Ramchandrapur	22.017	85.543
+Ramchandrapur	22.108	85.678
+Ramchandrapur	22.674	85.607
+Ramchandrapur	22.714	85.988
+Ramchandrapur	22.744	85.588
+Ramchandrapur	22.774	85.790
+Ramda	22.891	85.441
+Ramdih	22.882	85.634
+Ramgarh	22.794	85.841
+Ramjai	22.937	85.127
+Ramjaitoli	22.937	85.118
+Ramjal	22.699	85.043
+Ramjaltoli	22.558	85.038
+Ramla	22.050	85.671
+Ramnali	22.743	85.605
+Ramosai	22.374	85.905
+Rampara	22.350	85.920
+Ramposi	22.477	85.720
+Ramra	22.741	85.634
+Ramta	22.868	85.500
+Ranaburu	22.414	85.080
+Randosai	22.183	85.961
+Rangadih	22.730	85.929
+Rangamati	22.590	85.194
+Rangamatia	22.080	85.791
+Rangamatia	22.538	85.619
+Rangamatia	22.567	85.945
+Rangamatia	22.893	85.915
+Rango	22.515	85.891
+Rangpur	22.715	85.890
+Rangra	22.043	85.156
+Rangra Nadi	22.021	85.151
+Rangring	22.732	85.554
+Rangrori	22.846	85.068
+Rania	22.778	85.105
+Ranjrakocha	22.653	85.508
+Ranka	22.940	85.916
+Ranka Jarda Nadi	22.964	85.999
+Rankakocha	22.800	85.934
+Ranke Buru	22.578	85.376
+Rankua Buru	22.517	85.294
+Rankui	22.300	85.804
+Rapettoli	22.701	85.099
+Rarderatoli	22.586	85.025
+Rargaon	22.990	85.816
+Rartoli	22.980	85.141
+Rata Khantri Nadi	22.080	85.001
+Ratan	22.259	85.082
+Ratiatoli	22.690	85.018
+Ratli Harni	22.828	85.372
+Ratnasai	22.191	85.653
+Ratnasai	22.198	85.953
+Ratung	22.835	85.403
+Raulali	22.905	85.378
+Rautiatoli	22.628	85.039
+Ravte Gara	22.098	85.782
+Rawali	22.652	85.354
+Raytorang	22.943	85.425
+Rearda	22.606	85.280
+Rebedloa	22.308	85.618
+Reda	22.260	85.099
+Redsawid	22.834	85.521
+Rega Gara	22.771	85.271
+Regadih	22.781	85.738
+Regasai	22.022	85.732
+Rejia	22.922	85.863
+Rela	22.401	85.338
+Relkundi	22.525	85.011
+Relung	22.833	85.554
+Remedkocha	22.573	85.260
+Rengabera	22.488	85.431
+Rengadih	22.764	85.895
+Rengaibera	22.561	85.904
+Rengalbera	22.564	85.473
+Rengarbera	22.125	85.584
+Rengarbera	22.209	85.568
+Rengarbera	22.355	85.128
+Rengbhatu	22.620	85.798
+Rengodih	22.751	85.973
+Rengogora	22.762	85.868
+Rengolda	22.596	85.131
+Rengra	22.429	85.568
+Rengsa	22.834	85.695
+Renguli	22.827	85.567
+Riarda	22.828	85.515
+Riarda	22.875	85.879
+Riarda	22.885	85.566
+Ridung	22.972	85.140
+Rigabera	22.874	85.552
+Righa	22.050	85.706
+Riring	22.841	85.824
+Ritusai	22.026	85.930
+Roabali	22.846	85.440
+Roam	22.331	85.396
+Rob Gara	22.688	85.238
+Robenta	22.183	85.535
+Robga	22.620	85.673
+Robkera	22.545	85.145
+Rochda	22.838	85.676
+Rogodih	22.814	85.466
+Rogratoli	22.650	85.059
+Roida	22.014	85.377
+Roikir Nadi	22.714	85.454
+Rokab	22.868	85.486
+Rola	22.616	85.972
+Roladi	22.353	85.929
+Roladih	22.473	85.927
+Roladih	22.757	85.674
+Roladih	22.953	85.354
+Roladih	22.977	85.766
+Rolahamsada Buru	22.693	85.318
+Rolahatu	22.844	85.605
+Rolakuti	22.506	85.441
+Rolamarcha	22.795	85.679
+Roma	22.575	85.159
+Romara	22.359	85.667
+Romba	22.922	85.406
+Romkud	22.486	85.370
+Rongo	22.404	85.274
+Rongoburu	22.404	85.298
+Ronhe	22.893	85.158
+Roprotoli	22.874	85.376
+Ropsinghtoli	22.975	85.800
+Roro	22.479	85.652
+Roro	22.707	85.219
+Roro	22.775	85.279
+Roro	22.890	85.290
+Roro Gara	22.613	85.894
+Roro River	22.720	85.217
+Rorsukua	22.320	85.182
+Rotebasang	22.048	85.809
+Rotundih	22.978	85.701
+Rou Banda	22.652	85.769
+Rowali	22.837	85.390
+Ruadih	22.985	85.974
+Ruadiri	22.356	85.652
+Rubua	22.877	85.277
+Ruchab	22.831	85.747
+Rudarpur	22.739	85.838
+Rugri	22.007	85.502
+Rugri	22.728	85.725
+Rugri	22.835	85.526
+Rugri	22.964	85.955
+Rugri	22.990	85.422
+Rugrisai	22.670	85.934
+Rugrutoli	22.932	85.198
+Rugudih	22.879	85.647
+Rugudsai	22.069	85.832
+Rugudsai	22.119	85.762
+Rugutsai	22.216	85.633
+Ruhanpanitoli	22.718	85.059
+Ruia	22.245	85.771
+Ruitola	22.982	85.334
+Ruli Nadi	22.417	85.346
+Rumjui	22.858	85.262
+Rumutkel	22.876	85.258
+Rundasai	22.666	85.930
+Rundusai	22.052	85.655
+Rung Buru	22.194	85.175
+Runghi	22.443	85.076
+Rungikocha	22.504	85.183
+Rungru	22.920	85.483
+Rupapos	22.579	85.463
+Rurang	22.891	85.550
+Rurih	22.654	85.833
+Ruritoli	22.783	85.109
+Ruruanga	22.934	85.400
+Rurunghata	22.903	85.568
+Rurungikir Nadi	22.983	85.561
+Rushutoli	22.802	85.116
+Rutadih	22.858	85.305
+Rutagutu	22.128	85.538
+Rutagutu	22.380	85.470
+Sada Buru	22.824	85.504
+Sadadih	22.843	85.792
+Sadal	22.149	85.330
+Sadamsoya	22.108	85.791
+Sadbamdi	22.466	85.151
+Sadpotka	22.362	85.109
+Sagadsai	22.109	85.906
+Sagardih	22.950	85.340
+Sagarkata	22.321	85.678
+Sagipi	22.607	85.623
+Sagjori	22.275	85.091
+Sagora	22.019	85.680
+Sahabjang	22.738	85.959
+Saharbera	22.786	85.905
+Sahebatoli	22.925	85.004
+Sahedba	22.546	85.601
+Sahjora	22.687	85.682
+Saidba	22.645	85.342
+Saidba	22.809	85.474
+Saikata	22.760	85.435
+Sainseratoli	22.961	85.046
+Saitopa	22.799	85.632
+Saka Buru	22.107	85.990
+Sake	22.818	85.489
+Sakhuatoli	22.939	85.082
+Sakladih	22.818	85.975
+Salai	22.321	85.333
+Saldih	22.715	85.887
+Salgatikra	22.988	85.344
+Saliburu	22.250	85.801
+Salidih	22.808	85.804
+Saligutu	22.122	85.558
+Saligutu	22.681	85.838
+Salihatu	22.517	85.790
+Salikocha	22.806	85.496
+Salikuti	22.403	85.687
+Salking	22.657	85.154
+Samarleta	22.746	85.070
+Samarsai	22.605	85.972
+Samlabaid	22.720	85.574
+Samraidih	22.692	85.622
+Samtha	22.267	85.116
+Samtha Nadi	22.315	85.094
+Samudih	22.799	85.759
+Samuel	22.924	85.388
+Samursai	22.694	85.727
+San Chiru	22.612	85.829
+San Guira	22.526	85.750
+San Jhinkpani	22.378	85.724
+San Kuchia	22.464	85.720
+San Lisia	22.370	85.742
+San Purnapani	22.481	85.678
+Sana Narayani	22.442	85.998
+Sanaikuti	22.740	85.660
+Sandaderi	22.936	85.439
+Sandi	22.244	85.787
+Sandihatu	22.897	85.575
+Sandisahi	22.777	85.525
+Sangajata	22.414	85.470
+Sangajata	22.631	85.848
+Sangajata Nadi	22.394	85.447
+Sangalata	22.275	85.202
+Sangi Basa	22.585	85.874
+Sangoe	22.874	85.251
+Sangramsai	22.161	85.507
+Sanikatoli	22.648	85.008
+Sankadih	22.776	85.768
+Sankai	22.774	85.329
+Sankara	22.723	85.394
+Sankarasai	22.360	85.897
+Sankohatu	22.568	85.786
+Sankojo Nadi	22.094	85.236
+Sankosai	22.414	85.924
+Sankurasai	22.263	85.736
+Sano Nanda Nandpur	22.210	85.625
+Sanparsa	22.097	85.874
+Sanrigaon	22.895	85.309
+Sansabera	22.839	85.494
+Santipur	22.819	85.988
+Saprumgutu	22.004	85.773
+Sapu Nadi	22.467	85.167
+Saraburu	22.859	85.167
+Saradia	22.262	85.787
+Saragara	22.846	85.548
+Saraid	22.635	85.699
+Saraikela	22.700	85.931
+Saraitoli	22.914	85.147
+Sarakhtoli	22.991	85.814
+Sarandiapos	22.597	85.429
+Saranga	22.447	85.150
+Sarangisai	22.701	85.612
+Sarangpos	22.649	85.986
+Sarangposi	22.649	85.986
+Sararia	22.267	85.783
+Saraspos	22.568	85.464
+Sarasposi	22.017	85.560
+Saraswatipur	22.078	85.683
+Sarbai	22.267	85.525
+Sarbil	22.120	85.516
+Sarbil	22.194	85.596
+Sarbil	22.481	85.410
+Sarbo	22.728	85.072
+Sarda	22.065	85.839
+Sarda	22.614	85.748
+Sarda	22.832	85.427
+Sardabera	22.861	85.900
+Sardarbasa	22.539	85.872
+Sardiri	22.837	85.332
+Saread	22.955	85.447
+Sareyad	22.955	85.447
+Sargela	22.931	85.210
+Sargharia	22.064	85.866
+Sargidih	22.714	85.941
+Sargidih	22.718	85.697
+Saritoli	22.784	85.127
+Sarjamburu	22.476	85.546
+Sarjamdih	22.519	85.919
+Sarjamdih	22.645	85.530
+Sarjamdih	22.755	85.581
+Sarjamdih	22.896	85.436
+Sarjamdih	22.973	85.718
+Sarjamhatu	22.581	85.545
+Sarjamhatu	22.776	85.687
+Sarjamlapatoli	22.609	85.022
+Sarkand	22.330	85.989
+Sarmoratoli	22.787	85.013
+Sarnatoli	22.575	85.028
+Sarnatoli	22.839	85.603
+Sarnatoli	22.860	85.133
+Sarnatoli	22.902	85.057
+Sarnatoli	22.949	85.095
+Saru Amda	22.912	85.509
+Saruda	22.634	85.204
+Sarugara	22.584	85.258
+Sarugara	22.768	85.504
+Sarwada	22.926	85.329
+Sasangbera	22.877	85.168
+Sasangutu	22.531	85.668
+Sasanpiritoli	22.697	85.076
+Sasar	22.699	85.946
+Sase	22.417	85.970
+Satal	22.910	85.002
+Satharia	22.067	85.574
+Satkutinia	22.047	85.647
+Satpuri	22.578	85.428
+Satrusal	22.669	85.918
+Saubera	22.556	85.055
+Saudih	22.984	85.899
+Saumarangbera	22.943	85.497
+Saunia	22.830	85.393
+Saurang	22.823	85.851
+Saurioli	22.637	85.189
+Sauriuli	22.695	85.077
+Sausel	22.613	85.272
+Sawal Buru	22.890	85.869
+Sawtari	22.786	85.882
+Sayadba	22.809	85.474
+Segoisai	22.614	85.490
+Sehelda	22.954	85.317
+Seheroa	22.867	85.084
+Sekerdih	22.890	85.792
+Sekradih	22.895	85.833
+Sekredih	22.947	85.745
+Selda	22.970	85.458
+Seldauri	22.248	85.608
+Seldiri	22.474	85.865
+Semartoli	22.601	85.048
+Semartoli	22.775	85.097
+Semartoli	22.898	85.129
+Semartoli	22.975	85.172
+Semij	22.496	85.216
+Senduwardih	22.998	85.791
+Sengali	22.975	85.945
+Sengeldipi	22.767	85.631
+Seni Sidma	22.668	85.973
+Senjani	22.916	85.553
+Sensasai	22.186	85.931
+Seomari	22.682	85.423
+Serbinja	22.227	85.893
+Serengda	22.611	85.220
+Serengda	22.810	85.941
+Serengdih	22.964	85.716
+Serengtoli	22.837	85.051
+Serubatoli	22.570	85.069
+Setahaka	22.714	85.641
+Setakia	22.188	85.581
+Setakiaburu	22.185	85.585
+Setarare	22.061	85.794
+Setasoya	22.583	85.001
+Shankarpur	22.004	85.522
+Shankarpur	22.016	85.703
+Shantipur	22.558	85.088
+Shergasai	22.255	85.703
+Shibatoli	22.686	85.014
+Siadih	22.894	85.632
+Sialjora	22.097	85.619
+Sialjora	22.228	85.716
+Sialjuri Nadi	22.732	85.855
+Sianbahal	22.013	85.021
+Siangkei	22.810	85.233
+Siangkel	22.742	85.289
+Siangkel	22.871	85.273
+Siangkel	22.922	85.276
+Sidadih	22.654	85.926
+Sidam	22.831	85.074
+Sidba	22.514	85.130
+Sidhdih	22.978	85.912
+Sidirkonatoli	22.623	85.065
+Sidma	22.391	85.879
+Sidma	22.479	85.954
+Sidma	22.681	85.372
+Sidma	22.692	85.180
+Sidma	22.794	85.940
+Sidma	22.947	85.488
+Sidmkudar	22.814	85.922
+Sidri Nadi	22.713	85.056
+Sidu	22.908	85.273
+Sidua	22.448	85.139
+Sigidda	22.736	85.138
+Sigitola	22.854	85.696
+Sigituritoli	22.689	85.087
+Sijudih	22.638	85.905
+Sikidiki	22.674	85.563
+Sikramba	22.834	85.533
+Sikria Gara	22.818	85.128
+Sikursai	22.545	85.828
+Sikursai	22.557	85.699
+Silaghati	22.933	85.695
+Sili Buru	22.967	85.496
+Silikocha	22.923	85.503
+Silikocha	22.969	85.506
+Siljadih	22.954	85.307
+Silkuta	22.049	85.108
+Silphori	22.651	85.586
+Silpingda	22.834	85.898
+Silpunji	22.381	85.852
+Silpuri	22.104	85.831
+Sima Nadi	22.965	85.999
+Simba	22.683	85.726
+Simbanda	22.623	85.509
+Simbhua	22.923	85.326
+Simbia	22.511	85.743
+Simidiri	22.715	85.606
+Simirta	22.350	85.143
+Simjang	22.437	85.751
+Simko	22.637	85.117
+Simko	22.825	85.402
+Simla	22.753	85.841
+Simlung Nadi	22.151	85.063
+Sindrauli	22.929	85.738
+Sindri	22.805	85.992
+Sindrigauri	22.283	85.808
+Sinduri	22.598	85.883
+Sinduribera	22.784	85.247
+Singabera	22.179	85.647
+Singadih	22.741	85.691
+Singal Buru	22.180	85.005
+Singatar	22.982	85.943
+Singdih	22.987	85.565
+Singhpur	22.730	85.984
+Singi Buru	22.730	85.331
+Sini	22.498	85.923
+Sini	22.511	85.970
+Sini	22.793	85.945
+Sinjani	22.916	85.553
+Sinjuri	22.837	85.467
+Sinuwa	22.612	85.794
+Sipua	22.503	85.424
+Sirapur	22.071	85.645
+Sirasai	22.014	85.909
+Siriganjpur	22.715	85.002
+Sirijang	22.547	85.197
+Sirijang	22.856	85.294
+Sirijangpirhi	22.910	85.591
+Siringbil	22.434	85.974
+Siringda	22.837	85.786
+Siringsia	22.357	85.710
+Sirka	22.385	85.124
+Sirka	22.969	85.368
+Sirkadi	22.703	85.780
+Sirkalopatoli	22.675	85.071
+Sirkamana Buru	22.626	85.311
+Sirkapi	22.595	85.629
+Sirkasai	22.036	85.709
+Sisitoli	22.917	85.136
+Sitadiri	22.894	85.206
+Sitani	22.533	85.992
+Sitasai	22.501	85.837
+Sitayu	22.079	85.073
+Sitiburu	22.862	85.277
+Sitidih	22.934	85.313
+Soada	22.639	85.952
+Sobhadih	22.909	85.740
+Sobradih	22.894	85.364
+Soda	22.366	85.309
+Soda	22.526	85.169
+Sode	22.680	85.050
+Soga	22.779	85.204
+Sogadora Buru	22.130	85.225
+Sogidih	22.880	85.820
+Sohandih	22.785	85.951
+Soin Suin	22.759	85.512
+Soipi	22.107	85.900
+Soira Gara	22.694	85.166
+Sojrad	22.904	85.426
+Sokoe	22.868	85.254
+Sokradih	22.973	85.857
+Solegundui	22.808	85.263
+Somahatu	22.520	85.788
+Somaraidih Village	22.691	85.626
+Somora	22.607	85.579
+Sona Nadi	22.757	85.959
+Sonadih	22.689	85.901
+Sonamara	22.776	85.567
+Sonapos	22.585	85.461
+Sonaposi	22.025	85.581
+Sonaposi	22.078	85.910
+Sonaposi	22.208	85.690
+Sonaposi	22.489	85.817
+Sonaposi	22.724	85.735
+Sonapshi	22.530	85.950
+Songra	22.790	85.350
+Songrai	22.530	85.960
+Sonhua Nadi	22.733	85.765
+Soniadih	22.775	85.634
+Sonopeth	22.880	85.697
+Sonoro	22.665	85.780
+Sonorokuti	22.668	85.748
+Sonpukhor	22.231	85.002
+Sonpukhri	22.446	85.230
+Sonpur	22.986	85.554
+Sonpurgarh	22.942	85.190
+Sonua	22.394	85.431
+Sonua	22.582	85.465
+Soraburdo	22.840	85.535
+Soradih	22.875	85.394
+Sorgidih	22.370	85.217
+Soroldatoli	22.569	85.049
+Sosang	22.012	85.660
+Soso	22.567	85.914
+Sosohatu	22.507	85.855
+Sosopi	22.146	85.663
+Sosopi	22.291	85.891
+Sosopi	22.371	85.720
+Sosotoli	22.979	85.152
+Sowanpur	22.792	85.952
+Sridharpur	22.044	85.606
+Subansai	22.708	85.526
+Suiamba	22.023	85.145
+Suiamba	22.439	85.597
+Suida Buru	22.700	85.301
+Sukrikoel	22.867	85.560
+Sukriudan Lor	22.260	85.505
+Sukru Buru	22.654	85.221
+Sukrudih	22.708	85.599
+Sukrutoli	22.641	85.037
+Sukrutoli	22.683	85.018
+Sulgora	22.050	85.719
+Sundari	22.975	85.183
+Sundari Nadi	22.946	85.122
+Sunderpur	22.711	85.950
+Sundi Surnia	22.442	85.690
+Sundrui	22.903	85.196
+Suniasai	22.590	85.825
+Sunsuna	22.353	85.173
+Suraberha	22.779	85.703
+Surasai	22.098	85.869
+Surbura	22.770	85.576
+Surda	22.833	85.506
+Surguia	22.367	85.294
+Suriaposi	22.632	85.946
+Surjabasa	22.471	85.770
+Surlu	22.446	85.868
+Surmali	22.765	85.937
+Surnia	22.436	85.703
+Surnia Lor	22.499	85.727
+Sursi	22.635	85.982
+Sursi	22.871	85.707
+Sursi Buru	22.852	85.716
+Surtadih	22.733	85.947
+Suru Nadi	22.796	85.825
+Surunda	22.966	85.296
+Suskera	22.573	85.497
+Sutrikolam	22.900	85.563
+Sutriuli	22.749	85.002
+Syamsunderpur	22.522	85.966
+Tablapur	22.677	85.935
+Tadia	22.256	85.498
+Tadra	22.932	85.915
+Taiba	22.900	85.394
+Tainendatoli	22.586	85.003
+Taipani	22.123	85.857
+Tajna Nadi	22.955	85.516
+Takrakocha	22.847	85.442
+Takub	22.764	85.237
+Talaburu	22.368	85.747
+Talahatu	22.551	85.689
+Talangjira	22.704	85.272
+Talasai	22.600	85.897
+Talbahal	22.238	85.039
+Talda	22.805	85.111
+Taldi	22.081	85.058
+Tamaritoli	22.783	85.066
+Tamba	22.714	85.110
+Tamba	22.760	85.118
+Tamba Nadi	22.457	85.306
+Tambo	22.538	85.822
+Tamparodih	22.924	85.491
+Tamparotola	22.920	85.465
+Tamrana	22.969	85.657
+Tamsai	22.568	85.372
+Tandartola	22.864	85.593
+Tandel	22.599	85.163
+Tandramoton	22.912	85.515
+Taneartola	22.720	85.158
+Tangar	22.179	85.867
+Tangar Pokharia	22.405	85.895
+Tangaratoli	22.850	85.022
+Tangaratoli	22.878	85.059
+Tangaratoli	22.924	85.077
+Tangaratoli	22.932	85.161
+Tangarkela	22.816	85.061
+Tangratoli	22.908	85.131
+Tangratoli	22.972	85.185
+Tangrusai	22.021	85.748
+Tangsarjam	22.646	85.274
+Tanibasa	22.468	85.815
+Tanisiya	22.911	85.886
+Tankodih	22.830	85.854
+Tantnagar	22.452	85.944
+Tape Buru	22.754	85.300
+Tapesa	22.832	85.576
+Tapinsara	22.885	85.330
+Tapkara	22.878	85.120
+Tapkara Gara	22.862	85.087
+Tara	22.970	85.830
+Tarabera	22.410	85.646
+Tarabsai	22.078	85.843
+Tarabsai	22.101	85.924
+Tarabsai	22.176	85.973
+Tarabsai	22.378	85.707
+Tarai	22.982	85.833
+Taraisol	22.498	85.287
+Taramba	22.884	85.601
+Tarapdanda	22.552	85.080
+Tarapdih	22.914	85.599
+Tarbera	22.920	85.396
+Targia	22.846	85.193
+Tarkantoli	22.819	85.040
+Tarli	22.067	85.711
+Tarobhara	22.814	85.448
+Tartara	22.400	85.200
+Tartaria	22.055	85.926
+Tata D.A.V. Public School, Noamundi	22.157	85.490
+Tati	22.959	85.063
+Tatiba	22.132	85.348
+Tebo	22.768	85.449
+Tekasai	22.552	85.840
+Tekorohatu	22.508	85.800
+Telai	22.580	85.917
+Telaidih	22.737	85.714
+Telaipi	22.129	85.596
+Telaipi	22.411	85.912
+Telangjuri	22.704	85.713
+Telbata	22.727	85.028
+Teligora	22.807	85.814
+Telisai	22.765	85.800
+Temna	22.723	85.183
+Temratoli	22.890	85.025
+Temro	22.516	85.003
+Tenda	22.406	85.241
+Tenda	22.573	85.248
+Tenda	22.645	85.516
+Tenda	22.712	85.467
+Tendrauli	22.434	85.125
+Tengadih	22.984	85.419
+Tengra	22.284	85.820
+Tengrai	22.370	85.820
+Tengria	22.933	85.290
+Tensera	22.396	85.567
+Tentaipada	22.732	85.517
+Tentari	22.516	85.192
+Tentari Gara	22.319	85.116
+Tentariposi	22.159	85.664
+Tentera	22.409	85.843
+Tepasai	22.093	85.769
+Tergo	22.494	85.865
+Terlo Nadi	22.452	85.964
+Tesapi	22.665	85.564
+Tetari	22.710	85.061
+Tetoldih	22.484	85.171
+Thakuragutu	22.663	85.723
+Thakurani Pahar	22.101	85.431
+Thakurchaura	22.485	85.025
+Thasakpur	22.686	85.601
+Thasakpur	22.709	85.983
+Thatupara	22.686	85.936
+Thepaitoli	22.752	85.019
+Thiatangar	22.455	85.158
+Thoi Khas	22.368	85.918
+Tholkabad	22.132	85.187
+Tholko	22.647	85.862
+Thuntipani	22.055	85.979
+Thuthatoli	22.846	85.062
+Tiaposi	22.215	85.940
+Tibasai	22.081	85.764
+Tigipiri	22.926	85.345
+Tikarchapi	22.680	85.604
+Tikimilan	22.558	85.108
+Tilaijari	22.416	85.890
+Tilaikuti	22.431	85.655
+Tilaisud	22.500	85.662
+Tiliburu	22.301	85.321
+Tilingdiri	22.383	85.112
+Tiljat Buru	22.527	85.585
+Tilkuti	22.006	85.943
+Tilmibera	22.652	85.002
+Tilopada	22.677	85.556
+Tilopada	22.786	85.766
+Tilupada	22.747	85.559
+Timira	22.363	85.311
+Tingria	22.830	85.313
+Tintila	22.947	85.390
+Tipusai	22.590	85.779
+Tiria	22.934	85.813
+Tirilbasa	22.555	85.844
+Tirildih	22.730	85.799
+Tirildih	22.841	85.992
+Tirildih	22.901	85.626
+Tirildih	22.919	85.991
+Tirildih	22.953	85.338
+Tirilkuti	22.484	85.747
+Tirilpi	22.138	85.801
+Tirilpi	22.194	85.871
+Tirilpi	22.340	85.919
+Tirilpiri	22.806	85.458
+Tirilpiri	22.996	85.186
+Tirilposi	22.161	85.097
+Tiringtipa	22.739	85.823
+Tirkeda	22.685	85.218
+Tirla	22.391	85.189
+Tirla	22.836	85.340
+Tirla	22.874	85.378
+Tirla	22.952	85.170
+Tirungbasa	22.464	85.949
+Tirungsai	22.148	85.953
+Titartoli	22.873	85.114
+Titartoli	22.893	85.160
+Titirbila	22.679	85.971
+Tiunbera	22.384	85.461
+Tiunia	22.701	85.964
+Tobitola	22.871	85.123
+Todang	22.923	85.544
+Todangdih	22.857	85.743
+Todangdih	22.921	85.434
+Todanghatu	22.770	85.311
+Toira	22.584	85.511
+Toira	22.761	85.582
+Tokad	22.844	85.334
+Token	22.827	85.040
+Toklo	22.794	85.662
+Toladih	22.952	85.597
+Tolgoesai	22.539	85.836
+Tomonggira	22.649	85.326
+Tondanghatu	22.191	85.642
+Tondanghatu	22.219	85.517
+Tondanghatu	22.652	85.847
+Toner	22.960	85.222
+Tongritola	22.442	85.110
+Tonto	22.369	85.933
+Tonto	22.384	85.597
+Tonto	22.576	85.806
+Tonto Maha Buru	22.152	85.297
+Tontoposi	22.208	85.547
+Topabera	22.379	85.588
+Topitola	22.320	85.152
+Topkocha	22.677	85.721
+Tor Sinduri	22.655	85.825
+Torang	22.923	85.544
+Torangdih	22.885	85.714
+Torbera	22.036	85.590
+Toretupa	22.159	85.513
+Torkadkocha	22.518	85.309
+Torlo	22.294	85.903
+Tormunda	22.308	85.150
+Torpa	22.927	85.084
+Tosamara	22.280	85.226
+Tosamara Nadi	22.330	85.179
+Tothkora	22.807	85.509
+Totkom Kudada	22.818	85.505
+Totrogutu	22.617	85.774
+Toyar Gara	22.601	85.545
+Toyatoli	22.781	85.069
+Tubga	22.852	85.408
+Tubid	22.968	85.480
+Tubil	22.869	85.451
+Tuia	22.605	85.651
+Tuibanda	22.666	85.187
+Tuibir	22.521	85.831
+Tuibo	22.783	85.563
+Tuidungri	22.973	85.969
+Tuihassa	22.783	85.328
+Tuinbana	22.491	85.895
+Tuingutu	22.881	85.397
+Tujor	22.726	85.209
+Tukai Nadi	22.251	85.318
+Tulbo	22.622	85.597
+Tulsikani	22.247	85.063
+Tumbahaka	22.469	85.559
+Tumbakel	22.955	85.285
+Tumbauli	22.868	85.562
+Tumbukei	22.784	85.092
+Tumbukel	22.785	85.094
+Tumram	22.766	85.278
+Tumrung	22.703	85.206
+Tumsa	22.844	85.978
+Tundhu Sindir	22.917	85.914
+Tunga	22.274	85.988
+Tungi	22.706	85.828
+Tungia Besauli Nadi	22.317	85.405
+Tungisuit	22.818	85.492
+Tunglui	22.480	85.759
+Tungritoli	22.555	85.158
+Tungritoli	22.661	85.028
+Tungsai	22.412	85.224
+Tunia	22.522	85.433
+Tunil Buru	22.623	85.420
+Tunkasai	22.361	85.649
+Tuntakata	22.212	85.928
+Tuntikel	22.799	85.191
+Tuntu	22.848	85.390
+Tuntuhutub	22.591	85.849
+Tuntuna	22.001	85.675
+Tupadih	22.055	85.184
+Tupadih	22.956	85.333
+Tupitumi Gara	22.183	85.056
+Tupudang	22.831	85.439
+Tupumuli	22.821	85.564
+Turatoli	22.978	85.054
+Turiani	22.764	85.786
+Turiatoli	22.890	85.195
+Turidih	22.903	85.649
+Turidih	22.903	85.760
+Turigara	22.865	85.004
+Turingtola	22.536	85.019
+Turmundi	22.795	85.685
+Turrang	22.816	85.193
+Turu	22.927	85.921
+Tusunga	22.815	85.471
+Tutatoli	22.857	85.196
+Tutdih	22.915	85.348
+Tutikel	22.700	85.058
+Tutugutu	22.486	85.778
+Tutui	22.815	85.461
+Tuyugutu	22.881	85.397
+Ubka	22.916	85.116
+Uchabsai	22.063	85.766
+Uchaoli	22.392	85.691
+Uchapi	22.664	85.687
+Uchbasai	22.161	85.956
+Udai Narainpur	22.790	85.482
+Udaidih	22.983	85.744
+Udaikuti Buru	22.837	85.430
+Udaipur	22.616	85.481
+Udaipur	22.873	85.989
+Udajo	22.308	85.569
+Udalkam	22.373	85.556
+Udalkam Gara	22.397	85.544
+Udalkham	22.731	85.821
+Udalkom	22.651	85.411
+Udaysai	22.017	85.955
+Udhria	22.710	85.762
+Udia Gara	22.950	85.422
+Udnia	22.618	85.450
+Uisia	22.201	85.570
+Ukampusi	22.219	85.892
+Ukili	22.809	85.495
+Ukri	22.773	85.956
+Ukrimandi	22.991	85.019
+Uktasai	22.185	85.955
+Ukugutu	22.458	85.938
+Ukumatkam	22.381	85.811
+Uli Hamsa	22.857	85.433
+Uli Rajabasa	22.624	85.780
+Ulibera	22.683	85.684
+Ulibera	22.775	85.488
+Uliburu	22.327	85.448
+Ulidih	22.424	85.940
+Ulidih	22.625	85.935
+Ulidih	22.793	85.975
+Ulidih	22.950	85.599
+Uligutu	22.653	85.681
+Ulihatu	22.119	85.882
+Ulihatu	22.136	85.574
+Ulihatu	22.191	85.944
+Ulihatu	22.298	85.897
+Ulihatu	22.567	85.851
+Ulihatu	22.911	85.051
+Ulihatu	22.973	85.491
+Ulihatutoli	22.905	85.044
+Ulihurang	22.937	85.537
+Ulisai	22.030	85.862
+Ulujari	22.604	85.852
+Ulung	22.763	85.068
+Umda	22.706	85.174
+Umdatola	22.708	85.186
+Unchbita	22.777	85.623
+Unchuri	22.612	85.819
+Undhan	22.376	85.188
+Unduda	22.119	85.924
+Unduda	22.534	85.223
+Unkuda	22.911	85.230
+Upar Baruhatu	22.899	85.703
+Uparberna	22.361	85.119
+Upargora	22.968	85.323
+Uparsira	22.597	85.931
+Upartoli	22.990	85.323
+Uperbera	22.855	85.992
+Uperdugni	22.781	85.977
+Urangsai	22.477	85.898
+Urangtoli	22.511	85.091
+Urangtoli	22.529	85.143
+Uraonsai	22.218	85.642
+Urikel	22.882	85.039
+Urkia	22.353	85.164
+Urlutoli	22.975	85.197
+Urmal	22.969	85.881
+Urmi	22.595	85.146
+Urmi	22.922	85.020
+Urminja	22.915	85.010
+Urmitoli	22.864	85.026
+Urmu	22.610	85.036
+Urmunda	22.631	85.087
+Urni Buru	22.560	85.378
+Usampi	22.191	85.951
+Usangir	22.651	85.144
+Usram	22.717	85.113
+Usram	22.788	85.197
+Usramtoli	22.720	85.112
+Usramtoli	22.752	85.120
+Usuruia	22.209	85.247
+Ututua	22.584	85.604
+Uyur	22.980	85.127
+Yarangtoli	22.816	85.076
+Zamind	22.660	85.562

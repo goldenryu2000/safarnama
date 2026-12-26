@@ -1,0 +1,79 @@
+Aadri Beach	20.960	70.279
+Adri	20.966	70.289
+Ahmedpur Mandvi	20.749	70.935
+Alidar	20.890	70.849
+Bhalpara	20.914	70.387
+Bherala	20.990	70.475
+Brancavara	20.715	70.876
+Bunxivara	20.717	70.900
+Burchawada	20.729	70.917
+Chakratirth Beach	20.704	70.954
+Chhara	20.742	70.716
+Dagasi	20.724	70.911
+Dangarwadi	20.721	70.933
+Dangrawari	20.721	70.933
+Dari	20.946	70.323
+Dhamlej	20.781	70.613
+Diu	20.714	70.985
+Diu Island	20.717	70.917
+Dolasa	20.823	70.857
+Dores	20.717	70.967
+Fafni	20.715	70.876
+Fortaleza de Diu	20.715	70.996
+Fudam	20.710	70.962
+Ghantiya	20.925	70.602
+Ghantwar	20.928	70.756
+Ghoghla	20.726	70.988
+Gir Gadhada	20.923	70.919
+Godhra	20.923	70.919
+Gogola	20.726	70.988
+Hadmatia	20.713	70.874
+Hiran River	20.883	70.417
+Jagatiya Natural Gas Springs	20.885	70.768
+Jallandhar Beach	20.710	70.988
+Jamawala	20.980	70.768
+Kadwar	20.853	70.449
+Kesariya	20.804	70.941
+Kevdi	20.710	70.917
+Kodinar	20.796	70.705
+Kotda	20.707	70.865
+Kotra Nes	20.708	70.865
+Lodhwa	20.832	70.571
+Malala	20.710	70.950
+Malgam	20.798	70.811
+Malsaram	20.755	70.781
+Mathasulia	20.992	70.532
+Megal River	20.994	70.240
+Meghawadi	20.713	70.876
+Mul Dwarka	20.763	70.666
+Nagoa	20.707	70.916
+Nagshri	20.717	70.878
+Nagwa	20.717	70.917
+Naida caves	20.711	70.981
+Passo Covo	20.717	70.900
+Pichwa	20.915	70.868
+Podame	20.700	70.950
+Prachi	20.920	70.609
+Saraswati River	20.882	70.418
+Sarkharia	20.742	70.755
+Saud wadi	20.717	70.883
+Sigsar	20.808	70.614
+Singwada River	20.761	70.670
+Somat River	20.769	70.635
+Somnath	20.891	70.403
+Somnath Temple	20.888	70.401
+Sunset Point	20.703	70.976
+Sutrapada	20.843	70.480
+Sutrapara	20.844	70.483
+TAD village	20.727	70.926
+Timri	20.918	70.616
+Umri	20.894	70.530
+Vadi wadi	20.720	70.888
+Vadodra	20.820	70.523
+Vallabhghat	20.887	70.404
+Vanakbara	20.716	70.876
+Vaniya wadi	20.718	70.887
+Velan	20.716	70.826
+Veraval	20.910	70.365
+Zampa Gate	20.715	70.981
+Zinzu	20.718	70.876

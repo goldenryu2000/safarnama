@@ -1,0 +1,555 @@
+Abhaygarh	26.461	72.354
+Abhaygarh	26.578	72.272
+Agolai	26.285	72.635
+Ajbar ki Dhani	26.419	72.595
+Ajbawaton ki Dhani	26.391	72.588
+Ajitnagar	26.340	72.727
+Akaliyan Ki Dhani	26.391	72.801
+Ala Ki Dhani	26.222	72.603
+Alka	26.978	72.014
+Amliva ka Bera	26.433	72.923
+Amritnagar	26.361	72.467
+Anad Nagar	26.807	72.343
+Anadpura	26.743	72.124
+Annaji ki Dhani	26.244	72.069
+Araba Dudawatan	26.044	72.619
+Arba Chauhanan	26.050	72.610
+Arna	26.294	72.890
+Asalai	26.707	72.265
+Asarlai	26.707	72.266
+Asha Pura	26.769	72.908
+Asha ka Bas	26.395	72.376
+BHilon ki Dhani	26.352	72.035
+Babaji Ka Paraliya	26.182	72.635
+Bagawas	26.165	72.447
+Bagji ki Dhani	26.962	72.957
+Baglop	26.004	72.579
+Bagnawas	26.196	72.493
+Bagonrion ki Dhani	26.466	72.637
+Bairu	26.415	72.877
+Baithwasiya	26.785	72.964
+Bajrang Nagar	26.048	72.772
+Bakasar	26.702	72.156
+Bala Chachan	26.283	72.467
+Balaji Nagar	26.950	72.730
+Balarwa	26.495	72.886
+Balaujati	26.285	72.473
+Baldev Nagar	26.274	72.996
+Balesar	26.394	72.493
+Balesar Durgawatan	26.410	72.503
+Baliyon ki Dhani	26.265	72.110
+Bambor Dariyan	26.321	72.728
+Bamnoo	26.909	72.194
+Ban Ka Bas	26.690	72.745
+Baniyal ki Dhani	26.849	72.169
+Baniyawas	26.178	72.466
+Bankiyawas Kalan	26.083	72.569
+Banne ki Dhani	26.145	72.010
+Baorli	26.362	72.731
+Bapini	26.995	72.986
+Bara Kotecha	26.506	72.824
+Bara Mandla	26.853	72.217
+Barabas	26.694	72.715
+Bariyon Ki Dhani	26.250	72.612
+Barla Basni	26.612	72.832
+Barlia	26.066	72.834
+Barliya	26.067	72.834
+Barnama Jageer	26.194	72.295
+Barnau	26.748	72.546
+Basni	26.194	72.932
+Basni	26.715	72.929
+Basni Bhatiyan	26.412	72.781
+Basni Jhoonthan	26.068	72.913
+Basni Manna	26.399	72.738
+Basni Sepha	26.408	72.777
+Bassi Nagar	26.583	72.810
+Bastawa	26.538	72.589
+Bastawa Mataji	26.499	72.567
+Bawarli	26.363	72.729
+Beh Chaman	26.715	72.816
+Belwa	26.453	72.558
+Belwa Ranaji	26.476	72.533
+Bera Motalji Ka Bas	26.486	72.671
+Beroo	26.415	72.877
+Berron ka Bas	26.652	72.747
+Bhabhuon Ki Dhani	26.769	72.992
+Bhagtasani	26.374	72.856
+Bhainser Chawandiyali	26.573	72.986
+Bhainser Kootri	26.551	72.953
+Bhainser Kotwali	26.576	72.940
+Bhakhri	26.740	72.046
+Bhakhri	26.902	72.604
+Bhakri	26.901	72.604
+Bhalasariya	26.634	72.846
+Bhaloo Jawaharpura	26.604	72.475
+Bhaloo Rajwan	26.576	72.479
+Bhandoo Chaman	26.330	72.447
+Bhandoo Jati	26.319	72.493
+Bhandoo Kalan	26.111	72.888
+Bhandoo Khurd	26.101	72.882
+Bhandu Charnan	26.328	72.448
+Bhangro	26.436	72.282
+Bhatelai Charnan	26.311	72.697
+Bhatelai Purchitan	26.292	72.700
+Bhayyon ki Dhani	26.931	72.383
+Bheekam Kor	26.798	72.795
+Bhenaniyan ki Dhani	26.365	72.621
+Bher	26.842	72.531
+Bhikamkor	26.798	72.796
+Bhikha ki Dhani	26.105	72.271
+Bhikhariya ki Dhani	26.763	72.237
+Bhilon ka Bera	26.321	72.201
+Bhim Sagar	26.874	72.665
+Bhipanon ki Dhani	26.423	72.143
+Bhirkali	26.397	72.969
+Bhoja Kor	26.854	72.393
+Bhojon ka Bas	26.391	72.404
+Bhom Sagar	26.385	72.094
+Bhoongra	26.436	72.283
+Bhurajgarh	26.400	72.010
+Bigmi	26.681	72.939
+Bijari ka Bawari	26.562	72.811
+Binayakon Ki Dhani	26.209	72.393
+Binayakon ki DHani	26.246	72.310
+Binjwanya	26.484	72.930
+Birai	26.474	72.663
+Birmaniyon ki Dhani	26.201	72.337
+Bishnoi ka Dhani	26.399	72.888
+Bishnoiyon Ku Dhani	26.212	72.652
+Bishnoyon ki Dhani	26.178	72.569
+Boblai ki Dhani	26.205	72.530
+Brahmanon ki Dhani	26.345	72.091
+Bujhawar	26.230	72.896
+Burkiya	26.717	72.171
+Chaba	26.357	72.142
+Chain Singh Nagar	26.399	72.318
+Chakder	26.283	72.411
+Champawatnagar	26.868	72.354
+Chamu	26.654	72.580
+Chanchalwa	26.439	72.689
+Chandaliya	26.596	72.743
+Chandsama	26.774	72.154
+Chanliyon ki Dhani	26.214	72.114
+Chansuma	26.776	72.157
+Chariara	26.090	72.310
+Chatarpura	26.437	72.124
+Chaudhriyon Ki Dhani	26.016	72.367
+Chaundrai	26.154	72.582
+Chaupasani Charnan	26.505	72.977
+Chawanda	26.406	72.806
+Chawaron Ki Dhani	26.085	72.940
+Chennagar	26.468	72.074
+Cherai	26.690	72.698
+Chhachharlai Kalan	26.055	72.526
+Chhachharlai Khurd	26.031	72.505
+Chicharli	26.195	72.703
+Chikni Nari	26.946	72.528
+Chincharli	26.194	72.705
+Chirai	26.691	72.699
+Chirwai	26.554	72.695
+Chopasni Housing Board	26.263	72.975
+Chordiya	26.626	72.294
+Dabla ki Dhani	26.557	72.606
+Dadi ki Dhani	26.302	72.765
+Dadu	26.922	72.135
+Daon Ki Dhani	26.246	72.839
+Darjiyon Ki Dhani	26.255	72.219
+Dasanio	26.572	72.123
+Dasaniya	26.572	72.123
+Daya Kor	26.901	72.425
+Dechoo	26.775	72.330
+Dechu	26.775	72.331
+Dediya	26.850	72.120
+Deo Nagar	26.468	72.750
+Deogarh	26.320	72.616
+Deorajgarh	26.487	72.210
+Deoriya	26.128	72.554
+Dera	26.561	72.347
+Deriya	26.581	72.566
+Devinagar	26.802	72.276
+Dewaniya	26.723	72.524
+Dewatoo	26.644	72.467
+Dhadhaniya Barda	26.321	72.576
+Dhadho	26.922	72.134
+Dhakanagar	26.964	72.656
+Dhandhaniabas	26.309	72.566
+Dhandhaniya Bhaila	26.293	72.557
+Dhandhaniya Khonda Ka Bas	26.292	72.568
+Dhandhaniyabas	26.310	72.565
+Dharampura	26.300	72.896
+Dhaulpaliya Talai	26.434	72.182
+Dhawa	26.057	72.745
+Dheerpura	26.450	72.434
+Dhelana	26.941	72.590
+Dholiya Nagar	26.661	72.844
+Dhoorsar	26.829	72.000
+Dhunariya	26.730	72.961
+Didaniya	26.929	72.008
+Doli	26.174	72.886
+Doli Khurtd	26.075	72.657
+Doli Rajguran	26.062	72.663
+Doli Rajguro	26.061	72.663
+Doodabera	26.329	72.519
+Dugar	26.281	72.659
+Dumaderi	26.983	72.377
+Eka	26.983	72.019
+Ekalkhori	26.756	72.659
+Fateh Singh Ka Bas	26.411	72.423
+Feench	26.025	72.904
+Gagari	26.573	72.715
+Gangawas	26.202	72.571
+Gara	26.459	72.339
+Garhi Champawat	26.522	72.013
+Garhi ki Dhani	26.428	72.539
+Gelawas	26.065	72.778
+Ghantiyala	26.387	72.771
+Gharoi Soda	26.005	72.574
+Ghevra	26.595	72.791
+Ghuriyala	26.442	72.599
+Gilakor	26.764	72.443
+Godawas	26.149	72.682
+Gogadeo Garh	26.590	72.398
+Gokul Nagar	26.331	72.619
+Gopalsar	26.489	72.589
+Gopasariya	26.625	72.890
+Gosainagar	26.653	72.362
+Govinda Ka Bas	26.456	72.616
+Gula Ki Dhani	26.267	72.749
+Gullaram Ki Dhani	26.168	72.758
+Guman Nagar	26.810	72.596
+Gwal Nada	26.141	72.637
+Hajiron Ki Dhani	26.947	72.003
+Haliyan	26.165	72.647
+Hanuman Nagar	26.801	72.527
+Hanuman Sagar	26.740	72.570
+Hanwant	26.597	72.378
+Hanwantgarh	26.392	72.597
+Hariom Nagar	26.467	72.613
+Hariom Nagar	26.752	72.671
+Harlaya	26.862	72.716
+Heer Khera	26.115	72.926
+Hemrajnagar	26.835	72.439
+Himattnagar	26.842	72.456
+Hindon ki Dhani	26.123	72.126
+Hingola	26.224	72.721
+Ikadani	26.007	72.301
+Indo ki Dhani	26.454	72.097
+Indon Ki Dhani	26.834	72.774
+Indon ki Dhani	26.391	72.682
+Indroka	26.441	72.908
+Jakharon Ki Dhani	26.389	72.926
+Jakhro Ki Dhani	26.793	72.625
+Jakran Ki Dhani	26.114	72.648
+Jalora	26.994	72.410
+Jalpuri	26.768	72.068
+Janiyon ki Dhani	26.585	72.669
+Jasnathnagar	26.716	72.838
+Jasti	26.235	72.575
+Jatawas	26.319	72.363
+Jatiyasani	26.106	72.839
+Jaton ki Dhani	26.156	72.156
+Jawahar Nagar	26.493	72.398
+Jeeya Beri	26.393	72.646
+Jelu	26.541	72.761
+Jelu Gagdi	26.564	72.722
+Jethaniya	26.627	72.190
+Jhabra	26.607	72.072
+Jhanwar	26.196	72.858
+Jhariya	26.721	72.616
+Jiya Beri	26.410	72.663
+Jodhon ki Dhani	26.307	72.231
+Joganiyan ki DHani	26.394	72.245
+Jogmaya ka Than	26.419	72.492
+Jojri Nadi	26.068	72.664
+Joliyali	26.279	72.749
+Judiya	26.388	72.565
+Jwala Vihar	26.271	72.974
+Kalau	26.662	72.104
+Kalawatsar	26.252	72.483
+Kalewa	26.061	72.175
+Kalyanpur	26.025	72.585
+Kami NAgar	26.753	72.586
+Kanodiya Mahasingh	26.638	72.157
+Kanodiya Purohitan	26.724	72.352
+Karaliya	26.249	72.103
+Karani	26.258	72.820
+Karni Nagar	26.071	72.836
+Katarda	26.117	72.881
+Kaylana Lake	26.302	72.972
+Keroo	26.346	72.871
+Keru	26.346	72.871
+Ketoo Kalan	26.520	72.455
+Ketu Barabas	26.533	72.450
+Khabra Kalan	26.726	72.788
+Khabra Khurd	26.735	72.785
+Khanora	26.141	72.324
+Kharda Bhandoo	26.128	72.913
+Kharda Bhartsingh	26.254	72.017
+Khariya Bera	26.532	72.220
+Kharra	26.209	72.022
+Khatawas	26.115	72.820
+Khera	26.208	72.491
+Khera Bagoriya	26.825	72.149
+Khetaniyon ki Dhani	26.171	72.315
+Khetasar	26.681	72.830
+Khethasar	26.678	72.831
+Khillon ka Dhora	26.340	72.486
+Khirjan Asha	26.422	72.374
+Khirjan Tibna	26.385	72.399
+Khiyasariya	26.660	72.319
+Khokhar	26.291	72.052
+Khudala	26.135	72.841
+Khudiyala	26.524	72.685
+Kiram Sariya Kalan	26.594	72.997
+Kiramsariya Khurd	26.611	72.985
+Koduka	26.045	72.288
+Koloo Pabuji	26.919	72.305
+Kolu Pabuji	26.919	72.304
+Kolu Pathoron	26.901	72.270
+Kolu Rathoran	26.891	72.315
+Konri	26.346	72.666
+Korna	26.206	72.596
+Kui Jodha	26.427	72.479
+Kumharon ki DHani	26.660	72.767
+Kumharon ki Dhani	26.329	72.317
+Kumpaliya	26.157	72.142
+Kushal Singh ka Bera	26.349	72.350
+Kushlawa	26.897	72.383
+Kyar Charnan	26.022	72.195
+Lakhaniyon ki Dhani	26.216	72.271
+Lakhaniyon ki Dhani	26.252	72.192
+Lalpura	26.767	72.065
+Lalsar	26.802	72.360
+Lapundra	26.103	72.080
+Lawan	26.869	72.038
+Legon Ki Dhani	26.328	72.765
+Lodta Haridasot	26.725	72.429
+Lohawat	26.983	72.591
+Loonawas Jatan	26.044	72.813
+Loonawas Kalan	26.082	72.804
+Loonawas Khara	26.165	72.808
+Loonawas Khurd	26.090	72.803
+Lordi	26.313	72.832
+Lorri	26.312	72.831
+Lumbansar	26.415	72.167
+Lunawas Khara	26.160	72.808
+Madasar	26.607	72.378
+Madli	26.166	72.517
+Madpura	26.186	72.409
+Madrupnagar	26.886	72.433
+Mahadeo Nagar	26.794	72.507
+Mahadeonagar Undera	26.365	72.862
+Mahadev Nagar Morti Nadi	26.831	72.827
+Malhar ki Beri	26.243	72.060
+Maloonga	26.472	72.804
+Manai	26.451	72.964
+Mandiyai Kalan	26.611	72.890
+Mandiyai Khurd	26.600	72.900
+Mandla Khurd	26.829	72.287
+Mandli	26.167	72.516
+Manmundo ki Dhani	26.367	72.659
+Mansingh NAgar	26.806	72.584
+Masjid Wali Dhani	26.891	72.426
+Mathania	26.530	72.979
+Mathaniya	26.531	72.979
+Mathol ki Dhani	26.990	72.158
+Matora	26.962	72.875
+Meeno Ki Dhani	26.706	72.664
+Meethiberi	26.063	72.145
+Megawalon Ki Dhani	26.999	72.350
+Meghawas	26.167	72.470
+Meghwalon ki Dhani	26.296	72.243
+Meglasiya	26.323	72.817
+Meshaera ki Dhani	26.380	72.520
+Miyan Ka Bas	26.011	72.347
+Mokalawas	26.289	72.875
+Mool Ki Dhani	26.175	72.626
+Motaniya Nagar	26.911	72.942
+Motisongh ki Dhani	26.437	72.954
+Muknaniyon ki Dhani	26.171	72.355
+Muknawaton ki Dhani	26.370	72.630
+Mulji ki Dhani	26.487	72.272
+Mundo Ki Dhani	26.277	72.732
+Nagana	26.138	72.536
+Nagji ka Bera	26.381	72.284
+Nandwan	26.122	72.976
+Narnadi	26.155	72.900
+Naron Ki Dhani	26.245	72.821
+Narsinghpura	26.439	72.148
+Narwa	26.405	72.936
+Narwa Khichiyan	26.406	72.936
+Nathrau	26.774	72.505
+Nausar	26.907	72.807
+Nawatala	26.226	72.175
+Nawora Bera	26.203	72.221
+Nerli	26.119	72.449
+Nerwa	26.431	72.794
+Nerwa Doli	26.440	72.782
+Newra	26.679	72.985
+Newra Road	26.655	72.948
+Newri	26.076	72.496
+Nichali Dhani	26.247	72.419
+Nosar	26.905	72.809
+Opji Ki Dhani	26.170	72.644
+Osian	26.727	72.910
+Osiyan	26.725	72.909
+Paboo Nagar	26.595	72.632
+Paboosar	26.508	72.102
+Pabu Nagar	26.781	72.794
+Pabusar	26.882	72.385
+Padora	26.634	72.025
+Pal	26.222	72.959
+Palapura	26.161	72.566
+Palasla	26.884	72.891
+Pali	26.952	72.718
+Palli	26.955	72.718
+Panasar	26.549	72.144
+Panchla Khurd	26.609	72.692
+Pandijtji Ki Dhani	26.825	72.957
+Panditon ka Bas	26.700	72.577
+Pannesingh Nagar	26.004	72.795
+Pansi Ka Mandla	26.875	72.250
+Paraliya	26.217	72.644
+Parasala	26.884	72.890
+Pareu Dham	26.185	72.090
+Patodi	26.084	72.271
+Peelwa	26.848	72.437
+Phajru Khan ki Dhani	26.842	72.192
+Phalasiya	26.255	72.871
+Phinch	26.018	72.908
+Piao	26.316	72.873
+Pilwa	26.849	72.438
+Piprali	26.084	72.724
+Pokaran(rural)	26.939	72.008
+Pooniyon Ki Pyau	26.314	72.780
+Popawas	26.359	72.798
+Prahladpura	26.647	72.631
+Pratap Nagar	26.282	72.997
+Premnagar	26.847	72.371
+Premsar	26.567	72.214
+Priyaron Ki Dhani	26.139	72.747
+Pugaliya	26.606	72.166
+Purkhpura	26.329	72.749
+Purohitsar	26.924	72.045
+Rabariya	26.261	72.705
+RaipalonKi Dhani	26.720	72.034
+Raisar	26.483	72.316
+Rajabandh	26.514	72.649
+Rajawaton Ki Dhani	26.413	72.560
+Rajgharon Ki Dhani	26.193	72.646
+Rajot Ki Dhani	26.028	72.954
+Rajputon ki DHani	26.365	72.111
+Rajwa	26.326	72.828
+Ramdeora Rajasani	26.499	72.940
+Ramgarh	26.534	72.763
+Rampura Bhatiya	26.483	72.991
+Ranjit ki Dhani	26.276	72.147
+Ratariya	26.612	72.034
+Rawatpura	26.423	72.132
+Rawatsar	26.438	72.669
+Reenchholi	26.043	72.255
+Relagarh	26.767	72.935
+Relan Ki Dhani	26.369	72.473
+Rewara	26.012	72.381
+Rewara Asiyan	26.010	72.360
+Riniya	26.611	72.920
+Rohila Kalan	26.243	72.864
+Rorwa Kalan	26.258	72.541
+Rorwa Khurd	26.232	72.522
+Rupnath ki Bhakri	26.972	72.360
+Sabriya Bera	26.236	72.295
+Sadulnagar	26.807	72.530
+Sagran	26.789	72.289
+Sai	26.287	72.275
+Saibon Ki Dhani	26.090	72.645
+Sajiyali Moolraj	26.001	72.149
+Sakariya	26.626	72.056
+Salawas	26.126	72.989
+Sali	26.027	72.714
+Salori	26.412	72.834
+Samrau	26.826	72.624
+Samrau	26.867	72.720
+Sant Sri Nimbaram Nagar	26.488	72.776
+Santoda	26.449	72.755
+Sanwalon Ki Dhani	26.722	72.118
+Sanwareej	26.952	72.242
+Sar	26.043	72.953
+Saran NAgar	26.803	72.612
+Sardaron ki Dhani	26.967	72.974
+Sarechan	26.058	72.968
+Saron Ki Dhani	26.839	72.234
+Sarwari	26.008	72.480
+Sarwari Purohitan	26.006	72.481
+Sathuni Purohitan	26.136	72.364
+Seetli	26.037	72.559
+Semarkhia	26.174	72.405
+Setrawa	26.598	72.296
+Sewala	26.022	72.689
+Shaitrawa	26.617	72.333
+Shekhala	26.540	72.395
+Shekhata	26.522	72.384
+Shergarh	26.328	72.296
+Shero ki Dhani	26.484	72.098
+Shetrawa	26.598	72.297
+Shivnagri	26.182	72.682
+Shivsar	26.647	72.391
+Simandi	26.773	72.828
+Simarkhiya	26.175	72.405
+Simarkhiya	26.231	72.087
+Sindhiyon Ki Dhani	26.218	72.212
+Sindhiyon ki Dhani	26.234	72.232
+Sindhiyon ki Dhani	26.531	72.307
+Sinli	26.028	72.757
+Sipaiyon Ki Dhani	26.228	72.314
+Sirodi	26.376	72.802
+Siron Ki Dhani	26.230	72.745
+Siyadhan	26.345	72.390
+Sodon Ka Bas	26.003	72.334
+Sointara	26.266	72.385
+Solankiyatada	26.537	72.269
+Solankiyatala ki Dhnai	26.476	72.204
+Solkiya Tala	26.535	72.270
+Somesar	26.570	72.171
+Someshwar Ki Dhani	26.499	72.136
+Soron ka Mandla	26.821	72.212
+Sri Kamipura	26.764	72.981
+Sri Ramdeo Nagar Simandi	26.798	72.863
+Step Well	26.723	72.911
+Sujan Singh ki Dhani	26.304	72.350
+Sukhmandla	26.791	72.490
+Sun Temple	26.724	72.913
+Surani	26.232	72.672
+Sutharon ki Dhani	26.841	72.208
+Suwalesa ki DHani	26.354	72.223
+Suwaliya	26.450	72.212
+Suwaliya ki Dhani	26.483	72.162
+Takhat Singh ki Dhani	26.290	72.337
+Tejaniya Ki Dhani	26.886	72.549
+Tena	26.383	72.338
+Teori	26.552	72.885
+Thadia	26.766	72.388
+Thadiya	26.767	72.385
+Thob	26.052	72.387
+Thoombli	26.217	72.484
+Tibaniya	26.202	72.502
+Tikamsingh ki Dhani	26.714	72.316
+Timbari	26.377	72.395
+Tinwari	26.552	72.885
+Tirsingri Sodha	26.069	72.441
+Tolasar Purchitan	26.327	72.692
+Tolesar Charnan	26.319	72.683
+Uda Ka Bas	26.070	72.627
+Udaniyon Ki Dhani	26.964	72.217
+Udaysingh ki Dhani	26.581	72.252
+Udesar	26.319	72.644
+Ugoni Dhani	26.301	72.785
+Ugras	26.967	72.097
+Ugras Karmani	26.946	72.115
+Uniwalia	26.753	72.205
+Utambar	26.460	72.702
+Utwaliya	26.753	72.202
+Veer Teja Nagar	26.670	72.779
+Vishan Nagar	26.676	72.093
+Vishnu Nagar	26.985	72.494
+Vishnunagar	26.255	72.687
+kumbharon ki Dhani	26.972	72.982

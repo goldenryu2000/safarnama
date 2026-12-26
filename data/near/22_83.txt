@@ -1,0 +1,166 @@
+Alola	22.644	83.384
+Bagbahal	22.541	83.755
+Bagbahar	22.539	83.755
+Bagdeba	22.001	83.028
+Baghicha	22.977	83.653
+Bagicha	22.977	83.657
+Bahirkela	22.180	83.331
+Bajpar	22.600	83.257
+Bakaruma	22.513	83.430
+Balbaspur	22.062	83.671
+Baljora Nadi	22.830	83.926
+Bandarchua	22.690	83.856
+Bandhatoli	22.522	83.972
+Barka Nala	22.739	83.000
+Bataikela	22.729	83.728
+Batauli	22.969	83.420
+Batouli	22.980	83.413
+Belaspur	22.983	83.454
+Bele	22.650	83.783
+Bhalumuda	22.163	83.463
+Bhalumunda	22.371	83.908
+Bharama	22.256	83.100
+Bhelwadihi	22.001	83.123
+Bhijakhera Nala	22.433	83.001
+Bhuikurri	22.000	83.298
+Binia	22.783	83.087
+Boguldega	22.492	83.455
+Borai Nala	22.145	83.001
+Boturakachar	22.351	83.348
+Buldega	22.422	83.686
+Chachia	22.340	83.010
+Chalho	22.645	83.178
+Chandagar	22.634	83.589
+Chata	22.765	83.484
+Chhal	22.128	83.116
+Chithra	22.338	83.106
+Chota Damali	22.917	83.200
+Chuia Nala	22.380	83.000
+Chuntaria Nala	22.122	83.000
+Delari	22.003	83.335
+Dharamjaigarh	22.460	83.209
+Dharmjaygarh	22.464	83.213
+Dhongamba	22.683	83.967
+Dhoribahal	22.695	83.890
+Dhuwan Nala	22.325	83.000
+Dongridihi	22.000	83.627
+Dumarnara	22.574	83.328
+Dumarpali	22.002	83.186
+Dumartoli	22.984	83.638
+Durka	22.033	83.817
+Farsabahar	22.516	83.850
+Gamhardih	22.315	83.818
+Gharghoda	22.167	83.349
+Ghodawa Nala	22.416	83.001
+Godi	22.079	83.425
+Gopalpur	22.051	83.703
+Goriya	22.769	83.842
+Gurda	22.049	83.147
+Guthurma	22.696	83.470
+Hati	22.302	83.090
+Jabla	22.510	83.977
+Jaldega	22.709	83.151
+Jamungri	22.548	83.191
+Kakricholi	22.072	83.167
+Kalnai	22.767	83.500
+Kansabel	22.644	83.742
+Kapu	22.670	83.339
+Karabel	22.840	83.480
+Karichapar	22.214	83.346
+Kasdal	22.061	83.425
+Kelba	22.784	83.865
+Keradih	22.821	83.993
+Kersai	22.590	83.964
+Khamar	22.121	83.015
+Khargaon	22.381	83.111
+Kharra	22.184	83.526
+Khutgaon	22.799	83.990
+Khutlapali	22.001	83.873
+Kinjirkela	22.278	83.944
+Koinjara	22.663	83.954
+Konokjora	22.147	83.964
+Konpara	22.248	83.403
+Konpara	22.411	83.854
+Korumsara Nala	22.281	83.001
+Kotaibira	22.434	83.954
+Kotba	22.439	83.740
+Kudmura	22.325	83.075
+Kudumkela	22.256	83.304
+Kuni	22.869	83.064
+Kunjara	22.365	83.575
+Kunkuri	22.742	83.949
+Kunkuri	22.968	83.420
+Kurdeg	22.908	83.583
+Kure Kela	22.204	83.102
+Labaid	22.497	83.039
+Lailunga	22.391	83.582
+Lakhanpur	22.980	83.045
+Lelanga	22.392	83.581
+Lephripada	22.114	83.811
+Lephripara	22.115	83.811
+Lifripara	22.114	83.811
+Loakara	22.383	83.977
+Lorage	22.552	83.601
+Maheshpur	22.893	83.000
+Maini Nadi	22.662	83.910
+Mainpat	22.803	83.257
+Manjhat	22.550	83.976
+Masaniya	22.065	83.004
+Matringa	22.668	83.043
+Milupara	22.182	83.519
+Mrigkhol	22.440	83.998
+Mukdega	22.339	83.675
+Munund	22.245	83.088
+Naranpur	22.854	83.907
+Nawapara	22.002	83.071
+Noapara	22.852	83.988
+Ongna	22.426	83.246
+Pakarikachhar	22.777	83.818
+Pandripani	22.875	83.800
+Parpatia	22.838	83.171
+Pathalgaon	22.557	83.459
+Patrapali	22.178	83.009
+Pharsabahal	22.517	83.851
+Phulsari	22.455	83.021
+Pidikalo	22.733	83.450
+Pongro	22.648	83.700
+Pusra	22.625	83.806
+Putajhiria Nala	22.494	83.000
+Rajghatta	22.000	83.154
+Rampur	22.417	83.200
+Sair	22.800	83.016
+Sajbahar	22.525	83.959
+Salepali	22.237	83.429
+Salihari	22.056	83.460
+Samaruma	22.083	83.344
+Saraitoli	22.417	83.871
+Sarapgarh	22.175	83.745
+Sarda	22.243	83.817
+Sardega	22.454	83.559
+Sardha	22.244	83.829
+Sedom	22.928	83.436
+Semartal	22.489	83.964
+Siang	22.593	83.053
+Siri Nadi	22.658	83.928
+Sitapur	22.779	83.495
+Sonpur	22.633	83.317
+Sur	22.700	83.350
+Surgura	22.102	83.839
+Tamnar	22.090	83.441
+Tangarpali	22.090	83.944
+Taparia	22.039	83.558
+Tapkora	22.504	83.950
+Telikot	22.000	83.100
+Telipali	22.024	83.970
+Tendumudi	22.300	83.162
+Tildega	22.321	83.938
+Tinkuda	22.162	83.891
+Titaitangar	22.001	83.820
+Tolonga	22.250	83.583
+Tomia	22.947	83.884
+Tumalia	22.025	83.723
+Tumbajor Nadi	22.828	83.970
+Turad	22.827	83.655
+Ujalpur	22.084	83.921
+Ukaripali	22.000	83.169
+Uparkapa	22.753	83.802

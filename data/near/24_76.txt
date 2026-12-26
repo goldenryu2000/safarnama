@@ -1,0 +1,3492 @@
+Abakheri	24.454	76.883
+Abdalpura	24.009	76.384
+Abhaypura	24.049	76.448
+Abhepur	24.015	76.589
+Abhepura	24.049	76.447
+Achalpura	24.214	76.599
+Achauda	24.145	76.422
+Achaudi	24.142	76.422
+Acholi	24.699	76.851
+Achravan	24.670	76.322
+Achravan	24.759	76.535
+Achrawa	24.760	76.535
+Achrawan	24.670	76.322
+Ada Kheri	24.117	76.065
+Adampura	24.194	76.372
+Afjalpura	24.541	76.927
+Afzal Pura	24.541	76.927
+Agariya	24.261	76.324
+Agriya	24.261	76.324
+Ahilyapura	24.148	76.434
+Ahliyapura	24.148	76.434
+Ahmada	24.983	76.705
+Ahmadi	24.988	76.708
+Ahmadpura	24.594	76.975
+Ahu Nadi	24.622	76.187
+Ajnar Nadi	24.218	76.805
+Ajronda	24.767	76.977
+Ajronra	24.769	76.977
+Akavad Khurd	24.625	76.496
+Akawad Kalan	24.625	76.517
+Akawad Khurd	24.626	76.495
+Akhepur	24.344	76.798
+Aklera	24.415	76.566
+Akodiya	24.489	76.277
+Akodiya	24.819	76.261
+Akodiya	24.838	76.295
+Akoliya	24.251	76.786
+Aktasa	24.490	76.302
+Akwasa	24.479	76.247
+Alampura	24.000	76.984
+Alampura	24.858	76.743
+Alanpur	24.838	76.316
+Aliyaheri	24.982	76.136
+Alla Pura	24.726	76.979
+Allapura	24.725	76.979
+Aloda	24.621	76.346
+Alodi	24.632	76.346
+Alyaheri	24.982	76.136
+Amajar Nadi	24.692	76.100
+Amanpura	24.037	76.495
+Amanpura	24.123	76.201
+Amargarh	24.121	76.875
+Amarkot	24.083	76.132
+Amarpura	24.255	76.339
+Amarpura	24.260	76.642
+Amarpura	24.414	76.443
+Amarpura	24.459	76.637
+Amarpura Kalan	24.364	76.361
+Amarpura Khurd	24.354	76.368
+Amaser	24.149	76.964
+Amba	24.026	76.899
+Ambabey	24.076	76.503
+Ambala	24.530	76.454
+Ambapura	24.779	76.705
+Ambeh	24.439	76.952
+Ameen Pura	24.643	76.928
+Ameerpura	24.181	76.044
+Ametha	24.409	76.429
+Aminpur	24.643	76.928
+Aminpura	24.554	76.810
+Amirpura	24.179	76.807
+Amjhar Kalan	24.233	76.275
+Amjhar Khurd	24.230	76.275
+Amjher Kalan	24.233	76.274
+Amjher Khurd	24.230	76.275
+Amkhera	24.393	76.977
+Amla Chak	24.365	76.997
+Amlabe	24.077	76.311
+Amlaoda	24.419	76.609
+Amlauda	24.238	76.449
+Amlawada	24.419	76.609
+Amlawada Kharan	24.518	76.542
+Amlawadaali	24.649	76.597
+Amlawadaali	24.695	76.568
+Amli	24.836	76.559
+Amli	24.858	76.470
+Amli	24.958	76.596
+Amli Jageer	24.859	76.470
+Amli Khalsa	24.836	76.559
+Amlya	24.365	76.997
+Amratkheri	24.504	76.805
+Amrit Kheri	24.364	76.515
+Amrit Kheri	24.440	76.685
+Amrit Kheri	24.505	76.803
+Amrit Kua	24.848	76.278
+Amritkheri	24.349	76.978
+Amritkheri	24.364	76.516
+Amritkheri	24.440	76.685
+Amritkuwa	24.847	76.278
+Amwala	24.530	76.455
+Ananda	24.450	76.356
+Anandpura	24.287	76.355
+Anandpura	24.839	76.175
+Anandpura	24.867	76.721
+Anapura	24.773	76.914
+Anarad	24.942	76.918
+Andheri Nadi	24.903	76.683
+Anghora	24.579	76.334
+Ankhkheri	24.247	76.772
+Ankhkheri	24.458	76.988
+Antana	24.843	76.619
+Antarwara	24.605	76.324
+Antraliya	24.231	76.598
+Anwal Hera	24.244	76.759
+Anwarhera	24.278	76.959
+Apukheri	24.308	76.717
+Aramti	24.125	76.413
+Aranya	24.161	76.423
+Aranya Kalan	24.588	76.060
+Aranya Khurd	24.632	76.021
+Ardana	24.933	76.610
+Arjunpura	24.408	76.744
+Arnauda	24.192	76.535
+Arniya	24.415	76.486
+Arniya	24.979	76.401
+Arniyan	24.161	76.423
+Arnya	24.972	76.645
+Arnya	24.980	76.401
+Arnya Kalan	24.588	76.061
+Arnya Khurd	24.632	76.021
+Arnyakhera	24.796	76.564
+Aroliya	24.055	76.386
+Aroliya	24.519	76.027
+Arolya	24.055	76.386
+Arrand	24.933	76.610
+Asalgarh	24.841	76.878
+Asalpur	24.270	76.503
+Asalpura	24.471	76.625
+Asan Nakti	24.988	76.284
+Asandiya	24.285	76.145
+Asnawar	24.476	76.342
+Athiyakhera	24.279	76.793
+Atiyara	24.213	76.632
+Aton	24.854	76.571
+Atraliya	24.695	76.018
+Atralya	24.695	76.017
+Atru	24.878	76.670
+Awan	24.931	76.100
+Awand	24.477	76.452
+Azadpura	24.912	76.198
+Azampur	24.371	76.111
+Babar	24.457	76.626
+Babra	24.457	76.626
+Bachhihera	24.873	76.168
+Bacholi	24.518	76.307
+Badankheri	24.667	76.294
+Badarda Patpatiya	24.500	76.576
+Badaud	24.419	76.985
+Baday	24.502	76.586
+Badbeli	24.020	76.625
+Badgaon	24.110	76.374
+Badipura	24.875	76.877
+Badiya	24.216	76.628
+Badiya Gorhanpura	24.517	76.401
+Badora	24.758	76.493
+Badravda	24.716	76.438
+Badri	24.195	76.640
+Baga	24.099	76.692
+Bagdar	24.520	76.204
+Bagera	24.395	76.306
+Bagheda	24.069	76.622
+Bagheli	24.061	76.589
+Bagher	24.613	76.272
+Bagli	24.946	76.620
+Bagod	24.731	76.254
+Bagwara	24.395	76.306
+Bahadarpura	24.126	76.769
+Bahadurganj	24.973	76.628
+Bahalawan	24.888	76.512
+Baherabeh	24.437	76.981
+Baheri Kalan	24.266	76.402
+Baheri Khurd	24.276	76.405
+Bahlawan	24.888	76.512
+Bahrawada	24.716	76.438
+Baipura	24.051	76.893
+Bairagarh	24.348	76.430
+Baisar	24.737	76.427
+Baisar	24.896	76.287
+Bajajpur	24.451	76.843
+Bajanpura	24.419	76.291
+Bajerarh	24.102	76.136
+Bajna	24.032	76.229
+Bajrangpura	24.375	76.159
+Bajtalai	24.024	76.857
+Bajyapur	24.874	76.234
+Bakani	24.287	76.236
+Bakaniya	24.357	76.904
+Bakanya	24.357	76.904
+Bakhtawarpura	24.080	76.776
+Bakshpura	24.533	76.192
+Bala Pura	24.599	76.886
+Balanpura	24.178	76.555
+Balapura	24.602	76.887
+Balapura	24.866	76.118
+Balapura	24.925	76.673
+Balapura	24.929	76.829
+Balawali Ka Pura	24.229	76.930
+Balbahadurpura	24.138	76.707
+Balbatpura	24.228	76.889
+Balda	24.143	76.031
+Baldeo Pura	24.549	76.464
+Baldeopura	24.207	76.832
+Baldeopura	24.840	76.706
+Baldeopura Char Khera	24.281	76.655
+Baldeopura Dob	24.851	76.863
+Baldeopura Viran	24.364	76.432
+Baldevpura	24.483	76.672
+Baldevpura	24.549	76.464
+Baldevpura	24.786	76.556
+Baldevpura	24.840	76.707
+Baldiya	24.027	76.726
+Baldiya	24.475	76.394
+Balharpur	24.756	76.807
+Bali	24.432	76.156
+Ballangakheri	24.366	76.984
+Ballukheri	24.599	76.780
+Baloniya	24.357	76.508
+Baloohera	24.952	76.181
+Baluhera	24.952	76.181
+Bamaniya	24.043	76.866
+Bamankho	24.461	76.833
+Bamariya Khedi	24.233	76.689
+Bambooliya	24.405	76.688
+Bambori	24.630	76.067
+Bamla	24.996	76.484
+Bamliya	24.470	76.979
+Bamniyakheri	24.133	76.260
+Bamoolya Jageer	24.830	76.272
+Bamora	24.660	76.787
+Bamori	24.822	76.587
+Bamorighata	24.659	76.784
+Bamuliya	24.987	76.280
+Bamuliya Kalan	24.831	76.271
+Banayga	24.375	76.494
+Banbimli	24.425	76.351
+Banda	24.148	76.294
+Banda Kalan	24.902	76.897
+Banda Khurd	24.901	76.875
+Bandabarra	24.464	76.935
+Bandha	24.379	76.691
+Bandha	24.862	76.946
+Bandha Jageer	24.379	76.691
+Bandri	24.333	76.964
+Bandri	24.502	76.456
+Banet	24.305	76.960
+Banet	24.313	76.778
+Baneth	24.313	76.779
+Bangadsi	24.831	76.314
+Bangadsya	24.844	76.311
+Banganga	24.777	76.576
+Bangarsi	24.831	76.315
+Bangarsiya	24.844	76.311
+Bangpura	24.111	76.411
+Bani	24.771	76.305
+Baniyabe	24.208	76.348
+Baniyani	24.765	76.950
+Baniyani	24.883	76.966
+Baniyani	24.996	76.049
+Banjara	24.710	76.869
+Banjari	24.201	76.084
+Banjari	24.502	76.205
+Banjari	24.511	76.727
+Banjari Kalan	24.404	76.847
+Banjari Khurd	24.379	76.854
+Banjyani	24.996	76.049
+Bankakhera	24.537	76.911
+Bankar	24.216	76.489
+Bankna	24.118	76.731
+Bankpura	24.037	76.980
+Bankpura	24.096	76.864
+Bankpura	24.110	76.411
+Banni	24.771	76.305
+Banniya	24.592	76.307
+Banor	24.261	76.123
+Banpur	24.791	76.581
+Banri	24.655	76.821
+Bans Khera	24.316	76.738
+Bans Khera	24.721	76.274
+Bans Kheri	24.355	76.318
+Bans Kheri Lodhan	24.220	76.521
+Bans Khoyara	24.284	76.278
+Bansaheda Kalan	24.497	76.843
+Bansaheda Khurd	24.489	76.856
+Bansahera Kalan	24.497	76.843
+Bansahera Khurd	24.489	76.856
+Bansghat	24.570	76.268
+Bansghati	24.570	76.268
+Banskhera	24.316	76.738
+Banskhera	24.573	76.637
+Banskhera	24.721	76.275
+Banskheri	24.106	76.406
+Banskheri	24.284	76.278
+Banskheri	24.287	76.725
+Banskheri	24.355	76.318
+Banskheri	24.405	76.461
+Banskheri Mewatiyan	24.286	76.724
+Bansya Heri	24.605	76.049
+Banyabey	24.208	76.348
+Baod Kheda	24.027	76.501
+Baori Kheda	24.219	76.298
+Baori Khera	24.277	76.323
+Baori Khera	24.305	76.416
+Baori Khera	24.608	76.213
+Baori Khera	24.633	76.157
+Baori Khera	24.678	76.795
+Baori Khera Kalan	24.468	76.072
+Baorikhera	24.277	76.322
+Bapawar	24.232	76.559
+Bapawar Kalan	24.926	76.433
+Bapawar Khurd	24.938	76.440
+Bapcha	24.628	76.997
+Bapcha Ka Pura	24.410	76.961
+Bapehi	24.007	76.945
+Bar Bar	24.394	76.229
+Barai	24.291	76.192
+Barampura	24.353	76.268
+Baran	24.915	76.475
+Barana	24.607	76.335
+Barapati	24.745	76.446
+Bararguwalia	24.679	76.255
+Baraudya	24.639	76.878
+Baravda	24.386	76.601
+Barawada	24.716	76.676
+Barawadi	24.734	76.660
+Baray	24.229	76.221
+Barbar	24.405	76.676
+Barbatkheri	24.583	76.886
+Barbela	24.516	76.270
+Barbeli	24.503	76.269
+Barbeli	24.669	76.358
+Bard Guwaliya	24.679	76.253
+Bardawada	24.573	76.653
+Bareda	24.548	76.503
+Baredi	24.484	76.417
+Bareri	24.483	76.419
+Bareri	24.552	76.398
+Bareri	24.581	76.466
+Bareri Kalan	24.381	76.551
+Bareri Khurd	24.385	76.558
+Baresi	24.552	76.398
+Bargaon	24.110	76.374
+Bargaon	24.251	76.848
+Bari	24.487	76.360
+Bariya	24.054	76.465
+Bariya	24.233	76.566
+Bariya	24.293	76.509
+Bariya	24.510	76.367
+Bariya	24.648	76.431
+Bariyakushalpura	24.295	76.298
+Bariyakushlpura	24.295	76.298
+Bariyanunkhera	24.312	76.360
+Barka	24.172	76.434
+Barkheda	24.352	76.990
+Barkheda Kalan	24.198	76.667
+Barkhera	24.649	76.355
+Barkhera	24.813	76.156
+Barkhera Baman Khoh	24.461	76.833
+Barkhera Kalan	24.234	76.264
+Barkhera Kalan	24.352	76.989
+Barkhera Khurd	24.229	76.254
+Barkheri	24.404	76.312
+Barkheri	24.813	76.156
+Barkheri	24.838	76.274
+Barkhoa	24.309	76.927
+Barkhua	24.284	76.937
+Barki	24.170	76.445
+Barkyapura	24.145	76.734
+Barlan	24.825	76.671
+Barmakheri	24.423	76.632
+Barna	24.608	76.336
+Barna	24.914	76.475
+Barnagar	24.400	76.964
+Barnya Khedi	24.114	76.683
+Barod	24.419	76.985
+Baroda	24.190	76.529
+Barodiya	24.431	76.343
+Barodiya	24.640	76.874
+Barodiya	24.755	76.544
+Barodiya Antari	24.694	76.087
+Barodiya Antri	24.690	76.086
+Barol	24.157	76.670
+Baroni	24.585	76.837
+Baroo Beh	24.399	76.776
+Baroo Kheri	24.906	76.406
+Barpara	24.617	76.905
+Barrawada	24.398	76.663
+Barrukhedi	24.006	76.573
+Barsat	24.538	76.655
+Barukheri	24.906	76.406
+Barwat Kheri	24.583	76.886
+Basantpura	24.820	76.750
+Basar	24.662	76.463
+Baseri	24.834	76.148
+Baslai	24.468	76.849
+Basodiya	24.392	76.541
+Basyaheri	24.605	76.049
+Basyaheri	24.834	76.148
+Bataoda	24.278	76.916
+Batavda Uncha	24.603	76.841
+Batawada	24.278	76.916
+Batawada Uncha	24.603	76.841
+Bateriya	24.189	76.424
+Battoo Kheri	24.377	76.732
+Battukheri	24.377	76.731
+Baurikhera	24.298	76.956
+Baurikhera	24.304	76.416
+Bavrikhera	24.190	76.476
+Bavrikhera	24.220	76.298
+Bavrikhera	24.678	76.794
+Bavrikhera	24.826	76.904
+Bavrikheri	24.608	76.213
+Bavrikheri	24.633	76.157
+Bawad Kheda	24.826	76.904
+Bawdibay	24.054	76.634
+Bayra	24.036	76.057
+Baysar	24.737	76.427
+Bedar	24.254	76.618
+Beejanya Kheri	24.112	76.035
+Beelwa	24.473	76.290
+Beenda	24.385	76.601
+Beenda	24.420	76.190
+Beer Khanga	24.363	76.340
+Beer Mandi	24.643	76.021
+Behdibey	24.156	76.629
+Behri Kalan	24.267	76.402
+Behri Khurd	24.276	76.405
+Belkhera	24.221	76.444
+Belwa	24.480	76.504
+Belwan	24.480	76.504
+Benagbai	24.254	76.640
+Berakya	24.900	76.639
+Berkya	24.900	76.639
+Berubeh	24.399	76.776
+Berubeh	24.438	76.793
+Besar	24.754	76.421
+Besar	24.896	76.287
+Bezadpur	24.451	76.843
+Bhadka	24.172	76.434
+Bhadkari	24.705	76.296
+Bhadki	24.170	76.445
+Bhagapura	24.052	76.453
+Bhagora	24.164	76.231
+Bhagori	24.144	76.248
+Bhagwan Pura	24.800	76.338
+Bhagwanpura	24.070	76.007
+Bhagwanpura	24.687	76.688
+Bhagwanpura	24.800	76.338
+Bhagwanpura	24.815	76.966
+Bhainpura	24.077	76.713
+Bhainpuri	24.076	76.718
+Bhainsara	24.885	76.558
+Bhainsra	24.884	76.558
+Bhairoonpura	24.940	76.451
+Bhairoopura	24.611	76.298
+Bhairupura	24.610	76.298
+Bhajukheri	24.780	76.354
+Bhakhravda	24.776	76.684
+Bhalta	24.270	76.435
+Bhandar	24.317	76.107
+Bhanpura	24.099	76.414
+Bhanpura	24.275	76.255
+Bhanpuriya	24.275	76.256
+Bhanvriya	24.564	76.244
+Bhanwar	24.598	76.922
+Bhanwarsa	24.497	76.225
+Bhanya Kheri	24.403	76.065
+Bhaopura	24.499	76.596
+Bharatpur	24.650	76.478
+Bharatpura	24.009	76.621
+Bharatpura	24.392	76.441
+Bhat Khedi	24.060	76.336
+Bhat Kheri	24.756	76.353
+Bhatgaon	24.461	76.756
+Bhatkhera Khurd	24.396	76.025
+Bhatkheri	24.061	76.336
+Bhatkheri	24.756	76.353
+Bhatpura	24.036	76.722
+Bhatwara	24.787	76.225
+Bhatwasi	24.606	76.332
+Bhaunhra	24.862	76.499
+Bhaunra	24.721	76.791
+Bhaupura	24.413	76.261
+Bhaupura	24.499	76.596
+Bhaupura	24.791	76.970
+Bhavpura	24.412	76.263
+Bhawanipura	24.060	76.540
+Bhawanipura	24.119	76.694
+Bhawanipura	24.203	76.766
+Bhawanipura	24.220	76.636
+Bhawanipura	24.281	76.701
+Bhawanipura	24.549	76.136
+Bhawanipura Bedibey	24.224	76.618
+Bhawantpura	24.037	76.160
+Bhawarpura	24.048	76.535
+Bheel Bhalti	24.268	76.454
+Bheel Khera	24.221	76.445
+Bheel Khera	24.566	76.506
+Bheem Khera	24.659	76.332
+Bheranpura	24.684	76.718
+Bheravpura	24.691	76.731
+Bherugarh	24.206	76.637
+Bherunpura	24.735	76.822
+Bherupura	24.823	76.770
+Bherupura	24.832	76.414
+Bhidra	24.835	76.964
+Bhilbhalti	24.268	76.454
+Bhilkhera	24.789	76.906
+Bhilwara	24.540	76.049
+Bhilwara Neecha	24.693	76.931
+Bhilwara Nicha	24.693	76.931
+Bhilwara Uncha	24.702	76.945
+Bhilwari	24.541	76.045
+Bhilwari	24.699	76.952
+Bhimkhera	24.659	76.331
+Bhindra	24.835	76.964
+Bhiyapura	24.104	76.798
+Bhogipura	24.411	76.901
+Bhojpur	24.039	76.438
+Bhojpur	24.143	76.509
+Bhojpur	24.181	76.858
+Bhojpura	24.431	76.930
+Bhojpuria	24.014	76.854
+Bhoju Kheri	24.780	76.354
+Bhoju Kheri	24.788	76.522
+Bhojukheri	24.788	76.523
+Bhoola Hera	24.902	76.384
+Bhoola Heri	24.914	76.404
+Bhoolon	24.638	76.967
+Bhoomri	24.624	76.448
+Bhoomriya	24.364	76.720
+Bhopatpura	24.557	76.298
+Bhulahera	24.901	76.384
+Bhulaheri	24.914	76.404
+Bhulankheri	24.298	76.764
+Bhulon	24.640	76.967
+Bhumara	24.330	76.194
+Bhumari	24.349	76.205
+Bhumaria	24.251	76.659
+Bhumariya	24.252	76.659
+Bhumariya	24.365	76.721
+Bhumla Khedi	24.374	76.930
+Bhumlakheri	24.375	76.930
+Bhumra Khedi	24.764	76.982
+Bhumrakheri	24.764	76.982
+Bhumri	24.623	76.448
+Bhupsi Nala	24.808	76.584
+Bhuvakheri	24.702	76.925
+Bhuwa Kheri	24.703	76.925
+Bichhalas	24.813	76.560
+Bijana Khedi	24.184	76.140
+Bijarel	24.068	76.296
+Bijaypur	24.153	76.677
+Bikaurd	24.105	76.216
+Bikheda	24.788	76.911
+Bilanga Khedi	24.366	76.984
+Bilasara	24.818	76.416
+Bilasra	24.818	76.416
+Bilendi	24.553	76.561
+Bilkhera	24.811	76.748
+Biloda	24.856	76.933
+Biloniya	24.357	76.508
+Biloniya	24.642	76.107
+Bilonya	24.642	76.107
+Bilva	24.466	76.273
+Binda	24.369	76.607
+Binda Khera	24.288	76.415
+Bindakhera	24.283	76.404
+Bindarada	24.669	76.650
+Bindarada	24.769	76.908
+Bindarara	24.647	76.907
+Bindarara	24.679	76.809
+Bindarda	24.647	76.906
+Bindarda	24.679	76.809
+Bindayaka	24.367	76.605
+Bindayaka	24.375	76.494
+Bindi	24.368	76.603
+Bindlai	24.511	76.066
+Bindli	24.213	76.556
+Biniyakheri	24.031	76.451
+Binod Kalan	24.984	76.254
+Binod Khurd	24.984	76.258
+Binolai	24.511	76.066
+Birakheri	24.508	76.143
+Biriya Kheri Kalan	24.508	76.143
+Biriya Kheri Khurd	24.505	76.026
+Biriyakheri Khurd	24.506	76.026
+Birjipura	24.186	76.768
+Birkhanga	24.363	76.340
+Birmandi	24.643	76.021
+Biroli	24.975	76.883
+Bisanpura	24.899	76.139
+Bisatpur	24.284	76.938
+Bishan Khera	24.230	76.756
+Bishan Kheri	24.742	76.250
+Bishankhera Chena	24.562	76.945
+Bishankheri	24.741	76.250
+Bislai	24.283	76.759
+Bislai	24.467	76.849
+Bislai	24.577	76.452
+Bokara	24.917	76.550
+Bokhari	24.539	76.518
+Bokra	24.917	76.550
+Bokrapanti	24.097	76.619
+Bolya Bari	24.101	76.049
+Bombuliya	24.405	76.688
+Bonhra	24.827	76.371
+Bonjari	24.502	76.205
+Boodh Mandawar	24.588	76.236
+Boodhani	24.963	76.428
+Bor Kheri	24.254	76.021
+Bor Kheri	24.434	76.262
+Bor Kheri	24.442	76.738
+Bor Kheri	24.527	76.707
+Bor Kheri	24.564	76.489
+Bor Kheri Goojran	24.258	76.467
+Bor Kheri Lodhan	24.241	76.515
+Bor ka Kuan	24.738	76.162
+Borband	24.188	76.543
+Borband	24.271	76.093
+Borband	24.322	76.132
+Borda	24.052	76.973
+Borda	24.272	76.791
+Borda	24.425	76.522
+Borda	24.433	76.199
+Borda	24.535	76.560
+Borda	24.572	76.349
+Borda	24.652	76.221
+Borda	24.921	76.336
+Borda	24.953	76.459
+Borda Mau	24.572	76.350
+Borda Najdik	24.082	76.622
+Borda Shriji	24.238	76.591
+Boreli	24.770	76.219
+Borikhera	24.497	76.639
+Borina Kalan	24.863	76.250
+Borina Khurd	24.875	76.258
+Borjhari	24.275	76.305
+Borjheri	24.274	76.308
+Borjkhera	24.498	76.645
+Borka Kheda	24.309	76.876
+Borkheri	24.309	76.874
+Borkheri	24.407	76.451
+Borkheri	24.434	76.262
+Borkheri	24.443	76.737
+Borkheri	24.564	76.488
+Borkheri Guiran	24.258	76.467
+Boroli	24.770	76.219
+Bosar	24.663	76.463
+Brahma Kheri	24.425	76.633
+Brahmangaon	24.164	76.353
+Brajpura	24.399	76.335
+Bram Kheri	24.702	76.259
+Bramhpura	24.353	76.267
+Bramkheri	24.701	76.260
+Budhwara	24.274	76.826
+Bulanhera	24.870	76.469
+Bur Mandawar	24.588	76.236
+Byaskheri	24.778	76.613
+Chachhalai	24.378	76.007
+Chachhalao	24.379	76.030
+Chachora	24.663	76.881
+Chachorni	24.414	76.651
+Chah	24.309	76.933
+Chaheriya	24.995	76.333
+Chainpura	24.031	76.433
+Chainpuriya	24.030	76.434
+Chainpuriya	24.201	76.473
+Chak	24.753	76.977
+Chak Kansal	24.786	76.996
+Chak Parsikheda	24.749	76.974
+Chalarkhoh	24.445	76.700
+Chalaud	24.079	76.372
+Chalaudi	24.081	76.373
+Chalet	24.744	76.204
+Chamari	24.059	76.673
+Chamari Nala	24.964	76.791
+Chamlasa	24.698	76.252
+Chan Pura	24.534	76.920
+Chanavta	24.943	76.189
+Chanawata	24.943	76.189
+Chand Kheri	24.729	76.403
+Chandaliya	24.613	76.454
+Chandalya	24.613	76.453
+Chandaniya Kheri	24.635	76.342
+Chandarpura	24.304	76.516
+Chanderi	24.003	76.999
+Chandipur	24.377	76.579
+Chandipur	24.378	76.766
+Chandipura	24.377	76.579
+Chandiya Kheri	24.496	76.178
+Chandkheri	24.730	76.400
+Chandloi	24.502	76.167
+Chandnyakheri	24.635	76.342
+Chandpur Chaplra	24.604	76.367
+Chandpura	24.054	76.609
+Chandpura	24.079	76.548
+Chandpura	24.213	76.743
+Chandpura	24.534	76.920
+Chandpura	24.604	76.368
+Chandpura Kasba	24.229	76.803
+Changeri	24.620	76.197
+Chanpakhur	24.611	76.396
+Chanpura Bheelan	24.216	76.748
+Chanvalkheri	24.664	76.813
+Chanwli	24.292	76.158
+Chapa Khur	24.611	76.395
+Chaplara	24.604	76.366
+Chapniya	24.168	76.303
+Char Doongari	24.331	76.297
+Charan Kheri	24.773	76.613
+Charankheri	24.773	76.613
+Charchariya	24.835	76.214
+Chardana	24.962	76.609
+Chardungri	24.332	76.297
+Charel	24.897	76.488
+Charelia	24.299	76.011
+Chariya Kheri	24.528	76.251
+Charkhera	24.281	76.655
+Charlyakheri	24.529	76.251
+Charpura	24.724	76.606
+Chasar	24.515	76.364
+Chatarpura	24.873	76.351
+Chaukanda	24.102	76.392
+Chauki	24.481	76.188
+Chauki	24.542	76.715
+Chauki Borda	24.940	76.452
+Chaukri	24.389	76.382
+Chaupna	24.314	76.998
+Chauthya	24.878	76.521
+Chawal Kheri	24.664	76.814
+Chawandiya	24.300	76.108
+Cheekli	24.796	76.404
+Chenpura	24.890	76.695
+Chhabra	24.669	76.848
+Chhagoda	24.144	76.705
+Chhailabel	24.929	76.589
+Chhajawa	24.981	76.591
+Chhan	24.318	76.713
+Chhapi Nadi	24.383	76.500
+Chhapi Nadi	24.514	76.533
+Chhatar Pura	24.585	76.323
+Chhatar Pura	24.735	76.964
+Chhatarganj	24.956	76.766
+Chhatarpur	24.914	76.979
+Chhatarpura	24.032	76.498
+Chhatarpura	24.586	76.324
+Chhatarpura	24.846	76.704
+Chhatarpura	24.910	76.861
+Chhatarpura	24.914	76.979
+Chhatrapura	24.734	76.964
+Chhatrapura	24.846	76.703
+Chhawani	24.065	76.613
+Chhayan	24.162	76.674
+Chhela Bel	24.930	76.589
+Chhibar	24.123	76.495
+Chhipa Barod	24.624	76.708
+Chhipabarod	24.622	76.711
+Chhippipura	24.091	76.595
+Chhorliya	24.167	76.888
+Chhuwariya	24.247	76.378
+Chibad Khurd	24.124	76.495
+Chikli	24.796	76.404
+Chilawad	24.080	76.373
+Chilpura	24.591	76.983
+Chitai	24.582	76.403
+Chitawa	24.595	76.401
+Chitoda	24.967	76.957
+Chitodi	24.967	76.953
+Chitora	24.965	76.956
+Chitori	24.966	76.953
+Chittauri	24.161	76.869
+Chokhanda	24.102	76.391
+Choona Bhati	24.562	76.275
+Chopna	24.314	76.998
+Chopniya	24.167	76.304
+Chortala	24.719	76.612
+Chothiyakheri	24.437	76.390
+Chothya	24.876	76.522
+Chunabhati	24.561	76.274
+Chureliya	24.315	76.670
+Chureliya	24.987	76.379
+Chureliyan	24.988	76.379
+Churelpura	24.191	76.635
+Chuwariya	24.247	76.378
+Cundipura	24.189	76.619
+Daba	24.288	76.670
+Dabal	24.401	76.188
+Dabari	24.539	76.810
+Dabari Kalan	24.972	76.354
+Dabbeh	24.401	76.840
+Dabla	24.972	76.293
+Dabli	24.283	76.665
+Dabri	24.539	76.810
+Dabri	24.938	76.240
+Dabri	24.972	76.354
+Dabri Khurd	24.939	76.239
+Dabri Khurd	24.988	76.361
+Dabriya	24.505	76.326
+Dabriya	24.995	76.642
+Dadiya	24.583	76.433
+Dadlai	24.287	76.507
+Dadwara	24.534	76.278
+Dadwara	24.816	76.598
+Daftari Ki Bawdi	24.022	76.777
+Dagal	24.251	76.344
+Dagol	24.251	76.344
+Dagpura	24.589	76.911
+Dahi Khera	24.375	76.584
+Dahi Khera	24.767	76.294
+Dahikhera	24.767	76.294
+Dai Khedi	24.077	76.410
+Daikheri	24.077	76.410
+Dalupura	24.081	76.609
+Dalya Khedi	24.134	76.166
+Dandiya	24.967	76.238
+Dangipura	24.141	76.806
+Dant ka Pani	24.529	76.692
+Danta	24.098	76.008
+Danta	24.794	76.171
+Dantari	24.149	76.362
+Dantiya	24.300	76.255
+Dantya	24.143	76.360
+Dara	24.829	76.716
+Dara	24.834	76.009
+Darawat	24.209	76.871
+Dari	24.642	76.881
+Datan	24.149	76.362
+Datila	24.445	76.590
+Datiyan	24.143	76.360
+Datraoda	24.002	76.295
+Daturiya	24.060	76.354
+Daulara	24.486	76.551
+Daulat Pura	24.250	76.317
+Daulatpura	24.170	76.101
+Daulatpura	24.249	76.317
+Daulatpura	24.641	76.758
+Davchand Ka Pura	24.426	76.952
+Dayabhav	24.550	76.312
+Dediya	24.697	76.393
+Deegod Jageer	24.443	76.667
+Deelod Hathi	24.771	76.648
+Deeloda	24.964	76.478
+Deewal Khera	24.334	76.136
+Deewri	24.477	76.231
+Deganya	24.986	76.182
+Degni	24.980	76.642
+Degniya	24.986	76.182
+Dehikhera	24.374	76.583
+Dehlanpur	24.477	76.676
+Dehlanpura	24.477	76.676
+Dehra	24.111	76.735
+Dehra	24.158	76.586
+Dehri	24.103	76.864
+Dehri	24.456	76.800
+Dehri	24.642	76.881
+Dehrinath	24.146	76.763
+Dehriya Soyat	24.124	76.145
+Dekriya Kheri	24.182	76.705
+Delanpura	24.336	76.476
+Deo Doongri	24.377	76.280
+Deo Dungri	24.378	76.280
+Deochi	24.148	76.110
+Deojhiri	24.015	76.695
+Deokadar	24.298	76.665
+Deoli	24.086	76.756
+Deoli	24.187	76.385
+Deoli	24.381	76.345
+Deoli	24.391	76.480
+Deoli	24.424	76.285
+Deoli Bar	24.199	76.543
+Deolikalan	24.017	76.872
+Deonagar	24.064	76.277
+Deonagar	24.323	76.224
+Deopura	24.700	76.619
+Deopura	24.714	76.414
+Deori	24.083	76.391
+Deori	24.307	76.284
+Deori Chanchal	24.307	76.607
+Deori Deo	24.276	76.617
+Deori Jodh	24.587	76.640
+Deori Kalan	24.347	76.600
+Deori Kalan	24.375	76.729
+Deori Khera	24.228	76.523
+Deori Khurd	24.345	76.605
+Deori Khurd	24.393	76.705
+Deori Moond	24.454	76.802
+Deva Khedi	24.146	76.683
+Devaria	24.012	76.504
+Devchand Ka Pura	24.426	76.952
+Devigarh	24.192	76.300
+Devkadar	24.299	76.665
+Devkho	24.296	76.641
+Devli	24.187	76.385
+Devli	24.189	76.186
+Devli	24.844	76.561
+Devnagar	24.063	76.280
+Devnarayan Mandir	24.800	76.481
+Devnarayen	24.979	76.041
+Devpara	24.714	76.413
+Devpur	24.052	76.490
+Devpura	24.041	76.449
+Devpura	24.052	76.491
+Devpura	24.845	76.881
+Devri	24.005	76.504
+Devri	24.083	76.391
+Devri	24.148	76.403
+Devri	24.276	76.617
+Devri	24.382	76.346
+Devri	24.512	76.084
+Devri Kalan	24.347	76.600
+Devri Kalan	24.375	76.729
+Devri Khurd	24.345	76.605
+Devri Khurd	24.393	76.705
+Devribhan	24.482	76.740
+Devrichanchal	24.307	76.607
+Devriya	24.205	76.550
+Dhaba	24.288	76.669
+Dhaba	24.353	76.722
+Dhabia	24.521	76.251
+Dhabla	24.451	76.043
+Dhabla	24.521	76.251
+Dhabli	24.488	76.370
+Dhabli KAlan	24.117	76.532
+Dhabli Kalan	24.459	76.180
+Dhabli Khurd	24.249	76.637
+Dhabli Khurd	24.454	76.045
+Dhagariya	24.550	76.403
+Dhama Hera	24.287	76.698
+Dhamakhera	24.288	76.402
+Dhamanda Khurd	24.044	76.664
+Dhamaniya	24.327	76.118
+Dhamaniya	24.497	76.715
+Dhamariya	24.018	76.603
+Dhamdar	24.417	76.810
+Dhamdhar	24.420	76.808
+Dhamera	24.287	76.697
+Dhamniya	24.498	76.715
+Dhand	24.024	76.774
+Dhand	24.226	76.627
+Dhandiya	24.967	76.238
+Dhani	24.634	76.450
+Dhani	24.749	76.022
+Dhani	24.764	76.199
+Dhani	24.791	76.489
+Dhani	24.870	76.464
+Dhanoda	24.199	76.233
+Dhanoda	24.382	76.360
+Dhanoda	24.449	76.334
+Dhanoda	24.532	76.218
+Dhanoda Kalan	24.567	76.386
+Dhanoda Khurd	24.563	76.377
+Dhanodi	24.539	76.227
+Dhanoriya	24.936	76.961
+Dhanwas	24.375	76.843
+Dhanwas	24.663	76.123
+Dhanwas Khurd	24.075	76.781
+Dhanwaskalan	24.074	76.796
+Dhariskhera	24.979	76.369
+Dharli	24.331	76.349
+Dharoniya	24.188	76.087
+Dharoo Kheri	24.213	76.084
+Dhasya Khedi	24.448	76.850
+Dhatraoda	24.003	76.294
+Dhaturia	24.060	76.354
+Dhaturiya	24.076	76.124
+Dhedia	24.069	76.848
+Dheenga Rari	24.525	76.956
+Dheergarh	24.101	76.891
+Dhingarari	24.529	76.955
+Dhiraheri	24.952	76.270
+Dhola Khedi	24.098	76.158
+Dholam	24.653	76.684
+Dholbe Ka Pura	24.083	76.833
+Dholbey	24.088	76.829
+Dhonodi	24.539	76.226
+Dhoondhaliya	24.365	76.632
+Dhoti	24.990	76.552
+Dhulet	24.817	76.206
+Dhumen	24.824	76.476
+Dhundliya	24.365	76.631
+Digdoli	24.830	76.856
+Digod	24.444	76.667
+Digod	24.911	76.341
+Digod Khalsa	24.600	76.705
+Digriyakheri	24.497	76.323
+Dilawara	24.067	76.705
+Dilawara	24.183	76.052
+Dillipura	24.939	76.331
+Dilod	24.820	76.776
+Dilod Hathi	24.771	76.648
+Diloda	24.963	76.478
+Dilwari	24.040	76.525
+Dilwari	24.073	76.684
+Dinakheri	24.406	76.271
+Dingsi	24.668	76.034
+Disakheri	24.447	76.850
+Ditiyakheri	24.453	76.217
+Diwali	24.901	76.552
+Diwan Khedi	24.122	76.166
+Dnagariya	24.550	76.403
+Dob	24.134	76.276
+Dob	24.848	76.862
+Dobara	24.887	76.372
+Dobari	24.894	76.366
+Dobda	24.082	76.486
+Dobra	24.082	76.486
+Dobra	24.353	76.133
+Dobra	24.485	76.636
+Dobra	24.781	76.369
+Dobra	24.836	76.877
+Dobra	24.887	76.373
+Dobri	24.358	76.131
+Dobri	24.894	76.366
+Dohni	24.637	76.790
+Dokarikhoh	24.483	76.664
+Dola	24.209	76.001
+Dolaj	24.087	76.557
+Dolara	24.486	76.551
+Dolipura	24.334	76.870
+Donda	24.460	76.155
+Dongargaon	24.248	76.168
+Dongargaon	24.435	76.374
+Dongri	24.150	76.312
+Donta	24.794	76.171
+Doonda	24.704	76.332
+Doondi	24.732	76.374
+Doongar Gaon	24.253	76.543
+Doongar Gaon	24.435	76.375
+Doongarpur	24.657	76.401
+Doongarpur	24.874	76.414
+Dorani	24.876	76.476
+Doria Khedi	24.215	76.611
+Doriya Kheri	24.260	76.535
+Doriyakheri	24.260	76.535
+Doryapura	24.208	76.952
+Dosaghata	24.561	76.233
+Doulatpura	24.176	76.677
+Dubaliya	24.385	76.065
+Dubraj Nadi	24.825	76.804
+Dudakheri	24.902	76.111
+Dudaliya	24.388	76.288
+Dudhaliya	24.388	76.289
+Dudiyakheri	24.321	76.513
+Dulya Khedi	24.141	76.200
+Dumariya	24.264	76.609
+Dunda	24.704	76.331
+Dundi	24.733	76.374
+Dungargaon	24.253	76.543
+Dungarpur	24.657	76.401
+Dungarpur	24.874	76.414
+Dungri	24.150	76.312
+Dungrikheri	24.503	76.323
+Durgapur Ka Pura	24.199	76.584
+Durgpura	24.203	76.596
+Durgpura	24.631	76.136
+Durjan Pura	24.778	76.418
+Durjan Pura Khurd	24.369	76.494
+Durjanpura	24.329	76.574
+Durjanpura	24.369	76.494
+Durjanpura	24.642	76.006
+Durjanpura	24.778	76.419
+Durjanpura	24.861	76.872
+Fadaniya	24.704	76.274
+Faraspura	24.052	76.032
+Fatehgarh	24.239	76.129
+Fatehgarh	24.797	76.965
+Fatehpur	24.004	76.687
+Fatehpur	24.016	76.549
+Fatehpur	24.204	76.492
+Fatehpur	24.284	76.874
+Fatehpur Jageer	24.541	76.570
+Fatehpur Ka Pura	24.280	76.882
+Fathu Khedi	24.103	76.690
+Fentapura	24.109	76.884
+Firojpura	24.211	76.398
+Firozpura	24.211	76.398
+Gadari	24.384	76.330
+Gadarwara	24.877	76.311
+Gadarwara Doondi	24.736	76.367
+Gadarwara Dundi	24.736	76.367
+Gadarwara Noorji	24.616	76.332
+Gadarwara Nurji	24.620	76.335
+Gadgach	24.200	76.430
+Gadia	24.057	76.861
+Gadia Kalan	24.055	76.503
+Gadia Luhar	24.101	76.602
+Gadiacharan	24.034	76.639
+Gadiya	24.222	76.347
+Gadiya	24.342	76.420
+Gadiya	24.373	76.532
+Gadiya	24.405	76.087
+Gadiya	24.463	76.381
+Gadiya	24.476	76.267
+Gadiya	24.511	76.054
+Gadiya	24.576	76.038
+Gadiya Jaimal	24.373	76.533
+Gadiya Mahesh	24.453	76.458
+Gadiyamahesh	24.453	76.460
+Gadiyamer	24.068	76.499
+Gadva	24.339	76.864
+Gadya	24.221	76.347
+Gagchana	24.607	76.782
+Gagomi	24.055	76.174
+Gagomi	24.055	76.444
+Gagraun	24.628	76.183
+Gagurni	24.054	76.444
+Gajwara	24.338	76.773
+Gajwari	24.345	76.773
+Gamori	24.963	76.155
+Gandhotri	24.795	76.839
+Gandoliya	24.896	76.630
+Ganesh Pura	24.244	76.308
+Ganeshganj	24.125	76.369
+Ganeshpura	24.032	76.164
+Ganeshpura	24.086	76.534
+Ganeshpura	24.244	76.308
+Ganeshpura	24.282	76.680
+Ganeshpura	24.297	76.294
+Ganeshpura	24.358	76.246
+Ganeshpura	24.407	76.721
+Ganeshpura	24.471	76.583
+Ganeshpura	24.515	76.409
+Ganeshpura	24.675	76.780
+Ganeshpura	24.749	76.845
+Ganeshpura	24.767	76.776
+Ganeshpura	24.819	76.242
+Ganeshpura	24.885	76.919
+Ganeshpura Khurd	24.106	76.753
+Ganeshpura Lodhan	24.182	76.723
+Ganeshpura Near Dhaba	24.282	76.680
+Gangahoni	24.224	76.832
+Gangani Ka Khera	24.051	76.161
+Gangapat	24.128	76.747
+Gangapur	24.854	76.192
+Gangapura	24.185	76.492
+Gangotri	24.795	76.839
+Gangpura Tumariya Kheri	24.278	76.305
+Gangti	24.550	76.626
+Gansehpura	24.132	76.743
+Ganwri	24.463	76.314
+Gaonri	24.462	76.314
+Gara Gaon	24.414	76.250
+Garagaon	24.415	76.254
+Garboliya	24.229	76.780
+Garda	24.268	76.483
+Gardan Kheri	24.188	76.006
+Gardana	24.997	76.164
+Gardhanpura	24.016	76.302
+Gargach	24.200	76.430
+Garmari	24.963	76.155
+Garoli	24.298	76.719
+Garra	24.269	76.483
+Garra	24.777	76.206
+Garrana	24.997	76.164
+Garwara	24.316	76.289
+Garwara	24.355	76.110
+Gaumukh	24.331	76.855
+Gaupura	24.514	76.404
+Geegcha	24.883	76.838
+Geegchi	24.865	76.842
+Gehoon Kheri	24.389	76.459
+Gehun Kheri	24.923	76.403
+Gehunkheri	24.388	76.460
+Gehunkheri	24.681	76.959
+Gehunkheri	24.923	76.404
+Gerkheri	24.334	76.524
+Ghagharawata	24.675	76.435
+Ghaghonya	24.730	76.757
+Ghaghravta	24.678	76.432
+Ghanahera	24.917	76.207
+Ghar Ganga Nadi	24.377	76.501
+Ghar Nadi	24.514	76.534
+Gharawali	24.298	76.718
+Ghasoni	24.361	76.955
+Ghata Khedi	24.171	76.658
+Ghata Khedi	24.201	76.425
+Ghata Kheri	24.560	76.859
+Ghatakheri	24.200	76.425
+Ghatakheri	24.304	76.980
+Ghatakheri	24.560	76.859
+Ghatarpura	24.873	76.352
+Ghati	24.757	76.034
+Ghatoli	24.306	76.533
+Ghatta	24.660	76.927
+Ghatti	24.647	76.940
+Ghoghadi Khurd	24.022	76.832
+Ghoghra Nala	24.854	76.565
+Gholakhera	24.329	76.978
+Gholsara	24.409	76.412
+Ghora Pachhar Nadi	24.044	76.978
+Ghorakhera Ka Pura	24.229	76.905
+Gigcha	24.883	76.839
+Gindora	24.553	76.176
+Girdharpura	24.094	76.682
+Girdharpura	24.266	76.577
+Girdharpura	24.316	76.349
+Girdharpura	24.524	76.221
+Girdharpura	24.831	76.170
+Goari	24.004	76.414
+Gobardhanpura	24.287	76.535
+Gobardhanpura	24.351	76.354
+Gobardhanpura	24.446	76.815
+Gobin Pura	24.584	76.858
+Gobindpura	24.098	76.388
+Gobindpura	24.282	76.352
+Gobindpura	24.320	76.945
+Gobindpura	24.432	76.275
+Gobindpura	24.578	76.861
+Gobindpura	24.901	76.668
+Godar Ka Pura	24.304	76.818
+Gogarpur	24.193	76.260
+Gogchana	24.607	76.782
+Gogri Ka Pura	24.207	76.734
+Gokalpura	24.266	76.658
+Gokulpura	24.266	76.658
+Gol Bawri	24.763	76.115
+Gola	24.579	76.064
+Gola Kheda	24.063	76.725
+Golana	24.688	76.340
+Golya Kheri	24.717	76.405
+Golyabey	24.026	76.841
+Golyakheri	24.717	76.406
+Gonyaweh	24.111	76.957
+Googor	24.740	76.850
+Goojariya Heri	24.908	76.113
+Gopal Para	24.622	76.911
+Gopal Pura	24.362	76.288
+Gopalgarh	24.364	76.938
+Gopalpara	24.619	76.908
+Gopalpura	24.058	76.602
+Gopalpura	24.061	76.463
+Gopalpura	24.085	76.686
+Gopalpura	24.101	76.377
+Gopalpura	24.214	76.666
+Gopalpura	24.314	76.360
+Gopalpura	24.350	76.567
+Gopalpura	24.363	76.288
+Gopalpura	24.598	76.133
+Gopalpura	24.930	76.138
+Gopalpura (Baradi)	24.930	76.139
+Gorakhpura	24.749	76.782
+Goraya Khera	24.262	76.700
+Gordhan	24.264	76.691
+Gordhan Pura	24.599	76.669
+Gordhanpura	24.017	76.302
+Gordhanpura	24.024	76.653
+Gordhanpura	24.220	76.864
+Gordhanpura	24.263	76.675
+Gordhanpura	24.351	76.355
+Gordhanpura	24.556	76.268
+Gordhanpura	24.599	76.669
+Gordhanpura	24.993	76.806
+Gordhanpura Near Jheekariya	24.285	76.539
+Gordhanpura Near Koli	24.357	76.580
+Gordhanpura Surdibah	24.446	76.815
+Gordi	24.774	76.553
+Goriakhera	24.127	76.429
+Goriya	24.334	76.702
+Goriya Kheda	24.127	76.429
+Goriya Khera	24.331	76.666
+Goriyacharan	24.725	76.930
+Goriyakhera	24.262	76.699
+Goriyakhera	24.331	76.666
+Goriyakhera	24.364	76.560
+Gorri	24.775	76.562
+Gorri ki Tapriyan	24.774	76.557
+Gorya Khera	24.205	76.821
+Govindpura	24.098	76.389
+Govindpura	24.279	76.353
+Govindpura	24.320	76.945
+Govindpura	24.433	76.275
+Govindpura	24.562	76.203
+Govindpura	24.901	76.668
+Gowari	24.157	76.797
+Gudha	24.767	76.347
+Gugalheri	24.686	76.317
+Gugatori	24.734	76.881
+Gugor	24.739	76.850
+Gujar Khedi	24.015	76.441
+Gujarkheri	24.015	76.441
+Gujarkheri	24.325	76.872
+Gujarkheri Ka Pura	24.407	76.930
+Gujrakheri	24.741	76.008
+Gujriheri	24.908	76.113
+Gul Khedi	24.123	76.363
+Gul Kheri	24.334	76.529
+Gul Kheri	24.664	76.719
+Gul Kheri	24.820	76.313
+Gulendi Nadi	24.446	76.594
+Gulkheri	24.124	76.363
+Gulkheri	24.820	76.314
+Gundi	24.438	76.016
+Gundlawada	24.047	76.184
+Gunjara	24.853	76.189
+Gunjard	24.853	76.189
+Gunjari	24.142	76.975
+Gunjari	24.680	76.317
+Gunjari Nadi	24.086	76.400
+Gurad Kheda	24.183	76.677
+Gurad Khera	24.349	76.350
+Guradi	24.260	76.515
+Guradi	24.528	76.728
+Guradi Susner	24.006	76.060
+Guradia	24.001	76.477
+Guradiya	24.165	76.066
+Guradiya	24.411	76.071
+Guradiya Soyat	24.281	76.159
+Gurari	24.260	76.515
+Gurari	24.260	76.747
+Gurariya	24.001	76.477
+Gurarkhera	24.298	76.760
+Gurarkhera	24.349	76.350
+Gurayta	24.845	76.221
+Gurha	24.494	76.421
+Gurha	24.769	76.345
+Gurjeni	24.735	76.340
+Gurukheri	24.707	76.765
+Guwadi	24.004	76.413
+Guwari	24.649	76.338
+Guwari Kalan	24.608	76.193
+Guwari Khurd	24.602	76.203
+Hakla	24.943	76.894
+Halesara	24.423	76.642
+Halesra	24.423	76.642
+Halesra	24.738	76.815
+Halgana	24.757	76.798
+Hali Hera	24.717	76.331
+Halihera	24.717	76.331
+Hameerpura	24.188	76.803
+Hamipur	24.762	76.861
+Hamirpur	24.762	76.859
+Hamirpura	24.037	76.770
+Hana Heri	24.504	76.933
+Hanaheri	24.503	76.934
+Handi Khoh	24.561	76.727
+Hani Hera	24.801	76.685
+Hanihera	24.802	76.684
+Hanoti	24.117	76.717
+Hanoti	24.125	76.413
+Hanoti	24.475	76.492
+Hanotiya	24.309	76.759
+Hanotiya	24.567	76.036
+Hanotiya	24.986	76.378
+Hanotiya Dharoniya	24.224	76.092
+Hanotiya Dubaliya	24.367	76.089
+Hanotiya Lodhan	24.194	76.689
+Hanotya	24.567	76.036
+Hansalbe	24.071	76.464
+Hanuvatkhera	24.710	76.698
+Hanuwat Khera	24.677	76.876
+Hanuwat Khera	24.900	76.456
+Hanwatkhera	24.676	76.876
+Hanwatkhera	24.900	76.456
+Haphijpura	24.606	76.912
+Harigarh	24.083	76.411
+Harigarh	24.162	76.366
+Harigarh	24.658	76.259
+Haripura	24.066	76.453
+Haripura	24.179	76.813
+Haripura	24.204	76.442
+Haripura	24.243	76.663
+Haripura	24.255	76.359
+Haripura	24.315	76.352
+Haripura	24.344	76.501
+Haripura	24.345	76.381
+Haripura	24.501	76.289
+Haripura	24.510	76.193
+Haripura	24.540	76.788
+Haripura	24.561	76.940
+Haripura	24.712	76.684
+Haripura	24.906	76.330
+Haripura	24.967	76.720
+Haripura Dandiya	24.733	76.121
+Haripurposcht Dhand	24.109	76.595
+Harish Pura	24.568	76.083
+Harishpura	24.568	76.083
+Harnavda	24.983	76.611
+Harnawada	24.433	76.708
+Harnawada Khurd	24.201	76.548
+Harnawada Shahji	24.433	76.708
+Hasalbay	24.071	76.464
+Hasya Kheri	24.594	76.975
+Hasyakheri	24.588	76.993
+Hatai Khera	24.729	76.352
+Hataikhera	24.728	76.352
+Hathipura	24.336	76.888
+Hatola	24.600	76.490
+Hatoli	24.603	76.510
+Heenchar	24.674	76.197
+Heengi	24.866	76.319
+Hemra	24.523	76.225
+Hichar	24.675	76.198
+Himatgarh	24.870	76.856
+Himmatgarh	24.244	76.101
+Himmatpura	24.171	76.480
+Hingi	24.866	76.319
+Hinglot	24.557	76.924
+Hingoniya	24.892	76.162
+Hinolya	24.112	76.747
+Hira Kheda	24.024	76.821
+Hiran Khedi	24.011	76.810
+Hirapur	24.828	76.985
+Hirapura	24.039	76.717
+Holiyakheri	24.437	76.997
+Ibrahimpura	24.719	76.902
+Idalpur	24.959	76.190
+Idalpura	24.959	76.190
+Iktasa	24.489	76.303
+Intkhedi Khurd	24.314	76.986
+Intkheri	24.314	76.986
+Irli	24.600	76.457
+Isarpura	24.497	76.319
+Islamnagar	24.525	76.956
+Jabalpur	24.564	76.701
+Jablen	24.162	76.004
+Jagalyaheri	24.950	76.080
+Jagannathpura	24.991	76.406
+Jagannathpuri	24.445	76.134
+Jagdishpura	24.322	76.414
+Jagdishpura	24.677	76.462
+Jagdishpura	24.878	76.137
+Jageshri	24.822	76.937
+Jageswari	24.822	76.937
+Jagnathpura	24.090	76.633
+Jagniyapura	24.024	76.976
+Jagpura	24.355	76.226
+Jai Shree	24.161	76.836
+Jaipla	24.673	76.963
+Jaisinghpura	24.169	76.458
+Jaitpura	24.023	76.464
+Jal Durg	24.628	76.184
+Jal Kheri	24.635	76.346
+Jala	24.473	76.962
+Jalalpura	24.070	76.946
+Jalalpura	24.238	76.916
+Jalampura	24.017	76.579
+Jalampura Viran	24.351	76.431
+Jalamri	24.209	76.456
+Jali Hera	24.956	76.265
+Jalihera	24.956	76.265
+Jalimpura	24.234	76.711
+Jalkheri	24.635	76.345
+Jalwara	24.957	76.681
+Jamgaon	24.203	76.249
+Jamonya	24.014	76.528
+Jamsherpura	24.045	76.761
+Jamuniya	24.269	76.757
+Jamuniya	24.271	76.600
+Jamuniya	24.367	76.890
+Jamuniya	24.538	76.858
+Jamuniya Jagir	24.537	76.857
+Jamuniya Kalan	24.466	76.505
+Jamuniya Khurd	24.459	76.528
+Jamunya	24.271	76.600
+Jamunya	24.722	76.056
+Jamunya Kalan	24.466	76.505
+Jamunya Khurd	24.459	76.528
+Janamjhuri	24.927	76.787
+Janchrora	24.732	76.893
+Jangliheri	24.950	76.080
+Jarel Chouki	24.476	76.166
+Jarga	24.735	76.316
+Jatamali	24.431	76.329
+Jatamari	24.431	76.329
+Jatawa	24.363	76.747
+Jateri	24.775	76.309
+Jathedi	24.775	76.309
+Jatpura	24.554	76.810
+Javra	24.587	76.333
+Jawar	24.333	76.750
+Jawari	24.337	76.742
+Jawariya	24.460	76.281
+Jawra	24.587	76.333
+Jeerapura	24.081	76.705
+Jeerod	24.938	76.535
+Jeri	24.073	76.487
+Jeta Kheri	24.190	76.028
+Jethana	24.747	76.295
+Jethli	24.175	76.223
+Jetpura	24.024	76.464
+Jetpura	24.047	76.237
+Jetpura	24.059	76.114
+Jetpura	24.259	76.795
+Jetpura	24.490	76.233
+Jetpura	24.978	76.808
+Jhagar	24.692	76.449
+Jhaira	24.946	76.149
+Jhairi	24.932	76.157
+Jhalara	24.701	76.079
+Jhalara	24.946	76.148
+Jhalari	24.932	76.157
+Jhalawar	24.593	76.166
+Jhalrapatan	24.542	76.174
+Jhamariya	24.446	76.636
+Jhandapatti	24.151	76.659
+Jhanjhadpur	24.072	76.767
+Jhanjhani	24.522	76.775
+Jharamli	24.981	76.081
+Jharanya	24.182	76.309
+Jhareda	24.392	76.983
+Jharera	24.392	76.983
+Jharkhand	24.806	76.605
+Jharkheri	24.631	76.901
+Jharni	24.191	76.311
+Jharniyan	24.182	76.309
+Jharnya	24.160	76.651
+Jharota	24.808	76.493
+Jheejhaniya	24.346	76.234
+Jheekari	24.293	76.126
+Jheekariya	24.281	76.526
+Jheekariya	24.301	76.123
+Jheenkni	24.245	76.867
+Jheenta Pura	24.372	76.260
+Jheenta Pura	24.470	76.296
+Jhikani	24.517	76.905
+Jhikria	24.374	76.355
+Jhilara	24.702	76.079
+Jhinkariya	24.281	76.526
+Jhiri	24.270	76.727
+Jhiri	24.379	76.890
+Jhiri	24.709	76.068
+Jhiri	24.798	76.942
+Jhirniya	24.403	76.100
+Jhirniya	24.616	76.105
+Jhirnya	24.616	76.105
+Jhonpariyan	24.582	76.756
+Jhoomki	24.404	76.317
+Jhoomki	24.430	76.123
+Jhorda	24.123	76.979
+Jhukri	24.239	76.905
+Jhumki	24.404	76.317
+Jimya Khedi	24.191	76.236
+Jirapur	24.020	76.376
+Jirod	24.938	76.535
+Jitapura	24.372	76.260
+Jitapura	24.470	76.296
+Jithana	24.747	76.294
+Jithani	24.877	76.470
+Jitpura	24.259	76.795
+Jodhpura	24.069	76.265
+Jodhpura	24.664	76.591
+Jodky	24.055	76.927
+Joganheri	24.602	76.009
+Jogara	24.896	76.294
+Jogari	24.884	76.308
+Jogipura	24.013	76.674
+Jogipura	24.080	76.987
+Jogra	24.895	76.294
+Jogri	24.884	76.309
+Jogriya	24.083	76.635
+Joharipura	24.309	76.911
+Jolpa	24.841	76.355
+Joona Khera	24.460	76.305
+Joona Palan	24.594	76.078
+Joonapani	24.298	76.816
+Jotpura	24.069	76.265
+Jugalpura	24.913	76.119
+Junakhera	24.460	76.304
+Junapani	24.052	76.746
+Junapani	24.174	76.931
+Junapani	24.298	76.816
+Junapani	24.593	76.079
+Jutiyakheri	24.065	76.359
+Jwalapura	24.018	76.684
+Kabar Khoh	24.532	76.929
+Kabarkhoh	24.534	76.931
+Kachaliya	24.983	76.176
+Kachara	24.863	76.624
+Kachari	24.859	76.611
+Kachariya	24.012	76.938
+Kachhawan	24.802	76.801
+Kachhi Kheda	24.087	76.357
+Kachhikheri	24.087	76.357
+Kachnari	24.146	76.347
+Kachnaria	24.149	76.341
+Kachnariya	24.149	76.341
+Kachnariya	24.366	76.585
+Kachnariya	24.495	76.757
+Kachnariya Kalan	24.495	76.757
+Kachnariya Khurd	24.438	76.747
+Kacholya	24.983	76.176
+Kachra	24.863	76.624
+Kachra Kheri	24.221	76.116
+Kachri	24.859	76.611
+Kadar Nagar	24.322	76.036
+Kadar Pura	24.671	76.930
+Kadarpura	24.671	76.930
+Kadeeli	24.925	76.696
+Kadi Kheda	24.229	76.607
+Kadili	24.924	76.696
+Kadipur	24.994	76.092
+Kadmi	24.040	76.079
+Kadodiya	24.356	76.058
+Kagni Khera	24.553	76.522
+Kagnikheda	24.041	76.513
+Kahar Kheda	24.034	76.295
+Kaimandi	24.882	76.223
+Kajalya	24.601	76.745
+Kajliya	24.391	76.582
+Kajlya	24.391	76.582
+Kakarwa	24.702	76.872
+Kakriya	24.835	76.154
+Kakwasa	24.710	76.295
+Kala Kundal	24.166	76.565
+Kala Pipal	24.134	76.912
+Kalaji Ka Mandir	24.937	76.050
+Kalakot	24.500	76.118
+Kalarewa	24.758	76.337
+Kalato	24.425	76.616
+Kalatol	24.425	76.615
+Kalerera	24.758	76.337
+Kali Kheda	24.026	76.801
+Kali Talai	24.309	76.159
+Kalikirar	24.269	76.886
+Kalikirar Ka Pura	24.280	76.882
+Kalipith	24.035	76.849
+Kaliya Ki Kai	24.826	76.040
+Kaliyakheri	24.321	76.354
+Kaliyakheri	24.820	76.174
+Kalmadiya	24.448	76.617
+Kalmandi Kalan	24.584	76.087
+Kalmandi Khurd	24.579	76.106
+Kalmodiya	24.448	76.617
+Kalmodiya	24.449	76.928
+Kalotiya	24.405	76.026
+Kalpa	24.532	76.642
+Kalsiyabe	24.257	76.477
+Kalsiyobe	24.257	76.477
+Kalya Kheri	24.321	76.354
+Kalya Kheri	24.820	76.174
+Kalya Kui	24.684	76.028
+Kalyakheri	24.706	76.783
+Kalyakui	24.684	76.028
+Kalyanpura	24.032	76.625
+Kalyanpura	24.137	76.057
+Kalyanpura	24.152	76.168
+Kalyanpura	24.367	76.156
+Kalyanpura	24.482	76.285
+Kalyanpura	24.648	76.568
+Kalyanpura	24.680	76.564
+Kamakheri	24.276	76.018
+Kamal Pura	24.634	76.948
+Kamalpura	24.634	76.948
+Kamkhera	24.368	76.691
+Kamolar	24.923	76.362
+Kan Wari	24.463	76.029
+Kandal Khedi	24.158	76.561
+Kandari	24.469	76.668
+Kankan Heru	24.080	76.997
+Kankar Semli	24.000	76.639
+Kankarda	24.623	76.375
+Kankariya	24.221	76.278
+Kankariya	24.272	76.939
+Kankriya	24.222	76.278
+Kankriya	24.834	76.154
+Kanotiya	24.795	76.505
+Kanpura	24.752	76.194
+Kansal	24.709	76.767
+Kansal	24.795	76.997
+Kansi	24.053	76.728
+Kanskherli	24.533	76.345
+Kanthali Nadi	24.105	76.157
+Kanthaliya Ka Khera	24.148	76.177
+Kanvalda	24.694	76.367
+Kanwa	24.202	76.914
+Kanwalda	24.695	76.367
+Kanwar Pura	24.301	76.551
+Kanwara	24.469	76.032
+Kanwara Khedi	24.150	76.205
+Kanwariya	24.730	76.526
+Kanwariya Kheri	24.185	76.741
+Kanwarpura	24.096	76.702
+Kanwarpura	24.301	76.552
+Kanwarpura	24.372	76.579
+Kanwarpura	24.394	76.240
+Kanwarpura	24.442	76.386
+Kanwarpura	24.746	76.717
+Kanwarpura	24.809	76.378
+Kanwarpura Bhattji	24.656	76.331
+Kanwarpura Mandwalan	24.809	76.378
+Kanwas	24.866	76.125
+Kanyarpura	24.656	76.332
+Kapasi	24.908	76.938
+Karadia	24.068	76.791
+Karadiya Osav	24.243	76.067
+Karadiya Sherpur	24.089	76.116
+Karadya	24.393	76.858
+Karaiyachaur	24.615	76.974
+Karaiyachhatri	24.713	76.911
+Karaiyanohar	24.602	76.815
+Karaiyavan	24.714	76.831
+Karakdiya Soyat	24.144	76.142
+Karal Gaon	24.311	76.251
+Karalyachhatri	24.713	76.911
+Karalyavan	24.714	76.831
+Karanpura	24.062	76.433
+Karanpura	24.103	76.700
+Karanwas	24.543	76.445
+Karariya	24.393	76.858
+Karariya	24.824	76.550
+Karariya	24.844	76.476
+Karariya Hara	24.844	76.476
+Karela	24.195	76.492
+Kari Karar	24.269	76.885
+Kari Kheri	24.647	76.383
+Kari Kheri	24.837	76.734
+Karikarya	24.273	76.939
+Karikheri	24.647	76.383
+Karikheri	24.837	76.734
+Kariya Kalan	24.453	76.972
+Kariya Khurd	24.310	76.893
+Kariyakho	24.436	76.861
+Karjoona	24.746	76.536
+Karkara	24.042	76.615
+Karkari	24.215	76.470
+Karkhera	24.034	76.295
+Karlgaon	24.312	76.252
+Karm Kheri	24.514	76.115
+Karmakheri	24.515	76.116
+Karmodiya	24.449	76.928
+Karnal Jageer	24.585	76.606
+Karni Jageer	24.552	76.768
+Karni Jagir	24.553	76.768
+Karnwas	24.544	76.446
+Kasampura	24.732	76.649
+Kashipura	24.830	76.197
+Katawar	24.786	76.540
+Kathlaghati	24.636	76.172
+Katphala	24.418	76.469
+Katphali	24.420	76.470
+Kawai	24.756	76.734
+Kawalsi Kheda	24.089	76.353
+Keet Khedi	24.036	76.129
+Keholi	24.738	76.784
+Kekdi	24.960	76.914
+Kekeri	24.433	76.853
+Kekri	24.959	76.914
+Kel Kheri	24.631	76.894
+Kelkheri	24.630	76.894
+Kenchni	24.501	76.332
+Kenwachi Kalan	24.453	76.580
+Keochi Kalan	24.450	76.570
+Keochi Khurd	24.430	76.565
+Ker Khedi	24.090	76.392
+Kerkdi Viran	24.433	76.853
+Kerwaliya	24.737	76.590
+Kesarpura	24.313	76.015
+Kesholi	24.738	76.784
+Keshopur	24.326	76.993
+Kesoli	24.875	76.191
+Kethooni	24.760	76.320
+Kethuni	24.760	76.320
+Khachrod	24.312	76.218
+Khair Khera	24.586	76.502
+Khairamajragadiya	24.218	76.365
+Khairana	24.223	76.034
+Khairkhera	24.423	76.834
+Khajla	24.174	76.616
+Khajli	24.178	76.613
+Khajli ka Pura	24.180	76.617
+Khajoori	24.326	76.773
+Khajoori	24.596	76.948
+Khajoori	24.812	76.279
+Khajoori Kalan	24.448	76.382
+Khajuri	24.326	76.773
+Khajuri	24.392	76.682
+Khajuri	24.448	76.383
+Khajuri	24.596	76.948
+Khajuri	24.812	76.279
+Khajuri Khurd	24.531	76.311
+Khajuriya	24.463	76.872
+Khajurna	24.961	76.071
+Khakhriya	24.127	76.449
+Khakrabari	24.283	76.610
+Khalakpura	24.587	76.953
+Khalda	24.931	76.729
+Khaldi	24.927	76.728
+Khamauda	24.792	76.290
+Khamawada	24.791	76.290
+Khamkhera	24.368	76.690
+Khana Kheri	24.695	76.997
+Khanakheri	24.695	76.998
+Khandgaon	24.969	76.139
+Khandi	24.664	76.379
+Khandiyad	24.579	76.178
+Khangaon	24.969	76.140
+Khankhara Goojran	24.175	76.798
+Khankhra	24.640	76.833
+Khankra	24.265	76.781
+Khanpur	24.734	76.392
+Khanpura	24.388	76.625
+Khanpura	24.411	76.825
+Khanpura	24.535	76.840
+Khanpuriya	24.549	76.119
+Khanpuriya	24.815	76.523
+Khanpuriya Near Lahapasya	24.388	76.625
+Khanpurya	24.816	76.523
+Khar Kheri	24.232	76.430
+Kharan	24.499	76.561
+Khareriya	24.384	76.658
+Kharila	24.961	76.582
+Khariya	24.186	76.554
+Khariya	24.495	76.729
+Khariya	24.948	76.399
+Kharkhada Ramlothan	24.789	76.607
+Kharkhala	24.930	76.477
+Kharkhana Kheri	24.820	76.284
+Kharkhanakheri	24.820	76.285
+Kharkhara	24.788	76.608
+Kharkhara Asan	24.932	76.478
+Kharkheri	24.224	76.421
+Kharli Bawari	24.730	76.047
+Kharli Gaddiyan	24.794	76.733
+Kharlibavri	24.730	76.047
+Kharpa	24.046	76.324
+Kharpa	24.409	76.532
+Kharparas	24.055	76.878
+Khata Kheri	24.197	76.805
+Khata Kheri	24.815	76.293
+Khatakheri	24.815	76.294
+Khatavda	24.759	76.293
+Khatkar	24.250	76.046
+Khatkar	24.366	76.213
+Khatoli	24.708	76.849
+Kheavda	24.990	76.674
+Khedi	24.029	76.889
+Khedi	24.049	76.518
+Khedi	24.103	76.241
+Kheemach	24.712	76.013
+Khejda Khedi	24.091	76.160
+Khejdi	24.021	76.109
+Khejra	24.339	76.663
+Khejra	24.398	76.717
+Khejra	24.632	76.889
+Khejriya	24.143	76.004
+Khemapura	24.090	76.130
+Khemapura	24.204	76.624
+Khenjra	24.398	76.718
+Kher Danta	24.250	76.375
+Kher Khera	24.352	76.518
+Kher Khera	24.450	76.348
+Kher Khera Bhoora	24.578	76.992
+Khera	24.284	76.407
+Khera	24.508	76.403
+Khera	24.660	76.268
+Khera	24.825	76.182
+Kherana	24.002	76.117
+Kherasi	24.556	76.213
+Kherbeh	24.065	76.977
+Kherbeh	24.397	76.889
+Kherdanta	24.250	76.375
+Khergarha	24.542	76.813
+Kheri	24.109	76.026
+Kheri	24.130	76.423
+Kheri	24.160	76.289
+Kheri	24.298	76.695
+Kheri	24.428	76.672
+Kheri	24.462	76.605
+Kheri	24.611	76.625
+Kheri	24.661	76.467
+Kheri	24.783	76.820
+Kheri	24.918	76.166
+Kheri Kakoonya	24.969	76.179
+Kheri Kalan	24.474	76.919
+Kheri Mewatiyan	24.298	76.695
+Kheri Mewatiyan	24.427	76.672
+Kherighata	24.517	76.833
+Kheriya	24.348	76.306
+Kheriya Soyat	24.170	76.186
+Kherkhadikalan	24.253	76.678
+Kherkheda	24.126	76.609
+Kherkhedikhurd	24.140	76.609
+Kherkhera	24.232	76.429
+Kherkhera	24.351	76.518
+Kherkhera	24.450	76.348
+Kherkhera	24.513	76.920
+Kherkhera Bhura	24.577	76.998
+Kherkhera Gunsai	24.579	76.821
+Kherkhera Laxman	24.513	76.920
+Kherkheri	24.091	76.392
+Kherkheri	24.253	76.677
+Kherkheri Ghata	24.186	76.825
+Kherkheri Mata	24.226	76.838
+Kherkhra	24.582	76.884
+Kherla	24.321	76.438
+Kherla	24.478	76.358
+Kherla	24.691	76.785
+Kherli	24.615	76.309
+Kherli	24.635	76.977
+Kherli	24.770	76.836
+Kherli	24.894	76.546
+Kherli	24.904	76.901
+Kherli Bansla	24.856	76.678
+Kherli Dabka	24.863	76.552
+Kherli Gaddiyan	24.795	76.733
+Kherli Kakuri	24.969	76.180
+Kherli Khoda	24.953	76.191
+Kherli Khodiya	24.953	76.191
+Kherli Majar	24.894	76.546
+Kherli Meeran	24.616	76.304
+Kherli Nahariya	24.811	76.614
+Kherli Naharya	24.816	76.615
+Kherli Rawan	24.861	76.506
+Kherliganj	24.881	76.668
+Kherlivasla	24.856	76.676
+Khijarpur	24.256	76.133
+Khilchipur	24.039	76.578
+Khimach	24.712	76.013
+Khindiya Khedi	24.212	76.161
+Khodiyakheri	24.974	76.049
+Khodya Kheri	24.974	76.049
+Khokhanda	24.677	76.100
+Khokharya	24.224	76.547
+Khokheda	24.149	76.552
+Khokhera	24.473	76.490
+Khokhera Lala	24.512	76.553
+Khokhri	24.132	76.448
+Khokhriya	24.126	76.448
+Khokria	24.132	76.449
+Khokriya	24.061	76.663
+Kholi	24.324	76.533
+Khoont Kheri	24.836	76.334
+Khopar	24.709	76.776
+Khopur	24.699	76.782
+Khori	24.277	76.576
+Khori	24.299	76.675
+Khori	24.989	76.899
+Khoribor	24.175	76.760
+Khoyaria	24.061	76.041
+Khoyrakagaon	24.262	76.557
+Khubanpura	24.012	76.412
+Khumari	24.180	76.491
+Khungali Ka Pura	24.434	76.970
+Khunja	24.818	76.327
+Khuntkheri	24.836	76.334
+Khurchanya Kalan	24.028	76.517
+Khuri	24.345	76.682
+Khuri	24.371	76.558
+Khuri	24.932	76.571
+Khutiyabey	24.163	76.608
+Khyawada	24.990	76.675
+Kila	24.120	76.875
+Kirpuriya	24.852	76.561
+Kishanpura	24.041	76.383
+Kishanpura	24.139	76.466
+Kishanpura	24.230	76.339
+Kishanpura	24.242	76.808
+Kishanpura	24.247	76.255
+Kishanpura	24.274	76.701
+Kishanpura	24.294	76.170
+Kishanpura	24.335	76.727
+Kishanpura	24.396	76.562
+Kishanpura	24.402	76.327
+Kishanpura	24.420	76.261
+Kishanpura	24.624	76.118
+Kishanpura	24.672	76.480
+Kishanpura	24.761	76.993
+Kishanpura	24.873	76.497
+Kishanpura	24.885	76.294
+Kishanpura	24.909	76.684
+Kishanpura Antri	24.624	76.118
+Kishanpura Bhanwrasi	24.485	76.194
+Kishanpura Damakpura	24.252	76.261
+Kishanpuriya	24.100	76.659
+Kishanpuriya	24.100	76.834
+Kishanpuriya Mogya Beh	24.336	76.727
+Kishanpurya	24.276	76.700
+Kishorpura	24.719	76.856
+Kishorpura	24.905	76.061
+Kodkiya	24.091	76.344
+Kodkya	24.056	76.547
+Kohan	24.781	76.949
+Kohni	24.695	76.772
+Kohri Goojran	24.299	76.674
+Kohri Jhar	24.277	76.576
+Kola	24.600	76.028
+Kola Ahiran	24.600	76.028
+Kolana	24.592	76.213
+Kolanajageer	24.890	76.118
+Kolani	24.884	76.122
+Koli	24.324	76.532
+Koli	24.334	76.298
+Koli	24.424	76.246
+Kolikhera	24.089	76.354
+Kolona	24.890	76.118
+Koloni	24.884	76.122
+Koloo Khera	24.794	76.757
+Koloo Kheri	24.637	76.849
+Koloo Kheri	24.804	76.309
+Koloo Kheri Maliyan	24.224	76.852
+Kolookheri Kalan	24.215	76.695
+Kolukhera	24.794	76.757
+Kolukheri	24.215	76.694
+Kolukheri	24.392	76.739
+Kolukheri	24.466	76.857
+Kolukheri	24.637	76.849
+Kolukheri	24.803	76.310
+Konya Dang	24.176	76.952
+Koonjari	24.345	76.682
+Koriya Patan	24.248	76.794
+Korkiya	24.091	76.344
+Korkya	24.634	76.486
+Kot Baoria	24.945	76.068
+Kot Bawri	24.945	76.068
+Kotda	24.042	76.206
+Kotda	24.168	76.576
+Kothada	24.091	76.142
+Kothlaghati	24.637	76.171
+Koti	24.903	76.225
+Kotra	24.109	76.997
+Kotra	24.243	76.263
+Kotra	24.325	76.586
+Kotra	24.336	76.838
+Kotra	24.518	76.822
+Kotra	24.930	76.457
+Kotra	24.969	76.653
+Kotra Bhagwan	24.541	76.629
+Kotra Dayal	24.325	76.586
+Kotra Dayal	24.459	76.532
+Kotra Ghata	24.299	76.206
+Kotra Kagla	24.432	76.751
+Kotra Khanderay	24.518	76.822
+Kotra Kunja	24.374	76.207
+Kotra Meghnath	24.567	76.987
+Kotra Radi	24.243	76.263
+Kotrapar	24.718	76.996
+Kotri	24.318	76.590
+Kotri	24.463	76.449
+Kotri	24.525	76.814
+Kotri	24.732	76.819
+Kotri	24.904	76.228
+Kotri	24.969	76.444
+Kotri Tulsan	24.969	76.445
+Koyala	24.113	76.778
+Koyla	24.206	76.658
+Kudet	24.884	76.229
+Kudka	24.875	76.971
+Kudriya	24.136	76.938
+Kukalwara	24.445	76.507
+Kulambeh	24.242	76.990
+Kulambeh	24.420	76.896
+Kulipura	24.150	76.601
+Kumara	24.182	76.486
+Kumbakheri	24.471	76.739
+Kumda	24.184	76.364
+Kumdi	24.179	76.371
+Kumhari	24.998	76.932
+Kumra	24.183	76.364
+Kumri	24.179	76.371
+Kund	24.477	76.262
+Kundakhera	24.347	76.835
+Kundala Pratap	24.304	76.034
+Kundaliya	24.072	76.223
+Kundalpura	24.114	76.933
+Kundbey	24.046	76.909
+Kundhi	24.603	76.794
+Kundi	24.603	76.794
+Kundi	24.744	76.676
+Kundibe	24.214	76.385
+Kundibeh	24.005	76.549
+Kundibeh	24.184	76.876
+Kundibey	24.214	76.386
+Kundikhera	24.162	76.293
+Kunjer	24.706	76.307
+Kunjer	24.902	76.507
+Kunjra	24.330	76.689
+Kunjri	24.324	76.695
+Kuradiya Khurd	24.961	76.254
+Kurariya Khurd	24.960	76.253
+Kurka	24.875	76.971
+Kushalpura	24.149	76.650
+Kushalpura	24.288	76.309
+Kusumpura	24.249	76.949
+Kutki	24.375	76.138
+Kutkya	24.670	76.021
+Kuvabhav	24.562	76.284
+Kuwabhao Bhopatpura	24.557	76.298
+Labaniya	24.906	76.452
+Lachhmanpura	24.262	76.658
+Lachhmipura	24.096	76.258
+Lachhmipura	24.250	76.311
+Lachhmipura	24.343	76.410
+Ladanya	24.648	76.312
+Ladera	24.609	76.277
+Ladpura	24.533	76.703
+Ladpura	24.923	76.069
+Laharchi	24.055	76.838
+Lahas	24.382	76.645
+Lahasi	24.372	76.648
+Laiphal	24.710	76.247
+Lakdiyai	24.864	76.850
+Lakha Kheri	24.678	76.356
+Lakhakheri	24.678	76.356
+Lakhana Khedi	24.799	76.826
+Lakhariya	24.589	76.012
+Lakhesara	24.148	76.374
+Lakhnakheri	24.799	76.826
+Lakhoni	24.140	76.390
+Lakhoni	24.156	76.654
+Lakrai	24.863	76.852
+Lakshmi Pura	24.250	76.311
+Lakshmi Pura	24.391	76.260
+Lakshmipura	24.391	76.259
+Lakshmipura	24.411	76.437
+Lakshmipura	24.433	76.734
+Lakshmipura	24.676	76.140
+Lakshmipura	24.807	76.182
+Lakshmipura	24.841	76.885
+Lakshmipura	24.864	76.643
+Lakshmipura	24.919	76.257
+Lala Hera	24.976	76.186
+Lala Khedi	24.071	76.162
+Lalahera	24.975	76.186
+Lalavata	24.780	76.318
+Lalawata	24.780	76.319
+Laliyakheri	24.376	76.275
+Lalpura	24.293	76.366
+Lalpuri	24.292	76.355
+Lalpuriya	24.131	76.687
+Lalya Kheri	24.377	76.275
+Lalyatalai	24.046	76.881
+Lamba Khera	24.560	76.716
+Lambachak	24.444	76.966
+Lambawar	24.441	76.606
+Laorakhera	24.249	76.261
+Lapakna	24.576	76.928
+Lapasya	24.381	76.616
+Lapsiya	24.381	76.616
+Larkhera	24.901	76.710
+Larpuriya	24.371	76.821
+Lasariya Kalan	24.942	76.380
+Lasariya Khurd	24.934	76.311
+Lasooriya Gend	24.253	76.606
+Lasooriya Shah	24.272	76.668
+Lasoriya	24.934	76.315
+Lasudiyalodha	24.010	76.884
+Lasudlia	24.099	76.318
+Lasuriya	24.099	76.318
+Lasuriya	24.273	76.667
+Lasuriya Gend	24.253	76.606
+Lathkhera	24.900	76.710
+Latoora	24.903	76.428
+Latoori	24.891	76.424
+Latura	24.903	76.428
+Laturi	24.891	76.423
+Lavaniya	24.906	76.453
+Lawabey	24.064	76.861
+Lawasal	24.500	76.363
+Laxmanpura	24.099	76.901
+Laxmanpura	24.128	76.509
+Laxmarpura	24.039	76.438
+Laxmipura	24.072	76.054
+Laxmipura	24.174	76.675
+Laxmipura	24.411	76.437
+Laxmipura	24.628	76.008
+Laxmipura	24.864	76.643
+Laxmipura	24.919	76.258
+Laxmipura Jageer	24.177	76.743
+Layphal	24.710	76.247
+Leemi	24.645	76.365
+Leharcha	24.097	76.815
+Levramajragadiya	24.235	76.348
+Levrapura	24.187	76.495
+Lhas	24.383	76.645
+Lhasi	24.371	76.648
+Lhasi Nadi	24.904	76.681
+Lilweh Kalan	24.250	76.895
+Limboda	24.054	76.435
+Limboda	24.063	76.564
+Limi	24.645	76.365
+Loda Hera	24.842	76.212
+Lodahera	24.842	76.212
+Lodanya	24.648	76.312
+Lodha	24.767	76.347
+Lodha Khedi	24.050	76.101
+Lodhipura	24.325	76.840
+Lodpuriya	24.564	76.796
+Lohariya	24.168	76.153
+Lohariya	24.563	76.080
+Lohariya	24.659	76.066
+Lolaheri	24.784	76.693
+Loraknera	24.249	76.261
+Luhari	24.981	76.969
+Luhariya	24.425	76.588
+Luhariya Dhani	24.629	76.067
+Lukat	24.666	76.328
+Lukuc	24.666	76.328
+Machalpur	24.100	76.747
+Machalpur	24.128	76.316
+Madagan Mafi	24.427	76.918
+Madan Pura	24.198	76.797
+Madanpura	24.304	76.358
+Madanpura	24.335	76.619
+Madanpura	24.419	76.409
+Madanpura ka Pura	24.203	76.793
+Madariya	24.809	76.170
+Madarpura	24.107	76.579
+Madhopur	24.412	76.450
+Madhopur	24.523	76.183
+Madhopura	24.526	76.183
+Madhopura	24.880	76.111
+Magagan Khalsa	24.293	76.986
+Magariya	24.057	76.126
+Mageespur	24.290	76.021
+Maharajpura	24.203	76.931
+Maharajpura	24.798	76.653
+Mahela	24.771	76.536
+Mahesh Pura	24.698	76.857
+Mahesh Pura	24.912	76.651
+Maheshpura	24.247	76.705
+Maheshpura	24.269	76.244
+Maheshpura	24.698	76.858
+Maheshpura	24.912	76.651
+Maheshwar	24.445	76.313
+Mahira	24.748	76.287
+Mahodari	24.872	76.778
+Mahuabey	24.065	76.909
+Mahuvakhera	24.599	76.486
+Mahuwa Khera	24.351	76.626
+Mahuwa Khera	24.599	76.485
+Mahuwa Khera	24.606	76.941
+Maina Khedi	24.053	76.365
+Makabari	24.546	76.828
+Makrawad	24.991	76.175
+Malan Wasa	24.570	76.421
+Malanwasa	24.020	76.078
+Malanwasa	24.569	76.422
+Malargarh	24.117	76.275
+Malarpura	24.111	76.473
+Malatonta	24.411	76.388
+Malhargarh	24.117	76.275
+Malharpura	24.111	76.474
+Malharpura	24.115	76.294
+Malihera	24.968	76.264
+Malipura	24.175	76.473
+Malipura	24.549	76.196
+Maloni	24.580	76.535
+Malooni	24.544	76.414
+Malpura	24.004	76.674
+Maluni	24.544	76.414
+Malya Khera	24.656	76.334
+Malyakhera	24.656	76.334
+Mamla	24.838	76.904
+Mamli	24.844	76.904
+Mamor	24.891	76.215
+Mamor Jhonpariyan	24.888	76.212
+Mana	24.967	76.926
+Mana (Padon)	24.967	76.926
+Manak Chowk	24.640	76.983
+Manakchok	24.640	76.983
+Manapsar	24.229	76.706
+Manda	24.437	76.096
+Manda Kheda	24.084	76.624
+Manda Kheda	24.389	76.995
+Mandagan	24.293	76.986
+Mandagan	24.427	76.917
+Mandakhera	24.389	76.994
+Mandawar	24.575	76.243
+Mandiya Heri	24.882	76.101
+Mandlaheri	24.882	76.101
+Mandola	24.547	76.781
+Mandoohera	24.901	76.181
+Manduhera	24.900	76.180
+Mangaipura	24.239	76.478
+Mangal	24.490	76.159
+Mangalpura	24.243	76.487
+Mangalpura	24.939	76.074
+Mangishpur	24.026	76.158
+Mangta	24.432	76.575
+Manikpur	24.890	76.960
+Manikpura	24.890	76.960
+Maniyakheri	24.019	76.395
+Mankund	24.454	76.416
+Mankyakheri	24.847	76.260
+Manohar Thana	24.240	76.802
+Manoharpur	24.936	76.507
+Manoharthana	24.236	76.807
+Manohharpura	24.003	76.658
+Manpura	24.057	76.448
+Manpura	24.125	76.592
+Manpura	24.253	76.573
+Manpura	24.306	76.437
+Manpura	24.345	76.564
+Manpura	24.401	76.428
+Manpura	24.418	76.314
+Manpura	24.481	76.575
+Manpura	24.486	76.354
+Manpura	24.488	76.802
+Manpura	24.627	76.962
+Manpura	24.760	76.018
+Manpura (Limoda)	24.086	76.239
+Manpura Goojran	24.345	76.564
+Manpura Jageer	24.309	76.438
+Manpura Lodhan	24.253	76.574
+Manya Khedi	24.019	76.395
+Manya Kheri	24.240	76.769
+Manya Kheri	24.364	76.491
+Manyagan	24.816	76.568
+Manyakheri	24.546	76.968
+Manyapura	24.042	76.670
+Manyapura	24.092	76.843
+Maraita	24.697	76.315
+Marayta	24.696	76.313
+Maroom Kheri	24.380	76.055
+Marwara	24.825	76.821
+Masalpura	24.719	76.086
+Masroli	24.439	76.475
+Mathaniya	24.299	76.086
+Mathanya	24.143	76.749
+Matwasa	24.646	76.340
+Mau	24.568	76.341
+Mau	24.964	76.303
+Mavasadola	24.569	76.874
+Mawasa	24.394	76.782
+Mawasa	24.408	76.633
+Mawasa	24.714	76.738
+Maya Kheri	24.203	76.038
+Mayapura	24.097	76.653
+Mayta	24.873	76.529
+Maytha	24.873	76.529
+Mehandi	24.506	76.343
+Mehandri	24.832	76.342
+Mehatpur	24.070	76.076
+Mehla	24.771	76.536
+Mehndi	24.506	76.342
+Meiki	24.370	76.332
+Mel Khedi	24.038	76.353
+Melkheri	24.038	76.353
+Melki	24.370	76.332
+Melu Kheda	24.071	76.526
+Menakheri	24.053	76.365
+Menakheri	24.364	76.491
+Menhadri	24.832	76.342
+Merma Talab	24.903	76.601
+Mermachah	24.915	76.631
+Mermatalav	24.903	76.602
+Merya Khedi Khurd	24.161	76.931
+Methoon	24.405	76.502
+Methun	24.405	76.502
+Minagaon	24.079	76.327
+Minwada	24.819	76.824
+Miragwas	24.323	76.915
+Miran Ki Todri	24.262	76.833
+Mirzapur	24.489	76.479
+Mishroli	24.439	76.475
+Misroli	24.573	76.604
+Miyara	24.630	76.753
+Miyara	24.631	76.312
+Moakhera	24.761	76.694
+Modanpura	24.419	76.410
+Modari	24.870	76.783
+Modi	24.486	76.455
+Moganpura	24.770	76.197
+Mogiyabeh	24.166	76.828
+Mogra	24.290	76.976
+Mogya Beh	24.172	76.822
+Mohammad Pura	24.456	76.372
+Mohammadpur	24.578	76.784
+Mohammadpur	24.653	76.989
+Mohammadpura	24.456	76.372
+Mohammodpur	24.653	76.989
+Mohanpur	24.792	76.308
+Mohanpura	24.175	76.733
+Mohanpura	24.799	76.186
+Mohanpura	24.943	76.063
+Mohkampura	24.124	76.542
+Mohkampura	24.357	76.382
+Mohli	24.106	76.286
+Mohmmadpur	24.291	76.963
+Moi Kalan	24.238	76.561
+Moi Kalan	24.860	76.415
+Moi Khurd	24.231	76.579
+Moi Khurd	24.864	76.316
+Moikalan	24.860	76.414
+Moiya	24.338	76.906
+Mokanpura	24.188	76.436
+Mokhampura	24.634	76.577
+Mokrawad	24.991	76.175
+Molakya Kalan	24.335	76.260
+Molgiya Kalan	24.336	76.261
+Moli	24.106	76.286
+Moli Ka Chak	24.425	76.866
+Moonda Ghata	24.549	76.799
+Moondaliya Kheri	24.526	76.140
+Moondla	24.358	76.150
+Moondla	24.683	76.287
+Moondla	24.773	76.789
+Moondla	24.837	76.655
+Moondla Bisoti	24.997	76.612
+Moondla Khera	24.506	76.180
+Moonj Khera	24.298	76.622
+Morela	24.574	76.914
+Moreli	24.456	76.551
+Moreli	24.578	76.897
+Mori	24.261	76.268
+Mori	24.453	76.300
+Mori	24.568	76.332
+Mori Khurd	24.837	76.023
+Morkheri	24.665	76.981
+Moru Kalan	24.828	76.018
+Moru Kheri	24.329	76.289
+Moru Khurd	24.837	76.023
+Morukheri	24.329	76.289
+Mothpur	24.743	76.623
+Mothpuriya	24.258	76.535
+Motipra	24.301	76.879
+Motipura	24.029	76.405
+Motipura	24.033	76.698
+Motipura	24.099	76.539
+Motipura	24.113	76.655
+Motipura	24.147	76.482
+Motipura	24.163	76.804
+Motipura	24.197	76.484
+Motipura	24.225	76.715
+Motipura	24.243	76.531
+Motipura	24.301	76.880
+Motipura	24.319	76.204
+Motipura	24.333	76.425
+Motipura	24.343	76.317
+Motipura	24.364	76.255
+Motipura	24.378	76.741
+Motipura	24.398	76.870
+Motipura	24.528	76.864
+Motipura	24.530	76.070
+Motipura	24.712	76.659
+Motipura	24.907	76.894
+Motipura	24.960	76.634
+Motipura Barooni	24.907	76.894
+Motipura Kalan	24.529	76.749
+Motipura Khati	24.019	76.662
+Motipura Khurd	24.591	76.596
+Motiyadungri	24.479	76.252
+Motla	24.798	76.406
+Motpur	24.743	76.623
+Motuka	24.824	76.550
+Mowakhera	24.321	76.424
+Moya Kheri	24.244	76.238
+Moyda	24.834	76.816
+Mrgwas	24.323	76.915
+Muakhera	24.351	76.626
+Muakho	24.335	76.580
+Mudiya Kheda	24.326	76.998
+Muhammadpur	24.291	76.963
+Muhasa Kalan	24.148	76.994
+Mukandkheri	24.595	76.994
+Mukundpura	24.188	76.437
+Mundaghata	24.551	76.799
+Mundaki	24.586	76.785
+Mundakya	24.589	76.786
+Mundalyakhera	24.506	76.180
+Munderi	24.587	76.196
+Mundla	24.773	76.789
+Mundla	24.837	76.655
+Mundla Bisoti	24.997	76.612
+Mundolyakheri	24.526	76.139
+Munjkhera	24.298	76.622
+Murela	24.109	76.913
+Muriyakhera	24.326	76.998
+Murjhadi	24.071	76.332
+Murjhari	24.071	76.332
+Murla	24.683	76.287
+Musai Gujran	24.732	76.702
+Musen Mata	24.804	76.631
+Musenmata	24.804	76.630
+Muvakheri	24.606	76.941
+Muwasa	24.395	76.782
+Nadiya Kheri	24.487	76.040
+Nagalheri	24.969	76.259
+Naganya	24.670	76.322
+Nagda	24.512	76.964
+Nagdi	24.518	76.957
+Nagli Nadi	24.823	76.315
+Nagniya Kheri	24.360	76.776
+Nagniyankheri	24.360	76.775
+Nagoniyan	24.667	76.323
+Nagra Kheri	24.902	76.279
+Nagrakheri	24.902	76.279
+Nahar Singhi	24.610	76.068
+Naharawad	24.488	76.012
+Nahardi Kalan	24.265	76.342
+Nahardi Khurd	24.268	76.343
+Nahargarh	24.924	76.845
+Nahari Kalan	24.265	76.342
+Nahari Khurd	24.268	76.343
+Nahariya	24.933	76.199
+Naharsinghi	24.610	76.068
+Naiheda	24.022	76.340
+Naiheda	24.190	76.610
+Naihera	24.023	76.341
+Naipura Kalan	24.148	76.985
+Naipura Khurd	24.236	76.923
+Naipuriya	24.034	76.938
+Nal Khari	24.443	76.065
+Nala	24.482	76.409
+Nala	24.643	76.146
+Nalkheri	24.669	76.706
+Nalodi	24.767	76.195
+Nanavta	24.771	76.578
+Nanawata	24.756	76.584
+Nandhera	24.371	76.680
+Nandri	24.136	76.351
+Nanera	24.371	76.680
+Nanoo Kheri	24.600	76.908
+Nanor	24.256	76.227
+Nanora	24.028	76.066
+Nanukheri	24.600	76.908
+Napaniya	24.250	76.478
+Napaniya	24.401	76.256
+Napaniya Dalla	24.335	76.212
+Napanya	24.250	76.478
+Napanya Goojaran	24.401	76.255
+Naponia	24.733	76.273
+Narana	24.143	76.019
+Narayan Pura	24.508	76.104
+Narayana Ghata	24.033	76.912
+Narayanganj	24.258	76.687
+Narayanpura	24.186	76.297
+Narayanpura	24.417	76.425
+Narayanpura	24.440	76.551
+Narayanpura	24.507	76.104
+Narayanpura	24.700	76.101
+Narayanpura	24.710	76.663
+Narayanpura	24.796	76.510
+Narbada	24.984	76.891
+Narbhapura	24.032	76.521
+Narera	24.444	76.647
+Narhera	24.179	76.772
+Narli	24.628	76.008
+Narsinghpura	24.270	76.315
+Narsinghpura	24.347	76.231
+Narsinghpura	24.402	76.436
+Narsinghpura	24.445	76.520
+Narsinghpura	24.718	76.566
+Narsinghpura	24.838	76.751
+Narsinghpura	24.961	76.054
+Narsinghpura	24.978	76.524
+Nasirabad	24.416	76.232
+Nathu Ka Pura	24.410	76.961
+Naulav	24.655	76.152
+Nawabganj	24.583	76.822
+Nawabpura	24.099	76.452
+Nawabpura	24.527	76.948
+Nawagaon	24.275	76.774
+Nawagaon	24.592	76.926
+Nawagaon	24.844	76.867
+Naya Gaon	24.349	76.406
+Naya Khera	24.240	76.503
+Naya Pura	24.343	76.643
+Nayagaon	24.099	76.451
+Nayagaon	24.185	76.157
+Nayagaon	24.227	76.490
+Nayagaon	24.275	76.539
+Nayagaon	24.319	76.534
+Nayagaon	24.344	76.643
+Nayagaon	24.351	76.410
+Nayagaon	24.352	76.489
+Nayagaon	24.357	76.580
+Nayagaon	24.414	76.270
+Nayagaon	24.433	76.337
+Nayagaon	24.443	76.581
+Nayagaon	24.453	76.456
+Nayagaon	24.464	76.371
+Nayagaon	24.497	76.045
+Nayagaon	24.508	76.740
+Nayagaon	24.548	76.398
+Nayagaon	24.548	76.996
+Nayagaon	24.557	76.079
+Nayagaon	24.616	76.277
+Nayagaon	24.710	76.557
+Nayagaon	24.741	76.031
+Nayagaon	24.756	76.585
+Nayagaon	24.757	76.221
+Nayagaon	24.767	76.776
+Nayagaon	24.769	76.421
+Nayagaon	24.776	76.481
+Nayagaon	24.796	76.201
+Nayagaon	24.878	76.470
+Nayagaon	24.988	76.401
+Nayagaon Khalsa	24.741	76.031
+Nayakhera	24.286	76.348
+Nayapura	24.012	76.411
+Nayapura	24.240	76.677
+Nayapura	24.422	76.111
+Nayapura	24.734	76.736
+Nayapura	24.840	76.549
+Nayapura	24.936	76.370
+Neem Khera	24.263	76.622
+Neem Thoor	24.653	76.856
+Neemkhera	24.488	76.920
+Neemoda	24.525	76.112
+Neemoda	24.813	76.726
+Neemoda	24.909	76.579
+Negadiya	24.102	76.646
+Nenwas	24.281	76.972
+Nesh	24.097	76.568
+Nesh Charnan	24.183	76.754
+Nesh Goojran	24.150	76.866
+Nesh Kalan	24.145	76.948
+Netya Khedi	24.106	76.975
+Neu Kheri	24.239	76.231
+Newaj Nadi	24.413	76.644
+Nibhera	24.812	76.994
+Nibheri	24.815	76.996
+Nilbeh	24.354	76.873
+Nimba Hera	24.206	76.111
+Nimera	24.808	76.991
+Nimkhera	24.266	76.626
+Nimkhera	24.288	76.558
+Nimkhera	24.308	76.363
+Nimkhera	24.489	76.920
+Nimkhera	24.886	76.091
+Nimkheri	24.845	76.188
+Nimoda	24.525	76.113
+Nimoda	24.814	76.727
+Nimoda	24.909	76.579
+Nimthur	24.653	76.856
+Nipani	24.597	76.860
+Nipaniya	24.091	76.809
+Nipaniya	24.239	76.015
+Nipaniya	24.619	76.865
+Nipaniya	24.733	76.273
+Nishaniya	24.199	76.146
+Niyamatpur	24.626	76.972
+Niyana	24.641	76.789
+Niyana	24.952	76.146
+Nogaon	24.066	76.836
+Nohalya	24.803	76.567
+Nohliya	24.822	76.503
+Noorpur	24.991	76.402
+Noya	24.906	76.203
+Odhpur	24.806	76.285
+Oriyakheri	24.211	76.055
+Osao	24.265	76.058
+Osav	24.266	76.059
+Pachan Kheri	24.261	76.423
+Pacheepala	24.684	76.383
+Pacheta	24.365	76.780
+Pachhar	24.650	76.745
+Pachipala	24.684	76.380
+Pachkui	24.622	76.599
+Pachlavra	24.868	76.917
+Pachlawada	24.870	76.917
+Pachola	24.361	76.546
+Pachpara	24.615	76.907
+Padalya	24.392	76.754
+Padampura	24.098	76.481
+Padiya	24.088	76.764
+Padli	24.088	76.463
+Padli Khati	24.045	76.714
+Padliya	24.088	76.448
+Padliya	24.444	76.461
+Padliya	24.756	76.706
+Padlya	24.347	76.510
+Padmiya	24.779	76.336
+Padmiyan	24.779	76.336
+Padnipura	24.409	76.862
+Padon	24.985	76.915
+Pagaigata	24.461	76.926
+Pagaigota	24.461	76.927
+Pagaria	24.015	76.267
+Pagariya	24.016	76.267
+Paharpura	24.213	76.778
+Pakhar	24.785	76.929
+Pakhrana	24.727	76.296
+Pakhriapura	24.066	76.963
+Pakhriyapura	24.065	76.971
+Pal Khanda	24.259	76.613
+Pal Khanda	24.407	76.149
+Palabe	24.019	76.960
+Palahera	24.936	76.187
+Pali	24.541	76.943
+Palkhanda	24.258	76.613
+Pama Kheri	24.679	76.025
+Pamakheri	24.679	76.025
+Panahera	24.907	76.194
+Panahera Purona	24.902	76.206
+Panch Peepli	24.188	76.703
+Panchankheri	24.262	76.423
+Pandari	24.998	76.697
+Pandit Ka Pura	24.352	76.890
+Pandki	24.393	76.272
+Panduheli	24.719	76.701
+Panohera	24.906	76.194
+Panwar	24.770	76.256
+Panwasa	24.514	76.308
+Papdel	24.219	76.681
+Parasli	24.383	76.140
+Paraspura	24.058	76.782
+Paraspura	24.108	76.668
+Paraspura	24.193	76.651
+Parbati	24.392	76.520
+Pariya	24.557	76.625
+Parli	24.088	76.462
+Parli	24.630	76.048
+Parliu	24.403	76.295
+Parliuya Ka Pura	24.084	76.762
+Parliya	24.088	76.447
+Parliya	24.389	76.768
+Parliya	24.443	76.461
+Parlya	24.756	76.705
+Paroliya	24.054	76.390
+Paroliya	24.626	76.838
+Parolya	24.054	76.391
+Parolya	24.517	76.030
+Parolya	24.623	76.688
+Parolya	24.626	76.837
+Paron	24.985	76.916
+Paronda	24.998	76.990
+Paroriya	24.329	76.997
+Parpari	24.839	76.888
+Parpati	24.391	76.520
+Parthipura	24.387	76.348
+Parwariya	24.329	76.996
+Patan	24.317	76.450
+Patan Khema	24.460	76.567
+Patanawari	24.327	76.899
+Patanuda	24.448	76.506
+Patdi	24.213	76.635
+Patdi Kheda	24.083	76.677
+Pathariya	24.391	76.334
+Pathi	24.757	76.895
+Pathri	24.117	76.409
+Pathri	24.393	76.343
+Pathri	24.417	76.622
+Pathriya	24.391	76.335
+Pathriya	24.414	76.620
+Pathupura	24.381	76.551
+Pati	24.757	76.894
+Patiun	24.432	76.685
+Patlapani	24.178	76.595
+Patlapani	24.516	76.665
+Patlikhera	24.297	76.431
+Patlio	24.288	76.394
+Patliya	24.346	76.510
+Patliya Gujran	24.357	76.317
+Patlon	24.432	76.685
+Patlya	24.928	76.659
+Patna	24.569	76.800
+Patna	24.806	76.652
+Patnabari	24.326	76.899
+Patpada	24.066	76.058
+Patpari	24.576	76.949
+Patpariya	24.581	76.198
+Patri	24.153	76.751
+Patri	24.461	76.773
+Patri Khera	24.295	76.593
+Patri Khera	24.297	76.431
+Patria	24.104	76.886
+Patrikhera	24.295	76.594
+Patti	24.302	76.806
+Patti Ka Pura	24.297	76.822
+Pattlio	24.287	76.395
+Patwa	24.299	76.806
+Pau Kheri	24.389	76.004
+Peepal Hera	24.557	76.659
+Peepal Kheri	24.431	76.653
+Peepalbe Purohit	24.010	76.797
+Peepalda	24.035	76.404
+Peepalda	24.583	76.374
+Peepalkheri	24.594	76.639
+Peepalya Akheraj	24.518	76.716
+Peepalya Ghata	24.601	76.534
+Peepalya Kulmi	24.173	76.338
+Peepalya Nagga	24.339	76.306
+Peepliya Bijaree	24.061	76.292
+Peeplya Goojaran	24.481	76.373
+Peeplya Lodhan	24.188	76.800
+Peeplya Sarhad	24.547	76.263
+Peesahera	24.970	76.099
+Peetampura	24.908	76.092
+Peethapura	24.164	76.789
+Peethapura	24.247	76.578
+Peethpur	24.586	76.753
+Pehladpur	24.486	76.834
+Pempura	24.076	76.647
+Petkas	24.426	76.025
+Phadaniya	24.704	76.274
+Phaliya	24.692	76.623
+Pharshpura	24.218	76.065
+Phattu Kheri	24.804	76.668
+Phattukheri	24.803	76.668
+Phaujalpura	24.624	76.170
+Phehri Nala	24.933	76.443
+Phirojpura	24.262	76.044
+Phokarda	24.393	76.589
+Phokharra	24.393	76.589
+Phool Baroda	24.766	76.762
+Phoolpura	24.003	76.651
+Phooti Barod Phool Barod	24.427	76.723
+Phulbaroda	24.766	76.760
+Phunga Heri	24.718	76.300
+Phungaheri	24.718	76.299
+Phutibarod	24.427	76.723
+Pindola	24.150	76.804
+Pipalda	24.035	76.404
+Pipalda	24.583	76.374
+Pipaldi	24.132	76.480
+Pipaldi	24.368	76.465
+Pipalheda Dang	24.264	76.972
+Pipalhera	24.264	76.972
+Pipaliya	24.529	76.001
+Pipaliya Singanpur	24.369	76.969
+Pipalkhedi Kalan	24.398	76.938
+Pipalkheri	24.378	76.750
+Pipalkheri	24.431	76.653
+Pipalkheri	24.609	76.988
+Pipalkheri	24.755	76.935
+Pipalkheri Kalan	24.399	76.937
+Pipalkho	24.332	76.631
+Pipalya Ka Khera	24.274	76.144
+Pipalya Moti	24.189	76.950
+Pipalya Sarhad	24.547	76.264
+Pipalyaweh	24.298	76.890
+Pipilye	24.375	76.660
+Piplaj	24.701	76.427
+Piplipura	24.320	76.834
+Pipliya	24.060	76.292
+Pipliya	24.369	76.969
+Pipliya	24.481	76.372
+Pipliya	24.530	76.002
+Pipliyabeh	24.298	76.890
+Pipliyakheri	24.273	76.972
+Pipliyanagga	24.339	76.306
+Piplod	24.435	76.253
+Piplod	24.468	76.199
+Piplod	24.947	76.659
+Piplodi	24.141	76.741
+Piplodi	24.258	76.735
+Piplya	24.157	76.556
+Piplya	24.678	76.618
+Piplya Jagir	24.726	76.761
+Piplyakulmi	24.173	76.339
+Pirathvi Pura	24.550	76.278
+Pirawa	24.161	76.034
+Pirthipura	24.230	76.552
+Pirthipura	24.272	76.657
+Pirthipura	24.297	76.410
+Pirthipura	24.304	76.659
+Pirthipura	24.346	76.707
+Pirthipura	24.387	76.347
+Pirthipura	24.388	76.846
+Pirthipura	24.550	76.278
+Pirthipura Near Chureliya	24.304	76.659
+Pisahera	24.970	76.099
+Pitambarpura	24.984	76.676
+Pitampura	24.669	76.271
+Pitampura	24.907	76.092
+Pitapura	24.166	76.785
+Pitapura ka Pura	24.168	76.777
+Pithapura	24.046	76.633
+Pithapura	24.099	76.146
+Pithpur	24.587	76.753
+Pokaliya Nala	24.999	76.122
+Pol Kheda	24.072	76.412
+Pol Kheda	24.110	76.244
+Polakhera	24.073	76.412
+Polao	24.467	76.538
+Polas Ka Pura	24.387	76.961
+Polashpura	24.387	76.962
+Poli	24.462	76.519
+Poonya Khera	24.309	76.706
+Potoo Kheri	24.766	76.402
+Potpriya	24.581	76.198
+Potukheri	24.766	76.401
+Prahaladpura	24.486	76.834
+Prahladpura	24.427	76.238
+Prathipura	24.346	76.707
+Prempura	24.409	76.861
+Puniyakheri	24.309	76.706
+Punya Kheri	24.324	76.245
+Pura	24.308	76.698
+Pura	24.531	76.258
+Pura Bakaniya	24.350	76.900
+Pura Gurad Kheda	24.183	76.681
+Purabharmar	24.160	76.755
+Purabhorband	24.179	76.543
+Purarupaheda	24.083	76.506
+Purasevani	24.192	76.590
+Radhapura	24.903	76.922
+Raghopur	24.151	76.591
+Raghunathpura	24.072	76.438
+Raghunathpura	24.095	76.751
+Raghunathpura	24.115	76.490
+Raghunathpura	24.356	76.350
+Raghunathpura	24.389	76.164
+Rain	24.634	76.636
+Raipur	24.363	76.183
+Raipur	24.588	76.133
+Raipuriya	24.339	76.924
+Rajahedi	24.057	76.310
+Rajaheri	24.058	76.309
+Rajgarh	24.005	76.734
+Rajoriya	24.973	76.325
+Rajpur	24.190	76.378
+Rajpura	24.085	76.576
+Rajpura	24.197	76.400
+Rajpura	24.296	76.746
+Rajpura	24.335	76.307
+Rajpura	24.395	76.276
+Rajpura	24.456	76.235
+Rajpura	24.568	76.360
+Rajpura	24.680	76.189
+Rajpura	24.935	76.886
+Rajpura	24.981	76.123
+Rajpura Jageer	24.703	76.654
+Rajpura Khalsa	24.571	76.669
+Rajpura Khurd	24.334	76.307
+Rajpura Khurd	24.389	76.108
+Rakaspura	24.934	76.311
+Ralakheri	24.467	76.858
+Ralawad	24.981	76.384
+Ralayta	24.566	76.138
+Ralayti	24.569	76.122
+Ram Bhalti	24.264	76.449
+Ram Nagar	24.308	76.975
+Ram Nagar	24.549	76.744
+Ram Vilas	24.956	76.769
+Rama Ka Pura	24.407	76.948
+Rambhalti	24.264	76.450
+Ramchandpura	24.279	76.264
+Ramchandra Pura	24.279	76.264
+Ramganj	24.047	76.542
+Ramganj	24.115	76.352
+Ramganj	24.119	76.475
+Ramgarh	24.164	76.401
+Ramgarh	24.495	76.827
+Ramgarh	24.567	76.104
+Ramnagar	24.308	76.975
+Ramnagar	24.552	76.755
+Ramniwas	24.389	76.305
+Rampura	24.063	76.475
+Rampura	24.296	76.263
+Rampura	24.337	76.846
+Rampura	24.351	76.782
+Rampura	24.456	76.669
+Rampura	24.663	76.621
+Rampura	24.749	76.644
+Rampura	24.798	76.334
+Rampura	24.979	76.667
+Rampura	24.984	76.217
+Rampura Sunda	24.985	76.675
+Rampuria	24.062	76.475
+Rampuria	24.089	76.440
+Rampuria	24.107	76.867
+Rampuria	24.157	76.275
+Rampuriya	24.082	76.595
+Rampuriya	24.089	76.440
+Rampuriya	24.106	76.094
+Rampuriya	24.154	76.272
+Rampuriya	24.163	76.517
+Rampuriya	24.245	76.688
+Rampuriya	24.246	76.367
+Rampuriya	24.271	76.805
+Rampuriya	24.296	76.263
+Rampuriya	24.413	76.188
+Rampuriya	24.742	76.516
+Rampuriya	24.816	76.478
+Rampuriya	24.816	76.823
+Rampuriya	24.932	76.515
+Rampuriya Kalan	24.212	76.539
+Rampuriya Khurd	24.182	76.565
+Rampurya	24.580	76.838
+Ramri	24.543	76.245
+Ramthi	24.127	76.099
+Ramvilas	24.937	76.747
+Rangpatan	24.484	76.396
+Rangpur	24.636	76.959
+Rangpura	24.860	76.986
+Ranipura	24.026	76.444
+Ranipura	24.359	76.640
+Raniyakheri	24.784	76.324
+Ranklya	24.102	76.853
+Rankra	24.213	76.411
+Ranya Kheri	24.784	76.324
+Rasoolpura	24.121	76.119
+Ratadevi Mandir	24.516	76.365
+Ratanpura	24.203	76.303
+Ratanpura	24.375	76.355
+Ratanpura	24.427	76.468
+Ratanpura	24.593	76.338
+Ratanpura	24.627	76.684
+Ratanpura	24.886	76.678
+Ratanpurya	24.238	76.878
+Ratlai	24.375	76.312
+Ratya Doongri	24.352	76.258
+Ratyadungri	24.351	76.258
+Rawal	24.390	76.185
+Rawan	24.623	76.630
+Rawansiya	24.495	76.827
+Rawatpura	24.003	76.860
+Rawatpura	24.035	76.728
+Rawli	24.182	76.202
+Reechhanda	24.855	76.534
+Reechhari	24.279	76.814
+Reechhra	24.683	76.813
+Reechhwa	24.461	76.248
+Reejon	24.364	76.277
+Reenchhwa	24.435	76.552
+Reenjha	24.731	76.764
+Relawad	24.981	76.383
+Retri Nadi	24.675	76.784
+Rewa Nadi	24.535	76.040
+Richhadiya	24.028	76.206
+Richhanda	24.857	76.534
+Richhanda Ki Tapriyan	24.850	76.520
+Richhanda ki Tapriyan	24.849	76.519
+Richhra	24.683	76.813
+Richhri	24.279	76.814
+Richhri	24.692	76.871
+Richhwa	24.441	76.528
+Richwa	24.467	76.233
+Rijha	24.743	76.759
+Rijhri	24.735	76.763
+Rijoda	24.445	76.258
+Rijon	24.364	76.277
+Rinjha	24.743	76.759
+Roja Kalan	24.227	76.479
+Rojya	24.227	76.479
+Roonji	24.542	76.018
+Roopa Hera	24.759	76.361
+Roopa Kheri	24.328	76.153
+Rooparel	24.291	76.098
+Rooparel	24.497	76.251
+Rooparel	24.650	76.968
+Roopathera	24.928	76.189
+Rooppura	24.694	76.674
+Rooppura Baldiya	24.497	76.415
+Rosalya	24.948	76.349
+Roshan Bari	24.361	76.012
+Rovasiya	24.204	76.896
+Rovasiya ka Pura	24.209	76.895
+Rughnathpura	24.006	76.633
+Rughnathpura	24.062	76.433
+Rughnathpura	24.064	76.654
+Rughnathpura	24.115	76.490
+Rughnathpura	24.220	76.671
+Rughnathpura	24.358	76.351
+Rughnathpura	24.776	76.481
+Rundlao	24.487	76.089
+Runji	24.542	76.018
+Rupaheda	24.085	76.516
+Rupahera	24.262	76.766
+Rupahera	24.760	76.361
+Rupahera	24.928	76.191
+Ruparel	24.001	76.516
+Ruparel	24.498	76.251
+Ruparel	24.651	76.964
+Rupli Nadi	24.835	76.315
+Ruppura	24.169	76.008
+Ruppura Viran	24.373	76.425
+Sadla	24.358	76.754
+Sadla Kuwan	24.111	76.621
+Sagodya	24.236	76.948
+Sagoni	24.312	76.761
+Sagora	24.827	76.741
+Sagoriya	24.250	76.512
+Sagorlya	24.519	76.328
+Sahipur	24.855	76.317
+Sahirpura	24.854	76.317
+Sahrod	24.958	76.519
+Saikur	24.440	76.627
+Sajarkha	24.313	76.807
+Sakatpur	24.803	76.877
+Sakatpur	24.831	76.512
+Sal ki Dungri	24.513	76.412
+Salariya	24.047	76.048
+Salariya	24.511	76.125
+Salavad Khurd	24.674	76.052
+Salawad	24.381	76.224
+Salawad	24.399	76.625
+Salawad Khurd	24.674	76.053
+Salki Doongri	24.514	76.417
+Saloniya	24.871	76.214
+Saloniyan	24.864	76.224
+Salotiya	24.399	76.035
+Salotya	24.626	76.068
+Salpura	24.721	76.745
+Salpura	24.770	76.733
+Salri	24.068	76.572
+Salri	24.211	76.429
+Salri	24.416	76.155
+Salriya	24.511	76.124
+Salya Khera	24.220	76.896
+Salyakhedi	24.229	76.168
+Samadkheri	24.807	76.237
+Samalpura	24.166	76.624
+Samariya	24.850	76.159
+Sameli	24.046	76.986
+Sameli	24.067	76.382
+Sameli	24.158	76.575
+Samiya	24.422	76.051
+Samli	24.382	76.354
+Samli Kham	24.341	76.111
+Samrai	24.535	76.083
+Samrol	24.297	76.783
+Samrol	24.559	76.520
+Samrot	24.297	76.784
+San Khedi	24.078	76.280
+Sanai	24.386	76.928
+Sandahedi	24.000	76.902
+Sandaheri	24.000	76.902
+Sandas	24.208	76.801
+Sanga Hera	24.825	76.302
+Sangahera	24.825	76.303
+Sangod	24.925	76.286
+Sangora	24.828	76.741
+Sankha	24.571	76.790
+Sankhera	24.894	76.468
+Sankheri	24.078	76.280
+Sankheri	24.381	76.514
+Sanvaliyakheri	24.551	76.038
+Sanwalpura	24.362	76.307
+Sanwat Khera	24.091	76.037
+Sar Kheri	24.087	76.084
+Sara Kuan	24.485	76.463
+Sarakua	24.485	76.463
+Saranga Khera	24.475	76.151
+Sarati	24.217	76.710
+Sarawan	24.454	76.097
+Sarda	24.237	76.544
+Sardarpura	24.082	76.140
+Sareri	24.353	76.670
+Sarkandi Kalan	24.298	76.579
+Sarkandi Khurd	24.303	76.586
+Sarkandiya	24.286	76.599
+Sarkhandi Kalan	24.286	76.599
+Sarkhandi Khurd	24.316	76.589
+Sarkhandiya	24.794	76.266
+Sarola	24.600	76.417
+Sarola	24.834	76.261
+Sarola	24.886	76.188
+Sarola Kalan	24.608	76.429
+Sarola Khurd	24.643	76.418
+Saroniya	24.182	76.068
+Sarra	24.237	76.545
+Sarsi	24.000	76.091
+Sarthal	24.479	76.613
+Sarthola	24.564	76.479
+Sarwar	24.075	76.070
+Satan Khedi	24.117	76.559
+Sawa Khoh	24.247	76.312
+Sawalda	24.315	76.488
+Sawanbhadon	24.913	76.119
+Sawasda	24.086	76.916
+Sedra	24.100	76.628
+Sedra	24.204	76.571
+Sedri	24.129	76.561
+Sedri	24.346	76.488
+Sedri Ka Pura	24.132	76.567
+Seejanya	24.566	76.689
+Seemal Kheri	24.681	76.416
+Seemalheri	24.998	76.018
+Seendhani	24.685	76.272
+Sehatkheri	24.290	76.777
+Sehra	24.107	76.742
+Sejanpur	24.473	76.833
+Sekhla	24.523	76.262
+Sekund	24.440	76.627
+Semal Khera	24.389	76.392
+Semalbeh	24.405	76.816
+Semalheri	24.612	76.022
+Semalkhedi	24.147	76.688
+Semalkhera	24.390	76.392
+Semalkheri	24.612	76.022
+Semla	24.150	76.476
+Semla	24.552	76.873
+Semla Beh	24.145	76.844
+Semlabeh Ka Pura	24.120	76.756
+Semlabey	24.054	76.649
+Semli	24.054	76.806
+Semli	24.335	76.446
+Semli	24.349	76.556
+Semli	24.354	76.645
+Semli	24.387	76.673
+Semli	24.418	76.380
+Semli	24.461	76.291
+Semli	24.488	76.124
+Semli	24.559	76.883
+Semli	24.583	76.202
+Semli Bhawani	24.315	76.137
+Semli Bhoj	24.164	76.914
+Semli Gokal	24.411	76.374
+Semli Kalan	24.162	76.489
+Semli Kalan	24.349	76.556
+Semli Kalan	24.411	76.294
+Semli Kalyan	24.420	76.164
+Semli Kankad	24.000	76.639
+Semli Khurd	24.176	76.869
+Semli Khurd	24.355	76.644
+Semli Noabad	24.461	76.291
+Semli Patpariya	24.583	76.202
+Semlibey	24.091	76.781
+Semlihat	24.166	76.903
+Semlikalan	24.162	76.489
+Semra	24.781	76.901
+Sendari	24.351	76.506
+Seoniya Khurd Viran	24.379	76.409
+Set Kolu	24.548	76.701
+Sevni	24.196	76.592
+Sevni	24.675	76.361
+Sevniya	24.450	76.911
+Sewani	24.675	76.361
+Sewanya	24.544	76.524
+Shahkhera	24.181	76.459
+Shahpura	24.891	76.747
+Shahpuri	24.090	76.468
+Shampura	24.010	76.055
+Shankarpura	24.984	76.415
+Shatrukhedi	24.011	76.075
+Sheajipura	24.343	76.857
+Sheepura	24.324	76.349
+Shekhapur	24.785	76.818
+Sheopura	24.323	76.349
+Sheopura	24.355	76.323
+Sheorti	24.393	76.754
+Shergarh	24.708	76.541
+Sherpur	24.146	76.080
+Sherpura	24.003	76.601
+Shivapura	24.457	76.756
+Shivnagar Dhani	24.634	76.450
+Shivnathpura	24.029	76.496
+Shivpura	24.242	76.332
+Shivpura	24.338	76.237
+Shivpuri	24.090	76.468
+Shobhapura	24.124	76.873
+Shopura	24.332	76.438
+Shripatpura	24.263	76.185
+Shripura	24.191	76.469
+Shripura	24.286	76.327
+Shripura	24.497	76.739
+Shripura	24.872	76.759
+Shripura Dhabli	24.283	76.665
+Shyampura	24.010	76.054
+Shyampura	24.086	76.399
+Shyampura	24.226	76.969
+Shyampura	24.235	76.645
+Shyampura	24.443	76.097
+Shyampura	24.694	76.869
+Shyampura	24.946	76.225
+Shyopur	24.487	76.145
+Shyopura Kherli	24.355	76.323
+Sidhni	24.685	76.272
+Sigri	24.894	76.765
+Sijnya	24.614	76.592
+Silavti	24.939	76.958
+Silawati	24.939	76.958
+Sileta	24.942	76.953
+Simalkheri	24.680	76.416
+Simlod	24.864	76.792
+Simriya	24.836	76.128
+Sindni	24.791	76.706
+Sinduria	24.025	76.918
+Singanpur	24.146	76.692
+Singanpur	24.348	76.970
+Singanpura	24.348	76.969
+Singanpura Ka Chak	24.351	76.959
+Singhaniya	24.556	76.093
+Singhanrya	24.557	76.092
+Singola	24.804	76.318
+Sipar	24.640	76.064
+Sitaphal	24.488	76.064
+Sohan Khera	24.232	76.528
+Sohan Kheri	24.502	76.089
+Sohankheri	24.502	76.089
+Sohanpura	24.109	76.700
+Sohanpura	24.496	76.384
+Sojpur	24.677	76.432
+Solaheri	24.768	76.704
+Solariyakheri	24.353	76.855
+Soliyabeh	24.385	76.903
+Soloniyan	24.871	76.215
+Solyabeh	24.386	76.903
+Sonda	24.735	76.906
+Soni	24.849	76.738
+Soomar	24.785	76.394
+Soori	24.228	76.395
+Soori	24.387	76.268
+Soyali	24.366	76.851
+Soyat Kalan	24.189	76.174
+Soyat Khurd	24.122	76.208
+Soyatkalan	24.189	76.178
+Soyet	24.189	76.176
+Soyla	24.389	76.127
+Soyli	24.402	76.118
+Sripura	24.872	76.759
+Subhanaik Ka Chak	24.388	76.885
+Subhanpura	24.696	76.971
+Sukait Nadi	24.792	76.990
+Suket	24.647	76.044
+Sukhneri	24.549	76.552
+Sulipura	24.059	76.245
+Sulipuri	24.251	76.355
+Suliya	24.401	76.694
+Sumar	24.785	76.394
+Sundarpura	24.220	76.325
+Sunel Chhoti	24.336	76.017
+Sunwas	24.328	76.165
+Surajpura	24.043	76.457
+Surajpura	24.359	76.368
+Surajpura	24.538	76.761
+Surajpura Khurd	24.520	76.799
+Surba	24.701	76.478
+Surera	24.623	76.039
+Suri	24.228	76.395
+Suri	24.387	76.269
+Sutanadi	24.303	76.982
+Suwahedi	24.074	76.924
+Suwahedi	24.152	76.661
+Suwakhol	24.248	76.311
+Suwalya	24.820	76.330
+Tadakhera	24.365	76.823
+Tajpurya	24.145	76.876
+Taklon	24.414	76.820
+Takodiya	24.737	76.995
+Talab Bhalti	24.268	76.465
+Talabhalti	24.269	76.466
+Talai Beh	24.168	76.803
+Talavara	24.398	76.921
+Talavara	24.450	76.950
+Talawada	24.113	76.631
+Talawada	24.164	76.743
+Talawada Majra Sanai	24.380	76.948
+Talawali	24.215	76.937
+Talchhi	24.924	76.318
+Talchi	24.924	76.318
+Talwariya	24.464	76.357
+Tanchi	24.691	76.707
+Tandi	24.263	76.981
+Tandi	24.394	76.813
+Tandi	24.447	76.499
+Tandi	24.492	76.389
+Tandi	24.534	76.777
+Tandi Khurd	24.054	76.812
+Tandi Sohan Pura	24.491	76.384
+Tapria Khedi	24.026	76.322
+Tapriya	24.930	76.457
+Taragarh	24.240	76.866
+Taragarh	24.475	76.700
+Taraj	24.523	76.495
+Taripatni	24.524	76.822
+Tarkasya	24.862	76.254
+Tatavni	24.985	76.853
+Tatujkheri	24.331	76.882
+Tatuza Khedi	24.331	76.882
+Taunkri	24.417	76.354
+Teetarwasa	24.466	76.115
+Teetri	24.459	76.110
+Tekla	24.358	76.372
+Tekli	24.359	76.360
+Teliakheri	24.494	76.269
+Teliya Kheri	24.254	76.110
+Telni	24.397	76.585
+Telya Kheri	24.494	76.269
+Thamari	24.346	76.652
+Thanawad	24.472	76.475
+Tharaul	24.423	76.528
+Tharol	24.423	76.528
+Theekariya	24.749	76.360
+Theekriya	24.269	76.796
+Thikriya	24.748	76.360
+Thobariya Kalan	24.288	76.254
+Thobriya	24.288	76.254
+Thoongani	24.525	76.293
+Thutiyakheri	24.090	76.423
+Tigri	24.788	76.679
+Tikriya	24.269	76.797
+Tiktikiya	24.251	76.080
+Tilapura	24.117	76.672
+Tilokpura	24.082	76.107
+Timarni	24.194	76.646
+Timli	24.968	76.290
+Tindaniya	24.066	76.851
+Tipariyakheri	24.027	76.321
+Titodi	24.013	76.769
+Titri	24.071	76.433
+Toda	24.271	76.524
+Todra	24.195	76.836
+Todri Jagannath	24.205	76.843
+Todri Meeran	24.261	76.834
+Todri ka Pura	24.192	76.863
+Tol Khera	24.216	76.539
+Tol Khera	24.439	76.180
+Tolkhera	24.248	76.371
+Tolkhera	24.499	76.605
+Tolya	24.856	76.210
+Tomariya Kheri	24.214	76.015
+Tondi	24.263	76.981
+Tonkra	24.489	76.582
+Tonkri	24.314	76.347
+Toomara	24.616	76.671
+Tora	24.271	76.524
+Torakhera	24.365	76.823
+Tosy	24.850	76.213
+Tosya	24.851	76.211
+Tuliakheri	24.345	76.975
+Tulsan	24.978	76.422
+Tumada	24.878	76.994
+Tumbda	24.878	76.994
+Tumra	24.998	76.449
+Tumriyakheri	24.279	76.305
+Tungni	24.525	76.293
+Turkariya	24.406	76.592
+Turki Para	24.616	76.913
+Turkipara	24.618	76.910
+Tutibarr	24.541	76.889
+Uakhli	24.370	76.223
+Ubapan	24.035	76.268
+Ubhapan	24.035	76.268
+Ubsili	24.304	76.429
+Uchakpura	24.555	76.728
+Uchawad	24.741	76.937
+Uchawada	24.332	76.502
+Udaipur	24.423	76.430
+Udiapur	24.184	76.609
+Udo Khedi	24.074	76.990
+Udpura	24.350	76.697
+Udpura	24.396	76.840
+Udpura	24.560	76.024
+Udpura	24.912	76.482
+Udpuria	24.039	76.795
+Udpuriya	24.627	76.786
+Udpuriya	24.678	76.901
+Udpuriya	24.912	76.482
+Udpurya	24.349	76.697
+Udpurya	24.678	76.901
+Ugarpura	24.332	76.631
+Ugena	24.365	76.622
+Ugeni	24.369	76.625
+Ugrapura	24.732	76.689
+Umar Thana	24.779	76.775
+Umarda	24.852	76.942
+Umarda	24.975	76.410
+Umarheri	24.975	76.154
+Umariya	24.235	76.403
+Umariya	24.288	76.886
+Umariya	24.498	76.806
+Umariya	24.637	76.396
+Umarkot	24.083	76.132
+Umarthana	24.200	76.961
+Umarthana	24.780	76.775
+Umarya Khurd	24.289	76.886
+Umedganj	24.797	76.628
+Ummed Pura	24.798	76.237
+Ummedganj	24.797	76.628
+Ummedganj	24.978	76.524
+Ummedpura	24.342	76.232
+Ummedpura	24.550	76.147
+Ummedpura	24.663	76.028
+Ummedpura	24.671	76.581
+Ummedpura	24.775	76.487
+Ummedpura	24.798	76.238
+Umrdha	24.854	76.942
+Umri Ka Pura	24.288	76.874
+Umriya	24.637	76.396
+Uncha Kheda	24.022	76.785
+Undal	24.535	76.105
+Unhel	24.336	76.017
+Uni	24.423	76.596
+Upreni Nadi	24.795	76.823
+Upsali	24.304	76.430
+Urmal	24.568	76.066
+Urna	24.969	76.058
+Vaikunthpura	24.877	76.214
+Vardha	24.964	76.962
+Vijaipur	24.874	76.235
+Vijaygarh	24.068	76.713
+Vijaypur	24.800	76.568
+Vijaypura	24.285	76.344
+Vinod Kalan	24.984	76.253
+Vinod Khurd	24.984	76.258
+Viroli	24.977	76.887
+Vishanupura	24.887	76.960
+Vishnupura	24.887	76.960
+Vrindaban	24.603	76.125
+Vyas Kheri	24.778	76.613
+Wajind Pura	24.420	76.291
+Yashwantpura	24.217	76.422
+Yusufpura	24.546	76.827
+Zalimpura	24.221	76.822
+Zirapur	24.022	76.377
+haukri	24.389	76.382
+koliya	24.250	76.786

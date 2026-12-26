@@ -1,0 +1,940 @@
+Akpa	31.584	78.384
+Akrem Thach	31.090	78.319
+Alnia	31.337	78.037
+Alpbandariol	31.430	78.373
+Amola	31.453	78.236
+Amri Gad	31.291	78.130
+Amri Thach	31.301	78.128
+Angyar Nala	31.583	78.043
+Anmejaras	31.420	78.275
+Anmesharas	31.420	78.272
+Aren Dogri	31.585	78.384
+Asang Ghati	31.468	78.012
+Ashong Dogri	31.667	78.331
+Ashongdogri	31.666	78.329
+Askanam Dogri	31.599	78.373
+Askanamdogri	31.597	78.372
+Asno Kanda	31.561	78.438
+Aspano Dogri	31.565	78.315
+Asrang	31.665	78.318
+Astalklon	31.438	78.237
+Bada Kanda Dogri	31.622	78.325
+Badaun	31.041	78.011
+Bagori	31.040	78.759
+Baitat	31.462	78.229
+Bakhrimar	31.262	78.107
+Bali Pass	31.033	78.438
+Baltarang	31.504	78.172
+Bandarpunch	31.003	78.553
+Bandarpunch I	31.004	78.553
+Bandarpunch II	31.007	78.527
+Baraghati Pass	31.288	78.301
+Barakhaldu	31.401	78.326
+Barang	31.511	78.265
+Baren Dogri	31.604	78.338
+Bargai Gad	31.483	78.142
+Bargar Gad	31.500	78.229
+Bari	31.156	78.087
+Barki Gad	31.410	78.311
+Barna Dogrl	31.451	78.160
+Barsering	31.410	78.302
+Baru	31.542	78.003
+Baru Dogri	31.692	78.446
+Barua	31.468	78.178
+Baspa River	31.426	78.251
+Baspa River	31.497	78.182
+Basu Dhar Nala	31.360	78.101
+Batijarang	31.486	78.154
+Batseri	31.408	78.303
+Batto Dogri	31.570	78.359
+Battodogri	31.569	78.362
+Baturi	31.476	78.167
+Baturing	31.493	78.237
+Bei	31.578	78.039
+Bering	31.373	78.374
+Bhabar Dogri	31.665	78.426
+Bhairon Jhamp	31.025	78.951
+Bhaironghati	31.027	78.868
+Bharati Gad	31.262	78.130
+Bhatirsar	31.270	78.082
+Bhatlai Tiba	31.284	78.308
+Bhawata	31.233	78.095
+Bhinang Dogri	31.676	78.360
+Bhitri	31.125	78.096
+Bhogto Dogri	31.671	78.308
+Bhogtodogri	31.670	78.311
+Bhojori	31.260	78.215
+Bhrati Dogri	31.732	78.449
+Biskupri Thach	31.085	78.327
+Bisthatar	31.124	78.274
+Bitare Bange Thach	31.329	78.359
+Boktu	31.578	78.275
+Bonasghati Pass	31.370	78.162
+Bonasghati pass	31.368	78.159
+Boning Saring	31.420	78.283
+Borasu Kandi	31.241	78.449
+Borasu Pass	31.231	78.466
+Brelangi	31.541	78.263
+Brua	31.459	78.169
+Brua Gad	31.467	78.183
+Bulakbani Thach	31.327	78.030
+Bulti Hawe	31.725	78.312
+Buni	31.832	78.767
+Buran Ghati	31.387	78.146
+Buran Ghati pass	31.388	78.146
+Buran Pass	31.387	78.148
+Burche	31.540	78.002
+Burche Dogri	31.548	78.233
+Burua Kanda	31.437	78.158
+Busnagi	31.590	78.106
+Cave Shelter	31.535	78.335
+Chadala	31.584	78.247
+Chagaon	31.528	78.089
+Chagle	31.110	78.918
+Chakoti Gad	31.298	78.174
+Chakoti Udyar	31.285	78.182
+Chakra Dogri	31.660	78.385
+Chaltu Gad	31.388	78.230
+Cham Jana	31.420	78.264
+Chama Raldan	31.453	78.331
+Chamalang	31.418	78.264
+Chamara Udaj	31.366	78.178
+Chamarsayo	31.592	78.050
+Chandra Nain Gad	31.369	78.129
+Change Dogri	31.573	78.257
+Chango	31.978	78.594
+Chankhuwal	31.275	78.132
+Chansu	31.431	78.222
+Chaplag Thach	31.272	78.118
+Chapuriyang	31.667	78.010
+Charang	31.439	78.576
+Charang La	31.388	78.462
+Charotu Gad	31.270	78.000
+Chasu	31.428	78.224
+Chaunda	31.019	78.260
+Chaunda pass	31.021	78.250
+Cherang Dogri	31.561	78.411
+Cherang Khad	31.582	78.404
+Chhap Chang	31.443	78.210
+Chhapan Saring Dogri	31.642	78.388
+Chharatharang Dogri	31.695	78.498
+Chhoi	31.637	78.115
+Chhorki Gad	31.327	78.004
+Chhoti Nala	31.259	78.078
+Chhotkhaga Pass	31.193	78.668
+Chhotkhaga pass	31.195	78.672
+Chhuyen Dogri	31.583	78.348
+Chhuyendogri	31.583	78.348
+Chini	31.536	78.252
+Chispah	31.408	78.311
+Chitkal	31.353	78.436
+Chitkul	31.352	78.436
+Choching	31.524	78.142
+Chokas Rang	31.530	78.388
+Cholling	31.522	78.140
+Chompuriang	31.675	78.008
+Chomuling	31.689	78.004
+Chuakpadogri	31.587	78.388
+Chuidaring	31.497	78.284
+Chuli Nala	31.288	78.115
+Chungling	31.548	78.260
+Churak Pilche	31.885	78.569
+Corner Peak	31.924	78.725
+Cuksi Udar	31.278	78.005
+Daboling	31.453	78.401
+Dabran	31.297	78.167
+Dabran Gad	31.276	78.152
+Dakhani	31.021	78.905
+Dakho Dogri	31.528	78.278
+Dakhodogri	31.528	78.277
+Dalangdain Dogri	31.577	78.297
+Danfe Gad	31.399	78.332
+Dangdashi	31.398	78.345
+Dangria	31.608	78.125
+Dangriya	31.614	78.119
+Daragang	31.513	78.009
+Darbal Gad	31.402	78.029
+Dargan	31.067	78.126
+Dasri Gad	31.340	78.059
+Datarang	31.579	78.045
+Datmir	31.084	78.276
+Dauji Dogri	31.397	78.343
+Dehra Thach	31.348	78.061
+Deoban	31.029	78.980
+Deora	31.059	78.107
+Desi Gad	31.340	78.056
+Deval	31.104	78.085
+Devbhoomi 6057m	31.461	78.343
+Devi Chandika Fort	31.532	78.252
+Devkir Ghati	31.247	78.441
+Deya	31.563	78.245
+Dhaderas Thach	31.322	78.128
+Dhakroliya	31.035	78.731
+Dhandarwari	31.205	78.089
+Dhar Khoi	31.024	78.314
+Dhara	31.119	78.241
+Dhara	31.261	78.084
+Dharagaon	31.260	78.084
+Dharali	31.041	78.782
+Dhargaon	31.262	78.085
+Dhariyonke	31.283	78.074
+Dhaula	31.132	78.077
+Dhullu Dogri	31.620	78.293
+Dhulludogri	31.619	78.293
+Dhumdhar Kandi Pass	31.057	78.575
+Dhumku	31.109	78.974
+Dhumrali Gad	31.022	78.000
+Dhumti	31.292	78.604
+Dimanden	31.408	78.243
+Dimanjan Dogri	31.405	78.238
+Dingring Dogri	31.685	78.357
+Diu Ad Gad	31.277	78.136
+Dodra	31.196	78.056
+Dodudhar	31.294	78.292
+Dogni	31.035	78.261
+Dogri	31.703	78.453
+Doneragher	31.280	78.122
+Doni	31.150	78.100
+Duba Khad	31.564	78.467
+Dube	31.572	78.053
+Dudana	31.184	78.658
+Dulgi	31.441	78.087
+Duling Khad	31.517	78.097
+Dumbar	31.402	78.214
+Dumchakar	31.563	78.097
+Dumti Khad	31.580	78.285
+Dunang Dogri	31.652	78.268
+Duni	31.555	78.260
+Dute	31.569	78.054
+Ensa	31.950	78.098
+Euling Gad	31.493	78.081
+Gabujadhe	31.195	78.066
+Gaichangaon	31.064	78.110
+Gandran Thach	31.089	78.324
+Gang Chua	31.649	78.654
+Gangarang	31.424	78.281
+Gangarang Gad	31.421	78.278
+Gangpani	31.104	78.730
+Gangstang La	31.642	78.733
+Gangtaro	31.099	78.636
+Gangwar	31.108	78.313
+Ganyoti Thach	31.286	78.143
+Gaphu	31.430	78.253
+Gar Gad	31.268	78.016
+Gar Thach	31.263	78.017
+Gara Khad	31.549	78.481
+Garanga Gad	31.422	78.301
+Gargyam Dogri	31.652	78.363
+Gastangohe	31.490	78.224
+Gaunera Khad	31.566	78.366
+Gaurdarang	31.568	78.061
+Gauroden	31.439	78.275
+Ghari Gad	31.301	78.213
+Ghharjothi Gad	31.258	78.000
+Ghunsarang Pass	31.933	78.238
+Ghuthar	31.487	78.157
+Giabong	31.775	78.444
+Ginam Khad	31.602	78.442
+Giyuri Dogri	31.655	78.496
+Gletch Kumon Pech	31.393	78.193
+Go Gad	31.395	78.348
+Gofokyalmang Dogri	31.638	78.459
+Goichran	31.069	78.101
+Goragudan	31.507	78.044
+Gothan Lungba	31.666	78.451
+Gothanlungba	31.668	78.451
+Gotharang Dogri	31.632	78.288
+Grache Dhar	31.398	78.220
+Gramang	31.605	78.446
+Grammal Dogri	31.617	78.476
+Granite Peak	31.923	78.760
+Gughlar Gad	31.288	78.239
+Guglar Gad	31.286	78.193
+Gumrang pass	31.404	78.766
+Gumseling	31.549	78.078
+Gunakh Dogri	31.707	78.456
+Gunas Ghati	31.378	78.164
+Gunas Pass	31.381	78.170
+Gunkuwali	31.275	78.132
+Gurari	31.048	78.096
+Guwanu	31.056	78.000
+Gwalgaon	31.164	78.112
+Gyamil Dogri	31.686	78.484
+Gyangra Dogri	31.617	78.312
+Gyangrang	31.797	78.342
+Gyobal	31.835	78.420
+Gyorang	31.847	78.412
+Hadwari	31.137	78.071
+Haimad Dogri	31.833	78.532
+Halunga	31.033	78.744
+Hango	31.828	78.539
+Hango Pass	31.795	78.525
+Hania Thach	31.387	78.259
+Har Ki Dun	31.151	78.428
+Haran Ghati	31.466	78.276
+Harang	31.465	78.246
+Harba Gad	31.416	78.282
+Harsil	31.037	78.751
+Harut Tok	31.128	78.256
+Hatkot	31.415	78.244
+Hauldo Dogri	31.581	78.406
+Hichkarang	31.412	78.241
+Hikotu Dogri	31.404	78.331
+Hindoligad	31.077	78.961
+Hiyunsu Ghati	31.415	78.063
+Holandi 3	31.240	78.058
+Holondi 1	31.243	78.023
+Holondi 2	31.247	78.032
+Homkul	31.397	78.353
+Homling	31.332	78.376
+Homte	31.630	78.017
+Homtich Thach	31.745	78.231
+Homting Thach	31.340	78.356
+Hulding Dogri	31.702	78.449
+Hurba Dogri	31.415	78.276
+Huri	31.613	78.028
+Indra Tok	31.106	78.334
+Indrasan	31.256	78.047
+Jajari	31.115	78.320
+Jakh	31.264	78.085
+Jakha	31.266	78.085
+Jakhol	31.111	78.229
+Jaman Thach	31.276	78.129
+Jamanto	31.332	78.002
+Jandau	31.066	78.685
+Jandri Tok	31.128	78.390
+Jangi	31.610	78.429
+Jangi Khas	31.595	78.439
+Janglik	31.317	78.010
+Janglikh	31.319	78.013
+Jani	31.514	78.074
+Jaspur	31.026	78.706
+Jaspuring Dogri	31.420	78.282
+Jastang Gad	31.367	78.216
+Jestang Rang	31.553	78.324
+Jhala	31.025	78.710
+Jhayangpu Thach	31.706	78.418
+Jiskon	31.242	78.098
+Jiwangarh	31.297	78.214
+Jiyurek Tok	31.075	78.251
+Jognidangnang	31.440	78.245
+Joktarang	31.536	78.007
+Jolang	31.515	78.191
+Jorkanden	31.492	78.373
+Jumrya	31.322	78.402
+Jupkia	31.235	78.533
+Kagor	31.425	78.247
+Kailas	31.495	78.376
+Kailash	31.521	78.363
+Kaksamang Dogri	31.412	78.319
+Kakstal	31.532	78.044
+Kalaba	31.097	78.145
+Kalanag	31.027	78.573
+Kalapani Thach	31.666	78.260
+Kalingo	31.493	78.063
+Kalna	31.531	78.271
+Kalpa	31.533	78.250
+Kambarupur Thach	31.316	78.327
+Kamra	31.040	78.121
+Kamru	31.435	78.259
+Kanah	31.497	78.168
+Kanahi	31.499	78.165
+Kanai	31.501	78.167
+Kanam	31.677	78.451
+Kanda	31.462	78.171
+Kandar	31.565	78.007
+Kandriyaoh	31.253	78.184
+Kandwal	31.264	78.072
+Kangnam	31.629	78.049
+Kangrang	31.567	78.064
+Kangrang Dogri	31.532	78.292
+Kangrang Khad	31.530	78.291
+Kangrangdogri	31.532	78.291
+Kanor Rang	31.571	78.559
+Kaphnu	31.614	78.025
+Kappa Dogri	31.686	78.449
+Kappadogri	31.686	78.447
+Karaba	31.600	78.043
+Karanti	31.600	78.184
+Karcham	31.501	78.176
+Karcham Wangtoo Hydroelectric Project	31.541	78.015
+Karchha	31.045	78.926
+Karchham	31.502	78.175
+Karla	31.665	78.435
+Karuntu Dhar	31.322	78.076
+Karuthu Tiba	31.337	78.106
+Karzang	31.604	78.452
+Kashang	31.604	78.183
+Kashang Khad	31.601	78.313
+Kashla	31.158	78.217
+Kasti	31.519	78.173
+Katal Gad	31.273	78.001
+Katgaon	31.593	78.038
+Katol	31.218	78.095
+Kausthal	31.512	78.027
+Kedar Kantha	31.021	78.172
+Keobarang Pass	31.602	78.843
+Kerang La	31.634	78.476
+Kewla	31.041	78.057
+Khab	31.800	78.644
+Khadi Thach	31.574	78.602
+Khadra	31.592	78.372
+Khandanwal	31.264	78.071
+Khanich Gad	31.497	78.293
+Khanich Ghati	31.467	78.278
+Khanna	31.160	78.101
+Khanwato Thach	31.276	78.150
+Khanyasni	31.110	78.102
+Kharsani Danda	31.290	78.056
+Khasyan	31.625	78.078
+Khawangi	31.547	78.271
+Khekod La	31.547	78.694
+Kheri	31.068	78.018
+Khetarang	31.523	78.102
+Khezangpang	31.361	78.182
+Khimlia Gad	31.351	78.420
+Khimloga Pass	31.284	78.377
+Khimokul Pass	31.448	78.788
+Khiyari Hawe	31.654	78.294
+Khokpa	31.591	78.447
+Khokpa Nadi	31.588	78.445
+Khola Dogri	31.408	78.333
+Khonati Pabana	31.372	78.294
+Khonati Pabong	31.382	78.290
+Khorgada	31.406	78.331
+Khorogla Gad	31.405	78.323
+Kiamakot	31.295	78.102
+Kiari We	31.651	78.297
+Kiarkoti	31.076	78.514
+Kiarkoti	31.097	78.648
+Kibbar Dogri	31.580	78.304
+Kibbardogri	31.578	78.302
+Kidarkanta	31.022	78.171
+Kilba	31.514	78.145
+Kilbakanda	31.496	78.122
+Kimilay Rang	31.283	78.381
+Kinnaur Kailash	31.536	78.355
+Kinnaur Kailash Peak	31.520	78.362
+Kinyong Dogri	31.614	78.324
+Kinyongdogri	31.613	78.324
+Kirang Dogri	31.653	78.409
+Kitarwari	31.214	78.093
+Kodan	31.518	78.046
+Kogor	31.423	78.242
+Kojang Khad	31.592	78.266
+Korispa	31.579	78.427
+Kothi	31.548	78.267
+Kruna	31.581	78.231
+Kugdan	31.512	78.006
+Kuisuch	31.600	78.078
+Kukhiyang	31.546	78.180
+Kul	31.005	78.018
+Kulang	31.493	78.245
+Kulni Gad	31.059	78.000
+Kumorang	31.567	78.159
+Kumri	31.442	78.269
+Kumri Dogri	31.444	78.268
+Kunara	31.024	78.101
+Kunara	31.086	78.115
+Kundal Gad	31.293	78.199
+Kunigai pass	31.246	78.404
+Kuno	31.467	78.574
+Kupa	31.434	78.247
+Kuparkhal	31.119	78.274
+Kurali	31.333	78.044
+Kurpo Dogri	31.576	78.369
+Kurpodogri	31.576	78.368
+Kurtiring Dogri	31.657	78.382
+Kutang Dogri	31.655	78.340
+Kutangdogri	31.654	78.338
+Kutharang Khad	31.513	78.055
+Kuwarkot Tiba	31.264	78.036
+Kyabdo Rang(Pt 6130)	31.563	78.569
+Labrang	31.677	78.442
+Lachangdang	31.443	78.255
+Lagocho	31.555	78.190
+Lamache	31.710	78.626
+Lambar	31.516	78.501
+Lambar Khad	31.517	78.501
+Lami	31.279	78.333
+Lamkagha	31.149	78.607
+Lamkhaga Pass	31.198	78.653
+Lang Thanga	31.805	78.169
+Lanka	31.030	78.868
+Lapo Dogri	31.652	78.339
+Lapya Dogri	31.634	78.454
+Larien	31.608	78.447
+Larsa Way Pass	31.867	78.136
+Lasamthang	31.834	78.573
+Lathoch	31.623	78.154
+Latiecha	31.302	78.118
+Lato	31.388	78.354
+Lemalang	31.599	78.028
+Leo	31.884	78.594
+Leo Pargial	31.902	78.743
+Lewari	31.174	78.229
+Leyalang	31.592	78.025
+Lidangba Dogri	31.585	78.303
+Lidangbadogri	31.585	78.306
+Lijing	31.573	78.434
+Limma Thatang	31.745	78.231
+Limnang Dogri	31.445	78.256
+Limoden	31.439	78.217
+Lingodal	31.438	78.222
+Lippa	31.666	78.384
+Lirai	31.901	78.619
+Listigarang	31.598	78.118
+Listingrang	31.583	78.043
+Litham	31.367	78.118
+Lower Waterfall	31.329	78.141
+Ludrala	31.023	78.112
+Lurgayar	31.097	78.090
+Madana Tok	31.086	78.285
+Mailling	31.894	78.628
+Mangdendain Dogri	31.645	78.344
+Mangling	31.986	78.120
+Manirang	31.954	78.364
+Manirang Pass	31.941	78.354
+Manjhikanda Pass	31.026	78.363
+Marangpa Dogri	31.638	78.499
+Marmeth Dogri	31.699	78.437
+Marori Tok	31.080	78.258
+Masdalang	31.668	78.198
+Masri	31.168	78.123
+Mastarang	31.369	78.388
+Matiyam	31.252	78.091
+Mauter	31.024	78.028
+Mayala	31.294	78.005
+Mebakcho	31.574	78.236
+Mebar Dogri	31.590	78.256
+Mebar Khad	31.591	78.266
+Mehbar	31.492	78.236
+Melam Khad	31.525	78.058
+Meling Ghat Dogri	31.520	78.308
+Melma Gad	31.271	78.010
+Mila	31.296	78.005
+Miquellink	31.434	78.386
+Miru	31.535	78.148
+Miuwala	31.266	78.182
+Miuwala Nala	31.284	78.177
+Miuwala Tiba	31.262	78.189
+Monda Tok	31.109	78.327
+Mongse Gad	31.369	78.388
+Morang	31.598	78.448
+Mori	31.019	78.046
+Moti	31.350	78.075
+Moti Thach	31.352	78.072
+Motwar	31.076	78.150
+Mount Kailashnath	31.165	78.709
+Mud	31.959	78.032
+Mudh Village View	31.907	78.020
+Mukhba	31.045	78.780
+Mukim	31.586	78.173
+Munda Thoru	31.388	78.081
+Mushang Dani	31.374	78.430
+Musrang	31.638	78.028
+Naagraj(Serpent)	31.956	78.310
+Nadan Khal	31.271	78.060
+Nagasti	31.337	78.503
+Nagasti	31.346	78.468
+Naitwar	31.066	78.103
+Nako	31.881	78.627
+Nako Pass	31.906	78.634
+Nako viewpoint	31.878	78.628
+Nakwalkwa Dogri	31.641	78.447
+Nalgan Pass	31.324	78.212
+Nalgan Thach	31.353	78.218
+Nalgani Pass	31.324	78.214
+Namgia	31.810	78.656
+Nanai	31.017	78.069
+Nangri Dogri	31.569	78.377
+Narangghati	31.470	78.217
+Nargani	31.296	78.208
+Nargani Gad	31.251	78.110
+Narghani Tiba	31.332	78.201
+Nashang Gad	31.356	78.407
+Nela	31.198	78.685
+Nesang	31.646	78.520
+Niaddim Dogri	31.494	78.119
+Nibling La	31.673	78.266
+Nicha Panva	31.098	78.193
+Nildong	31.560	78.142
+Ningmari	31.942	78.700
+Ningrang Nadi	31.562	78.469
+Ninja Turtle 2	31.932	78.770
+Ninjeri	31.947	78.764
+Nirmundo Thach	31.278	78.147
+Nithal Thaur	31.281	78.672
+Nuranu	31.083	78.065
+Nuru	31.367	78.217
+Nyorang	31.784	78.364
+Odan Khal	31.309	78.131
+Odari	31.061	78.463
+Osla	31.119	78.343
+Pabar Gad	31.314	78.007
+Pachikandi Pass	31.000	78.317
+Padas Dogri	31.374	78.378
+Painsar	31.047	78.107
+Palasnad	31.664	78.039
+Paldor	31.863	78.005
+Palikche	31.507	78.129
+Palja	31.447	78.211
+Palsor Thatang Karang	31.839	78.292
+Paltha	31.599	78.461
+Palwachang	31.404	78.240
+Pana Dogri	31.559	78.377
+Panalang Gad	31.401	78.318
+Panch Odbil	31.267	78.259
+Panchbilla	31.037	78.704
+Pandar	31.268	78.129
+Pandar Oda	31.265	78.110
+Pandoswar	31.670	78.086
+Pangi	31.590	78.277
+Pangthel	31.852	78.399
+Pangtorla	31.496	78.207
+Panpo Dogri	31.422	78.294
+Panthal Gad	31.480	78.179
+Panwani	31.116	78.329
+Panwi	31.527	78.011
+Panwi Khad	31.540	78.016
+Parche	31.492	78.159
+Pasa	31.040	78.088
+Pasal Thach	31.288	78.147
+Pass	31.024	78.189
+Patangridhar	31.285	78.310
+Patka Dogri	31.582	78.262
+Pawanana	31.456	78.213
+Pawari	31.555	78.283
+Paya Gad	31.290	78.002
+Pejar Garang	31.657	78.384
+Pelas Pabang	31.361	78.225
+Pelas Thach	31.368	78.224
+Phaigangchdang	31.485	78.234
+Phakur	31.466	78.261
+Phawararang	31.453	78.485
+Phetari	31.221	78.271
+Phulangwech	31.701	78.266
+Pibar Dogri	31.554	78.466
+Pibardogri	31.554	78.466
+Pibru Shayang	31.632	78.221
+Piragoting	31.635	78.148
+Piragting	31.636	78.149
+Piri Dhar	31.618	78.259
+Pirkutang Dogri	31.552	78.474
+Pisa	31.146	78.082
+Piyang Dogri	31.666	78.373
+Piyas Khonti Dogri	31.658	78.327
+Piyaskhontidogri	31.658	78.328
+Pokhar	31.269	78.001
+Pokhri	31.037	78.106
+Pondar	31.271	78.127
+Poo	31.762	78.589
+Pooh	31.762	78.584
+Porang Dogri	31.681	78.292
+Powari	31.554	78.283
+Pt 6050	31.448	78.335
+Pt 6121	31.220	78.531
+Pt 6180	31.934	78.712
+Pt 6200	31.964	78.734
+Pt 6303	31.951	78.749
+Pujeli	31.105	78.089
+Punang	31.511	78.097
+Purara Dani	31.385	78.447
+Purbani	31.591	78.301
+Purdum	31.389	78.228
+Puri Gad	31.364	78.105
+Purtong	31.372	78.378
+Purupur Pano Nala	31.293	78.154
+Ragsanthang	31.445	78.231
+Rai Thaoh	31.433	78.187
+Raibaring Dogri	31.420	78.298
+Rajlu	31.512	78.166
+Rajuk	31.033	78.023
+Rakcham	31.392	78.354
+Rakchora	31.556	78.190
+Raksi Gad	31.350	78.434
+Raktha Garang	31.717	78.264
+Rala	31.167	78.217
+Rala	31.568	78.034
+Raldang	31.463	78.301
+Raldang Gad	31.500	78.292
+Raldang Khad	31.566	78.366
+Rali	31.492	78.208
+Ramchang Dogri	31.602	78.469
+Ramni	31.510	78.058
+Ramni Jani	31.508	78.059
+Ranashkuting	31.740	78.022
+Rangalti	31.393	78.229
+Rangle	31.536	78.145
+Rangrik Rang	31.354	78.614
+Rangza	31.334	78.453
+Rani Kanda	31.325	78.515
+Raniso	31.633	78.822
+Raniso Pass	31.633	78.822
+Raniso pass	31.649	78.801
+Ranpan Dogri	31.648	78.494
+Ranti Gad	31.356	78.172
+Rarang	31.602	78.352
+Rari	31.183	78.217
+Rasi	31.073	78.355
+Rasrang Gad	31.400	78.320
+Rasrang Pabang	31.379	78.318
+Ratbal	31.625	78.067
+Ratia	31.075	78.598
+Ratia Thach	31.321	78.349
+Ratikabdi Thach	31.289	78.150
+Rawang Tok	31.101	78.306
+Reckong Peo	31.540	78.272
+Rekcha	31.143	78.243
+Rekong Peo	31.542	78.271
+Reo Purgyil	31.885	78.741
+Reshwal	31.415	78.258
+Reza Dani	31.331	78.428
+Ribba	31.584	78.367
+Rikhmar	31.275	78.102
+Rikhori Thach	31.278	78.160
+Rinu	31.560	78.006
+Rispa	31.576	78.423
+Rockselwa	31.519	78.207
+Roghi	31.513	78.230
+Rogle	31.664	78.162
+Rogti	31.468	78.040
+Rongchil Dogri	31.608	78.387
+Ronthi Got	31.362	78.197
+Roowang	31.574	78.461
+Ropa	31.797	78.421
+Ropa Gad	31.727	78.500
+Rorang Saring Dogri	31.645	78.404
+Rotanga Gad	31.479	78.177
+Roura Gad	31.521	78.141
+Rovang Dogri	31.571	78.464
+Rovang Khad	31.568	78.462
+Rovangdogri	31.571	78.461
+Rubang Dogri	31.656	78.398
+Rudraksh	31.581	78.539
+Rue Gad	31.441	78.213
+Rukti Gad	31.421	78.271
+Runa Gad	31.406	78.311
+Runang	31.515	78.179
+Runang Be	31.722	78.429
+Rupang Dogri	31.673	78.367
+Rupin Gad	31.251	78.098
+Rupin Ghati	31.354	78.154
+Rupin Pass	31.354	78.154
+Rupin River	31.068	78.100
+Rupin Waterfall	31.331	78.144
+Rushkalang	31.766	78.455
+Rusrang	31.549	78.068
+Sagthar Ghati	31.400	78.007
+Sakorchodar	31.641	78.073
+Salgyo Dogri	31.686	78.441
+Salgyodogri	31.686	78.440
+Salla	31.001	78.026
+Salra	31.064	78.021
+Sami	31.055	78.043
+Sandra	31.006	78.027
+Sangla	31.426	78.264
+Sangla Kanda	31.398	78.234
+Sanglampokshid	31.426	78.166
+Sangu	31.518	78.010
+Sankri	31.078	78.184
+Sannanadi	31.867	78.174
+Sapni	31.484	78.166
+Sapulz Gad	31.443	78.211
+Sarangchu	31.311	78.147
+Sarangchu pass	31.419	78.099
+Sarbasa	31.321	78.123
+Sarung	31.647	78.038
+Satale	31.552	78.248
+Satta	31.150	78.105
+Satu Gad	31.326	78.038
+Saturang	31.388	78.357
+Saturang	31.433	78.235
+Saturi	31.117	78.208
+Sauni	31.122	78.227
+Seema	31.117	78.350
+Selti	31.660	78.011
+Seranche Nala	31.293	78.132
+Sering Thanga	31.660	78.363
+Seringche	31.417	78.299
+Sewa	31.174	78.075
+Shagondin	31.424	78.156
+Shaimbar Dogri	31.593	78.310
+Shaimbardogri	31.591	78.308
+Shalkar	31.996	78.571
+Shanabra	31.418	78.133
+Shangjdor Dogri	31.660	78.254
+Shango	31.587	78.042
+Shankvi Khad	31.548	78.483
+Shaona Thach	31.337	78.354
+Shaone Gad	31.368	78.383
+Sharangchu Pass	31.413	78.092
+Sharbo	31.536	78.276
+Sharnkiz Peak	31.427	78.135
+Shaung	31.445	78.199
+Shibru Shayang	31.627	78.242
+Shilling	31.600	78.448
+Shimdang Pass	31.502	78.721
+Shinga Ghati	31.281	78.316
+Shingaghati Pass	31.279	78.334
+Shinka pass	31.288	78.299
+Shipki La	31.817	78.750
+Shirmoling Dogri	31.585	78.346
+Shiyandain Dogri	31.650	78.275
+Shoang	31.445	78.206
+Sholtu	31.513	78.101
+Shongthang Dogri	31.523	78.267
+Shongthangdogri	31.522	78.267
+Shongtong	31.521	78.271
+Shurmanang Rang	31.686	78.384
+Shusarang	31.402	78.146
+Shyang Khad	31.512	78.271
+Shyaso	31.726	78.514
+Sibgyi	31.811	78.744
+Sigoni Gad	31.340	78.020
+Sil Nala	31.277	78.161
+Singan	31.360	78.306
+Singan Gad	31.412	78.293
+Singe Kang	31.936	78.446
+Singra	31.300	78.354
+Sirga	31.085	78.211
+Sisara Nala	31.258	78.118
+Sitling	31.496	78.116
+Sitling Khad	31.514	78.114
+Skamo Dogri	31.544	78.128
+Skiba	31.580	78.380
+Skurain Dogri	31.622	78.336
+Slananadang	31.452	78.229
+Sluthoru	31.378	78.058
+Solarang Pass	31.486	78.725
+Sopona	31.990	78.302
+Spillow	31.658	78.442
+Spilo	31.661	78.443
+Spiti River	31.805	78.642
+Subaib	31.497	78.235
+Subalchoda Gad	31.449	78.163
+Suchangaon	31.062	78.120
+Suki	31.003	78.701
+Suktang	31.471	78.169
+Sunagar	31.016	78.712
+Sunana	31.081	78.125
+Sunkundi	31.110	78.216
+Sunnam	31.758	78.469
+Supa Dhank	31.298	78.093
+Surcho	31.595	78.058
+Suriwan	31.288	78.191
+Susing Thach	31.873	78.288
+Sutlej River	31.630	78.190
+Swargarohini	31.100	78.512
+Swargarohini II	31.101	78.506
+Swargarohini III	31.102	78.501
+Syuratharang	31.556	78.099
+Tabang Dogri	31.694	78.434
+Tagan Khai	31.266	78.051
+Tagankhai Danda	31.264	78.058
+Tagla Khad	31.667	78.477
+Tagnu	31.312	78.000
+Tahsil	31.530	78.254
+Tahsil	31.602	78.445
+Tai	31.673	78.315
+Taiti Garang	31.657	78.384
+Taiti Garang	31.717	78.263
+Takariyaden	31.554	78.241
+Takariyanden Dogri	31.558	78.263
+Takariyandendogri	31.558	78.263
+Taksho Dongri	31.432	78.277
+Talamrang	31.882	78.466
+Taledogri	31.550	78.256
+Taluka	31.078	78.246
+Tam (Yuling)	31.783	78.440
+Tangal	31.495	78.261
+Tangan Gad	31.258	78.091
+Tangling	31.529	78.285
+Tangling Khad	31.529	78.292
+Tangling PHC	31.528	78.283
+Tannam	31.772	78.448
+Tapri	31.517	78.097
+Taren Dogri	31.616	78.467
+Tashigang	31.840	78.697
+Tatkhwa	31.487	78.284
+Tauka Tok	31.135	78.262
+Tebong Thach	31.783	78.150
+Telangi	31.557	78.272
+Tellangi	31.559	78.269
+Temgarang Dogri	31.417	78.302
+Temgarang Gad	31.414	78.296
+Tenaura	31.859	78.452
+Tepha	31.557	78.234
+Teri	31.319	78.042
+Thabarban Tiba	31.325	78.300
+Thachao	31.473	78.221
+Thanga Thach	31.075	78.459
+Thangi	31.556	78.481
+Thangsari	31.810	78.412
+Thatherang	31.636	78.076
+Themso	31.729	78.410
+Therngarang	31.415	78.291
+Thikru	31.508	78.117
+Thingri	31.643	78.018
+Thokru	31.510	78.127
+Thopan Dogri	31.608	78.324
+Thopandongri	31.607	78.324
+Thowaring	31.605	78.455
+Thuti	31.577	78.228
+Tibet viewpoint	31.832	78.652
+Tichudan	31.510	78.050
+Tiling	31.987	78.076
+Tiltekhono Dani	31.362	78.448
+Tirung	31.575	78.444
+Tirung Khad	31.580	78.443
+Tisar	31.283	78.005
+Tishmukh	31.626	78.483
+Tiya	31.737	78.040
+Tiyuru Khad	31.514	78.123
+Todnam	31.995	78.077
+Toktu	31.669	78.316
+Tulta Thatana	31.341	78.445
+Turtong Dogri	31.653	78.376
+Turtongdogri	31.653	78.375
+Tyudang	31.536	78.076
+Uduknal	31.307	78.094
+Ukhyang Santang Dogri	31.575	78.347
+Ulsi Shikhar	31.410	78.108
+Unalang Gad	31.449	78.163
+Unauni	31.113	78.175
+Upper Tashigang	31.843	78.679
+Urak Nala	31.293	78.083
+Urang La	31.632	78.338
+Urni	31.530	78.130
+Varastang	31.494	78.191
+Venitok	31.018	78.057
+View of wooden houses in Pangi	31.555	78.272
+Walang	31.534	78.155
+Wangar Gad	31.545	78.012
+Wangtu	31.548	78.005
+Wantong	31.658	78.183
+Wari Khad	31.749	78.239
+Yaichiku	31.637	78.313
+Yakoma	31.956	78.456
+Yalchiku	31.637	78.313
+Yalionke	31.266	78.093
+Yamnotri	31.014	78.397
+Yanborang	31.576	78.015
+Yangpa	31.607	78.036
+Yangpe	31.614	78.033
+Yar Pabang	31.351	78.182
+Yotarang	31.581	78.034
+Yotrang	31.583	78.031
+Yuchpabang	31.335	78.448
+Yuehpabang	31.288	78.400
+Yula	31.547	78.137
+Yula Miru	31.550	78.150
+Yuling Dogri	31.668	78.372
+Yulingdogri	31.667	78.371
+Yuwarangi	31.536	78.270
+Zabar Dogri	31.586	78.451
+Zolang Nagne	31.355	78.197
+Zoundru Gad	31.334	78.442
+pass	31.009	78.494
+prayer wheel	31.877	78.630
+tale Dogri	31.550	78.256

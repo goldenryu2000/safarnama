@@ -1,0 +1,709 @@
+ACHRA BEACH	16.178	73.442
+AMBA VELLEY	16.970	73.797
+Aainmala	16.303	73.747
+Aaintalwadi	16.272	73.753
+Achra	16.192	73.445
+Achra	16.225	73.452
+Achra River	16.199	73.433
+Adarshnagar	16.278	73.712
+Adavali	16.923	73.605
+Adivra	16.718	73.351
+Agarwadi	16.311	73.604
+Ainwadi	16.902	73.861
+Akashwani Karmachari Vasahat	16.990	73.317
+Akurle	16.965	73.999
+Alavli	16.688	73.412
+Altur	16.981	73.891
+Amba	16.971	73.798
+Ambados	16.093	73.540
+Ambarde	16.867	73.954
+Ambewadi	16.840	73.942
+Ambolgad	16.642	73.328
+Anandvhal	16.056	73.512
+Anandwadi	16.320	73.721
+Anaskura	16.782	73.811
+Andur	16.626	73.933
+Anganewadi	16.143	73.521
+Anjanari Ghat	16.955	73.507
+Anturli Tambale	16.169	73.986
+Anuskura	16.782	73.810
+Aptal	16.504	73.983
+Argaon	16.784	73.659
+Arul	16.884	73.954
+Asugwadi	16.238	73.694
+Avalegaon	16.114	73.757
+Awatwadi	16.137	73.564
+Badewadi	16.242	73.680
+Badewadi	16.798	73.803
+Bagalwadi	16.236	73.975
+Bagavewadi	16.296	73.750
+Bajar-Bhogaon	16.758	73.984
+Bandhakiwadi	16.261	73.617
+Bandrewadi	16.761	73.938
+Banekarwadi	16.936	73.903
+Bank Colony	16.282	73.704
+Barki	16.779	73.844
+Basarewadi	16.941	73.921
+Bavda	16.544	73.829
+Bazarpeth SHala	16.264	73.702
+Belkar	16.966	73.630
+Berdewadi	16.851	73.669
+Bhadewadi	16.316	73.628
+Bhadkamba	16.982	73.697
+Bhadrakali Temple	16.125	73.944
+Bhairavwadi	16.867	73.728
+Bhakarwadi	16.253	73.751
+Bhambar	16.349	73.895
+Bhambed	16.828	73.641
+Bhandariwadi	16.012	73.608
+Bhandarwadi	16.856	73.839
+Bhatadewadi	16.957	73.396
+Bhathtalee	16.884	73.807
+Bhatwadi	16.118	73.880
+Bhatwadi	16.289	73.748
+Bhatwadi Varchi	16.401	73.884
+Bhatye	16.973	73.299
+Bhavewadi	16.233	73.624
+Bhembrewadi	16.873	73.808
+Bhirvada	16.294	73.829
+Bhitamwadi	16.605	73.990
+Bhogalewadi	16.140	73.533
+Bhogalewadi	16.283	73.653
+Bhogalewadi	16.326	73.628
+Bhogaon	16.761	73.985
+Bhonsalewadi	16.940	73.908
+Bhonslewadi	16.871	73.904
+Bhui Bavada	16.567	73.795
+Bhujangpatil	16.485	73.990
+Bhun	16.720	73.471
+Bhutalwadi	16.531	73.924
+Bidayewadi	16.271	73.703
+Bilvas	16.128	73.524
+Blackboard tree;Meditation Tree	16.723	73.606
+Borabet	16.521	73.899
+Borichiwadi	16.314	73.735
+Borkarwadi	16.140	73.578
+Bouddhwadi	16.234	73.612
+Boudhawadi	16.268	73.699
+Boudhawadi	16.273	73.640
+Boudhawadi	16.307	73.736
+Boudhawadi	16.312	73.601
+Boudhawadi-1	16.295	73.712
+Boudhawadi-2	16.297	73.708
+Boudhwadi	16.138	73.580
+Boudhwadi	16.242	73.629
+Bramhanwadi	16.248	73.720
+Bramhanwadi	16.286	73.652
+Buddhawadi	16.865	73.696
+Buwachiwadi	16.541	73.870
+Chafekhol	16.126	73.566
+Chafewadi	16.471	73.975
+Chalanwadi	16.968	73.776
+Chalkewadi	16.875	73.624
+Chambarwadi	16.090	73.581
+Chandar	16.144	73.493
+Chanderai	16.954	73.425
+Chandoli	16.961	73.845
+Chaoka	16.058	73.554
+Chaphewadi	16.703	73.890
+Chariwadi	16.061	73.608
+Charmkarwadi	16.277	73.640
+Charwadi	16.245	73.728
+Chaudharwadi	16.591	73.974
+Chaugulewadi	16.781	73.804
+Chaugulewadi	16.953	73.979
+Chaugulewadi	16.966	73.893
+Chauke	16.059	73.545
+Chavanawadi	16.777	73.992
+Chavanwadi	16.142	73.572
+Chavanwadi	16.458	73.938
+Chawanwadi	16.093	73.605
+Chikalwadi	16.844	73.836
+Chinchalwadi	16.251	73.767
+Chipi	16.005	73.504
+Chowake	16.500	73.922
+Dabhole	16.970	73.634
+Dajipur	16.383	73.863
+Dalaviwadi	16.264	73.704
+Dautwadi	16.395	73.940
+Deoulwadi	16.236	73.714
+Desaiwadi	16.274	73.678
+Desalwadi	16.272	73.630
+Deulwada	16.162	73.524
+Deulwadi	16.099	73.583
+Deulwadi	16.298	73.678
+Devarai	16.138	73.953
+Devgad	16.377	73.380
+Devgarh River	16.393	73.371
+Devla	16.984	73.583
+Devulwadi	16.977	73.892
+Dewoolwadi	16.092	73.614
+Dewoolwadi	16.235	73.609
+Dhabalwadi	16.297	73.665
+Dhamapur	16.030	73.593
+Dhanagarwada	16.788	73.857
+Dhangarwad	16.851	73.971
+Dhangarwadi	16.093	73.596
+Dhangarwadi	16.233	73.633
+Dhangarwadi	16.298	73.656
+Dhangarwadi	16.880	73.860
+Dhangarwadi	16.916	73.859
+Dhangarwadi	16.929	73.891
+Dhangarwadi	16.957	73.792
+Dhangrwadi	16.263	73.699
+Dharmshala	16.372	73.387
+Dhavanwadi	16.299	73.745
+Dhawalewadi	16.099	73.601
+Dhokewadi	16.959	73.780
+Dhongarwada	16.335	73.859
+Dhopeshwar Dhangarwadi	16.915	73.842
+Dhumalwadi	16.474	73.970
+Dhundwade	16.583	73.960
+Digas	16.413	73.895
+Digewadi	16.429	73.964
+Digvala	16.228	73.836
+Dikwal	16.125	73.608
+Dobkarwadi	16.277	73.602
+Dongarewadi	16.276	73.709
+Dongarewadi	16.278	73.753
+Dongarewadi	16.419	73.779
+Dongarewadi	16.716	73.366
+Dudhamwadi	16.421	73.779
+Dukanvadi	16.039	73.908
+Durgamandwadi	16.452	73.982
+Durgawadi	16.020	73.657
+Ejiwade	16.385	73.929
+Falasewadi	16.261	73.663
+Foujdarwadi	16.244	73.724
+Foujdarwadi	16.271	73.677
+Foujdarwadi	16.313	73.740
+GHaulwadi	16.769	73.913
+Gad River	16.143	73.464
+Gadesakhalwadi	16.232	73.748
+Gadigondwadi	16.952	73.866
+Gaganbavda	16.544	73.828
+Gahulwadi	16.074	73.970
+Ganesh Temple	16.109	73.939
+Ganeshgule	16.863	73.296
+Ganpatichiwadi	16.297	73.707
+Gaonkarwadi	16.094	73.618
+Gaonkarwadi	16.288	73.744
+Gaonkawadi	16.116	73.566
+Gaonthanwadi	16.293	73.712
+Gaonthanwadi	16.312	73.768
+Gaothanwadi	16.240	73.708
+Gaothanwadi	16.281	73.655
+Gaothanwadi	16.295	73.686
+Gaothanwadi	16.314	73.632
+Garivade	16.526	73.924
+Gateway of Ratnagiri	16.989	73.285
+Gavadi	16.832	73.741
+Gavalewadi	16.799	73.783
+Gavashi	16.603	73.983
+Gavthanwadi	16.133	73.580
+Gawadewadi	16.281	73.700
+Gelewade	16.853	73.802
+Ghadiwadi	16.270	73.674
+Ghadiwadi	16.319	73.606
+Ghadiwadi-Patadewadi	16.282	73.601
+Ghadwadi	16.325	73.724
+Ghanegadwadi	16.427	73.781
+Ghartanwadi	16.285	73.717
+Gholsavde	16.956	73.833
+Ghotvade	16.781	73.999
+Ghumade	16.070	73.495
+Golap	16.887	73.317
+Golwan	16.137	73.585
+Gosaviwadi	16.265	73.704
+Gosaviwadi	16.863	73.715
+Gosawiwadi	16.121	73.567
+Gothos	16.041	73.828
+Gujarwadi Kalakewadi	16.863	73.936
+Guravwadi	16.243	73.725
+Guravwadi	16.277	73.706
+Guravwadi	16.849	73.840
+Hadi	16.141	73.475
+Haral	16.705	73.720
+Harapavade	16.634	73.998
+Hardi	16.665	73.518
+Harijan Wadi	16.123	73.614
+Harijanwada	16.456	73.984
+Harijanwadi	16.104	73.588
+Harijanwadi	16.984	73.891
+Hassane	16.350	73.862
+Hatankarwadi	16.329	73.657
+Helesakhalwadi	16.241	73.762
+Helewadi	16.229	73.969
+Helewadi	16.421	73.776
+Hindale	16.274	73.441
+Holiwadi	16.235	73.611
+Humbarnewadi	16.291	73.647
+Humbavli	16.962	73.817
+Indulkarwadi	16.108	73.569
+Jadhavwadi	16.119	73.566
+Jainbavda	16.181	73.862
+Jaitapur	16.630	73.370
+Jaitapur	16.646	73.524
+Jakat Naka	16.004	73.655
+Jamadarwadi	16.902	73.914
+Jambhalewadi	16.872	73.918
+Jambhavade	16.200	73.843
+Jambulnewadi	16.556	73.846
+Jamsande	16.378	73.405
+Jangatvadi	16.967	73.583
+Jatharwadi	16.934	73.911
+Jathavwadi	16.861	73.904
+Javlekar Titha	16.945	73.860
+Jhimanwadi	16.079	73.963
+Jitarewadi	16.169	73.973
+Jondhalewadi	16.440	73.973
+Juni Phoujdarwadi	16.300	73.684
+Juviwadi	16.239	73.661
+Kadave	16.946	73.922
+Kadewadi	16.876	73.942
+Kadgaon	16.192	73.977
+Kajirda	16.682	73.820
+Kajvi River	16.983	73.295
+Kalankre Wadi	16.958	73.896
+Kalasuli	16.198	73.774
+Kaleshwarnagar	16.274	73.706
+Kalkewadi	16.844	73.927
+Kalse	16.021	73.609
+Kambalewadi	16.266	73.751
+Kandalgaon	16.508	73.917
+Kankauli	16.266	73.712
+Kankavali	16.266	73.710
+Kankharewadi	16.279	73.622
+Kansarde Dhangarwadi	16.941	73.864
+Kante	16.799	73.862
+Karak	16.716	73.746
+Karangule	16.962	73.894
+Karanjelwadi	16.712	73.698
+Karanjphan	16.779	73.901
+Karanjphen	16.780	73.900
+Kariwade	16.418	73.928
+Karle	16.863	73.650
+Karle	16.977	73.308
+Karul	16.342	73.745
+Karul	16.509	73.810
+Kasal	16.155	73.682
+Kasalkarwadi	16.258	73.745
+Kasarda	16.431	73.688
+Kasarwadi	16.256	73.644
+Katale Wadi	16.767	73.949
+Katali	16.540	73.863
+Katalsada Plateau	16.034	73.584
+Katta	16.087	73.621
+Katvad	16.067	73.513
+Kavurwadi	16.743	73.976
+Kawalewadi	16.267	73.759
+Kerle	16.968	73.827
+Kesarkarwadi	16.822	73.755
+Khadakwadi	16.270	73.764
+Khakurla	16.625	73.904
+Khalachi Hulewadi	16.292	73.750
+Khalachi Kumbharwadi	16.268	73.689
+Khalachiwadi	16.249	73.689
+Khalantarwadi	16.317	73.703
+Khalchi Gawadewadi	16.139	73.593
+Khalchi Patelwadi	16.291	73.742
+Khandalgaon	16.123	73.486
+Khandarewadi	16.317	73.671
+Khanjanwadi	16.156	73.488
+Khanolkarwadi	16.257	73.702
+Khapanewadi	16.730	73.919
+Khararwadi	16.047	73.632
+Kharepatan	16.558	73.619
+Khedekarwadi	16.298	73.759
+Khedshi	16.997	73.357
+Kherivade	16.571	73.952
+Khervand	16.154	73.541
+Kherwase	16.885	73.597
+Khokurle	16.624	73.906
+Khongewadi	16.956	73.969
+Khorninco	16.868	73.731
+Khorninko Waterfall	16.868	73.729
+Khotwadi	16.301	73.678
+Khrichanwadi	16.255	73.683
+Khumbarmath	16.059	73.500
+Kirve	16.689	73.995
+Kisarul	16.736	73.964
+Kokesra	16.476	73.732
+Kolamb	16.076	73.468
+Kolamb	16.657	73.813
+Kolsundewadi	16.253	73.683
+Kondawadi	16.246	73.627
+Kondya	16.583	73.567
+Konoli	16.560	73.952
+Kont	16.858	73.453
+Konvali	16.296	73.970
+Koparde	16.921	73.946
+Kormalawadi	16.251	73.662
+Kostiali	16.266	73.699
+Kostiwadi	16.269	73.678
+Kothiwada	16.071	73.970
+Kotoli	16.991	73.964
+Kudal	16.009	73.687
+Kulvadi	16.811	73.494
+Kumbhadeviwadi	16.143	73.590
+Kumbhargali	16.244	73.730
+Kumbhargalu	16.241	73.677
+Kumbharwadi	16.289	73.695
+Kumbharwadi	16.305	73.762
+Kumbharwadi	16.543	73.642
+Kumbhavde	16.794	73.777
+Kundanwadi	16.068	73.923
+Kundewadi	16.310	73.698
+Kunkavale	16.088	73.581
+Kunkeshwar	16.335	73.392
+Kurli	16.439	73.826
+Kusbe	16.157	73.746
+Kuwarbav	16.994	73.356
+Ladwadi	16.274	73.638
+Ladwadi	16.329	73.633
+Lahan Nivade	16.677	73.972
+Lakhamapur	16.528	73.867
+Lalwadi	16.935	73.932
+Lanja	16.859	73.549
+Lanjewadi	16.263	73.692
+Lawhala	16.957	73.856
+Lolane	16.974	73.877
+Ludkakewadi	16.105	73.598
+Madban	16.580	73.349
+Madhali Wadi	16.122	73.613
+Madhaliwadi	16.117	73.566
+Madhaliwadi	16.246	73.726
+Madhaliwadi	16.265	73.652
+Madhaliwadi	16.326	73.722
+Madhaliwadi	16.955	73.904
+Madhliwadi	16.092	73.608
+Magarwadi	16.277	73.633
+Magvane	16.161	73.504
+Mahajaninagar	16.274	73.709
+Mahalunge	16.431	73.560
+Mahan Bhatale	16.251	73.730
+Mahanwadi	16.106	73.512
+Mahsurli	16.585	73.976
+Mainkarwadi	16.307	73.729
+Majgaonkarwadi	16.295	73.763
+Malapude	16.768	73.956
+Malapwadi	16.504	73.970
+Malayewadi	16.310	73.766
+Malewadi	16.854	73.915
+Malgaon	16.127	73.547
+Maliwadi	16.238	73.664
+Malkapur	16.918	73.933
+Malkewadi	16.025	73.601
+Malvan	16.061	73.467
+Malwadi	16.144	73.562
+Man	16.898	73.901
+Manbet	16.478	73.916
+Mandarewadi	16.379	73.925
+Mandukali	16.638	73.948
+Mangarwadi	16.242	73.719
+Mangarwadi	16.285	73.635
+Manjare	16.831	73.815
+Manjarekarwadi	16.274	73.606
+Manoli	16.958	73.801
+Marale	16.784	73.872
+Margewadi	16.658	73.959
+Masura	16.167	73.500
+Masure	16.171	73.502
+Masurkarwadi	16.276	73.607
+Mathgaon	16.127	73.989
+Mervi	16.831	73.313
+Mestri Wadi	16.128	73.617
+Mhasavade	16.881	73.897
+Mithbaon	16.295	73.431
+Mithbav Town	16.289	73.431
+Mogarnaewadi	16.060	73.591
+Molawade	16.908	73.975
+Mond	16.418	73.459
+Morewadi	16.946	73.927
+Moryewadi	16.293	73.757
+Mosum	16.792	73.840
+Muchkundi River	16.807	73.316
+Mugudewadi	16.739	73.957
+Mukarwadi	16.302	73.707
+Munage	16.239	73.423
+Mur	16.677	73.777
+Muredonari	16.286	73.623
+Musalman wadi	16.785	73.796
+Musalmanwadi	16.955	73.784
+Muslimwadi	16.270	73.698
+Muslimwadi	16.315	73.725
+NH17 Vagda	16.235	73.707
+Nachane	16.984	73.339
+Nachanekarwadi	16.422	73.782
+Nadgive	16.529	73.644
+Nadkarni Nagar	16.263	73.704
+Nagindewadi	16.091	73.600
+Nagzar	16.093	73.577
+Naikwada	16.163	73.944
+Namaswadi	16.243	73.713
+Nana Patil Wadi	16.464	73.981
+Nanachewadi	16.282	73.748
+Nandrukh	16.080	73.539
+Naraliwadi	16.243	73.723
+Nardave	16.203	73.873
+Narkarwadi	16.316	73.756
+Narveli	16.537	73.855
+Nate	16.634	73.362
+Navpatwadi	16.143	73.567
+Nawalaichiwadi	16.820	73.794
+Nemanwadi	16.417	73.777
+Nerake Bridge	16.688	73.552
+Nerala	16.640	73.772
+Nerle	16.990	73.995
+Nerur	16.022	73.619
+New Karanje	16.385	73.943
+Nhavewadi	16.771	73.796
+Nhive	16.081	73.480
+Nikamwadi	16.140	73.564
+Nile	16.947	73.897
+Nivade	16.674	73.967
+Nivade	16.785	73.980
+Nivdekarwadi	16.888	73.595
+Olavan	16.393	73.865
+Oni	16.727	73.581
+Oros	16.116	73.708
+Osargaon	16.191	73.701
+Otav	16.351	73.667
+Ozar	16.102	73.467
+Paawas	16.875	73.322
+Pachal	16.707	73.731
+Padali	16.415	73.972
+Padasali	16.468	73.947
+Padasali	16.699	73.850
+Padel Canteen	16.471	73.392
+Padsali	16.699	73.850
+Padwalwadi	16.642	73.945
+Pal	16.775	73.897
+Pali	16.990	73.482
+Pandharpani	16.878	73.849
+Pannudre	16.877	73.910
+Panvas	16.867	73.327
+Parabwadi	16.253	73.738
+Parabwadi	16.264	73.679
+Parabwadi	16.284	73.603
+Parabwadi	16.299	73.676
+Parabwadi	16.317	73.603
+Parad	16.040	73.622
+Parivne	16.844	73.806
+Parle	16.899	73.909
+Parle Ninai	16.998	73.872
+Patedewadi	16.294	73.743
+Patelwadi	16.296	73.691
+Patewadi	16.850	73.904
+Patewadi	16.907	73.883
+Patgaon	16.126	73.944
+Patilwadi	16.553	73.945
+Patilwadi	16.615	73.986
+Patilwadi	16.821	73.760
+Patilwadi	16.956	73.927
+Patilwadi	16.982	73.964
+Patpanhala	16.755	73.958
+Pawarwadi	16.083	73.580
+Pawarwadi	16.252	73.744
+Pawdai Dharmodawadi	16.950	73.968
+Payarwadi	16.930	73.907
+Pendakhale	16.769	73.931
+Pendur	16.055	73.616
+Perid	16.931	73.939
+Pethkilla	16.995	73.278
+Petroglyphs Rundhe	16.737	73.373
+Phonda	16.380	73.811
+Phondaghat	16.374	73.792
+Pimpalwadi	16.254	73.727
+Pimpalwadi	16.312	73.720
+Pimplewadi	16.768	73.927
+Pisatri	16.726	73.931
+Poip	16.173	73.589
+Pokharan	16.175	73.767
+Pombhurla	16.517	73.552
+Pomendi	16.976	73.366
+Porle	16.752	73.975
+Powarwadi	16.990	73.873
+Prabhanwalli	16.868	73.695
+Prabhanwalli	16.912	73.720
+Prabhanwalli Top	16.916	73.722
+Punarvasan Vasahat 1	16.986	73.870
+Pural	16.444	73.385
+Purangad	16.814	73.320
+Purnagad	16.814	73.322
+Pusarle	16.994	73.884
+Radhanagri	16.411	73.996
+Raipatan	16.709	73.702
+Rajanvadi	16.623	73.912
+Rajapur	16.653	73.515
+Rajapur River	16.623	73.351
+Ramgarh	16.240	73.613
+Ranganai Temple	16.079	73.845
+Ranoshewadi	16.438	73.959
+Rantale	16.654	73.503
+Ratnagiri	16.993	73.295
+Rautwadi	16.425	73.953
+Raypatan	16.708	73.705
+Revandi	16.090	73.468
+Revyachiwad	16.553	73.874
+Rohidasnagar	16.309	73.765
+Runwadi	16.316	73.615
+Rupnewadi	16.595	73.883
+Saddle View Point	16.992	73.781
+Sadewadi	16.234	73.605
+Sadure	16.465	73.822
+Sagwe	16.517	73.379
+Sakhalwadi	16.286	73.732
+Sakhari	16.687	73.988
+Sakirde	16.036	73.922
+Sakpalwadi	16.424	73.782
+Salkumbhawadi	16.097	73.598
+Salvan	16.672	73.973
+Sambu	16.917	73.965
+Samisakal	16.082	73.934
+Sanchani Nagar	16.267	73.704
+Sangashi	16.558	73.867
+Sangavekarwadi	16.295	73.761
+Sangulwadi	16.475	73.782
+Sankpalwadi	16.704	73.880
+Santu Patilwadi	16.460	73.980
+Saote	16.920	73.996
+Sarambal	16.035	73.637
+Sarejkot	16.084	73.465
+Satamwadi	16.270	73.628
+Satavali	16.762	73.455
+Sathamwadi	16.283	73.722
+Satvasewadi	16.232	73.753
+Satvasewadi	16.312	73.760
+Saundal	16.696	73.637
+Savarde	16.263	73.988
+Savatkada Waterfall Base	16.763	73.553
+Savatkada Waterfall Upper View	16.763	73.553
+Savatkada Waterfall Way To Base	16.763	73.552
+Sawantwadi	16.246	73.724
+Sawantwadi	16.266	73.675
+Sawantwadi	16.302	73.692
+Sawatkada Main Top	16.763	73.552
+Shahuwadi	16.905	73.948
+Shedekarwadi	16.739	73.537
+Shelap	16.359	73.910
+Shelarwadi	16.932	73.915
+Sheloshi	16.565	73.943
+Shelti	16.120	73.467
+Shemadranewadi	16.109	73.483
+Shikshak Colony	16.278	73.707
+Shindewadi	16.959	73.929
+Shirala	16.464	73.862
+Shirale tarf Malkapur	16.866	73.938
+Shiravli	16.771	73.596
+Shirgaon	16.376	73.575
+Shirgaon	16.928	73.973
+Shivadav	16.163	73.953
+Shivane Khurd	16.603	73.457
+Shivapur	16.069	73.979
+Siddharth Colony	16.265	73.698
+Solgav	16.682	73.443
+Sonarwadi	16.092	73.619
+Sonarwadi	16.723	73.930
+Sonarwadi	16.987	73.959
+Soshtewadi	16.804	73.808
+Sukachiwadi	16.130	73.977
+Sukal Matha Dhangarwada	16.857	73.883
+Sukhevadi	16.125	73.864
+Sukhyachiwadi	16.143	73.973
+Sunset Point Kasheli Staircase To Sea Level	16.727	73.310
+Sunset Point Upper View	16.727	73.310
+Sutarwadi	16.065	73.980
+Sutarwadi	16.264	73.697
+Sutarwadi	16.282	73.640
+Sutarwadi	16.876	73.903
+Sutarwadi	16.950	73.911
+Swami Samarth Nagar	16.262	73.705
+Swaroop Shrusti Nagar	16.845	73.321
+Talawade	16.971	73.810
+Talekholwadi	16.286	73.692
+Talera	16.426	73.558
+Talera	16.438	73.666
+Talewadi	16.230	73.759
+Talewadi	16.299	73.602
+Talewadi	16.311	73.642
+Talgaon	16.083	73.666
+Talgaon	16.480	73.979
+Tamanwadi	16.952	73.918
+Tambalwadi	16.274	73.669
+Tambalwadi	16.310	73.735
+Tambalwadi	16.313	73.604
+Tambalwadi	16.766	73.583
+Tanbale	16.162	73.991
+Tarkarli	16.007	73.492
+Tavatewadi	16.295	73.748
+Teliwadi	16.086	73.610
+Teliwadi	16.271	73.673
+Tembwadi	16.094	73.581
+Tembwadi	16.237	73.709
+Tembwadi	16.268	73.672
+Tembwadi	16.271	73.707
+Tergalwadi	16.033	73.944
+Thakarwadi	16.260	73.702
+Tike	16.963	73.411
+Tiraoda	16.555	73.779
+Tisangi	16.682	73.980
+Tonda	16.935	73.377
+Tondavali-Talashil Beach	16.120	73.457
+Tondavlai	16.130	73.458
+Turkawadi	16.983	73.970
+Uchat	16.907	73.925
+Ukoli	16.890	73.948
+Upavde	16.031	73.922
+Vadachapat	16.158	73.567
+Vagda	16.241	73.709
+Vaghotan River	16.557	73.341
+Vaibhavwadi	16.499	73.744
+Vaingavadewadi	16.308	73.718
+Vaked	16.785	73.577
+Valaval	16.004	73.613
+Valur	16.945	73.879
+Vanked	16.785	73.579
+Vanyachiwadi	16.150	73.965
+Varachi Kumbharwadi	16.271	73.693
+Varachi Patelwadi	16.295	73.745
+Varachichawadi	16.217	73.468
+Varachiwadi	16.249	73.703
+Varachiwadi	16.315	73.745
+Varchi Guramwad	16.087	73.603
+Varchi Hulewadi	16.293	73.756
+Vasoli	16.051	73.925
+Vatul	16.750	73.604
+Vatul Ghat	16.803	73.562
+Vayagani	16.168	73.474
+Vayangawade	16.141	73.621
+Verul Ghat	16.918	73.529
+Vhavatwadi	16.275	73.758
+Vijayadurg	16.555	73.335
+Vijaydurg	16.551	73.337
+Virwadi	16.946	73.906
+Vishalgad	16.906	73.744
+Vishalgarh	16.908	73.744
+Wadachapat	16.156	73.568
+Wadapeth	16.718	73.349
+Wadatar	16.407	73.404
+Wakadwadi	16.284	73.709
+Wakoli	16.982	73.864
+Wanipeth	16.961	73.928
+Waniwadi	16.860	73.966
+Warchawadi	16.107	73.566
+Warchi Gawadewadi	16.138	73.596
+Warchi Wadi	16.115	73.614
+Washi	16.723	73.884
+Waterfall Entrance	16.720	73.789
+Watul	16.746	73.603
+Wayangani	16.946	73.290
+Wayari	16.046	73.478
+Werul Ghat	16.918	73.528
+Winjolewadi	16.152	73.961
+Yalvan Jaugai	16.866	73.834
+Yashwantwadi	16.264	73.628
+Yelur	16.926	73.924
+Yelvan	16.854	73.822
+Yelwadi	16.796	73.891
+Yelwan	16.865	73.834

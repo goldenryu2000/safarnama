@@ -1,0 +1,104 @@
+Aberdeen	11.668	92.740
+Alexandra Island	11.579	92.609
+Alipur	11.733	92.683
+Atlanta Point	11.674	92.745
+Austinabad	11.633	92.750
+Bada Balu beach	11.512	92.680
+Bajajag	11.717	92.667
+Bamboo Flat	11.713	92.716
+Beadonabad	11.583	92.733
+Belle Island	11.569	92.566
+Bhathu Basti	11.621	92.709
+Bindraban	11.717	92.667
+Birchganj	11.617	92.750
+Boat Island	11.530	92.558
+Brichgunj	11.612	92.745
+Brigade Creek	11.700	92.717
+Brookesabad	11.617	92.750
+Bumlitan	11.617	92.700
+Bumlitan Creek	11.633	92.700
+Calicut	11.600	92.734
+Cape Barwell	11.833	92.533
+Chatham Island	11.688	92.724
+Chester Island	11.583	92.578
+Chouldari	11.639	92.657
+Chouldhari	11.631	92.666
+Clyde Island	11.913	92.597
+Constance Island	11.517	92.272
+Defence Island	11.950	92.617
+Dolyganj	11.633	92.633
+Emrald viewpoint	11.721	92.734
+Ferrargunj	11.720	92.655
+Garacharma	11.613	92.705
+Garacherama	11.607	92.701
+Goplakabang	11.767	92.717
+Grub Island	11.589	92.593
+Habdipur	11.650	92.653
+Haddo	11.681	92.721
+Hastmatabad	11.600	92.633
+Herberiabad	11.717	92.617
+Herbertabad	11.717	92.617
+Hobday Island	11.548	92.615
+Hobdaypur	11.650	92.650
+Homfrayganj	11.600	92.667
+Hope Town RV	11.706	92.736
+Janglighat	11.661	92.728
+Jirkatang Camp No. 7	11.836	92.654
+Joggers park	11.657	92.741
+Kyd Island	11.956	92.753
+Maimyo	11.600	92.633
+Malappuram	11.788	92.711
+Malay Tapu	11.529	92.604
+Manglutan	11.583	92.650
+Manjeri	11.583	92.667
+Mannar Ghat	11.767	92.707
+Manpur	11.683	92.617
+Mathoma Church Complex	11.665	92.733
+Mathura	11.717	92.683
+Mitha Khari	11.650	92.667
+Montgomery Island	11.948	92.567
+Mount Chattenton	11.764	92.573
+Mount Cholunga	11.793	92.645
+Mount Manipur	11.725	92.733
+Mt Harriet RV	11.714	92.729
+Munda Pahar viewpoint	11.480	92.711
+Namunaghar	11.650	92.683
+Nort bay viewpoint	11.720	92.734
+North Cinque Island	11.317	92.717
+North Sentinel Island	11.557	92.241
+Passage Island	11.181	92.677
+Petman Island	11.983	92.750
+Petrie Island	11.979	92.583
+Pluto Island	11.546	92.628
+Port Blair	11.665	92.739
+Protheroepur	11.617	92.717
+Prothrapur	11.617	92.726
+Rangachang	11.583	92.750
+Red Skin Island	11.553	92.592
+Ross Island	11.676	92.763
+Rutland Island	11.432	92.652
+Sandy Island	11.800	92.617
+Shadipur	11.659	92.744
+Shaitan Khari	11.700	92.700
+Shoal Bay 19	11.897	92.770
+Sippy Ghat	11.603	92.686
+Snake Island	11.633	92.783
+Snob Island	11.565	92.574
+South Andaman Island	11.834	92.654
+South Cinque Island	11.267	92.700
+Sri Krishna Priyam Dweep	11.953	92.725
+Stewartganj	11.717	92.717
+Stewartganj Creek	11.700	92.700
+Sunset Point	11.502	92.701
+Taj Resort Private Beach	11.983	92.955
+Tarmugli Island	11.583	92.550
+Taylerabad	11.600	92.700
+Taylorabad	11.603	92.691
+Tusnabad	11.673	92.645
+Tusonabad	11.683	92.633
+Veer Savarkar Prison Cell	11.674	92.748
+Viper Island	11.667	92.700
+Wandoor	11.589	92.615
+Wimberleyganj	11.736	92.707
+Wrightmyo	11.783	92.717
+sea turtle spotting place-snorkeling	11.979	92.957

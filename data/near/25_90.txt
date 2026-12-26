@@ -1,0 +1,136 @@
+Adugiri	25.434	90.211
+Agrophathal	25.756	90.903
+Asananggiri	25.620	90.282
+Baghamara	25.190	90.648
+Baghmara	25.193	90.646
+Bajengdoba	25.895	90.505
+Bangsi	25.803	90.740
+Bangsi	25.860	90.735
+Banskata	25.957	90.048
+Betagithim	25.256	90.490
+Bhubankura	25.173	90.297
+Bogadol	25.944	90.170
+Boldakgiri	25.827	90.131
+Burengapara	25.226	90.197
+Chenggalgiri	25.741	90.288
+Cheran	25.730	90.691
+Cherano	25.656	90.615
+Chibilbang	25.707	90.747
+Chibongbonggiri	25.678	90.197
+Chisimgiri	25.882	90.441
+Chokpot	25.323	90.422
+Chongphotgiri	25.305	90.200
+Churabudigiri	25.475	90.103
+Chutmang Agimpal	25.298	90.766
+Dabigiri	25.768	90.222
+Dadenggiri	25.762	90.220
+Dagal Apal	25.805	90.578
+Dainadubi	25.819	90.790
+Dainadubi	25.901	90.783
+Dalu	25.208	90.231
+Dalu	25.239	90.192
+Dalu	25.315	90.120
+Damara Patpara	25.939	90.787
+Dambo Rongjeng	25.651	90.799
+Dambu	25.664	90.842
+Dambu	25.715	90.814
+Damra	25.935	90.772
+Damring River	25.903	90.623
+Daram	25.861	90.596
+Darugiri	25.615	90.759
+Daskhin Majipara	25.153	90.571
+Demdema	25.836	90.058
+Dhamrai Rathayatra	25.918	90.211
+Dudhnai	25.983	90.782
+Emangre	25.333	90.571
+Fakirganj	25.953	90.072
+Gajni	25.242	90.046
+Gajni Obakask Kendro	25.245	90.043
+Gambegre	25.466	90.139
+Gandopar	25.621	90.053
+Garo Hills	25.500	90.333
+Garobadha	25.578	90.023
+Gasuapara	25.195	90.345
+Gasuapara	25.229	90.334
+Gazir Bhita	25.137	90.406
+Genapara	25.300	90.017
+Ghoshgaon	25.139	90.481
+Gobrakura	25.180	90.341
+Hodakona	25.947	90.560
+Jalwagiri	25.717	90.721
+Jinjiram River	25.887	90.011
+Jongohetpara	25.450	90.006
+Karukol	25.286	90.689
+Kashikhagra	25.981	90.558
+Khamari	25.941	90.669
+Khangrapara	25.993	90.448
+Khara Bagaribari	25.947	90.832
+Kharkutta	25.924	90.897
+Kherapara	25.340	90.190
+Kullagora	25.143	90.640
+Langdiangngan	25.281	90.992
+Lengura	25.144	90.787
+Manda	25.731	90.463
+Mangsang	25.677	90.873
+Matcha Nokpante	25.456	90.330
+Mellim	25.496	90.090
+Mendipathar	25.921	90.634
+Nakugaon	25.200	90.223
+Nasep pool	25.423	90.726
+Nengkhra	25.512	90.631
+Nengkhra Agalgiri	25.517	90.694
+Nidanpur	25.933	90.117
+Nokrek National Park	25.444	90.445
+Nongdaju	25.550	90.916
+Nongmen	25.345	90.903
+Nongwalbibra	25.467	90.700
+Nonshram	25.598	90.865
+Nunni Paragon	25.181	90.154
+Phulbari	25.888	90.023
+Rangberam	25.722	90.822
+Rangchikipgre	25.177	90.584
+Rangjoli	25.968	90.936
+Rangjuli	25.968	90.937
+Rembigiri	25.867	90.349
+Resubelpara	25.904	90.607
+Rewak	25.319	90.644
+Rewak Songmong	25.294	90.666
+Rimrangpara	25.332	90.283
+Ringkhap Songmong	25.297	90.443
+Romgiri	25.731	90.137
+Rongchugiri	25.692	90.145
+Rongjeng	25.611	90.869
+Rongmachokgiri	25.809	90.061
+Rongmara	25.199	90.776
+Rongra	25.194	90.783
+Rongra Asimgiri	25.394	90.431
+Rongram	25.598	90.252
+Rongrenggiri	25.531	90.571
+Rongrengiri	25.579	90.513
+Rongsanggiri	25.491	90.011
+Samanda	25.578	90.498
+Sangsik	25.526	90.865
+Selbalgiri	25.340	90.050
+Selsella	25.639	90.042
+Shibganj	25.121	90.666
+Sibbari	25.175	90.505
+Songsak	25.650	90.602
+South Salmara	25.905	90.018
+Suanggiri	25.510	90.799
+Tharka	25.967	90.250
+Thekashu Pt-I	25.984	90.779
+Thekashu Pt.-II	25.982	90.788
+Thibapara	25.245	90.223
+Thongbolgiri	25.599	90.398
+Tikrikila	25.941	90.221
+Tikrikilla	25.951	90.213
+Tilapara	25.975	90.901
+Tolegre	25.385	90.604
+Tura	25.513	90.217
+Tura Peak	25.505	90.244
+Tura Range	25.457	90.455
+Wari Chora	25.376	90.539
+Wari Chora trek start point	25.377	90.530
+Wathegiri	25.869	90.298
+Williamnagar	25.506	90.604
+highest point of Garo hills. metal tower	25.462	90.322

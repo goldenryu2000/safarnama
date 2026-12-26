@@ -1,0 +1,388 @@
+Aathgaon	26.169	91.740
+Adabari	26.165	91.678
+Adabari	26.293	91.433
+Adagudam	26.137	91.737
+Alikakh	26.108	91.271
+Ambari	26.185	91.754
+Ambikagiri Nagar	26.169	91.783
+Amingaon	26.186	91.670
+Amranga	26.036	91.526
+Amrikhoa	26.349	91.251
+Amtala	26.078	91.418
+Ananda Nagar	26.158	91.771
+Anil Nagar	26.167	91.773
+Atharikhat	26.721	91.749
+Azara	26.121	91.616
+Badaniakhia	26.303	91.427
+Baganpara	26.651	91.449
+Baghmara	26.615	91.177
+Baihata	26.344	91.726
+Baishya Para	26.463	91.407
+Balagaon	26.132	91.331
+Balapara	26.259	91.128
+Balarbitha	26.391	91.022
+Bali Koria	26.439	91.422
+Bampara	26.295	91.151
+Bamun Baradi	26.330	91.066
+Bamun Sualkuchi	26.168	91.582
+Bamunbari	26.526	91.284
+Bamunimaidam	26.185	91.789
+Bamunkuchi	26.506	91.224
+Baneikuchi	26.509	91.892
+Banekuchi	26.465	91.391
+Bangaon	26.417	91.333
+Banikuchi	26.509	91.892
+Bar Nadi	26.228	91.753
+Baraigaon	26.610	91.577
+Barama	26.526	91.350
+Barangabari	26.454	91.919
+Barangajuli	26.739	91.813
+Barjhar	26.533	91.367
+Barmara	26.341	91.200
+Barnagar Banekuchi	26.475	91.383
+Barni Hat	26.043	91.866
+Barpeta	26.326	91.008
+Barsapara	26.145	91.739
+Bartala	26.268	91.317
+Barua Bari Gaon	26.118	91.966
+Basistha Chariali	26.112	91.798
+Batikuriha	26.294	91.099
+Bekattari	26.283	91.296
+Belsor	26.382	91.352
+Bengbari	26.734	91.955
+Benghari	26.740	91.969
+Bhangagarh	26.165	91.770
+Bharalumukh	26.172	91.729
+Bharegaon	26.300	91.685
+Bharegaon	26.469	91.139
+Bhawanipur	26.462	91.065
+Bhella	26.299	91.076
+Bhetapara	26.118	91.785
+Bhurkuchi	26.540	91.292
+Bhutiachang	26.816	91.865
+Bhuyarkuchi	26.475	91.454
+Bijni	26.557	91.067
+Bijoynagar	26.103	91.507
+Bilpar	26.563	91.252
+Birpara	26.021	91.262
+Birubari	26.161	91.752
+Bishnupur	26.165	91.738
+Bohari	26.254	91.139
+Bohori	26.257	91.137
+Bonda Gaon	26.181	91.842
+Bongaon	26.118	91.793
+Borbari	26.158	91.809
+Boriagaon	26.699	91.278
+Borka	26.283	91.666
+Budrutop	26.317	91.000
+Budura Gaon	26.672	91.789
+Buradiya Nadi	26.409	91.212
+Byrnihat	26.054	91.870
+Chagalchari	26.459	91.176
+Chamaria	26.062	91.162
+Chamrang	26.863	91.836
+Chandmari	26.184	91.774
+Chandrapur	26.235	91.926
+Chandrapur Baghicha	26.238	91.929
+Changsari	26.263	91.696
+Chenga	26.281	91.156
+Chhaygaon	26.049	91.391
+Choto Athiabari	26.444	91.995
+Christian Basti	26.154	91.780
+Dagapara	26.321	91.417
+Dagiapara	26.476	91.849
+Dahali	26.097	91.498
+Dakhin Kuyabil	26.662	91.991
+Dalaigaon	26.515	91.256
+Dambra Bawa	26.316	91.127
+Darangi Para	26.321	91.407
+Darranga	26.792	91.509
+Debara	26.476	91.195
+Deepor Beel	26.113	91.655
+Deepor Beel viewing point	26.113	91.656
+Dekapara	26.410	91.352
+Deoduar	26.346	91.677
+Dhamdhama	26.559	91.479
+Dhanbil	26.652	91.399
+Dharapur	26.150	91.642
+Dhirenpara	26.150	91.729
+Digaru Gaon	26.156	91.987
+Digheli	26.440	91.456
+Digru River	26.228	91.960
+Dihira	26.796	91.400
+Dimakuchi	26.741	91.821
+Dipur Bil	26.119	91.653
+Dirua	26.357	91.340
+Dispur	26.141	91.791
+Doomni	26.718	91.310
+Dosatan	26.325	91.908
+Doulashal	26.268	91.228
+Dualasal	26.268	91.229
+Duminichowki	26.350	91.823
+Dumnichauki	26.350	91.833
+Dumunichowki	26.350	91.824
+Duni	26.470	91.844
+Durgapur	26.301	91.079
+Durgapur	26.775	91.373
+Fancy Bazaar	26.180	91.736
+Fatasil Ambari	26.158	91.734
+Gagnikhat	26.538	91.509
+Ganak Kuchi Gaon	26.318	91.037
+Ganak Para	26.557	91.095
+Gandhi Basti	26.182	91.762
+Gandhi Mandap	26.177	91.768
+Ganeshguri	26.150	91.785
+Garai Mari	26.300	91.233
+Garal	26.139	91.607
+Gateway of Assam	26.187	91.740
+Ghoga	26.303	91.431
+Ghograpar	26.452	91.529
+Ghoramara	26.589	91.486
+Ghoramara Chariali	26.121	91.779
+Gitanagar	26.174	91.794
+Goibarigaon	26.785	91.678
+Goibarigoan	26.813	91.837
+Goreswar	26.528	91.725
+Goroimari	26.104	91.250
+Goteswar	26.531	91.727
+Guwahati	26.181	91.754
+Guwahati Club	26.185	91.757
+Hajo	26.249	91.527
+Hajua	26.701	91.195
+Harisinga	26.727	91.987
+Hatigaon	26.133	91.780
+Hatipara	26.097	91.287
+Haulighat	26.271	91.351
+Hekra	26.515	91.508
+Helesa	26.335	91.621
+Hengrabari	26.151	91.804
+Hudukhata	26.611	91.103
+Jagdala	26.653	91.240
+Jalah	26.238	91.720
+Jalah	26.652	91.200
+Jalkhana	26.446	91.267
+Jalukbari	26.155	91.671
+Japorigog	26.158	91.789
+Jartaluk	26.590	91.500
+Jorabat	26.099	91.877
+Jyotikuchi	26.131	91.735
+Kadamtola	26.607	91.483
+Kadamtola	26.640	91.464
+Kaharpara	26.044	91.576
+Kahi Kuchi	26.101	91.599
+Kahikuchi	26.359	91.133
+Kahilipara	26.145	91.772
+Kajoli	26.251	91.972
+Kakaya	26.364	91.343
+Kakilabari	26.749	91.199
+Kalaigaon	26.574	91.976
+Kalang River	26.251	91.955
+Kalapani	26.621	91.004
+Kaldiya Nadi	26.371	91.102
+Kalitakuchi	26.154	91.846
+Kalitakuchi	26.274	91.513
+Kamakhya	26.167	91.725
+Kamakhya Dham	26.166	91.706
+Kamakhya Temple	26.165	91.706
+Kamalpur	26.348	91.680
+Kamarkuchi	26.349	91.480
+Kandhbari	26.300	91.400
+Kaplabori SMY	26.275	91.299
+Karemura	26.577	91.314
+Kataligaopn	26.661	91.361
+Kaya	26.376	91.550
+Keotkuchi	26.307	91.053
+Khagrabarigaon	26.623	91.461
+Khanapara	26.125	91.811
+Khara Dhara	26.580	91.278
+Kharadhara	26.363	91.120
+Kharia	26.411	91.210
+Kharsitha	26.453	91.384
+Kharua	26.555	91.348
+Kheraikuchi	26.121	91.770
+Khoirabari	26.638	91.779
+Khoirabari	26.866	91.952
+Khongra	26.270	91.186
+Khutabari	26.067	91.083
+Kismat Kuriha	26.326	91.504
+Kochpara	26.089	91.532
+Korila Bil	26.367	91.133
+Kukar Par	26.304	91.214
+Kulhati	26.246	91.573
+Kulsi River	26.091	91.386
+Kumarikata	26.731	91.556
+Kumguri	26.682	91.104
+Kumrikhata	26.732	91.555
+Kurijhar	26.636	91.006
+Kurua	26.238	91.821
+Lalganesh	26.142	91.743
+Lalmati	26.112	91.789
+Lamara Nadi	26.059	91.130
+Loch	26.450	91.700
+Loharkhatha	26.297	91.441
+Lokhra	26.111	91.749
+Lower Rinchenzore	26.857	91.099
+Machkhowa	26.176	91.734
+Madhupur	26.450	91.377
+Mahaliapara	26.637	91.824
+Maholiapara	26.647	91.815
+Majarkuri	26.273	91.496
+Majirgaon	26.135	91.568
+Malibaripathar	26.099	91.142
+Maligaon	26.160	91.696
+Mandirapathar	26.043	91.102
+Margang	26.057	91.997
+Maripur	26.428	91.211
+Maroa	26.351	91.451
+Mathgharia	26.176	91.811
+Mawsmai	26.095	91.876
+Mayangpara	26.648	91.015
+Mazdia	26.300	91.230
+Meruattari	26.304	91.378
+Mukalmua	26.272	91.349
+Muktapur	26.421	91.737
+Mushalpur	26.579	91.426
+Mushalpur	26.662	91.341
+NK Darranga	26.792	91.507
+Nadiapara	26.014	91.269
+Nagaon	26.304	91.110
+Nagarbera	26.116	91.001
+Nahira	26.109	91.470
+Nalbari	26.446	91.435
+Nalbari	26.657	91.912
+Nanai Nadi	26.379	91.820
+Nankar Bhaira	26.487	91.503
+Naokata	26.639	91.726
+Naptipara	26.351	91.373
+Narengi	26.176	91.829
+Narengi Tinali	26.182	91.832
+Narikuchi	26.461	91.572
+Nasatra	26.323	91.060
+Nathkuchi	26.615	91.285
+Nganglam	26.836	91.252
+Nikashi	26.728	91.378
+Niz Banekuchi	26.473	91.396
+Niz Barala	26.453	91.157
+Niz Chenga	26.305	91.171
+Niz Namati	26.528	91.306
+Niz Saldah	26.453	91.186
+Niz-Bahjani	26.381	91.416
+Niz-Hajo	26.249	91.524
+No.1.Doulasai	26.293	91.261
+No.1.Larkuchi	26.263	91.301
+No.2 Goreswar	26.531	91.725
+Nona Nadi	26.381	91.534
+Nonaipara	26.844	91.874
+Noonmati	26.198	91.800
+Noonmati Refinery	26.184	91.813
+Norbugang	26.850	91.104
+North Guwahati	26.192	91.718
+Nunmati	26.183	91.800
+Nyingshingborang	26.850	91.126
+Odalbakra	26.140	91.751
+Orangajuli	26.817	91.867
+Pahumara Nadi	26.417	91.067
+Paikan Bonmaza	26.370	91.348
+Palasbari	26.121	91.452
+Palasbari	26.124	91.540
+Paltan Bazaar	26.179	91.753
+Pan Bazar	26.185	91.747
+Panari	26.548	91.837
+Pandu	26.163	91.681
+Paneri	26.051	91.282
+Paneri	26.743	91.899
+Panikhaiti	26.200	91.876
+Parlli Part	26.099	91.540
+Patacharkuchi	26.515	91.260
+Pathar Quarry	26.168	91.830
+Patharughat	26.452	91.880
+Pathsala	26.505	91.178
+Peacock Island	26.196	91.745
+Pingaleswar	26.388	91.774
+Pipalibari	26.391	91.330
+Puthimari Nadi	26.364	91.653
+Railway Colony	26.152	91.700
+Railway Colony	26.181	91.782
+Rajapukhuri	26.096	91.485
+Rajbhawan	26.197	91.764
+Ramdia	26.231	91.486
+Rampur	26.276	91.260
+Rangamati	26.383	91.967
+Rangia	26.444	91.617
+Ranigodam	26.036	91.584
+Rehabari	26.170	91.751
+Rihabari	26.602	91.169
+Rowmari	26.443	91.942
+Rupasi Bazar	26.667	91.101
+Rupiabathan	26.405	91.343
+Salbari	26.641	91.097
+Saledal	26.429	91.781
+Samala Khat	26.516	91.927
+Samdrup Jongkhar	26.798	91.504
+Sanaka	26.268	91.997
+Sandheli	26.439	91.427
+Sanpara	26.039	91.513
+Santipur	26.581	91.458
+Sapkata	26.286	91.388
+Sarpara	26.095	91.518
+Sarthebari	26.369	91.223
+Sarupeta	26.499	91.078
+Sarusajai	26.110	91.761
+Satgaon	26.159	91.839
+Satpakhali	26.064	91.450
+Satra Baradi	26.328	91.050
+Satshalo/Alabari	26.830	91.240
+Sawkuchi	26.123	91.749
+Senga	26.279	91.157
+Sessamukh	26.246	91.586
+Shantipur	26.166	91.728
+Shonkaria	26.457	91.465
+Sikarhati	26.031	91.485
+Silbari	26.656	91.185
+Silobari	26.004	91.138
+Silpukhuri	26.184	91.763
+Simila	26.017	91.159
+Simlabari	26.690	91.463
+Sipajhar	26.397	91.897
+Six Mile	26.131	91.807
+Soalkuchi	26.168	91.571
+Solmara	26.380	91.295
+Sonaighuli	26.128	91.749
+Sonapur	26.119	91.970
+Sonbari	26.624	91.003
+Soneswar	26.344	91.642
+Sontoli	26.143	91.132
+Srihati	26.196	91.551
+Srimanta Sankardev Kalakshetra	26.133	91.822
+Suagpur	26.685	91.706
+Sualkuchi	26.170	91.571
+Subankhata	26.766	91.429
+Suklai	26.734	91.778
+Sukreshwar Ghat	26.187	91.740
+Sunchali	26.204	91.804
+Takdzong	26.836	91.234
+Tamulpur	26.611	91.576
+Tangla	26.659	91.909
+Tarabari	26.231	91.115
+Tarani	26.485	91.600
+Telipara	26.030	91.080
+Tenzema	26.830	91.224
+Tihu	26.473	91.270
+Titkuri	26.453	91.712
+Tokradia	26.243	91.553
+Tshamphaiwoong	26.852	91.103
+Tukrapara	26.096	91.224
+Tulsibari	26.505	91.598
+Tupamari	26.135	91.090
+Udiana	26.461	91.606
+Ujan Barbari	26.562	91.096
+Ulubari	26.175	91.758
+Ulubari	26.370	91.272
+Umananda	26.196	91.745
+Upar Hali	26.103	91.509
+Upper Rinchenzore	26.857	91.097
+Uzankuri	26.104	91.601
+Watch tower	26.685	91.027
+Wireless	26.135	91.792
+Zoo Rd Tiniali	26.175	91.777
+hotel green valley	26.178	91.757

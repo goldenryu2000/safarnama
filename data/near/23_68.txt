@@ -1,0 +1,238 @@
+Aida	23.408	68.808
+Akari	23.694	68.825
+Akari Moti	23.387	68.609
+Akri	23.393	68.618
+Akri Moti	23.339	68.657
+Amar	23.114	68.966
+Amiya	23.657	68.987
+Arikhana	23.070	68.870
+Ashaldi (Suja Vandh)	23.581	68.883
+Ashapar (Abdasa)	23.302	68.853
+Atdo	23.753	68.884
+Baiyava	23.750	68.738
+Baranda	23.555	68.677
+Baraya	23.315	68.899
+Bela Vandh	23.207	68.753
+Ber Mota	23.467	68.599
+Ber Moti	23.467	68.601
+Ber Nani	23.442	68.620
+Bera	23.057	68.892
+Berachiya	23.033	68.914
+Bhadara Mota	23.434	68.921
+Bhadara Nana	23.443	68.937
+Bhadra	23.443	68.936
+Bhanada	23.184	68.895
+Bharapar (Bhadravali)	23.432	68.934
+Bhedi (Pay)	23.132	68.938
+Bhit	23.250	68.650
+Bhoa	23.433	68.743
+Bhudha (Budha)	23.598	68.650
+Bitiyari	23.609	68.846
+Butta (Abdawali)	23.386	68.851
+Chakrai	23.561	68.735
+Chalanga Vandh	23.179	68.760
+Chamra	23.597	68.710
+Charopadi Moti	23.365	68.688
+Charopdi Moti	23.367	68.702
+Charopdi Nani	23.370	68.709
+Chhadura	23.280	68.821
+Chhasra (Abdasa)	23.348	68.764
+Chher Moti	23.764	68.656
+Chher Nani	23.784	68.666
+Chhuger	23.724	68.849
+Dadamapar	23.169	68.701
+Dadampar	23.245	68.760
+Dafa	23.780	68.231
+Dayapar	23.635	68.901
+Dedrani	23.472	68.979
+Denma	23.519	68.931
+Dharang	23.535	68.912
+Dhareshi	23.690	68.856
+Dharesi	23.691	68.856
+Dhufi Nani	23.221	68.996
+Dhunay	23.711	68.558
+Dolatpar	23.597	68.892
+Ekliun	23.505	68.857
+Fatehpur	23.748	68.661
+Fulay	23.438	68.750
+Fulay Vandh	23.168	68.893
+Fulay Vandh	23.448	68.771
+Fulra	23.708	68.787
+Gaduli	23.696	68.886
+Ghuar Mota	23.638	68.541
+Ghuar Moti	23.636	68.539
+Ghuar Nani	23.610	68.535
+Ghuar Nani 2	23.634	68.518
+Godhatad	23.639	68.672
+Godia Creek	23.241	68.586
+Golay	23.447	68.561
+Golay Dakshin	23.418	68.572
+Golay Paschim	23.427	68.579
+Golay Purab	23.431	68.554
+Goyla	23.440	68.846
+Gudthar	23.308	68.882
+Gudthar	23.377	68.882
+Gugariyana	23.555	68.511
+Gunau	23.425	68.563
+Guneri	23.784	68.847
+Hadapar	23.035	68.919
+Hamankhudi	23.605	68.544
+Hamirpar (Abdasa)	23.270	68.999
+Hamirpar Attamri (Abdasa)	23.268	68.981
+Harudi	23.507	68.686
+Hothi Vandh	23.239	68.849
+Hothiay	23.481	68.556
+Ishawali Vandh	23.124	68.972
+Jabra Vandh	23.200	68.757
+Jadva	23.505	68.611
+Jagaliya	23.444	68.873
+Jakhau	23.220	68.714
+Jakhau Port	23.238	68.608
+Jana-Kosa	23.331	68.739
+Jangleshwar	23.255	68.833
+Jasapar	23.227	68.791
+Jogiyay	23.391	68.803
+Julrai	23.499	68.759
+Junagiya	23.475	68.829
+Kadoli	23.075	68.826
+Kaiyari	23.687	68.630
+Kala Talav	23.239	68.926
+Kamand	23.052	68.861
+Kandhora	23.474	68.897
+Kapurasi	23.708	68.643
+Karaiya	23.345	68.978
+Karamta	23.385	68.667
+Karanpar	23.795	68.831
+Ker Vandh	23.298	68.781
+Khadak	23.561	68.785
+Khanoj	23.678	68.573
+Khanot	23.669	68.792
+Kharai	23.471	68.686
+Khari River	23.273	68.623
+Kharoda	23.492	68.715
+Khatiyun (Khatiya)	23.690	68.962
+Khengarpar	23.759	68.686
+Khirsara (Gunau)	23.480	68.523
+Khirsara (Kothara)	23.167	68.932
+Khuado	23.000	68.950
+Koriyani	23.728	68.673
+Kosa	23.318	68.714
+Kotada	23.131	68.931
+Kotda	23.483	68.913
+Koteshvar	23.683	68.534
+Koteshwar	23.688	68.528
+Kothara	23.135	68.936
+Kukadau	23.215	68.758
+Kunathia	23.246	68.969
+Kunri	23.614	68.549
+Kuvapaddhar	23.359	68.960
+Kuvapaddhar Uttar	23.369	68.952
+Laiyari	23.391	68.785
+Lakhania	23.327	68.965
+Lakhapar	23.696	68.949
+Lakhmirani	23.575	68.601
+Lakhpat	23.827	68.775
+Lifri	23.503	68.986
+Maldo	23.746	68.709
+Matana Madh	23.543	68.951
+Matanomadh	23.543	68.949
+Meman Vandh	23.281	68.750
+Meru Vandh	23.099	68.981
+Mindhiyari	23.639	68.755
+Miti River	23.349	68.770
+Mohadi	23.346	68.693
+Mokarshi Vandh	23.274	68.791
+Mokhra	23.444	68.823
+Mori	23.552	68.553
+Mudhan	23.751	68.933
+Mudia	23.615	68.677
+Mudiya	23.620	68.678
+Mundhvay	23.706	68.687
+Murchbana	23.510	68.877
+Naiera River	23.059	68.813
+Naliya	23.261	68.827
+Nangiya	23.370	68.915
+Nani Vandh	23.169	68.914
+Narayan Sarovar	23.675	68.537
+Naredi	23.659	68.693
+Naredo	23.575	68.649
+Navavas (Vandh)	23.429	68.593
+Nodevandh	23.130	68.889
+Notiyar Vandh	23.287	68.776
+Odhejawali Vandh	23.200	68.841
+Pakho	23.439	68.645
+Panadra	23.684	68.751
+Panandhro	23.683	68.750
+Paneli	23.600	68.939
+Pay	23.136	68.935
+Pipar	23.522	68.525
+Prajau	23.164	68.833
+Pranpar	23.751	68.803
+Punrajpur	23.760	68.746
+Ragan Vandh	23.346	68.936
+Ramaniya	23.464	68.797
+Rampar (Abdasa)	23.332	68.814
+Rampar Dakshin	23.342	68.829
+Rampar Uttar	23.365	68.815
+Rampur	23.331	68.816
+Rapar Gadhvali	23.085	68.803
+Ratipar	23.523	68.542
+Ravareshvar	23.564	68.837
+Raydhanpar Moti and Nani	23.205	68.876
+Rodasar Lakki	23.569	68.510
+Sambhada	23.481	68.849
+Samjiaro	23.531	68.830
+Sandhan	23.021	68.994
+Sandhan	23.285	68.994
+Sandhav	23.157	68.966
+Sanghipuram	23.501	68.579
+Sanyara	23.108	68.917
+Sanyara	23.183	68.918
+Saran Moti	23.521	68.781
+Saran Nani	23.527	68.749
+Sarangvado	23.442	68.718
+Sayra	23.785	68.886
+Sheh	23.666	68.588
+Shinapar	23.774	68.709
+Shiru Vandh	23.073	68.992
+Sindhodi Moti	23.131	68.781
+Sindhodi Nani	23.097	68.813
+Siyot	23.733	68.903
+Subhashpar(Sanandhro)	23.635	68.793
+Sudadhro Moti	23.254	68.876
+Sudadhro Nani	23.256	68.871
+Suja Vandh	23.554	68.862
+Sujapar	23.355	68.875
+Sujapar Uttar	23.369	68.892
+Sukhpar (Sayand)	23.373	68.749
+Sukhpar Bara	23.281	68.907
+Suthri	23.033	68.914
+Tahera	23.615	68.521
+Tera	23.253	68.834
+Tera	23.286	68.939
+Theba Vandh	23.271	68.765
+Thumdi	23.410	68.625
+Trambau (Abdasa)	23.326	68.844
+Uker	23.400	68.711
+Ukir	23.400	68.710
+Ukir	23.400	68.799
+Umarsar	23.741	68.833
+Umia	23.633	68.950
+Ustiya (Bandiya)	23.391	68.967
+Vadapaddhar	23.151	68.860
+Vadsar	23.342	68.777
+Vagapaddhar	23.475	68.749
+Vagoth	23.400	68.691
+Vagoth	23.435	68.691
+Valka Mota	23.581	68.997
+Valsra	23.426	68.776
+Vandhawali Vandh	23.222	68.836
+Vanku	23.122	68.855
+Varadiya	23.105	68.946
+Vayor	23.418	68.696
+Vayor Attamri	23.415	68.676
+Vayor Ugamru	23.424	68.725
+Vingaber	23.211	68.788
+Virani	23.663	68.892
+Wadapadhar	23.151	68.860
+Wadsar	23.343	68.776

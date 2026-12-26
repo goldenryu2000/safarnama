@@ -1,0 +1,248 @@
+Adaikalpuram	8.534	78.100
+Adaikkalapuram	8.534	78.100
+Agaram	8.658	78.074
+Ahamadhupuram	8.998	78.247
+Aidiyakurichi	8.394	78.025
+Alagappapuram	8.591	78.049
+Alantalai	8.466	78.100
+Alanthalai	8.466	78.100
+Alavapuram	8.364	78.000
+Amarapuram	8.373	78.031
+Ambalavarappu	8.575	78.048
+Ammanpuram	8.562	78.063
+Angamangalam	8.592	78.043
+Aranikinar	8.408	78.003
+Arumugamangalam	8.648	78.042
+Arumuganeri	8.570	78.096
+Athoor	8.622	78.070
+Attimarappatti	8.740	78.105
+Attur	8.622	78.070
+Avarankadu	8.611	78.086
+Ayyanapuram	8.850	78.150
+Briyant Nagar	8.794	78.137
+Chellampudiyavan Pacheri	8.618	78.088
+Chikasi	8.457	78.049
+Chinna Nattatti	8.645	78.011
+Chokkappalankarai	8.619	78.050
+Christianagaram	8.427	78.025
+Eral	8.625	78.023
+Ganesapuram	8.472	78.099
+Idaiyarkudi	8.664	78.064
+Iruvappapuram	8.686	78.055
+Jerusalempattanam	8.527	78.053
+Kachchanavilai	8.576	78.004
+Kadayakkudi	8.580	78.134
+Kailasapuram	8.666	78.000
+Kalankudiyiruppu	8.436	78.029
+Kallamparai	8.592	78.016
+Kanam	8.543	78.057
+Kandankudiyiruppu	8.566	78.071
+Kandappapuram	8.400	78.007
+Kandapuram	8.398	78.003
+Kandaswamipuram	8.519	78.047
+Kandaswamipuram	8.558	78.094
+Kaniyalampudur	8.551	78.069
+Kannattivilai	8.651	78.006
+Kanthasamypuram	8.474	78.104
+Kariyamanikkanvilai	8.654	78.001
+Karutta Alanjanvadali	8.582	78.020
+Kattalangulam	8.699	78.006
+Kattur	8.604	78.008
+Kayalpattinam	8.564	78.128
+Kayamoli	8.507	78.043
+Kil Pudur	8.565	78.064
+Kilangupilitattu	8.414	78.019
+Kinattankaraivilai	8.536	78.059
+Kiranur	8.604	78.083
+Kirthapuram	8.396	78.029
+Kodungani	8.650	78.065
+Kombuthurai	8.581	78.135
+Kootampuli	8.723	78.066
+Korampallam	8.777	78.091
+Korkai	8.639	78.058
+Kottakkurichi	8.417	78.018
+Kottarakkurichchi	8.642	78.041
+Kovandadu	8.691	78.090
+Kudiraimoli	8.482	78.023
+Kudiyiruppuvilai	8.528	78.045
+Kulaikkadapuram	8.577	78.024
+Kulaiyankarisal	8.719	78.080
+Kulasekarapatnam	8.399	78.052
+Kulasekharapatnam	8.400	78.052
+Kulayankadu	8.444	78.019
+Kumaragiri	8.745	78.052
+Kumarapannai Pacheri	8.622	78.087
+Kumarapuram	8.507	78.105
+Kumarasamipuram	8.458	78.011
+Kuraindanvilai	8.557	78.057
+Kurukkuchalai	8.931	78.088
+Kurumbur	8.591	78.044
+Kuttampuli	8.723	78.068
+Kuttudankadu Melur	8.748	78.033
+Lakshmipuram	8.456	78.000
+Lakshmipuram	8.583	78.035
+Madathur	8.800	78.097
+Madattuvilai	8.565	78.092
+Madavilai	8.396	78.008
+Madhavankurichi	8.379	78.028
+Madikettan Odai	8.716	78.156
+Manadu	8.479	78.016
+Manadutandupattu	8.461	78.035
+Manalur	8.637	78.014
+Manapad	8.376	78.056
+Manappad	8.377	78.056
+Mangalavadi	8.556	78.129
+Manjanirkayal	8.671	78.088
+Mannatti Idakkudi	8.595	78.012
+Mappilaiurani	8.840	78.151
+Marakkudi	8.571	78.127
+Maramangalam	8.654	78.061
+Mela Tiruchendur	8.494	78.069
+Melattur	8.612	78.066
+Mettanavilai	8.520	78.066
+Milavittan	8.819	78.091
+Millerpuram	8.803	78.127
+Mottaippulittattu	8.506	78.105
+Mottattanvilai	8.647	78.020
+Mukkani	8.635	78.075
+Mukkudu	8.769	78.129
+Mulaikkarai	8.569	78.075
+Mulappalli	8.551	78.059
+Mullakadu	8.737	78.120
+Mullakkadu	8.727	78.118
+Muthu Nagar New Beach	8.808	78.162
+Muttayapuram	8.751	78.131
+Muttayyapuram	8.750	78.131
+Muttukrishnapuram	8.444	78.023
+Muttukrishnapuram	8.519	78.070
+Muttukumarapalayam	8.993	78.145
+Naduvakkurichchi	8.684	78.038
+Nainapattu	8.451	78.045
+Nakshatirapuram	8.381	78.027
+Nallur	8.585	78.056
+Nalumavadi	8.578	78.030
+Narayanapuram	8.379	78.017
+Narayanapuram	8.414	78.016
+Nattatti	8.668	78.010
+Neivilai	8.574	78.013
+Odaikkarai Sanarkudi	8.553	78.121
+Ottapidaram	8.908	78.022
+Ottappidaram	8.911	78.022
+Ottavidu	8.760	78.148
+Padinaluvilai	8.487	78.026
+Palaiyakayal	8.670	78.093
+Palakkudivilai	8.529	78.046
+Palayakayal	8.680	78.100
+Pallattur	8.524	78.070
+Pallippattu	8.527	78.058
+Panaiyur	8.990	78.196
+Panchalankurichi	8.931	78.032
+Pandarampatti	8.825	78.105
+Pandyan Tivu	8.774	78.198
+Panikkanadankudi	8.575	78.036
+Paramankurichi	8.485	78.046
+Paravarkudi	8.576	78.009
+Pattanamarudur	8.922	78.182
+Periakandanvadali	8.386	78.030
+Peyanvilai	8.569	78.105
+Philomi Nagar	8.530	78.110
+Pichivilai	8.475	78.066
+Pichiyilal	8.375	78.002
+Pittarangavilai	8.487	78.047
+Pottalkadu	8.719	78.102
+Pottanilai	8.523	78.047
+Puchikkadu	8.533	78.045
+Pudukkottai	8.744	78.052
+Pudukkudi	8.565	78.057
+Pudukottai	8.746	78.053
+Pudumanai	8.423	78.028
+Pudur	8.530	78.115
+Pudur	8.708	78.004
+Pullavali Pallakkudi	8.696	78.111
+Punnaikayal	8.634	78.116
+Punnaikkayal	8.635	78.118
+Puntottam	8.556	78.119
+Puthiamputhur	8.873	78.031
+Rajamaniyapuram	8.497	78.018
+Ramalingapuram	8.515	78.048
+Ranimaharajahpuram	8.529	78.093
+Ranimaharajapuram	8.529	78.092
+Sahupuram	8.591	78.082
+Sakkammalpuram	8.659	78.022
+Sakkammalpuram	8.697	78.048
+Sanarkudi	8.575	78.128
+Sangivilai	8.497	78.100
+Sankaraperi	8.839	78.105
+Savariyapuram	8.733	78.120
+Sawyerpuram	8.682	78.029
+Sayakkarakudi	8.560	78.120
+Serndamangalam	8.631	78.082
+Servaikkaranmatam	8.706	78.054
+Settiyapattu	8.440	78.013
+Setukkuvayttan	8.617	78.033
+Shankumukham Kovil	8.655	78.127
+Shanmukhapuram	8.520	78.112
+Sidambarapuram	8.466	78.021
+Sippikulam	8.998	78.251
+Sirudaiyapuram	8.493	78.029
+Sirumadankudi	8.381	78.039
+Siruppadu	8.739	78.068
+Siruttondanallur	8.634	78.023
+Sivattaiyapuram	8.684	78.048
+Solaikudiyiruppu	8.484	78.009
+Somanadapuram	8.423	78.023
+Sorispuram	8.783	78.097
+Srinivasakapuram	8.516	78.037
+St. Francis Xavier's Grotto	8.374	78.068
+Subrahmanyapuram	8.514	78.047
+Subrahmanyapuram	8.562	78.105
+Subrahmanyapuram	8.675	78.025
+Subrahmanyaswami Kovil	8.496	78.129
+Sugantalai	8.608	78.054
+Talaippannai Pacheri	8.614	78.085
+Talaivanvadali	8.604	78.089
+Tambraparni River	8.651	78.127
+Tandupattu	8.462	78.031
+Tanduvankadu	8.379	78.012
+Tangai	8.418	78.004
+Taraikkudiyuruppu	8.511	78.034
+Taruvaikkulam	8.896	78.164
+Tekkiyur	8.449	78.032
+Tentirupperai	8.615	78.029
+Terivilai	8.553	78.056
+Thalamuthu Nagar	8.830	78.139
+Thamirabarani River	8.641	78.127
+Tharuvaikulam	8.894	78.172
+Thoothukudi	8.767	78.134
+Thoothukudi	8.805	78.145
+Tiruchchendur	8.497	78.119
+Tiruchendur	8.496	78.123
+Tirumalapuram	8.572	78.040
+Tiruppanaivadi	8.536	78.121
+Tiruppani Chettikulam	8.663	78.022
+Toppur	8.487	78.115
+Tulukkakkudi	8.573	78.128
+Tulukkakkudi	8.587	78.025
+Tuticorin Port	8.756	78.178
+Udangudi	8.429	78.026
+Umarikadu	8.627	78.061
+Uttankaraivilai	8.522	78.054
+Vadakkur	8.408	78.059
+Vadalivilai	8.575	78.013
+Vagaikkulam	8.736	78.002
+Vaidialingapuram	8.431	78.020
+Valavallan	8.631	78.048
+Valliammapuram	8.478	78.000
+Vallinayagipuram	8.785	78.131
+Vallivilai	8.537	78.057
+Van Tivu	8.839	78.210
+Vaniyakkudi	8.559	78.124
+Vaniyanvilai	8.547	78.061
+Vedakottavilai	8.393	78.014
+Vellalankudi	8.562	78.067
+Vellalanvilai	8.469	78.039
+Veppalodai	8.969	78.180
+Vettaivilai	8.476	78.032
+Viramanikkam	8.576	78.053
+Virapandianpatanam	8.519	78.120
+Virapandiyanpattanam	8.519	78.118

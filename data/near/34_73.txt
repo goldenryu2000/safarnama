@@ -1,0 +1,373 @@
+Ambore	34.332	73.473
+Amrui	34.346	73.797
+Ashkot	34.480	73.832
+Ashniji	34.089	73.907
+Athmuqam	34.586	73.912
+Bagh Bala	34.395	73.878
+Bahadurkot	34.366	73.790
+Bahamur	34.459	73.974
+Ballaseth da Nar	34.103	73.927
+Baltharian	34.427	73.879
+Ban	34.055	73.926
+Bandarkut	34.457	73.957
+Bandi	34.277	73.991
+Bandi Shahdara	34.135	73.978
+Bandi Shahdara da Nar	34.107	73.980
+Bani	34.068	73.958
+Bani	34.317	73.966
+Bani	34.543	73.933
+Banj	34.030	73.923
+Bankhor Baihk	34.298	73.939
+Bankhoran	34.386	73.877
+Bankhoran	34.428	73.841
+Banwali Baihk	34.345	73.889
+Baran Bat	34.100	73.912
+Bari Bekh	34.404	73.992
+Barthi	34.653	73.984
+Barwan	34.386	73.890
+Bashma	34.089	73.914
+Bata	34.562	73.860
+Batai	34.389	73.805
+Batanginar	34.413	73.870
+Batarasi	34.332	73.842
+Batmaji Nar	34.369	73.809
+Batta Kaiyar	34.206	73.998
+Beari	34.379	73.767
+Belia	34.501	73.959
+Bhandars	34.342	73.833
+Bhatakot	34.079	73.930
+Bhatpura	34.387	73.821
+Bhuripathra	34.588	73.965
+Bichiwal	34.577	73.971
+Bimla	34.530	73.939
+Birote	34.044	73.492
+Birpani	34.048	73.755
+Bisawala Nar	34.297	73.953
+Bod Nambal	34.504	73.997
+Bod Nambal Nar	34.451	73.992
+Bonpur	34.494	73.974
+Botha	34.361	73.498
+Bugina	34.603	73.929
+Bujo Darga	34.109	73.988
+Burji Nar	34.320	73.944
+Chakothi	34.116	73.882
+Chakra	34.103	73.942
+Chamyati	34.061	73.552
+Chanpura Bala	34.379	73.822
+Chanpura Pain	34.371	73.817
+Chattar Kalas	34.207	73.500
+Chatter Domail	34.344	73.476
+Chattu	34.426	73.892
+Chham Pathra	34.353	73.886
+Chhamkot	34.376	73.812
+Chhapra	34.115	73.970
+Chhatar Nar	34.289	73.967
+Chhatkarian	34.348	73.812
+Chhota Kazinag	34.146	73.963
+Chikkar	34.149	73.677
+Chilhana	34.392	73.770
+Chinari	34.159	73.827
+Chingta Diar	34.390	73.989
+Chitarkot	34.371	73.800
+Chitterkote	34.371	73.801
+Chor Kunjian	34.356	73.851
+Chota	34.402	73.810
+Chunkan Baihk	34.589	73.986
+Dakhan	34.376	73.782
+Damchian	34.384	73.457
+Dand Dabban	34.402	73.929
+Danna	34.140	73.953
+Danna	34.615	73.992
+Danna Bijildhar	34.337	73.881
+Dara Nar	34.305	73.969
+Dara Thanda Pani	34.103	73.956
+Dardkot	34.086	73.977
+Dargan	34.576	73.455
+Dat	34.606	73.967
+Dat Gali	34.604	73.969
+Dhani	34.434	73.690
+Dhanni	34.345	73.822
+Dhara	34.397	73.801
+Dhare	34.079	73.941
+Dhare	34.344	73.788
+Dherian	34.037	73.948
+Dherinar	34.412	73.855
+Dhirkot	34.036	73.580
+Dildhar	34.391	73.831
+Doba	34.288	73.961
+Doba Sar Jaran	34.041	73.925
+Domail	34.355	73.477
+Domari	34.546	73.986
+Domari Gali	34.541	73.977
+Donari	34.441	73.947
+Donari da Nar	34.451	73.996
+Donna Dori	34.591	73.949
+Draggar	34.387	73.790
+Draggar	34.459	73.925
+Drangyari	34.441	73.989
+Drangyari Nar	34.450	73.996
+Dringla	34.387	73.780
+Drohi Nar	34.370	73.855
+Dudh Kol	34.376	73.980
+Dudhi	34.366	73.980
+Dudhi	34.484	73.950
+Dudhi	34.669	73.974
+Dudhwain Nar	34.403	73.903
+Dularja	34.109	73.929
+Dunga Bela	34.289	73.989
+Fateh ka Dera	34.019	73.950
+Fateh ka Kas	34.013	73.987
+Felan	34.082	73.906
+Gabdori Nar	34.299	73.893
+Gagadori Nar	34.396	73.866
+Gah Danna	34.059	73.907
+Gali	34.435	73.900
+Ganga Choti	34.078	73.780
+Ganga Choti 10340 Ft	34.075	73.789
+Gannawali	34.025	73.986
+Ganwala Pathra	34.346	73.893
+Garhi	34.109	73.992
+Garhi Dupatta	34.230	73.614
+Garhi Habibullah	34.401	73.378
+Gatti	34.660	73.992
+Ghandhor	34.057	73.934
+Ghikot	34.016	73.980
+Ghore Nar	34.319	73.944
+Ghori	34.445	73.503
+Ghumri	34.387	73.980
+Girinar	34.069	73.940
+Goharabad	34.179	73.772
+Gojra	34.363	73.460
+Gomal	34.395	73.870
+Grang Nar	34.370	73.810
+Gumla	34.619	73.999
+Gummal	34.394	73.871
+Gundi Faqiran	34.130	73.975
+Gundi Gujaran	34.385	73.799
+Gundi Saiyidan	34.381	73.796
+Gundi Shath	34.384	73.795
+Guthur	34.562	73.979
+Haftan	34.366	73.847
+Hajinar	34.400	73.882
+Hajitara	34.350	73.836
+Handwal	34.400	73.888
+Hangnar	34.461	73.978
+Hapat Khani	34.395	73.896
+Haran	34.362	73.832
+Hardal Kamal Koote	34.116	73.989
+Hari	34.089	73.927
+Hattian Bala	34.171	73.743
+Iamail-di-Dori	34.496	73.921
+Ibkot	34.371	73.788
+Isa Baihk	34.043	73.972
+Isham	34.097	73.956
+Ismail di dori	34.495	73.921
+Ismala	34.484	73.934
+Jabbean	34.422	73.856
+Jabda	34.115	73.977
+Jabra	34.289	73.958
+Jabri	34.341	73.873
+Jabri	34.381	73.876
+Jada	34.415	73.846
+Jagran	34.623	73.758
+Jamgar	34.689	73.971
+Jammu Kashmir Joint Awami Action Committee JAAC	34.345	73.465
+Jarara	34.382	73.760
+Jargi	34.428	73.797
+Jazi house	34.353	73.480
+Jhkhri	34.624	73.996
+Jhugian	34.355	73.776
+Jing	34.452	73.650
+Jinjar Nar	34.289	73.966
+Jobar waterfall	34.446	73.610
+Kachal	34.660	73.975
+Kachar	34.053	73.998
+Kafir khan Peak 12000 Ft	34.325	73.747
+Kainar	34.473	73.930
+Kainwala Pathea	34.339	73.770
+Kaiyan	34.302	73.954
+Kaj Patha	34.519	73.974
+Kakua Gali	34.421	73.921
+Kakua Nar	34.356	73.815
+Kamalkot	34.131	73.964
+Kandi	34.394	73.841
+Kandi Bala	34.394	73.839
+Kandi Pain	34.391	73.837
+Karalakot	34.310	73.944
+Karan	34.291	73.977
+Karhama	34.421	73.804
+Karnah	34.395	73.846
+Kashar Katha	34.648	73.954
+Katha Qazinag	34.386	73.768
+Kathban	34.401	73.782
+Katri	34.345	73.898
+Kazi Nag Nar	34.274	73.978
+Keran	34.050	73.972
+Keran	34.658	73.939
+Khalabat	34.106	73.945
+Khalsa	34.091	73.928
+Khanian	34.458	73.484
+Khapi	34.398	73.964
+Khapi	34.399	73.799
+Khetan	34.336	73.783
+Khetar Danna	34.080	73.917
+Khetian	34.726	73.987
+Khilla	34.031	73.960
+Khilla Dher	34.029	73.960
+Khillah	34.358	73.503
+Khori	34.439	73.862
+Khorian	34.614	73.988
+Khorpara	34.390	73.849
+Khudian	34.612	73.997
+Khudiri	34.599	73.977
+Kiari Nakka	34.029	73.934
+Kisar Kot	34.536	73.918
+Kishanganga River	34.689	73.971
+Kohala	34.092	73.505
+Kohala Point	34.097	73.498
+Koni Rawal	34.367	73.941
+Kopra	34.356	73.860
+Kuisuri	34.416	73.889
+Kund Nar	34.397	73.855
+Kundal Shahi	34.555	73.844
+Kundlan	34.366	73.853
+Kunni Rawal Nar	34.392	73.900
+Kuthwala Nar	34.336	73.871
+Kutunbachchi	34.471	73.891
+Laliwali Pathra	34.314	73.937
+Lamnian	34.239	73.777
+Lassi Banna	34.406	73.967
+Lawat	34.688	73.971
+Leepa	34.304	73.903
+Leepa Valley	34.314	73.898
+Lowemast	34.415	73.922
+Machikmari	34.600	73.956
+Madai	34.644	73.970
+Magri Gali	34.348	73.864
+Maharaj Gund	34.296	73.882
+Maidan	34.171	73.997
+Maira	34.443	73.680
+Maira	34.456	73.518
+Makra Peak	34.575	73.496
+Mandian (J&K)	34.644	73.970
+Mehr	34.654	73.993
+Minjra	34.503	73.943
+Mirpura	34.443	73.818
+Mohar Nar	34.440	73.951
+Mohrian	34.044	73.912
+Mothu	34.049	73.929
+Muhrian	34.408	73.963
+Munasa	34.077	73.511
+Murchhana	34.367	73.772
+Muri	34.069	73.930
+Muzaffarabad	34.373	73.470
+Nag Thalli	34.072	73.920
+Nagdar	34.674	73.946
+Naichian	34.404	73.888
+Nala	34.045	73.998
+Nala	34.398	73.818
+Nanga Nar	34.434	73.989
+Nanga Par	34.153	73.992
+Nangi Jinjar	34.303	73.993
+Nar Pathra	34.276	73.975
+Natgali	34.437	73.887
+Nathi Chapa Gali	34.402	73.953
+Nausadda	34.404	73.715
+Nawa	34.078	73.971
+Nawa Gabra	34.363	73.845
+Nawa na Kas	34.092	73.968
+Nera	34.153	73.984
+Nerian	34.277	73.964
+Noseri	34.399	73.714
+Nowangabra	34.362	73.845
+Nunlat	34.586	73.954
+Pajgiran	34.442	73.618
+Palani	34.309	73.958
+Palaphatr	34.372	73.997
+Palri	34.581	73.899
+Palriwali Jinjar	34.290	73.997
+Pan Nar	34.513	73.994
+Panjtaran	34.360	73.809
+Parara	34.352	73.811
+Parla	34.439	73.630
+Parsaoncha	34.458	73.527
+Passanwala Nar	34.289	73.966
+Pathra	34.357	73.770
+Pathra	34.424	73.902
+Pathra	34.584	73.978
+Patikka	34.453	73.554
+Phagwan	34.417	73.832
+Pingla Haridal	34.366	73.806
+Pir Chanasi peak	34.392	73.558
+Pir Kanthi 10893 Ft	34.017	73.917
+Raikot	34.521	73.483
+Raje ka Bazar	34.025	73.933
+Rangla Azad Jammu Kashmir	34.047	73.644
+Rangwar	34.448	73.978
+Rangwar	34.513	73.939
+Rangwar Gali	34.538	73.955
+Rangwar Nala	34.514	73.940
+Ratapar	34.612	73.933
+Ratwaji Nar	34.486	73.828
+Rauta	34.581	73.950
+Reala	34.363	73.779
+Reshian	34.256	73.822
+Richhmar Gali	34.351	73.756
+Richhni Nar	34.392	73.899
+Rosinar	34.434	73.905
+Rundan	34.072	73.977
+SADHNA TOP	34.401	73.954
+Sadhna Top	34.401	73.954
+Sadwanian	34.104	73.975
+Said Pathri	34.428	73.932
+Saiyidan na Pathra	34.428	73.931
+Salambad	34.104	73.941
+Salkhalla	34.561	73.885
+Sangri Gali	34.373	73.845
+Saral	34.122	73.948
+Sardar Imran Doi House	34.208	73.698
+Sari	34.343	73.855
+Sari	34.398	73.812
+Seri	34.664	73.774
+Shahdara	34.113	73.963
+Shamshabari Range	34.353	73.948
+Sudhan Gali Azad Kashmir	34.077	73.741
+Sudpura	34.342	73.817
+Sukhdhar	34.420	73.391
+Sultan Baihk	34.122	73.992
+TUNNEL PORTAL	34.446	73.513
+Tad	34.354	73.819
+Tangaharan di Gali	34.423	73.875
+Tangdhar	34.398	73.861
+Taratsar	34.418	73.912
+Taya	34.443	73.912
+Teetwal	34.394	73.774
+Thamni	34.378	73.791
+Thanda Katha	34.381	73.755
+Thanda Pani	34.307	73.962
+Tilpatra	34.050	73.923
+Tilpatra	34.455	73.922
+Timarkot	34.090	73.740
+Timroota Pail	34.007	73.624
+Tithwal	34.394	73.774
+Tragan	34.161	73.995
+Trangan Baihk	34.160	73.989
+Treboni	34.384	73.827
+Tringnian	34.646	73.982
+Trutti Haji	34.423	73.815
+Tungwali Baihk	34.351	73.898
+Tutmari Gali	34.312	73.981
+Uchhar	34.311	73.996
+Udura	34.410	73.922
+Undi	34.469	73.922
+Uohhan	34.344	73.882
+Upper Gojra	34.358	73.445
+Urni Jabbar	34.066	73.953
+Urusa	34.105	73.934
+Uruseka Katha	34.107	73.938
+Wadori	34.373	73.914
+Wanjal	34.331	73.854
+Welcome to Neelum Valley	34.397	73.720
+Wlcome to Neelum Velly	34.397	73.720
+Zaria na Danna	34.402	73.940
+Zarla Nar	34.403	73.903

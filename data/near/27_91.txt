@@ -1,0 +1,166 @@
+Ajidong	27.564	91.955
+Aodong	27.580	91.893
+Babrang	27.611	91.998
+Baghar	27.539	91.693
+Bakpa	27.481	91.603
+Bangde	27.584	91.883
+Beghar	27.589	91.879
+Benig	27.499	91.735
+Bhawani	27.813	91.681
+Blaiteng	27.505	91.658
+Bomba	27.560	91.869
+Bomdir	27.580	91.880
+Bomja	27.563	91.996
+Bongkhar	27.523	91.795
+Brokenthang	27.735	91.724
+Broxer	27.623	91.963
+Buikung	27.542	91.776
+Bulaisen	27.745	91.694
+Buri	27.514	91.647
+Caolong Ri	27.810	91.829
+Chakzam	27.558	91.922
+Chedong	27.784	91.727
+Chelengdung	27.540	91.660
+Chhema	27.477	91.664
+Chhembra	27.453	91.998
+Chhemkhar	27.480	91.622
+Chumi Gyatse (N)	27.776	91.983
+Chumi Gyatse (S)	27.775	91.984
+Chuthangmu	27.757	91.717
+Citier	27.830	91.764
+Dangleng	27.687	91.700
+Dhaula	27.818	91.676
+Domtsang	27.780	91.977
+Dongmareng	27.506	91.661
+Doogti	27.483	91.692
+Dormeleng	27.536	91.674
+Drokung Samba bridge	27.781	91.733
+Dudunghar	27.507	91.653
+Duola	27.681	91.705
+Famla	27.561	91.852
+Galinjiu	27.829	91.760
+Gangding	27.837	91.757
+Gangting waterfall	27.837	91.760
+Geibi	27.579	91.886
+Gispu	27.580	91.689
+Gomkang	27.561	91.847
+Gomkelleng	27.558	91.948
+Gompa	27.589	91.870
+Gorsam	27.697	91.714
+Gyandong	27.536	91.877
+Gyangkhar	27.557	91.871
+Hatung La	27.777	91.710
+Hoongla	27.513	91.722
+Jamkhar	27.574	91.850
+Jang	27.580	91.983
+Jangda	27.594	91.974
+Jangphutse	27.495	91.630
+Jieluduisong	27.694	91.664
+Kaben	27.489	91.728
+Kanchi Mor	27.628	91.959
+Kangkar	27.533	91.900
+Kangmujuece	27.700	91.764
+Kangting	27.569	91.851
+Kapteng	27.534	91.690
+Kenze Mane	27.800	91.750
+Khangkar	27.548	91.898
+Kharman	27.692	91.746
+Kharsa	27.577	91.974
+Kharteng	27.532	91.689
+Kharung	27.508	91.744
+Khelengteng	27.700	91.726
+Khet	27.542	91.865
+Khinyel	27.481	91.609
+Khinzemane	27.796	91.741
+Khrimu	27.573	91.891
+Kitpi	27.573	91.903
+Kitpi	27.589	91.873
+Lai	27.818	91.751
+Le	27.818	91.751
+Lechhenmo	27.447	91.990
+Lhau	27.567	91.950
+Lhou	27.574	91.929
+Log Bridge	27.623	91.713
+Longro La	27.757	91.783
+Longrola ridge	27.768	91.785
+Lumla	27.530	91.713
+Lumpo	27.720	91.714
+Maeldung	27.486	91.602
+Mago Chu	27.500	91.685
+Manam	27.488	91.640
+Mandreling	27.592	91.860
+Mangnam	27.543	91.728
+Marmey	27.538	91.650
+Melongkhar	27.472	91.668
+Mirba	27.563	91.967
+Momai	27.547	91.908
+Muchat	27.712	91.717
+Mukto	27.546	91.925
+Muktur	27.580	91.663
+Murshindama	27.490	91.601
+Namazing	27.551	91.977
+Namkha Chu	27.682	91.708
+Nan-Cha-pu Ho	27.500	91.683
+Nuranang Waterfall	27.589	91.982
+Pajab	27.487	91.598
+Pamdung	27.535	91.660
+Pamghar	27.566	91.815
+Pangchen	27.683	91.767
+Phagon	27.722	91.999
+Phomang	27.513	91.695
+Qingershi	27.831	91.749
+Ramyang	27.515	91.655
+Redeng	27.785	91.710
+Rho	27.614	91.987
+Saierdinggong	27.745	91.727
+Sakpret	27.576	91.799
+Sakti	27.617	91.717
+Sakyur	27.552	91.800
+Sangestar Tso	27.722	91.827
+Sanghar	27.532	91.674
+Sazhe	27.578	91.799
+Sazo	27.521	91.692
+Senmuza	27.826	91.729
+Senu	27.568	91.864
+Shakti	27.611	91.714
+Shengdang	27.484	91.622
+Sherbang	27.555	91.710
+Sherjun La	27.878	91.621
+Shoktsen	27.742	91.732
+Shyo	27.589	91.860
+Shyro	27.574	91.946
+Singsore Ani Gompa	27.606	91.869
+Sirdi	27.647	91.723
+Socktsen	27.732	91.714
+Surbin	27.604	91.648
+Surva Sambha	27.762	91.721
+Taktsang	27.720	91.799
+Taktsang Chu	27.650	91.733
+Tawang	27.595	91.872
+Tawang Town	27.574	91.795
+Teli	27.558	91.844
+Temang	27.800	91.743
+Thagla ridge	27.850	91.672
+Thangdrong	27.781	91.804
+Thangdung	27.492	91.645
+Thiksi	27.674	91.704
+Thongleng	27.560	91.826
+Thongleng	27.573	91.792
+Thrillam	27.544	91.774
+Tokshing	27.481	91.594
+Trailhead	27.591	91.990
+Tsang Le	27.852	91.572
+Tsangdhar	27.807	91.642
+Tseretse	27.593	91.897
+Tsewkhar	27.572	91.935
+Tshothang	27.133	91.995
+Urgeling	27.581	91.871
+User	27.544	91.657
+Wangdong	27.782	91.781
+Wuminghu	27.785	91.815
+Xiapu	27.828	91.750
+Xiongbaze	27.567	91.976
+Yabab	27.550	91.699
+Yerphel	27.471	91.657
+Zemithang	27.711	91.730
+Zirkhim	27.759	91.699

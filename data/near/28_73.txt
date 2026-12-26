@@ -1,0 +1,441 @@
+AMBEDKAR NAGAR	28.000	73.348
+AZAD NAGAR	28.022	73.382
+Adsar	28.322	73.897
+Ajeetmana	28.565	73.388
+Akadeeyawala	28.317	73.378
+Aludia	28.522	73.508
+Amarsinghpura	28.036	73.315
+Ambedkar Colony	28.001	73.351
+Ansal shushant City	28.041	73.272
+Antyodaya Nagar	28.034	73.273
+Arjansar	28.905	73.944
+Arjunsar Station	28.932	73.868
+Asera	28.200	73.646
+Ashok Nagar	28.009	73.390
+Asrasar	28.885	73.781
+Awa	28.696	73.022
+BANDRA BAAS	28.004	73.313
+Baderan	28.692	73.764
+Badrasar	28.180	73.182
+Bagarwali Po	28.026	73.241
+Baladesar	28.827	73.766
+Balugwala Dhora	28.826	73.298
+Bamanwali	28.361	73.518
+Bambloo	28.128	73.512
+Bandarewala	28.264	73.059
+Bandha	28.342	73.562
+Bangla Nagar	28.036	73.271
+Banisar	28.074	73.903
+Baniyal ki Dhani	28.473	73.848
+Bapu Colony	28.019	73.332
+Bara Delana	28.590	73.613
+Barala	28.328	73.129
+Baranwali Talai	28.755	73.174
+Bari Kumhar ki Dhani	28.112	73.264
+Bariya	28.426	73.087
+Barju	28.356	73.159
+Basi Maiyan	28.022	73.850
+Bassi	28.018	73.848
+Bassi	28.372	73.880
+Beechhwal	28.089	73.354
+Beejhansar	28.273	73.868
+Beer Sangreu	28.702	73.874
+Bhadwan	28.474	73.545
+Bhagthali Dhora	28.248	73.540
+Bhairu Khiran	28.196	73.249
+Bhairu Payan	28.199	73.200
+Bhairupawa	28.200	73.200
+Bhangrala ki Dhani	28.591	73.227
+Bhanipura	28.335	73.894
+Bhansar	28.964	73.490
+Bharu Khiran	28.195	73.248
+Bheekhnera	28.680	73.632
+Bhojas	28.061	73.900
+Bhojasar	28.061	73.899
+Bhojera	28.201	73.640
+Bhojolaiwala Dhora	28.547	73.185
+Bhopalram ki Dhani	28.417	73.766
+Bhura ki Gol	28.121	73.180
+Bhuranwala Dhora	28.659	73.110
+Bichhwal	28.088	73.355
+Bikaner	28.016	73.317
+Binjasar	28.273	73.869
+Binjharwali	28.463	73.460
+Birmana	28.592	73.519
+Bodiyanwali	28.884	73.425
+Brindavan Enclave	28.042	73.398
+CHANAKYA NAGAR	28.006	73.345
+Cantonment	28.045	73.351
+Chak Asrasar	28.933	73.829
+Chak Bhanwariya	28.882	73.848
+Chak Garbi (Rural)	28.112	73.263
+Chak Jaswantsar	28.920	73.844
+Chak Jor	28.983	73.812
+Chak Phooldesar	28.539	73.712
+Chandra Devi Nagar	28.029	73.397
+Chandsar	28.354	73.980
+Chattargarh	28.671	73.125
+Chaukhunti Mohalla	28.021	73.311
+Chhila	28.735	73.963
+Chhillaali Dhani	28.752	73.988
+Chhipon Ka Mohalla	28.009	73.310
+Chhoti Kumhar ki Dhani	28.134	73.287
+Choudhary Bhimsen Nagar	28.066	73.277
+Choudhary colony	28.490	73.745
+Civil Lines	28.021	73.330
+Dabla Talab	28.347	73.592
+Dagon Ka Mohalla	28.019	73.301
+Daiya	28.063	73.119
+Daiyan	28.065	73.118
+Dandoosar	28.232	73.471
+Dandu	28.886	73.113
+Dandusar	28.233	73.470
+Daudsar	28.308	73.421
+Defence Colony	28.027	73.367
+Delana Bara	28.590	73.613
+Delana Chhota	28.571	73.661
+Delwa	28.279	73.963
+Delwan	28.279	73.961
+Derajsar	28.026	73.768
+Devi Kund	28.019	73.391
+Devikundsagar	28.019	73.389
+Dewali	28.217	73.200
+Dewasar	28.881	73.472
+Dhani Chhilan	28.752	73.988
+Dheerdan	28.574	73.975
+Dheereran Station	28.363	73.597
+Dhingania	28.514	73.830
+Dhirdan	28.572	73.976
+Dhirera	28.216	73.638
+Dhirera	28.411	73.591
+Dholeramagji Hissa	28.228	73.337
+Didwana	28.972	73.938
+Doodiwali	28.454	73.531
+Dulchasar	28.017	73.783
+Dulmera	28.427	73.618
+Dulmera Station	28.406	73.654
+Dungargarh	28.008	73.883
+Gabna @ Lalanwali	28.920	73.278
+Gaglai	28.597	73.104
+Gajpura	28.104	73.873
+Gandhiyan ki Pyau	28.046	73.159
+Gandhiyon ki Po	28.042	73.145
+Ganesh Vihar	28.004	73.258
+Garden City	28.014	73.411
+Gersar	28.156	73.456
+Gesura	28.814	73.865
+Gheghara	28.823	73.252
+Ghesura	28.813	73.866
+Ghulamwali Dhani	28.688	73.168
+Gopalsar	28.023	73.792
+Gopalyan	28.611	73.929
+Goplan	28.611	73.931
+Gourisar	28.695	73.227
+Gurudwara Colony	28.035	73.307
+Gusaina	28.808	73.742
+Gusainsar	28.249	73.941
+Gusaisar	28.065	73.636
+Hamera	28.199	73.658
+Hanseran	28.437	73.641
+Hanuman Nagar	28.015	73.397
+Haphasar	28.365	73.435
+Hathusar	28.934	73.553
+Hemasar	28.072	73.944
+Hemrajwala Dhora	28.647	73.119
+Himtasar	28.022	73.465
+Hindor	28.967	73.600
+Husangsar	28.157	73.414
+Husangsar Basti	28.153	73.414
+Hussainwali Dhani	28.670	73.158
+Inderprasth	28.031	73.387
+Inderpuram	28.007	73.382
+Indira Colony	28.039	73.322
+Jagar	28.920	73.558
+Jagdewala	28.307	73.469
+Jagnathtal	28.325	73.279
+Jaimalsar	28.114	73.035
+Jaisan	28.432	73.535
+Jakharwala	28.460	73.678
+Jalalsar	28.245	73.376
+Jalwali	28.272	73.178
+Jalwali Dhani	28.287	73.261
+Jambheshwar Nagar	28.016	73.282
+Jamsar	28.255	73.399
+Janakpuri	28.032	73.391
+Janjeu	28.092	73.777
+Jasuntsar	28.875	73.788
+Jaswantsar	28.876	73.787
+Jat Colony	28.047	73.332
+Jato Ki Dhani	28.200	73.360
+Jhanjheu	28.092	73.777
+Jiwansingh ki Dhani	28.024	73.155
+Jodasar	28.102	73.820
+Jodhasar	28.102	73.819
+Jogiyasan	28.418	73.767
+Joshiwara	28.012	73.307
+Kalasar	28.373	73.310
+Kaloo	28.380	73.890
+Kalu	28.380	73.892
+Kalubas	28.491	73.777
+Kalwas	28.490	73.777
+Kamisar	28.712	73.260
+Kanasar	28.134	73.310
+Kankarwala	28.611	73.725
+Kanta Khaturia Colony	28.011	73.358
+Kanvni	28.147	73.098
+Kapoorisar	28.643	73.922
+Kapurisar	28.643	73.923
+Karmisar	28.002	73.274
+Karnali	28.572	73.357
+Karnisar	28.343	73.055
+Karnisar Beekan	28.277	73.589
+Katariyasar	28.217	73.563
+Katriasar	28.213	73.575
+Kawni	28.148	73.097
+Kelan	28.463	73.259
+Kelasar	28.464	73.259
+Kendriya Vidyalaya No. 1 Colony	28.021	73.347
+Khaparsar	28.365	73.996
+Khapharsar	28.365	73.995
+Khara	28.200	73.389
+Kharbara	28.941	73.414
+Kharda	28.299	73.785
+Khari	28.343	73.638
+Kharia	28.971	73.911
+Kharro	28.299	73.785
+Kharwali	28.740	73.115
+Kheechiya	28.244	73.361
+Kheeleriya	28.540	73.524
+Kheenyera	28.478	73.563
+Khera	28.478	73.563
+Khichian	28.244	73.360
+Khokharana	28.551	73.571
+Khuwala Tibba	28.698	73.155
+Kishandas Ki Dhani	28.815	73.934
+Kishnasar	28.513	73.893
+Kishnovyas ki Dhani	28.791	73.296
+Kisturiya	28.330	73.485
+Kocharon Ka Mohalla	28.009	73.308
+Kodam Desar	28.049	73.081
+Koramdesar	28.047	73.081
+Kuchilpura	28.028	73.316
+Kuinana	28.722	73.600
+Kujti	28.352	73.688
+Kumana	28.725	73.596
+Kunda	28.537	73.293
+Ladera	28.220	73.512
+Lakhaniyon ki Po	28.053	73.130
+Lakhansar	28.874	73.348
+Lakhasar	28.102	73.871
+Lakhawar	28.554	73.426
+Lakhusar	28.329	73.192
+Lalera	28.862	73.824
+Lalera Patta Mahajan	28.862	73.823
+Laleran	28.530	73.563
+Lalgarh	28.039	73.320
+Lalsar	28.302	73.415
+Laxmi Vihar Colony	28.020	73.358
+Laxminarayansar	28.613	73.713
+Lodera	28.275	73.910
+Lodheran	28.275	73.909
+Lunkaransar	28.488	73.752
+Madiali	28.707	73.306
+Mahadeowali	28.708	73.308
+Mahajan	28.786	73.843
+Maharana	28.424	73.549
+Maji Sahiba ki Pyou	28.067	73.342
+Makrasar	28.421	73.372
+Malasar	28.231	73.506
+Maler Tala	28.711	73.213
+Malkisar	28.676	73.913
+Malkisar Bara	28.654	73.906
+Malkisar Chhota	28.677	73.913
+Manafarsar	28.554	73.975
+Manakrasar	28.219	73.862
+Manapursar	28.555	73.976
+Manera	28.716	73.628
+Mankarasar	28.219	73.862
+Manna	28.565	73.389
+Manoria	28.758	73.772
+Mansar Talai	28.002	73.027
+Mateshwari Nagar	28.030	73.385
+Mayur Vihar	28.027	73.377
+Meghwalo Ka Mohalla	28.038	73.387
+Mehrasar	28.216	73.137
+Mehron Ka Bas	28.028	73.320
+Mitharia	28.946	73.921
+Mithriya	28.946	73.921
+Modiya Talai	28.010	73.040
+Mohalla Choongran	28.015	73.302
+Mohkampura	28.699	73.838
+Mokalsar	28.998	73.903
+Mokhampura	28.700	73.837
+Molania	28.267	73.567
+Molaniya	28.260	73.573
+Moosalki	28.484	73.477
+Motasur	28.647	73.434
+Mothdoas ki Dhani	28.517	73.951
+Motigarh	28.484	73.115
+Motolai	28.630	73.494
+Mukta Prasad Nagar	28.044	73.287
+Murlidhar Vyas Colony	28.013	73.277
+Nagasar Pawaran	28.131	73.431
+Nagasar ki Pyou	28.078	73.382
+Nai Bhadera	28.607	73.823
+Naino Ka Bas	28.011	73.414
+Naino Ka Bass	28.017	73.405
+Nal Bari	28.045	73.200
+Nal Chhoti	28.022	73.189
+Nalbari	28.047	73.200
+Naorangdesar	28.078	73.546
+Narsisar	28.045	73.712
+Nathon ki Dhani	28.482	73.878
+Nathusar	28.380	73.944
+Nathusar Bass	28.021	73.285
+Nathuwas	28.507	73.263
+Nathwana	28.533	73.831
+Nathwana Station	28.566	73.817
+Naya Chak Jhor	28.959	73.806
+Naya Shahar	28.016	73.291
+Neprana Talav	28.006	73.786
+Nimbu Tonk	28.236	73.969
+Nogasar	28.131	73.432
+Norang Desar	28.076	73.545
+Nursar	28.233	73.217
+PATEL NAGAR	28.001	73.337
+POLYTECHNIC COLLEGE	28.009	73.339
+Pachar	28.593	73.993
+Pajavgiran Mohalla	28.033	73.311
+Pandusar	28.550	73.988
+Panpalsar	28.110	73.484
+Panpalsar ki Pyau	28.094	73.460
+Pareek Chowk	28.018	73.303
+Peepera	28.649	73.869
+Pemasar	28.079	73.417
+Phad Bazar	28.019	73.313
+Phulan	28.978	73.163
+Piperan	28.650	73.870
+Pratap Basti	28.027	73.310
+Pugal Phanta	28.028	73.297
+Punalsar	28.028	73.978
+Pundalsar	28.028	73.978
+Punrasar	28.211	73.790
+Purana Sahajrasar	28.344	73.759
+Purana Sohajrasar	28.344	73.760
+Purani Ginani	28.025	73.319
+Purera	28.211	73.655
+Pyau	28.008	73.853
+Pyau	28.010	73.933
+Pyau	28.047	73.282
+Pyau	28.085	73.911
+Pyau	28.390	73.183
+RANI BAZAR	28.006	73.320
+RD 247.800	28.584	73.841
+RD 620 Colony	28.574	73.042
+Raisar	28.050	73.480
+Raj Nagar	28.024	73.373
+Rajasar	28.491	73.348
+Rajasar	28.537	73.988
+Rajasar Bhatiyan	28.495	73.346
+Rajera Ananpura	28.218	73.695
+Rajpura	28.283	73.778
+Rajpura Hudan	28.517	73.919
+Rambagh	28.853	73.897
+Ramliali	28.360	73.520
+Ramnagar	28.805	73.384
+Rampura	28.984	73.727
+Rampura Basti	28.049	73.309
+Rampuria Havelis	28.012	73.305
+Ramsara	28.934	73.771
+Raner	28.884	73.286
+Raner Damolai	28.864	73.328
+Raner Damolai	28.886	73.284
+Ranga ki Dhani	28.118	73.137
+Ranisar	28.145	73.570
+Ranisar	28.905	73.946
+Ratnisar	28.842	73.795
+Rawalpura	28.560	73.209
+Rawansar	28.352	73.954
+Rawasar	28.351	73.954
+Rawatsar Kumharan	28.134	73.288
+Rekh Megana	28.641	73.596
+Ridmalsar Purohitan	28.022	73.396
+Ridmalsar Sipahiyan	28.008	73.401
+Rirmalsar	28.022	73.398
+Rojhan	28.534	73.704
+Rojri	28.806	73.072
+Roopera	28.212	73.658
+Runiya Bada Bass	28.217	73.638
+Rupalsar	28.101	73.996
+SHASTRI NAGAR	28.005	73.325
+SONI NAGAR	28.022	73.385
+SURAJPURA COLONY	28.015	73.363
+Sadhera	28.427	73.565
+Sadolai	28.617	73.268
+Sadul Ganj	28.013	73.339
+Saear	28.021	73.388
+Sahajarasar	28.346	73.745
+Salasar	28.071	73.979
+Samandsar	28.167	73.847
+Samta Nagar	28.040	73.336
+Sanjay Colony	28.044	73.297
+Sardarpura	28.411	73.132
+Sarera	28.194	73.649
+Sarita Vihar	28.026	73.399
+Sarvodya Basti	28.037	73.292
+Sattasar	28.595	73.074
+Sawalsar	28.381	73.347
+Sector 1	28.008	73.344
+Sector 2	28.017	73.276
+Sector 4	28.012	73.344
+Sector 5	28.012	73.351
+Sector Number 2	28.039	73.298
+Serpura	28.766	73.916
+Seruna	28.079	73.724
+Shaikhsar	28.605	73.980
+Sharah Dholera	28.277	73.320
+Sharah Jatan	28.172	73.175
+Sharah Kishnayat	28.004	73.016
+Sharah Koojiya	28.120	73.387
+Shardul Colony	28.018	73.325
+Shekhsar	28.605	73.978
+Sherpura	28.768	73.915
+Sherpura	28.946	73.345
+Sheruna	28.080	73.723
+Shiv Bari	28.002	73.362
+Shivbari	28.003	73.361
+Shobhasar	28.120	73.233
+Singrasar	28.965	73.985
+Sobhalai	28.521	73.480
+Sobhasar	28.120	73.234
+Sodhwali	28.418	73.486
+Soni Nagar	28.023	73.383
+Soolera	28.671	73.664
+Subhashpura	28.040	73.314
+Sudsar	28.014	73.783
+Surnana	28.449	73.696
+Swami Mohalla	28.017	73.297
+TILAK NAGAR	28.018	73.375
+Takhatpura	28.991	73.408
+Tejana	28.621	73.783
+Tejana Bas	28.648	73.786
+Tejrasar	28.023	73.664
+Thori	28.476	73.765
+Thotya	28.853	73.581
+Transport Nagar	28.026	73.323
+Uchchharang Desarwali Delwa	28.486	73.753
+Udana	28.567	73.787
+Udasar	28.040	73.380
+Udeshiyan	28.469	73.650
+Umrao Colony	28.061	73.361
+Unchaira	28.493	73.627
+Urmul Nagar	28.054	73.327
+Uttamdesar	28.352	73.565
+Vaidya Mangaram Colony	28.023	73.302
+Vaishalipuram	28.008	73.369
+Vaishno Dham Vihar	28.032	73.382
+Veer Teja Colony	28.019	73.381
+Vidhya Nagar	28.035	73.280
+Virat Nagar	28.032	73.377
+Ward Number 1	28.027	73.281
+Yashoda Nagar	28.035	73.412

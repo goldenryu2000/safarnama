@@ -37,8 +37,8 @@ function readTiff(v, base) {
   const out = {}, main = ifd(u32(4));
   const exif = main[0x8769] ? ifd(u32(main[0x8769] + 8)) : {};
   const when = exif[0x9003] || main[0x0132];
-  const d = when && /^(\d{4}):(\d\d):(\d\d)/.exec(text(when));
-  if (d && +d[1] > 1900) out.date = `${d[1]}-${d[2]}-${d[3]}`;
+  const d = when && /^(\d{4}):(\d\d):(\d\d)(?: (\d\d:\d\d:\d\d))?/.exec(text(when));
+  if (d && +d[1] > 1900) { out.date = `${d[1]}-${d[2]}-${d[3]}`; if (d[4]) out.taken = `${out.date}T${d[4]}`; }
   const gps = main[0x8825] ? ifd(u32(main[0x8825] + 8)) : {};
   if (gps[2] && gps[4]) {
     const lat = degrees(gps[2]) * (text(gps[1] ?? 0) === 'S' ? -1 : 1);

@@ -100,6 +100,12 @@ SIGHT = {'TMPL', 'FT', 'LK', 'FLLS', 'PASS', 'BCH', 'PK', 'ISL', 'SHRN', 'RUIN',
 # Populations that are plainly wrong in GeoNames.
 BADPOP = {'Rasapudipalem', 'Kallakurichi', 'Hanjishart', 'Bunagam Pohru Pet', 'Nowrangapur'}
 rows, seen = [], set()
+# Hindi names for station boards. OpenStreetMap first: it often has the local name next to the English one.
+board = {}
+for f in sorted((raw / 'osm').glob('*.tsv')):
+    for line in f.read_text().splitlines():
+        c = line.split('\t')
+        if len(c) == 8 and c[1] and re.fullmatch(r'[\u0900-\u097f ]+', c[0]): board.setdefault(plain(c[1]), []).append((float(c[6]), float(c[7]), c[0]))
 def add(name, lat, lng, kind, pop, alias):
     key = (plain(name).lower(), round(lat, 1), round(lng, 1))
     if key in seen: return
@@ -120,7 +126,9 @@ for line in zipfile.ZipFile(raw / 'IN.zip').read('IN.txt').decode().splitlines()
     name = plain(c[1]) if plain(c[1]) else c[1]
     name = RENAME.get(name, name)
     # People spell the same city differently (मुंबई, मुम्बई), so keep a few.
-    hindi = ' '.join([a for a in c[3].split(',') if re.fullmatch(r'[\u0900-\u097f ]+', a)][:4])
+    hindi_names = [a for a in c[3].split(',') if re.fullmatch(r'[\u0900-\u097f ]+', a)][:4]
+    hindi = ' '.join(hindi_names)
+    if len(hindi_names) == 1: board.setdefault(name, []).append((float(c[4]), float(c[5]), hindi))
     add(name, float(c[4]), float(c[5]), 0 if town else 1, pop, f"{OLD.get(name, '')} {hindi}".strip())
 def with_state(p):
     p[1] = state(p[3], p[2]); return p
@@ -128,6 +136,10 @@ with get_context('fork').Pool(6) as pool:
     if 'places' not in sys.argv[2:]: shapes_job = pool.apply_async(build_shapes)
     places = [p for p in pool.map(with_state, rows, 200) if p[1] is not None]
     if 'places' not in sys.argv[2:]: shapes_job.get()
+for p in places:
+    hi = next((h for a, b, h in board.get(p[0], []) if abs(a - p[2]) < .06 and abs(b - p[3]) < .06), None)
+    if hi: p.append(hi)
+print(sum(len(p) == 8 for p in places), 'with a Hindi name')
 places.sort(key=lambda p: (-(p[4] == 2), -p[5]))
 (root / 'data/places.json').write_text(json.dumps({'states': names, 'places': places}, ensure_ascii=False, separators=(',', ':')))
 print(len(places), 'places', (root / 'data/places.json').stat().st_size//1024, 'KB')

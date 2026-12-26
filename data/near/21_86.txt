@@ -1,0 +1,188 @@
+Achyutpur	21.303	86.555
+Agarpada	21.208	86.383
+Amjhori	21.857	86.319
+Analapal	21.533	86.669
+Anandapur	21.210	86.110
+Anandpur	21.214	86.123
+Anantapur	21.233	86.764
+Anantpur	21.230	86.761
+Ankurpur	21.592	86.670
+Aranji	21.105	86.428
+Aski	21.919	86.297
+Ayodhya	21.633	86.600
+Badbilla	21.977	86.779
+Bahanaga	21.341	86.765
+Baisinga	21.649	86.913
+Balarampur	21.871	86.387
+Balasore	21.502	86.922
+Balidiha	21.967	86.626
+Balunga Gadia	21.556	86.657
+Bampada	21.485	86.874
+Banaparia	21.264	86.617
+Bankipada	21.356	86.715
+Bant	21.118	86.322
+Banta	21.122	86.320
+Bara Khunta	21.715	86.634
+Baraguma	21.676	86.989
+Barapada	21.086	86.423
+Barasahi	21.728	86.744
+Barehipani	21.949	86.355
+Baripada	21.934	86.731
+Barsahi	21.728	86.740
+Bartana	21.279	86.729
+Basudebpur	21.125	86.739
+Bateswar	21.489	86.942
+Bawriora	21.595	86.668
+Begunia	21.095	86.658
+Belagadia	21.190	86.331
+Belrajhari Huli	21.698	86.352
+Berhampur	21.534	86.654
+Betjharana Parbat	21.764	86.516
+Betnoti	21.742	86.846
+Bhadrak	21.063	86.505
+Bhaudia	21.546	86.661
+Bideipur	21.015	86.819
+Bidu	21.327	86.739
+Bidubazar	21.340	86.745
+Bikrampur	21.322	86.466
+Bola	21.263	86.263
+Bonth	21.123	86.320
+Bonth Square	21.059	86.494
+Burigaon	21.761	86.172
+Chahala	21.985	86.292
+Chandinipur	21.529	86.666
+Chata Danda	21.777	86.383
+Chitarda	21.849	86.942
+Chudamani	21.138	86.779
+Dangadiha	21.502	86.325
+Dantur	21.333	86.583
+Darkhuli	21.498	86.598
+Debakunda	21.705	86.445
+Deogaon	21.163	86.051
+Dharampur	21.536	86.654
+Dhobimu	21.267	86.867
+Dimagadia	21.573	86.632
+Erei	21.087	86.527
+Fakirpur	21.201	86.154
+Final destination	21.927	86.573
+Gamai Nadi	21.140	86.819
+Gamui River	21.133	86.800
+Gandiberh	21.283	86.537
+Ganpati Pahar	21.731	86.279
+Ghasipura	21.215	86.111
+Ghuru Ghura Waterfall	21.427	86.734
+Gopalbindha	21.022	86.564
+Gopalpur	21.322	86.823
+Gurguria	21.866	86.249
+Haldia	21.944	86.328
+Harasapur	21.555	86.904
+Hiratikiri	21.453	86.841
+Ishwarpur	21.367	86.700
+Iswerpur	21.350	86.730
+Jamuani	21.956	86.214
+Jamujhadi	21.207	86.642
+Jhinkiria	21.819	86.989
+Jiragambhira	21.150	86.428
+Jirina	21.165	86.350
+Jokananda	21.472	86.747
+Joranda Falls	21.938	86.404
+Joshipur	21.969	86.084
+Junada	21.588	86.829
+Kalyani	21.312	86.850
+Kansa	21.235	86.580
+Kansbans Nadi	21.207	86.832
+Kantiachara Nadi	21.317	86.893
+Kaptipada	21.515	86.529
+Kasapa	21.338	86.458
+Kaupur	21.138	86.435
+Kendumundi	21.683	86.107
+Khaira	21.282	86.464
+Khanatapada	21.402	86.807
+Khannagar	21.456	86.879
+Khantapada	21.387	86.823
+Khejuri	21.805	86.304
+Khunta	21.713	86.626
+Kochiakoili	21.268	86.749
+Krishnachandrapur	21.838	86.808
+Kuamara	21.621	86.743
+Kulikhati	21.167	86.817
+Kupari	21.271	86.418
+Kusai Nadi	21.140	86.178
+Luipa Hill station	21.513	86.577
+Mahuldiha	21.422	86.165
+Makabari	21.873	86.434
+Manmathpur	21.104	86.672
+Mantri	21.649	86.807
+Mardarajpur	21.371	86.733
+Markona	21.207	86.615
+Mayura Huda	21.504	86.550
+Megasini	21.632	86.348
+Meghasani hill	21.648	86.359
+Mugunipur	21.347	86.743
+Muhanchuan	21.246	86.478
+Mundahata	21.316	86.423
+Munida	21.319	86.554
+Muruda	21.852	86.986
+Naana	21.893	86.386
+Naharapada	21.615	86.597
+Naichhanpur	21.170	86.672
+Nalanga	21.028	86.456
+Nandipada	21.145	86.262
+Naranpur	21.538	86.696
+Nechanpur	21.233	86.850
+Nilagiri	21.462	86.767
+Oupada	21.327	86.506
+Oupada	21.491	86.948
+Panchalingeswar Hill View	21.419	86.723
+Panchulingeswar	21.428	86.729
+Pangira	21.053	86.330
+Panibhandar	21.009	86.568
+Partappur	21.796	86.725
+Patuli	21.017	86.376
+Phulagadia	21.499	86.702
+Pithabata	21.940	86.578
+Podapatna	21.142	86.344
+Poradiha	21.559	86.436
+Pudamanadi	21.564	86.649
+Punasia	21.546	86.639
+Purusand	21.205	86.372
+Raidandia	21.580	86.578
+Raj Berhampur	21.536	86.654
+Rambhila	21.132	86.532
+Ramchandrapur	21.069	86.110
+Ranital-Kupari	21.503	86.906
+Remuna	21.528	86.872
+Rukunadeipur	21.066	86.683
+Sabarang	21.059	86.614
+Sailong	21.217	86.092
+Sainkul	21.119	86.138
+Salagadia	21.269	86.412
+Samia	21.071	86.642
+Samibrukhya Hill	21.538	86.433
+Sankhua	21.424	86.815
+Sardang	21.252	86.532
+Satkosia	21.360	86.145
+Sharata	21.440	86.343
+Similia	21.169	86.577
+Simlipal National Park	21.804	86.272
+Simlipalgarh	21.859	86.389
+Simria	21.320	86.043
+Sinduramundi Hill	21.518	86.580
+Sohso	21.220	86.331
+Sone Nadi	21.567	86.908
+Soro	21.282	86.688
+Soso	21.220	86.331
+Sripudamanjaripur	21.358	86.329
+Sujanpur	21.245	86.685
+Talpada	21.306	86.872
+Tangaria Hill	21.486	86.543
+Tarimul	21.181	86.032
+Tentulia	21.568	86.677
+Thakurmunda	21.525	86.150
+Thala	21.286	86.739
+Trikona	21.119	86.364
+Trilochanpur	21.250	86.495
+Tudigadia	21.297	86.626
+Tulasipur	21.029	86.217
+Udala	21.579	86.564
+Udambar	21.561	86.901

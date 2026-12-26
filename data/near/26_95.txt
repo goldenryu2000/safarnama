@@ -1,0 +1,170 @@
+Aniashu	26.125	95.078
+Atelao King	26.212	95.143
+Atseno King	26.102	95.118
+Banfera	26.957	95.226
+Bera	26.953	95.392
+Bonia	26.745	95.263
+Bonyu	26.848	95.667
+Chanu	26.953	95.338
+Chanu Zaklo	26.933	95.342
+Chatting	26.873	95.269
+Chen	26.581	95.078
+Chen Moho	26.580	95.098
+Chinhan	26.872	95.590
+Chinkoi	26.920	95.438
+Chohzu	26.597	95.043
+Choklangan	26.069	95.117
+Chongkhao	26.767	95.433
+Chop	26.747	95.428
+Chopnu	26.998	95.316
+Chopnyu	26.997	95.315
+Chui	26.693	95.019
+Chuyo Longpa	26.701	95.478
+Dadam	26.922	95.465
+Dan village	26.277	95.122
+Gotnu	26.728	95.377
+Hokyet	26.504	95.136
+Hukan	26.950	95.476
+Hungphoi	26.780	95.020
+Hunta	26.997	95.193
+ITC Dan	26.285	95.124
+Inshao King	26.097	95.125
+Jaboka	26.934	95.143
+Jagan	26.707	95.360
+Joum Ngan King	26.289	95.030
+Juyanglongkai	26.671	95.451
+Kaiho	26.800	95.422
+Kaimoi	26.853	95.416
+Kamhua Noknu	26.767	95.354
+Kamhua Noksa	26.750	95.358
+Kampong	26.722	95.411
+Kamsa	26.640	95.178
+Kamwelaikho	26.621	95.293
+Kamweloyi	26.637	95.262
+Kayonyasa	26.665	95.430
+Kayothela	26.669	95.421
+Kenjong	26.011	95.032
+Khanu	26.766	95.388
+Khao King	26.254	95.127
+Khasa	26.717	95.358
+Khelia Kingniu	26.075	95.185
+Kheti	26.961	95.510
+Khogla	26.847	95.451
+Khonsa	26.991	95.506
+Kingpao	26.112	95.078
+Konnu	26.704	95.316
+Konsa	26.679	95.319
+Kothung	26.913	95.606
+Kusong	26.210	95.014
+Laho	26.912	95.411
+Laju	26.903	95.575
+Lalan Tso	26.159	95.117
+Langnok	26.165	95.067
+Lapa	26.900	95.031
+Lapnan	26.992	95.482
+Lazu	26.898	95.578
+Long Ku	26.954	95.811
+Longding	26.887	95.320
+Longding Baptist mission centre	26.848	95.317
+Longkhai	26.882	95.406
+Longkhao	26.773	95.233
+Longleng	26.870	95.515
+Longnakshia	26.971	95.172
+Longo	26.981	95.419
+Longphong	26.782	95.289
+Longshen	26.674	95.115
+Longshen	26.693	95.076
+Longsom	26.938	95.308
+Longting	26.896	95.165
+Longwa	26.662	95.220
+Longzang	26.720	95.209
+Lower Jongji Havi	26.965	95.703
+Lower Kolam	26.930	95.596
+Lu	26.956	95.225
+Maihua	26.788	95.253
+Mintong	26.799	95.303
+Mokongjomthoi	26.247	95.125
+Moktowa	26.876	95.443
+Mon	26.725	95.030
+Monyakshu	26.440	95.030
+Naga Hills	26.000	95.000
+Namsa	26.944	95.057
+Namtolagaon	26.966	95.059
+New Tupi	26.984	95.462
+Nganting	26.861	95.089
+Nginu	26.843	95.380
+Ngisa	26.811	95.387
+Ngong Khai King	26.309	95.077
+Niaunu	26.823	95.298
+Niaunyu	26.854	95.318
+Niausa	26.819	95.296
+Niausao	26.820	95.280
+Noglo	26.862	95.593
+Nogna	26.946	95.630
+Nokhu	26.151	95.027
+Noklak	26.200	95.021
+Noksa	26.999	95.440
+Nokyan	26.895	95.198
+Nokyan	26.898	95.258
+Nokyan B	26.213	95.032
+Noum King	26.340	95.129
+Nyasa	26.768	95.179
+Nyasia	26.779	95.203
+Old Bunting	26.990	95.543
+Old Tupi	26.985	95.452
+Ozakho	26.980	95.352
+Pangchau	26.725	95.272
+Pesao	26.403	95.048
+Phomching	26.689	95.184
+Pukha	26.747	95.214
+Pulio Kouphoi	26.233	95.115
+Pumao	26.825	95.239
+Punsheng	26.800	95.550
+Raho	26.861	95.516
+Runu	26.949	95.228
+Sanglao East	26.067	95.015
+Sanglao West	26.063	95.004
+Sanliam	26.929	95.542
+Sannu	26.877	95.535
+Senua	26.899	95.335
+Senua Camp	26.890	95.361
+Senua Noksa	26.906	95.366
+Shangnyu	26.771	95.136
+Shinnyiu	26.344	95.084
+Shiu Ngan King	26.265	95.003
+Taknyu	26.309	95.032
+Tamkhung	26.382	95.006
+Tamkong	26.382	95.006
+Tang	26.705	95.119
+Thang Nokyan	26.215	95.025
+Thincha	26.943	95.517
+Thotet/Tsoshom King	26.181	95.123
+Throilo	26.531	95.152
+Thungjang	26.964	95.661
+Tisa Jo	26.993	95.196
+Tissa	26.913	95.366
+Tissa Camp	26.913	95.363
+Tizit	26.899	95.077
+Totokshinkhu	26.646	95.028
+Tuimei	26.816	95.073
+Tutnu	26.964	95.634
+Uper Jongji Havi	26.969	95.704
+Upper Kolam	26.937	95.599
+Wakka	26.792	95.448
+Wangla	26.807	95.005
+Wangti	26.513	95.073
+Wansa	26.957	95.337
+Wanu	26.930	95.258
+Wetting	26.715	95.179
+Woilan Kingphu	26.279	95.145
+Wolam Nyukking	26.265	95.104
+Wolam Nyukyan	26.260	95.098
+Wonthoi	26.224	95.086
+Wui	26.036	95.066
+Yannyu	26.882	95.200
+Yei	26.468	95.004
+Yongkhao	26.379	95.045
+Zakho	26.822	95.099
+Zangkham Chingnyu	26.809	95.191
+Zangkham Tingsa	26.846	95.166
+Zedua	26.888	95.305

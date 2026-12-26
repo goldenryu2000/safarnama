@@ -1,0 +1,141 @@
+Aibawk	23.552	92.699
+Aizawl	23.728	92.718
+Bahadurpara	23.950	92.084
+Baktawng	23.536	92.846
+Borchora	23.863	92.206
+Buangpui	23.236	92.746
+Buhban	23.815	92.961
+Bukpui	23.358	92.845
+Bungtlang	23.188	92.900
+Chailengta	23.944	92.001
+Chalfil Road	23.883	92.920
+Chalfil Tlang	23.850	92.930
+Chaltlang	23.749	92.725
+Chhimluang	23.946	92.313
+Chungtlang	23.690	92.571
+Dapchhuah	23.769	92.521
+Darlung	23.460	92.601
+Darngawn	23.344	92.529
+Dasda Bazar	23.946	92.207
+Durtlang	23.782	92.728
+Falkawn	23.625	92.727
+Gachirampara	23.901	92.206
+Harina	23.208	92.351
+Haulawng	23.060	92.774
+Hmuifang	23.450	92.759
+Hmundo	23.126	92.407
+Hmunpui	23.861	92.581
+Hmuntha	23.493	92.941
+Holangchari	23.112	92.507
+Holongchari	23.039	92.486
+Hruizam	23.014	92.548
+Hualngohmun	23.657	92.728
+Hualtu	23.529	92.916
+Jampai Tlang	23.915	92.272
+Jampuii Hills	23.965	92.278
+Kanghmun	23.554	92.575
+Keitum	23.232	92.911
+Keitumkawn	23.235	92.911
+Kelsih	23.634	92.721
+Khawlek	23.370	92.634
+Khawruhlian	23.869	92.877
+Kongtal	23.967	92.817
+Kulikawn	23.710	92.727
+Laisawrai	23.266	92.475
+Lallen	23.619	92.459
+Lallen	23.655	92.607
+Lenchim	23.599	92.931
+Lengpui	23.831	92.629
+Lungchem	23.126	92.687
+Lungchem	23.137	92.614
+Lungdar	23.638	92.594
+Lungsen	23.056	92.702
+Maite	23.521	92.994
+Mamit	23.916	92.494
+Mar?S?	23.261	92.401
+Marpara North	23.270	92.404
+Marpeta	23.267	92.404
+Mausen	23.018	92.738
+Mauzam	23.184	92.372
+Melriat	23.647	92.725
+Mission Vengthlang	23.713	92.712
+Mualkang	23.922	92.657
+Muallungthu	23.613	92.719
+Mualpheng	23.610	92.975
+Mualthuam	23.115	92.741
+Muktasinghpara	23.962	92.158
+Nakraihapara	23.998	92.101
+Neihbawi	23.837	92.744
+Neihbawi	23.932	92.715
+New Eden	23.935	92.321
+New Serchhip	23.333	92.855
+Nisapui	23.939	92.769
+North Lungsai	23.502	92.701
+North Mualthuam	23.123	92.741
+Old Lankar	23.257	92.341
+Paikhai	23.649	92.760
+Pangzawl	23.077	92.897
+Phaileng	23.700	92.492
+Phaileng	23.913	92.924
+Phalleng	23.698	92.489
+Phuldungsei	23.475	92.420
+Phuldungsei	23.819	92.261
+Pukzing	23.344	92.427
+Rabiraipara	23.696	92.047
+Ramlaitui	23.183	92.738
+Rawpui	23.147	92.898
+Reiek	23.699	92.607
+Sabual	23.460	92.597
+Sabual	23.864	92.263
+Sachal	23.693	92.965
+Sairang	23.810	92.652
+Saitlaw	23.972	92.575
+Saitual	23.683	92.967
+Saitual Helipad	23.694	92.978
+Sakhan	23.808	92.158
+Sakhan Tlang	23.841	92.156
+Salem Veng	23.707	92.737
+Sateek	23.546	92.703
+Sekhum	23.139	92.750
+Seling	23.723	92.855
+Sentlang	23.896	92.736
+Serchhip	23.310	92.857
+Serhmun	23.754	92.357
+Serhmun	23.858	92.153
+Serkmun	23.757	92.357
+Sesawng	23.750	92.854
+Sialsuk	23.395	92.755
+Sibutalung	23.583	92.700
+Sihphir	23.820	92.741
+Silsuri	23.382	92.365
+South Kanghmun	23.214	92.740
+Tachhip	23.583	92.721
+Tawitaw	23.967	92.717
+Tawizo	23.562	92.958
+Tawkzawl	23.880	92.852
+Thanlum	23.199	92.585
+Thenhlum	23.224	92.563
+Thenzawl	23.281	92.775
+Thenzawl	23.317	92.750
+Thiak	23.469	92.711
+Thingsulthliah	23.691	92.860
+Thorang Tlang	23.251	92.540
+Tieu	23.205	92.534
+Tlangnuam	23.708	92.717
+Tualbung	23.762	92.940
+Tuichhama	23.927	92.218
+Tuidam	23.927	92.369
+Tuilutkawn	23.715	92.447
+Tuirial	23.722	92.799
+Tuirial Airfield Peng	23.737	92.797
+Tuirini	23.848	92.830
+Tukaw	23.049	92.475
+Tukkalh	23.932	92.372
+Tukkaln	23.930	92.369
+Twakzawl	23.954	92.777
+Udaypur	23.373	92.352
+Vanghmun	23.988	92.279
+West Bunghmun	23.182	92.489
+Zemabawk	23.739	92.745
+Zobawk	23.558	92.830
+Zotlang	23.829	92.484

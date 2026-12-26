@@ -1,0 +1,132 @@
+Abhepur	28.128	81.029
+Amethi	28.017	81.050
+Anantapur	28.435	81.094
+Arnauwa	28.431	81.054
+Babu Gaun	28.036	81.623
+Bada Prasanpuruwa	28.035	81.641
+Baidi	28.455	81.029
+Bakauli	28.020	81.655
+Bakotia	28.067	81.585
+Balegaun	28.027	81.619
+Balegaun Chok	28.028	81.620
+Bangaun	28.439	81.073
+Bardhuwaphata	28.466	81.008
+Bhagupurwa Gau	28.000	81.672
+Bhaluphanta	28.409	81.082
+Bhatanpur Gaun	28.021	81.633
+Bhawaniapur Gaun	28.027	81.630
+Bubuliya Chok	28.050	81.628
+Chainpur	28.390	81.118
+Charbahini Chok	28.051	81.620
+Chaulika Chok	28.035	81.610
+Chota Parsanpuruwa	28.034	81.643
+Chotki Bhimmapur	28.399	81.108
+Dadhena Nala	28.145	81.419
+Dharmanpur	28.183	81.233
+Dhaurahara	28.000	81.089
+Dhobinpur	28.418	81.121
+Dhunde Gaun	28.058	81.597
+Dhusi	28.476	81.004
+Dolphin spot area	28.422	81.048
+Dondra Nala	28.013	81.583
+Durganagar	28.391	81.098
+Ganesh Man Chok	28.054	81.616
+Gangapur	28.039	81.634
+Gangarampuruwa	28.036	81.657
+Gaudibatanpur	28.435	81.054
+Gauripuruwa	28.026	81.659
+Girgitti	28.000	81.233
+Godiyana	28.393	81.108
+Gularia	28.150	81.117
+Gulariya	28.205	81.346
+Harkhapur	28.150	81.217
+Hirmaniya Chok	28.015	81.641
+Hirmaniya Gaun	28.022	81.645
+Jaispur Gaun	28.030	81.604
+Jamunaha Gaun	28.018	81.603
+Jhapti	28.367	81.185
+Jungalisingh Purwa Gau	28.006	81.676
+Kadadhik	28.471	81.014
+Kafara	28.083	81.050
+Kalikapur	28.080	81.582
+Kallupuruwa	28.035	81.636
+Karnali Nadi	28.418	81.033
+Katarnianghat	28.379	81.140
+Kathkanpur	28.030	81.646
+Khaira Dachhin Tol	28.475	81.014
+Khaira Uttar Tol	28.477	81.012
+Khaireni	28.385	81.241
+Khakraula	28.437	81.034
+Kiran Nala	28.040	81.494
+Krishnanagar	28.467	81.007
+Krishnanagar Chauraha	28.473	81.006
+Kumaran Tol	28.058	81.626
+Kusumghat	28.457	81.000
+Lahure Tole	28.403	81.104
+Lalapur	28.038	81.648
+Lalapur Chok	28.037	81.646
+Lalchipur	28.396	81.099
+Lalpur	28.395	81.191
+Laukahi	28.167	81.400
+Loharampurwa Gau	28.018	81.665
+Loliyanpuruwa	28.032	81.656
+Madaria	28.000	81.488
+Mahapuruwa	28.039	81.626
+Mahendranagar	28.023	81.626
+Mahendranagar Chok	28.024	81.629
+Maila Khola	28.344	81.137
+Man Khola	28.028	81.458
+Mand Nadi	28.017	81.450
+Mango Garden	28.207	81.340
+Manjhara	28.389	81.205
+Manjhra	28.033	81.183
+Maubheri Tol	28.445	81.030
+Mihinpurwa	28.031	81.381
+Mohan River	28.283	81.083
+Mohanpur	28.040	81.652
+Motipur	28.033	81.367
+Mukta Kamaiya Tole	28.413	81.112
+Nadai Gaun	28.044	81.591
+Nakai Nala	28.094	81.433
+Narayanpur	28.000	81.729
+Nawa Purwa	28.017	81.383
+Nepalgunj	28.059	81.626
+Nibia	28.017	81.617
+Niwaji Gaun	28.055	81.591
+Ostajpur	28.410	81.127
+Pachpokara Gaun	28.034	81.584
+Pahadipur	28.379	81.196
+Paraspur Chok	28.055	81.607
+Paraspur Gaun	28.054	81.605
+Patharbojhi	28.384	81.221
+Phanta	28.434	81.072
+Piprihawa Gaun	28.016	81.617
+Pratipur	28.462	81.038
+Radha Krishna Chowk	28.206	81.344
+Rajapur	28.190	81.471
+Rajapur	28.431	81.091
+Ram Danda	28.427	81.045
+Roinibojhi	28.445	81.037
+Rupadiya	28.013	81.597
+Rupidiha	28.017	81.583
+Sai Gaun	28.039	81.577
+Samarda	28.000	81.020
+Sangharsanagar	28.421	81.080
+Shankarpur	28.394	81.087
+Sonaha	28.379	81.236
+Sonaphata	28.464	81.029
+Suhiya Chok	28.022	81.618
+Sujauli	28.217	81.150
+Sukha Nala	28.206	81.301
+Tangpasari Gaun	28.023	81.607
+Tediya	28.438	81.099
+Thukaila Gaun	28.041	81.603
+Tilkana	28.188	81.455
+Tosrahna	28.001	81.301
+Traffic Chok	28.040	81.613
+Tribhuvan Chok	28.058	81.624
+Udhaupuruwa	28.028	81.639
+Urra	28.050	81.267
+dailekhitol flood prone area	28.457	81.015
+flood prone area Janakpur	28.478	81.039
+nayabasti flood prone area	28.457	81.008

@@ -1,0 +1,455 @@
+AG Colony	25.656	94.108
+Akhegwo	25.724	94.681
+Amahator	25.942	94.747
+Anatongre	25.969	94.831
+Angem	25.063	94.091
+Ao	25.616	94.114
+Aso	25.788	94.734
+Avang Khung	25.574	94.875
+Bayavu	25.687	94.106
+Betang	25.700	94.900
+Bilei Kuki	25.018	94.043
+Botsa	25.856	94.158
+Bunglung	25.074	94.042
+Chakhabama	25.671	94.196
+Chammu	25.061	94.651
+Chamu	25.067	94.644
+Chandmari	25.661	94.105
+Chedema	25.682	94.145
+Chedema Model	25.689	94.154
+Chesezu	25.680	94.271
+Cheswezumi	25.680	94.272
+Chetheba	25.668	94.263
+Chida	25.498	94.229
+Chiephobozou	25.782	94.097
+Chiephobozou	25.815	94.140
+Chikiuponger	25.918	94.920
+Chilivai Phaibung	25.406	94.347
+Chingai	25.317	94.498
+Chingjaroi Khullen	25.402	94.418
+Chingjui	25.404	94.421
+Chingmai Khullen	25.469	94.372
+Chinkhu	25.825	94.603
+Chipoketami	25.799	94.483
+Chipur	25.978	94.995
+Chizami	25.599	94.392
+Choithar	25.080	94.399
+Choshinyu	25.912	94.046
+Chozuba	25.736	94.332
+Chozuba HQ	25.737	94.338
+Chunlika	25.981	94.237
+Ciechama	25.809	94.140
+Daklane	25.672	94.106
+Dazipfu	25.550	94.850
+Denglen	25.101	94.080
+Dihoma	25.734	94.197
+Dolaithabi	25.005	94.028
+Dongsum	25.013	94.143
+Dzuko Valley	25.607	94.001
+Dzuko Valley Base Camp	25.626	94.002
+Dzukou Valley Viewpoint	25.558	94.088
+Ehenu	25.978	94.270
+Ekouphai	25.039	94.015
+Enhulumi	25.587	94.367
+Fakim	25.818	94.976
+Finch Corner	25.015	94.311
+Gallam	25.136	94.086
+Gambal	25.012	94.700
+Gampum	25.075	94.113
+Gangpikon	25.055	94.120
+Gangpiyang	25.024	94.016
+Gariphema	25.778	94.210
+Gariphema	25.814	94.227
+Gaziphema	25.501	94.388
+Ghatashi HQ	25.852	94.330
+Ghathashi	25.853	94.330
+Ghokhuvi	25.848	94.553
+Ghukiye	25.998	94.448
+Gidemi	25.621	94.384
+Glory Peak	25.563	94.300
+Gukhanyu	25.929	94.261
+Haijang	25.021	94.704
+Hakkomute	25.648	94.883
+Hangoipat	25.078	94.059
+Hangokaphung	25.048	94.653
+High School Colony	25.695	94.097
+Hkacha Bum	25.133	94.750
+Hkayam Bum	25.167	94.650
+Hospital Colony	25.670	94.095
+Hting Hting Bum	25.050	94.750
+Huime	25.245	94.315
+Huishu	25.246	94.553
+Humpum	25.069	94.353
+Hungpung	25.063	94.346
+Hutsu	25.710	94.744
+Ichai Goyang	25.083	94.011
+Ighanumi	25.760	94.312
+Ikou	25.039	94.017
+Jakhama	25.585	94.135
+Jakhama HQ	25.576	94.093
+Jakhama HQ	25.581	94.126
+Jangnoi	25.099	94.122
+Japfii	25.598	94.067
+Japvo	25.597	94.067
+Jeichekha	25.577	94.923
+Jenty	25.824	94.858
+Jessami	25.617	94.539
+Jotsema	25.676	94.061
+Jotsoma	25.674	94.062
+Kachai	25.237	94.275
+Kachoupung Kuki	25.072	94.719
+Kachoupung Tangkhul	25.085	94.718
+Kade	25.531	94.268
+Kalhang Khullen	25.249	94.456
+Kami	25.546	94.266
+Kampal Mol	25.000	94.733
+Kampha	25.087	94.233
+Kandinu	25.999	94.255
+Kapamudzu	25.533	94.297
+Karong	25.303	94.045
+Kedima	25.560	94.178
+Kekrima	25.581	94.220
+Keor	25.925	94.734
+Kewetheza	25.527	94.256
+Kezo Town	25.643	94.200
+Kezocha	25.601	94.194
+Khamson	25.196	94.147
+Kharasom	25.454	94.467
+Khayang	25.101	94.640
+Khayang Tility Waterfall	25.117	94.687
+Khayangung	25.187	94.621
+Khezhakeno	25.514	94.208
+Khomunnom	25.092	94.124
+Khongjil Khongjai	25.028	94.024
+Khongjiri	25.725	94.929
+Khongka	25.678	94.882
+Khongsa	25.782	94.910
+Khonoma	25.654	94.022
+Khukiye	25.920	94.426
+Khulazu Basa	25.656	94.280
+Khuza	25.775	94.472
+Khuzama	25.535	94.135
+Khuzami	25.767	94.474
+Kichang	25.969	94.705
+Kidzematuma	25.768	94.243
+Kigwema	25.605	94.127
+Kigwema Town	25.602	94.119
+Kijumetouma	25.765	94.231
+Kikruma	25.581	94.220
+Kilami	25.864	94.416
+Kilo Old	25.910	94.450
+Kiphire	25.887	94.786
+Kiphire Town	25.884	94.787
+Kiruphe Basa	25.726	94.022
+Kiruphema Bawe	25.723	94.019
+Kisetong	25.958	94.702
+Kitagha	25.980	94.238
+Kitami	25.980	94.308
+Kiusam	25.907	94.916
+Kivikhu	25.844	94.507
+Kiyekhu	25.934	94.510
+Kohima	25.662	94.102
+Kohima Village Gate	25.675	94.110
+Koiri	25.243	94.452
+Konyak	25.616	94.113
+Kuvukhu	25.792	94.694
+Lakhamai	25.390	94.302
+Lamlang	25.085	94.282
+Lanchah	25.028	94.550
+Langzanger	25.888	94.704
+Laniye River	25.671	94.556
+Laphurak	25.024	94.102
+Laruri	25.679	94.838
+Lasumi	25.537	94.238
+Lazami	25.857	94.249
+Leishan	25.134	94.194
+Lekromi	25.548	94.271
+Lephori	25.614	94.623
+Leplen	25.021	94.147
+Lerie	25.652	94.109
+Leshemi	25.533	94.233
+Lhungtin	25.079	94.117
+Longbi Hirei	25.208	94.461
+Longkhimvong	25.758	94.890
+Longmatra	25.797	94.742
+Longmatra HQ	25.786	94.746
+Longtsunger	25.885	94.896
+Lopfukhong	25.700	94.932
+Lower Kachai	25.187	94.228
+Lower Khomi	25.641	94.394
+Lower Phaibung	25.381	94.363
+Lozaphohemi	25.635	94.486
+Luirei Simphung	25.268	94.431
+Lukami	25.983	94.667
+Lukhami	25.977	94.662
+Lunghan	25.174	94.440
+Lunghar	25.170	94.437
+Lungreiphung	25.028	94.364
+Lungshang Kong	25.031	94.318
+Maibung Likli	25.001	94.002
+Maihpok	25.957	94.839
+Makeng	25.106	94.032
+Makeng Katomei	25.290	94.034
+Makeng Ngamneh	25.128	94.061
+Makeng Ngulrou	25.077	94.051
+Makeng Nunglou	25.085	94.077
+Makeng peak	25.113	94.030
+Makokching	25.054	94.031
+Makokching Harna Tlang	25.045	94.053
+Mao Gate	25.514	94.137
+Mao Songsang	25.513	94.141
+Maojang	25.050	94.061
+Maram	25.414	94.095
+Matakhong	25.086	94.082
+Meluri	25.684	94.628
+Mengujuma	25.770	94.004
+Merima	25.713	94.091
+Mesulumi	25.579	94.343
+Metikumi	25.583	94.583
+Metonger	25.922	94.892
+Mezo Basa	25.682	94.033
+Mezoma	25.673	94.018
+Midland Colony	25.666	94.104
+Mima	25.610	94.143
+Mimi	25.710	94.906
+Minister Hill	25.650	94.099
+Mishilimi	25.887	94.263
+Mitelephe	25.625	94.183
+Mol Len	25.500	94.750
+Molkon	25.093	94.071
+Molkon Bazar	25.088	94.077
+Moya	25.775	94.848
+Mullam	25.033	94.192
+Naga Bazar	25.676	94.107
+Naphai	25.083	94.078
+Natsimi	25.916	94.299
+Nerhema	25.780	94.120
+Netsami	25.868	94.718
+New Boljang	25.017	94.062
+New Phor	25.752	94.775
+New Resithsi	25.963	94.749
+New Tusom	25.422	94.577
+New Vongti	25.793	94.807
+Ng. Phainom	25.060	94.061
+Ngamju	25.288	94.225
+Ngarikhunaw	25.342	94.329
+Ngawar	25.280	94.256
+Ngoromi	25.756	94.721
+Nitoi	25.845	94.698
+Nsunyu	25.980	94.235
+Nungka	25.060	94.020
+Nungon	25.010	94.410
+Nutsu	25.969	94.851
+Oinam	25.351	94.198
+Old Khokon	25.221	94.297
+Old Risethsi	25.966	94.761
+PWD Colony	25.663	94.104
+Pang	25.939	94.958
+Pangjang	25.088	94.047
+Paomata	25.477	94.206
+Paorei	25.235	94.398
+Peducha	25.739	94.007
+Penkim	25.801	94.934
+Pfuchama	25.644	94.130
+Pfutsero	25.572	94.297
+Pfutseromi	25.560	94.284
+Phaibung Khullen	25.427	94.339
+Phaibung Khunou	25.399	94.355
+Phaijang	25.046	94.025
+Phaikon	25.133	94.078
+Phalee	25.143	94.284
+Phek	25.667	94.500
+Phek	25.710	94.463
+Phekerkrie Basa	25.884	94.040
+Phekerkrie Bawe	25.862	94.056
+Phelungre	25.923	94.816
+Phering	25.175	94.370
+Phesama	25.630	94.115
+Phezhu	25.667	94.076
+Phisami	25.999	94.686
+Phokhungri	25.603	94.835
+Phor	25.738	94.774
+Phungcham	25.212	94.389
+Phungta	25.087	94.714
+Phungtha	25.096	94.665
+Phuvkiu	25.866	94.834
+Poi	25.278	94.557
+Porba	25.617	94.331
+Porter Lane	25.655	94.100
+Pungro	25.814	94.846
+Purorr	25.987	94.797
+Purul	25.378	94.217
+Purum Khunou	25.004	94.025
+Purum Likli	25.011	94.022
+Raipalomei	25.352	94.324
+Ramva	25.005	94.273
+Rangazumi	25.964	94.023
+Razieba	25.521	94.326
+Ringui	25.053	94.252
+Rishetsu	25.959	94.750
+Roni	25.055	94.570
+Rusoma Village	25.724	94.138
+Sadang peak	25.013	94.083
+Sadu Koireng	25.029	94.025
+Sahamphung	25.046	94.550
+Saijang	25.066	94.022
+Saikho	25.089	94.003
+Saikul	25.060	94.029
+Sakhai	25.880	94.503
+Sakhalu	25.975	94.513
+Sakraba	25.616	94.362
+Sakraba HQ	25.624	94.366
+Salomi	25.794	94.893
+Samphure	25.833	94.773
+Sampurre	25.833	94.775
+Sanakeithel	25.034	94.153
+Sangkumti	25.914	94.873
+Saptiqa	25.990	94.398
+Satakha	25.925	94.436
+Satakha HQ	25.929	94.448
+Satang Kuki	25.013	94.050
+Sathazumi	25.760	94.363
+Satoi	25.833	94.572
+Satuza	25.699	94.757
+Sechu Zubza	25.712	94.041
+Sechuma	25.695	94.034
+Seiyhama	25.864	94.109
+Sekruzu	25.762	94.367
+Sekruzu	25.786	94.416
+Senapati	25.273	94.027
+Sendenyu	25.906	94.121
+Seyochung	25.925	94.644
+Shangshak Khullen	25.010	94.337
+Shingcha	25.010	94.498
+Shiroy	25.130	94.419
+Shirui Kashung	25.107	94.457
+Shoipu	25.962	94.427
+Shongphel	25.013	94.185
+Shorbung	25.260	94.134
+Singrep	25.920	94.768
+Sirarakhong	25.078	94.236
+Sirire	25.911	94.767
+Siruhi Kashong	25.106	94.458
+Sitimi	25.838	94.666
+Sochumei	25.483	94.233
+Sohumi	25.719	94.494
+Somdal	25.168	94.289
+Somphung	25.125	94.083
+Songpehjang	25.049	94.028
+Songphel Khullen	25.063	94.053
+Songsong	25.498	94.137
+Sorbung	25.260	94.130
+Sukhai	25.881	94.504
+Sukimi	25.993	94.858
+Sukiur	25.993	94.844
+Sumdal	25.166	94.285
+Sumi	25.616	94.114
+Sutsu	25.698	94.841
+Sweba	25.569	94.135
+Tadubi	25.481	94.139
+Tallui	25.190	94.325
+Talui	25.191	94.325
+Tanrui	25.139	94.167
+Taphou	25.253	94.013
+Taphou Kuki	25.244	94.010
+Tekhenkiu	25.871	94.983
+Tengkonphai	25.076	94.059
+Tenipu	25.532	94.085
+Tesophenyu Old	25.971	94.211
+Tethuyo	25.821	94.774
+Thakiye	25.801	94.642
+Thanamir	25.777	94.955
+Thangkanphai	25.058	94.025
+Thazuvi	25.854	94.691
+Ther River	25.637	94.593
+Thetsumi	25.553	94.396
+Thipuzu	25.626	94.268
+Thizama	25.744	94.109
+Thongsonyu	25.880	94.985
+Thonokhyu	25.969	94.906
+Thonoknyu Town	25.989	94.907
+Thonoknyu Village	25.971	94.905
+Throngkim	25.866	94.914
+Thsoiphu	25.977	94.966
+Thulun	25.861	94.920
+Tikenvong	25.836	94.866
+Tingpibung	25.046	94.132
+Tokiye	25.962	94.586
+Tongou	25.039	94.244
+Tsaikiyang	25.976	94.667
+Tsaphimi	25.981	94.298
+Tseminyu	25.923	94.222
+Tsiemekhuma	25.885	94.134
+Tsiemekhuma Basa	25.870	94.139
+Tsiese Basa	25.755	94.080
+Tsiesema Bawe	25.743	94.089
+Tsogin	25.946	94.040
+Tsongphong	25.818	94.751
+Tsonsunyu	25.899	94.128
+Tsuhoto	25.803	94.615
+Tsukomi	25.990	94.640
+Tsungar	25.899	94.693
+Tsungdang	25.835	94.969
+Tsupfume	25.549	94.322
+Tsuruhu	25.823	94.566
+Tsutuho	25.806	94.614
+Tuinem	25.115	94.248
+Tukunasami	25.943	94.392
+Tungjoy	25.484	94.235
+Tuphema	25.481	94.136
+Tusam	25.076	94.049
+Tusom Khullen	25.405	94.586
+Tusora Khulan	25.401	94.589
+Tuthezu	25.815	94.798
+Ukhrul	25.098	94.361
+Usutomi	25.974	94.383
+Utonglok	25.012	94.035
+Viphoma	25.841	94.008
+Viswema	25.564	94.147
+Viyilho	25.975	94.602
+Vongva	25.849	94.856
+Wahong	25.487	94.552
+Waichei	25.081	94.082
+Walpabung	25.128	94.066
+Wazeho	25.665	94.720
+Waziho	25.691	94.718
+Weziho	25.670	94.695
+Wuzu	25.734	94.776
+Xuivi	25.890	94.466
+Yangmudum	25.934	94.727
+Yangzitong	25.945	94.651
+Yezashimi	25.964	94.620
+Yingshukur	25.958	94.774
+Zalenphai	25.060	94.064
+Zaonger	25.857	94.904
+Zapami	25.535	94.246
+Zhadima	25.791	94.064
+Zhekiya	25.930	94.490
+Zhevishe	25.978	94.389
+Zhobumai	25.469	94.371
+Zhumkiri	25.881	94.863
+Zimkiur	25.891	94.854
+Ziphenyu	25.963	94.209
+Zuketsa	25.538	94.233
+Zulhami	25.825	94.391
+Zungki River	25.783	94.756
+Zunheboto	25.967	94.517
+Zunpha	25.914	94.204
+angami	25.616	94.114
+big Cross	25.554	94.062
+chakhesang	25.616	94.114
+chang	25.616	94.114
+chumpo	25.616	94.114
+garo	25.616	94.114
+grain terraces	25.580	94.127
+kachari	25.616	94.114
+khiamniungan	25.616	94.114
+kuki	25.616	94.114
+phom morung	25.616	94.113
+pochury	25.616	94.114
+rengma	25.616	94.114
+rice terraces	25.603	94.119
+sangtam	25.616	94.114
+yimkhiung khiangyam	25.616	94.114
+zeliang	25.616	94.114
+zhipu village nagaland	25.624	94.744

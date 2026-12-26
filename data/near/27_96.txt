@@ -1,0 +1,134 @@
+Alubari	27.834	96.011
+Brahmakund	27.875	96.363
+Budh	27.899	96.519
+Changliang	27.918	96.206
+Changro	27.783	96.350
+Chantam	27.701	96.223
+Chenguinty	27.886	96.852
+Chira	27.726	96.485
+Chongkham	27.809	96.033
+Chonkham	27.806	96.041
+Chulam Pass	27.788	96.714
+Chutong	27.992	96.575
+Cibi-Karhe	27.739	96.330
+Dapha Bum	27.661	96.699
+Dapha River	27.483	96.482
+Deban	27.504	96.376
+Demwe	27.899	96.295
+Digaru	27.888	96.049
+Dingliang	27.991	96.417
+Diyun	27.540	96.101
+Ekailing	27.999	96.613
+Gai	27.917	96.947
+Guna Nagar	27.810	96.057
+Halla	27.966	96.963
+Hawai	27.885	96.820
+Hkabawng Kawng	27.167	96.833
+Hoot Valley	27.773	96.886
+Hpungan Pass	27.492	96.914
+Hta Haw (3)	27.182	96.085
+Hukawng Pass	27.159	96.965
+Hunung	27.874	96.945
+Jairampur	27.357	96.013
+Jayrampur	27.351	96.016
+Jethrok (1)	27.264	96.290
+Jirigam	27.959	96.232
+Jorong	27.434	96.006
+Jotin Kaikhe	27.457	96.061
+Kablongpu	27.977	96.402
+Kadum	27.791	96.180
+Kaikhepother	27.448	96.065
+Kaladun	27.984	96.974
+Kalin	27.965	96.971
+Kambing	27.990	96.633
+Kamku	27.500	96.500
+Kamphu	27.719	96.487
+Kathang	27.294	96.031
+Khagam	27.510	96.185
+Khampti Pani	27.928	96.957
+Khantai	27.238	96.185
+Kharem	27.816	96.130
+Kharem River	27.819	96.135
+Kharsang	27.421	96.021
+Khasan Joglei	27.443	96.029
+Khrawit	27.904	96.944
+Kibom	27.981	96.424
+Kuimbum	27.958	96.705
+Kumki	27.275	96.908
+Kuttom	27.444	96.027
+Lamaliang	27.998	96.426
+Langthap	27.985	96.529
+Laxmi Nagar	27.908	96.281
+Lepanglat	27.941	96.703
+Loklai	27.148	96.050
+Lungpang Bum	27.261	96.198
+Machum	27.311	96.140
+Maium (Patkai) Bum	27.184	96.029
+Manan	27.548	96.080
+Manchal	27.984	96.639
+Matkrong	27.856	96.982
+Miao	27.487	96.206
+Minjong	27.945	96.953
+Minzong	27.889	96.908
+Mologam	27.996	96.384
+Mpen	27.500	96.250
+Mpong	27.790	96.127
+Naling	27.182	96.085
+Namchik	27.340	96.034
+Namnenglong Madin	27.633	96.950
+Namphai 1	27.444	96.101
+Namphainong	27.446	96.090
+Namphainong Kaisan	27.453	96.085
+Nampong	27.292	96.117
+Neirong	27.458	96.095
+Neotan	27.459	96.089
+New Chingsa	27.435	96.032
+New Khamdu	27.351	96.010
+New Kunyem	27.327	96.405
+New Lisan	27.428	96.043
+New Longkey	27.436	96.026
+New Plone	27.439	96.092
+New Putok	27.317	96.209
+Nongtham	27.449	96.029
+Nring	27.547	96.103
+Old Plone	27.433	96.108
+One Mile	27.231	96.172
+Pangsau Pass	27.248	96.154
+Pansaung	27.237	96.167
+Parasuram Kund	27.879	96.358
+Paya	27.888	96.027
+Phangran Razi	27.624	96.915
+Phonkan Razi	27.508	96.935
+Phonyin Razi	27.667	96.971
+Posung	27.238	96.158
+Rahagam	27.987	96.440
+Rungarh	27.877	96.942
+Samblai	27.840	96.679
+Samdul	27.886	96.922
+Samkhidong	27.453	96.073
+Shirong	27.904	96.941
+Siddi Pass	27.253	96.885
+Taipi Duidam	27.289	96.070
+Takai	27.234	96.197
+Takai	27.251	96.239
+Tapun	27.578	96.383
+Taushik	27.791	96.179
+Tawai	27.792	96.780
+Tepang	27.969	96.719
+Tezu	27.913	96.129
+Tezu	27.925	96.165
+Thaho (1)	27.226	96.130
+Thaho (2)	27.206	96.123
+Thaho (3)	27.169	96.075
+Tiding	27.978	96.395
+Tikhak Rima Putok	27.337	96.217
+Tila	27.967	96.917
+Tilai	27.670	96.315
+Towa	27.990	96.641
+WWII Cemetery	27.314	96.054
+Wakro	27.781	96.350
+Walang	27.883	96.855
+Wintong	27.369	96.213
+Yashong Camp	27.975	96.969
+Yokun	27.192	96.092
+Ziro-Kamja	27.757	96.347

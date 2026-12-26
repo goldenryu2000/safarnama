@@ -1,0 +1,138 @@
+Abhay Nagar	23.846	91.289
+Agartala	23.831	91.282
+Akhaura	23.868	91.209
+Amarpur	23.516	91.655
+Ambasa	23.936	91.854
+Ambassa	23.922	91.851
+Ampi Bazar	23.624	91.613
+Ampinagar	23.675	91.635
+Amratali	23.500	91.179
+Anandanagar	23.809	91.313
+Athara Mura Range	23.713	91.743
+Auliraipara	23.893	91.886
+Badharghat	23.804	91.271
+Bagafa	23.333	91.583
+Baikhora	23.268	91.573
+Baksimail	23.549	91.181
+Bampurbari	23.559	91.633
+Bamutia	23.961	91.285
+Bankimnagar	23.819	91.431
+Bardos	23.236	91.393
+Barjala	23.618	91.356
+Belonia	23.250	91.455
+Bisalgarh	23.676	91.283
+Bishalgarh	23.674	91.283
+Bishramganj	23.608	91.348
+Boxanagar	23.612	91.167
+Briddhanagar	23.845	91.351
+Chagalnaiya	23.040	91.515
+Champaknagar	23.804	91.489
+Chandigarh	23.502	91.337
+Chandrasadhubari	23.807	91.510
+Charipara	23.809	91.248
+Chauddagram	23.225	91.313
+Chawmanu	23.854	91.996
+Dhanyacharanbari	23.891	91.956
+Dilliram Para 1	23.744	91.677
+Dilliram Para 2	23.744	91.683
+Dukli	23.798	91.296
+Dulki	23.797	91.296
+Dulumabari	23.495	91.707
+Fulkumari	23.523	91.505
+Gakulnagar	23.712	91.257
+Galiara	23.413	91.252
+Gandacherra	23.604	91.820
+Gandhigram	23.892	91.282
+Ganganagar	23.777	91.846
+Gorakapa Kachehri	23.150	91.800
+Gunamanipara	23.714	91.946
+Gupinathpur	23.774	91.203
+Hadraibari	23.850	91.600
+Hindubari	23.150	91.500
+Hirapur	23.517	91.533
+Hrishyamukh	23.124	91.522
+Jagannathpur	23.443	91.232
+Jampai	23.705	91.460
+Jampuijala	23.708	91.457
+Jari Mura	23.526	91.763
+Jirania	23.819	91.446
+Jolaibari	23.219	91.615
+Kakraban	23.486	91.405
+Kalikapur	23.309	91.274
+Kalyanpur	23.932	91.608
+Kamal Krishnabari	23.344	91.786
+Karbook	23.343	91.750
+Kasba	23.747	91.146
+Kathalia	23.360	91.330
+Khayerpur	23.848	91.345
+Khumulwng	23.800	91.441
+Killa	23.615	91.519
+Komolpur	23.434	91.231
+Krishna Dayalpara	23.283	91.762
+Krishna Nagar	23.838	91.275
+Kunjaban	23.864	91.285
+Laiphu Karbaripara	23.279	91.813
+Langtarai Range	23.876	91.954
+Laogang Bazar	23.275	91.538
+Lebachhara	23.396	91.734
+Logang	23.431	91.944
+Luaogang Bazar	23.289	91.553
+Lungthung	23.216	91.572
+Madhuban	23.782	91.286
+Mairuhabari	23.338	91.601
+Mandwi	23.862	91.481
+Manoharpur	23.722	91.213
+Manu	23.997	91.997
+Manu Bazar	23.076	91.643
+Matarbari	23.507	91.497
+Melaghar	23.495	91.330
+Methraipara	23.745	91.794
+Mildhanpara	23.336	91.849
+Mogiyabari	23.550	91.850
+Mogra	23.830	91.234
+Mohanpur	23.964	91.371
+Mohanpur	23.990	91.407
+Montang Valley View Point	23.769	91.738
+Muhuri Ghat	23.245	91.450
+Mukhachariduar	23.463	91.847
+Mungiakami	23.882	91.707
+Nagraibari	23.599	91.614
+Narayanpur	23.650	91.158
+Narsingarh	23.910	91.252
+Navanchanarabari	23.156	91.712
+Nutan Bazar	23.429	91.754
+Palangphabari	23.300	91.750
+Parshuram	23.215	91.444
+Paschim Kalajari R.F. part	23.414	91.806
+Pathuria	23.462	91.203
+Plot 2160	23.810	91.314
+Radha Nagar	23.845	91.281
+Radhakishorenagar	23.868	91.343
+Radhakishorepur	23.537	91.492
+Raishyabari	23.453	91.913
+Rajapur	23.583	91.149
+Ranir Bazar	23.835	91.366
+Rupaichhari	23.075	91.699
+Rushyabari	23.450	91.933
+Sabedabari	23.664	91.837
+Sabroom	23.003	91.729
+Santinagar	23.981	91.617
+Santirbazar	23.309	91.564
+Selonia River Link Canal	23.056	91.440
+Shashidal	23.640	91.146
+Shuvopur	23.468	91.196
+Sibnagar	23.653	91.237
+Silachari	23.232	91.773
+Sindhukumar Para	23.952	91.961
+Sirdukbari	23.769	91.591
+Sonamura	23.476	91.265
+Songrise	23.468	91.205
+Sorma Nadi	23.467	91.817
+Takarjala	23.706	91.420
+Taranagar	23.969	91.371
+Tarunisenbari	23.383	91.885
+Teliamura	23.840	91.626
+Tongpaipara	23.221	91.822
+Udaipur	23.542	91.492
+Ujirpur	23.332	91.284
+Uttar Champamura	23.831	91.340

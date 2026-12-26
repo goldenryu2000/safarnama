@@ -1,0 +1,157 @@
+Adriana	23.429	71.706
+Agariya huts and salt pans	23.280	71.535
+Alhabad	23.888	71.663
+Ambica Nagar Society	23.827	71.623
+Amirpura	23.793	71.625
+Anjar	23.137	71.289
+Antarnes	23.698	71.313
+Arjansar	23.906	71.698
+Ayodhya Nagar	23.818	71.620
+Babajipara	23.010	71.984
+Bajana	23.115	71.779
+Bakutra	23.811	71.179
+Bambhan River	23.210	71.141
+Bambhansar	23.584	71.002
+Banas River	23.614	71.391
+Baspa	23.724	71.683
+Baspa Lake	23.730	71.685
+Bhilot	23.866	71.544
+Boratwada	23.722	71.926
+Chalvada	23.937	71.589
+Chamunda Society	23.824	71.611
+Chandrora	23.585	71.979
+Charanka	23.881	71.181
+Charanka Solar Farm	23.904	71.201
+Dantarvada	23.693	71.930
+Dasada	23.324	71.831
+Daudpur	23.747	71.678
+Desert Coursers Ecolodge and Tours	23.284	71.761
+Dudapur	23.019	71.587
+Dudkha	23.626	71.678
+Dumana	23.131	71.980
+Dunavada	23.870	71.962
+Ghantila	23.124	71.025
+Gochanad	23.761	71.632
+Gokalpura	23.749	71.954
+Gokhatar	23.756	71.392
+Goraiya	23.132	71.926
+Goria	23.132	71.925
+Gotarka	23.743	71.483
+Halvad	23.016	71.180
+Hare Krushna Society	23.820	71.614
+Harij	23.693	71.901
+Haripar	23.003	71.518
+Hebatpur	23.050	71.979
+Hirapur	23.011	71.570
+Indian Wild Ass Sanctuary	23.496	71.195
+Jalalabad	23.704	71.757
+Jamanpur	23.717	71.968
+Jasomav	23.679	71.954
+Javantri	23.922	71.542
+Jhajham	23.943	71.334
+Jhilvana	23.719	71.810
+Jhinjhuvada	23.351	71.654
+Jogad	23.145	71.210
+Kalaghoda	23.169	71.719
+Kankavati	23.074	71.357
+Kasara	23.913	71.913
+Kathivada	23.706	71.829
+Khanpuda	23.874	71.997
+Kharaghoda	23.187	71.727
+Kherva	23.004	71.745
+Kidi	23.125	71.206
+Kolapur	23.896	71.625
+Koparani	23.156	71.325
+Korda	23.880	71.379
+Krishna bonglow	23.823	71.628
+Kuda	23.136	71.382
+Kuda	23.145	71.218
+Kureja	23.770	71.978
+Kuwar	23.534	71.616
+Maaka	23.765	71.907
+Mahmadpur	23.726	71.685
+Malaniad	23.119	71.258
+Malvan	23.062	71.751
+Mandal	23.288	71.918
+Mandvi	23.783	71.669
+Masha	23.867	71.921
+Mayurnagar	23.064	71.088
+Mithapur	23.342	71.936
+Modhutra	23.756	71.098
+Moti Chandur	23.601	71.766
+Munjpur	23.588	71.851
+Nana	23.789	71.904
+Nanda	23.561	71.107
+Nandanvan Society	23.831	71.622
+Nani Chandur	23.578	71.626
+Narali	23.114	71.421
+Naranpura	23.674	71.993
+Narmada colony	23.818	71.615
+Navrangpura	23.189	71.898
+Oru	23.229	71.694
+Paloli	23.669	71.976
+Panchasar	23.424	71.813
+Patdi	23.191	71.796
+Patri	23.191	71.797
+Phulka River	23.140	71.556
+Pipli	23.070	71.711
+Piprala	23.644	71.100
+Porana	23.863	71.645
+Porda	23.154	71.889
+Radhanpur	23.832	71.610
+Radhanpur Rural Premnagar	23.861	71.608
+Rajgadh	23.006	71.564
+Ranakpur	23.944	71.797
+Raphu	23.607	71.565
+Ravindra	23.761	71.948
+Raysagpur	23.056	71.100
+Roda	23.851	71.889
+Rupen River	23.461	71.467
+Sabli	23.016	71.926
+Salt Piles	23.344	71.648
+Sami	23.684	71.778
+Sampra	23.967	71.971
+Sankeshvar	23.509	71.789
+Sankra	23.821	71.975
+Santalpur	23.763	71.168
+Saraswati	23.542	71.512
+Sardarpura	23.823	71.626
+Sarswati Nagar	23.821	71.617
+Sarval	23.698	71.861
+Satun	23.805	71.571
+Savasda	23.714	71.829
+Sedla	23.044	71.775
+Serganj	23.874	71.622
+Shivsakti Society	23.826	71.618
+Sitapur	23.453	71.995
+Sodhav	23.679	71.982
+Sukhpar (Rapar)	23.488	71.073
+Surka	23.914	71.603
+Survadar	23.061	71.005
+Tarora	23.674	71.844
+Thala	23.104	71.566
+Thara	23.973	71.819
+Tikar	23.140	71.101
+Ugvcl	23.836	71.609
+Umai	23.055	71.597
+Umija Nagar	23.108	71.181
+Un	23.887	71.770
+Vadgam	23.366	71.782
+Vadnagar	23.875	71.698
+Vani	23.069	71.981
+Vanod	23.430	71.925
+Varahi	23.791	71.444
+Varana	23.728	71.727
+Varnu Wandh	23.474	71.038
+Varnun	23.474	71.037
+Vasa	23.840	71.930
+Ved	23.646	71.509
+Vejavada	23.824	71.906
+Vijapar	23.525	71.036
+Vijaynagar	23.883	71.672
+Vinayak Nagar	23.832	71.624
+Virendragadh	23.082	71.449
+Visavadi	23.341	71.733
+Warsara	23.983	71.663
+Zainabad	23.286	71.767
+Zinzuwada	23.354	71.655

@@ -23,7 +23,13 @@ async function tx(mode, work) {
   });
 }
 
-export const allMemories = () => tx('readonly', (s) => s.memories.getAll());
+const records = () => tx('readonly', (s) => s.memories.getAll());
+/** Stops only. Trips are kept in the same place, marked kind: 'trip'. */
+export const allMemories = async () => (await records()).filter((r) => r.kind !== 'trip');
+export async function loadAll() {
+  const all = await records();
+  return { stops: all.filter((r) => r.kind !== 'trip'), trips: all.filter((r) => r.kind === 'trip') };
+}
 export const getThumb = (id) => tx('readonly', (s) => s.thumbs.get(id)).then((r) => r?.blob);
 export const getPhoto = (id) => tx('readonly', (s) => s.photos.get(id)).then((r) => r?.blob);
 
@@ -40,10 +46,13 @@ export const saveMany = (memories, photos = [], dropped = []) =>
     for (const m of memories) s.memories.put(m);
   });
 
-export const removeMemory = (m) =>
+/** Deletes records (stops or trips) and the photos of the stops among them. */
+export const removeMany = (list) =>
   tx('readwrite', (s) => {
-    s.memories.delete(m.id);
-    for (const id of m.photos) { s.photos.delete(id); s.thumbs.delete(id); }
+    for (const m of list) {
+      s.memories.delete(m.id);
+      for (const id of m.photos ?? []) { s.photos.delete(id); s.thumbs.delete(id); }
+    }
   });
 
 /** Photos of a memory with their data, for undo, sharing and backup. */

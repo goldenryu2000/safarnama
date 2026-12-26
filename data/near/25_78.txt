@@ -1,0 +1,3536 @@
+Abas	25.477	78.339
+Abbotganj	25.453	78.555
+Acharra	25.022	78.675
+Acharra Kahs	25.022	78.676
+Achhroni	25.010	78.236
+Achhrumata Temple	25.175	78.725
+Adamapur	25.774	78.045
+Adampur	25.774	78.045
+Agara	25.179	78.079
+Agora	25.606	78.438
+Agra	25.178	78.079
+Ahar	25.068	78.062
+Ahar Banpur	25.069	78.062
+Ahrauli	25.763	78.963
+Ahroni	25.904	78.650
+Ahrora	25.910	78.739
+Airai	25.725	78.336
+Ajaigarh	25.918	78.429
+Ajitpur	25.788	78.692
+Ajitpura	25.788	78.692
+Ajitpura	25.797	78.320
+Ajnara ka Khirk	25.159	78.950
+Akbai	25.918	78.201
+Akbai (Antri)	25.918	78.202
+Akbai Badi	25.970	78.324
+Akhara	25.076	78.084
+Akola	25.784	78.543
+Akwai	25.970	78.324
+Alampur	25.981	78.684
+Alampura	25.708	78.202
+Algi	25.486	78.343
+Algi Tal	25.485	78.347
+Amaha	25.984	78.898
+Amargarh	25.687	78.903
+Amarpur	25.066	78.599
+Amarpur	25.381	78.393
+Amarpur Devra	25.166	78.037
+Amarpur Dewara	25.166	78.037
+Amarpur Lalan	25.075	78.279
+Amawali	25.887	78.587
+Ambabai	25.552	78.495
+Ambari	25.498	78.316
+Amgaon	25.809	78.984
+Amkhera	25.716	78.981
+Amoyari	25.499	78.315
+Amrokh	25.782	78.988
+Anandpur	25.926	78.595
+Anantpeth	25.954	78.274
+Andar	25.545	78.087
+Andhiari	25.956	78.876
+Andhiyan No2	25.955	78.876
+Andora	25.678	78.219
+Andora	25.936	78.486
+Angori Nadi	25.559	78.585
+Ankkheda	25.221	78.075
+Ansuli	25.969	78.688
+AntPura	25.090	78.862
+Anthari	25.817	78.907
+Antiya Tal	25.458	78.567
+Antpura	25.090	78.862
+Aparbal	25.053	78.856
+Aparwal	25.053	78.856
+Ari	25.541	78.607
+Arjanpur	25.310	78.307
+Arjar	25.316	78.836
+Arjar Tal	25.316	78.828
+Arru	25.907	78.317
+Aru	25.907	78.317
+Arusi	25.890	78.400
+Asati Khas	25.388	78.850
+Asati Khirak	25.401	78.843
+Aser	25.645	78.603
+Aspur	25.295	78.008
+Astari	25.243	78.865
+Astot	25.615	78.706
+Ata	25.557	78.268
+Ata	25.919	78.946
+Ataria	25.689	78.927
+Atarra	25.247	78.708
+Atbai	25.575	78.725
+Athondnan	25.435	78.509
+Attarra	25.247	78.707
+Aunrha Nadi	25.658	78.397
+Aupara	25.554	78.849
+Awari ka Khirk	25.185	78.941
+Awas	25.477	78.339
+Ayara	25.213	78.925
+Azad Ganj	25.454	78.549
+Babai	25.407	78.756
+Baberi Nala	25.410	78.685
+Babina	25.239	78.470
+Babu Pur	25.947	78.465
+Babupur	25.947	78.465
+Bachaoli Buzurg	25.473	78.696
+Bachaoli Khurd	25.476	78.701
+Bachhaunda ka Khirk	25.007	78.786
+Bachhauni	25.433	78.358
+Bachhaura	25.187	78.798
+Bachhondna	25.632	78.800
+Bachhoni	25.434	78.358
+Bachhora	25.186	78.798
+Bachron	25.188	78.171
+Bad Kachhari	25.902	78.868
+Badagaon No2	25.977	78.859
+Badalkhoh Nala	25.556	78.971
+Badalkhoh Nala	25.646	78.974
+Badanpur	25.101	78.169
+Badanpur	25.371	78.328
+Badanpur	25.754	78.611
+Badarkha	25.317	78.262
+Badarkha	25.448	78.327
+Badarwas	25.245	78.159
+Badaun Kalan	25.802	78.354
+Badehari	25.917	78.615
+Badehri	25.917	78.615
+Badena	25.200	78.493
+Badera	25.201	78.493
+Badera	25.235	78.087
+Badera	25.794	78.409
+Badera Bazrug	25.924	78.391
+Badera Buzurg	25.924	78.391
+Badera Haveli	25.769	78.696
+Badera Jhil	25.965	78.122
+Badera Khurd	25.926	78.393
+Badera Sopan	25.833	78.807
+Badgor	25.747	78.231
+Badhora	25.383	78.140
+Badki Saray	25.979	78.174
+Badli	25.083	78.057
+Badlihar	25.060	78.732
+Badonikhurd	25.685	78.375
+Badonkalan	25.802	78.353
+Badora	25.387	78.140
+Bagan	25.337	78.596
+Bagbari	25.265	78.918
+Bagda	25.660	78.813
+Bagdehi	25.876	78.865
+Bagdhan Nala	25.004	78.276
+Bagedhari	25.506	78.370
+Bagedhari Abbal	25.503	78.157
+Bagedhari Sani	25.506	78.370
+Bagedhri	25.503	78.157
+Baghanpura	25.934	78.651
+Bagharwara	25.318	78.316
+Baghat	25.462	78.781
+Baghauli	25.035	78.061
+Baghaunia	25.687	78.993
+Baghaura	25.162	78.476
+Baghawara Medeka	25.155	78.069
+Baghera	25.371	78.034
+Bagholi	25.035	78.061
+Baghora	25.156	78.479
+Baghpura	25.289	78.649
+Baghrbara	25.155	78.069
+Bagia	25.815	78.522
+Bagpura	25.788	78.754
+Bagpura	25.796	78.635
+Bagpura	25.992	78.915
+Bagroda	25.423	78.245
+Bagurdan (Proj)	25.825	78.670
+Bagurdan (Siddha)	25.823	78.670
+Bagurdan Firoze	25.825	78.670
+Bagurdan Siddhon	25.822	78.670
+Bagwai	25.827	78.151
+Bahadurpur	25.029	78.729
+Bahadurpur	25.705	78.540
+Bahadurpur	25.842	78.862
+Bahadurpur Khas	25.028	78.736
+Bahagawan	25.633	78.103
+Bahera	25.311	78.879
+Bahera	25.472	78.233
+Bahera	25.857	78.566
+Bahora Nala	25.437	78.267
+Bahruka	25.803	78.432
+Baidari	25.689	78.725
+Baidaura	25.353	78.407
+Baidora	25.011	78.382
+Baijapara	25.696	78.781
+Baijli Ka Khirk	25.092	78.978
+Baijpur	25.187	78.437
+Baina	25.979	78.559
+Bainau	25.978	78.559
+Bainda	25.652	78.735
+Bainra	25.991	78.961
+Bairagarh	25.175	78.424
+Bairagarh	25.322	78.210
+Bairisalpur	25.502	78.820
+Baisali	25.183	78.610
+Baisli	25.183	78.610
+Baisora	25.375	78.284
+Baisora	25.974	78.749
+Baisora Kalan	25.376	78.284
+Baisora Kalan	25.975	78.749
+Baisua	25.355	78.315
+Bajera	25.878	78.498
+Bajhera	25.550	78.757
+Bajhera	25.783	78.812
+Bajija Para	25.696	78.782
+Bajit	25.221	78.282
+Bajita	25.784	78.863
+Bajna	25.407	78.438
+Bajni	25.624	78.448
+Bajranggarh	25.089	78.649
+Bajranggarh	25.148	78.432
+Bajranggarh	25.369	78.465
+Bajrota	25.042	78.972
+Bakain	25.499	78.956
+Bakanwara Nala	25.553	78.912
+Bakuwan	25.714	78.868
+Bakwan Khurd	25.457	78.839
+Bala Khirk	25.135	78.995
+Balaji Colony	25.478	78.573
+Balaura	25.394	78.525
+Baldaura	25.002	78.877
+Balisa	25.355	78.315
+Balkhandi	25.623	78.645
+Balkhandi	25.712	78.600
+Ballupur	25.764	78.265
+Balyara	25.178	78.934
+Bamahri	25.378	78.218
+Baman Nargawan	25.376	78.891
+Bamanpura	25.932	78.894
+Bamaur Achhroni	25.031	78.226
+Bamaurisar	25.020	78.442
+Bamera	25.276	78.155
+Bamergaon	25.435	78.420
+Bamhari	25.380	78.219
+Bamhori Khas	25.039	78.810
+Bamhrauli	25.739	78.959
+Bamhrauli	25.815	78.828
+Bamhroli	25.523	78.223
+Bamna	25.218	78.207
+Bamnau Deori	25.441	78.784
+Bamnuwan	25.527	78.981
+Bamor	25.358	78.174
+Bamor	25.739	78.005
+Bamori	25.039	78.811
+Bamori Sitai	25.361	78.943
+Bamraul	25.766	78.377
+Bamrauli	25.173	78.687
+Bamrauli	25.523	78.223
+Bamrol	25.740	78.141
+Bamrol	25.766	78.378
+Bamroli	25.170	78.692
+Bamroul	25.740	78.141
+Banda	25.153	78.232
+Banda	25.374	78.476
+Banda Kalan	25.153	78.232
+Bandapara	25.874	78.522
+Bandesara	25.058	78.460
+Bandha	25.039	78.742
+Bandiya	25.015	78.418
+Banehri	25.842	78.179
+Banga Khas	25.338	78.547
+Bangalia Nala	25.066	78.982
+Bangaon	25.338	78.547
+Bangaon	25.389	78.464
+Bangawan	25.383	78.685
+Bangawan	25.496	78.101
+Bangawan Kalan	25.069	78.381
+Bangawan Khurd	25.005	78.490
+Bangra	25.588	78.970
+Bangri	25.584	78.976
+Bangri	25.844	78.940
+Bangwan	25.496	78.101
+Bania Tor	25.796	78.041
+Baniani	25.220	78.673
+Baniani	25.713	78.109
+Baniyan ka Chhar	25.811	78.346
+Baniyani	25.172	78.026
+Baniyani	25.713	78.108
+Baniyara Tal	25.229	78.747
+Banjaripura	25.209	78.874
+Banjaripura Bhata	25.209	78.875
+Banoli	25.786	78.445
+Banota	25.133	78.082
+Bansgarh	25.551	78.081
+Banwas	25.492	78.407
+Banyani	25.173	78.025
+Baparoli	25.471	78.798
+Baponi	25.224	78.375
+Baprauli	25.471	78.798
+Bara	25.996	78.574
+Bara Tal	25.245	78.476
+Barabuzurg	25.997	78.574
+Baragaon	25.477	78.710
+Baragaon	25.976	78.858
+Baragawan	25.906	78.407
+Baraira	25.794	78.409
+Baraira Sopan	25.833	78.807
+Baral	25.606	78.850
+Barana	25.060	78.822
+Barana	25.767	78.701
+Barana Tal	25.051	78.825
+Barar Nala	25.246	78.420
+Barata	25.503	78.731
+Barathaghat	25.486	78.730
+Baraua	25.598	78.099
+Baraua	25.815	78.238
+Baraua Bhitarwar	25.827	78.124
+Barauba	25.815	78.238
+Baraudi	25.528	78.319
+Barauni	25.685	78.375
+Baraur	25.559	78.921
+Baraya	25.827	78.124
+Barcholi	25.798	78.798
+Bardai Nadi	25.261	78.614
+Bardwan	25.185	78.345
+Barehta	25.612	78.927
+Barei	25.482	78.813
+Barei Khirak	25.486	78.798
+Bareiya Khirk	25.115	78.736
+Bareiya Nala	25.095	78.732
+Barera	25.037	78.715
+Barethi	25.017	78.740
+Barethi	25.409	78.722
+Barethi Khas	25.016	78.739
+Bargaon	25.740	78.372
+Bargarh	25.560	78.622
+Bargawan	25.893	78.086
+Bargawan	25.906	78.407
+Bargi Nadi	25.071	78.640
+Bargor	25.747	78.231
+Barguan	25.940	78.567
+Barguja	25.166	78.708
+Barguwan	25.940	78.567
+Barh Ki Sarai	25.978	78.185
+Barho Buzurg	25.130	78.732
+Barhokhurd	25.219	78.859
+Bari	25.126	78.876
+Bari Lahar	25.239	78.555
+Bariapatha Nala	25.508	78.518
+Bariya	25.939	78.546
+Barka	25.894	78.732
+Barkachhari	25.902	78.868
+Barkhera	25.332	78.075
+Barkua	25.469	78.241
+Barma Behar	25.132	78.489
+Barnaya	25.788	78.882
+Baro Ka Khirk	25.086	78.676
+Baro Khirk	25.107	78.665
+Baro Khurd	25.218	78.859
+Baroda	25.699	78.084
+Baroda	25.861	78.999
+Barodi	25.378	78.009
+Barodi	25.528	78.319
+Baroh	25.770	78.457
+Baroh Buzurg	25.130	78.732
+Barokhri	25.862	78.944
+Barol	25.893	78.271
+Baroma Belar	25.132	78.490
+Baron	25.144	78.879
+Baroni Lohri	25.684	78.383
+Barora	25.151	78.457
+Barotha	25.866	78.307
+Baroy	25.768	78.456
+Barsa	25.521	78.941
+Barsodi	25.598	78.181
+Barthara	25.992	78.835
+Barthari	25.715	78.965
+Barthari	25.822	78.926
+Barua	25.185	78.777
+Barua Sagar	25.376	78.732
+Baruwa	25.599	78.099
+Barwa Nadi	25.089	78.609
+Barwa Nadi	25.369	78.752
+Barwa Sagar	25.373	78.750
+Barwa Sagar Nadi	25.430	78.716
+Barwaha	25.303	78.821
+Barwai	25.025	78.408
+Barwao Nala	25.636	78.952
+Barwapura	25.380	78.419
+Barwara	25.303	78.821
+Basa Nala	25.451	78.521
+Basahar	25.028	78.305
+Basai	25.150	78.409
+Basai	25.378	78.336
+Basai	25.737	78.168
+Basantpura	25.332	78.745
+Basara	25.096	78.587
+Basati Khirk	25.105	78.688
+Basauna	25.775	78.911
+Basith	25.958	78.684
+Basnera	25.012	78.712
+Basoba	25.435	78.689
+Basobai	25.777	78.943
+Basoda	25.435	78.689
+Basondi	25.790	78.147
+Basori	25.598	78.181
+Basori	25.790	78.147
+Baswaha	25.713	78.690
+Baswan	25.341	78.741
+Bau Nala	25.041	78.475
+Bau Nala	25.164	78.508
+Bauna	25.994	78.267
+Baupura Kalan	25.923	78.175
+Baupura Khurd	25.922	78.189
+Bawai	25.533	78.673
+Bawari	25.569	78.759
+Bebapur	25.612	78.308
+Bedhari	25.689	78.725
+Beejour	25.460	78.770
+Beekhera	25.570	78.166
+Beer Sagar Khas	25.196	78.692
+Beha Nala	25.453	78.227
+Behgama	25.632	78.102
+Behruka	25.802	78.431
+Behta	25.548	78.590
+Behta Palar	25.523	78.726
+Behta Sant	25.607	78.809
+Bela	25.865	78.045
+Belgadha	25.877	78.417
+Belgara	25.877	78.417
+Belma	25.783	78.903
+Belma	25.980	78.816
+Belma Khurd	25.813	78.925
+Benda	25.652	78.735
+Benheri	25.842	78.179
+Beona	25.981	78.993
+Ber	25.181	78.648
+Berachh	25.767	78.731
+Berkheda	25.569	78.165
+Berkheda	25.836	78.290
+Berkheda	25.893	78.126
+Berkhera	25.836	78.290
+Berkhera	25.893	78.126
+Berni	25.999	78.044
+Beru	25.957	78.247
+Berwai	25.551	78.965
+Betel Garden	25.094	78.977
+Bhadain Nala	25.599	78.750
+Bhadaraua	25.968	78.733
+Bhadarra Udaypura	25.164	78.900
+Bhadauna	25.841	78.421
+Bhadeora	25.620	78.599
+Bhadeshwar	25.935	78.084
+Bhadevara	25.620	78.599
+Bhadol	25.883	78.533
+Bhadona	25.043	78.378
+Bhadona	25.841	78.422
+Bhadrai	25.163	78.901
+Bhadraua	25.969	78.733
+Bhadumra	25.716	78.347
+Bhaganpura	25.934	78.651
+Bhagor	25.577	78.443
+Bhagour	25.577	78.443
+Bhagwan	25.191	78.122
+Bhagwant Singh Ka Khirak	25.159	78.950
+Bhagwantpur	25.329	78.721
+Bhagwantpur	25.430	78.627
+Bhagwantpura	25.188	78.210
+Bhagwari	25.191	78.122
+Bhailasi	25.149	78.619
+Bhailsa	25.320	78.693
+Bhailsi	25.149	78.619
+Bhaingana	25.937	78.173
+Bhainsa	25.695	78.181
+Bhainsanwara Khurd	25.160	78.543
+Bhainsawara Kalan	25.171	78.557
+Bhainsnari	25.811	78.283
+Bhaintpura	25.891	78.849
+Bhaktpur	25.560	78.034
+Bhalaitola	25.033	78.433
+Bhalka	25.890	78.639
+Bhamora Khas	25.286	78.961
+Bhan	25.844	78.698
+Bhander	25.735	78.745
+Bhander	25.972	78.610
+Bhandra Buzurg	25.315	78.397
+Bhandra Kalan	25.638	78.245
+Bhandra Khurd	25.321	78.389
+Bhangarh	25.852	78.168
+Bhanriapura	25.920	78.274
+Bhansra Khurd	25.662	78.231
+Bharari	25.526	78.575
+Bharatpur	25.042	78.388
+Bharatpur	25.202	78.133
+Bharatpura	25.242	78.960
+Bharatpura	25.567	78.872
+Bharaul	25.883	78.533
+Bharauli	25.858	78.496
+Bharka	25.050	78.224
+Bharoli	25.972	78.401
+Bharosa	25.731	78.912
+Bharrol	25.523	78.877
+Bharroli	25.689	78.783
+Bharroli	25.858	78.496
+Bharroli	25.974	78.401
+Bharsula	25.857	78.415
+Bharthari	25.977	78.252
+Bhartupura	25.466	78.778
+Bhasada Kalan	25.638	78.245
+Bhata	25.222	78.968
+Bhatpura	25.581	78.923
+Bhatta	25.427	78.599
+Bhattaghat	25.610	78.444
+Bhauk	25.133	78.143
+Bhaunti	25.322	78.098
+Bhauran	25.291	78.066
+Bhauri ka Barera	25.205	78.074
+Bhawanipur	25.687	78.509
+Bhawanipura	25.687	78.509
+Bhayawan	25.289	78.062
+Bhelsa	25.320	78.692
+Bhengana	25.937	78.173
+Bhensnari	25.811	78.283
+Bherampura	25.615	78.953
+Bhesanwara Khurd	25.161	78.543
+Bhetari	25.126	78.673
+Bhilla	25.747	78.324
+Bhitargawan	25.184	78.246
+Bhitari	25.880	78.703
+Bhitarwar	25.798	78.112
+Bhitaura	25.341	78.936
+Bhitaura	25.717	78.561
+Bhiti	25.744	78.351
+Bhitora	25.338	78.936
+Bhitora	25.717	78.560
+Bhitri	25.476	78.737
+Bhiyawan	25.289	78.062
+Bhograthpura	25.961	78.103
+Bhoi	25.765	78.636
+Bhojla	25.514	78.572
+Bhojpura	25.406	78.674
+Bhona Bag	25.096	78.983
+Bhondari	25.056	78.062
+Bhonti	25.322	78.098
+Bhopalpura	25.165	78.713
+Bhoran	25.055	78.062
+Bhorat	25.007	78.322
+Bhori	25.974	78.132
+Bhowabuzurg	25.973	78.717
+Bhowai Buzurg	25.973	78.717
+Bhowai Khurd	25.996	78.733
+Bhowakhurd	25.996	78.733
+Bhoy	25.765	78.635
+Bhubra	25.164	78.023
+Bhujond	25.761	78.986
+Bhula	25.691	78.638
+Bhupnagar	25.454	78.717
+Bhurbra	25.165	78.023
+Bhutan ka Nadi	25.750	78.509
+Bichhreta	25.760	78.742
+Bichhya	25.704	78.470
+Bichi	25.689	78.089
+Bidaniya	25.673	78.510
+Bidora	25.972	78.723
+Bigari	25.080	78.408
+Bihanpura	25.411	78.779
+Biharipur	25.141	78.549
+Biharipura	25.411	78.779
+Bijaigarh	25.417	78.997
+Bijaigarhtal	25.428	78.989
+Bijainagar	25.392	78.484
+Bijaipur	25.003	78.260
+Bijaipur	25.133	78.275
+Bijaipura	25.044	78.598
+Bijak Pur	25.790	78.268
+Bijakpur	25.790	78.269
+Bijanpura	25.680	78.702
+Bijauli	25.373	78.545
+Bijaur	25.450	78.774
+Bijayour	25.528	78.395
+Bijaypur	25.133	78.275
+Bijaypur	25.229	78.112
+Bijaypur	25.528	78.395
+Bijaypur	25.717	78.429
+Bijor	25.671	78.136
+Bijrotha	25.042	78.972
+Bikar	25.703	78.599
+Bikar Ki Naria	25.748	78.617
+Bilahari Khurd	25.690	78.295
+Bilai Nala	25.480	78.786
+Bilaspur	25.938	78.497
+Bilaua Nala	25.503	78.308
+Bilehti	25.882	78.875
+Bilheti	25.882	78.875
+Biloni	25.564	78.303
+Bilrai	25.300	78.258
+Bilrai Nadi	25.547	78.188
+Bilt	25.314	78.757
+Bilta Buzurg	25.257	78.341
+Bilta Khurd	25.262	78.319
+Binauri	25.984	78.565
+Bindari	25.036	78.768
+Bindpura	25.213	78.731
+Bindrapura	25.212	78.731
+Bindwa	25.907	78.862
+Bineka	25.062	78.061
+Binori	25.984	78.565
+Binuwara	25.389	78.866
+Binwar	25.389	78.866
+Birania	25.673	78.510
+Birat	25.921	78.454
+Birau	25.017	78.862
+Birauli	25.308	78.206
+Biraura	25.972	78.722
+Birdha	25.120	78.569
+Birdha Tal	25.124	78.563
+Birgawan	25.538	78.640
+Birgawan	25.731	78.822
+Birgawan	25.893	78.087
+Birmarana	25.977	78.355
+Biroli	25.308	78.206
+Birona Khet	25.129	78.779
+Birora Khas	25.151	78.792
+Birora Pahad Bhata	25.185	78.777
+Birora Pahad Khas	25.151	78.792
+Birora Pahad North	25.160	78.795
+Birorakhet	25.129	78.778
+Birpur	25.159	78.150
+Birpur	25.555	78.259
+Birpura	25.408	78.020
+Birsagar	25.198	78.695
+Birsagar Tal	25.186	78.700
+Birsinghpura	25.424	78.874
+Bisal Pura	25.847	78.783
+Bisalpura	25.847	78.783
+Bisanpar	25.485	78.838
+Bishunpura	25.228	78.683
+Bitar	25.189	78.843
+Bithari	25.592	78.717
+Biyata	25.328	78.800
+Bmhori Sheetal	25.361	78.943
+Bodar	25.968	78.754
+Bona	25.994	78.268
+Bondera	25.164	78.642
+Boresar	25.137	78.665
+Bosaira	25.095	78.586
+Brahmnagar	25.464	78.547
+Brisangpura	25.669	78.893
+Brisangpura	25.995	78.601
+Brishbhanpura	25.038	78.690
+Buchera	25.002	78.571
+Budawani	25.018	78.500
+Buderra	25.098	78.739
+Budhanpur	25.223	78.013
+Budhaun	25.244	78.017
+Budheda	25.745	78.465
+Budhera	25.745	78.465
+Budhideh	25.538	78.272
+Budhna Nadi	25.129	78.283
+Budhon Karera	25.245	78.016
+Budibhew	25.537	78.271
+Buhara	25.748	78.604
+Bundera	25.167	78.644
+Bura	25.340	78.341
+Burawali	25.359	78.980
+Bureru	25.306	78.572
+Burhawali	25.748	78.940
+Burhera Kalan	25.895	78.910
+Burheraghat	25.910	78.898
+Burheri Kalan	25.910	78.888
+Burheri Khurd	25.887	78.911
+Burhpura	25.204	78.415
+Buzurg	25.640	78.284
+Buzurg	25.890	78.345
+Byata Jangal	25.328	78.800
+CP Mission Compound	25.463	78.559
+Cantonment	25.441	78.587
+Chachauli	25.426	78.951
+Chachawali	25.426	78.951
+Chak	25.627	78.314
+Chak Barh Ki Sarai	25.971	78.157
+Chak Bharthari	25.987	78.254
+Chak Bhori	25.968	78.140
+Chak Braipur	25.926	78.331
+Chak Brajpur	25.926	78.331
+Chak Chandeva	25.695	78.539
+Chak Damodarpur	25.987	78.047
+Chak Hukamgarh	25.988	78.024
+Chak Islampur	25.930	78.331
+Chak Kairua	25.770	78.101
+Chak Kanjran	25.725	78.130
+Chak Kashipur	25.840	78.277
+Chak Khurapur	25.981	78.152
+Chak Khurdpar	25.981	78.152
+Chak Madhapura	25.977	78.274
+Chak Madhopur	25.976	78.274
+Chak Nibhera	25.901	78.385
+Chak Phatak Sahab	25.982	78.335
+Chak Phikok Sakha	25.982	78.335
+Chak Pura	25.982	78.216
+Chak Puri	25.982	78.216
+Chak Rakra	25.964	78.106
+Chak Sehrai	25.901	78.349
+Chak Shankarpur	25.990	78.138
+Chak Sitalpur	25.991	78.119
+Chak Unchia	25.815	78.560
+Chaka	25.064	78.011
+Chakakhilisyawani	25.148	78.989
+Chakarpur	25.293	78.522
+Chakora	25.760	78.627
+Chakora Nadi	25.879	78.789
+Chamaryana	25.095	78.578
+Chamraimli	25.834	78.880
+Chamraua	25.061	78.203
+Chamraua	25.382	78.465
+Chamrauwa	25.061	78.202
+Chand Pur	25.851	78.383
+Chandani	25.936	78.815
+Chandanpura	25.592	78.204
+Chandar	25.749	78.772
+Chandawani	25.276	78.453
+Chandawani Khas	25.275	78.459
+Chandawara	25.480	78.322
+Chandeli	25.239	78.779
+Chandell Toriya	25.240	78.779
+Chandera	25.083	78.978
+Chandera Khas	25.086	78.976
+Chandera Ugad	25.099	78.978
+Chandeva ki Bawri	25.692	78.538
+Chandni	25.936	78.815
+Chandora	25.585	78.199
+Chandpur	25.851	78.383
+Chandpura	25.282	78.655
+Chandpura	25.809	78.749
+Chandrapur	25.024	78.491
+Chandrapura	25.283	78.655
+Chandrol	25.803	78.767
+Chandupahar	25.266	78.248
+Chandwari	25.555	78.962
+Changpura	25.965	78.723
+Chankhari	25.258	78.177
+Chanpatha	25.517	78.149
+Chaplota	25.214	78.306
+Chararauwa	25.954	78.679
+Charariya	25.124	78.626
+Charbara	25.738	78.631
+Charkha	25.848	78.118
+Charkhari	25.402	78.468
+Charkola	25.012	78.003
+Charrai	25.796	78.669
+Chatsari	25.961	78.950
+Chatushipur	25.858	78.891
+Chauka	25.478	78.206
+Chauka	25.549	78.460
+Chauki	25.828	78.358
+Chauki Sikandra	25.470	78.373
+Chaumasiya Nadi	25.254	78.015
+Chaumo	25.927	78.236
+Chaumuha	25.253	78.132
+Chaunka	25.296	78.326
+Chaupara	25.609	78.402
+Chaupra	25.171	78.438
+Chausija	25.397	78.248
+Chelna Nala	25.130	78.465
+Chelra	25.645	78.947
+Chetu Pada	25.876	78.385
+Chetupara	25.876	78.385
+Chhachh Pura	25.809	78.749
+Chhaikuri	25.849	78.527
+Chhan	25.849	78.723
+Chhan	25.941	78.889
+Chhan ki Nadi	25.397	78.031
+Chhaoni	25.455	78.123
+Chhapar	25.098	78.292
+Chhapar	25.226	78.808
+Chhapar	25.592	78.255
+Chhapar	25.743	78.896
+Chhapara	25.098	78.292
+Chhapara	25.592	78.255
+Chhapra	25.486	78.672
+Chhapra	25.934	78.426
+Chhareta	25.603	78.295
+Chhata	25.656	78.303
+Chhatapur	25.286	78.006
+Chhatar Pur	25.995	78.413
+Chhatarpur	25.286	78.008
+Chhatarpur	25.995	78.413
+Chhatpur	25.424	78.356
+Chhatri	25.651	78.133
+Chhatris	25.344	78.638
+Chhawani	25.203	78.201
+Chhenkuri	25.848	78.527
+Chhenvta	25.911	78.920
+Chhevlamata ka Khirk	25.197	78.636
+Chhida	25.958	78.056
+Chhidna Nadi	25.603	78.434
+Chhidori	25.775	78.261
+Chhikau	25.827	78.524
+Chhimak	25.897	78.181
+Chhinga Nala	25.525	78.861
+Chhingwa Khirak	25.276	78.997
+Chhipari	25.083	78.838
+Chhipri	25.083	78.838
+Chhirai	25.527	78.036
+Chhirata	25.838	78.147
+Chhirauna	25.582	78.803
+Chhireta	25.838	78.147
+Chhirpat	25.063	78.629
+Chhirwaha	25.236	78.055
+Chhitari	25.528	78.036
+Chhitari	25.587	78.083
+Chhitipur	25.367	78.251
+Chhitri	25.587	78.083
+Chhitupur	25.369	78.253
+Chhoti Bamor	25.031	78.225
+Chhoti Lahar	25.245	78.564
+Chhoti Markheria	25.369	78.294
+Chikta	25.179	78.821
+Chikta Gulainda	25.179	78.821
+Chimghan	25.888	78.498
+Chinaudi	25.196	78.004
+Chinaur	25.947	78.102
+Chinaur Nadi	25.860	78.190
+Chinauri	25.585	78.199
+Chinnod	25.468	78.181
+Chinnodi	25.196	78.004
+Chinod	25.468	78.181
+Chinour	25.947	78.102
+Chiplautha	25.357	78.764
+Chirat	25.619	78.339
+Chirauli	25.724	78.064
+Chirauli	25.745	78.552
+Chirauna	25.131	78.161
+Chirgaon	25.574	78.813
+Chirgaon Khurd	25.837	78.963
+Chirgaonpura	25.616	78.886
+Chirha	25.373	78.368
+Chirli	25.518	78.241
+Chirol	25.756	78.299
+Chiroli	25.745	78.551
+Chirona	25.131	78.161
+Chironi Thakurpura	25.244	78.315
+Chirpura	25.093	78.806
+Chirula	25.577	78.483
+Chiruli	25.517	78.240
+Chita Nadi	25.160	78.938
+Chitahari	25.650	78.132
+Chitai	25.899	78.504
+Chitawani	25.876	78.252
+Chithai	25.051	78.163
+Chitoli	25.833	78.276
+Chitwan	25.611	78.470
+Chitwan City	25.609	78.478
+Chobara	25.020	78.605
+Chomo	25.927	78.236
+Chomon	25.172	78.855
+Chopra	25.609	78.401
+Chor	25.135	78.128
+Chora Nala	25.564	78.542
+Choumo Khas	25.172	78.855
+Choupura	25.171	78.438
+Churaoni	25.035	78.543
+Churara	25.333	78.837
+Churari	25.297	78.875
+Civil Lines	25.446	78.565
+Dabar	25.291	78.218
+Dabar Bhatta (Ugad)	25.459	78.879
+Dabar Khas	25.465	78.876
+Dabar Konch	25.977	78.957
+Dabardehi	25.504	78.333
+Dabda Karera	25.410	78.193
+Dabhaira	25.876	78.574
+Dabhera	25.876	78.574
+Dabia Gobind	25.293	78.184
+Dabiya Kalan	25.102	78.188
+Dabliya Jagan	25.110	78.133
+Dabra	25.448	78.307
+Dabra	25.766	78.412
+Dabra	25.883	78.332
+Dabra Buzurg	25.579	78.891
+Dabra Dinara	25.448	78.307
+Dabra Karera	25.410	78.194
+Dabra Khurd	25.521	78.856
+Dabra Mandi	25.878	78.335
+Dabra Sani	25.728	78.194
+Dabrabag	25.766	78.412
+Dabrasoni	25.728	78.194
+Dabri	25.628	78.274
+Dabri Nadi	25.630	78.258
+Dabri Panari	25.628	78.274
+Dabribhat	25.655	78.600
+Dadauli	25.463	78.005
+Dadaura	25.047	78.639
+Dadiyapura	25.461	78.589
+Dadua	25.959	78.899
+Dadumar	25.774	78.095
+Dafai	25.907	78.222
+Dagina	25.274	78.896
+Dagra	25.792	78.324
+Dagra ka Kuwan	25.772	78.323
+Dagrai	25.626	78.488
+Dagurai	25.626	78.487
+Daigawan	25.727	78.840
+Dali Pura	25.753	78.710
+Dalippura	25.754	78.710
+Dallarpura	25.406	78.235
+Dalpatpur	25.670	78.767
+Dalpatpura	25.942	78.802
+Dalpatur	25.670	78.767
+Dalu Pura	25.062	78.838
+Damrauni	25.446	78.673
+Damron Kalan	25.416	78.280
+Damron Khurd	25.403	78.284
+Damron Salaiya	25.410	78.253
+Danda	25.752	78.615
+Dang Karera	25.599	78.395
+Dang Koraira	25.598	78.394
+Dangarwaha	25.461	78.410
+Dangori	25.376	78.519
+Dangra	25.792	78.324
+Dangwana Nala	25.084	78.186
+Danipura Khirk	25.351	78.737
+Darbatiyau	25.420	78.985
+Daretha	25.263	78.703
+Dariapur	25.701	78.640
+Dariyapura	25.159	78.976
+Darreta Nala	25.344	78.884
+Daryapura	25.159	78.976
+Dasara	25.031	78.674
+Dasna	25.723	78.783
+Datanagar	25.511	78.504
+Datawali Kalan	25.805	78.888
+Datia	25.077	78.312
+Datia	25.173	78.363
+Datia	25.448	78.376
+Datia	25.669	78.458
+Datla	25.678	78.042
+Daulatpur	25.916	78.097
+Daun	25.446	78.704
+Daviya Govind	25.293	78.184
+Daviya Jagan	25.113	78.135
+Daviya Kalan	25.102	78.188
+Dawar	25.464	78.876
+Dawar	25.561	78.074
+Dawar Bhat	25.550	78.232
+Dawar Dei	25.504	78.333
+Dedar	25.561	78.906
+Degawangoojar	25.802	78.532
+Deguwan Chamar	25.794	78.616
+Deguwan Gujar	25.802	78.532
+Dehereta Awwal	25.572	78.211
+Dehreta Awwal	25.572	78.211
+Dehreta Sani	25.712	78.170
+Deli	25.166	78.470
+Delua	25.903	78.604
+Deluwa	25.903	78.604
+Deogarh	25.137	78.424
+Deogarh	25.296	78.244
+Deogarh	25.748	78.078
+Deokhera	25.196	78.283
+Deona	25.100	78.646
+Deora	25.626	78.683
+Deora	25.629	78.813
+Deora	25.809	78.779
+Deora	25.859	78.172
+Deorakhera	25.412	78.791
+Deori	25.098	78.112
+Deori Khurd	25.893	78.819
+Deori Nayak	25.313	78.865
+Dera Bagpura	25.763	78.743
+Dera Gajapur	25.888	78.438
+Dera Lidhaura	25.917	78.473
+Derao Nala	25.014	78.293
+Devan	25.100	78.646
+Devari	25.098	78.112
+Devendarpura	25.377	78.820
+Devendrapura	25.377	78.820
+Devgarh	25.120	78.213
+Devgarh	25.296	78.244
+Devgarh	25.447	78.420
+Devpura	25.772	78.569
+Devra	25.626	78.683
+Devra	25.809	78.779
+Devra	25.859	78.172
+Devri	25.893	78.819
+Dewal	25.561	78.896
+Dewala	25.969	78.509
+Dewangi Chak	25.998	78.322
+Dewara Khera	25.412	78.792
+Dewari Bamnau	25.441	78.784
+Dewari Kalrau	25.446	78.780
+Dewari Nayak	25.313	78.866
+Dhahi	25.937	78.359
+Dhai	25.937	78.359
+Dhakad Khiriya	25.809	78.085
+Dhakar Khiria	25.809	78.084
+Dhakurai	25.575	78.260
+Dhala	25.290	78.136
+Dhamdholi	25.627	78.060
+Dhamkan	25.115	78.225
+Dhamkan	25.254	78.466
+Dhamna	25.027	78.644
+Dhamna	25.379	78.957
+Dhamna	25.505	78.204
+Dhamna	25.563	78.650
+Dhamna	25.564	78.862
+Dhamna Khurd	25.516	78.839
+Dhan Pipri	25.873	78.753
+Dhana	25.050	78.729
+Dhanai	25.325	78.977
+Dhanauli	25.804	78.539
+Dhand	25.395	78.314
+Dhanga	25.442	78.216
+Dhano	25.049	78.729
+Dhanoli	25.804	78.539
+Dhanoti	25.837	78.842
+Dhanpipri	25.873	78.753
+Dharampur	25.197	78.421
+Dharampura	25.293	78.812
+Dharampura	25.550	78.744
+Dharmpura	25.111	78.060
+Dharmpura	25.813	78.826
+Dharmu Nala	25.453	78.335
+Dhaunda	25.393	78.935
+Dhaunr	25.931	78.773
+Dhaura	25.217	78.019
+Dhaura	25.798	78.342
+Dhaurka	25.832	78.996
+Dhaurka	25.934	78.884
+Dhaurra	25.213	78.624
+Dhawa	25.939	78.361
+Dhawa Bangra	25.503	78.877
+Dhawara	25.487	78.036
+Dhawara	25.519	78.876
+Dhawari	25.669	78.585
+Dhayagarh	25.102	78.990
+Dheli Bilta	25.532	78.531
+Dhikauli	25.496	78.456
+Dhilla	25.289	78.703
+Dhimar Khirak	25.273	78.965
+Dhimar ka Dera	25.885	78.797
+Dhimarau	25.911	78.491
+Dhimarpur	25.389	78.645
+Dhimarpura	25.389	78.645
+Dhimarpura	25.480	78.932
+Dhimarpura	25.487	78.519
+Dhimarpura	25.864	78.764
+Dhimarpura (Najumari)	25.309	78.947
+Dhimarpura Umri	25.309	78.946
+Dhimparpura	25.481	78.927
+Dhimraula	25.076	78.621
+Dhimron ka Khirk	25.172	78.700
+Dhirora	25.850	78.216
+Dhirpura	25.790	78.505
+Dhoa Nala	25.507	78.520
+Dhobi Nala	25.416	78.619
+Dhobiya	25.487	78.366
+Dhobkata Nadi	25.590	78.474
+Dhola	25.290	78.136
+Dhorkha	25.934	78.884
+Dhorra	25.213	78.624
+Dhorra	25.216	78.019
+Dhound	25.931	78.773
+Dhuai	25.361	78.150
+Dhuani	25.529	78.831
+Dhukrai	25.336	78.315
+Dhumeshwar Temple	25.758	78.226
+Dhupghata	25.543	78.036
+Didawali	25.463	78.004
+Digara	25.467	78.653
+Digwar Kalan	25.187	78.595
+Digwar Khurd	25.193	78.610
+Dihaila	25.651	78.159
+Dihayala	25.651	78.159
+Dinara	25.471	78.329
+Dinara Tal	25.462	78.329
+Dinera	25.633	78.987
+Dineri	25.630	78.983
+Dirgawan	25.110	78.623
+Dirgawan Khirk	25.101	78.615
+Diswar	25.736	78.688
+Diviapura	25.911	78.941
+Dogarpur	25.632	78.048
+Dohar	25.932	78.581
+Dohara Nala	25.497	78.230
+Domagor	25.503	78.435
+Dongarpur	25.768	78.437
+Dongri	25.414	78.482
+Doni	25.689	78.160
+Doni	25.895	78.113
+Dubah	25.731	78.656
+Dubaha	25.731	78.657
+Dubaha Tanka	25.937	78.020
+Dubahi	25.922	78.009
+Dubha	25.937	78.020
+Dubhi	25.922	78.009
+Dubki	25.316	78.347
+Dugapur	25.175	78.124
+Dugrau Nala	25.552	78.917
+Dulauni	25.361	78.700
+Dulhai	25.349	78.046
+Dulupura	25.062	78.838
+Dumduma	25.248	78.775
+Dumduma	25.507	78.109
+Dumgana	25.466	78.093
+Dumghana	25.465	78.093
+Dumrai Nadi	25.314	78.817
+Dunara	25.458	78.702
+Dundai Nadi	25.628	78.033
+Dungrai Nadi	25.517	78.814
+Durgapur	25.048	78.137
+Durgapur	25.128	78.022
+Durgapur	25.174	78.124
+Durgapur	25.175	78.733
+Durgapur	25.389	78.513
+Durgapur	25.502	78.892
+Durgapur	25.593	78.432
+Durgapur	25.899	78.598
+Dursara	25.717	78.656
+Dursara ka Dera	25.730	78.658
+Duwahi	25.360	78.150
+Dwarka	25.297	78.207
+Eoni	25.023	78.558
+Era	25.725	78.336
+Eshon	25.037	78.886
+Farm	25.907	78.180
+Fateh Ka Khirak	25.071	78.946
+Fateh Khirk	25.071	78.946
+Fatehpur	25.212	78.125
+Fatehpur	25.600	78.155
+Fatehpur	25.637	78.922
+Fatehpur	25.933	78.689
+Fatehpur	25.970	78.222
+Fatepur	25.934	78.689
+Firojpura Khas	25.049	78.816
+Gada	25.767	78.449
+Gadajar	25.852	78.102
+Gadaryana	25.021	78.666
+Gaddipura	25.729	78.746
+Gadhai	25.531	78.112
+Gadhar Nadi	25.579	78.291
+Gadhi	25.747	78.433
+Gadhota	25.782	78.020
+Gaduriya Sehariya	25.439	78.313
+Gagoni	25.687	78.043
+Gahrao Nala	25.553	78.879
+Gailwara	25.203	78.803
+Gailwara Bhata	25.202	78.814
+Gailwara Khas	25.204	78.802
+Gainthri	25.993	78.815
+Gairol	25.888	78.368
+Gajapur	25.901	78.430
+Gajaura	25.045	78.392
+Gajaura	25.139	78.204
+Gajaura Tal	25.048	78.401
+Gajgaon	25.375	78.338
+Gajora	25.139	78.203
+Gandhari	25.599	78.469
+Gandhinagar	25.521	78.643
+Gandhipur	25.841	78.169
+Ganesh Kheda	25.056	78.088
+Ganesh Pura	25.986	78.762
+Ganeshgarh	25.453	78.427
+Ganeshkheda	25.431	78.325
+Ganeshkhera	25.055	78.087
+Ganeshkhera	25.431	78.325
+Ganeshkhera	25.523	78.063
+Ganeshpur	25.273	78.517
+Ganeshpur	25.540	78.534
+Ganeshpura	25.063	78.428
+Ganeshpura	25.351	78.703
+Gangari	25.589	78.489
+Gangarl	25.599	78.469
+Gangawali	25.580	78.690
+Gangoli	25.687	78.043
+Gangoni	25.392	78.412
+Ganj	25.476	78.898
+Ganj Dinara	25.469	78.327
+Garajar	25.852	78.102
+Garar Ka Khirk	25.094	78.783
+Garar ka Khirk	25.094	78.782
+Garera	25.490	78.358
+Garetha	25.146	78.268
+Garh Kundar	25.474	78.901
+Garh Kurar	25.482	78.899
+Garha	25.033	78.056
+Garha	25.767	78.449
+Garhi	25.747	78.433
+Garhi Salampur	25.946	78.074
+Garhia	25.421	78.525
+Garhia Phatak	25.434	78.540
+Garhmau	25.506	78.666
+Garhmau Tal	25.518	78.669
+Garhroli	25.224	78.246
+Garighat ka Nala	25.748	78.617
+Garrauli	25.039	78.986
+Garroli	25.039	78.985
+Garroli	25.249	78.820
+Garrouli	25.255	78.822
+Garuka	25.684	78.851
+Gasahri	25.433	78.053
+Gatari	25.941	78.437
+Gaukund	25.301	78.147
+Gaundan	25.856	78.641
+Gaura	25.440	78.328
+Gaurakhera	25.088	78.763
+Gaurari	25.547	78.694
+Geora	25.158	78.518
+Gewara	25.158	78.518
+Gewara	25.535	78.424
+Geydol Khurd	25.888	78.368
+Ghamad Pura	25.964	78.278
+Ghamandpura	25.963	78.278
+Ghangri	25.438	78.971
+Ghanshyampura	25.933	78.838
+Gharawa	25.597	78.534
+Gharsondhi	25.926	78.144
+Gharsondi	25.926	78.144
+Ghat Khiria	25.768	78.065
+Ghatampur	25.810	78.125
+Ghatauriya Nala	25.403	78.972
+Ghatbara	25.252	78.251
+Ghatwaa	25.422	78.690
+Ghatwaha	25.422	78.690
+Ghatwara	25.254	78.249
+Ghisalli Nala	25.078	78.792
+Ghisalni	25.573	78.570
+Ghisauli	25.174	78.462
+Ghislani	25.573	78.570
+Ghosipura	25.460	78.125
+Ghughsi	25.722	78.285
+Ghughsi Khas	25.324	78.954
+Ghughuva	25.380	78.758
+Ghugsi	25.324	78.954
+Ghugua	25.380	78.758
+Ghurara	25.136	78.709
+Ghurari Nadi	25.312	78.600
+Ghurat	25.325	78.975
+Ghurat Ka Majra	25.330	78.988
+Ghurat Tal	25.321	78.965
+Ghusgawan	25.531	78.848
+Ghutai	25.068	78.296
+Ghutpura	25.227	78.095
+Gidkhini	25.404	78.808
+Giyal Nala	25.276	78.907
+Goba	25.154	78.849
+Gobra	25.876	78.191
+Gochoni	25.341	78.224
+Godan	25.856	78.642
+Godariya Sehriyan	25.438	78.315
+Goghari	25.628	78.290
+Gohana	25.783	78.494
+Gohinda	25.765	78.118
+Gohinda	25.988	78.434
+Gohna	25.783	78.494
+Gointhri	25.992	78.816
+Gokanda	25.687	78.160
+Golpura	25.252	78.614
+Golpura	25.736	78.096
+Golta	25.474	78.224
+Gonchi Nala	25.419	78.853
+Gonghari	25.628	78.290
+Gopalpur	25.341	78.503
+Gopalpura	25.224	78.849
+Gopalpura	25.546	78.423
+Gopalpura	25.564	78.514
+Gopalpura	25.710	78.991
+Gora	25.221	78.834
+Gora	25.440	78.328
+Gora	25.831	78.389
+Gora	25.987	78.855
+Gora Khas	25.221	78.834
+Goraghat	25.819	78.385
+Goramachhia	25.472	78.677
+Gorbar	25.054	78.134
+Goriya	25.178	78.894
+Gotate Khas	25.081	78.923
+Gotet	25.080	78.923
+Govindgarh	25.652	78.551
+Govindnagar	25.658	78.395
+Govindnagar	25.899	78.477
+Govindpur	25.690	78.419
+Gowa Pashchimi	25.156	78.854
+Gowa Poorvi	25.153	78.846
+Gubawali	25.180	78.433
+Guchoni	25.340	78.223
+Guda	25.789	78.680
+Gudabaha	25.908	78.829
+Gudaha	25.908	78.829
+Gudai	25.184	78.961
+Gugar	25.048	78.365
+Gugar	25.119	78.290
+Gugari	25.111	78.285
+Gugri	25.111	78.286
+Gujarra	25.575	78.552
+Gujarra Kalan	25.380	78.568
+Gujarra Khurd	25.374	78.589
+Gulabpura	25.351	78.178
+Gulara	25.534	78.779
+Gulenda	25.172	78.821
+Gulenda	25.214	78.585
+Guliyai	25.888	78.209
+Guliyapura	25.794	78.391
+Gulmau	25.667	78.635
+Gulpura	25.765	78.956
+Gundariya	25.064	78.300
+Gundera	25.134	78.526
+Gundliyano	25.125	78.646
+Gundrai	25.350	78.619
+Guptapura	25.879	78.324
+Gura	25.122	78.948
+Gurar ka Khirk	25.219	78.719
+Gurara	25.136	78.709
+Gurha	25.396	78.475
+Gurha	25.788	78.681
+Guriya Khirk	25.074	78.716
+Gwalia	25.571	78.030
+Gwaltoli	25.416	78.560
+Gwavali	25.377	78.967
+Gwawali	25.378	78.967
+Gwolia	25.571	78.030
+Gyajeetpura	25.023	78.709
+Gyajitpura	25.023	78.709
+Gyanpura	25.968	78.919
+Gyanpura	25.986	78.762
+Gyarai	25.841	78.996
+Hajinagar	25.502	78.119
+Hajipura	25.517	78.695
+Hamirpur	25.162	78.396
+Hamirpur	25.322	78.084
+Hamirpur	25.651	78.476
+Hamirpura	25.115	78.296
+Hanauta	25.105	78.443
+Hanautia	25.192	78.267
+Hanmantpur	25.195	78.604
+Hanota	25.016	78.662
+Hans Kheri	25.910	78.298
+Hansapur	25.714	78.758
+Hanspura	25.238	78.958
+Hanumandhara	25.051	78.680
+Harash Mau	25.327	78.819
+Hardai	25.858	78.757
+Hardia Nala	25.217	78.555
+Harinagar	25.127	78.359
+Harinagar	25.335	78.076
+Haripur	25.849	78.358
+Harlal Ka Pura	25.082	78.672
+Harpalpur	25.021	78.279
+Harpalpur	25.148	78.068
+Harpalpur	25.196	78.399
+Harpalpur	25.294	78.456
+Harpalpura	25.025	78.196
+Harpura	25.363	78.112
+Harpura Khirk	25.347	78.722
+Harshpura	25.100	78.202
+Harsnpura	25.101	78.202
+Harwaya Nala	25.605	78.716
+Hasan Pur	25.876	78.719
+Hasanpur	25.170	78.414
+Hasanpura	25.876	78.719
+Hasar Kalan	25.054	78.558
+Hasar Khurd	25.051	78.552
+Hasari	25.413	78.566
+Hasari Nala	25.416	78.619
+Hataida	25.697	78.107
+Hateda	25.697	78.105
+Hateri	25.067	78.681
+Hathia	25.273	78.129
+Hathiwar	25.244	78.676
+Hathras	25.400	78.131
+Hati	25.445	78.929
+Hatlai	25.620	78.308
+Hatlav	25.417	78.324
+Hatnapur	25.555	78.516
+Hazaria	25.001	78.632
+Hebda	25.448	78.447
+Hidora	25.731	78.308
+Himmatpur	25.053	78.121
+Himmatpur	25.174	78.364
+Himmatpur	25.343	78.254
+Himmatpur Adhrani	25.063	78.228
+Hindora	25.731	78.308
+Hingora	25.047	78.557
+Hinotia	25.760	78.298
+Hinotiya	25.760	78.298
+Hinotiya (Asli)	25.192	78.267
+Hirapur	25.071	78.244
+Hirapur	25.139	78.413
+Hirapur	25.223	78.434
+Hirapur	25.249	78.071
+Hirapura	25.366	78.190
+Hirapura	25.367	78.089
+Hirapura	25.370	78.689
+Horpalpura	25.025	78.197
+Hukamgarh	25.980	78.035
+Hukampur	25.064	78.173
+Hukampur	25.162	78.107
+Hukampur	25.352	78.366
+Hukumpur	25.063	78.174
+Iandpai Nala	25.666	78.835
+Iarua	25.115	78.916
+Ibe Ka Khirk	25.089	78.958
+Ikahara	25.859	78.130
+Ikahra	25.859	78.130
+Ikara	25.659	78.546
+Ikauna	25.813	78.495
+Ikona	25.814	78.495
+Imaliya	25.693	78.581
+Imaliya	25.700	78.002
+Imaliya	25.854	78.728
+Imiliya	25.625	78.363
+Imlia	25.283	78.109
+Imlia	25.399	78.376
+Imlia	25.693	78.581
+Imlia	25.699	78.001
+Imlia	25.854	78.728
+Imliya	25.625	78.365
+Imliya Pichhor	25.204	78.140
+Indargarh	25.598	78.036
+Indargarh	25.911	78.562
+Indergarh	25.911	78.563
+Indra Colony	25.831	78.209
+Ingui	25.864	78.787
+Ingui	25.975	78.694
+Intarora	25.884	78.759
+Intarora	25.929	78.631
+Ishaipura	25.997	78.780
+Ison	25.037	78.886
+Itail	25.889	78.294
+Itarora	25.930	78.631
+Itaura	25.508	78.808
+Itayal	25.889	78.294
+Itma	25.887	78.064
+Itwan	25.439	78.834
+Jabratal	25.014	78.478
+Jadonpur	25.633	78.792
+Jagannathpura	25.393	78.758
+Jagdaura	25.581	78.270
+Jahangiri Mahal	25.351	78.644
+Jaitpur	25.189	78.357
+Jaitpur	25.551	78.039
+Jaitpura	25.831	78.517
+Jaitpura	25.996	78.966
+Jaitwara	25.248	78.717
+Jajjora	25.429	78.663
+Jakha	25.997	78.008
+Jakhangaon	25.269	78.943
+Jakhauli	25.915	78.876
+Jakhauria	25.732	78.440
+Jakholi	25.915	78.877
+Jalandarpur	25.202	78.795
+Jalandhar	25.200	78.797
+Jalimpur	25.035	78.120
+Jalimpura	25.161	78.821
+Jalipur	25.551	78.038
+Jamdaro Nala	25.965	78.033
+Jamla	25.317	78.211
+Jamni River	25.374	78.659
+Jamniya Nala	25.384	78.039
+Jamuni Sangam	25.348	78.656
+Jamunia	25.365	78.601
+Jamunia Bhata	25.372	78.607
+Jamuniya Bhata	25.366	78.601
+Janakpur	25.059	78.060
+Janakpur	25.155	78.042
+Janakpur	25.160	78.389
+Janakpur	25.242	78.272
+Janakpur	25.472	78.310
+Janakpur	25.505	78.095
+Janakpur	25.663	78.555
+Janakpur	25.942	78.378
+Janauli	25.290	78.492
+Jandi	25.289	78.492
+Jangipur	25.999	78.412
+Jankpur	25.155	78.042
+Jankpur	25.505	78.095
+Janori	25.602	78.292
+Jar Pahad	25.459	78.560
+Jarai ka math	25.389	78.707
+Jaraoli	25.979	78.659
+Jaraoni	25.696	78.119
+Jarawani	25.697	78.119
+Jarawani	25.808	78.241
+Jaray	25.206	78.189
+Jarbo	25.427	78.793
+Jargawan	25.466	78.293
+Jargawan	25.663	78.204
+Jargawan Abbai	25.460	78.295
+Jargawan Chak	25.458	78.273
+Jargawan Sani	25.664	78.205
+Jariya	25.761	78.991
+Jaroli	25.979	78.660
+Jaruwa	25.115	78.916
+Jaryai	25.570	78.788
+Jasora	25.511	78.792
+Jaswantpur	25.942	78.618
+Jaswantpura	25.333	78.607
+Jaswantpura	25.947	78.519
+Jatarthi	25.816	78.203
+Jatrathi	25.816	78.203
+Jauhria	25.473	78.407
+Jaunar	25.673	78.325
+Jaunariya	25.473	78.407
+Jaunpur	25.187	78.471
+Jaura	25.796	78.650
+Jaura	25.805	78.065
+Jauri	25.999	78.772
+Jawahar Pura	25.152	78.685
+Jawal	25.860	78.188
+Jawan	25.352	78.859
+Jawarpura	25.148	78.679
+Jeora Mora	25.100	78.802
+Jera	25.015	78.070
+Jera	25.777	78.862
+Jera Khas	25.185	78.664
+Jeron	25.121	78.656
+Jerwa	25.507	78.136
+Jewar Ka Khirak	25.253	78.995
+Jhadoli	25.829	78.217
+Jhakhela	25.909	78.981
+Jhalmau	25.574	78.580
+Jhanda	25.274	78.387
+Jhanda	25.544	78.163
+Jhangoral	25.289	78.810
+Jhankari	25.999	78.105
+Jhankri	25.999	78.105
+Jhansi	25.450	78.580
+Jhanwar	25.149	78.567
+Jharar	25.121	78.462
+Jharauli	25.829	78.217
+Jhariya	25.711	78.493
+Jhau	25.771	78.201
+Jhawar	25.150	78.567
+Jhil Badera	25.965	78.122
+Jhingora	25.288	78.811
+Jhinni Nala	25.976	78.442
+Jhirna Nala	25.368	78.238
+Jighna	25.639	78.364
+Jiginiya	25.863	78.523
+Jigna	25.639	78.364
+Jignia	25.863	78.523
+Jijora	25.429	78.663
+Jikhangaon	25.269	78.943
+Jiraun Kasba	25.121	78.656
+Jirauni Bhitara	25.129	78.677
+Jirra	25.063	78.705
+Jjinanwara Nala	25.520	78.198
+Jodhpur	25.251	78.137
+Jogar Nala	25.287	78.859
+Jonhar	25.673	78.325
+Jonia	25.945	78.588
+Joniyan	25.944	78.588
+Jonupur	25.187	78.472
+Jor Nala	25.916	78.474
+Jora	25.805	78.065
+Jori	25.999	78.772
+Jounri Buzurg	25.534	78.724
+Jounri Khurd	25.532	78.733
+Joura	25.796	78.650
+Jugalpura	25.272	78.685
+Jugeya	25.472	78.049
+Jugyai	25.322	78.725
+Jugyal	25.323	78.726
+Jujhai	25.421	78.132
+Jujhai Karera	25.422	78.132
+Jujharpur	25.805	78.458
+Jungipura	25.165	78.290
+Jungjpur	25.165	78.289
+Jyar	25.232	78.747
+Jyoramora	25.099	78.802
+KK Puri	25.452	78.532
+Kachha	25.225	78.332
+Kachhaua	25.235	78.230
+Kachhaua	25.997	78.171
+Kachhi Nala	25.559	78.556
+Kachhi ka Dera	25.596	78.326
+Kachhia Gura	25.127	78.950
+Kachhiakhera	25.190	78.648
+Kachhipura	25.401	78.860
+Kachhiyaguda	25.128	78.950
+Kachnar Nala	25.248	78.399
+Kachneo	25.266	78.973
+Kachneo Tal	25.264	78.958
+Kadesara	25.137	78.020
+Kadesra Kalan	25.087	78.445
+Kadona Imlia	25.563	78.213
+Kadora Imaliya	25.563	78.213
+Kadora Lodhi	25.480	78.244
+Kadura	25.917	78.757
+Kadura	25.947	78.545
+Kagar	25.254	78.965
+Kaina	25.384	78.791
+Kaina Nadi	25.455	78.784
+Kaintpura	25.404	78.883
+Kairua	25.737	78.088
+Kaithau Pahari	25.545	78.935
+Kaithi	25.940	78.171
+Kaithoda	25.823	78.095
+Kaithoda	25.962	78.479
+Kaiyarpur	25.954	78.399
+Kakaoni	25.112	78.716
+Kakardha	25.978	78.061
+Kakaryai	25.902	78.352
+Kakawani	25.112	78.715
+Kakawani Bhata	25.101	78.711
+Kakawani Khas	25.112	78.707
+Kakora	25.197	78.387
+Kakraua	25.702	78.586
+Kakrauwa alias Thuni	25.261	78.046
+Kakrilla	25.112	78.687
+Kakrotha	25.250	78.137
+Kakrua	25.702	78.585
+Kalapani Nala	25.494	78.492
+Kalarwa	25.266	78.269
+Kali Pahadi	25.193	78.250
+Kali Pahadi Pichhore	25.218	78.185
+Kali Pahari	25.622	78.026
+Kalihoda	25.685	78.034
+Kalindri	25.958	78.399
+Kalipahadi	25.446	78.223
+Kalipahadi	25.579	78.409
+Kalipahadi Meda	25.623	78.026
+Kalipahari	25.220	78.185
+Kalipahari	25.299	78.494
+Kalipahari	25.446	78.224
+Kalipahari	25.579	78.409
+Kalipahari Damron	25.193	78.251
+Kalipura	25.771	78.496
+Kalothara	25.316	78.908
+Kalothara	25.446	78.094
+Kalothara	25.602	78.930
+Kalothara	25.683	78.275
+Kalothra	25.316	78.908
+Kalraya	25.235	78.153
+Kalru Deori	25.446	78.780
+Kalyanpur	25.730	78.179
+Kalyanpur	25.955	78.399
+Kalyanpura	25.606	78.939
+Kalyanpura	25.647	78.615
+Kalyanpura Buzurg	25.783	78.656
+Kalyanpurabujurg	25.783	78.656
+Kalyanpurakhurd	25.647	78.615
+Kamad	25.628	78.628
+Kamalpur	25.157	78.254
+Kamalpur	25.273	78.238
+Kamalpura	25.181	78.048
+Kamar	25.586	78.327
+Kamhar	25.586	78.327
+Kamlapuri	25.869	78.665
+Kamleshwar	25.280	78.235
+Kamrari	25.511	78.409
+Kamthara	25.697	78.336
+Kanachanpura	25.004	78.680
+Kanahapur	25.855	78.328
+Kanaura	25.371	78.701
+Kanchani	25.183	78.811
+Kanchanpur	25.087	78.122
+Kanchanpur	25.164	78.011
+Kanchanpur	25.219	78.515
+Kanchanpur	25.269	78.066
+Kanchanpur	25.515	78.450
+Kanchanpura	25.222	78.999
+Kanchanpura	25.282	78.915
+Kandaur	25.799	78.845
+Kandhari	25.145	78.313
+Kandhari	25.362	78.694
+Kandhari Kalan	25.180	78.565
+Kandhari Khurd	25.112	78.579
+Kanera	25.701	78.747
+Kanera Nala	25.280	78.486
+Kankar	25.697	78.039
+Kanora	25.245	78.840
+Kanti	25.007	78.719
+Karahi	25.945	78.355
+Karaia	25.894	78.012
+Karaki Jera	25.177	78.676
+Karan ka Dera	25.697	78.425
+Karangarh	25.710	78.079
+Karar Kheda	25.293	78.228
+Karari	25.525	78.520
+Karari Khurd	25.557	78.458
+Kararikhurd	25.557	78.457
+Kararkhera	25.291	78.228
+Karasdev ka Khirk	25.135	78.655
+Karaui	25.133	78.569
+Karaundi Nala	25.470	78.520
+Kardhu	25.951	78.263
+Kardu	25.951	78.263
+Karenga	25.026	78.539
+Karera	25.456	78.135
+Karesara	25.137	78.019
+Karesra Kalan	25.000	78.512
+Karesra Kalan	25.085	78.446
+Karesra Kalan Tal	25.092	78.451
+Kargawan	25.201	78.730
+Kargawan	25.622	78.869
+Kargowan	25.454	78.615
+Karguan Gaon	25.454	78.615
+Karguwan	25.455	78.829
+Karhai Nadi	25.319	78.008
+Karhi	25.563	78.103
+Karhi	25.945	78.355
+Karhiya	25.895	78.012
+Kari Pahari	25.300	78.494
+Kariaoti	25.820	78.180
+Karila	25.034	78.399
+Karila Tal	25.040	78.405
+Karina Nala	25.537	78.702
+Kariyawati	25.820	78.180
+Karkhara	25.724	78.626
+Karko Jira	25.176	78.677
+Karkos	25.629	78.902
+Karni	25.562	78.102
+Karobaha	25.634	78.125
+Karobaha Nadi	25.641	78.118
+Karobaro Nadi	25.312	78.538
+Karohar	25.540	78.413
+Karondi Nadi	25.552	78.429
+Karonkhet	25.138	78.515
+Karor Ka Khirk	25.194	78.920
+Karor ka Khirk	25.209	78.895
+Karora	25.875	78.138
+Karota	25.504	78.191
+Karotha	25.504	78.191
+Karothra	25.446	78.094
+Karra	25.876	78.373
+Karra	25.912	78.709
+Kartar ka Tapra	25.974	78.364
+Karura	25.809	78.947
+Kasal	25.973	78.872
+Kashinagar	25.363	78.522
+Kashipur	25.873	78.663
+Kashipura	25.352	78.694
+Kasna Nadi	25.675	78.242
+Kasno Nala	25.453	78.334
+Kasodhan	25.289	78.374
+Kasra	25.422	78.166
+Katapur	25.848	78.583
+Katera	25.240	78.923
+Kathau Pahari	25.544	78.935
+Kathoda	25.962	78.479
+Katila	25.163	78.571
+Katili	25.453	78.379
+Katniya Ka Khera	25.170	78.645
+Katniya ka Khera	25.168	78.654
+Katra	25.221	78.127
+Kaukhoda	25.684	78.034
+Kena	25.384	78.791
+Kenhrar	25.340	78.097
+Kenwara Nala	25.247	78.439
+Keolari	25.724	78.503
+Kerdah Nala	25.374	78.166
+Keripura	25.157	78.716
+Kerua	25.737	78.088
+Kesaripur	25.528	78.602
+Keshavgarh	25.061	78.673
+Keshawgarh	25.061	78.673
+Keshriganj	25.086	78.750
+Kevlari	25.725	78.503
+Kevlari	25.770	78.779
+Keyal ki Toparia	25.623	78.475
+Khadari Ka Khir	25.108	78.704
+Khadatawani	25.569	78.291
+Khadaua	25.717	78.045
+Khadaua	25.912	78.523
+Khadicha	25.607	78.141
+Khadichara	25.037	78.011
+Khadoy	25.150	78.006
+Khadpura	25.461	78.220
+Khadrawani	25.570	78.290
+Khadri	25.059	78.506
+Khadri ka Khirk	25.108	78.704
+Khadwai	25.917	78.248
+Khaikheda	25.801	78.521
+Khaikhera	25.801	78.521
+Khailar	25.341	78.531
+Khainwas	25.222	78.150
+Khaira Kotiya	25.521	78.086
+Khairai	25.129	78.617
+Khairai	25.380	78.182
+Khairaunaghat	25.962	78.512
+Khairona	25.955	78.674
+Khairwara Nala	25.118	78.432
+Khairwas	25.222	78.149
+Khairwaya	25.956	78.218
+Khaitola	25.632	78.550
+Khajoori	25.816	78.440
+Khajra Nala	25.005	78.647
+Khajraha	25.449	78.971
+Khajraha Buzurg	25.314	78.472
+Khajraha Khurd	25.331	78.457
+Khajurhai	25.932	78.267
+Khajuri	25.789	78.810
+Khajuri	25.815	78.439
+Khakraun	25.078	78.709
+Khakron Khas	25.076	78.708
+Khamera	25.546	78.423
+Khandesar	25.512	78.800
+Khandi	25.044	78.440
+Khandi	25.094	78.287
+Khandi	25.240	78.289
+Khanga	25.182	78.092
+Khaniadhana	25.029	78.127
+Khanjulebao	25.184	78.650
+Khanri	25.184	78.427
+Khaprer Nadi	25.419	78.502
+Khar Bamhori	25.081	78.735
+Khar Bamori	25.082	78.738
+Khar Nala	25.766	78.458
+Kharag	25.516	78.351
+Kharai	25.056	78.796
+Kharaiya Nala	25.403	78.972
+Kharaua	25.911	78.523
+Kharaua Nala	25.790	78.682
+Kharauwa	25.739	78.853
+Khardora	25.643	78.046
+Khargoli Chak	25.796	78.164
+Kharguwaha	25.218	78.063
+Kharicha	25.606	78.141
+Kharicha	25.777	78.192
+Kharichara	25.037	78.011
+Kharoh	25.150	78.006
+Kharon	25.150	78.930
+Kharwai	25.917	78.247
+Khatola	25.633	78.550
+Khaunna Nala	25.602	78.207
+Khauran ka Khirk	25.212	78.904
+Khed Parasar	25.936	78.242
+Kheda Bhitarwar	25.761	78.043
+Kheda Tanka	25.851	78.020
+Khedi Dabariya	25.967	78.174
+Khedi Natawa	25.894	78.366
+Khedi Raimal	25.867	78.157
+Khen Nala	25.566	78.530
+Khera	25.052	78.511
+Khera	25.382	78.361
+Khera	25.425	78.529
+Khera	25.760	78.043
+Khera	25.851	78.020
+Kheraghat	25.473	78.116
+Kherai	25.380	78.183
+Kherakotia	25.521	78.086
+Kheramodi	25.536	78.171
+Kheraua	25.716	78.045
+Kheri	25.205	78.967
+Kheri	25.647	78.509
+Kheri	25.897	78.691
+Kheri	25.936	78.242
+Kheri	25.993	78.493
+Kheri Chanchu	25.958	78.617
+Kheri Dabariya	25.968	78.174
+Kheri Dabra	25.886	78.319
+Kheri Devi	25.943	78.667
+Kheri Natwar	25.894	78.366
+Kheri Raimal	25.867	78.158
+Kheri ka Nala	25.658	78.511
+Kheria	25.449	78.263
+Kheria Punaoli	25.415	78.298
+Kherichachu	25.958	78.617
+Kheridevta	25.944	78.667
+Kheriya	25.970	78.374
+Kherona	25.955	78.674
+Kheronaghat	25.961	78.512
+Khirak	25.353	78.764
+Khirak Banjariya	25.319	78.875
+Khirak Raipura	25.281	78.880
+Khireyaghoghu	25.736	78.575
+Khiria	25.559	78.658
+Khiria	25.713	78.301
+Khiria	25.970	78.374
+Khiria Faizullah	25.844	78.719
+Khiria Ghongi	25.737	78.576
+Khiria Gopi	25.822	78.719
+Khiria Jhansi	25.670	78.814
+Khiria Kabir	25.667	78.660
+Khiria Khondas	25.781	78.682
+Khiria Nau	25.657	78.635
+Khiria Sahib	25.681	78.729
+Khiriapura	25.167	78.359
+Khiriya	25.010	78.111
+Khiriya	25.428	78.888
+Khiriya	25.714	78.301
+Khiriya	25.777	78.764
+Khiriya Alam	25.912	78.833
+Khiriya Faijulla	25.844	78.719
+Khiriya Gopi	25.822	78.719
+Khiriya Kandaur	25.800	78.851
+Khiriya Khas	25.429	78.888
+Khiriya Khirk	25.087	78.705
+Khiriya Punawali	25.449	78.263
+Khiriya Sahab	25.681	78.728
+Khiriyakabir	25.667	78.660
+Khiriyakhodas	25.781	78.682
+Khiriyanai	25.657	78.635
+Khirk	25.085	78.579
+Khirka	25.841	78.453
+Khirka Bilt	25.308	78.747
+Khirkat	25.038	78.294
+Khirkit	25.038	78.294
+Khirlaghat	25.685	78.990
+Khirlaram	25.611	78.797
+Khirya Alam	25.912	78.833
+Khisni Buzurg	25.276	78.833
+Khisni Khurd	25.272	78.824
+Khiston	25.229	78.796
+Khoh	25.556	78.967
+Khoha	25.499	78.211
+Khor	25.451	78.519
+Khoran	25.446	78.535
+Khoran	25.677	78.400
+Khoran	25.816	78.353
+Khoran	25.833	78.307
+Khori	25.732	78.092
+Khudawali	25.530	78.266
+Khuja	25.882	78.968
+Khuja	25.954	78.803
+Khurai	25.214	78.225
+Khurd	25.972	78.781
+Khurdpar	25.971	78.157
+Khurrampur	25.098	78.988
+Khushipura	25.447	78.583
+Khusipura	25.797	78.847
+Khutela	25.502	78.023
+Khuwa	25.433	78.857
+Kilchwara Buzurg	25.347	78.430
+Kiratpura	25.995	78.219
+Kishangarh	25.671	78.262
+Kishanpur	25.955	78.165
+Kishanpura	25.140	78.169
+Kishorgarh	25.949	78.074
+Kishorpura	25.423	78.836
+Kisoli	25.835	78.231
+Kithoda	25.823	78.096
+Kiyara	25.017	78.261
+Kodora Lodhi	25.480	78.244
+Koili	25.115	78.667
+Koiraya	25.235	78.153
+Kolwan	25.422	78.713
+Konchha Bhanwar	25.470	78.638
+Koond	25.506	78.289
+Korchar	25.540	78.413
+Kori Ka Chak	25.968	78.343
+Kori ka Chak	25.968	78.343
+Kosa	25.865	78.195
+Kosha	25.865	78.196
+Kot	25.552	78.591
+Koti	25.220	78.499
+Koti	25.223	78.594
+Koti	25.371	78.456
+Kotila	25.163	78.571
+Kotkhera	25.476	78.468
+Kotra	25.221	78.127
+Kotra	25.827	78.364
+Koyala	25.112	78.179
+Koyala	25.132	78.627
+Koyala Nala	25.398	78.228
+Koylo	25.132	78.627
+Kua Tiwari	25.648	78.351
+Kuakheda	25.678	78.677
+Kuakhera	25.678	78.677
+Kuchlon	25.377	78.267
+Kudar	25.476	78.909
+Kudari	25.960	78.642
+Kudila	25.660	78.743
+Kudpar	25.737	78.014
+Kudra	25.962	78.688
+Kuiya	25.169	78.370
+Kuiya	25.861	78.971
+Kukargaon	25.627	78.956
+Kulaith	25.969	78.537
+Kulariya	25.650	78.740
+Kulenth	25.969	78.537
+Kulharia	25.650	78.740
+Kullan ki Nadiaria Nadi	25.718	78.160
+Kulpahar	25.737	78.014
+Kuluwa Bhata	25.292	78.771
+Kuluwa Khas	25.305	78.783
+Kulwa	25.305	78.783
+Kulya	25.320	78.990
+Kumariya Raj	25.633	78.728
+Kumarra	25.166	78.687
+Kumarwa	25.417	78.233
+Kumehri	25.030	78.718
+Kumehri	25.741	78.487
+Kumehri Tal	25.021	78.718
+Kumharia	25.667	78.926
+Kumharia Chheblari	25.605	78.647
+Kumharia Rai	25.633	78.727
+Kumharpura	25.465	78.125
+Kumharra	25.092	78.147
+Kumharra	25.768	78.651
+Kumharra	25.997	78.518
+Kumharra Bhata	25.416	78.607
+Kumharra Khas	25.405	78.615
+Kumhartoli	25.414	78.575
+Kumhedi	25.742	78.486
+Kumhedi Khas	25.030	78.718
+Kumhrar	25.693	78.967
+Kund	25.188	78.689
+Kundalpur	25.051	78.276
+Kundalpur	25.327	78.205
+Kundanpur	25.114	78.259
+Kundanpura	25.114	78.259
+Kundoli	25.017	78.153
+Kunjwaha	25.030	78.231
+Kunr	25.506	78.288
+Kunta Nadi	25.593	78.440
+Kunwarapura	25.296	78.725
+Kunwarpura	25.004	78.667
+Kunwarpura	25.135	78.866
+Kunwarpura	25.295	78.725
+Kunwarpura	25.466	78.930
+Kunwarpura	25.996	78.891
+Kunwarpura Jangle	25.466	78.929
+Kunwarpura Khas	25.469	78.924
+Kunwarpura No2	25.996	78.891
+Kurain	25.402	78.326
+Kuraitha	25.794	78.602
+Kurar	25.486	78.910
+Kuren	25.403	78.326
+Kurgaon	25.948	78.836
+Kurila Tal	25.083	78.478
+Kurmai Purwa	25.096	78.438
+Kurol	25.366	78.227
+Kurrao Nadi	25.386	78.243
+Kurrol	25.367	78.226
+Kurthara	25.686	78.325
+Kurthara	25.981	78.793
+Kusauli	25.677	78.682
+Kusoli	25.835	78.231
+Kutauli	25.851	78.765
+Kutawali	25.129	78.171
+Kuthaunda	25.892	78.575
+Kuthila Madh	25.395	78.209
+Kuthila Marh	25.396	78.209
+Kuthonda	25.892	78.575
+Labheda	25.174	78.154
+Labhera	25.174	78.152
+Lachhmanpura	25.063	78.575
+Lachhmanpura	25.312	78.809
+Lachhmanpura	25.403	78.667
+Ladhaura	25.073	78.868
+Ladhaura	25.341	78.686
+Ladhwaya	25.992	78.226
+Ladwari	25.263	78.752
+Ladwari Kachhyau	25.263	78.752
+Ladwari Khas	25.209	78.714
+Ladwaya	25.992	78.226
+Lahaira	25.938	78.642
+Lahar Gird	25.462	78.535
+Lahar Haveli	25.833	78.858
+Laharakalan	25.939	78.642
+Laharawed	25.946	78.642
+Laharra	25.144	78.374
+Lahi	25.474	78.199
+Laitra	25.770	78.486
+Lakara	25.542	78.559
+Lakhanpur	25.160	78.437
+Lakhanpur	25.172	78.167
+Lakhanpur	25.250	78.033
+Lakhanpura	25.117	78.902
+Lakhera Bag	25.089	78.984
+Lakhiya	25.964	78.254
+Lakhraun	25.058	78.818
+Lakhraun	25.072	78.784
+Lakhron	25.072	78.784
+Lakshamanpura	25.862	78.544
+Lakshmi-Narayan Temple	25.353	78.631
+Lakshmipura	25.464	78.180
+Lalaonj	25.313	78.342
+Lalaua	25.613	78.550
+Lalauwa	25.612	78.550
+Lalpur	25.516	78.065
+Lamata	25.197	78.636
+Lamayacha	25.590	78.464
+Lamaycha	25.590	78.464
+Lamkana	25.682	78.251
+Lanch	25.923	78.477
+Languri	25.492	78.131
+Laraita	25.620	78.497
+Laraiyakhar Nadi	25.897	78.872
+Laraura	25.730	78.811
+Larayta	25.621	78.497
+Larma Nala	25.889	78.179
+Laron	25.227	78.939
+Larpura	25.323	78.600
+Larpura Uttari	25.329	78.604
+Larwari Khas	25.209	78.713
+Lathesra	25.295	78.549
+Lathesra	25.411	78.976
+Latyar	25.256	78.662
+Lawan	25.759	78.934
+Laxmanpura	25.405	78.665
+Laxmi Tal	25.461	78.593
+Leba	25.562	78.706
+Leda	25.598	78.243
+Letra	25.770	78.487
+Lidhaura	25.259	78.274
+Lidhaura	25.523	78.718
+Lidhaura	25.775	78.482
+Lidhaura	25.846	78.240
+Lidhaura	25.924	78.465
+Lidhaura Haveli	25.669	78.755
+Lidhaura Ki Defai	25.846	78.248
+Lidhora	25.073	78.867
+Lidhora	25.351	78.671
+Lidhora	25.775	78.482
+Lidhora Haveli	25.669	78.755
+Lidhoura	25.846	78.240
+Lidwaha	25.276	78.700
+Lidwara	25.275	78.700
+Lira Nala	25.629	78.921
+Lirma Nadi	25.901	78.410
+Litapura	25.895	78.220
+Loch	25.924	78.479
+Lochhmanpura	25.312	78.808
+Lochi	25.769	78.002
+Lodhipura	25.812	78.583
+Lohagarh	25.920	78.988
+Lohargarh	25.281	78.164
+Lohargawan	25.081	78.693
+Lohargawan	25.588	78.918
+Loharguan Bhat	25.354	78.952
+Lohari	25.739	78.204
+Lohgarh	25.832	78.320
+Lokanpur	25.706	78.287
+Lokharpur	25.250	78.033
+Lorhi	25.769	78.002
+Lotanpur	25.426	78.162
+Lotna	25.326	78.628
+Ludhari	25.739	78.204
+Ludhiai	25.625	78.898
+Luharguwan	25.082	78.695
+Luhari	25.358	78.907
+Luka Nala	25.678	78.814
+Machhaoli	25.527	78.186
+Machhariya	25.791	78.160
+Machhariya ka Khirk	25.235	78.731
+Machhawali	25.527	78.186
+Machhiraha	25.790	78.158
+Machpura	25.793	78.714
+Madanpura	25.911	78.270
+Madaw	25.314	78.690
+Madguwan	25.531	78.291
+Madhopura	25.801	78.737
+Madhua	25.995	78.754
+Madiya	25.161	78.734
+Madon Buzurg	25.152	78.354
+Madon Khurd	25.148	78.341
+Mador	25.671	78.284
+Mador East	25.290	78.577
+Mador West	25.306	78.572
+Madori	25.259	78.636
+Madri	25.531	78.898
+Madwa	25.340	78.699
+Madwa Jugalpura	25.314	78.690
+Madwa Rajgarh	25.197	78.720
+Magardau Nala	25.516	78.812
+Magarpur	25.306	78.853
+Magarpur Tal	25.285	78.864
+Magarwara	25.288	78.989
+Magarwara Tal	25.298	78.987
+Magra Nala	25.310	78.652
+Magrauli	25.854	78.844
+Magraura	25.793	78.955
+Magrora	25.838	78.343
+Mahadua	25.995	78.754
+Mahant ka Pura	25.961	78.398
+Maharaipura	25.696	78.525
+Maharaj Pur	25.896	78.241
+Maharaja Pratap Nagar	25.467	78.605
+Maharajpur	25.174	78.382
+Maharajpur	25.338	78.575
+Maharajpur	25.697	78.524
+Maharajpur	25.896	78.239
+Maharajpura	25.335	78.573
+Mahari Kalan	25.049	78.248
+Maharoli	25.968	78.709
+Maheshgarh	25.146	78.444
+Mahewa	25.196	78.946
+Mahewa	25.536	78.787
+Mahewa	25.716	78.405
+Mahewa Chakra 3	25.179	78.943
+Mahewa Chakra 4	25.195	78.966
+Mahewakhera	25.528	78.799
+Mahgaon	25.921	78.056
+Mahluwa	25.816	78.970
+Mahoba	25.680	78.003
+Mahoba Damron	25.300	78.090
+Mahona Jat	25.877	78.583
+Mahonajat	25.877	78.583
+Mahrauli	25.097	78.075
+Mahrauli	25.970	78.717
+Mahroli	25.097	78.075
+Mahua	25.758	78.474
+Mahua Bag	25.194	78.674
+Mahuar Nadi	25.784	78.297
+Mahutha	25.797	78.003
+Mahuwa Khera	25.801	78.965
+Mahuwabagh	25.195	78.666
+Mahuwakhera	25.297	78.086
+Maiga	25.918	78.120
+Maina	25.899	78.114
+Maithana	25.800	78.599
+Maithana Pahuj	25.878	78.812
+Maithana Pali	25.801	78.599
+Majal	25.118	78.674
+Majara Kachhar	25.119	78.618
+Majgawan	25.190	78.326
+Majhgawan	25.275	78.742
+Majra	25.503	78.893
+Majra Bangaya	25.329	78.559
+Majra Makara	25.280	78.755
+Majra Sevlal	25.157	78.656
+Majra Sewlal	25.157	78.657
+Majra Soori	25.122	78.682
+Majrasuri	25.119	78.687
+Makara	25.284	78.741
+Makauni	25.654	78.521
+Makhna	25.209	78.316
+Makoni	25.654	78.520
+Makrari	25.123	78.383
+Malakpahari	25.802	78.416
+Malaua	25.941	78.656
+Malawani	25.190	78.067
+Malhawani	25.191	78.067
+Malkhanpur	25.735	78.684
+Malngra Nadi	25.945	78.172
+Malokpahadi	25.802	78.416
+Mamora	25.081	78.672
+Manak ki Marhaiyan	25.660	78.107
+Mandaura	25.251	78.691
+Mandora	25.255	78.691
+Mandri	25.531	78.898
+Manertha	25.153	78.866
+Manetha	25.153	78.866
+Manga Ka Farm	25.873	78.000
+Manga Ka Pura	25.873	78.000
+Mangalpur	25.434	78.187
+Mangalpur	25.727	78.606
+Mangroli	25.854	78.843
+Manguli	25.122	78.263
+Mangwari	25.252	78.839
+Maniar	25.330	78.170
+Manikpur	25.146	78.383
+Manikpura	25.653	78.977
+Manilk Chauk	25.461	78.579
+Maniya	25.113	78.841
+Maniyan	25.113	78.841
+Manka	25.259	78.239
+Mankua	25.206	78.451
+Manmanti Nala	25.687	78.747
+Manposar	25.298	78.708
+Manpur	25.164	78.218
+Manpur	25.267	78.497
+Manpur	25.992	78.249
+Manpur Tal	25.269	78.501
+Manpura	25.044	78.015
+Manpura	25.302	78.701
+Manpura	25.341	78.064
+Manpura Myapur	25.149	78.022
+Mansarowar Tal	25.035	78.439
+Maragpur	25.839	78.054
+Marera	25.107	78.665
+Margawan	25.042	78.849
+Margawan	25.531	78.291
+Margawan	25.586	78.709
+Marguwan	25.042	78.849
+Marh	25.387	78.708
+Marhia	25.157	78.732
+Marhpura	25.793	78.714
+Markhera	25.602	78.271
+Markheria	25.382	78.302
+Maror	25.291	78.571
+Marora	25.504	78.691
+Marori	25.098	78.988
+Marori	25.259	78.636
+Marori	25.341	78.786
+Marpura	25.780	78.974
+Marpura	25.967	78.903
+Marwa	25.288	78.694
+Marwa Rajgar	25.187	78.718
+Marwa Rajgarh	25.190	78.719
+Mastapura	25.335	78.687
+Mastura	25.809	78.028
+Masud Pur	25.830	78.243
+Masud Pur	25.990	78.319
+Masuda	25.337	78.267
+Masudpur	25.764	78.017
+Masudpur	25.829	78.243
+Masudpur	25.853	78.053
+Masudpur	25.990	78.319
+Mata	25.000	78.092
+Mata Khoh	25.964	78.033
+Matababa Khirk	25.087	78.705
+Matai Khirk	25.195	78.967
+Matan ka Gaon	25.888	78.795
+Matatila	25.090	78.379
+Matatila Colony	25.113	78.370
+Matauri	25.525	78.075
+Matera	25.133	78.557
+Math	25.400	78.444
+Mathana Pahuj	25.878	78.812
+Mathanpura	25.520	78.611
+Mathrapur	25.383	78.610
+Mathrapura	25.353	78.485
+Matiya	25.308	78.684
+Matol	25.028	78.881
+Matya Tal	25.165	78.954
+Mau	25.032	78.390
+Mau	25.893	78.454
+Mau Dera	25.888	78.464
+Mau Ka Khirk	25.003	78.827
+Mau ka Khirk	25.004	78.828
+Maujan	25.282	78.716
+Maujipura Khas	25.137	78.690
+Mauriyan ka Khirk	25.211	78.909
+Mauta	25.274	78.068
+Mawa	25.714	78.602
+Mawai	25.714	78.602
+Mawai Babina	25.259	78.383
+Mawai Gird	25.558	78.649
+Mayapur	25.979	78.914
+Mazra	25.107	78.817
+Mazra	25.320	78.920
+Mazra	25.333	78.755
+Mazra	25.377	78.796
+Mazra Bangaon	25.329	78.558
+Mazra Kachhar	25.119	78.619
+Mazra Khairai	25.129	78.618
+Mazra Makara	25.280	78.755
+Mazra Paua	25.353	78.775
+Mehgaon	25.921	78.056
+Mehri	25.477	78.604
+Mehripura	25.862	78.028
+Mewatipura	25.469	78.579
+Mianpur	25.126	78.015
+Mianpur	25.723	78.120
+Mihawara	25.709	78.143
+Milaun	25.180	78.652
+Milawan	25.181	78.652
+Milghan	25.854	78.224
+Mindhaura	25.826	78.418
+Mirauna	25.567	78.802
+Mishranagar	25.489	78.432
+Miyanpur	25.551	78.771
+Mohammedpur	25.961	78.181
+Mohangarh	25.162	78.112
+Mohangarh	25.747	78.059
+Mohanpur	25.302	78.687
+Mohanpur	25.671	78.595
+Mohanpura	25.302	78.687
+Mohanpura	25.427	78.794
+Mohar	25.303	78.152
+Mohara	25.022	78.975
+Mohari Kalan	25.048	78.249
+Mohari Khurd	25.069	78.253
+Mohha ka Nala	25.715	78.500
+Mond Kalan	25.605	78.831
+Mond Khurd	25.605	78.833
+Mor Pariya	25.153	78.955
+Mora	25.117	78.801
+Morkheriya	25.382	78.302
+Morpariya	25.153	78.956
+Mota	25.000	78.093
+Mota	25.357	78.508
+Mota	25.431	78.133
+Mota	25.439	78.060
+Moth	25.693	78.907
+Moth	25.729	78.951
+Motipur	25.015	78.142
+Motipur	25.150	78.022
+Motipur	25.503	78.012
+Motiya	25.308	78.684
+Mozan	25.282	78.716
+Mudara	25.090	78.295
+Mudara	25.364	78.835
+Mudauni	25.102	78.635
+Mudiya	25.011	78.135
+Mudra	25.090	78.295
+Muhammadpur	25.961	78.180
+Muhar	25.303	78.152
+Muhar Ka Khirk	25.030	78.679
+Muhara Khas	25.022	78.975
+Muharan ka Khirk	25.180	78.932
+Muhari	25.057	78.256
+Muktaura	25.013	78.395
+Mundi	25.057	78.683
+Mundi	25.173	78.661
+Mungaoli	25.491	78.187
+Mungawali	25.493	78.188
+Muraini	25.102	78.634
+Muraini	25.606	78.119
+Murara	25.363	78.834
+Murari	25.363	78.427
+Murat	25.591	78.746
+Murata	25.530	78.809
+Murera	25.714	78.412
+Murgawan	25.840	78.602
+Murguwan	25.840	78.603
+Muria	25.610	78.734
+Muriya	25.009	78.129
+Musawali	25.611	78.882
+Mustara	25.488	78.624
+Mustara	25.607	78.744
+Na ki Nariya	25.723	78.998
+Nabala Nadi	25.192	78.962
+Nada Talka Nadi	25.587	78.460
+Nadai	25.770	78.637
+Nadanwara	25.005	78.160
+Nadanwara	25.063	78.755
+Nadanwara Khas	25.064	78.755
+Nadanwara Tal	25.069	78.768
+Nadho Nala	25.384	78.249
+Nadho Nala	25.396	78.170
+Nadia	25.850	78.737
+Nadiya	25.849	78.737
+Nagalyana	25.101	78.577
+Nagda	25.238	78.400
+Nagda Nadi	25.118	78.248
+Nagra Mohalla	25.421	78.537
+Nagrela	25.150	78.127
+Naigawan	25.353	78.385
+Naigawan	25.383	78.760
+Naigawan Khirak	25.389	78.765
+Naina Nadi	25.305	78.887
+Naina Nadi	25.406	78.860
+Nainagarh	25.906	78.004
+Nainagir	25.590	78.118
+Najapur	25.765	78.045
+Naka	25.020	78.098
+Nake ka Khirk	25.187	78.954
+Nakraira	25.652	78.085
+Nakta	25.366	78.640
+Naktaira	25.653	78.085
+Namapura	25.306	78.894
+Nampura	25.306	78.894
+Nand	25.244	78.210
+Nand Khas	25.652	78.845
+Nandana	25.859	78.559
+Nandanpura	25.454	78.539
+Nandanwara	25.005	78.160
+Nandna	25.320	78.069
+Nandpur	25.272	78.000
+Nandpur	25.306	78.263
+Nandpur	25.761	78.385
+Nandpur Dawarbhat	25.534	78.218
+Nandpura	25.650	78.968
+Nandsagar Tal	25.240	78.932
+Nandsia	25.629	78.841
+Nanga Nala	25.448	78.316
+Nanhora Buzurg	25.275	78.400
+Nanhora Khurd	25.262	78.415
+Nara Nala	25.501	78.317
+Naraua	25.585	78.025
+Narayach	25.229	78.964
+Narayan Bagh	25.465	78.597
+Narayanpur	25.027	78.468
+Narayanpur	25.570	78.739
+Narayanpur	25.663	78.380
+Nareta	25.575	78.518
+Nargarh	25.591	78.613
+Nargath	25.591	78.614
+Narhi	25.453	78.054
+Narhikhar Nala	25.473	78.131
+Nari	25.609	78.789
+Nariya	25.013	78.283
+Narkhara Nala	25.855	78.179
+Nata	25.040	78.455
+Nata	25.079	78.472
+Natarra	25.838	78.781
+Nathikhera	25.093	78.574
+Natthi Khera	25.093	78.574
+Naugaon	25.917	78.669
+Nauli	25.362	78.001
+Nauner	25.571	78.331
+Nauner ki Marhaiyan	25.585	78.317
+Naura	25.332	78.895
+Nawalpur	25.338	78.080
+Nawli	25.362	78.000
+Naya Khera	25.179	78.709
+Naya Khera	25.313	78.775
+Naya Sarmau	25.536	78.485
+Naya Tal	25.214	78.920
+Nayachaura	25.212	78.334
+Nayagaon	25.004	78.267
+Nayagaon	25.137	78.216
+Nayagaon	25.287	78.216
+Nayagaon	25.794	78.564
+Nayagaon	25.822	78.103
+Nayagaon	25.944	78.711
+Nayagaon Tanka	25.949	78.015
+Nayagaon Tapara	25.125	78.228
+Nayaghar	25.398	78.312
+Nayagoon	25.287	78.216
+Nayak ka Khirk	25.217	78.891
+Nayakhera	25.165	78.315
+Nayakhera	25.179	78.711
+Nayakhera	25.201	78.503
+Nayakhera	25.219	78.734
+Nayakhera	25.266	78.095
+Nayakhera	25.313	78.775
+Nayakhera	25.338	78.080
+Nayakhera	25.459	78.228
+Nazarpur	25.764	78.045
+Neem Khea	25.302	78.742
+Neemkheda	25.076	78.134
+Neguwan	25.255	78.673
+Nehrunagar	25.723	78.959
+Netuapura	25.881	78.554
+Nianagar	25.590	78.119
+Nibhera	25.902	78.376
+Nibi	25.616	78.807
+Nibi	25.968	78.444
+Nibora	25.268	78.655
+Nichrauli	25.342	78.370
+Nichrauli	25.639	78.400
+Nichroli	25.431	78.200
+Nichroli	25.636	78.687
+Nichroli	25.639	78.400
+Nidhanpur	25.091	78.269
+Nidhanpura	25.091	78.269
+Nihona	25.243	78.426
+Nikaura	25.619	78.214
+Nimbari	25.193	78.097
+Nimchauni	25.325	78.883
+Nimchauni Khirak	25.322	78.891
+Nimchoni	25.322	78.891
+Nimghana	25.340	78.206
+Nimghat Nadi	25.591	78.455
+Nimkhera	25.076	78.135
+Nimkhera	25.302	78.742
+Nimona	25.960	78.679
+Nimta	25.147	78.838
+Ninaura	25.298	78.798
+Niraval	25.670	78.505
+Nirawal	25.670	78.505
+Nivari	25.173	78.511
+Nivari	25.349	78.800
+Nivari	25.400	78.860
+Niwari	25.351	78.799
+Niwari	25.449	78.774
+Niwari	25.558	78.147
+Nobai	25.691	78.735
+Nogawan	25.917	78.669
+Nohra	25.014	78.212
+Nohra	25.152	78.431
+Non Ki Dafai	25.837	78.248
+Non Ki Dalai	25.836	78.248
+Non Ki Sarai	25.897	78.129
+Non Nadi	25.832	78.365
+Nonki Saray	25.897	78.129
+Nora	25.332	78.895
+Nota	25.472	78.953
+Nuchroli	25.429	78.206
+Nuna	25.180	78.982
+Nuna Ka Khirk	25.174	78.976
+Nunhari	25.829	78.252
+Nunwaha	25.487	78.385
+Obri	25.248	78.884
+Od	25.082	78.151
+Onra Nala	25.414	78.212
+Orchha	25.353	78.640
+Ori	25.081	78.151
+Pabai	25.664	78.867
+Pachar	25.560	78.748
+Pachargarh	25.496	78.782
+Pachaura	25.864	78.082
+Pachaura	25.949	78.677
+Pachchargarh	25.129	78.373
+Pachgulla	25.013	78.277
+Pachgullo	25.013	78.277
+Pachhit	25.235	78.726
+Pachhtt	25.235	78.726
+Pachobai	25.789	78.944
+Pachokhara	25.811	78.399
+Pachokhara	25.926	78.528
+Pachokhra	25.926	78.529
+Pachor	25.779	78.266
+Pachora	25.864	78.082
+Pachra	25.053	78.109
+Padra	25.104	78.261
+Padri	25.677	78.936
+Padri	25.867	78.619
+Padri Kalan	25.942	78.769
+Padri Khurd	25.972	78.889
+Paduri Nadi	25.576	78.034
+Pagra	25.296	78.122
+Pagra	25.589	78.503
+Pahadi	25.952	78.424
+Pahadi Bamsi	25.203	78.861
+Pahadishyam	25.957	78.554
+Pahari	25.554	78.798
+Pahari	25.752	78.443
+Pahari	25.952	78.424
+Pahari Bakhshi	25.204	78.861
+Pahari Khurd	25.440	78.827
+Pahari Rawat	25.944	78.601
+Pahariyawala Dera	25.953	78.327
+Paharpur	25.008	78.292
+Paharpur	25.237	78.108
+Paharpur	25.296	78.172
+Paharpur	25.306	78.284
+Paharpura	25.746	78.804
+Paharpura	25.846	78.922
+Pahdirawat	25.944	78.601
+Pahdrpur	25.237	78.108
+Pahuj Nadi	25.485	78.533
+Pahuj Tal	25.423	78.504
+Paigakherra	25.165	78.960
+Pailgawan	25.543	78.635
+Painta	25.675	78.609
+Paira	25.917	78.165
+Paitpura	25.060	78.977
+Pajanbao	25.173	78.653
+Pajanpura	25.396	78.777
+Pakhra	25.480	78.420
+Palaichha	25.774	78.035
+Palar	25.539	78.688
+Palayachha	25.774	78.035
+Pali	25.479	78.518
+Pali	25.562	78.677
+Pali	25.661	78.316
+Pali	25.762	78.638
+Pali	25.854	78.393
+Palinda	25.485	78.511
+Palipamari	25.661	78.315
+Palothar	25.569	78.364
+Panaryanath	25.082	78.036
+Pancham Kheda	25.078	78.667
+Panchamkhera	25.078	78.667
+Panchampur	25.155	78.475
+Panchor	25.779	78.266
+Pandokhar	25.884	78.791
+Pandori	25.733	78.791
+Panhara	25.040	78.102
+Panhari	25.264	78.659
+Paniari	25.264	78.654
+Panihara	25.040	78.102
+Panihari	25.276	78.274
+Paniharighat Nadi	25.596	78.034
+Paniyapon Nala	25.398	78.023
+Panjabi Math	25.884	78.119
+Panjanbao	25.173	78.653
+Pankhi Nala	25.417	78.794
+Panpura	25.142	78.144
+Panuha	25.543	78.286
+Panyara Nala	25.064	78.117
+Papaoni	25.227	78.667
+Papawani Khas	25.227	78.667
+Papredu	25.722	78.201
+Para	25.954	78.834
+Para Khera Khas	25.123	78.757
+Para Khere Bhata	25.117	78.759
+Paragarh	25.703	78.025
+Paragarn	25.703	78.025
+Parakhera	25.122	78.756
+Paran	25.426	78.265
+Parara	25.182	78.895
+Parara Nala	25.538	78.675
+Pararal	25.216	78.706
+Parari	25.510	78.606
+Parari Kalan	25.943	78.769
+Parari Khurd	25.972	78.889
+Parasari	25.412	78.356
+Parasari	25.598	78.570
+Paraui	25.875	78.486
+Paraul	25.876	78.486
+Parbati Nadi	25.777	78.257
+Pardewa	25.183	78.654
+Pardewara	25.183	78.654
+Pareshwar	25.328	78.229
+Pargahna	25.677	78.875
+Parhro Nadi	25.659	78.396
+Paricha	25.503	78.732
+Parichha	25.508	78.760
+Parichha Khurd	25.520	78.777
+Paronch Nadi	25.399	78.100
+Parrai	25.215	78.705
+Parron Nadi	25.800	78.684
+Parsar	25.560	78.683
+Parson Dagoojar	25.945	78.693
+Parsonda Gujar	25.945	78.693
+Partabpura	25.009	78.253
+Partabpura	25.070	78.783
+Partabpura	25.426	78.652
+Partappura	25.009	78.252
+Parwai	25.502	78.518
+Parwav Nadi	25.951	78.482
+Pasaiya	25.733	78.868
+Patalpura	25.496	78.209
+Patariya	25.184	78.626
+Patariya Pura	25.968	78.411
+Patariyapura	25.968	78.411
+Pataun	25.358	78.173
+Patehi	25.651	78.092
+Pateri Nala	25.193	78.774
+Pateria Nadi	25.546	78.418
+Pateria Nadi	25.669	78.406
+Pateria Nala	25.321	78.485
+Patha	25.490	78.766
+Patha	25.945	78.287
+Patha Panihar	25.945	78.287
+Pathai	25.331	78.995
+Pathanipura	25.493	78.898
+Pathar	25.056	78.780
+Pathar	25.247	78.065
+Pathara	25.065	78.989
+Pathara Narayan	25.799	78.705
+Patharam	25.410	78.934
+Pathari	25.058	78.981
+Pathari	25.079	78.609
+Pathari	25.282	78.543
+Pathari	25.414	78.496
+Pathari	25.602	78.341
+Pathariya Khirak	25.279	78.816
+Pathariyao Nadi	25.989	78.550
+Patharra	25.697	78.949
+Patharra	25.904	78.271
+Patharra Narain	25.799	78.705
+Patharwaha	25.281	78.323
+Patharwaha	25.295	78.467
+Pathauriya	25.056	78.414
+Pathgawan	25.215	78.995
+Pathla Gird Datia	25.694	78.464
+Pathodi	25.752	78.443
+Pathoria Nadi	25.503	78.308
+Pathoriya Nala	25.064	78.151
+Pathra	25.642	78.568
+Pathra	25.904	78.271
+Pathrehri	25.648	78.985
+Patnapura	25.065	78.168
+Patolpura	25.496	78.210
+Patpara	25.370	78.373
+Patriya Nadi	25.170	78.037
+Patsera	25.203	78.091
+Patti Kumharra	25.660	78.818
+Pawa	25.091	78.475
+Pawa Tal	25.077	78.465
+Pawagiri	25.104	78.477
+Pawaya	25.774	78.250
+Payaga	25.219	78.035
+Peepri	25.949	78.894
+Pegakhera	25.165	78.960
+Penta	25.676	78.609
+Phatera	25.380	78.710
+Phattaghat	25.610	78.444
+Phoolpur	25.693	78.068
+Phota	25.095	78.284
+Phulara	25.600	78.499
+Phuliyau	25.400	78.839
+Phulkhiria	25.610	78.971
+Phulpur	25.693	78.068
+Phulra	25.600	78.499
+Phurtala	25.411	78.301
+Phutera	25.084	78.399
+Phutera	25.166	78.172
+Phutera	25.325	78.370
+Phutera	25.342	78.623
+Phuteratal	25.155	78.938
+Phutiwar Nadi	25.116	78.243
+Piawal	25.617	78.670
+Pichhor	25.469	78.605
+Pichhor	25.960	78.389
+Pichhore	25.957	78.393
+Pichor	25.176	78.189
+Pichore	25.178	78.190
+Pipai	25.899	78.361
+Pipal Kheda Myapur	25.135	78.047
+Pipalkhera	25.134	78.046
+Piparua	25.953	78.605
+Pipra	25.409	78.802
+Pipra	25.850	78.965
+Pipra	25.875	78.469
+Pipra Pichhore	25.333	78.183
+Pipra Pichor	25.333	78.182
+Piprai	25.058	78.493
+Piprau	25.949	78.208
+Pipraua	25.953	78.605
+Pipraua	25.984	78.089
+Pipraua Kalan	25.635	78.699
+Pipraua Khurd	25.679	78.763
+Piprauakalan	25.635	78.699
+Piprauakhurd	25.678	78.763
+Piprauda Ubrai	25.047	78.003
+Piprera	25.723	78.201
+Pipri	25.294	78.442
+Pipri	25.797	78.613
+Pipri	25.949	78.894
+Pipro	25.160	78.002
+Piproda	25.047	78.003
+Pipronia	25.334	78.027
+Piproniya Kheda Alias D	25.221	78.088
+Piproniyakhera	25.221	78.088
+Piproniyan	25.334	78.027
+Pirauna	25.882	78.896
+Piria	25.452	78.523
+Pirozpura	25.049	78.816
+Pirpo	25.160	78.002
+Pirthipur	25.208	78.748
+Pirthipura Nayakhera	25.193	78.493
+Pisnari	25.586	78.458
+Pitampur	25.540	78.509
+Pitsura	25.702	78.360
+Poha Khas	25.347	78.765
+Pohra	25.576	78.614
+Pokhipura	25.801	78.908
+Pothiai	25.033	78.144
+Pranpura	25.143	78.144
+Premnagar	25.453	78.143
+Prithvipur	25.333	78.718
+Puchhi	25.445	78.816
+Pulah	25.647	78.111
+Pulgahna	25.756	78.865
+Pulha	25.647	78.111
+Puliya	25.769	78.894
+Punal	25.000	78.820
+Punaoli Khurd	25.371	78.388
+Punawali Kalan	25.505	78.474
+Punjabi Math	25.885	78.117
+Punol Har	25.001	78.813
+Punol Khas	25.001	78.820
+Pura	25.103	78.036
+Pura	25.206	78.484
+Pura	25.318	78.812
+Pura	25.960	78.221
+Pura	25.963	78.739
+Pura	25.981	78.027
+Pura Banwas	25.492	78.418
+Pura Bilehti	25.867	78.846
+Pura Bilheti	25.867	78.846
+Pura Daboh	25.963	78.739
+Pura Kalan	25.049	78.605
+Pura Khurd	25.155	78.574
+Pura Nand	25.651	78.841
+Pura Salaia	25.996	78.338
+Puraina Khirk	25.063	78.605
+Purainiya Khirak	25.421	78.752
+Purainiya Tal	25.422	78.750
+Purana Sahar	25.473	78.581
+Purana Sarmau	25.530	78.481
+Puranpura	25.920	78.720
+Purenian Tal	25.241	78.900
+Puret ka Khirk	25.188	78.965
+Puri	25.975	78.220
+Purwa Awas	25.476	78.343
+Purwa Ganeshkhera	25.439	78.328
+Purwa Kherla	25.442	78.261
+Purwa Khiriya	25.442	78.262
+Putri Khera	25.459	78.797
+Putrikhera	25.459	78.796
+Putti	25.992	78.471
+Pyara Nala	25.203	78.980
+Radha Sagar	25.202	78.754
+Radhapur	25.007	78.527
+Radhapur	25.025	78.842
+Radhapur	25.327	78.586
+Radhapur	25.682	78.074
+Radhapur	25.715	78.545
+Raghagarh	25.396	78.284
+Raghubanspura	25.028	78.927
+Ragoli	25.309	78.699
+Rahargaon	25.388	78.134
+Rahi	25.137	78.100
+Rahi	25.839	78.035
+Rai Pahari	25.690	78.216
+Raiganj	25.460	78.549
+Raikana	25.091	78.430
+Railway Colony	25.443	78.546
+Raipahadi	25.690	78.216
+Raipur	25.588	78.308
+Raipur	25.865	78.404
+Raipur Sani	25.587	78.308
+Raipur Sani	25.732	78.068
+Raipura	25.204	78.339
+Raipura	25.357	78.067
+Raipura	25.775	78.365
+Raipura	25.939	78.847
+Raipura	25.997	78.725
+Raipura Chak Number Two	25.939	78.848
+Raipura Khas	25.276	78.876
+Raipurabuzurg	25.997	78.725
+Raiyawar	25.899	78.224
+Raj Chat	25.634	78.104
+Raj Mahal	25.350	78.643
+Raja Tal	25.235	78.464
+Rajapur	25.176	78.106
+Rajapur	25.199	78.354
+Rajapur	25.272	78.759
+Rajapur	25.428	78.395
+Rajapur	25.636	78.519
+Rajaua	25.288	78.238
+Rajaura	25.785	78.577
+Rajawan	25.028	78.377
+Rajawan	25.043	78.306
+Rajendranagar	25.022	78.773
+Rajgarh	25.259	78.535
+Rajgarh	25.393	78.553
+Rajgir	25.404	78.986
+Rajiyar	25.898	78.223
+Rajnagar	25.036	78.191
+Rajpur	25.227	78.234
+Rajpur	25.519	78.308
+Rajpur	25.647	78.155
+Rajpur Sani	25.732	78.068
+Rajpura	25.310	78.554
+Rakhera	25.176	78.101
+Rakhora	25.176	78.101
+Rakhra	25.969	78.776
+Raksa	25.459	78.465
+Ram Mandir	25.351	78.639
+Ram Nagar	25.325	78.747
+Ram-Raja	25.351	78.640
+Ramaiyapura	25.541	78.741
+Ramdeva	25.843	78.545
+Ramgadha	25.573	78.117
+Ramgarh	25.464	78.437
+Ramgarh	25.742	78.722
+Ramgarh	25.891	78.329
+Ramgarha	25.573	78.117
+Ramgarha	25.888	78.494
+Ramjipur	25.724	78.024
+Ramjupur	25.723	78.025
+Ramnagar	25.064	78.245
+Ramnagar	25.146	78.040
+Ramnagar	25.256	78.403
+Ramnagar	25.325	78.747
+Ramnagar	25.386	78.619
+Ramnagar	25.454	78.241
+Ramnagar	25.531	78.112
+Ramnagar	25.555	78.040
+Ramnagar	25.593	78.905
+Ramnagar	25.633	78.455
+Ramner	25.910	78.797
+Rampur	25.133	78.183
+Rampur	25.938	78.365
+Rampura	25.133	78.183
+Rampura	25.161	78.648
+Rampura	25.196	78.337
+Rampura	25.310	78.845
+Rampura	25.367	78.690
+Rampura	25.396	78.454
+Rampura	25.447	78.191
+Rampura	25.517	78.621
+Rampura	25.594	78.950
+Rampura	25.706	78.407
+Rampura	25.785	78.115
+Rampura	25.846	78.760
+Rampura	25.932	78.239
+Rampura Naj Kanaura	25.364	78.687
+Rampura Naj Simra	25.161	78.648
+Rampura Rakh	25.092	78.770
+Ramsagar	25.679	78.396
+Rangawan	25.570	78.695
+Rani Bhag	25.852	78.314
+Rani Laxminagar	25.449	78.547
+Rani Tal	25.211	78.951
+Raniganj	25.080	78.807
+Ranipura	25.005	78.698
+Ranipura	25.839	78.595
+Ranteya	25.097	78.879
+Ranw	25.765	78.565
+Raon	25.764	78.565
+Rarua	25.819	78.226
+Rarua	25.944	78.134
+Rarua Chak	25.943	78.137
+Rarua Jiwan	25.898	78.607
+Rarua Rai	25.837	78.530
+Raruajiwan	25.898	78.607
+Raruapura	25.778	78.501
+Raruarai	25.837	78.530
+Rasalda ki kothi	25.352	78.643
+Rasina	25.247	78.509
+Rasoi	25.265	78.484
+Ratangawan	25.027	78.804
+Ratangunwan bhata	25.032	78.805
+Ratangunwan khas	25.026	78.804
+Ratanpur	25.234	78.512
+Ratanpura	25.966	78.826
+Ratauli	25.274	78.445
+Rauli	25.397	78.895
+Rauni	25.890	78.602
+Raura	25.505	78.969
+Rautela	25.223	78.764
+Rautelan ka Khirk	25.187	78.930
+Rautera	25.101	78.658
+Rautyana	25.076	78.615
+Rawari	25.754	78.345
+Rawatpura	25.606	78.462
+Rawatpura	25.622	78.994
+Rawo	25.697	78.262
+Reda	25.713	78.508
+Redi	25.063	78.228
+Rehargawan	25.388	78.134
+Renwaja Nadi	25.646	78.257
+Rera	25.712	78.509
+Rev	25.584	78.304
+Rev	25.712	78.899
+Rew	25.584	78.303
+Rewai	25.166	78.366
+Reyoran Khirak	25.259	78.914
+Richhar	25.653	78.658
+Richhara	25.653	78.657
+Richhara	25.712	78.476
+Richhari	25.709	78.423
+Richhari Kalan	25.835	78.015
+Richhaura	25.508	78.761
+Richhdri	25.709	78.423
+Richhoura	25.915	78.620
+Richhra	25.710	78.475
+Richhra	25.915	78.620
+Rijhora	25.919	78.098
+Rikhishwar	25.032	78.830
+Rinia	25.955	78.855
+Riniyan	25.955	78.854
+Rodhapur	25.682	78.074
+Romija	25.656	78.192
+Ronija	25.560	78.538
+Ronija	25.656	78.192
+Ronni	25.890	78.602
+Roopganj	25.065	78.935
+Rotele ka Khirk	25.188	78.917
+Rotyana	25.303	78.892
+Rudrasagar Tal	25.237	78.922
+Ruhaura	25.919	78.098
+Rund Balaura	25.396	78.505
+Rupganj	25.065	78.935
+Rupnawaro	25.133	78.143
+Rur	25.973	78.542
+Rura	25.895	78.518
+Sabdalpur	25.711	78.594
+Sabra Sani	25.734	78.197
+Sad	25.620	78.244
+Sadar Bazar	25.442	78.582
+Sadikpura	25.507	78.915
+Sadiqpura	25.507	78.915
+Sadka	25.858	78.842
+Sadr Bazar	25.439	78.585
+Sadwara	25.667	78.626
+Safa	25.372	78.491
+Saharan	25.777	78.082
+Sahida Kalan	25.715	78.210
+Sahida Khurd	25.727	78.215
+Sahjora	25.791	78.693
+Sahona	25.971	78.425
+Sahriya	25.435	78.311
+Sai	25.717	78.782
+Saidpura	25.138	78.731
+Saimaha	25.806	78.686
+Saimai	25.784	78.512
+Saindhura	25.675	78.279
+Saingawan	25.990	78.627
+Sainpura	25.899	78.524
+Sainyar	25.355	78.568
+Saipura	25.760	78.380
+Sajapur	25.244	78.042
+Sajauni	25.944	78.939
+Sajera	25.237	78.884
+Sajokhri	25.862	78.920
+Sajor	25.369	78.052
+Sakat Bhairon	25.505	78.851
+Sakatpura	25.895	78.887
+Sakera	25.131	78.826
+Sakera Bhadaran Khas	25.131	78.826
+Sakera Khurd	25.252	78.654
+Sakhan	25.895	78.949
+Sakhni	25.766	78.182
+Sakrar	25.353	78.875
+Sakrar Ka Khirak	25.339	78.873
+Sakrar ka Khirak	25.331	78.877
+Sakuli	25.477	78.873
+Sakuli Khirak	25.482	78.865
+Salaia	25.998	78.346
+Salaiya	25.665	78.050
+Salaiya Buzurg	25.958	78.944
+Salaiya Damron	25.410	78.253
+Salaiya Pamar	25.600	78.366
+Salaiya Pamar	25.997	78.346
+Salaura Asli	25.161	78.105
+Saletra	25.618	78.770
+Salon	25.689	78.787
+Salon	25.894	78.763
+Salon Bharroli	25.689	78.787
+Salon Bihtari	25.895	78.762
+Salora Asli	25.161	78.105
+Salwai	25.853	78.268
+Samagat	25.916	78.383
+Samariya	25.224	78.729
+Samawali	25.505	78.297
+Samaya	25.938	78.206
+Samcholi	25.838	78.190
+Sameriya	25.095	78.680
+Samogar Nadi	25.494	78.516
+Samrauli	25.730	78.400
+Samraya	25.938	78.206
+Samreiya	25.095	78.680
+Samroli	25.730	78.399
+Samthar	25.844	78.907
+Samudan	25.954	78.302
+Samuha	25.570	78.193
+San Khini	25.766	78.182
+Sanai	25.676	78.302
+Sanaura Kharag	25.397	78.736
+Sanera Tal	25.128	78.663
+Sankuli	25.178	78.327
+Sanna Nala	25.470	78.520
+Sanonia Khas	25.336	78.711
+Sanora	25.027	78.513
+Sanora	25.512	78.321
+Sanori	25.039	78.512
+Santa	25.782	78.294
+Santpur	25.233	78.501
+Santpura	25.333	78.851
+Sapari	25.044	78.312
+Sapt Maharaj	25.010	78.347
+Sar	25.166	78.005
+Sar	25.361	78.369
+Sar Tal	25.364	78.348
+Sarh	25.619	78.244
+Sarka	25.238	78.828
+Sarkhandi	25.110	78.492
+Sarkhari	25.110	78.492
+Sarki Tapriyan	25.187	78.008
+Sarnagat	25.916	78.385
+Sarol	25.478	78.839
+Sarol Khirak	25.464	78.830
+Sarsai	25.591	78.669
+Sarsaura	25.245	78.615
+Sarsenr	25.024	78.618
+Sarsod	25.403	78.044
+Sarsona	25.380	78.115
+Sarwa	25.853	78.196
+Sarwan	25.307	78.429
+Sarwara	25.666	78.626
+Sasan	25.786	78.108
+Sasantpur	25.629	78.571
+Sasuti	25.674	78.665
+Satar	25.375	78.567
+Satar Nadi	25.387	78.655
+Satari	25.655	78.325
+Satgawan	25.049	78.927
+Satguwan Khas	25.049	78.928
+Satipura	25.824	78.278
+Satlon	25.170	78.378
+Saujana	25.913	78.835
+Saurai	25.769	78.794
+Sawan Bhado	25.351	78.640
+Seguwan	25.281	78.678
+Seguwan	25.990	78.627
+Sehrai	25.893	78.352
+Sehria	25.435	78.311
+Sehtol	25.887	78.182
+Sekar	25.178	78.497
+Sekha Nala	25.586	78.500
+Sekra	25.870	78.147
+Sekra	25.946	78.327
+Sekrajagir	25.946	78.327
+Semaha	25.806	78.685
+Semai	25.785	78.511
+Semari	25.964	78.683
+Semari	25.992	78.543
+Semra	25.475	78.253
+Semri	25.187	78.112
+Semri	25.647	78.883
+Semri	25.964	78.683
+Semri	25.992	78.543
+Sendari	25.515	78.901
+Sendri	25.514	78.901
+Senhra Buzurg	25.716	78.210
+Senhra Khurd	25.727	78.214
+Senthri	25.970	78.612
+Sentol	25.647	78.767
+Sentol	25.887	78.182
+Sentol Nala	25.724	78.760
+Senwari	25.451	78.344
+Seoni	25.852	78.547
+Sersa	25.620	78.541
+Sewani	25.724	78.369
+Sewari	25.276	78.621
+Sewdi Kalan	25.452	78.344
+Sewni	25.724	78.369
+Shahjahanpur	25.766	78.836
+Shahpur	25.017	78.952
+Shahpur	25.056	78.448
+Shahpur	25.120	78.485
+Shahpur	25.562	78.039
+Shahpur	25.732	78.763
+Shahpur Tal	25.058	78.452
+Shahpura	25.557	78.886
+Shahzad Nadi	25.016	78.644
+Shaktibheron	25.505	78.851
+Shankargarh	25.067	78.748
+Shankargarh	25.146	78.674
+Shankargarh	25.444	78.644
+Shankargarh	25.614	78.419
+Shankarpur	25.765	78.225
+Shankarpur	25.822	78.089
+Shankarpur	25.990	78.138
+Shankarpur	25.999	78.398
+Shekhupur	25.910	78.150
+Sheopura	25.449	78.175
+Sherpur	25.220	78.100
+Shinhpur	25.862	78.196
+Shiv Temple STP	25.355	78.646
+Shivaji Nagar	25.451	78.595
+Shivgarh	25.449	78.491
+Shivnagar	25.028	78.109
+Shivnagar	25.120	78.239
+Shivpura	25.286	78.585
+Shyam Pahari	25.957	78.554
+Shyamnagar	25.054	78.395
+Shyampur	25.812	78.075
+Shyamsi	25.441	78.896
+Siaoni	25.142	78.984
+Siawari	25.858	78.477
+Siddh Baba	25.600	78.031
+Siddhganseh	25.064	78.720
+Sidhganesh	25.065	78.727
+Sidhpura	25.810	78.301
+Sigdawa	25.541	78.263
+Sihor	25.672	78.104
+Sihore	25.672	78.104
+Sijaura	25.396	78.945
+Sijora	25.707	78.295
+Sijwaha	25.462	78.477
+Sikandari Nala	25.652	78.724
+Sikandra	25.467	78.388
+Sikari	25.928	78.639
+Sikaua	25.647	78.674
+Sikrauli	25.968	78.709
+Sikri	25.562	78.863
+Sikri	25.878	78.806
+Sikri	25.928	78.640
+Sikri Khurd	25.458	78.858
+Sikroda	25.996	78.160
+Silaiya	25.275	78.168
+Silaiya	25.404	78.000
+Silaiya Nadi	25.434	78.127
+Silanagar	25.479	78.026
+Silarpur	25.437	78.115
+Sileta	25.971	78.513
+Silgawan	25.368	78.960
+Silha	25.780	78.036
+Sili	25.977	78.511
+Silori	25.492	78.966
+Silori	25.841	78.462
+Silpura	25.036	78.168
+Silra	25.608	78.184
+Simardha	25.507	78.547
+Simaria	25.244	78.525
+Simaria	25.712	78.009
+Simaria	25.815	78.266
+Simariatal	25.925	78.297
+Simariya	25.712	78.009
+Simiriya	25.761	78.809
+Simiriya Bhehsnari	25.815	78.266
+Simiriya Tal	25.925	78.297
+Simra	25.181	78.648
+Simra	25.408	78.598
+Simra	25.545	78.445
+Simra Khas	25.177	78.636
+Simrabari	25.304	78.515
+Simria	25.615	78.639
+Simthara	25.817	78.793
+Simthara	25.864	78.571
+Simthari	25.593	78.772
+Sinawal	25.721	78.379
+Sinawal Kalan	25.082	78.107
+Sinawal Khurd	25.084	78.115
+Sindhpur	25.861	78.197
+Sindhwari	25.747	78.512
+Sindoor Sagar	25.487	78.911
+Sindur Sagar	25.484	78.920
+Sindursagar	25.489	78.912
+Singa Nala	25.500	78.855
+Singarrah	25.421	78.614
+Singdaua	25.541	78.263
+Singharan	25.846	78.066
+Singhpur	25.986	78.339
+Singhpura	25.306	78.606
+Singhpura	25.818	78.708
+Singosa	25.984	78.937
+Sinharan	25.846	78.066
+Sinora	25.512	78.321
+Sipari Bazar	25.454	78.550
+Sipri Bazar	25.456	78.540
+Sira	25.609	78.184
+Siraul	25.718	78.456
+Sirohi	25.872	78.307
+Siroi	25.578	78.076
+Sirol	25.719	78.455
+Sirsa	25.191	78.142
+Sirsa	25.883	78.137
+Sirsa Malkhan	25.950	78.928
+Sirsa Sekra	25.886	78.157
+Sirsod	25.403	78.044
+Sirsona	25.380	78.114
+Sirsula	25.919	78.072
+Sita Sagar	25.661	78.464
+Sitapur	25.019	78.947
+Sitapur	25.425	78.678
+Sitapur	25.742	78.415
+Sitaura	25.577	78.989
+Siya	25.256	78.810
+Siya	25.583	78.856
+Siya Khas	25.256	78.810
+Siyari	25.678	78.539
+Softa	25.819	78.771
+Sohan	25.948	78.791
+Sojna	25.663	78.982
+Sojna	25.913	78.835
+Somla Nadi	25.712	78.301
+Somla Nala	25.851	78.556
+Sonagir Kshetra	25.718	78.377
+Sonagiri	25.721	78.379
+Sonar	25.543	78.007
+Sonhar	25.544	78.007
+Sonkaro Tal	25.069	78.626
+Sonta Khiriya	25.854	78.138
+Sonya Nala	25.797	78.348
+Sophta	25.819	78.771
+Sorha	25.825	78.646
+Sorka	25.238	78.828
+Sosa	25.878	78.345
+Sota Khiria	25.854	78.139
+Srinagar	25.403	78.578
+Subhash Ganj	25.458	78.585
+Sujanpur	25.302	78.678
+Sujanpur	25.370	78.680
+Sujanpura	25.966	78.828
+Sujanpura Naj Bhelsa	25.303	78.678
+Sujaoni	25.347	78.274
+Sujawalpura	25.966	78.826
+Sujawani	25.347	78.274
+Sujed	25.748	78.661
+Sujer	25.748	78.661
+Sujwaha	25.099	78.224
+Sujwaya	25.098	78.224
+Sukaita	25.768	78.567
+Sukdeni Nala	25.630	78.052
+Suketa	25.766	78.565
+Sukha Nadi	25.566	78.316
+Sukha Nadi	25.855	78.163
+Sukha Nala	25.428	78.479
+Sukhdevpura	25.839	78.505
+Sukhlai	25.172	78.700
+Sukhlari	25.763	78.772
+Sukhna Khiria	25.822	78.140
+Sukhna Khirya	25.822	78.140
+Suklahari	25.763	78.772
+Sukwan	25.219	78.542
+Sultanpur	25.897	78.368
+Sultanpura	25.576	78.840
+Sunar	25.723	78.358
+Sunari	25.689	78.197
+Sunari	25.832	78.717
+Sunari	25.841	78.398
+Sunauniya Khas	25.337	78.711
+Sund	25.636	78.054
+Sundar Nala	25.141	78.290
+Sundarpura	25.804	78.497
+Sunrai	25.110	78.893
+Sunrai Khas	25.221	78.653
+Sunri	25.833	78.717
+Sunwai	25.912	78.213
+Surajpur	25.973	78.031
+Surajpura	25.070	78.284
+Sural	25.283	78.239
+Surapara	25.887	78.572
+Surra Nala	25.466	78.463
+Syamsi	25.441	78.896
+Syawani Khas	25.141	78.984
+Syawari	25.858	78.477
+Syora	25.916	78.724
+Taga	25.579	78.526
+Tahrauli	25.537	78.995
+Taimpura	25.209	78.704
+Tainipura	25.208	78.704
+Taintna	25.861	78.743
+Taka Khurd	25.643	78.288
+Taktaki	25.503	78.237
+Tal Ramanna	25.367	78.734
+Talaur	25.702	78.821
+Talbahat	25.044	78.434
+Talbehat	25.041	78.433
+Talgaon	25.936	78.739
+Talpura	25.272	78.960
+Talpura	25.449	78.590
+Talpura	25.958	78.169
+Tanda	25.538	78.679
+Tanda	25.739	78.977
+Tangda	25.255	78.759
+Tankori	25.490	78.648
+Tantana	25.861	78.743
+Tapaniya Najdik	25.024	78.689
+Tapariya Hadaran	25.236	78.640
+Tapariyan	25.232	78.462
+Tapariyan	25.297	78.077
+Tapariyan	25.321	78.755
+Tapariyan	25.365	78.480
+Tapariyan	25.415	78.551
+Tapariyan Bajna	25.419	78.418
+Tapariyan Deogarh	25.300	78.257
+Tapariyan Dudhi	25.088	78.399
+Tapariyan Garora	25.092	78.396
+Taparyan Hararan	25.236	78.640
+Tapuwa	25.359	78.743
+Targawan	25.023	78.431
+Targawan	25.589	78.632
+Targuwan	25.589	78.632
+Tarichar Kalan	25.411	78.892
+Tarichar Khurd	25.422	78.855
+Tatarpur	25.717	78.735
+Tatarpura	25.143	78.683
+Tauri	25.889	78.831
+Tedot	25.828	78.695
+Tedu Nala	25.786	78.505
+Teela	25.415	78.171
+Teharka	25.290	78.914
+Teharka Khas	25.287	78.917
+Teharka Tal	25.282	78.909
+Tejpura	25.158	78.636
+Tejpura	25.328	78.969
+Tejpura Ghurat	25.328	78.969
+Tekanpur	25.991	78.281
+Tekpur	25.958	78.085
+Tekri	25.061	78.443
+Telgaon	25.936	78.739
+Telpura	25.159	78.636
+Tenipura	25.213	78.699
+Tenrot	25.824	78.705
+Teru Nadi	25.170	78.903
+Thaili	25.825	78.480
+Thakurpur	25.171	78.401
+Thakurpura	25.248	78.552
+Thana	25.101	78.392
+Thanra	25.496	78.283
+Thati	25.681	78.001
+Theli	25.825	78.480
+Thethiapura	25.917	78.195
+Thethiyapura	25.917	78.195
+Thona	25.362	78.907
+Thuni	25.261	78.046
+Tidhari	25.345	78.121
+Tidhra	25.777	78.763
+Tigaila	25.370	78.815
+Tigharu	25.883	78.355
+Tighra Kalan	25.777	78.764
+Tighru	25.883	78.355
+Tigra	25.821	78.510
+Tigru	25.905	78.485
+Tila	25.380	78.808
+Tila	25.414	78.171
+Tila	25.748	78.123
+Tilai	25.950	78.382
+Tilaira	25.850	78.763
+Tilaitha	25.871	78.423
+Tilau	25.304	78.211
+Tilehta Bara	25.454	78.734
+Tilehta Chhota	25.434	78.742
+Tiletha	25.871	78.423
+Tilhera	25.850	78.763
+Tilpura	25.139	78.741
+Tindhari	25.346	78.122
+Tindol	25.411	78.739
+Tindra	25.000	78.464
+Tiwari Ka Kua	25.648	78.350
+Toda Kareree	25.449	78.195
+Toda Pamar	25.599	78.225
+Toda Pichhor	25.388	78.075
+Todi	25.138	78.635
+Todi Karera	25.252	78.007
+Todo Pichor	25.386	78.076
+Tokampur	25.559	78.221
+Tokanpur	25.559	78.222
+Tongara	25.255	78.759
+Tora	25.449	78.195
+Tora	25.893	78.498
+Tora Panwar	25.599	78.225
+Tori	25.139	78.637
+Tori	25.253	78.012
+Tori	25.776	78.966
+Tori Mandaiyan	25.774	78.969
+Toria Kalan	25.564	78.247
+Toria Khurd	25.571	78.227
+Toriya Kalan	25.562	78.252
+Toriya Khurd	25.572	78.227
+Torya Shuklanki	25.002	78.777
+Tudyan ka Khirk	25.247	78.911
+Tuglayan ka Kuan	25.709	78.415
+Tumdhar Nadi	25.607	78.329
+Tumdhar Nadi	25.618	78.271
+Tunka	25.289	78.417
+Turpura	25.232	78.292
+Turshanpura	25.884	78.921
+Ubaura	25.424	78.909
+Uboura	25.424	78.909
+Uchad	25.879	78.446
+Uchar	25.880	78.445
+Udepura	25.157	78.891
+Udetpura	25.299	78.353
+Udgawan	25.547	78.352
+Udhanua Ki Dhani	25.846	78.248
+Udi	25.982	78.767
+Udina	25.888	78.685
+Ugarpur	25.159	78.556
+Ujyan	25.500	78.754
+Umri	25.100	78.440
+Umri	25.312	78.933
+Umri Kalan	25.294	78.026
+Umri Khurd	25.285	78.057
+Unao	25.578	78.601
+Unchagaon	25.975	78.955
+Unchia	25.819	78.578
+Unchiya	25.819	78.578
+Unna	25.704	78.243
+Unnao Balaji	25.578	78.600
+Upariya Khirak	25.276	78.966
+Uprain	25.769	78.402
+Upraya	25.769	78.402
+Urdana	25.137	78.330
+Urdaura	25.222	78.617
+Urdaura	25.295	78.660
+Urdaura	25.336	78.930
+Urdora	25.108	78.759
+Urdora	25.222	78.617
+Urdoura	25.288	78.658
+Urdoura	25.336	78.930
+Urena	25.530	78.684
+Uri	25.981	78.767
+Urina	25.703	78.243
+Urina	25.888	78.685
+Urwa	25.999	78.044
+Urwan Tal	25.038	78.475
+Usrapura	25.585	78.608
+Uttari Birora	25.157	78.807
+Utwah	25.455	78.254
+Vaidora Jangal	25.002	78.877
+Vanrakhan Ka Khirk	25.196	78.925
+Vanvasi temple STP	25.359	78.647
+Varana Khas	25.060	78.822
+Veerangna Nagar	25.461	78.608
+Verau	25.018	78.863
+Vijaipur	25.717	78.429
+Vijaynagar	25.337	78.085
+Virpur	25.568	78.259
+Virsinghpura	25.424	78.874
+Visayawar Nadi	25.652	78.318
+Vishaipura	25.998	78.780
+Vishanpura Bhata	25.229	78.684
+Water Viewpoint	25.347	78.640
+Yurhera	25.459	78.228
+hhewala Mata	25.198	78.649

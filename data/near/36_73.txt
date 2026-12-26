@@ -1,0 +1,129 @@
+Alyabad Gamis	36.245	73.367
+Asambar	36.417	73.832
+Atkash	36.339	73.351
+Bajyote	36.347	73.345
+Baltering	36.397	73.255
+Barjungal	36.446	73.846
+Barkulti	36.479	73.394
+Bathi	36.107	73.322
+Birgal / Kuchdeh	36.329	73.833
+Buber	36.149	73.860
+Bushating	36.244	73.392
+Chatorkhand	36.347	73.847
+Cheriyat	36.493	73.258
+Chiantar Sar	36.728	73.890
+Chikidass Thoi	36.491	73.272
+Chirmayon and Chartoi	36.235	73.400
+Daeen	36.352	73.826
+Dahimal	36.201	73.250
+Dalkoi Thoi	36.470	73.315
+Dalti	36.502	73.846
+Damalgan	36.285	73.402
+Damas	36.201	73.738
+Dapis Thoi	36.476	73.299
+Darich Thoi	36.470	73.303
+Darkot Pass	36.742	73.415
+Darkut	36.646	73.435
+Das Bala	36.508	73.221
+Deh Nazbar	36.398	73.276
+Dodoshot	36.234	73.419
+Doli Darmador	36.306	73.639
+Draskin	36.502	73.247
+Durnak	36.257	73.605
+Faizabad Ishkhoman	36.535	73.829
+Gahkuch	36.180	73.768
+Gamseng	36.268	73.654
+Gartanz	36.648	73.473
+Gaut	36.226	73.475
+Ghamubar Zom	36.593	73.342
+Gindai	36.305	73.390
+Gishgish	36.470	73.847
+Gitch	36.102	73.935
+Glodass	36.221	73.747
+Goharabad	36.098	73.975
+Gojulti	36.403	73.363
+Goli Bercher	36.396	73.288
+Good Blossoms	36.226	73.749
+Gulmuti	36.142	73.857
+Gupis	36.229	73.448
+Gurunjar	36.165	73.844
+Gutulti	36.565	73.795
+Haim	36.231	73.699
+Hakis	36.217	73.501
+Hamaran	36.084	73.350
+Hamardas	36.239	73.421
+Hamuchal	36.100	73.996
+Handis	36.568	73.745
+Harf Thoi	36.481	73.284
+Hasis	36.289	73.791
+Hatoon/Mayoon	36.266	73.756
+Howar	36.569	73.795
+Hundur	36.516	73.414
+Immit	36.503	73.905
+Ishekiber Thoi	36.463	73.353
+Ishkoman Payeen	36.532	73.819
+Isqamdass	36.496	73.248
+Jandoli	36.266	73.643
+Jandrote Bala and Payeen	36.243	73.379
+Japukay	36.104	73.957
+Julijal	36.203	73.267
+Kanchi	36.177	73.809
+Karambar-Pass	36.880	73.670
+Karimabad Thoi	36.461	73.325
+Karka	36.698	73.852
+Khalti	36.250	73.351
+Kharabal Dramander	36.326	73.644
+Khora Bhurt Pass	36.858	73.956
+Koyo Zom	36.730	73.240
+Kuno Thoi	36.488	73.267
+Kusundar	36.174	73.071
+Majtulasht	36.182	73.183
+Masher	36.306	73.378
+Molaabad Mushko	36.238	73.544
+Mominabad	36.511	73.872
+Murkah Yasin	36.344	73.358
+Noh Yasin	36.327	73.361
+Nolti	36.162	73.274
+Nolti Thoi	36.499	73.231
+Payokush	36.168	73.162
+Petroglyphs	36.179	73.185
+Phakora	36.381	73.849
+Phamani	36.308	73.815
+Pingal	36.162	73.111
+Qalandar Uween Pass	36.873	73.923
+Qalandar Zom	36.880	73.891
+Qurqolti	36.413	73.461
+Rahimabad	36.145	73.285
+Rashon	36.223	73.534
+Rehmatabad Mujawir	36.512	73.944
+Saleemabad	36.168	73.083
+Sandhi	36.422	73.373
+Saralokutu	36.185	73.192
+Shamaran	36.179	73.005
+Shamsabad	36.458	73.979
+Shingalath	36.188	73.023
+Shonas	36.407	73.845
+Shulja	36.387	73.840
+Siliharang	36.263	73.401
+Silpi	36.191	73.776
+Singal	36.111	73.892
+Somal	36.252	73.569
+Sosat Gipus	36.161	73.135
+Sultanabad Hoelti	36.424	73.361
+Suspension Bridge	36.451	73.843
+Tashnalot	36.526	73.968
+Taus Yasin	36.394	73.344
+Thalti Thoi	36.506	73.217
+Thamushki	36.260	73.629
+Thapushkin	36.470	73.836
+Thingai	36.167	73.170
+Thui I	36.725	73.172
+Thui II	36.703	73.064
+Tirsat	36.546	73.430
+Turmout	36.393	73.301
+Tushkin	36.517	73.851
+Umelsat	36.565	73.438
+Yangal	36.252	73.593
+Yasin Proper	36.366	73.336
+high waterfall	36.360	73.796
+hot spring |1 pool	36.712	73.423

@@ -1,0 +1,202 @@
+ARISTRON INSTRUMENTION	21.210	72.845
+Adajan	21.198	72.794
+Adhewada	21.720	72.157
+Alang	21.397	72.177
+Alia Bet	21.655	72.719
+Ambheta	21.262	72.745
+Amboli	21.289	72.951
+Amleshwar	21.736	72.816
+Amod	21.991	72.871
+Amroli	21.251	72.839
+Ankleshwar	21.629	72.995
+Asarsa	21.951	72.592
+Athwa	21.173	72.794
+Badi	21.606	72.216
+Bagad River	21.141	72.005
+Balesar	21.108	72.983
+Bamroli	21.133	72.818
+Barbodhan	21.221	72.708
+Bhadbhut	21.684	72.845
+Bhadraval - 2	21.460	72.003
+Bhagwa	21.355	72.653
+Bhandaria	21.587	72.132
+Bhandut	21.281	72.666
+Bharbhut	21.684	72.844
+Bharoli	21.525	72.070
+Bharthana Kosad	21.267	72.871
+Bharuch	21.708	72.996
+Bhatgam	21.375	72.742
+Bhatha	21.186	72.764
+Bhavnagar	21.772	72.142
+Bhavnagar Port	21.758	72.229
+Bhestan	21.124	72.858
+Bhimpur	21.081	72.729
+Bhukhi-Bhadar River	21.682	72.752
+Budhel	21.688	72.155
+Chalthan	21.155	72.961
+Chhaprabhatha	21.254	72.840
+Dabhel	21.040	72.948
+Dahej	21.712	72.590
+Damka	21.197	72.665
+Damlawari	21.016	72.737
+Dandi	21.328	72.626
+Delad	21.318	72.873
+Delhi Gate	21.203	72.839
+Devjagan	21.916	72.546
+Devla	21.997	72.576
+Dgen-Camp	21.714	72.665
+Dhadar River	21.834	72.576
+Dhaman	21.014	72.935
+Dihor	21.480	72.039
+Dindoli	21.152	72.872
+Diva	21.647	72.972
+Dumas	21.088	72.713
+Elao	21.448	72.799
+Ghaludi	21.339	72.924
+Ghamnad	21.947	72.948
+Ghogha	21.687	72.276
+Ghogha Port	21.675	72.283
+Hajira INA	21.113	72.650
+Hansot	21.586	72.810
+Harinagar	21.806	72.614
+Hathab	21.597	72.270
+Hathuran	21.501	72.967
+Hazira	21.096	72.647
+Hazira	21.134	72.648
+Hazira	21.342	72.648
+Hinglot	21.699	72.900
+Hirabag	21.216	72.863
+Hubakvad	21.422	72.020
+Ichchhapor	21.193	72.737
+Ilav	21.448	72.799
+Jhanjhmer	21.182	72.061
+Kabutar Circle	21.189	72.861
+Kadodara	21.162	72.962
+Kalam	21.557	72.859
+Kalatalav	21.846	72.138
+Kalubhar River	21.794	72.236
+Kamrej	21.280	72.948
+Kansad	21.075	72.879
+Kantiyajal	21.467	72.678
+Karanj	21.417	72.681
+Karankhat	21.025	72.828
+Kathor	21.288	72.940
+Katpur	21.518	72.721
+Keri	21.956	72.148
+Kerwada	21.909	72.865
+Keshrol	21.711	72.784
+Keswan	21.855	72.715
+Khadshaliya	21.559	72.241
+Kharach	21.454	72.916
+Kim	21.404	72.924
+Kim River	21.419	72.649
+Koba	21.426	72.769
+Kobadi	21.639	72.145
+Koliyak	21.610	72.268
+Kosad	21.254	72.863
+Kosamba	21.467	72.952
+Kuda	21.610	72.268
+Kundiyana	21.315	72.669
+La Citadel	21.191	72.869
+Lajpur	21.060	72.900
+Laskana	21.249	72.927
+Limla	21.186	72.703
+Luhara	21.673	72.554
+Madhia	21.858	72.064
+Magdala	21.100	72.750
+Magic heart dj	21.220	72.875
+Mahuver	21.027	72.887
+Makhinga	21.081	72.988
+Malanka	21.725	72.175
+Manar	21.415	72.164
+Mangrol	21.576	72.857
+Maroli	21.021	72.887
+Mehegam Bangal	21.674	72.759
+Mindhola River	21.064	72.724
+Mini Bazar	21.210	72.851
+Mitivirdi	21.483	72.250
+Mora	21.178	72.659
+Mosque	21.084	72.718
+Muler	21.870	72.693
+Nada	21.952	72.560
+Nandelav	21.720	72.996
+Nari	21.773	72.073
+Olpad	21.336	72.752
+Pachpipla	21.463	72.116
+Padalia River	21.950	72.133
+Palod	21.385	72.958
+Palsana	21.086	72.978
+Pancharatna Garden	21.200	72.847
+Panoli	21.534	72.975
+Pardi Kanade	21.094	72.877
+Pardi Zankri	21.421	72.681
+Phulsar	21.281	72.033
+Pinjarat	21.257	72.665
+Pipodara	21.348	72.958
+Raaj Hotel	21.081	72.716
+Rajapara	21.731	72.001
+Rajapara no.2	21.484	72.116
+Rajpur	21.204	72.084
+Rander	21.222	72.795
+Ratanpur	21.652	72.254
+Rayama	21.518	72.818
+Rohit village	21.536	72.861
+Ruchi	21.182	72.716
+SHREENIKETAN	21.213	72.856
+SMC Garden	21.191	72.878
+Sachin	21.085	72.880
+Sachin INA	21.092	72.859
+Sahol	21.443	72.820
+Sajod	21.617	72.906
+Salabatpura	21.192	72.833
+Samni	21.871	72.924
+Sandhier	21.329	72.823
+Sanjali	21.548	72.990
+Sarthana Jakatnaka	21.230	72.901
+Savaikot	21.906	72.008
+Sayan	21.318	72.886
+Sena River	21.360	72.624
+Sherpura	21.714	72.972
+Shetrunji River	21.299	72.109
+Sidsar	21.719	72.111
+Simlak	21.037	72.951
+Sosak	21.274	72.758
+Sosiya	21.434	72.203
+Sultanpur	21.305	72.095
+Sunao-Kala	21.481	72.831
+Sunavkharad	21.481	72.821
+Sunev Kalla	21.481	72.832
+Sunwali	21.169	72.640
+Surat	21.209	72.832
+Surat City's First Firetruck from the 19th century	21.185	72.807
+Suvali	21.169	72.639
+Suvali Beach	21.164	72.620
+Talaja	21.354	72.034
+Tankari	21.990	72.667
+Tansa	21.515	72.121
+Tapi	21.072	72.683
+Tarsadi	21.470	72.952
+Tralsa	21.804	72.962
+Trapaj	21.424	72.107
+Udhana	21.165	72.840
+Umbhrat	21.015	72.737
+Umrat	21.012	72.735
+Utran	21.233	72.867
+Vaghvan	21.517	72.758
+Vagra	21.845	72.845
+Valnar	21.535	72.841
+Valukad	21.671	72.106
+Vanz	21.092	72.903
+Vareli	21.177	72.951
+Variao	21.259	72.819
+Vartej	21.740	72.064
+Vasanjipark	21.227	72.830
+Vegni	21.686	72.713
+Velawadar	21.381	72.052
+Vengni	21.686	72.714
+Vesma	21.031	72.975
+Vihod	21.525	72.707
+Vora Samni	21.790	72.885
+Wamleshwar	21.499	72.689
+Yogi chowk	21.215	72.889
+custom	21.202	72.839

@@ -1,0 +1,170 @@
+Akadia	21.648	71.104
+Akolda	21.420	71.484
+Alampur	21.948	71.721
+Aliudepur	21.646	71.324
+Amba	21.503	71.316
+Ambaldi	21.177	71.345
+Ambaldi	21.392	71.056
+Amreli	21.601	71.217
+Antaliya	21.587	71.391
+Babapur	21.522	71.111
+Babra	21.849	71.304
+Balel Pipariya	21.759	71.128
+Bandar	21.048	71.777
+Baravala Bavishi	21.592	71.062
+Bhaadvo Dungar	21.474	71.763
+Bhadraval No.3	21.466	71.990
+Bhadrod	21.136	71.804
+Bhenswadi	21.492	71.356
+Bhojavadar	21.850	71.717
+Chadiya	21.462	71.134
+Chakkargadh	21.552	71.250
+Chalala	21.410	71.165
+Chamardi	21.836	71.907
+Charkha	21.442	71.221
+Chavad	21.808	71.398
+Chavand	21.808	71.398
+Chital	21.735	71.200
+Chok	21.418	71.762
+Chuna	21.205	71.765
+Dadbiali	21.135	71.255
+Dahida	21.402	71.128
+Dahinthara	21.720	71.519
+Damnagar	21.695	71.516
+Danga Badar	21.378	71.005
+Dared	21.976	71.741
+Datha	21.683	71.950
+Dedan	21.050	71.280
+Dedarda	21.488	71.718
+Derdi Janbai	21.817	71.446
+Devaliya	21.525	71.260
+Devrajiya	21.501	71.162
+Dhari	21.328	71.026
+Dhasa	21.805	71.515
+Dhola	21.881	71.773
+Dholarva	21.442	71.141
+Dongar	21.069	71.566
+Dudhada	21.156	71.055
+Dudhala	21.160	71.055
+Dudhala	21.682	71.370
+Dungarpur	21.288	71.756
+Gadhada	21.968	71.577
+Gadhagra	21.258	71.402
+Gadhali	21.882	71.617
+Gadhia	21.211	71.136
+Gadhula	21.748	71.722
+Gariadhar	21.539	71.579
+Garmali Nani	21.357	71.173
+Godhavadar	21.541	71.345
+Gopalgram	21.428	71.099
+Halariya	21.432	71.063
+Hamapur	21.432	71.007
+Haribara	21.319	71.029
+Hathigadh	21.576	71.429
+Iavej	21.399	71.735
+Ishvariya	21.626	71.264
+Ishwaria	21.978	71.015
+Itaria	21.976	71.416
+Jaliya	21.551	71.061
+Jamka	21.484	71.007
+Jatroda	21.588	71.366
+Jegri	21.042	71.798
+Jegri Island	21.043	71.796
+Jesar	21.370	71.668
+Jira	21.236	71.088
+Kadjali	21.009	71.490
+Kanpar	21.960	71.056
+Kariana	21.899	71.353
+Katpur	21.059	71.795
+Keriyanagas	21.605	71.283
+Khambha	21.141	71.254
+Kharkala	21.430	71.340
+Khijadia	21.894	71.170
+Khijadiya	21.450	71.028
+Khisri	21.182	71.068
+Khodiyar Dhara Waterfall	21.359	71.048
+Khuntaora	21.192	71.651
+Kotada	21.138	71.965
+Kotra Pitha	21.956	71.204
+Krishnagadh	21.620	71.380
+Kundla	21.339	71.302
+Lakhapadar	21.302	71.181
+Lalavadar	21.585	71.273
+Lathi	21.725	71.390
+Lilia	21.537	71.364
+Liliya Mota	21.536	71.366
+Limbda	21.796	71.640
+Loka	21.491	71.366
+Loki	21.495	71.380
+Luvariya	21.617	71.400
+Mahuva	21.091	71.762
+Malan River	21.071	71.774
+Malaviya Pipariya	21.647	71.320
+Malila	21.453	71.163
+Matirala	21.634	71.342
+Mota Bhandariya	21.545	71.101
+Mota Kankot	21.514	71.292
+Mota Mandvada	21.507	71.016
+Nana Liliya	21.505	71.394
+Nandivela	21.039	71.116
+Nav Khidjadiya	21.570	71.162
+Nilvala	21.918	71.296
+Noghanvadar	21.640	71.717
+Pachhegam	21.918	71.851
+Pah	21.361	71.635
+Palitana	21.524	71.822
+Panchavada	21.687	71.890
+Paniya	21.520	71.044
+Parodi	21.570	71.630
+Pasvi	21.293	71.968
+Pipali	21.524	71.009
+Pipalva	21.526	71.388
+Pipalwa	21.124	71.195
+Punjapadar	21.530	71.361
+Putaliya (Dadma)	21.562	71.298
+Rajula	21.039	71.444
+Randhia	21.706	71.149
+Ranghola	21.764	71.676
+Ranghola River	21.815	71.926
+Ranigam	21.421	71.627
+Sajiyavadar	21.483	71.144
+Sakhpur	21.564	71.524
+Saldi	21.567	71.324
+Samadhiala	21.291	71.893
+Samadhiala	21.923	71.534
+Sanaliya	21.493	71.029
+Sanosara	21.572	71.092
+Sarsiha	21.268	71.041
+Satapura	21.453	71.681
+Savar	21.345	71.314
+Savarkundla	21.339	71.308
+Shetrunjay	21.484	71.795
+Sihor	21.720	71.961
+Silana	21.469	71.036
+Sonaria	21.471	71.240
+Songadh	21.714	71.888
+Songarh	21.714	71.888
+Tadach	21.408	71.945
+Thordi	21.561	71.121
+Timala	21.499	71.045
+Timana	21.427	71.994
+Toda	21.618	71.888
+Tulsishyam	21.051	71.025
+Ugamedi	21.999	71.647
+Umrala	21.844	71.805
+Vadal	21.450	71.854
+Vaghaniya	21.512	71.406
+Vala	21.883	71.900
+Valabhipur	21.889	71.879
+Vallabhipur	21.889	71.878
+Vankia	21.975	71.305
+Vankiya	21.517	71.135
+Vanshiali	21.340	71.497
+Varsada	21.645	71.304
+Vasavad	21.827	71.024
+Versara	21.645	71.305
+Victor	21.000	71.583
+Victor	21.012	71.547
+Wadal	21.194	71.551
+Waghnagar	21.103	71.810
+machhiyala nana	21.659	71.234

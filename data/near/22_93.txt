@@ -1,0 +1,56 @@
+Ahmypi	22.219	93.029
+Ainak	22.376	93.158
+Archhuang	22.632	93.079
+Banawhtlang	22.630	93.151
+Blue Mountain	22.632	93.039
+Bualpui NG ?E?	22.518	93.042
+Bualpul	22.550	93.035
+Bungtlang	22.788	93.126
+Chakhei	22.292	93.139
+Chapi	22.197	93.139
+Chapi Khithie	22.206	93.134
+Cheural	22.711	93.014
+Chhaolo	22.440	93.100
+Chheihlu	22.294	93.081
+Far Pak	22.672	93.044
+Hlungmang	22.185	93.080
+Iana	22.378	93.161
+Khopai	22.187	93.025
+Laki	22.150	93.010
+Lobo	22.471	93.102
+Lungcawi	22.157	93.169
+Lungcawite	22.295	93.217
+Lungzarhtum	22.524	93.033
+Mawhro	22.237	93.103
+Ngalang	22.354	93.207
+Ngaphaipi	22.232	93.223
+No-aotlah	22.482	93.079
+No-aotlah III	22.462	93.051
+Para	22.066	93.026
+Phawngpui Peak	22.618	93.047
+Ralpel	22.946	93.180
+Sabaungte	22.144	93.109
+Sangau	22.739	93.050
+Sangau ?E?	22.741	93.057
+Sangau ?W?	22.736	93.047
+Sentetfiang	22.713	93.049
+Shar Oh	22.011	93.024
+Siachangkawn	22.601	93.025
+Siasi	22.279	93.190
+Siata	22.342	93.151
+Siatlai	22.266	93.033
+Thaltlang	22.692	93.062
+Theiri	22.368	93.039
+Theiva	22.399	93.014
+Thingsai	22.928	93.099
+Thingsei	22.926	93.103
+Tialdawngl	22.603	93.098
+Tipa 'B'	22.310	93.000
+Tisi	22.351	93.064
+Tuipang	22.316	93.026
+Tyao River	22.783	93.100
+Vawmbuk	22.595	93.077
+Vawnbuk	22.596	93.078
+Zaangtlang B	22.982	93.240
+Zawngling	22.251	93.045
+Zyhno	22.267	93.044

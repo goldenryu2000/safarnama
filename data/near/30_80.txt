@@ -1,0 +1,348 @@
+Adi Kailash	30.319	80.633
+Akala	30.046	80.325
+Alam	30.006	80.313
+Anta Dhura Pass	30.576	80.176
+Arkhet	30.012	80.124
+Athansi	30.104	80.325
+Bainti	30.161	80.461
+Balcha Dhura	30.787	80.192
+Balcha Dhura Pass	30.782	80.195
+Balchhidhura pass	30.059	80.474
+Baling	30.209	80.548
+Balla	30.032	80.149
+Bamba Dhura	30.440	80.284
+Bamchu	30.448	80.020
+Bankatiya	30.246	80.139
+Barniyagaon	30.078	80.254
+Basankot	30.087	80.280
+Bata	30.031	80.321
+Batgaon	30.138	80.234
+Bati	30.432	80.083
+Bauling	30.087	80.620
+Baun	30.243	80.557
+Bhadeli	30.076	80.278
+Bhatkuda	30.083	80.293
+Bhital Gwar	30.332	80.058
+Bhungti	30.028	80.717
+Bhurting	30.039	80.155
+Bilju	30.395	80.166
+Birje Ganga Pass	30.301	80.252
+Birthi	30.038	80.161
+Bodigaidi Kharak	30.087	80.157
+Bona	30.059	80.373
+Bothi	30.082	80.299
+Bothi pass	30.081	80.297
+Brammah Parvat	30.275	80.648
+Buda	30.077	80.378
+Budhi	30.102	80.828
+Bugdiar	30.215	80.223
+Bugdiar	30.245	80.278
+Buin	30.151	80.258
+Burphu	30.367	80.184
+Burphu Dhura	30.383	80.277
+Chachna	30.020	80.142
+Chal	30.178	80.581
+Chalab	30.598	80.043
+Chamle	30.033	80.275
+Chamrari	30.045	80.309
+Changabang	30.483	80.017
+Changuch	30.292	80.040
+Chaudhara	30.282	80.376
+Chauna	30.063	80.279
+Cheepaydang (Peacock Peak)	30.258	80.668
+Chepar Choti	30.207	80.028
+Chepula Kharak	30.089	80.088
+Chhangru	30.130	80.883
+Chhiyalekh	30.120	80.838
+Chikula We	30.517	80.386
+Chiring We	30.427	80.297
+Chitichun	30.680	80.197
+Chitichun Pass	30.680	80.197
+Chojan La	30.792	80.098
+Chota Hoti	30.832	80.022
+Chulkot	30.083	80.304
+Daharti Khal	30.057	80.412
+Dakar	30.276	80.529
+Dang Thyal	30.227	80.098
+Dangu	30.124	80.038
+Dar	30.069	80.603
+Darcho	30.579	80.205
+Darkot	30.098	80.248
+Darma	30.051	80.311
+Darma Pass	30.453	80.536
+Dathan	30.061	80.568
+Datu	30.253	80.542
+Deo Damla	30.461	80.020
+Devilagar	30.051	80.302
+Dhapa	30.115	80.240
+Dharamgair	30.085	80.143
+Dilam	30.114	80.266
+Dolma	30.062	80.319
+Doora	30.144	80.230
+Dugdangdhar	30.099	80.285
+Dumigang	30.163	80.260
+Duna	30.024	80.308
+Dung	30.527	80.194
+Dungari	30.023	80.120
+Dyorukh	30.010	80.241
+Faguabagar	30.038	80.313
+Falls 135m	30.042	80.167
+Gaga	30.124	80.886
+Gaila	30.077	80.325
+Galdip	30.081	80.313
+Gandhinagar	30.029	80.276
+Ganghar	30.400	80.154
+Garbyang	30.125	80.858
+Garghaniya	30.090	80.241
+Gaula	30.039	80.086
+Ghatmila Dhura	30.714	80.241
+Gikhu	30.053	80.350
+Gini	30.022	80.167
+Girgaon	30.031	80.169
+Go	30.260	80.541
+Gogina	30.076	80.077
+Golma	30.059	80.285
+Golpha	30.037	80.356
+Guindhar Khal	30.054	80.446
+Gukti Gaul	30.037	80.059
+Gullah	30.024	80.719
+Gunji	30.187	80.851
+Halsyun	30.176	80.391
+Hardeol	30.561	80.011
+Harkot	30.051	80.257
+Hokra Devi	30.019	80.083
+Ikualari	30.571	80.103
+Imla	30.049	80.281
+Ishan Parbat	30.314	80.624
+Jainti Band	30.080	80.243
+Jainti Dhura	30.592	80.192
+Jalath	30.098	80.238
+Jaltha	30.098	80.244
+Jalwar	30.030	80.284
+Jhapali	30.056	80.363
+Jhekla	30.024	80.152
+Jimia	30.133	80.211
+Jiyugara	30.057	80.093
+Joling ITBP	30.344	80.661
+Josha	30.039	80.293
+Kagudi Bhel	30.175	80.154
+Kalabaland Dhura	30.427	80.258
+Kalamuni	30.038	80.200
+Kalapani	30.223	80.912
+Kalchu Dhura	30.369	80.115
+Kalganga Dhura	30.453	80.257
+Kalju	30.003	80.753
+Kamrani	30.169	80.330
+Kanalaka	30.048	80.288
+Kanchoti	30.019	80.571
+Kanti band	30.084	80.270
+Kaundani	30.000	80.086
+Khalia Danda	30.060	80.188
+Khark	30.445	80.127
+Khata	30.087	80.323
+Kheta	30.013	80.110
+Khilanch	30.303	80.214
+Khinger La	30.651	80.159
+Khoda	30.054	80.368
+Kholi	30.594	80.078
+Khumling	30.331	80.570
+Kimkhet	30.008	80.127
+Kimmu	30.096	80.074
+Kio Dhura	30.690	80.229
+Kiogad Pass	30.700	80.233
+Kolanga	30.035	80.368
+Kuchela Dhura	30.301	80.087
+Kultham	30.118	80.258
+Kunawi	30.024	80.114
+Kunlibinli Shankou	30.631	80.216
+Kuntas peak	30.300	80.885
+Kurmuria	30.069	80.026
+Kuti	30.308	80.760
+Lachar We	30.292	80.389
+Lahorbhil	30.449	80.167
+Lahur	30.067	80.000
+Lahur Dhura	30.058	80.033
+Lalla We	30.485	80.306
+Lamchhir	30.237	80.030
+Lampiya Dhura Pass	30.468	80.591
+Lang	30.131	80.266
+Lapthal	30.742	80.116
+Lapthal	30.744	80.153
+Laspa	30.284	80.214
+Laspa Dhuar	30.243	80.073
+Lassar	30.559	80.257
+Latu Dhura	30.392	80.031
+Lavan	30.340	80.161
+Lilam	30.153	80.247
+Limpiyadhura Pass	30.468	80.591
+Liti	30.009	80.030
+Lodhi	30.018	80.338
+Lohar Deo	30.443	80.037
+Lower Kauwa	30.163	80.874
+Madalkiya	30.027	80.144
+Mahadev Dhura	30.294	80.401
+Mahargaon	30.017	80.125
+Malla Dhar	30.102	80.036
+Malla Dummar	30.103	80.251
+Malla Kanda	30.646	80.114
+Malupati	30.062	80.266
+Mandhari Kharak	30.082	80.028
+Mangraon	30.475	80.011
+Mangsha Dhura	30.417	80.688
+Mangsha Dhura Pass	30.417	80.688
+Mani	30.027	80.299
+Mapa	30.378	80.165
+Mapa Dhura	30.365	80.136
+Marhi La	30.843	80.029
+Marjali	30.289	80.270
+Markhi La	30.856	80.015
+Marmalgaon	30.064	80.378
+Martoli	30.348	80.193
+Martoli	30.632	80.140
+Martouli Thoura	30.085	80.213
+Matena	30.062	80.271
+Mathasain	30.104	80.286
+Mathkot	30.057	80.294
+Meneka	30.248	80.394
+Milam	30.435	80.150
+Mount Lebon	30.345	80.601
+Mugara	30.093	80.253
+Mujurka Khal	30.065	80.345
+Mujuti	30.038	80.367
+Muniyalpani	30.023	80.329
+Munsiyari	30.094	80.240
+Munsiyari	30.600	80.150
+Munsyari	30.065	80.235
+Nabhidang Camp	30.239	80.976
+Nabi	30.144	80.872
+Nabi	30.205	80.837
+Nagling	30.145	80.478
+Nagling	30.180	80.575
+Nagni Dhura	30.143	80.303
+Nahar Devi	30.235	80.216
+Nama Pass	30.234	80.672
+Namik	30.099	80.090
+Namik Glacier	30.228	80.116
+Nanda Gond	30.559	80.127
+Nanda Kot	30.281	80.067
+Nanda Lapak	30.357	80.063
+Nanda Pal	30.523	80.142
+Nandabhana	30.266	80.063
+Nandakhani	30.261	80.071
+Napalcho	30.182	80.852
+Naspan Patti	30.337	80.078
+Nathing	30.047	80.359
+Nawaldhar	30.042	80.362
+Ngalaphu	30.238	80.432
+Nihal	30.173	80.860
+Nirtoli	30.041	80.327
+Nital Thaur	30.531	80.123
+Okhali	30.091	80.313
+Pachhu	30.404	80.153
+Pachu Dhura	30.415	80.130
+Paina	30.069	80.369
+Painkuti	30.077	80.267
+Panchchuli I	30.223	80.421
+Panchchuli II	30.214	80.426
+Panchchuli III	30.203	80.442
+Panchchuli IV	30.195	80.455
+Panchchuli V	30.187	80.470
+Papri	30.073	80.264
+Pass	30.006	80.271
+Pass	30.014	80.105
+Pass	30.048	80.022
+Pass	30.048	80.227
+Paton	30.159	80.256
+Pattharkot	30.072	80.334
+Payanpihari	30.030	80.160
+Phalyanti	30.100	80.265
+Phapa	30.093	80.285
+Philam	30.251	80.555
+Phurkia	30.137	80.013
+Pindari Kanda	30.313	80.025
+Plansang	30.197	80.135
+Polo	30.139	80.227
+Porbe-khura pass	30.496	80.449
+Quirry	30.130	80.222
+Rajay Jue	30.236	80.721
+Rajrambha	30.255	80.375
+Ralam	30.310	80.285
+Ralam Pass	30.301	80.389
+Ralchand Deota	30.067	80.009
+Rama	30.303	80.553
+Ramthing	30.091	80.311
+Ranti	30.089	80.246
+Rapti	30.067	80.317
+Ratapani	30.037	80.193
+Ratgari	30.080	80.319
+Ratham Top	30.121	80.139
+Rilkot	30.310	80.208
+Rimla Wi	30.313	80.386
+Rita	30.062	80.260
+Rongkang	30.203	80.832
+Ropar	30.065	80.308
+Rumidaula	30.022	80.132
+Runspatta	30.010	80.162
+Rur Khan pass	30.083	80.172
+Rur Kharak	30.085	80.180
+Saga	30.073	80.375
+Sain	30.144	80.230
+Sakram	30.433	80.032
+Salgwar	30.164	80.056
+Samgong	30.470	80.183
+Sana	30.077	80.315
+Sangthang	30.354	80.786
+Sarmoli	30.079	80.237
+Sela	30.147	80.606
+Selthing	30.093	80.305
+Senar	30.107	80.231
+Seraghat	30.013	80.321
+Shalla Dhura	30.302	80.170
+Shalshal La	30.823	80.070
+Shalshal Pass	30.823	80.070
+Shambhu Ka Qilla	30.633	80.031
+Shangas	30.493	80.145
+Sijwa Dhuar	30.179	80.172
+Sin La	30.331	80.625
+Sipu	30.311	80.492
+Sobala	30.068	80.571
+Sona	30.249	80.546
+Sudhamkhan	30.131	80.145
+Suj Tilla East	30.332	80.380
+Suli Top	30.402	80.324
+Sumatu	30.323	80.230
+Sumdu	30.321	80.213
+Sumna	30.736	80.026
+Sumnath	30.628	80.161
+Sungdom	30.065	80.522
+Sur Sungri Khal	30.079	80.123
+Suring	30.094	80.243
+Syaridhar	30.106	80.269
+Ta-ma Shan-kou	30.453	80.536
+Talla Dummar	30.108	80.250
+Tamkhani	30.280	80.152
+Tanga	30.019	80.331
+Taranga Gwar	30.113	80.208
+Teejam	30.066	80.571
+Teli	30.083	80.266
+Telkot	30.175	80.469
+Tirsuli	30.582	80.020
+Tirsuli West	30.580	80.003
+Tola	30.336	80.212
+Tolisain	30.103	80.280
+Tomik	30.069	80.360
+Topi Dhura	30.557	80.205
+Topidunga	30.630	80.149
+Uchhaiti	30.095	80.276
+Ugrali	30.109	80.258
+Uja Tirche	30.649	80.014
+Umdanda	30.037	80.325
+Unta Dhura Pass II	30.573	80.152
+Upadiya	30.003	80.113
+Upper Kauwa	30.173	80.870
+Urma	30.083	80.355
+Veskhal	30.090	80.290
+Walthi	30.058	80.306
+Wathi	30.050	80.086
+Yangchar Dhura	30.326	80.346
+Zero Point	30.266	80.005

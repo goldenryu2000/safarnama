@@ -1,0 +1,37 @@
+Ahmed Abad	32.982	73.822
+Akbar Abad	32.970	73.811
+Bakohal Jattan	32.966	73.907
+Bhag Nagar	32.946	73.810
+Chak Ghayan	32.984	73.803
+Chakhrali	32.956	73.969
+Char Sharif	32.938	73.987
+Dabaki	32.990	73.998
+Dammu Chak	32.962	73.839
+Dhall Mahmood	32.991	73.825
+Dhalyalah	32.977	73.804
+Ghasitpur Awan	32.980	73.813
+Gorrian	32.992	73.833
+Hataar	32.982	73.833
+Kaalis	32.955	73.825
+Kala Dev	32.973	73.757
+Khaal	32.954	73.800
+Khanpur	32.946	73.795
+Leenda	32.937	73.969
+Mandi Bhalwal	32.977	73.897
+Moamber	32.985	73.824
+Moja	32.961	73.895
+Mummaz Pur	32.948	73.819
+Nokhian	32.949	73.796
+Pindi Malaan	32.955	73.832
+Raniya	32.964	73.832
+Rashidpur	32.960	73.819
+Rayepur Kalaan	32.985	73.812
+Rayepur Khurd	32.986	73.804
+Saadat Pur	32.978	73.842
+Sang Mehran	32.945	73.981
+Sang Numberdaran	32.948	73.973
+Shahni Tok	32.926	73.973
+Shakreela Shareef	32.983	73.838
+Sokar	32.950	73.970
+Sokra	32.947	73.996
+Thalah Mandyal	32.948	73.957

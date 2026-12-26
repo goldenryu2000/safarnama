@@ -1,0 +1,323 @@
+Aakanwali	29.855	73.943
+Abhoria	29.932	73.990
+Accharki	29.978	73.995
+Allawalpur	29.991	73.631
+Amarpura Jatan	29.328	73.828
+Amarsinghwala	29.653	73.986
+Amarsingwala	29.652	73.987
+Anupgarh	29.191	73.211
+Arain	29.857	73.605
+Arjenathpura	29.091	73.497
+Bachhrara	29.029	73.933
+Bachhrara	29.037	73.864
+Badopal	29.789	73.501
+Baghicha	29.445	73.383
+Bahadray Wala	29.609	73.284
+Bakho Shah	29.880	73.358
+Bakhrana	29.562	73.263
+Bakhtanwali	29.818	73.908
+Bakhtawarpura	29.095	73.587
+Bala Arain	29.908	73.352
+Balochia	29.248	73.459
+Bamba Allah Bakhsh	29.992	73.453
+Bamba Laleka	29.992	73.460
+Bareka	29.358	73.966
+Bareke	29.349	73.983
+Baror	29.162	73.339
+Barwala Mul	29.025	73.515
+Basti Bari Bathan	29.664	73.291
+Basti Jhaduwan	29.942	73.387
+Bhaduwanwali Dhani	29.568	73.824
+Bhagibandar	29.664	73.844
+Bhagsar	29.117	73.447
+Bhagsar	29.959	73.988
+Bhagsar Dabla	29.467	73.631
+Bhagwangarh	29.552	73.870
+Bhagwansar	29.379	73.864
+Bhaini Chaudhary Wali Muhammad	29.998	73.445
+Bharatpura Dhora	29.243	73.671
+Bhojoosar	29.028	73.933
+Bhojoosar	29.085	73.981
+Bhojusar	29.085	73.981
+Bhompura	29.468	73.371
+Bhoorji	29.701	73.302
+Bhopalpura	29.050	73.526
+Bhupa Dhani	29.819	73.990
+Bhutiwala	29.847	73.398
+Bijainagar	29.243	73.523
+Bilochiya	29.248	73.458
+Binjbayla	29.648	73.788
+Binjh Bayala	29.651	73.788
+Biradhwal	29.117	73.920
+Birdhawal	29.116	73.921
+Birmana	29.167	73.726
+Brahaman ki Dhani	29.704	73.912
+Bugian	29.360	73.637
+Burjwala	29.890	73.444
+Chainpura	29.209	73.512
+Chak 150	29.513	73.215
+Chak 153	29.508	73.205
+Chak 77	29.535	73.243
+Chak 78	29.535	73.219
+Chak Eleven M L	29.749	73.839
+Chak Fifty Eight L N P	29.591	73.751
+Chak Fifty Five L N P	29.599	73.797
+Chak Fifty Four L N P	29.586	73.807
+Chak Fifty Seven L N P	29.579	73.787
+Chak Fifty Six L N P	29.595	73.774
+Chak Fifty Three L N P	29.604	73.814
+Chak Five-Six K K	29.733	73.754
+Chak Four K K	29.724	73.772
+Chak Maharajka	29.948	73.962
+Chak One B B	29.748	73.806
+Chak One K K	29.726	73.802
+Chak One P P	29.699	73.784
+Chak Seventy Eight L N P	29.520	73.774
+Chak Seventy L N P	29.533	73.770
+Chak Seventy Nine L N P	29.500	73.785
+Chak Thirty Eight L N P	29.668	73.820
+Chak Thirty Nine L N P	29.660	73.790
+Chak Thirty One GB	29.224	73.525
+Chak Thirty Seven GB	29.212	73.513
+Chak Thirty Six L N P	29.710	73.807
+Chak Thirty Two GB	29.226	73.509
+Chak Three K K	29.737	73.781
+Chak Three P P	29.709	73.762
+Chak Twenty Eight GB	29.241	73.539
+Chak Twenty Five GB	29.240	73.547
+Chak Twenty Five M L	29.730	73.820
+Chak Twenty Three M L	29.747	73.857
+Chak Twenty Two GB	29.243	73.583
+Chak Twnenty Nine M L	29.654	73.774
+Chak Two B B	29.742	73.799
+Chak Two K K	29.720	73.787
+Chunawadh	29.829	73.726
+Chunawadh Kothi	29.845	73.760
+Dabar	29.590	73.915
+Dabla	29.467	73.630
+Daidaspura	29.043	73.967
+Dalpatsinghpur	29.924	73.519
+Deidaspura	29.043	73.968
+Delwa	29.731	73.586
+Dhab Wazirwala	29.972	73.411
+Dhaba	29.020	73.304
+Dhaban	29.544	73.908
+Dhanur	29.958	73.515
+Dhinganwali	29.794	73.819
+Dhiragawali	29.819	73.589
+Dingwala	29.462	73.968
+Doolpura	29.903	73.983
+Dudi Dhani	29.795	73.991
+Dulpura	29.904	73.986
+Dulrasar	29.472	73.294
+Fagirwali	29.621	73.686
+Faridsar	29.134	73.996
+Fateh Kot	29.943	73.373
+Fatehgarh	29.963	73.670
+Fattewali Dhani	29.668	73.979
+Gajsinghpur	29.658	73.440
+Ganeshgarh	29.747	73.903
+Gernail Chanan Singh Ki Dhani	29.831	73.790
+Ghamurwala	29.674	73.774
+Ghamurwali	29.674	73.776
+Gharsana	29.023	73.074
+Ghuduwala	29.798	73.662
+Ghur Puli	29.962	73.410
+Godhuwala	29.949	73.389
+Godhuwali	29.725	73.973
+Godhuwali Dhani	29.727	73.971
+Goindsar	29.077	73.554
+Gomawali Barani	29.042	73.439
+Gomewali	29.043	73.440
+Gondsar	29.077	73.554
+Gopalsar	29.056	73.652
+Govindpura	29.839	73.845
+Gudli	29.188	73.525
+Gulabewala	29.766	73.548
+Gulabewala	29.886	73.605
+Gumja	29.999	73.910
+Gumjal	29.999	73.910
+Gurudwara Road	29.777	73.848
+Gurusar	29.904	73.370
+Gurusar	29.922	73.569
+Gurusar Moriya	29.597	73.942
+Hardaswali	29.210	73.728
+Hardyalpura	29.616	73.980
+Haripura	29.438	73.626
+Harisinghpura	29.129	73.788
+Harkhewala	29.611	73.751
+Hindor	29.094	73.866
+Hinjrasar	29.059	73.598
+Hirnawlai	29.830	73.907
+Hisamki	29.072	73.047
+Hishyamki	29.072	73.047
+Jagtewala	29.893	73.590
+Jaitsar	29.349	73.659
+Jaloki	29.641	73.589
+Jankidaswala	29.292	73.699
+Janowala	29.812	73.820
+Jawayewala	29.780	73.623
+Jeewandasar	29.624	73.727
+Jenjeranwali	29.928	73.376
+Jodkiyan	29.612	73.856
+Jorawarpur	29.758	73.450
+Jorkiyan	29.610	73.858
+Kaluwala	29.931	73.923
+Kaminpura	29.893	73.625
+Kanpur	29.361	73.774
+Karanpur	29.843	73.450
+Kararwali	29.454	73.572
+Karnisar	29.255	73.695
+Karru	29.090	73.946
+Kesrisinghpur	29.947	73.620
+Khal	29.088	73.365
+Kharlan	29.808	73.548
+Kharliyan	29.522	73.993
+Khata	29.541	73.311
+Khothanwali	29.623	73.913
+Khubar	29.990	73.434
+Khyaliwala	29.656	73.317
+Khyaliwala	29.892	73.932
+Kikar Chak	29.827	73.968
+Kishanpura	29.630	73.770
+Korian Wali	29.812	73.332
+Korlyan ki Dhani	29.509	73.638
+Koylanwali Dhani	29.709	73.989
+Kumbhgarh	29.058	73.724
+Kumgarh	29.059	73.722
+Kunda Wala	29.917	73.929
+Kupli	29.111	73.405
+Ladana	29.202	73.850
+Ladhianwali Toki	29.114	73.533
+Ladhuwala	29.805	73.923
+Lakhasar	29.561	73.968
+Lakhiana	29.890	73.547
+Lakhor Chhoti	29.001	73.677
+Lalgarh	29.097	73.716
+Lalu Ki Dhani	29.743	73.869
+Lapur Bara	29.415	73.277
+Lohara	29.696	73.460
+MAGHEWALI DHANI	29.403	73.640
+MASANIWALA	29.400	73.589
+Maharajka	29.377	73.605
+Mahiyanwali	29.804	73.859
+Maikana Kalah	29.969	73.664
+Majhiwala	29.803	73.389
+Maler	29.086	73.784
+Malkanwali Dhani	29.736	73.855
+Malkena Khurd	29.998	73.614
+Malsar	29.414	73.565
+Manaksar	29.332	73.864
+Mangalgarh	29.369	73.547
+Manjhuwas	29.684	73.859
+Masaniwala	29.397	73.582
+Matili Rathan	29.938	73.704
+Mianwali	29.803	73.859
+Mirzawala	29.968	73.746
+Mohanpura	29.970	73.822
+Moman Garh	29.778	73.973
+Motasarhuni	29.710	73.436
+Mukan	29.768	73.371
+Muklawa	29.516	73.580
+NP2123	29.459	73.490
+NRD	29.489	73.738
+Naggi	29.911	73.410
+Nandewali Dhani	29.666	73.962
+Nanuwala	29.450	73.441
+Narsinghpura	29.681	73.862
+Nathanwali	29.889	73.912
+Neelian Wali	29.736	73.316
+Netewala	29.842	73.882
+Nirbana	29.485	73.765
+Nizampur	29.776	73.553
+Nurpur	29.987	73.425
+Padampur	29.709	73.624
+Padampura	29.269	73.780
+Palliwala	29.451	73.881
+Patroda	29.097	73.135
+Pharsewala	29.654	73.731
+Phooleji	29.022	73.758
+Phuleji	29.023	73.757
+Phusewala	29.899	73.663
+Pinpasar	29.055	73.857
+Pipasar	29.054	73.858
+Piperan	29.235	73.906
+Raghunathpura	29.214	73.601
+Raisinghnagar	29.536	73.446
+Rajana	29.080	73.622
+Rajiyasar	29.065	73.845
+Rajpura	29.619	73.503
+Rajpura Piperan	29.236	73.905
+Rajuwala	29.614	73.277
+Ram Nagar	29.711	73.292
+Ramjiwala	29.499	73.371
+Ramnagar	29.909	73.849
+Rampura	29.393	73.955
+Rampura	29.416	73.904
+Rampura	29.661	73.946
+Rampura Nyola	29.491	73.715
+Ramsara Jakhran	29.463	73.855
+Ramsinghpur	29.175	73.372
+Rangmahal	29.341	73.961
+Rattewala	29.758	73.735
+Raum Wali	29.583	73.251
+Rayanwali	29.184	73.948
+Retwala	29.759	73.735
+Ridmalsar	29.567	73.731
+Ridmalsar Barani	29.567	73.746
+Rilmilsar	29.564	73.731
+Sabu Ki Mor	29.720	73.837
+Sadak ki Dhani	29.314	73.715
+Sadhon ki Dhani	29.550	73.620
+Sadhuwala	29.967	73.902
+Sadhuwali	29.966	73.902
+Saghir Kot	29.973	73.429
+Sahibsinghwala	29.905	73.687
+Sahuwala	29.373	73.777
+Salempura	29.356	73.226
+Sameja Kothi	29.415	73.277
+Sangawali	29.872	73.954
+Sangeeta Agoona	29.210	73.839
+Sanghar	29.478	73.930
+Sangita	29.228	73.778
+Sansianwali	29.164	73.503
+Sardar di Bhaini	29.994	73.439
+Sardargarh	29.376	73.745
+Sardarpura	29.520	73.841
+Sardarpura Ladana	29.204	73.850
+Sarkari	29.285	73.647
+Sarupsar	29.357	73.704
+Sarupsar RS	29.356	73.704
+Satjanda	29.401	73.483
+Sawantsar	29.699	73.715
+Sher Shah	29.662	73.307
+Sher Singh	29.661	73.292
+Sherpura	29.175	73.060
+Shivnathpura	29.026	73.749
+Shivpura	29.313	73.287
+Shivpuri	29.265	73.501
+Silwani	29.333	73.790
+Singhpura	29.663	73.875
+Sri Ganganagar	29.927	73.876
+Sri Gurusar Modia	29.598	73.942
+Srinagar	29.781	73.598
+Sukhchainpura	29.140	73.593
+Sukhchainpura	29.338	73.370
+Sukhchenpura	29.141	73.590
+Sultanpura	29.893	73.993
+Suranwali	29.631	73.950
+Suratgarh	29.320	73.903
+Surjansar	29.064	73.470
+Surjansur	29.063	73.470
+Takhranwali	29.702	73.945
+Taku Ram Pura	29.653	73.271
+Tatarsar	29.791	73.730
+Thakari	29.493	73.430
+Thakuranwali	29.701	73.947
+Thandewala	29.719	73.920
+Thirajwala	29.522	73.974
+Thothian Wali	29.618	73.295
+Toba Baluchan	29.978	73.398
+Udepur	29.149	73.838
+Udhepur	29.149	73.838
+Vijayanagar	29.244	73.522

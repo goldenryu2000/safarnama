@@ -1,0 +1,534 @@
+Abraham View Point	25.148	93.027
+Aithu	25.196	93.576
+Amlakhi	25.965	93.490
+Amlangbra	25.383	93.010
+Angola	25.506	93.628
+Ankhombung Kho	25.012	93.945
+Asalu	25.186	93.178
+Asrang	25.341	93.007
+Atang Khullen	25.073	93.733
+Atang Khunou	25.093	93.690
+Athibung	25.546	93.623
+Azailong	25.415	93.646
+Aziuram	25.029	93.416
+Bagetar	25.176	93.005
+Baigida Haju	25.337	93.222
+Bajaghara	25.218	93.854
+Baladhan	25.065	93.218
+Bamsiakilwa	25.359	93.501
+Banjung	25.165	93.024
+Bara Bongiedisa	25.365	93.204
+Bara Digar	25.372	93.306
+Bara Haflong	25.154	93.027
+Bara Leikek	25.122	93.207
+Bara Nenglo	25.192	93.322
+Barail Range	25.274	93.348
+Barlum	25.872	93.477
+Baupungwa	25.410	93.654
+Beisumpui	25.539	93.542
+Beleijang	25.079	93.800
+Beltola	25.859	93.446
+Benreu	25.574	93.859
+Berelongdisa	25.202	93.042
+Besumpuikam	25.692	93.540
+Bethel	25.201	93.004
+Bhanjang Basti, Haflong	25.158	93.021
+Bihar Khun	25.951	93.197
+Boaroami	25.576	93.865
+Boljang	25.198	93.241
+Bongkhai	25.434	93.435
+Bongledisa	25.382	93.177
+Bonkolong	25.536	93.527
+Bora Arkap	25.032	93.193
+Bora Robi	25.149	93.006
+Brelang	25.198	93.028
+Buning	25.134	93.613
+Burabe	25.714	93.332
+Chalwa	25.172	93.789
+Chamcha	25.301	93.615
+Charka Hai	25.678	93.239
+Chaton	25.298	93.730
+Chaton-I	25.297	93.714
+Chaton-II	25.279	93.720
+Chawangkening	25.199	93.938
+Cheolong	25.084	93.333
+Chhota Batari	25.284	93.075
+Chhota Laisong	25.242	93.275
+Chhota Leikek	25.134	93.220
+Chhota Rongmalai	25.184	93.101
+Chhota Wapu	25.267	93.030
+Chimakudi	25.779	93.785
+Chuchekhup	25.239	93.904
+Chumukedima	25.809	93.788
+Circuit house gallery	25.164	93.022
+Daili	25.137	93.965
+Dailong	25.011	93.523
+Daimikilong	25.376	93.987
+Damsodaingphai	25.285	93.128
+Daoblibdisa	25.432	93.399
+Daodungkhor	25.520	93.017
+Daopher	25.587	93.042
+Darangbra	25.336	93.280
+Darangbra	25.421	93.276
+Darangi	25.364	93.318
+Darangibra	25.428	93.293
+Dauban	25.004	93.099
+Dauding	25.173	93.102
+Delaisa	25.298	93.008
+Demalik View Point	25.160	93.014
+Dhansiri	25.815	93.621
+Dhansiripar	25.780	93.626
+Dibarai	25.174	93.005
+Didam Kharo	25.341	93.295
+Didambra	25.353	93.284
+Didaodip	25.254	93.146
+Didaokha	25.375	93.130
+Digar Kharo	25.352	93.310
+Dijambra	25.275	93.103
+Dijamdolia	25.257	93.116
+Dijao	25.534	93.139
+Dijung	25.065	93.236
+Dilai Gate	25.997	93.388
+Dimapur	25.912	93.722
+Dimrabasti	25.407	93.050
+Diphu	25.846	93.438
+Diphupar 'A'	25.858	93.769
+Disagisim	25.213	93.044
+Disagisim	25.326	93.104
+Disagutu	25.275	93.014
+Dishru Village	25.206	93.017
+Dulen	25.186	93.668
+Dzulake	25.621	93.960
+Dzuleke	25.621	93.956
+Ebra	25.250	93.172
+Fiengpul	25.169	93.004
+Gangdangbra	25.499	93.117
+Gangdangkro	25.504	93.154
+Garilo	25.159	93.219
+Gelbung	25.193	93.804
+Geljang	25.277	93.898
+Geljang	25.345	93.716
+Gelnel	25.214	93.815
+Ghaspani	25.761	93.883
+Ghimithari	25.226	93.869
+Gidingpur	25.300	93.148
+Gireso	25.542	93.077
+Goliabra	25.299	93.017
+Gopibung Kuki	25.098	93.935
+Gopibung Nepali	25.100	93.931
+Gopikot	25.043	93.129
+Gopikot	25.081	93.156
+Gorkha Harup	25.213	93.879
+Gorkha Tapon	25.201	93.865
+Govajang	25.165	93.758
+Guilung	25.288	93.246
+Gumvom	25.154	93.190
+Gunjong	25.318	93.010
+Gunjung	25.319	93.012
+Gurbari	25.249	93.021
+Haflong	25.165	93.018
+Hagjer	25.259	93.048
+Haijang	25.132	93.972
+Haijol	25.085	93.797
+Haipi	25.125	93.933
+Hajadisa	25.381	93.295
+Hajaichak	25.225	93.338
+Hajailuwa	25.203	93.327
+Hange	25.162	93.117
+Hangrum	25.139	93.302
+Harup	25.209	93.880
+Harup Juna	25.201	93.895
+Harup Khopi	25.197	93.887
+Hatikhali	25.642	93.103
+Hedelogolo	25.179	93.137
+Hegokulwa	25.244	93.285
+Hemeolowa	25.124	93.300
+Hengbung	25.224	93.998
+Hengjang	25.019	93.729
+Henima	25.360	93.616
+Heninkunglwa	25.668	93.774
+Hereilo	25.281	93.411
+Hizellebba	25.643	93.962
+Hojal	25.222	93.018
+Honbheng	25.173	93.025
+Howang	25.944	93.401
+Hss Pukhri	25.211	93.839
+Ileng	25.308	93.690
+Impa	25.190	93.518
+Impai	25.416	93.717
+Imphoi	25.183	93.198
+Inem	25.186	93.485
+Insung	25.330	93.550
+Izzing view point	25.191	93.054
+Jagdi	25.308	93.208
+Jalukie	25.648	93.669
+Jalukie Town	25.648	93.668
+Jambirling	25.321	93.079
+Jamindargaon	25.768	93.357
+Jampi	25.001	93.847
+Jampi	25.202	93.609
+Jatinga	25.131	93.022
+Jatinga Bird Watching Centre	25.129	93.024
+Jembai	25.215	93.086
+Jenam	25.141	93.245
+Jibro	25.189	93.032
+Jirsong Asong	25.860	93.438
+Joipi	25.280	93.437
+Jorai	25.215	93.003
+Jorai Batari	25.190	93.080
+Joupi	25.201	93.807
+Jumkantol	25.503	93.117
+Jungterang	25.976	93.354
+Kabonram	25.112	93.636
+Kadi	25.301	93.764
+Kahkaha	25.113	93.064
+Kahochangbung	25.083	93.950
+Kailenjang	25.255	93.996
+Kajinglong	25.043	93.677
+Kalachand	25.342	93.132
+Kalailo	25.664	93.666
+Kalapahar	25.130	93.956
+Kandihang	25.030	93.320
+Kandihong	25.017	93.311
+Kandung	25.376	93.705
+Kangpokpi	25.153	93.971
+Kanjang	25.478	93.915
+Kaokang	25.176	93.176
+Kapilo	25.232	93.341
+Katang	25.188	93.564
+Katang	25.228	93.407
+Keithelmanbi	25.101	93.945
+Kejanglwa	25.587	93.682
+Kelelo	25.135	93.043
+Kepre	25.430	93.364
+Kerhlam	25.025	93.181
+Khagarijan No 1	25.903	93.115
+Khagarijan No 2	25.914	93.109
+Khailimdisa	25.268	93.160
+Khangnam	25.019	93.115
+Khanunum	25.192	93.101
+Khauthamdisa	25.312	93.125
+Khelma	25.460	93.421
+Khelma	25.529	93.313
+Kherbari	25.802	93.612
+Khochal	25.026	93.583
+Khommunnom	25.282	93.895
+Khunglung	25.040	93.123
+Khungsai	25.178	93.028
+Khuokhi Dolong	25.769	93.808
+Kimkridisa	25.343	93.106
+Koladisa	25.473	93.379
+Kotlen	25.271	93.892
+Koubru	25.063	93.872
+Kramtongdolia	25.345	93.100
+Kuda	25.891	93.739
+Kuhuboto	25.798	93.852
+Kuhuboto	25.917	93.847
+Kuilong	25.355	93.781
+Laharijan Natun Bosti	25.912	93.691
+Laikot	25.357	93.899
+Lailong	25.223	93.112
+Laisong	25.206	93.298
+Laisong	25.217	93.350
+Laisong Bagan	25.236	93.354
+Lakema	25.567	93.761
+Lalkek	25.432	93.277
+Laloi	25.106	93.815
+Lalong	25.295	93.551
+Lalongmi	25.294	93.557
+Lambodhar	25.761	93.593
+Lamchok	25.229	93.860
+Lamlaba	25.090	93.621
+Lamphu	25.250	93.071
+Lamsakhang	25.796	93.047
+Langga	25.032	93.771
+Langka	25.047	93.776
+Langka Ashilong	25.038	93.762
+Langmei	25.135	93.670
+Langparan	25.150	93.543
+Langting	25.497	93.114
+Lanin	25.091	93.247
+Lasan	25.088	93.792
+Leike	25.291	93.430
+Leiri	25.065	93.240
+Leishang	25.270	93.886
+Lhangnomphai	25.117	93.926
+Lhouthang	25.134	93.776
+Lhungjang	25.029	93.963
+Liyai Kalapahar	25.123	93.957
+Lodi	25.186	93.005
+Long	25.312	93.694
+Longdi Pabram	25.074	93.501
+Longjai	25.334	93.086
+Longjang	25.030	93.711
+Longkai	25.174	93.152
+Longkhao	25.202	93.002
+Longma	25.148	93.065
+Longmalai	25.348	93.031
+Longmang	25.179	93.012
+Longshep	25.288	93.158
+Lower Kalapahar	25.112	93.955
+Lower Katang	25.199	93.599
+Lower Mabao	25.214	93.020
+Lumding	25.754	93.173
+Lumding Railway Colony	25.749	93.170
+Lumding River	25.777	93.064
+Lungding	25.599	93.178
+Lungkhong	25.198	93.018
+Lungkhor	25.275	93.135
+Mabao	25.217	93.028
+Madai Raja Hajong	25.323	93.080
+Magulong	25.226	93.547
+Mahadeo	25.149	93.148
+Mahadeo	25.157	93.006
+Mahur	25.183	93.113
+Mahurpurna	25.339	93.107
+Mahurwapu	25.337	93.110
+Maibong	25.302	93.133
+Makui Asang	25.148	93.824
+Makui Chaljang	25.133	93.781
+Makui Khullen	25.130	93.788
+Makui Naga	25.127	93.788
+Makui Saramjou	25.103	93.839
+Makuilong	25.379	93.750
+Makuilongdi Liangmai	25.337	93.983
+Makuilongdi Rongmei	25.334	93.975
+Makuilongdi Zeme	25.355	93.963
+Mandu	25.062	93.337
+Manipur Road	25.879	93.773
+Manja	25.970	93.437
+Maohing	25.197	93.904
+Maohing Kuki	25.183	93.958
+Maohing Nepali	25.180	93.963
+Maohing Nepali	25.201	93.901
+Maokot	25.272	93.895
+Masabdisa	25.665	93.169
+Mauchar	25.022	93.197
+Mawlai	25.177	93.022
+Mayangkhang	25.213	93.995
+Mechangbung	25.332	93.524
+Medziphema	25.760	93.883
+Mengupheju (Sirhi)	25.728	93.906
+Middle Katang	25.196	93.588
+Mithardisa	25.559	93.135
+Molko	25.102	93.164
+Molvom	25.090	93.952
+Molvom (old)	25.087	93.967
+Mongjang	25.391	93.417
+Morkon	25.309	93.386
+Mosaibari	25.281	93.189
+Motibra	25.358	93.072
+Motihojai	25.234	93.070
+Muallien	25.045	93.196
+Mupa	25.374	93.120
+Mupa Hojai	25.359	93.138
+Mupa Naiding	25.345	93.154
+Mupanabdi	25.326	93.195
+Nablaidisa	25.380	93.265
+Naga Tolpui	25.202	93.267
+Naibet	25.166	93.826
+Naibin	25.335	93.048
+Naicakula	25.266	93.284
+Nalong	25.413	93.798
+Namtiram	25.074	93.433
+Namtsi Ngaulong	25.299	93.505
+Nanadisa	25.180	93.056
+Natudisa	25.319	93.062
+Natun Dilokthai	25.502	93.103
+Natunwari	25.214	93.048
+Nchangram	25.399	93.634
+Nengte	25.132	93.130
+New Kadi	25.268	93.728
+New Khunophung	25.214	93.615
+New Kuiong	25.339	93.788
+New Magulong	25.205	93.451
+New Mandu	25.035	93.320
+New Namtiram	25.062	93.471
+New Phellong	25.106	93.447
+New Takou	25.231	93.703
+New Zoar	25.211	93.117
+Ngalsung	25.139	93.204
+Ngaulong	25.324	93.477
+Ngwalwa	25.661	93.787
+Nichuguard	25.806	93.785
+Nihokhu	25.851	93.928
+Nihokhu	25.894	93.936
+Ningdiram	25.014	93.354
+Ningjam	25.134	93.456
+Niuland	25.908	93.988
+Njauna	25.243	93.571
+Nkio	25.393	93.573
+Nobdi Langting	25.402	93.290
+Nomjang	25.158	93.102
+Nsenlwa	25.470	93.463
+Nsong	25.349	93.553
+Nsung	25.323	93.556
+Ntu	25.269	93.610
+Nutan Batari	25.366	93.179
+Nutan Disao	25.296	93.078
+Nutan Dukhaling	25.293	93.180
+Nutan Galaphang	25.303	93.177
+Nutan Hagjer	25.255	93.056
+Nutan Hajong	25.383	93.197
+Nutan Hmarlushei	25.084	93.260
+Nutan Laikul	25.132	93.048
+Nutan Nenglo	25.218	93.345
+Nutan Shongkai	25.087	93.281
+Nutan Wadrengdisa	25.274	93.170
+Nzau Old	25.313	93.638
+Old Takou	25.227	93.718
+Old Thenjang	25.163	93.754
+Paklanggaon	25.850	93.262
+Pangmul	25.170	93.159
+Paodel Basti	25.220	93.910
+Paona	25.595	93.868
+Paramha	25.208	93.332
+Parsain	25.108	93.929
+Pasompui	25.514	93.549
+Patherkot	25.078	93.112
+Pedi	25.596	93.829
+Peren	25.540	93.735
+Peren New Dist HQ	25.563	93.673
+Phaiding	25.211	93.164
+Phaikulum	25.475	93.452
+Phaipi	25.025	93.226
+Phath	25.391	93.337
+Phellong	25.096	93.444
+Phoikon	25.183	93.766
+Phoklong Khullen	25.180	93.382
+Phoklong Khund	25.162	93.401
+Phonglo	25.287	93.048
+Phuitomi	25.473	93.765
+Phura	25.161	93.066
+Piphema	25.751	93.959
+Poilwa	25.584	93.927
+Prasadimdik	25.445	93.417
+Priphema	25.745	93.970
+Puilwa	25.479	93.792
+Pulomi	25.581	93.910
+Purana Dukhaling	25.283	93.202
+Purana Galaphang	25.326	93.174
+Purana Hagjer	25.265	93.057
+Purana Hajong	25.366	93.210
+Purana Hmarlushei	25.093	93.253
+Purana Leikul	25.197	93.213
+Purana Maibong	25.291	93.147
+Purana Paisa	25.072	93.144
+Purana Thangew Leikai	25.571	93.093
+Rajbari	25.867	93.733
+Rangapahar	25.856	93.705
+Rangphangdisa	25.586	93.046
+Rani Colony	25.410	93.640
+Razephema	25.720	93.795
+Rebwak	25.581	93.910
+Rezeolo	25.451	93.745
+Riab	25.232	93.040
+Riam Batari	25.228	93.062
+Riao	25.218	93.045
+Rilai	25.250	93.096
+Riyar Tahar	25.220	93.835
+Ronghang Arong	25.864	93.453
+Rongkhelan	25.856	93.442
+Saijang IRB HQ	25.596	93.649
+Sailhim	25.429	93.645
+Saitu	25.034	93.893
+Salikantapur	25.330	93.121
+Samparidisa	25.240	93.006
+Samserpur	25.222	93.160
+Santolabari	25.116	93.928
+Saparmeina	25.045	93.925
+Saramba	25.016	93.412
+Sarkari Bagan	25.182	93.015
+Sarkher Basti	25.887	93.155
+Saron	25.183	93.125
+Selsi	25.255	93.875
+Semdhikar	25.189	93.113
+Semkhor	25.279	93.299
+Setikhola	25.128	93.926
+Shedhumi	25.868	93.952
+Sherkum	25.193	93.010
+Shitoyi	25.998	93.808
+Shokuvi	25.763	93.720
+Shongkai	25.094	93.291
+Sibaraipur	25.178	93.003
+Singphalangdisa	25.314	93.148
+Sintongbungi	25.269	93.844
+Sirhi Angami	25.727	93.881
+Sirhi-Kuki	25.739	93.893
+Songdop	25.390	93.788
+Songjang Pakang	25.278	93.904
+Sonparam	25.020	93.591
+Sonpram	25.018	93.576
+South Changoubung	25.172	93.969
+Sulpidong	25.346	93.394
+Suongpijang	25.156	93.025
+Synod View Point	25.176	93.016
+Tahar Basti	25.245	93.889
+Taipram	25.113	93.497
+Taloulong	25.114	93.637
+Tamah	25.170	93.695
+Tamei	25.158	93.680
+Tamenglong	25.016	93.485
+Tamma	25.181	93.716
+Tampaba	25.168	93.910
+Tapein	25.346	93.659
+Taphou Namthan	25.260	93.998
+Taphou Nepali	25.271	93.993
+Tapon Naga	25.203	93.840
+Tapon Namsan	25.224	93.853
+Tasangki	25.497	93.668
+Tening	25.350	93.598
+Tesenmi	25.468	93.667
+Thaidiphang	25.532	93.087
+Thaikradisa	25.565	93.128
+Thaishalinghawer	25.428	93.010
+Thaldara	25.190	93.837
+Thanamba	25.120	93.930
+Thanamba	25.127	93.818
+Thangal Surung	25.036	93.999
+Thaopung Disa	25.506	93.082
+Thapa	25.249	93.188
+Tharon	25.050	93.548
+Thebram	25.113	93.837
+Themdoling	25.362	93.011
+Thesoajur	25.826	93.398
+Thingburg	25.115	93.153
+Thingdon	25.274	93.471
+Thingje	25.261	93.377
+Thingra	25.002	93.675
+Thingtubum	25.358	93.456
+Thingvom	25.368	93.392
+Thlungjang	25.368	93.415
+Thoi	25.204	93.147
+Thonglang	25.240	93.924
+Thonglang Akutpa	25.249	93.920
+Thonglang Atongba	25.239	93.910
+Thumjang	25.179	93.222
+Thumjang Klang	25.172	93.242
+Timsina	25.160	93.823
+Tongikro	25.403	93.382
+Toribari	25.143	93.955
+Tousem	25.085	93.366
+Tousem Khullen	25.101	93.373
+Toushen Khund	25.117	93.384
+Tuilha Kol waterfall	25.191	93.778
+Tuithang	25.010	93.307
+Tujang Waichong	25.234	93.847
+Tukbal	25.016	93.108
+Tumuyon Khullen	25.186	93.980
+Tuolpui	25.195	93.268
+Twichamphai	25.040	93.959
+Upper Kalapahar	25.122	93.962
+Upper Maohing	25.189	93.950
+Vallenbung	25.228	93.761
+Vally View	25.863	93.442
+Wadrengdisa	25.343	93.186
+Waiongdisa	25.287	93.025
+Wakotphaii	25.161	93.788
+Walodisa	25.200	93.069
+Waphu	25.173	93.078
+Warilanglapbra	25.371	93.045
+Wilong	25.469	93.972
+Yah	25.252	93.210
+Zening	25.183	93.444
+Zion	25.198	93.002

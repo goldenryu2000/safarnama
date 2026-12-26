@@ -1,0 +1,4108 @@
+ANAJIPUR	17.861	78.676
+AS Rao Nagar	17.480	78.551
+Abdullanagar	17.377	78.821
+Abdullapur	17.321	78.693
+Abids	17.389	78.477
+Aboth Palli	17.853	78.485
+Acchannapally Thanda	17.931	78.228
+Ace Olive Garden	17.565	78.550
+Achampet	17.204	78.291
+Achampet	17.768	78.311
+Achampet	17.925	78.405
+Achannapalle	17.994	78.080
+Achchannaguda	17.555	78.262
+Achhampet	17.767	78.311
+Achhampet	17.924	78.405
+Achhayyapalli	17.709	78.575
+Achnapalli	17.994	78.080
+Adda Gattulu	17.321	78.283
+Adgimet	17.410	78.514
+Adibatla	17.231	78.544
+Adibhatla	17.234	78.542
+Adikmet Jn	17.403	78.511
+Adilabad	17.418	78.710
+Adiyi Masjid	17.702	78.679
+Adlapur	17.804	78.382
+Admapur	17.786	78.204
+Adraspalle	17.619	78.659
+Adraspalli	17.619	78.660
+Afzal Nawaz Bagh	17.262	78.693
+Afzalganj	17.376	78.478
+Afzalgunj	17.373	78.476
+Agapally	17.135	78.672
+Agaraopalle	17.738	78.527
+Agarmiyaguda	17.147	78.527
+Agarrapalli	17.738	78.528
+Aghapalli	17.136	78.673
+Agrahar	17.792	78.510
+Agrahar	17.992	78.383
+Ahimpatan	17.111	78.630
+Ahmadguda	17.501	78.624
+Ahmadipur	17.926	78.720
+Ahmadpur	17.306	78.993
+Ahmadpur	17.926	78.720
+Ahmed Nagar	17.583	78.991
+Ahmednagar	17.822	78.204
+Aiiamari	17.823	78.111
+Ainapur	17.906	78.877
+Aipoor	17.201	78.990
+Ajjamarri	17.823	78.111
+Akannapalli	17.258	78.207
+Akaram	17.822	78.739
+Akbarjapet	17.644	78.545
+Akbarpura	17.395	78.422
+Akhanpally	17.088	78.389
+Akhanpally Thanda	17.090	78.390
+Akharjapet	17.644	78.545
+Akhil Pharma Colony	17.548	78.221
+Akkaivaniguda	17.185	78.286
+Akkampally	17.946	78.290
+Akkapolkam Vagu	17.223	78.861
+Akkiwaniguda	17.185	78.287
+Akulamailaram	17.068	78.573
+Akunpalli	17.088	78.390
+Akuthotabai Thanda	17.388	78.912
+Akwanchaguda	17.653	78.295
+Al-Jabri Colony	17.281	78.475
+Alamkhanguda	17.456	78.099
+Alapur	17.457	78.408
+Ali Sahibguda	17.115	78.308
+Aliabad	17.346	78.473
+Aliabad	17.572	78.003
+Aliabad	17.622	78.598
+Aliguda	17.265	78.443
+Alija Kotla	17.360	78.477
+Alijapur	17.392	78.392
+Alinagar	17.384	78.780
+Alinagar	17.603	78.381
+Alinagar	17.708	78.702
+Alinagaram	17.708	78.702
+Alipur	17.838	78.325
+Alirajapalli	17.798	78.772
+Alirajapet	17.789	78.779
+Aliyabad	17.626	78.593
+Allagudem	17.915	78.357
+Allahpur	17.213	78.831
+Allahpur	17.402	78.583
+Allahpuram	17.812	78.488
+Allamdevicheruvu	17.187	78.919
+Allapur	17.812	78.488
+Allavada	17.256	78.133
+Allawada	17.256	78.133
+Allipur	17.840	78.324
+Almaipet	17.779	78.095
+Almasguda	17.308	78.533
+Almaspuram	17.259	78.852
+Aloor	17.329	78.068
+Alugu Thanda	17.804	78.179
+Alur	17.329	78.069
+Alur	17.548	78.081
+Alurkothar	17.346	78.062
+Alwal	17.502	78.509
+Ambajipet	17.993	78.389
+Ambarpet	17.395	78.517
+Ambarpet	17.778	78.570
+Ambarpet Kalan	17.319	78.637
+Amberpet	17.778	78.571
+Ambir Cheruvu	17.511	78.397
+Amboth Thanda	17.051	78.815
+Ambothu Thanda	17.088	78.851
+Amdapur	17.278	78.290
+Amdoor	17.630	78.245
+Amdur	17.631	78.245
+Ameednagar	17.954	78.605
+Ameenpur	17.524	78.324
+Ameerpet	17.149	78.342
+Ameerpet	17.438	78.448
+Aminpur	17.524	78.323
+Amirguda	17.328	78.260
+Amirpet	17.149	78.342
+Amirpet	17.435	78.450
+Amjapur	17.303	78.588
+Ammerguda	17.327	78.260
+Amnruguda	17.495	78.533
+Amsanpalle	17.943	78.240
+Amsanpalli	17.943	78.239
+Anajpur	17.271	78.693
+Anajpur	17.459	78.903
+Anajpur	17.949	78.652
+Anampatla	17.470	78.836
+Anantagiripalli	17.809	78.533
+Anantagiripalli	17.999	78.748
+Anantammaguda	17.464	78.466
+Anantapalli	17.801	78.307
+Anantaram	17.515	78.845
+Anantaram	17.685	78.664
+Anantaram	17.688	78.393
+Anantaraopalli	17.889	78.706
+Anantaraopet	17.816	78.338
+Anantha Sagar	17.844	78.792
+Ananthagiripalle	17.808	78.533
+Ananthaigudem	17.858	78.836
+Anantharam	17.514	78.843
+Anantharam	17.685	78.664
+Anantharaopalle	17.889	78.706
+Ananthasagar	17.855	78.068
+Ananthasagar	17.979	78.486
+Anantsagar	17.686	78.624
+Anantsagar	17.979	78.486
+Andgollapalli	17.906	78.274
+Andhra Colony	17.551	78.207
+Andol	17.815	78.077
+Andole	17.815	78.075
+Andugulapalle	17.905	78.274
+Andugulapalle Thanda	17.907	78.264
+Angadi Kistapur	17.796	78.741
+Angadichittampalle	17.288	78.030
+Angadipet	17.638	78.070
+Angadpet	17.638	78.071
+Anganuti	17.680	78.639
+Angripet	17.903	78.373
+Ankampalli	17.383	78.995
+Ankireddigudem	17.256	78.944
+Ankireddipalle	17.886	78.612
+Ankireddypally	17.563	78.685
+Ankraddipalli	17.563	78.685
+Ankral	17.411	78.763
+Ankreddiguda	17.256	78.944
+Ankreddipalli	17.886	78.613
+Ankshahpur	17.447	78.726
+Ankugudam	17.215	78.203
+Ankushapur	17.447	78.727
+Anmagal Hayathnagar	17.320	78.605
+Anna Nagar	17.431	78.640
+Annajigudam	17.066	78.520
+Annaram	17.023	78.180
+Annaram	17.364	78.523
+Annaram	17.366	78.599
+Annaram	17.633	78.381
+Annasagar	17.686	78.624
+Annasagar	17.843	78.795
+Annoji Guda	17.066	78.519
+Annoji Guda	17.434	78.657
+Anojiguda	17.434	78.656
+Antaigudam	17.861	78.838
+Antaipalle	17.557	78.577
+Antaipalli	17.557	78.577
+Antammagudam	17.287	78.838
+Antampet	17.034	78.887
+Antappaguda	17.396	78.050
+Antaram	17.123	78.155
+Antaram	17.326	78.033
+Antareddiguda	17.123	78.220
+Antareddiguda	17.135	78.257
+Antareddiguda	17.212	78.171
+Anthamguda	17.286	78.838
+Anthappa Guda	17.396	78.050
+Antharam	17.123	78.155
+Antharam	17.326	78.033
+Antharam	17.857	78.175
+Anthireddy Guda	17.136	78.257
+Anthireddyguda	17.212	78.171
+Anthredigudam	17.241	78.419
+Antwaram	17.393	78.740
+Anwaram	17.633	78.380
+Aphispeta	17.490	78.358
+Appaipalle	17.856	78.570
+Appaipalli	17.856	78.570
+Appajipalle	17.973	78.192
+Appareddiguda	17.093	78.100
+Appareddiguda	17.318	78.227
+Appareddigudam	17.123	78.232
+Appareddyguda	17.094	78.099
+Appareddyguda	17.123	78.232
+Appareddyguda	17.319	78.226
+Appoji Guda	17.372	78.276
+Appojigudem	17.372	78.276
+Arasgudem	17.419	78.516
+Aratla	17.629	78.190
+Aregorildarti	17.915	78.357
+Areguda	17.101	78.897
+Aregudam	17.216	78.959
+Aregudem	17.101	78.897
+Aregudem	17.216	78.958
+Aregudem	17.325	78.946
+Arepalle	17.887	78.650
+Arepalli	17.887	78.650
+Arepalli	17.988	78.892
+Arepally	17.907	78.677
+Arkalguda	17.590	78.520
+Army Family Quarters	17.479	78.510
+Arsiyaguda	17.187	78.438
+Arutla	17.137	78.759
+Arutla	17.629	78.190
+Arvapuram	17.460	78.737
+Asargram	17.497	78.506
+Ashamkunta Thanda	17.857	78.152
+Ashoknagar	17.406	78.494
+Asmangadh Fort	17.367	78.516
+Asmathpur	17.126	78.726
+Aspalliguda	17.141	78.123
+Aspally Guda	17.141	78.123
+Atevelle	17.649	78.490
+Atraf-i-Balda	17.984	78.445
+Atraf-i-balda	17.714	78.615
+Attalli	17.649	78.490
+Attapur	17.367	78.431
+Auragunta	17.930	78.957
+Ausanpalli	17.767	78.636
+Aushapur	17.460	78.737
+Austmapur	17.588	78.846
+Avancha	17.711	78.244
+Avusolumupally	17.767	78.635
+Awancha	17.713	78.244
+Ayawarpali	17.117	78.345
+Ayilapur	17.544	78.305
+Ayodhyapur	17.055	78.086
+Ayyappa Temple	17.447	78.448
+Ayyavaripally	17.116	78.345
+Ayyawari Guda	17.050	78.615
+Ayyawarigudam	17.050	78.616
+Ayyawaripalle	17.084	78.073
+Ayyawarupalli	17.012	78.094
+Ayyawaruppalli	17.084	78.073
+Azamabad X Roads	17.404	78.504
+Aziznagar	17.338	78.330
+BDL Colony	17.469	78.161
+BHEL Township	17.491	78.306
+Babaguda	17.596	78.600
+Babaipalli	17.887	78.817
+Babulgaon	17.197	78.074
+Bacharam	17.394	78.690
+Bachguda	17.563	78.237
+Bachnaipalli	17.885	78.313
+Bachpalli	17.055	78.438
+Bachuguda	17.563	78.237
+Bachupally	17.541	78.364
+Badahapur	17.531	78.546
+Badampet	17.747	78.137
+Badaspeta	17.305	78.525
+Bade Shahguda	17.501	78.705
+Badi Thanda	17.097	78.893
+Badrigudem	17.725	78.077
+Badrikunta	17.710	78.517
+Badya Thanda	17.852	78.179
+Bagiratpalli	17.946	78.390
+Bagvatguda	17.339	78.404
+Bahadurguda	17.206	78.403
+Bahadurguda	17.346	78.546
+Bahadurpalli	17.559	78.438
+Bahadurpura	17.357	78.455
+Bahmanlapalli	17.267	78.617
+Bairagiguda	17.124	78.497
+Bairagiguda	17.371	78.372
+Bairamalguda	17.342	78.546
+Bakapur	17.284	78.016
+Bakaram Jagir	17.289	78.313
+Bakawaram	17.289	78.313
+Bakshiguda	17.451	78.582
+Bakshya Thanda	17.924	78.261
+Balaguda	17.422	78.527
+Balahissar Bazar	17.383	78.415
+Balaji Nagar	17.515	78.557
+Balaji Temple	17.177	78.537
+Balampalli	17.524	78.946
+Balampally	17.525	78.946
+Balanagar	17.470	78.453
+Balanagar	17.507	78.943
+Balapur	17.310	78.500
+Balareddiguda	17.459	78.010
+Balijaguda	17.338	78.683
+Balijoni Bavi	17.191	78.922
+Balimpur	17.739	78.677
+Baljagudem	17.805	78.808
+Baljiguda	17.338	78.683
+Balkampet	17.447	78.450
+Balraoguda	17.251	78.041
+Balreddyguda	17.459	78.011
+Balya Thanda	17.803	78.170
+Bamankunta	17.566	78.303
+Bamanlapalli	17.438	78.848
+Bamanpalli	17.799	78.310
+Banda Karpalli	17.609	78.702
+Banda Madhawaram	17.648	78.428
+Banda Mailaram	17.695	78.508
+Banda Narsampally	17.711	78.666
+Banda Posanpalli	17.949	78.328
+Banda Pothugal	17.835	78.115
+Banda Somaram	17.490	78.985
+Banda Thimmapur	17.718	78.521
+Bandakadipalle	17.609	78.702
+Bandakindi Thanda	17.038	78.843
+Bandalemoor	17.091	78.796
+Bandalemur	17.092	78.797
+Bandam Kommu	17.512	78.318
+Bandamadharam	17.648	78.428
+Bandameedi Gudur	17.097	78.506
+Bandamkommu	17.512	78.317
+Bandapalle	17.905	78.971
+Bandapalli	17.883	78.965
+Bandapalli	17.924	78.995
+Bandaposanpalle	17.949	78.328
+Bandaram	17.977	78.583
+Bandaravirala	17.390	78.719
+Bandasomaram	17.489	78.984
+Banddimiguda	17.191	78.230
+Bandlaguda	17.315	78.470
+Bandlaguda	17.351	78.391
+Bandlaguda	17.371	78.573
+Bandlaguda	17.529	78.279
+Bandlaguda Jagir	17.351	78.391
+Bandmeedapally	17.845	78.386
+Bandonibavi Thanda	17.107	78.898
+Bangalguda	17.325	78.323
+Bangaliguda	17.325	78.323
+Bangampet	17.948	78.116
+Bangla Venkatapur	17.849	78.592
+Banjar Tanda	17.114	78.420
+Banjara Hills	17.418	78.440
+Banjaragadda Thanda	17.103	78.429
+Banjarpalli	17.963	78.737
+Banjerpalle	17.991	78.652
+Bank of Baroda Colony	17.415	78.495
+Bansigudam	17.096	78.249
+Bantakunta Tanda	17.096	78.249
+Bapraj Banjarpalli	17.992	78.653
+Bapujinagar	17.467	78.481
+Barahgalli	17.364	78.462
+Bardipur	17.933	78.005
+Baridpur	17.933	78.005
+Barkas	17.312	78.484
+Barkatpura	17.393	78.497
+Barkhanpalli	17.032	78.351
+Barlapalle	17.256	78.030
+Barmaji Guda	17.662	78.460
+Barmajiguda	17.662	78.460
+Barsiguda	17.501	78.704
+Basantapur	17.703	78.941
+Basanthapur	17.704	78.941
+Basarampel	17.920	78.141
+Bashamoni Guda	17.072	78.595
+Basheer Bagh	17.405	78.478
+Basheerbagh Jn	17.401	78.476
+Bashirbagh	17.400	78.476
+Baspalli	17.539	78.364
+Bastepur	17.291	78.096
+Bastipuram	17.291	78.095
+Basuragadi	17.590	78.449
+Baswapur	17.563	78.894
+Baswapur	17.698	78.542
+Baswapur	17.840	78.832
+Baswapur	17.912	78.344
+Baswapuram	17.698	78.543
+Batasingaram	17.302	78.727
+Bathkammagadda Thanda	17.892	78.195
+Battonibavi	17.116	78.917
+Battuguda	17.421	78.838
+Bayannaguda	17.479	78.094
+Bayaram	17.882	78.674
+Bayyannaguda	17.479	78.093
+Bayyaram	17.882	78.674
+Bazarghat	17.387	78.462
+Begampet	17.112	78.554
+Begampet	17.445	78.463
+Begampet	17.475	78.640
+Begampet	17.623	78.224
+Begampet	17.850	78.569
+Begampett	17.708	78.889
+Begarikancha	17.062	78.545
+Begarkancha	17.062	78.545
+Begum Bazaar	17.373	78.471
+Begumpet	17.112	78.554
+Begumpet	17.446	78.463
+Begumpet	17.623	78.225
+Begumpet	17.708	78.889
+Begumpet	17.850	78.569
+Begumpet Tanda	17.632	78.229
+Bejgaon	17.921	78.675
+Bellamdona Thanda	17.079	78.863
+Bendgai	17.771	78.966
+Bentonbavdi	17.401	78.411
+Beraguda	17.124	78.497
+Bhagirathiguda	17.180	78.358
+Bhairkhanpalle	17.033	78.351
+Bhandashah Dargah	17.342	78.503
+Bhanur	17.490	78.179
+Bharath Nagar	17.465	78.429
+Bhashyamwaniguda	17.072	78.595
+Bhattuguda	17.420	78.838
+Bhavaninagar	17.382	78.784
+Bhavi	17.482	78.774
+Bheekya Thanda	17.205	78.255
+Bheeman Palle	17.328	78.835
+Bheemla Thanda	17.767	78.232
+Bheemla Thanda	17.831	78.142
+Bhimanpalli	17.328	78.836
+Bhimarampalle	17.114	78.074
+Bhogawaram	17.507	78.687
+Bhongir	17.517	78.886
+Bhongir Fort Viewpoint	17.516	78.893
+Bhongirpalli	17.185	78.148
+Bhongirpally	17.185	78.148
+Bhoodan Pochampally	17.349	78.821
+Bhubugudem	17.458	78.419
+Bhulkapur	17.441	78.158
+Bhurukunta	17.236	78.356
+Bhuvanagiri Fort	17.515	78.893
+Biatul	17.613	78.193
+Bibinagar	17.475	78.796
+Bichgaon	17.921	78.675
+Bijlipur	17.765	78.415
+Bikya Thanda	17.789	78.348
+Biramguda	17.517	78.301
+Bobbaipally	17.887	78.817
+Bobbligam	17.197	78.073
+Bodagutta Thanda	17.783	78.200
+Bodaka Thanda	17.438	78.861
+Bodakonda	17.061	78.777
+Bodampadu	17.113	78.123
+Bodampahad	17.112	78.123
+Bodewadi	17.390	78.401
+Bodumarlagadda	17.156	78.977
+Bodupal	17.419	78.584
+Bodupatia	17.674	78.167
+Boduppal	17.420	78.583
+Bogaram	17.506	78.688
+Boggoniguda	17.191	78.223
+Boiguda	17.429	78.497
+Bojya Thanda	17.438	78.240
+Bojya Thanda	17.773	78.399
+Bokaiguda	17.643	78.183
+Bokala Gudem	17.643	78.183
+Bokkoni Guda	17.437	78.694
+Bolarum	17.530	78.516
+Bolarum	17.556	78.348
+Bolarum	17.638	78.537
+Boligutta Thanda	17.014	78.629
+Bollaram	17.554	78.353
+Bollepalli	17.408	78.927
+Bolligutta Tanda	17.012	78.622
+Bomaipalli	17.488	78.863
+Bomaram	17.891	78.457
+Bommalaramaram	17.564	78.741
+Bommaram	17.892	78.456
+Bommareddigudem	17.742	78.043
+Bommareddygudem	17.743	78.044
+Bomraspet	17.599	78.609
+Bondoniguda	17.191	78.229
+Bondugula	17.770	78.967
+Bongulur	17.229	78.578
+Bonkoniguda	17.438	78.696
+Bontapalli	17.662	78.364
+Bonthapalli	17.662	78.373
+Bopapur	17.517	78.573
+Borabanda	17.452	78.415
+Boragpalli	17.888	78.737
+Borpatla	17.673	78.169
+Borronibavi	17.311	78.858
+Botanshetpalli	17.925	78.487
+Bothallagudem	17.119	78.970
+Botimeedi Thanda	17.095	78.880
+Botuguda	17.230	78.259
+Bowanpalli Bazar	17.467	78.474
+Bowarpalli	17.477	78.478
+Bowrampet	17.561	78.398
+Boya Vagu	17.253	78.257
+Boyenpally	17.635	78.743
+Brahmamgarethanda	17.535	78.012
+Brahmana Palle	17.438	78.819
+Brahmanakunta	17.566	78.303
+Brahmanguda	17.764	78.183
+Brahmanpalle	17.799	78.310
+Brahmanpalle	17.840	78.448
+Brahmanpalli	17.841	78.448
+Brahmarapet	17.561	78.399
+Buchhiguda	17.058	78.250
+Buddlu	17.331	78.408
+Budrel	17.420	78.584
+Budvel	17.333	78.406
+Bugga Tanda	17.103	78.743
+Bugga Thanda	17.101	78.743
+Buggoniguda	17.191	78.223
+Bujarampet	17.917	78.139
+Bulkapur	17.441	78.158
+Burrugupalle	17.888	78.738
+Burugpalli	17.761	78.942
+Burugu Palle	17.759	78.942
+Burugud	17.902	78.237
+Byathole	17.613	78.193
+Byathole Thanda	17.610	78.189
+Byrampalli	17.114	78.074
+Chadanavalli	17.233	78.172
+Chadarghat	17.384	78.492
+Chaderghat	17.382	78.493
+Chagur	17.176	78.230
+Chaitanyapuri	17.373	78.536
+Chakalidani Gutta Thanda	17.133	78.285
+Chakaliguda	17.266	78.235
+Chakloniguda	17.074	78.040
+Chakrial	17.677	78.092
+Chakriyal	17.678	78.091
+Chalkapalli	17.314	78.866
+Challapalle	17.975	78.062
+Challur	17.680	78.925
+Chalmeda	17.121	78.961
+Chamalguda	17.524	78.566
+Champapet	17.345	78.517
+Chand Khanpet	17.793	78.639
+Chanda Nagar	17.374	78.261
+Chanda Nagar	17.494	78.325
+Chandaipet	17.930	78.521
+Chandampet	17.791	78.097
+Chandampet	17.969	78.423
+Chandanagar	17.494	78.332
+Chandanvelli	17.233	78.172
+Chandapalli	17.864	78.449
+Chandapet	17.373	78.261
+Chandapur	17.668	78.196
+Chandapur	17.820	78.562
+Chandapur	17.983	78.698
+Chandi	17.785	78.391
+Chandippa	17.444	78.114
+Chandkhanguda	17.133	78.730
+Chandra Goni Thanda	17.171	78.860
+Chandraguda Thanda	17.987	78.087
+Chandramani Thanda	17.998	78.021
+Chandrayanguda	17.110	78.241
+Chandrayangutta	17.325	78.481
+Chandru Thanda	17.888	78.117
+Chandu Thanda	17.858	78.329
+Chandugani Thanda	17.397	78.886
+Chanduguda	17.465	78.225
+Chandulal Baradari	17.350	78.462
+Chandupatla	17.505	78.981
+Chandupatla Guda	17.439	78.707
+Chandur	17.875	78.100
+Changomal	17.257	78.028
+Changomul	17.257	78.027
+Channaballi	17.270	78.097
+Channapur	17.758	78.371
+Chantapalli	17.079	78.226
+Chanvelly	17.270	78.097
+Chapalturti	17.771	78.225
+Chapatabhavi	17.299	78.966
+Chappidi Vari Thanda	17.185	78.905
+Chaptkur	17.750	78.090
+Charkupalli	17.061	78.033
+Charlapalli	17.465	78.611
+Charlapalli	17.873	78.366
+Charminar	17.361	78.480
+Chatla Gouraram	17.760	78.504
+Chatlapalle	17.845	78.857
+Chatlapalli	17.845	78.857
+Chatru Thanda	17.706	78.266
+Chattanpalle	17.004	78.232
+Chattanpalle	17.079	78.226
+Chaudarguda	17.250	78.334
+Chaudarpalli	17.789	78.634
+Chaudhariguda	17.362	78.257
+Chaudharpalli	17.063	78.653
+Chaudharpalli	17.582	78.800
+Chaulpalli	17.042	78.120
+Chautapal	17.258	78.898
+Chebala	17.314	78.140
+Cheberthy	17.784	78.735
+Cheduruppa	17.624	78.211
+Cheeded	17.070	78.715
+Cheekumaddur	17.782	78.129
+Cheemaldari	17.465	78.003
+Cheeriyal	17.517	78.627
+Chegunta	17.971	78.463
+Chegur	17.176	78.230
+Chegur Thanda	17.195	78.241
+Chekkanoniguda	17.074	78.040
+Chemchaguda	17.505	78.404
+Chenduguda	17.184	78.556
+Chengi Cherla	17.434	78.607
+Chengicherla	17.433	78.607
+Chengicherla IDA Entrance	17.411	78.607
+Chennapur	17.514	78.570
+Chennapur	17.757	78.371
+Chennareddy Guda	17.093	78.777
+Cheparti	17.782	78.735
+Cherial	17.515	78.628
+Cherial	17.553	78.131
+Cherial	17.924	78.969
+Cherigudam	17.423	78.060
+Cheriyal	17.554	78.131
+Cheriyal Tanda	17.551	78.131
+Cherla Guda	17.146	78.115
+Cherlaguda	17.146	78.115
+Cherlagudem	17.520	78.090
+Cherlapally	17.469	78.602
+Cherlapatel Guda	17.167	78.634
+Cherlopally	17.874	78.367
+Cheropalli	17.980	78.078
+Chetla Thimmaipalli	17.901	78.495
+Chevella	17.306	78.137
+Chided	17.070	78.716
+Chidruppa	17.623	78.211
+Chikatmamdi	17.089	78.934
+Chikatmamidi	17.599	78.749
+Chikkadpally	17.401	78.498
+Chikonapur	17.485	78.013
+Chilapchad	17.871	78.120
+Children's Park Jn	17.421	78.484
+Chilipched	17.871	78.120
+Chilkaguda	17.422	78.824
+Chilkalguda	17.432	78.507
+Chilkamari	17.017	78.214
+Chilkamari	17.178	78.067
+Chilkamarri	17.017	78.215
+Chilkur	17.350	78.287
+Chillaguda	17.520	78.090
+Chillapur	17.079	78.885
+Chillapuram	17.077	78.883
+Chillasagar	17.687	78.636
+Chillubhawi Tanda	17.050	78.294
+Chillur	17.682	78.926
+Chimaidari	17.465	78.003
+Chimirala	17.173	78.907
+Chimiriyala	17.185	78.901
+Chimmapur	17.596	78.109
+Chimnapur	17.597	78.109
+China Palugu Thanda	17.436	78.867
+China Ravulapalle	17.422	78.824
+Chinatundla	17.084	78.613
+Chinatupra	17.156	78.326
+Chinchalkaguda	17.485	78.191
+Chinchod	17.027	78.100
+Chinna Chilkamarri	17.022	78.208
+Chinna Chintakunta	17.781	78.277
+Chinna Erai Nadi	17.381	78.929
+Chinna Kistapur	17.872	78.813
+Chinna Kondur	17.299	78.902
+Chinna Lachhmapur	17.648	78.776
+Chinna Mangalaram	17.389	78.226
+Chinna Manglaram	17.391	78.226
+Chinna Masanpalle	17.922	78.653
+Chinna Musi	17.369	78.897
+Chinna Reddiguda	17.462	78.091
+Chinna Reddinagar	17.758	78.645
+Chinna Shapur	17.324	78.241
+Chinna Solipet	17.247	78.229
+Chinna Thimmapur	17.709	78.608
+Chinna Timmapur	17.709	78.608
+Chinna Umetal	17.156	78.028
+Chinnabothu Thanda	17.399	78.879
+Chinnaghanpur	17.972	78.161
+Chinnagoliapalli	17.236	78.406
+Chinnagutta	17.762	78.350
+Chinnaguttimukkala	17.763	78.350
+Chinnakanjerla	17.606	78.244
+Chinnaravirala	17.383	78.726
+Chinnareddiguda	17.093	78.777
+Chinnareddyguda	17.462	78.091
+Chinnayelkicherl	17.074	78.084
+Chinta Bavi	17.363	78.819
+Chintabhavi	17.363	78.819
+Chintafpalli	17.176	78.020
+Chintaikot	17.879	78.946
+Chintakunta	17.880	78.065
+Chintalaguda	17.219	78.905
+Chintalagudem	17.220	78.904
+Chintalagutta Tanda	17.042	78.329
+Chintalapalle	17.176	78.020
+Chintalbasti	17.407	78.457
+Chintalbhawi	17.343	78.776
+Chintalcheru	17.650	78.237
+Chintalkot	17.875	78.964
+Chintalkunta	17.344	78.564
+Chintalpalle	17.629	78.066
+Chintalpalli	17.222	78.609
+Chintalpalli	17.629	78.067
+Chintapatla	17.014	78.709
+Chippalpalli	17.048	78.397
+Chippalturthi	17.772	78.225
+Chitial	17.989	78.958
+Chitkul	17.557	78.223
+Chitkul	17.896	78.096
+Chitlaguda	17.351	78.812
+Chitrial	17.983	78.108
+Chitriyal	17.983	78.109
+Chittampalli	17.288	78.031
+Chittannabavi	17.150	78.912
+Chittapur	17.171	78.743
+Chittapuram	17.171	78.743
+Chityal	17.989	78.958
+Choller	17.551	78.999
+Choutabavigudem	17.300	78.966
+Choutkur	17.751	78.089
+Choutuppal	17.253	78.896
+Chowdariguda	17.617	78.341
+Chowdary Palem	17.934	78.650
+Chowder Guda	17.417	78.648
+Chowderguda	17.250	78.334
+Chowderpally	17.064	78.653
+Chowdharpally	17.788	78.635
+Chowdu Chintha	17.111	78.971
+Chowk	17.359	78.470
+Chukkammet	17.156	78.081
+Chunchank	17.875	78.964
+Churi Bazaar	17.373	78.466
+Collapalli	17.360	78.167
+DILALPUR	17.858	78.680
+DMRL X Roads	17.344	78.507
+Dabbeda Guda	17.047	78.495
+Dabbeda Guda Thanda	17.043	78.501
+Dabbiliguda	17.145	78.375
+Dabeerpura	17.368	78.487
+Dabil Guda	17.145	78.375
+Dabilpur	17.667	78.471
+Dabirpura	17.364	78.488
+Dabliguda	17.047	78.494
+Dablipur	17.667	78.471
+Dacharam	17.674	78.410
+Dacharam	17.882	78.722
+Dadiapalli	17.907	78.012
+Dadiguda	17.632	78.298
+Dadigudem	17.633	78.299
+Dadpally	17.054	78.724
+Dagannagudem	17.261	78.592
+Daidaipalle	17.906	78.012
+Dakoor	17.827	78.033
+Daku Thanda	17.082	78.853
+Dakuntapalli	17.796	78.946
+Dakur	17.828	78.030
+Damannapet	17.822	78.791
+Damarakunta	17.707	78.754
+Damarancha	17.943	78.306
+Damarigidda	17.308	78.107
+Damarlapalli	17.191	78.203
+Damarlapally	17.191	78.203
+Damera	17.230	78.886
+Damergidda	17.308	78.106
+Dammaiguda	17.504	78.591
+Dammakkapally	17.807	78.508
+Dammakkapally	17.980	78.839
+Damokpalli	17.980	78.839
+Damrancha	17.942	78.307
+Damukpalli	17.883	78.970
+Danampalle	17.868	78.050
+Dandanpalli	17.874	78.433
+Dandapalli	17.829	78.573
+Dandla Guda	17.209	78.719
+Dandoyapalli	17.758	78.475
+Danduguda	17.718	78.514
+Dandugudem	17.717	78.514
+Dandumailaram	17.231	78.760
+Dandupally	17.829	78.573
+Danjya Thanda	17.918	78.120
+Danthur	17.350	78.866
+Dantur	17.350	78.865
+Daolapalli	17.925	78.172
+Dargah	17.329	78.277
+Dargulla	17.672	78.390
+Dasarlapalle	17.688	78.568
+Dasarlapalli	17.011	78.480
+Dasarlapalli	17.689	78.568
+Dasarlapally	17.011	78.480
+Dasarlapally Thanda	17.699	78.564
+Dasnalkunta	17.918	78.471
+Dastagirnagar	17.942	78.756
+Dasugadda Thanda	17.613	78.138
+Dataipalli	17.658	78.884
+Datarpalle	17.843	78.747
+Datarpalle	17.876	78.500
+Datarpalli	17.594	78.898
+Datarpalli	17.843	78.747
+Datarpalli	17.876	78.500
+Dathathreyanagar	17.544	78.212
+Datpalli	17.057	78.727
+Dattadri Gutta	17.385	78.451
+Daudguda	17.098	78.408
+Daulapur	17.773	78.837
+Daulatabad	17.713	78.208
+Daulatabad	17.990	78.570
+Daureddiguda	17.681	78.993
+Davancheruvu	17.735	78.842
+Dawalapur	17.730	78.210
+Dawoodguda Thanda	17.099	78.408
+Dayalgadda	17.024	78.165
+Dayalguda	17.178	78.168
+Dayallagundu Thanda	17.114	78.426
+Dayana	17.560	78.315
+Dayara	17.560	78.315
+Dayelli	17.819	78.466
+Dayyalaguda	17.178	78.168
+Defence Residential Area	17.508	78.130
+Deorampalli	17.248	78.068
+Deshmukhi	17.334	78.731
+Deshya Thanda	17.173	78.911
+Devalamma Nagaram	17.242	78.846
+Devalguda	17.503	78.510
+Devalpalle	17.724	78.197
+Devalpalle	17.925	78.172
+Devalpalli	17.722	78.197
+Devalvenkatapur	17.359	78.299
+Devammaguda	17.752	78.360
+Devanbanda	17.004	78.232
+Devaniyerravalli	17.338	78.144
+Devanpalli	17.042	78.089
+Devarampally	17.248	78.068
+Devatala Gutta (MSL +630)	17.296	78.513
+Devireddigudem	17.169	78.947
+Devola Thanda	17.219	78.135
+Devula Thanda	17.434	78.239
+Devula Thanda	17.810	78.243
+Devuni Venkatapur	17.358	78.299
+Devunigadda	17.218	78.155
+Devunigadda Waterfalls	17.218	78.157
+Devunigutta Thanda	17.835	78.143
+Devuniyerravally	17.338	78.144
+Dewalla Tanda	17.137	78.308
+Dewanpalli	17.049	78.057
+Dhannaram	17.934	78.046
+Dhannawaram	17.046	78.409
+Dhanpalli	17.920	78.392
+Dhanreddipalli	17.560	78.759
+Dhantanpalle	17.874	78.433
+Dhanuja Thanda	17.849	78.170
+Dhanushikoti Thanda	17.201	78.210
+Dharma Reddi Palle	17.361	78.908
+Dharma Thanda	17.849	78.168
+Dharma Thanda	17.902	78.146
+Dharmajigudem	17.267	78.858
+Dharmakunta	17.707	78.754
+Dharmanaguda	17.086	78.627
+Dharmanna Guda	17.086	78.626
+Dharmarajpalli	17.774	78.497
+Dharmaram	17.548	78.611
+Dharmaram	17.627	78.801
+Dharmaram	17.716	78.788
+Dharmaram	17.906	78.296
+Dharmaram	17.934	78.045
+Dharmareddipalle	17.852	78.646
+Dharmareddipalli	17.364	78.907
+Dharmareddipalli	17.852	78.646
+Dharmareddy Guda	17.681	78.994
+Dharmasagar	17.347	78.163
+Dharmasagar	17.891	78.218
+Dharmavaram	17.548	78.611
+Dharmojiguda	17.267	78.858
+Dharpalle	17.920	78.392
+Dharrmarajpalle	17.774	78.497
+Dherwada	17.456	78.545
+Dherwada	17.484	78.607
+Dhobi Ghat	17.339	78.522
+DhobiGhat Jn	17.356	78.506
+Dhobipet	17.472	78.087
+Dhulpet	17.371	78.460
+Diarampalli	17.500	78.660
+Dilai	17.722	78.447
+Dilalpur	17.939	78.680
+Dilsukh Nagar	17.369	78.526
+Dilwarguda	17.092	78.354
+Dinshi	17.515	78.512
+Dipampalli	17.974	78.563
+Dipmal	17.692	78.647
+Dipmal	17.716	78.563
+Diwanguda	17.326	78.316
+Doddi	17.263	78.368
+Dodlapally	17.870	78.576
+Domadugu	17.655	78.374
+Dommarapochampalli	17.592	78.417
+Dongalagutta Tanda	17.230	78.301
+Dongalagutta Thanda	17.662	78.504
+Dontanpalli	17.415	78.224
+Donthanpally	17.415	78.224
+Donthi	17.815	78.416
+Donthikunta	17.742	78.380
+Donti	17.815	78.417
+Dontikunta	17.741	78.380
+Doodi Venkatapur	17.702	78.975
+Doolapally	17.546	78.468
+Dooskal	17.068	78.247
+Dosuwada	17.267	78.257
+Dothiguda	17.302	78.848
+Dotiguda	17.302	78.849
+Doulapur	17.721	78.209
+Doulapur	17.772	78.837
+Doulatabad	17.989	78.569
+Doulatabad Thanda	17.982	78.547
+Doultabad	17.713	78.208
+Dubacherla	17.107	78.370
+Dubagunta	17.578	78.296
+Dubakunta	17.579	78.296
+Dubba Thanda	17.081	78.844
+Dubbacherla	17.107	78.372
+Dubbagundla Tanda	17.200	78.851
+Dubbalagudem	17.177	78.865
+Dubballa	17.177	78.866
+Dubbaloni Bavi	17.364	78.928
+Duddagh	17.362	78.083
+Duddagu	17.362	78.083
+Dulapalli	17.548	78.469
+Dulya Thanda	17.981	78.511
+Dumat	17.968	78.978
+Dumpala Kunta Thanda	17.919	78.115
+Dundigal	17.608	78.414
+Dunduvani Palle	17.983	78.342
+Duntikunta	17.061	78.120
+Duntikuntla	17.057	78.124
+Durgya Thanda	17.800	78.191
+Durgya Thanda	17.900	78.113
+Dusampu	17.083	78.296
+Dusarikunta Tanda	17.209	78.186
+Duskal	17.068	78.247
+Dusomadlu Tanda	17.034	78.289
+Earlapally	17.405	78.142
+Eddumailaram	17.501	78.124
+Edi Bazar	17.352	78.494
+Edulabad	17.419	78.711
+Edulanagulapalle	17.461	78.238
+Edulapalle	17.130	78.200
+Edulapalle	17.950	78.350
+Edulapalle Thanda	17.944	78.360
+Edulapalli	17.950	78.349
+Edulapur	17.804	78.381
+Edumotlabhavi	17.448	78.971
+Edurgudem	17.527	78.035
+Ekkareddyguda	17.259	78.103
+Eklashanpeta	17.019	78.335
+Eklaspur	17.960	78.032
+Ektaraliguda	17.576	78.538
+Elgapalli	17.003	78.844
+Eligalguda	17.569	78.536
+Elkaguda	17.351	78.228
+Elkatta	17.077	78.159
+Ellampet	17.683	78.490
+Ellasenpet	17.021	78.332
+Embhavi	17.440	78.943
+Enkammaguda	17.076	78.098
+Enkammaguda	17.082	78.187
+Enkepalle	17.974	78.100
+Enkiloni Gutta	17.496	78.680
+Enmulanara	17.084	78.300
+Ennelli	17.767	78.468
+Entrance to Ramoji Film City	17.312	78.682
+Erampalli	17.460	78.954
+Erdanoor	17.612	78.164
+Erdanoor Thanda	17.599	78.172
+Ereddipalli	17.871	78.588
+Erikunta Thanda	17.430	78.229
+Erra Vodka	17.259	78.275
+Erragadda	17.449	78.436
+Erramatti Thanda	17.927	78.127
+Erraoni Kotala	17.276	78.154
+Errapalle	17.926	78.773
+Erraraddipalli	17.712	78.830
+Erravalle	17.760	78.755
+Esojipet	17.703	78.032
+Esvantharaopet	17.876	78.323
+Etabarpalli	17.271	78.207
+Etigadda Mohmdapur	17.930	78.082
+Etla Yerravally	17.248	78.094
+Exhibition Grounds	17.387	78.470
+Faizabad	17.844	78.121
+Fakhruddin Gutta	17.410	78.365
+Fakirbanda	17.765	78.441
+Fakirguda	17.530	78.816
+Falaknuma	17.334	78.468
+Famalparti	17.791	78.694
+Faridabad	17.359	78.298
+Farooqnagar	17.079	78.204
+Farrukhnagar	17.078	78.203
+Fasalwadi	17.640	78.123
+Fasalwadi Thanda	17.610	78.130
+Fateh Nagar	17.458	78.451
+Fatehnagar	17.459	78.452
+Fatehpur	17.452	78.119
+Fathepur	17.453	78.119
+Fatimapur	17.167	78.279
+Fazlwadi	17.641	78.124
+Fever Hospital Jn	17.396	78.503
+Financial District	17.413	78.339
+Fizabad Thanda	17.846	78.147
+Fyzabad	17.844	78.121
+Gachibowli	17.444	78.352
+Gachubai Tanda	17.199	78.321
+Gachubaoli	17.443	78.361
+Gaddamallaiahguda	17.100	78.686
+Gaddamidi Thanda	17.913	78.503
+Gaddi Annaram	17.367	78.524
+Gaddiannaram	17.364	78.524
+Gaddigudem Thanda	17.783	78.215
+Gadimalkapur	17.497	78.055
+Gadimalkapuram	17.497	78.055
+Gadmalayaguda	17.099	78.687
+Gadpir Dargah	17.171	78.808
+Gagan Pahad	17.299	78.418
+Gaganpahad	17.299	78.419
+Gagilapur	17.606	78.397
+Gagillapur	17.613	78.388
+Gagnikunta Vodka	17.452	78.280
+Gajjalonibai	17.264	78.846
+Gajulaguda	17.500	78.069
+Gajulagudam	17.501	78.069
+Gajulagudem	17.985	78.117
+Gajularamaram	17.527	78.420
+Gajulonobavi	17.150	78.906
+Gajwel	17.846	78.683
+Galurguda	17.187	78.095
+Gamesing Thanda	17.787	78.343
+Ganapathiguda	17.552	78.237
+Ganapati Complex	17.434	78.434
+Ganapatiguda	17.551	78.238
+Ganapur	17.627	78.535
+Ganapuram	17.430	78.688
+Ganapuram	17.807	78.504
+Gandaguda	17.367	78.383
+Gandamarla	17.727	78.859
+Gandhamguda	17.368	78.388
+Gandhi Nagar	17.412	78.490
+Gandhicheruvu	17.292	78.673
+Gandhinagar	17.145	78.873
+Gandi Narsampalli	17.554	78.623
+Gandicheru	17.292	78.673
+Gandiguda	17.227	78.359
+Gandigudem	17.561	78.328
+Gandikunta	17.863	78.907
+Gandimaisamma	17.575	78.424
+Gandipet	17.387	78.320
+Gandla Bavi	17.309	78.952
+Gandla Guda	17.040	78.664
+Gandlagudam	17.039	78.665
+Gandlamasnur	17.650	78.184
+Ganeshpally	17.804	78.750
+Gangadarpalli	17.672	78.632
+Gangadharpally	17.672	78.632
+Gangaipalle	17.786	78.417
+Gangamolla Thanda	17.114	78.855
+Ganganguda	17.071	78.028
+Gangannaguda	17.071	78.028
+Gangapur	17.763	78.738
+Gangapur	17.831	78.992
+Gangaram	17.155	78.439
+Gangaram	17.818	78.130
+Gangaram Thanda	17.158	78.430
+Gangaram Thanda	17.772	78.298
+Gangaram Thanda	17.833	78.136
+Gangasanpalli	17.569	78.922
+Gangastan	17.549	78.465
+Gangayapalli	17.787	78.417
+Gangeda	17.409	78.034
+Gangigudem	17.633	78.067
+Gangireddullawada	17.872	78.149
+Gangojipet	17.688	78.068
+Gangulur	17.690	78.054
+Gangyada	17.409	78.034
+Ganjiguda	17.633	78.067
+Gantapur	17.884	78.132
+Gantlavelli	17.001	78.240
+Ganya Thanda	17.804	78.305
+Gapiguda	17.197	78.146
+Garakunta	17.632	78.590
+Garka Thanda	17.090	78.843
+Gate Thanda	17.885	78.207
+Gattu Thota	17.899	78.957
+Gattuppal	17.071	78.919
+Gaudavalli	17.611	78.470
+Gaudcheria	17.638	78.149
+Gaudibhavi	17.434	78.975
+Gauliguda	17.427	78.324
+Gauliguda	17.852	78.493
+Gaulipura	17.345	78.489
+Gaulojiguda	17.758	78.437
+Gauraipalli	17.947	78.904
+Gauraram	17.774	78.653
+Gaurawaram	17.761	78.504
+Gaurelli	17.037	78.703
+Gauripalli	17.669	78.948
+Gavalpalle	17.987	78.376
+Gavalpalle Lt	17.986	78.364
+Gawaldoddi	17.429	78.326
+Ghanapur	17.268	78.064
+Ghandigudam	17.561	78.329
+Ghanpur	17.430	78.688
+Ghanpur	17.498	78.223
+Ghanpur	17.627	78.535
+Ghanpur	17.806	78.503
+Ghanpur	17.972	78.161
+Ghansimiaguda	17.224	78.349
+Ghanya Thanda	17.771	78.302
+Ghasmiyaguda	17.224	78.349
+Ghatkesar	17.451	78.684
+Ghatpalli	17.102	78.395
+Ghatpally	17.102	78.394
+Ghattupal	17.073	78.924
+Ghouse Nagar	17.476	78.967
+Ghouskunda	17.376	78.836
+Ghousnagar	17.477	78.967
+Ghulam Aligudem	17.387	78.618
+Giddangi	17.487	78.324
+Giraipalle	17.979	78.820
+Giraipalli	17.979	78.821
+Giripalli	17.870	78.629
+Giripally	17.871	78.629
+Girmapur	17.599	78.031
+Girmapur	17.634	78.455
+Girmapur	17.790	78.587
+Girmapuram	17.633	78.455
+Girmaspalli	17.599	78.031
+Gittonibai	17.329	78.894
+Godamkunta	17.491	78.648
+Godmakunta	17.754	78.975
+Godugupalle	17.952	78.540
+Godumakunta	17.476	78.654
+Godumakunta	17.754	78.975
+Gogulathanda	17.412	78.877
+Goikondakalan	17.196	78.398
+Gokaram	17.343	78.975
+Gokulnagar Thanda	17.825	78.379
+Golconda	17.387	78.406
+Golconda Fort	17.383	78.402
+Golcondakata	17.209	78.391
+Golegal	17.375	78.739
+Golla Gudem	17.977	78.029
+Gollagadda	17.753	78.459
+Gollaguda	17.055	78.211
+Gollaguda	17.387	78.168
+Gollaguda	17.417	78.030
+Gollaguda	17.587	78.914
+Gollagudem	17.087	78.885
+Gollagudem	17.192	78.945
+Gollagudem	17.597	78.086
+Gollagudem Thanda	17.602	78.138
+Gollakunta Tanda	17.049	78.252
+Gollapalle	17.512	78.036
+Gollapalle	17.793	78.300
+Gollapalle	17.968	78.522
+Gollapalli	17.237	78.399
+Gollapalli	17.511	78.037
+Gollapalli	17.792	78.299
+Gollapalli	17.804	78.818
+Gollapalli	17.845	78.425
+Gollapalli	17.924	78.588
+Gollapalli	17.967	78.522
+Gollapally	17.360	78.166
+Gollapally	17.804	78.818
+Gollapally	17.924	78.588
+Gollavani Kunta Thanda	17.782	78.245
+Golloni Banda	17.357	78.939
+Gollori Guda	17.187	78.095
+Golpalli	17.987	78.376
+Golur	17.179	78.354
+Gomaram	17.746	78.398
+Gomasipet	17.554	78.566
+Gondapur	17.688	78.787
+Gongulur	17.690	78.054
+Gongulur Thanda	17.694	78.051
+Gopalapuram	17.918	78.510
+Gopalpur	17.672	78.755
+Gopalpur	17.836	78.811
+Gopalpuram	17.672	78.754
+Gopalpuram	17.919	78.510
+Gopanpalle Tanda	17.447	78.305
+Gopanpalli	17.454	78.305
+Gopi Gadda	17.197	78.146
+Goplaram	17.402	78.220
+Goplaram	17.552	78.043
+Goplaram[Kurd]	17.552	78.043
+Gopulapuram	17.402	78.220
+Gopya Thanda	17.845	78.166
+Gorelli	17.375	78.671
+Gosai Guda	17.614	78.518
+Gosaiguda	17.615	78.518
+Goshamahal	17.381	78.469
+Gottelagadda Thanda	17.035	78.530
+Goudigudem	17.860	78.498
+Gouraram	17.774	78.653
+Gouse Konda	17.377	78.835
+Gouse Konda Thanda	17.377	78.850
+Gouthajiguda	17.758	78.437
+Gouthapur	17.886	78.132
+Govindapur	17.796	78.597
+Govindapuram	17.049	78.026
+Govindarajupalle	17.786	78.162
+Govindrajpalli	17.785	78.162
+Gowdicharla	17.638	78.149
+Gowlidoddi	17.429	78.326
+Gowrai Palle	17.667	78.947
+Gubbadfathepur	17.422	78.060
+Gubbadifatehpur	17.421	78.058
+Gubbadigutta Thanda	17.637	78.538
+Guddi Malkapur	17.206	78.896
+Guddi Malkapuram	17.207	78.895
+Guddonibai	17.334	78.899
+Gudem	17.809	78.081
+Gudemgadda	17.702	78.267
+Gudemgadda Thanda	17.693	78.510
+Gudemguda	17.702	78.267
+Gudimalkapur	17.388	78.437
+Gudur	17.096	78.500
+Gudur	17.206	78.276
+Gudur	17.492	78.824
+Guduru	17.782	78.368
+Gujgatiapalli	17.952	78.540
+Gujja	17.146	78.967
+Gullaguda	17.463	78.869
+Gullaguda	17.614	78.812
+Gulvagudam	17.229	78.421
+Gumadavelli	17.093	78.580
+Gumadavelli Tanda	17.082	78.572
+Gumardalla	17.683	78.368
+Gummadavalle	17.094	78.579
+Gummadidala	17.682	78.367
+Gunamgari Wada	17.354	78.830
+Gundal	17.251	78.157
+Gundala	17.251	78.157
+Gundannapalle	17.818	78.699
+Gundanpalli	17.819	78.699
+Gundareddipalle	17.865	78.509
+Gundareddipalli	17.856	78.495
+Gundeloguda	17.105	78.476
+Gundiguda	17.227	78.359
+Gundipalli	17.788	78.601
+Gundipet	17.385	78.321
+Gundla Machanur	17.648	78.182
+Gundla Pochampalli	17.568	78.479
+Gundlabai Gudem	17.232	78.970
+Gundlapalle	17.845	78.425
+Gundlapalli	17.576	78.945
+Gundram Palle	17.234	78.985
+Gundrampalli	17.234	78.986
+Gundureddipalli	17.864	78.509
+Gungal	17.108	78.676
+Gunrock Enclave	17.457	78.496
+Guntapalli	17.522	78.058
+Gunthapalle	17.522	78.058
+Gunthapally	17.281	78.704
+Guntipally	17.788	78.601
+Guntur	17.652	78.216
+Guntur Gudiselu	17.710	78.999
+Gunturwada	17.995	78.887
+Guramguda	17.295	78.566
+Gurampalli	17.065	78.003
+Gurannapet	17.880	78.856
+Gurija Thanda	17.805	78.301
+Gurjikunta	17.958	78.964
+Gurrala Dandi	17.415	78.852
+Gurraldandi	17.416	78.854
+Gurramguda	17.294	78.568
+Guruvannapeta	17.879	78.857
+Gurwannapeta	17.765	78.594
+Guttalgadda Tanda	17.035	78.530
+Guvvalegili	17.379	78.731
+Gyanapuram	17.599	78.451
+HITEC City	17.451	78.383
+HMT Quarters	17.505	78.443
+Habeebulla Guda	17.169	78.359
+Habibullaguda	17.169	78.359
+Habshiguda	17.409	78.540
+Habsiguda	17.415	78.543
+Habsiguda x Roads	17.419	78.542
+Hachya Thanda	17.758	78.239
+Hafiz Baba Nagar	17.327	78.491
+Haidar Sahibguda	17.367	78.392
+Haidarguda	17.836	78.466
+Haig Lines	17.529	78.525
+Haji Aliguda	17.405	78.662
+Haji Pally	17.058	78.183
+Hajipalli	17.057	78.183
+Hajipet	17.561	78.772
+Hakimet	17.908	78.412
+Hakimpet	17.401	78.417
+Hakimpet	17.548	78.536
+Haliya Thanda	17.413	78.871
+Hamidullahnagar	17.219	78.387
+Hanman Thanda	17.978	78.538
+Hanmanaik Thanda	17.752	78.042
+Hanmapur	17.537	78.851
+Hanmiya Thanda	17.202	78.219
+Hanumanlagudi	17.075	78.461
+Hanumannagar	17.626	78.139
+Hanumantapur	17.745	78.297
+Hardaspur	17.530	78.004
+Harichand Thanda	17.808	78.214
+Harichand Thanda	17.869	78.168
+Haridas Thanda	17.787	78.408
+Haridaspalli	17.525	78.603
+Haridaspur	17.529	78.004
+Harijan Colony	17.566	78.070
+Harijana Thanda	17.081	78.797
+Harijana Wada	17.148	78.974
+Harijanwada	17.107	78.372
+Harijanwada	17.798	78.771
+Hasanabad	17.529	78.882
+Hasanmeerpalli	17.885	78.682
+Hasanmohamadpalle	17.979	78.052
+Hashmatpur	17.126	78.726
+Hasmatpet	17.475	78.488
+Hasnabad	17.947	78.501
+Hastabalkancha	17.444	78.353
+Hastalpur	17.890	78.411
+Hastepur	17.335	78.021
+Hasthepur	17.335	78.021
+Hathgaon	17.348	78.506
+Hathnoora	17.739	78.169
+Hatnur	17.738	78.168
+Hawaiguda	17.839	78.755
+Hayatabad	17.224	78.199
+Hayathnagar	17.328	78.605
+Hayatnagar	17.328	78.606
+Helgapalli	17.900	78.358
+Hemavatinagar	17.455	78.421
+Himayat Nagar	17.404	78.483
+Himayat Sagar	17.308	78.355
+Himayath Nagar	17.343	78.308
+Himayath Sagar	17.342	78.362
+Himayatnagar	17.342	78.307
+Himayatnagar	17.402	78.489
+Himayatsagar	17.340	78.363
+Himayatsagar Colony	17.325	78.374
+Hoshyarpalle	17.611	78.692
+Hughes Town	17.411	78.505
+Hurabai	17.293	78.534
+Husain Sagar	17.422	78.474
+Husain Sawali Dargah	17.413	78.391
+Husainpur	17.367	78.093
+Hushiarpalli	17.611	78.693
+Hussain Gudem	17.307	78.992
+Hussain Pur	17.957	78.020
+Hussaini Alam	17.362	78.467
+Hussainpur	17.367	78.093
+Hussainpur	17.836	78.466
+Hutpalle	17.253	78.369
+Huzurgudem	17.417	78.648
+Hyderabad	17.361	78.474
+Hyderabad West	17.353	78.350
+Hyderguda	17.366	78.425
+Hyderguda	17.401	78.480
+Hyderpur	17.307	78.818
+Hydershakote	17.366	78.391
+Hythabad Thanda	17.215	78.189
+IS Sadan Jn	17.352	78.507
+Ibrahim Bagh	17.382	78.382
+Ibrahimabad	17.796	78.180
+Ibrahimbad	17.796	78.180
+Ibrahimbagh	17.381	78.381
+Ibrahimpalli	17.328	78.129
+Ibrahimpally	17.328	78.129
+Ibrahimpatan	17.196	78.651
+Ibrahimpatnam	17.195	78.651
+Ibrahimpur	17.690	78.873
+Idpl	17.481	78.452
+Idu Nala Thanda	17.139	78.825
+Idulapalli	17.128	78.202
+Idulnagalapalli	17.461	78.238
+Ikkareddiguda	17.259	78.103
+Ilapur	17.543	78.304
+Ilapur Tanda	17.543	78.322
+Ilgondaguda	17.137	78.121
+Imamguda	17.435	78.441
+Imamnagar	17.655	78.284
+Imampur	17.453	78.229
+Imampur	17.794	78.481
+Immanagar	17.655	78.283
+Immapur	17.795	78.482
+Inamguda	17.304	78.703
+Inamnagar	17.843	78.531
+Inamsheri	17.185	78.309
+Inayatkhanguda	17.044	78.214
+Indarkan	17.524	78.149
+Inderguda	17.253	78.380
+Indira Park Jn	17.411	78.485
+Indiramma Colony	17.240	78.850
+Indirangar	17.106	78.667
+Indrakaran	17.524	78.149
+Indral	17.389	78.874
+Indrasham	17.567	78.261
+Indresham	17.567	78.263
+Indriyala	17.388	78.874
+Indupiriyal	17.925	78.563
+Indurparial	17.925	78.563
+Indurti	17.005	78.905
+Injapur	17.299	78.585
+Inmulnarva	17.084	78.300
+Inol	17.583	78.247
+Inole	17.583	78.247
+Ippalagadda Thanda	17.600	78.167
+Ippalaguda	17.783	78.707
+Ippalguda	17.782	78.706
+Iqbal Minar Jn	17.407	78.468
+Iranagaram	17.873	78.610
+Irannaguderm	17.661	78.351
+Irannapet	17.373	78.229
+Iredupalli	17.709	78.439
+Irigipalle	17.633	78.047
+Irranapet	17.870	78.991
+Irrigutta Tanda	17.429	78.230
+Islampur	17.873	78.482
+Ismail Khan Guda	17.462	78.641
+Ismail Khanpet	17.627	78.158
+Ismailguda	17.462	78.641
+Ismailkhanpet	17.627	78.158
+Ismailshapur	17.198	78.717
+Isnapur	17.544	78.198
+Isnapuram	17.542	78.199
+Istraopet	17.876	78.323
+Itikyal	17.765	78.775
+Itkapalli	17.799	78.995
+Itkial	17.765	78.775
+Ittigola	17.781	78.024
+Iynapur	17.906	78.877
+Izzatnagar	17.468	78.377
+Jabarguda	17.148	78.584
+Jabarguda Tanda	17.043	78.501
+Jabbapur	17.816	78.617
+Jabbar Guda	17.148	78.584
+Jafarguda	17.296	78.716
+Jafferguda	17.302	78.718
+Jagadgirigutta	17.502	78.426
+Jagampet	17.827	78.153
+Jagamvarigudem	17.354	78.754
+Jagatpalli	17.358	78.766
+Jagatth Palle	17.358	78.765
+Jagdeopur	17.769	78.809
+Jagdevpur	17.769	78.808
+Jaggamguda	17.625	78.625
+Jaggampet	17.827	78.154
+Jaggampet Thanda	17.842	78.155
+Jagiguda Tanda	17.089	78.325
+Jagoniguda	17.144	78.263
+Jagya Thanda	17.778	78.401
+Jagya Thanda	17.825	78.374
+Jahannuma	17.341	78.463
+Jahanuma	17.343	78.461
+Jahurabad	17.862	78.509
+Jai Kesaram	17.313	78.969
+Jain Mandir	17.435	78.496
+Jaipur Siwaram	17.754	78.475
+Jairam Thanda	17.751	78.230
+Jairam Thanda	17.867	78.175
+Jaitaram	17.071	78.442
+Jaithra Thanda	17.982	78.537
+Jaji Thanda	17.849	78.263
+Jajonibavi	17.255	78.721
+Jakkupalle	17.769	78.215
+Jala	17.775	78.914
+Jala	17.848	78.947
+Jala Guda	17.273	78.145
+Jalal Pahad	17.326	78.453
+Jalal Pur	17.332	78.801
+Jalalmiapally	17.076	78.708
+Jalalmiyapalli	17.075	78.709
+Jalalpur	17.332	78.804
+Jalalpur	17.598	78.716
+Jalapally	17.284	78.450
+Jaligaon	17.872	78.658
+Jaligutta Thanda	17.526	78.000
+Jalu Kalwa	17.337	78.990
+Jam Palle	17.406	78.881
+Jama Masjid	17.367	78.510
+Jamilapet	17.494	78.726
+Jamirdan Gudi	17.316	78.831
+Jammapur	17.551	78.962
+Jampalli	17.407	78.881
+Janakampet	17.576	78.301
+Jandaguda	17.091	78.354
+Jandupalli	17.758	78.474
+Jangaiah Nagar	17.303	78.061
+Jangam	17.112	78.899
+Jangamguda	17.625	78.625
+Jangammet	17.335	78.472
+Jangampalli	17.612	78.874
+Jangampet	17.629	78.353
+Jangamreddypally	17.871	78.846
+Jangaon	17.112	78.899
+Jangaon	17.598	78.875
+Jangareddipalli	17.871	78.846
+Jangayyanagar	17.296	78.054
+Jangoniguda	17.144	78.263
+Jangrai	17.957	78.380
+Jangrai Lt	17.959	78.366
+Jankampet	17.576	78.302
+Jannaiguda	17.198	78.509
+Janwada	17.402	78.260
+Japal	17.120	78.719
+Jawahar Nagar	17.408	78.493
+Jawahar Nagar	17.510	78.559
+Jawaharnagar	17.510	78.566
+Jayapalli	17.506	78.735
+Jeedimetla Village	17.510	78.479
+Jeedipalle	17.743	78.472
+Jeevanguda	17.326	78.316
+Jeevula Thanda	17.977	78.507
+Jegya Thanda	17.786	78.291
+Jegya Thanda	17.849	78.269
+Jhandapalle	17.865	78.448
+Jialla	17.857	78.928
+Jiblak Palle	17.316	78.865
+Jidimatala	17.427	78.645
+Jidimetla	17.509	78.475
+Jidpalli	17.743	78.471
+Jiladiguda	17.332	78.526
+Jilledu Chelka	17.248	78.948
+Jillelaguda	17.332	78.525
+Jinapalli	17.504	78.796
+Jinnaram	17.632	78.332
+Jinnawaram	17.632	78.333
+Jiyakeswaram	17.313	78.968
+Jlalpur Thanda	17.944	78.256
+Jogammaguda	17.012	78.180
+Jogipet	17.837	78.073
+Joikal	17.510	78.107
+Jolur	17.387	78.785
+Jothinagar	17.260	78.846
+Jubilee Hills	17.431	78.410
+Jukal	17.226	78.304
+Julkal	17.511	78.108
+Julur	17.387	78.786
+Junawada	17.402	78.259
+KPHB Colony	17.492	78.397
+Kacharam	17.245	78.301
+Kacharam	17.654	78.991
+Kacheguda	17.390	78.498
+Kachhireddiguda	17.395	78.100
+Kachiguda	17.390	78.496
+Kachireddy Guda	17.395	78.100
+Kachwani Singaram	17.388	78.630
+Kadapagani Thanda	17.103	78.866
+Kadavergu	17.909	78.939
+Kadergu	17.909	78.939
+Kadilabadi Thanda	17.158	78.788
+Kadilbhavi	17.158	78.788
+Kadirabad	17.223	78.595
+Kadkandla	17.865	78.761
+Kadmoor	17.221	78.033
+Kadmur	17.221	78.033
+Kagajguda	17.777	78.611
+Kagajiguda	17.781	78.369
+Kagazgutta	17.132	78.690
+Kagazmaddur	17.693	78.282
+Kairenipalli	17.958	78.498
+Kaisaram	17.522	78.962
+Kaisaram	17.635	78.655
+Kaisaram	17.653	78.990
+Kaithaiapur	17.467	78.400
+Kajaguda	17.401	78.375
+Kajikalli	17.385	78.410
+Kakaguda	17.459	78.505
+Kakalagutta Thanda	17.430	78.232
+Kakarguda	17.460	78.503
+Kakloor	17.106	78.161
+Kakulagadda	17.897	78.832
+Kakulur	17.106	78.161
+Kalabgoor	17.644	78.065
+Kalabgur	17.640	78.112
+Kalabgur	17.646	78.066
+Kalan	17.311	78.550
+Kalanucheru Tanda	17.112	78.383
+Kalgur	17.957	78.708
+Kaliram Thanda	17.827	78.366
+Kalivanul	17.546	78.099
+Kallakal	17.713	78.480
+Kallemcheruvu Thanda	17.112	78.383
+Kallemolla Bai	17.356	78.949
+Kalvakol	17.126	78.362
+Kalvakole	17.126	78.362
+Kalvakuntla	17.076	78.987
+Kalvapalli	17.696	78.939
+Kalvemula	17.546	78.098
+Kalwakindi Gudem	17.275	78.692
+Kalwapalle	17.694	78.942
+Kamalabad	17.709	78.648
+Kamalanagar	17.392	78.866
+Kamalapuri Colony	17.426	78.428
+Kamatamgudam	17.672	78.982
+Kamatipura	17.355	78.460
+Kambamena Tanda	17.162	78.383
+Kamma Basthi	17.166	78.319
+Kammadanam	17.024	78.228
+Kammadhanam	17.024	78.229
+Kammaguda	17.172	78.283
+Kammagudam	17.059	78.970
+Kammagudem	17.144	78.967
+Kammagudem	17.535	78.982
+Kammeta	17.377	78.163
+Kamsanpalli	17.008	78.118
+Kanaiguda	17.487	78.496
+Kanakamamidi	17.306	78.247
+Kanchamoniguda	17.285	78.242
+Kanchan Bagh	17.340	78.510
+Kanchanpalle	17.902	78.254
+Kanchanpalli	17.444	78.997
+Kanchanpalli	17.902	78.253
+Kanchanpally	17.445	78.997
+Kancharlaguda	17.484	78.190
+Kanchiguda	17.333	78.732
+Kandawada	17.276	78.178
+Kandi	17.581	78.108
+Kandi Thanda	17.567	78.122
+Kandiguda	17.494	78.547
+Kandireddiguda	17.617	78.188
+Kandivanam	17.063	78.106
+Kandlakoyya	17.596	78.485
+Kandlakunta Thanda	17.394	78.900
+Kandlapalle	17.291	78.022
+Kandukur	17.064	78.489
+Kandukur	17.600	78.986
+Kandukur Cross Road	17.072	78.475
+Kangod	17.948	78.279
+Kanjerla Buzurg	17.597	78.239
+Kanjerla Khurd	17.607	78.243
+Kanjerla Laxmi Narayan Yadav Park	17.450	78.441
+Kankal	17.201	78.008
+Kankamamidi	17.305	78.248
+Kankanal Gudem	17.165	78.894
+Kanmukal	17.336	78.849
+Kannai	17.817	78.955
+Kannareddipalli	17.749	78.882
+Kannavaram	17.878	78.193
+Kantamgudem	17.671	78.982
+Kantanpalli	17.859	78.425
+Kanukunta	17.699	78.418
+Kanwaram	17.877	78.194
+Kapaphad	17.143	78.617
+Kappapahad	17.143	78.617
+Kapra	17.485	78.561
+Kapugudem	17.478	78.929
+Karadnur	17.514	78.233
+Karanguda	17.339	78.534
+Kardanur	17.514	78.233
+Karimguda	17.476	78.655
+Karimguda	17.812	78.471
+Karimnagar	17.977	78.504
+Karjarla Khurd	17.629	78.246
+Karkapatla	17.682	78.730
+Karmanghat	17.341	78.533
+Karnal Palle	17.956	78.497
+Karnam Guda	17.177	78.620
+Karnamgudam	17.177	78.621
+Karukapatla	17.682	78.729
+Karvan	17.369	78.450
+Kasal	17.711	78.173
+Kasanpalle	17.914	78.531
+Kasanpalli	17.914	78.531
+Kasaram	17.245	78.301
+Kasaram	17.505	78.168
+Kasaram	17.859	78.703
+Kasareddipalli	17.512	78.275
+Kasareddipalli	17.699	78.780
+Kashaguda	17.914	78.584
+Kashinagar	17.918	78.794
+Kashireddipally	17.700	78.779
+Kasholla Colony	17.240	78.848
+Kasimbayulu	17.287	78.297
+Kasimbouli	17.287	78.297
+Kasipur	17.556	78.113
+Kasiram Thanda	17.891	78.147
+Katedan	17.303	78.440
+Katedhan	17.332	78.428
+Katikapalli	17.093	78.517
+Katikapally	17.093	78.517
+Katrev	17.208	78.959
+Kattamaisamma Junction	17.413	78.478
+Kattenka Gudem	17.663	78.352
+Kaudpalli	17.900	78.207
+Kaukuntla	17.353	78.036
+Kaulampet	17.578	78.142
+Kauripalli	17.998	78.366
+Kavadiguda	17.423	78.492
+Kavalonibavi Thanda	17.143	78.423
+Kaveliguda	17.248	78.257
+Kavkur	17.525	78.535
+Kavvaguda	17.277	78.339
+Kawadipally	17.336	78.698
+Kawaguda	17.277	78.339
+Kawarpalli	17.335	78.696
+Kawilguda	17.248	78.257
+Kaziguda	17.037	78.181
+Kazipalli	17.570	78.348
+Kazipet	17.576	78.733
+Kazipet	17.818	78.274
+Kazipur	17.557	78.112
+Keesara	17.525	78.667
+Keesaragutta	17.530	78.689
+Kelothu Thanda	17.086	78.843
+Kesaram	17.133	78.174
+Kesaram	17.312	78.160
+Kesaram	17.523	78.962
+Kesavapur	17.588	78.689
+Kesavaram	17.635	78.655
+Kesawapur	17.588	78.690
+Keshavgiri	17.323	78.481
+Keshavguda	17.168	78.119
+Keswapur	17.839	78.934
+Kethireddypally	17.274	78.224
+Ketreddipalli	17.274	78.224
+Kewadigudem	17.252	78.846
+Khagazghat	17.129	78.690
+Khairatabad	17.412	78.462
+Khairatapur	17.276	78.832
+Khairathpur	17.276	78.832
+Khajaguda	17.417	78.366
+Khajiguda	17.089	78.325
+Khanamet	17.465	78.377
+Khanapur	17.172	78.651
+Khanapur	17.284	78.064
+Khanapur	17.401	78.300
+Khandlapalli	17.292	78.023
+Khandwada	17.276	78.178
+Khaprai Palle	17.396	78.806
+Khapraipalli	17.397	78.806
+Khaslabad	17.030	78.017
+Khazipet	17.818	78.272
+Khazipet Thanda	17.813	78.285
+Khilwat	17.356	78.468
+Khudabaksh Palle	17.031	78.839
+Kichanapalle	17.878	78.041
+Kilaskhandarga	17.332	78.372
+King Koti	17.394	78.482
+Kisara	17.523	78.668
+Kishan Bagh	17.358	78.445
+Kishora Gutta	17.528	78.689
+Kishtaipalli	17.592	78.358
+Kishtapur	17.303	78.048
+Kishtapur	17.630	78.506
+Kishtapur	17.796	78.741
+Kishtapur	17.842	78.509
+Kishtapur	17.872	78.813
+Kishtapur	17.969	78.720
+Kishtareddipalli	17.841	78.325
+Kishtasagar	17.913	78.645
+Kisinatpuram	17.336	78.367
+Kismatpur	17.335	78.393
+Kistaiahgudem	17.604	78.057
+Kistampet	17.935	78.928
+Kistampeta	17.935	78.928
+Kistapalle	17.592	78.358
+Kistappa Vagu	17.465	78.441
+Kistapur	17.304	78.049
+Kistapur	17.629	78.506
+Kistapur	17.844	78.509
+Kistaregadi Thanda	17.817	78.253
+Kistoguda	17.604	78.057
+Kocheru Thanda	17.863	78.204
+Kodakanchi	17.601	78.302
+Kodakondla	17.865	78.761
+Kodandaramunipalle	17.831	78.706
+Kodapak	17.682	78.265
+Kodapyaku	17.682	78.264
+Kodekal	17.804	78.006
+Kodicherla	17.093	78.333
+Kodpak	17.980	78.138
+Kodur	17.709	78.021
+Kodur Thanda	17.709	78.018
+Koh E Tur	17.330	78.467
+Koheda	17.283	78.636
+Kojja Guda	17.428	78.150
+Kojjagudam	17.428	78.150
+Kokapet	17.395	78.337
+Kokkonda	17.722	78.542
+Kokunda	17.722	78.542
+Kokya Thanda	17.762	78.239
+Kolan Guda	17.105	78.591
+Kolanwani	17.900	78.370
+Kolapadka	17.080	78.367
+Kolbavuladoddi	17.268	78.294
+Kolbowidoddi	17.268	78.294
+Kolgur	17.957	78.708
+Kollapadkal	17.081	78.366
+Kollur	17.444	78.252
+Kollur Tanda	17.436	78.240
+Kolthur	17.658	78.638
+Koltur	17.658	78.638
+Koltur	17.716	78.524
+Komaipalli	17.911	78.566
+Komara Banda	17.199	78.089
+Komarweli	17.936	78.892
+Komathanda	17.836	78.636
+Komati Banda	17.839	78.638
+Komatkunta	17.458	78.977
+Komatkunta Thanda	17.921	78.178
+Komerbanda	17.199	78.089
+Kompalli	17.545	78.488
+Komtikunta	17.643	78.871
+Komuravelli	17.928	78.897
+Konaipalle	17.009	78.387
+Konaipalle	17.763	78.494
+Konaipalle	17.884	78.548
+Konaipalle	17.930	78.794
+Konaipalli	17.883	78.548
+Konaipalli	17.930	78.794
+Konalagudam	17.105	78.591
+Konampet	17.669	78.228
+Konapalli	17.009	78.387
+Konapur	17.484	78.013
+Konapur	17.696	78.860
+Konapur	17.831	78.736
+Konapur	17.946	78.078
+Konapur	17.957	78.575
+Konayapalli	17.763	78.494
+Konayepalli	17.686	78.460
+Kondaipalle	17.784	78.653
+Kondaipalli	17.920	78.865
+Kondakal	17.461	78.199
+Kondamadlu	17.489	78.770
+Kondannaguda	17.051	78.274
+Kondapaka	17.974	78.859
+Kondapur	17.055	78.990
+Kondapur	17.459	78.373
+Kondapur	17.466	78.342
+Kondapur	17.468	78.691
+Kondapur	17.559	78.010
+Kondapur	17.688	78.787
+Kondapur	17.696	78.860
+Kondapur	17.711	78.295
+Kondapur	17.729	78.511
+Kondapur	17.787	78.847
+Kondapuram	17.468	78.691
+Kondareddipalle	17.768	78.036
+Kondareddipalle Thanda	17.767	78.030
+Kondareddy Guda	17.617	78.188
+Kondaruchervu	17.759	78.873
+Kondoni Bai	17.361	78.930
+Kondonibhawi	17.017	78.036
+Kondurg	17.097	78.037
+Kongaguda	17.046	78.302
+Kongara	17.214	78.512
+Kongarkala	17.199	78.551
+Kongode	17.949	78.279
+Koniyal	17.767	78.133
+Konthanpalle	17.859	78.425
+Konur	17.533	78.973
+Konyala	17.767	78.134
+Koplapalli	17.894	78.429
+Koppulapalle	17.893	78.429
+Kopula Thanda	17.077	78.880
+Korampalle	17.952	78.061
+Korampalli	17.951	78.061
+Koremallu	17.401	78.670
+Koriakunta	17.597	78.335
+Korla Kunta	17.597	78.335
+Korpak	17.980	78.140
+Korpol	17.714	78.119
+Korpole	17.714	78.119
+Korra Thanda	17.074	78.876
+Korra Thanda	17.880	78.182
+Korremula	17.405	78.669
+Korroni Thanda	17.060	78.792
+Korwaram	17.773	78.928
+Kotala	17.275	78.155
+Kotala	17.915	78.234
+Kotapeta	17.373	78.543
+Kotha Dommata	17.979	78.978
+Kotha Peta	17.264	78.936
+Kotha Thanda	17.411	78.866
+Kothabhaviguda	17.301	78.737
+Kothaguda	17.071	78.465
+Kothaguda	17.300	78.737
+Kothaguda	17.459	78.364
+Kothagudem	17.136	78.899
+Kothagudem	17.654	78.259
+Kothakapu Colony	17.178	78.236
+Kothala	17.542	78.098
+Kothala	17.814	78.392
+Kothapalle	17.375	78.119
+Kothapalle	17.735	78.356
+Kothapalle	17.920	78.629
+Kothapalli	17.930	78.334
+Kothapally	17.849	78.165
+Kothapally	17.930	78.335
+Kothapally	17.949	78.053
+Kothapet	17.822	78.330
+Kothapeta Thanda	17.824	78.308
+Kothavalya Thanda	17.977	78.533
+Kothlapur	17.570	78.073
+Kothulapuram	17.194	78.913
+Kothularam	17.137	78.989
+Kothur	17.092	78.468
+Kothur	17.149	78.289
+Kothuru	17.715	78.524
+Kothwalguda	17.289	78.366
+Koti	17.385	78.484
+Kotlapur	17.196	78.914
+Kotlapur	17.504	78.460
+Kotlapur	17.568	78.072
+Kotlapuram	17.378	78.641
+Kotlaram	17.138	78.991
+Kotta Agiryal	17.022	78.056
+Kottaguda	17.136	78.899
+Kottaguda	17.229	78.395
+Kottaguda	17.422	78.092
+Kottaguda	17.655	78.259
+Kottakapubasti	17.124	78.347
+Kottal	17.689	78.702
+Kottal	17.819	78.082
+Kottal	17.919	78.246
+Kottapalli	17.375	78.119
+Kottapeta	17.306	78.491
+Kottapeta	17.820	78.330
+Kottur	17.092	78.469
+Kotur	17.148	78.287
+Kotur Tanda	17.133	78.285
+Kotwalcheruvu Thanda	17.127	78.414
+Kotwalguda	17.289	78.366
+Kotwalucheruvu Tanda	17.127	78.414
+Kotyala	17.689	78.702
+Koulampet	17.578	78.142
+Kowdipalle	17.901	78.206
+Kowkuntla	17.353	78.036
+Koyagudem Thanda	17.597	78.150
+Koyalagudem	17.252	78.845
+Krishnareddipet	17.549	78.297
+Krishnasagar	17.913	78.645
+Krishtareddipet	17.550	78.296
+Ksheerasagar	17.687	78.637
+Kucharam	17.730	78.468
+Kucharam Thanda	17.732	78.467
+Kudacharla Tanda	17.073	78.316
+Kudasapalli	17.031	78.842
+Kukatpalle	17.910	78.156
+Kukatpalli	17.910	78.156
+Kukatpally	17.493	78.405
+Kuknoor	17.920	78.323
+Kuknoorpally	17.891	78.796
+Kuknur	17.920	78.323
+Kuknurpalli	17.892	78.796
+Kulabgoor	17.640	78.113
+Kulcharam	17.955	78.198
+Kulsaram	17.956	78.198
+Kultagiri Cheruvu	17.572	78.041
+Kumarwadi	17.346	78.496
+Kumbarchalka	17.446	78.338
+Kummaraguda	17.516	78.983
+Kummaraguda	17.638	78.987
+Kummarguda	17.159	78.150
+Kummari Gudem	17.639	78.987
+Kummarigadda	17.654	78.424
+Kummariguda	17.034	78.098
+Kummariguda	17.160	78.150
+Kummariguda	17.171	78.283
+Kummarigudem	17.515	78.984
+Kummarikunta	17.149	78.976
+Kummera	17.339	78.180
+Kundanguda	17.051	78.274
+Kundapak	17.973	78.859
+Kundapur	17.710	78.296
+Kundapur	17.988	78.346
+Kunoor	17.533	78.972
+Kuntanpalli	17.499	78.639
+Kuntlaguda	17.316	78.938
+Kuntlagudem	17.314	78.937
+Kuntloor	17.341	78.628
+Kuntur	17.343	78.625
+Kupparchandguda	17.077	78.419
+Kuraguda	17.098	78.153
+Kurmaguda	17.539	78.842
+Kurmagudem	17.294	78.962
+Kurmalguda	17.266	78.519
+Kurmidda	17.033	78.575
+Kurraram	17.772	78.929
+Kurumidda	17.033	78.574
+Kurvagudam	17.098	78.153
+Kurvalguda	17.267	78.519
+Kusang	17.898	78.037
+Kusangi	17.899	78.038
+Kusatguda	17.271	78.525
+Kushaiguda	17.483	78.573
+Kushan Gadda Thanda	17.845	78.254
+Kushigudem	17.481	78.587
+Kutb-ud-dinguda	17.362	78.239
+Kuttaguda	17.071	78.465
+Kuttapalli	17.736	78.356
+Kuttapalli	17.750	78.775
+Kuttapalli	17.920	78.629
+Kutubshahpet	17.570	78.051
+Kutubshapet	17.570	78.051
+Kyasaram	17.505	78.167
+LB Nagar	17.350	78.551
+Lacha Naik Thanda	17.053	78.517
+Lachammagudem	17.067	78.896
+Lachampeta	17.140	78.014
+Lachhampalli	17.825	78.686
+Lachhireddiguda	17.397	78.097
+Lachhireddiguda	17.730	78.396
+Lachhmaguda	17.252	78.178
+Lachhmaguda	17.430	78.811
+Lachhmapalli	17.717	78.599
+Lachhmapat	17.140	78.014
+Lachhmapur	17.663	78.701
+Lachhmapur	17.984	78.712
+Lachiram Thanda	17.759	78.290
+Lachireddy Guda	17.397	78.097
+Lachmagudam	17.068	78.899
+Lakdaram	17.584	78.199
+Lakdi-ka-pul	17.405	78.460
+Lake Lines	17.515	78.534
+Lakhadaram	17.911	78.835
+Lakkaram	17.267	78.881
+Lakshamapuram	17.738	78.328
+Lakshmakkapalle	17.721	78.607
+Lakshmapur	17.663	78.702
+Lakshmaraoguda	17.222	78.114
+Lakshmiguda	17.306	78.450
+Lakshminarasimhaswamy Temple	17.736	78.427
+Lakshmipatiguda	17.619	78.332
+Lakshmireddigudam	17.475	78.062
+Lakshmisagar	17.757	78.042
+Lal Bahadur Nagar	17.348	78.558
+Lal Bazar	17.479	78.512
+Lal Darwaza	17.348	78.480
+Lal Sahebguda	17.539	78.410
+Lal Singh Thanda	17.326	78.003
+Lalaguda	17.438	78.541
+Lalanguda	17.500	78.664
+Lalapet	17.155	78.018
+Lalgadi Malakpet	17.633	78.608
+Lalsing Thanda	17.755	78.028
+Lalu Thanda	17.777	78.293
+Lalya Thanda	17.903	78.508
+Lamanoni Vagu	17.232	78.837
+Lambadi Colony	17.204	78.341
+Lambadi Thanda	17.035	78.704
+Lambadi Thanda	17.441	78.192
+Lambadi Thanda	17.481	78.231
+Lambadi Thanda	17.789	78.193
+Lambadi Thanda	17.862	78.406
+Lambadi Thanda	17.877	78.316
+Lambadi Thanda	17.901	78.526
+Lambadi Thanda	17.918	78.492
+Lambadi Thanda	17.985	78.358
+Lambadigudem	17.755	78.886
+Lambaditanda	17.781	78.183
+Langar Hauz	17.378	78.422
+Lankardipalli	17.935	78.479
+Lashkarguda	17.296	78.691
+Laskerguda	17.298	78.691
+Latchireddigudem	17.730	78.396
+Laxman Thanda	17.991	78.086
+Laxmaraoguda	17.222	78.114
+Laxmareddyguda	17.475	78.061
+Laxmi Palle	17.990	78.055
+Laxmidevi Guda	17.430	78.811
+Laxmiguda	17.252	78.178
+Laxminagar	17.571	78.113
+Laxmipathi Gudem	17.619	78.331
+Lemur	17.142	78.517
+Liberty Jn	17.407	78.477
+Liingaipalli	17.938	78.558
+Lillipur	17.107	78.364
+Lingainpalli	17.918	78.265
+Lingaipalli	17.996	78.598
+Lingamaniguda	17.132	78.946
+Lingammaguda	17.034	78.226
+Lingampalle	17.181	78.706
+Lingampalle	17.691	78.138
+Lingampalle	17.941	78.550
+Lingampalli	17.181	78.706
+Lingampalli	17.426	78.022
+Lingampalli	17.487	78.317
+Lingampalli	17.692	78.139
+Lingampalli	17.828	78.926
+Lingampally	17.488	78.316
+Lingampally	17.919	78.255
+Lingamvarigudem	17.132	78.946
+Lingapur	17.429	78.675
+Lingapur	17.638	78.688
+Lingapur	17.670	78.455
+Lingapur	17.782	78.299
+Lingapur	17.794	78.143
+Lingapur	17.986	78.660
+Lingapuram	17.412	78.670
+Lingapuram	17.782	78.299
+Lingarajapally	17.353	78.992
+Lingarajpalle	17.996	78.598
+Lingarajupalli	17.353	78.994
+Lingaraoguda	17.876	78.141
+Lingareddiguda	17.091	78.224
+Lingareddiguda	17.093	78.103
+Lingareddiguda	17.190	78.194
+Lingareddiguda	17.270	78.914
+Lingareddigudem	17.271	78.913
+Lingareddipalle	17.902	78.644
+Lingareddipalli	17.767	78.794
+Lingareddipalli	17.808	78.463
+Lingareddipalli	17.902	78.644
+Lingareddipet	17.808	78.463
+Lingareddyguda	17.093	78.103
+Lingareddyguda	17.191	78.194
+Lingareddypalli	17.767	78.794
+Lingoji Guda	17.260	78.934
+Lingojiguda	17.260	78.935
+Lingojiguda	17.816	78.315
+Lingojipalli	17.816	78.315
+Local	17.516	78.299
+Lodhkunta	17.493	78.515
+Lokya Thanda	17.974	78.507
+Loyapalli	17.041	78.832
+Loyapally	17.041	78.832
+Luthnagar	17.110	78.037
+Machaia Vagu	17.499	78.634
+Machanpalle	17.892	78.547
+Machanpalli	17.205	78.167
+Machanpalli	17.567	78.780
+Machanpally Thanda	17.204	78.168
+Macherla	17.691	78.221
+Madalakunta Thanda	17.001	78.438
+Madanpalle	17.201	78.320
+Madanpalli	17.197	78.321
+Madapur	17.710	78.260
+Madara	17.471	78.610
+Maddivani Gudem	17.357	78.803
+Maddivolagudem	17.406	78.920
+Maddur	17.211	78.229
+Madhappaguda	17.285	78.709
+Madhapur	17.129	78.581
+Madhapur	17.441	78.392
+Madhapur	17.631	78.772
+Madhapur	17.889	78.768
+Madhapuram	17.129	78.582
+Madharam	17.413	78.751
+Madharam	17.430	78.909
+Madharam	17.586	78.312
+Madharam	17.804	78.576
+Madhura	17.765	78.151
+Madhwaram	17.586	78.312
+Madhwaram	17.803	78.576
+Madikattu	17.389	78.061
+Madinagud	17.492	78.345
+Madinaguda	17.492	78.342
+Madinipur	17.908	78.804
+Madireddioal	17.453	78.002
+Madireddipalle	17.453	78.003
+Madlakunta Tanda	17.001	78.438
+Maduchantapalli	17.650	78.688
+Madur	17.694	78.281
+Madurakanakunta	17.492	78.330
+Magutaguda	17.214	78.281
+Mahadeopur	17.100	78.069
+Mahadeopur	17.489	78.754
+Mahadevpoor	17.100	78.069
+Mahakali Temple	17.437	78.483
+Mahalneknapur	17.385	78.370
+Mahamdapur	17.382	78.983
+Mahammad Nagar	17.059	78.486
+Mahammedabad	17.181	78.889
+Maharajpet	17.407	78.225
+Mahatmagandhi Colony	17.106	78.671
+Mahbub Mint	17.377	78.505
+Maheshwaram	17.135	78.434
+Maheshwaram	17.563	78.374
+Mahidpur Lines	17.521	78.533
+Mahtabkhanguda	17.467	78.037
+Mahulva	17.386	78.373
+Maidan	17.365	78.487
+Maiiaram	17.802	78.629
+Mailaram	17.231	78.760
+Mailaram	17.501	78.124
+Mailaram	17.527	78.191
+Mailaram	17.545	78.800
+Mailaram	17.695	78.508
+Mailardevpalli	17.319	78.450
+Mailardevpally	17.320	78.446
+Mailawaram	17.067	78.574
+Maisama	17.655	78.850
+Maisamma Gutta	17.437	78.684
+Maisamma Vagu	17.541	78.238
+Maisammaguda	17.562	78.456
+Maisaram	17.134	78.435
+Maisaram	17.558	78.363
+Maisireddipalli	17.697	78.452
+Majeed Mamidipalle	17.148	78.201
+Majipalle	17.821	78.582
+Majlagudem	17.674	78.272
+Makarajpet	17.950	78.520
+Makdumpalli	17.521	78.820
+Makhdumbhavi	17.273	78.838
+Makhdumpalli	17.458	78.870
+Makhdumpur	17.805	78.409
+Makkarajpet	17.951	78.521
+Makta	17.398	78.379
+Maktadarwazabasti	17.382	78.408
+Maktaguda	17.228	78.086
+Maktamahbubpet	17.516	78.351
+Maktapalli	17.810	78.586
+Maktha	17.405	78.662
+Maktha Anantharam	17.393	78.740
+Maktha Guda	17.228	78.086
+Maktha(Chandakhan)	17.794	78.639
+Makthaalloor	17.548	78.081
+Makthaguda	17.214	78.281
+Mala Guda	17.068	78.586
+Malagudam	17.068	78.586
+Malagudur	17.084	78.502
+Malaguduru	17.084	78.502
+Malakpet	17.374	78.500
+Malaneddiguda	17.164	78.956
+Malapally	17.813	78.586
+Malelkatta	17.071	78.154
+Malesunpalli	17.965	78.596
+Malial	17.576	78.751
+Malik Baodi	17.816	78.655
+Malipuram	17.704	78.678
+Malkajgiri	17.451	78.537
+Malkapet	17.632	78.608
+Malkapur	17.236	78.027
+Malkapur	17.275	78.797
+Malkapur	17.324	78.173
+Malkapur	17.581	78.056
+Malkapur	17.649	78.805
+Malkapur	17.686	78.202
+Malkapur	17.869	78.542
+Malkaram	17.252	78.277
+Malkaram	17.533	78.586
+Malkeshguda	17.015	78.657
+Malkiz Gudem	17.015	78.656
+Mallagudem	17.778	78.877
+Mallampet	17.557	78.363
+Mallanna Gutta	17.326	78.293
+Mallapalli	17.554	78.054
+Mallapur	17.185	78.271
+Mallapur	17.291	78.497
+Mallapur	17.445	78.572
+Mallapur	17.632	78.910
+Mallareddigudem	17.162	78.954
+Mallareddy Guda	17.188	78.129
+Mallareddypally	17.776	78.601
+Mallepalle	17.555	78.053
+Mallepally	17.392	78.455
+Mallepally	17.828	78.408
+Malleshampally	17.965	78.596
+Mallikarjuna Colony	17.554	78.164
+Mallikarjuna colony	17.552	78.215
+Mallikarjunaswamy Temple	17.518	78.308
+Mallupalle Thanda	17.834	78.402
+Mallupalli	17.975	78.391
+Malparti	17.752	78.294
+Malreddiguda	17.188	78.129
+Malreddiguda	17.285	78.147
+Malreddy Guda	17.285	78.147
+Malsetiguda	17.224	78.619
+Malya Thanda	17.776	78.397
+Mamadpalli	17.246	78.049
+Mambapur	17.689	78.353
+Mamdala	17.744	78.696
+Mamdepalli	17.591	78.136
+Mamidipalle	17.155	78.185
+Mamidipalle	17.591	78.136
+Mamidipalli	17.155	78.186
+Mamidipally	17.249	78.451
+Mamidlagudem	17.416	78.849
+Mamidpalli	17.252	78.452
+Mamrajguda	17.231	78.525
+Mananthaipally Thanda	17.906	78.108
+Manapalli	17.885	78.283
+Manchal	17.162	78.720
+Manchalaguda	17.393	78.121
+Manchampad	17.159	78.205
+Mancherla Guda	17.393	78.121
+Manchirevula	17.377	78.354
+Manda Guda	17.203	78.720
+Mandanguda	17.311	78.929
+Mandapalli	17.566	78.538
+Mandapalli	17.928	78.805
+Mandapur	17.938	78.570
+Mandelegudem	17.384	78.438
+Mandhapur	17.800	78.841
+Mandmul	17.490	78.273
+Mandolla Gudem	17.307	78.925
+Manepalle	17.885	78.283
+Manewar Jalaipur	17.895	78.305
+Mangalguda	17.020	78.346
+Mangaligadda Tanda	17.026	78.548
+Mangalpalli	17.211	78.593
+Mangalparthy	17.874	78.305
+Mangalparti	17.873	78.305
+Mangampet	17.642	78.315
+Mangapur	17.717	78.222
+Mangatha Naik Thanda	17.413	78.860
+Mangol	17.909	78.787
+Mangole	17.909	78.787
+Manigudem	17.254	78.591
+Manikonda	17.404	78.377
+Manikyammaguda	17.136	78.332
+Manimuttalkunta	17.245	78.575
+Manirabad	17.599	78.518
+Manjira Nagar Colony	17.512	78.493
+Mankal	17.201	78.468
+Mankammaguda	17.136	78.332
+Mankhal	17.202	78.468
+Manmari	17.115	78.102
+Manmarry	17.115	78.102
+Manne Guda	17.224	78.716
+Mannevar	17.896	78.305
+Manoharabad	17.189	78.701
+Manoharabad	17.767	78.467
+Manoharabad Station	17.755	78.455
+Manorabad	17.189	78.699
+Mansanipalle	17.461	78.052
+Mansanpalle	17.139	78.394
+Mansanpalle	17.830	78.905
+Mansanpalle	17.907	78.062
+Mansanpalli	17.139	78.394
+Mansanpalli	17.462	78.052
+Mansanpalli	17.830	78.906
+Mansanpalli	17.907	78.063
+Mansharabad	17.739	78.595
+Mansing Thanda	17.841	78.165
+Mansoorabad	17.354	78.565
+Mansurabad	17.352	78.566
+Manthoor	17.803	78.263
+Manthrikunta	17.594	78.328
+Mantoor	17.974	78.674
+Mantrikunta	17.595	78.329
+Mantur	17.803	78.263
+Mantur	17.974	78.674
+Manyaguda	17.224	78.716
+Manyamguda	17.029	78.455
+Maqdumpur	17.806	78.409
+Maqta Masanpalle	17.833	78.599
+Maratpalli	17.452	78.506
+Mardaguda	17.099	78.281
+Mari Manchal	17.978	78.924
+Mariaguda	17.279	78.347
+Marigudem	17.448	78.579
+Markandeyanagar	17.356	78.814
+Markendeya Colony	17.247	78.845
+Markook	17.753	78.720
+Markuk	17.752	78.720
+Marlagadda Tanda	17.109	78.396
+Marlaguda	17.281	78.347
+Marpalliguda	17.430	78.707
+Marralagadda Thanda	17.775	78.350
+Marreddipalli	17.775	78.588
+Marredpally	17.451	78.505
+Marrepalli	17.381	78.606
+Marrepally Guda	17.431	78.706
+Marribavi Thanda	17.097	78.871
+Marrichettu Thanda	17.850	78.172
+Marriguda	17.164	78.934
+Marrimusthiayala	17.978	78.924
+Maryampur	17.163	78.110
+Maryapur	17.163	78.110
+Masab Tank	17.400	78.449
+Masaipet	17.634	78.965
+Masaipet	17.907	78.463
+Masanguda	17.393	78.094
+Masani Guda	17.393	78.093
+Masanpalle	17.812	78.058
+Masanpalli	17.736	78.637
+Masanpalli	17.828	78.599
+Masanpalli	17.892	78.547
+Masanpalli	17.922	78.653
+Maseedgudem	17.324	78.880
+Masidgudem	17.323	78.879
+Masidpur	17.282	78.714
+Masiguda	17.420	78.718
+Masimguda	17.834	78.281
+Masjid Banda	17.467	78.342
+Masjid Mamidipalli	17.149	78.201
+Masjidpalli	17.821	78.582
+Masjidpur	17.465	78.341
+Masjidpur	17.624	78.568
+Masreddipalli	17.555	78.758
+Mathapalle	17.927	78.805
+Mathuguda	17.370	78.577
+Maula Ali	17.462	78.559
+Mazidpur	17.283	78.713
+Mazidpur	17.626	78.566
+Mecca Masjid	17.361	78.474
+Medak	17.394	78.633
+Medak	17.657	78.592
+Medalli	17.232	78.010
+Medchal	17.634	78.484
+Meddagudam	17.309	78.073
+Medipalle	17.372	78.200
+Medipally Kalan	17.232	78.010
+Mednipur	17.908	78.804
+Medpalli	17.160	78.001
+Medpalli	17.372	78.200
+Medpalli	17.406	78.604
+Medpalli Nakkerta	17.003	78.654
+Medpally	17.408	78.601
+Meenjipeta	17.769	78.547
+Meerapur	17.133	78.110
+Meerkhanpet	17.048	78.575
+Meerpet	17.325	78.532
+Meghyanadu Tanda	17.154	78.300
+Mehar Nagar	17.321	78.809
+Mehdipatnam	17.394	78.434
+Mehtarpalli	17.537	78.825
+Mekaguda	17.101	78.281
+Mekalabanda Tanda	17.185	78.320
+Mella Cheruvu	17.463	78.282
+Mellor	17.898	78.402
+Melur	17.898	78.402
+Mernguvari Thanda	17.998	78.027
+Metilla	17.147	78.598
+Mettakadigudem	17.530	78.428
+Mianpur	17.495	78.357
+Mijajigudem	17.636	78.254
+Minajipet	17.769	78.547
+Minpoor	17.723	78.005
+Minpoor Thanda	17.726	78.010
+Minpur	17.723	78.006
+Mir Alam Cheruvu	17.346	78.440
+Mir Khanpet	17.047	78.575
+Mirajkhanpet	17.543	78.774
+Mirampur	17.133	78.110
+Mirgudpalli	17.996	78.406
+Mirja Guda	17.309	78.073
+Mirja Guda	17.408	78.263
+Mirjalguda	17.445	78.532
+Mirpet	17.626	78.616
+Miryal	17.566	78.809
+Mirzaguda	17.408	78.263
+Mittakankal	17.224	78.040
+Miyagiguda	17.636	78.254
+Miyakhan Gadda	17.399	78.288
+Miyakhangadda	17.403	78.286
+Miyapur	17.498	78.357
+Miyapuram	17.415	78.576
+Modallaguda	17.145	78.213
+Mogalagidda	17.088	78.123
+Moghalpura	17.358	78.477
+Moghalyampu	17.043	78.656
+Mogullavampu	17.043	78.656
+Mohabat Nagar	17.154	78.467
+Mohallaphulbaghnirhi	17.333	78.485
+Mohammadabad	17.764	78.229
+Mohammadaliguda	17.082	78.167
+Mohammadshapur	17.938	78.570
+Mohammed Nagar	17.874	78.197
+Mohbatnagar	17.154	78.467
+Mohd. Shapur(M)	17.611	78.123
+Mohinabad	17.327	78.275
+Mohinuddin Guda (U.I)	17.121	78.251
+Moinabad	17.327	78.274
+Mokila	17.426	78.188
+Mokila Tanda	17.441	78.192
+Mollagudem	17.698	78.440
+Mollavapu	17.053	78.308
+Mondi Thanda	17.861	78.192
+Mondigowrelly	17.038	78.703
+Mondivagu	17.365	78.134
+Monikonda	17.405	78.377
+Moosapet	17.469	78.421
+Moosapet	17.744	78.226
+Moosarambagh	17.374	78.516
+Moronikunta Thanda	17.387	78.870
+Mothukulaguda	17.127	78.188
+Mothukupalle	17.383	78.254
+Motkulagudam	17.127	78.187
+Motukupalli	17.383	78.252
+Moula Ali	17.462	78.557
+Mubarakpur	17.433	78.064
+Mubarakpur	17.655	78.017
+Mubaraspur	17.964	78.605
+Mucharlakunta Thanda	17.109	78.817
+Mucherla	17.014	78.516
+Mucherla	17.692	78.220
+Mucherlakunta Thanda	17.096	78.842
+Mudalaguda	17.145	78.213
+Muddem Guda	17.180	78.121
+Mudichintalapalle	17.650	78.688
+Mudimanik	17.767	78.008
+Mudimanik Thanda	17.748	78.011
+Mudimial	17.334	78.200
+Mudimiyal	17.334	78.200
+Mudoemgudam	17.180	78.122
+Mughalgidda	17.088	78.122
+Mughalpura	17.354	78.478
+Muhammadnagar	17.874	78.197
+Muhannadnagar	17.059	78.486
+Mukdidoni Bai	17.272	78.838
+Mukkidijambavigudem	17.158	78.966
+Mukthapur	17.367	78.809
+Mukunoor	17.206	78.751
+Mukunuru	17.206	78.751
+Mukutapuram	17.366	78.810
+Mula Vagu	17.136	78.580
+Mulagol	17.619	78.235
+Mulkalpalli	17.635	78.830
+Mulug	17.743	78.629
+Mulugu	17.744	78.630
+Mumalkapur	17.433	78.064
+Munchamtal	17.174	78.332
+Munchintal	17.173	78.332
+Mundalgudem	17.791	78.942
+Mundatithanda	17.432	78.885
+Mundiyala	17.365	78.135
+Muneerabad	17.617	78.702
+Mungaipally	17.889	78.630
+Munganur	17.299	78.616
+Mungispalli	17.889	78.630
+Munidevunipalle	17.493	78.042
+Munigadapa	17.815	78.821
+Munigadpa	17.815	78.819
+Munipampla	17.536	78.835
+Munirabad	17.617	78.702
+Muppireddipalle	17.734	78.490
+Muppireddipalli	17.734	78.490
+Muradpalli	17.664	78.591
+Muraharipalle	17.664	78.589
+Murdanpalli	17.494	78.042
+Murlinagar	17.027	78.395
+Murtazaguda	17.311	78.283
+Murthuzaguda	17.311	78.283
+Musa River	17.371	78.412
+Musapet	17.469	78.425
+Musapet	17.744	78.226
+Musheerabad	17.415	78.507
+Mushirabad	17.416	78.495
+Mushirganj	17.350	78.469
+Muslam	17.373	78.517
+Muslim Graveyard	17.370	78.475
+Mustafa Hills	17.295	78.467
+Mustafabad	17.711	78.654
+Musthyala	17.896	78.998
+Mustial	17.896	78.998
+Muthyampet	17.989	78.629
+Mutialguda	17.388	78.631
+Mutpoor	17.159	78.068
+Mutrajpalle	17.826	78.684
+Mutrajpalle	17.832	78.255
+Mutrajpalli	17.832	78.256
+Mutraspalli	17.825	78.684
+Muttareddiguda	17.560	78.905
+Muttargi	17.541	78.227
+Muttempet	17.989	78.629
+Mutupur	17.159	78.069
+Myakaguda	17.101	78.281
+Mylaram	17.803	78.630
+Mylargudem	17.597	78.958
+Mysamma Colony	17.502	78.982
+Mythabkhanguda	17.468	78.037
+NFC Nagar	17.450	78.702
+Nabinagar	17.772	78.819
+Nachammaguda	17.297	78.218
+Nacharam	17.428	78.553
+Nacharam	17.823	78.536
+Nacharam Industrial Area	17.433	78.566
+Nacharam Jn	17.434	78.555
+Nadergul	17.275	78.540
+Nadigada Thada	17.505	78.373
+Nadlapur	17.818	78.017
+Nadmi Thanda	17.907	78.503
+Nagaipalli	17.651	78.743
+Nagalapalli	17.752	78.215
+Nagaldeopalli	17.778	78.183
+Nagalpalli	17.258	78.207
+Nagalpalli	17.868	78.457
+Nagamvarigudem	17.179	78.918
+Naganpalli	17.218	78.690
+Naganpally	17.218	78.690
+Nagapur	17.611	78.057
+Nagapuri	17.864	78.885
+Nagaragudam	17.235	78.135
+Nagaram	17.184	78.392
+Nagaram	17.489	78.602
+Nagaram	17.660	78.282
+Nagaram Thanda	17.765	78.645
+Nagaram Thanda	17.919	78.266
+Nagaraoguda	17.234	78.135
+Nagareddipalli	17.736	78.610
+Nagargul	17.274	78.541
+Nagarkunta	17.187	78.165
+Nagasanpalle	17.846	78.231
+Nagavaram	17.489	78.602
+Nagawaram	17.659	78.281
+Naginettipalli	17.639	78.671
+Nagireddi Palle	17.431	78.937
+Nagireddiguda	17.302	78.332
+Nagireddiguda	17.732	78.381
+Nagireddigudem	17.731	78.381
+Nagireddipalle	17.843	78.966
+Nagireddipalli	17.843	78.966
+Nagireddipally	17.736	78.610
+Nagireddy Pally	17.163	78.363
+Nagireddy Pally Thanda	17.155	78.362
+Nagireddyguda	17.302	78.332
+Nagisettipalle	17.639	78.671
+Nagol	17.375	78.560
+Nagole	17.378	78.560
+Nagoni Kunta Thanda	17.828	78.202
+Nagpur	17.863	78.884
+Nagreddipalli	17.163	78.363
+Nagreddipalli	17.430	78.938
+Nagreddipalli Tanda	17.155	78.362
+Nagrikunta	17.187	78.165
+Nagsampally	17.591	78.009
+Nagsampally	17.900	78.444
+Nagsanpalli	17.591	78.008
+Nagsanpalli	17.900	78.444
+Nagulapalle	17.101	78.201
+Nagulapalle	17.869	78.456
+Nagulapalli	17.101	78.201
+Nagulapally Thanda	17.756	78.228
+Naguldev Thanda	17.114	78.420
+Naguldevpalle	17.778	78.183
+Nagulpalle	17.752	78.215
+Nagulur	17.623	78.427
+Nagwanpalli	17.526	78.772
+Naimatullaguda	17.686	78.292
+Nain Jalalpur	17.946	78.260
+Naincheru	17.291	78.056
+Nainjalalpur	17.949	78.260
+Nakka Vagu	17.657	78.150
+Nakkalagudem	17.344	78.907
+Nakkalapalle	17.258	78.206
+Nalgonda	17.640	78.646
+Nallacheru Tanda	17.137	78.319
+Nallacheru Thanda	17.137	78.319
+Nallagundla Colony	17.477	78.308
+Nallakunta	17.398	78.506
+Nallapalle	17.722	78.358
+Nallapalli	17.722	78.358
+Nallavelly	17.000	78.732
+Nalsabgadda	17.621	78.086
+Nalthur	17.600	78.325
+Naltur	17.600	78.325
+Nalwelli	17.003	78.731
+Namapuram	17.025	78.928
+Namatpalli	17.457	78.933
+Namdarkhanpet	17.196	78.194
+Namle	17.729	78.947
+Nampalli	17.394	78.473
+Nampally	17.392	78.466
+Nanajpur	17.229	78.289
+Nanajpur Nadi	17.243	78.295
+Nanakramguda	17.421	78.351
+Nanakrampet	17.942	78.531
+Nancheru	17.291	78.056
+Nandanam	17.447	78.923
+Nandharkhanpet	17.196	78.195
+Nandi Musalaiguda	17.362	78.438
+Nandi Vagu	17.657	78.043
+Nandigama	17.119	78.256
+Nandigama	17.515	78.232
+Nandigaon	17.119	78.256
+Nandigaon	17.508	78.201
+Nandipalli	17.189	78.403
+Nandiwani Parthy	17.045	78.634
+Nandiwanparti	17.044	78.634
+Nandya Thanda	17.776	78.241
+Nanu Thanda	17.790	78.349
+Nanutanda	17.019	78.352
+Nanya Thanda	17.940	78.143
+Naptolguda	17.402	78.963
+Narapalli	17.417	78.629
+Narasanpalli	17.968	78.583
+Narasimhaswami Gudi	17.822	78.528
+Narayana Giri	17.342	78.777
+Narayanapur	17.689	78.683
+Narayandasguda	17.255	78.187
+Narayangiri	17.343	78.776
+Narayanguda	17.398	78.489
+Narayanpur	17.162	78.880
+Narayanpur	17.688	78.682
+Narayanpur	17.768	78.293
+Nareddiguda	17.142	78.149
+Naredlaguda	17.142	78.149
+Nareguda	17.400	78.018
+Narepally	17.418	78.630
+Narkhuda	17.259	78.335
+Narkuda	17.259	78.335
+Narre Guda	17.635	78.327
+Narregudem	17.535	78.306
+Narriguda	17.634	78.328
+Narsampalle	17.838	78.542
+Narsampalle	17.927	78.544
+Narsampalli	17.710	78.665
+Narsampalli	17.838	78.542
+Narsampalli	17.927	78.544
+Narsampalli	17.991	78.410
+Narsampally	17.554	78.623
+Narsampet	17.781	78.753
+Narsampet	17.968	78.583
+Narsannapet	17.781	78.754
+Narsappaguda	17.154	78.252
+Narsapur	17.729	78.564
+Narsapur	17.736	78.890
+Narsapur	17.738	78.280
+Narsapur	17.829	78.433
+Narsimhaswamy Temple	17.200	78.508
+Narsimhulu Thanda	17.218	78.144
+Narsing Thanda	17.757	78.226
+Narsingi	17.392	78.360
+Narullaguda	17.372	78.991
+Narya Thanda	17.213	78.141
+Nasaram	17.430	78.550
+Nasaram	17.993	78.867
+Nasarullabad	17.151	78.190
+Nasirabad	17.151	78.190
+Nastepur	17.702	78.222
+Nathinoipalle	17.683	78.293
+Natnayapalli	17.684	78.295
+Naubat Pahad	17.403	78.471
+Naubat Pahar	17.403	78.472
+Naulaipalli	17.340	78.036
+Navirman Nagar	17.412	78.418
+Nawab Saheb Kunta	17.340	78.458
+Nawabpet	17.722	78.395
+Nawabpet	17.738	78.150
+Nawaper	17.737	78.150
+Nawapet	17.722	78.396
+Nawlaipally	17.340	78.036
+Naya Pul	17.372	78.476
+Nazdik Singaram	17.040	78.607
+Nazeeb Nagar	17.299	78.288
+Nazibnagar	17.299	78.288
+Neela Thanda	17.421	78.868
+Neelam Sahani Colony	17.251	78.844
+Neelima Greens Park Club house	17.502	78.357
+Neerdigunta	17.855	78.004
+Nehru Zoological Park	17.351	78.447
+Nehrunagar	17.411	78.493
+Nehrunagar Thanda	17.813	78.310
+Nehrunampuram	17.391	78.376
+Nelapatla	17.321	78.951
+Nemargomla	17.481	78.731
+Nemla	17.728	78.948
+Nemtur	17.815	78.598
+Nendnur	17.036	78.451
+Neradmet	17.472	78.537
+Neredmet	17.470	78.536
+Neronbhavi	17.291	78.998
+Nerrepally	17.258	78.732
+New Hannapur	17.684	78.099
+New Hanumanpur	17.856	78.535
+Ngampalli Gardens	17.399	78.504
+Nilambhavi	17.467	78.889
+Nillapatla	17.320	78.951
+Nimmaguda	17.221	78.535
+Nintur	17.814	78.599
+Niralapalli	17.259	78.732
+Nirmata	17.006	78.982
+Nirpeta	17.446	78.566
+Nizami View Point	17.381	78.317
+Nizampet	17.158	78.007
+Nizampet	17.515	78.382
+Nizampet Medipalle	17.160	78.001
+Nizampur	17.680	78.002
+Nomul	17.166	78.688
+Nomula	17.167	78.688
+Nutalkal	17.683	78.442
+Nuthankal	17.682	78.442
+Nyalata	17.350	78.106
+Nyalta	17.348	78.105
+Officer's Colony	17.355	78.405
+Old Sc Colony	17.237	78.985
+Omerkhanguda	17.293	78.670
+Omla Thanda	17.766	78.057
+Orella	17.357	78.131
+Osirikapalli	17.820	78.397
+Osman Nagar	17.442	78.278
+Osman Sagar	17.378	78.299
+Osmania University	17.413	78.526
+Osmannagar	17.442	78.277
+Outla	17.632	78.309
+PS Colony	17.422	78.495
+Pacharlabai	17.396	78.864
+Pacharlapaduthanda	17.397	78.894
+Padalpalle	17.847	78.449
+Padamati Sai Guda	17.464	78.666
+Padamati Somaram	17.435	78.765
+Padamati Thanda	17.173	78.382
+Padamatiguda	17.110	78.993
+Padkal	17.076	78.264
+Padma Nagar	17.300	78.942
+Padukanti Tanda	17.093	78.369
+Pagdi Gowila	17.970	78.389
+Pagidipalli	17.494	78.834
+Pahadi Sharif	17.273	78.474
+Pahadisharif	17.274	78.473
+Pahelvanpuram	17.425	78.977
+Pairawaram	17.610	78.726
+Paithara	17.962	78.094
+Paithra	17.963	78.093
+Pakirtekiya	17.427	78.670
+Palagutta	17.288	78.173
+Palapnoor	17.658	78.170
+Palapnur	17.658	78.170
+Palarancha	17.945	78.033
+Palat	17.791	78.457
+Palgutta	17.288	78.175
+Pallaguda	17.809	78.929
+Pallevampu	17.418	78.961
+Palligudem	17.411	78.778
+Pallipahad	17.603	78.816
+Pallipahad	17.942	78.763
+Pallygudem	17.411	78.780
+Palmakul	17.187	78.303
+Palvancha	17.945	78.032
+Palwai Guda	17.420	78.830
+Pamalparti	17.772	78.696
+Pamana	17.274	78.122
+Pambanda	17.841	78.380
+Pamena	17.274	78.122
+Pamkunta	17.762	78.907
+Pamla Vagu	17.560	78.233
+Pampalli	17.895	78.230
+Pampally	17.895	78.229
+Pamukunta	17.762	78.908
+Pamulaparthi	17.771	78.695
+Pandya Thanda	17.825	78.301
+Panjagudam	17.068	78.561
+Panjagutta	17.425	78.452
+Pantang	17.247	78.958
+Panthangi	17.247	78.959
+Panthula Thanda	17.093	78.423
+Panthulapally	17.918	78.345
+Panumativanigudem	17.401	78.961
+Panyal	17.751	78.125
+Papireddiguda	17.009	78.271
+Papreddyguda	17.009	78.272
+Papya Thanda	17.767	78.267
+Paralagadda Tanda	17.090	78.850
+Paralpalli	17.847	78.449
+Paramidkancha Tanda	17.173	78.382
+Pardiguda	17.284	78.442
+Pareebai	17.360	78.928
+Parima Thanda	17.789	78.205
+Parkibanda	17.765	78.440
+Parmataguda	17.113	78.995
+Parotapur	17.545	78.717
+Parpalli	17.751	78.950
+Parre Bai	17.343	78.940
+Partapur	17.391	78.605
+Partapur	17.648	78.671
+Paru Palle	17.751	78.950
+Paruguda	17.056	78.446
+Paruta Singaram	17.386	78.662
+Parvatapur	17.070	78.063
+Parvathpur	17.070	78.063
+Parveda Chanchalam	17.405	78.099
+Parveda Kalsa	17.406	78.099
+Parweda	17.406	78.099
+Pashamylaram	17.528	78.190
+Pasmamla	17.350	78.650
+Pata Agiryal	17.020	78.064
+Patancheru	17.529	78.267
+Patelcheruvu	17.130	78.799
+Patelchervuthanda	17.131	78.796
+Patelguda	17.103	78.265
+Patelguda	17.161	78.141
+Patelguda	17.167	78.634
+Patelguda	17.217	78.583
+Patelguda	17.547	78.289
+Patelgudam	17.161	78.141
+Patelgudem	17.546	78.289
+Patha Chelka Thanda	17.889	78.237
+Patha Tanda	17.192	78.321
+Pathakota	17.357	78.812
+Pathuru	17.792	78.695
+Pati	17.504	78.241
+Pati Gadda	17.984	78.353
+Patikunta Thanda	17.758	78.027
+Patlopalli	17.918	78.345
+Patny	17.440	78.495
+Patthargatti	17.364	78.479
+Patti	17.504	78.241
+Patur	17.777	78.278
+Payam Munda	17.841	78.380
+Pedched	17.908	78.705
+Pedda Bashirabad	17.513	78.481
+Pedda Chintakunta	17.774	78.269
+Pedda Gottimukkala	17.753	78.380
+Pedda Kandukur	17.600	78.986
+Pedda Kondur	17.319	78.904
+Pedda Mangaiaram	17.337	78.259
+Pedda Mangalaram	17.339	78.259
+Pedda Ravulapally	17.407	78.835
+Pedda Shapur Thanda	17.204	78.340
+Pedda Sivanur	17.928	78.500
+Pedda Solipet	17.248	78.229
+Pedda Vagu	17.282	78.331
+Peddabai	17.639	78.969
+Peddabai Gudem	17.306	78.964
+Peddabavigudem	17.152	78.970
+Peddagudem	17.380	78.770
+Peddagudem Thanda	17.902	78.488
+Peddagutta	17.754	78.380
+Peddagutta Tanda	17.219	78.265
+Peddakanjerla	17.597	78.239
+Peddakondur	17.318	78.904
+Peddamma Guda	17.628	78.328
+Peddamma Tanda	17.143	78.310
+Peddamma Thanda	17.090	78.414
+Peddammagadda Thanda	17.526	78.002
+Peddammaguda Thanda	17.706	78.284
+Peddammogudem	17.628	78.328
+Peddapalagu Thanda	17.428	78.864
+Peddaproprya Thanda	17.600	78.151
+Peddapur	17.613	78.028
+Peddapur	17.888	78.394
+Peddarajupeta	17.887	78.909
+Peddareddiguda	17.580	78.925
+Peddashapur	17.219	78.336
+Peddatupra	17.165	78.309
+Peddaveedu	17.207	78.201
+Peddawedu	17.208	78.201
+Peerla Thanda	17.845	78.169
+Peerlapalle	17.739	78.811
+Peerya Thanda	17.898	78.149
+Peerzadiguda	17.395	78.593
+Penchikla Pahad	17.511	78.946
+Penchkaipahad	17.510	78.942
+Pendyal	17.129	78.370
+Penjerla	17.110	78.322
+Peta	17.264	78.586
+Phulmamadi	17.066	78.420
+Pidikiryal	17.052	78.165
+Pigilipur	17.316	78.744
+Pikilipur	17.316	78.744
+Pilgamma	17.281	78.704
+Pillai Palle	17.375	78.738
+Pillaipalli	17.374	78.744
+Pillaniguda	17.210	78.293
+Pilli Gundla	17.417	78.207
+Pilli Pally	17.005	78.604
+Pilligundla Thanda	17.829	78.210
+Pillipalli	17.005	78.604
+Pilloniguda	17.211	78.293
+Pillutla	17.810	78.325
+Pilutla	17.810	78.325
+Pinjarla	17.110	78.323
+Pioneer Bazaar	17.528	78.515
+Pipalpahad	17.222	78.848
+Pirancheru	17.359	78.375
+Piriapalli	17.740	78.810
+Pirlaguda	17.054	78.136
+Pirlaguda	17.271	78.740
+Pirlaguda	17.342	78.604
+Pirlapalli	17.893	78.658
+Pirmulo	17.886	78.596
+Pirohed	17.909	78.705
+Pirzadaguda	17.395	78.590
+Pitiri Vagu	17.284	78.290
+Pittala Gudem	17.617	78.911
+Pittalaguda	17.104	78.266
+Pittalaguda	17.622	78.604
+Pittalawada	17.755	78.478
+Pittalguda	17.625	78.595
+Pochamma Thanda	17.026	78.548
+Pochamma Thanda	17.800	78.186
+Pochammaralu Tanda	17.028	78.544
+Pochampalli	17.349	78.823
+Pochampalli	17.491	78.948
+Pochampally Handloom Park	17.339	78.872
+Pochampallywada (Ui)	17.339	78.683
+Pocharam	17.177	78.602
+Pocharam	17.437	78.642
+Pocharam	17.545	78.243
+Pocharam Gutta	17.389	78.343
+Pochiraddiguda	17.232	78.385
+Poddatur	17.363	78.960
+Poddatur	17.404	78.201
+Pogilonpalli	17.991	78.013
+Pogula Venkatapur	17.990	78.012
+Poklaguda	17.457	78.659
+Polampalle	17.983	78.440
+Polampalli	17.983	78.441
+Polaram	17.208	78.156
+Polaram Thanda	17.202	78.148
+Polkampalli	17.224	78.708
+Polkampally	17.224	78.708
+Polukammagutta	17.035	78.322
+Ponagutta Tanda	17.436	78.220
+Ponal	17.605	78.632
+Ponnagutta Thanda	17.436	78.220
+Ponnal	17.605	78.632
+Ponyala	17.751	78.125
+Porandla	17.062	78.378
+Porangwani Kalwa	17.239	78.336
+Porur	17.621	78.527
+Posanipalle	17.754	78.071
+Posanipet	17.855	78.080
+Posanpalle	17.878	78.877
+Posanpalli	17.878	78.877
+Potalbagda	17.854	78.399
+Potampalli	17.915	78.521
+Potapalli	17.565	78.538
+Potapalli	17.841	78.978
+Potaram	17.603	78.373
+Potaram	17.664	78.670
+Potawaram	17.790	78.438
+Potemshetpalli	17.980	78.201
+Potgal Samal	17.801	78.093
+Pothampalle	17.915	78.521
+Pothamsettipalle	17.980	78.201
+Pothamsettypally Chowrastha	17.982	78.192
+Potharaju Guda	17.406	78.723
+Potharam	17.664	78.670
+Potharam	17.790	78.437
+Pothareddipalle	17.779	78.051
+Pothireddipalle	17.881	78.920
+Pothireddipalle	17.937	78.246
+Pothireddyguda	17.277	78.027
+Pothraj Palli	17.823	78.475
+Pothreddipalle	17.591	78.085
+Pothugal	17.217	78.135
+Pothula Boguda	17.854	78.399
+Potraddipalli	17.881	78.921
+Potrajguda	17.406	78.723
+Potrajpalli	17.818	78.481
+Potreddipalli	17.276	78.027
+Potreddipalli	17.588	78.080
+Potrediipalli	17.821	78.305
+Potubanda Tanda	17.027	78.553
+Potugal	17.219	78.135
+Pragathi Nagar	17.520	78.397
+Pragnapur	17.833	78.701
+Prakashamnagar	17.443	78.475
+Premavatipet	17.325	78.419
+Prigayanpuram	17.834	78.701
+Proddatur	17.403	78.201
+Pucharlakunta Tanda	17.053	78.322
+Pudgurti	17.189	78.024
+Pudugurthy	17.189	78.023
+Pudur	17.620	78.526
+Pulapalle	17.382	78.017
+Pulapalli	17.382	78.017
+Pulapeta	17.857	78.928
+Puli Gutta	17.363	78.275
+Pulichintalathanda	17.400	78.875
+Puligutta Thanda	17.905	78.487
+Pullappa Guda	17.068	78.085
+Pullappaguda	17.068	78.085
+Pulsumamdi	17.086	78.065
+Pulusu Mamidi	17.086	78.066
+Puppalguda	17.397	78.375
+Purana Pul	17.367	78.458
+Purandala	17.061	78.378
+Purani Haveli	17.366	78.481
+Purastaguda	17.530	78.542
+Purlagadda Thanda	17.089	78.849
+Purlakunta	17.121	78.906
+Purya Thanda	17.800	78.359
+Puttaguda	17.606	78.307
+Puttagudem	17.755	78.885
+Puttaniguda	17.014	78.297
+Puttapaka	17.113	78.932
+Pyadaguda	17.984	78.353
+Pyaranagar	17.723	78.336
+Qaneshgudam	17.803	78.751
+Quba Colony	17.292	78.472
+Qutb Shahi Tombs	17.395	78.395
+Quthbullapur	17.236	78.029
+Quthbullapur	17.501	78.458
+Quthubuddin Guda	17.362	78.239
+Qutubullapur	17.505	78.459
+RTC X Road	17.407	78.497
+Rachakonda	17.183	78.792
+Rachloor	17.115	78.537
+Rachlur	17.116	78.541
+Radhanagar Thanda	17.090	78.855
+Ragatlapalle	17.903	78.689
+Ragavapur	17.422	78.791
+Raghavendra Colony	17.469	78.365
+Raghunathpur	17.678	78.963
+Raghunathpuram	17.677	78.962
+Raghwapuram	17.423	78.791
+Ragipadu	17.448	78.885
+Ragya Thanda	17.970	78.533
+Rahim Khanguda	17.452	78.795
+Rahimguda	17.854	78.149
+Rahmataliguda	17.375	78.043
+Raigir	17.535	78.939
+Raikal	17.006	78.190
+Raikanapalli	17.853	78.149
+Railapur	17.832	78.228
+Railapur Thanda	17.844	78.227
+Rainlaguda	17.628	78.443
+Raipol	17.205	78.715
+Raipol	17.937	78.629
+Raipole	17.205	78.714
+Rairal Kalan	17.389	78.718
+Rairal Khurd	17.383	78.726
+Raja Bollaram	17.638	78.537
+Raja Bollaram Thanda	17.647	78.549
+Raja Nagar	17.700	78.999
+Rajampet	17.618	78.077
+Rajannabavigudem	17.166	78.947
+Rajanpalli	17.999	78.874
+Rajapet	17.737	78.922
+Rajareddipalli	17.904	78.689
+Rajaroddipalli	17.847	78.695
+Rajeev Gruha Kalpa	17.430	78.670
+Rajendra Nagar	17.320	78.402
+Rajendranagar	17.320	78.403
+Rajilapur	17.832	78.228
+Rajkonda Fort	17.182	78.810
+Rajkonda Tanda	17.183	78.792
+Rajpet	17.835	78.269
+Rajpet	17.887	78.909
+Raju Thanda	17.767	78.292
+Rallaguda	17.263	78.374
+Rallakatwa	17.631	78.281
+Rallkatwa	17.631	78.281
+Ram Nagar	17.411	78.508
+Ram Nagar	17.823	78.767
+Ramachandrapoor	17.090	78.068
+Ramachandrapur	17.731	78.242
+Ramachandrapur	17.786	78.560
+Ramachandrapuram	17.504	78.957
+Ramachandrapuram	17.512	78.276
+Ramachandrapuran	17.513	78.289
+Ramaguda	17.859	78.739
+Ramaipalle	17.782	78.474
+Ramaipalli	17.757	78.610
+Ramajipet	17.583	78.991
+Ramakapet	17.774	78.631
+Ramakkapet	17.774	78.631
+Ramalingam Palle	17.381	78.853
+Ramanabhavi	17.461	78.848
+Ramanna Guda	17.341	78.111
+Ramannagadda	17.062	78.076
+Ramannaguda	17.341	78.111
+Ramannaguda	17.427	78.022
+Ramanpalli	17.895	78.813
+Ramantapur	17.390	78.537
+Ramantapur	17.442	78.127
+Ramanujapur	17.233	78.247
+Ramanujapur Thanda	17.223	78.247
+Ramanujapuram	17.232	78.248
+Ramapur	17.977	78.513
+Ramaram	17.526	78.422
+Ramaram	17.915	78.586
+Ramasagar	17.898	78.619
+Ramaswamy Temple	17.740	78.405
+Ramayanpalli	17.944	78.324
+Ramayapalli	17.782	78.475
+Ramayapally	17.944	78.322
+Rambagh	17.362	78.433
+Ramchander Guda	17.130	78.386
+Ramchandraguda	17.129	78.386
+Ramchandraguda	17.804	78.985
+Ramchandrapur	17.090	78.069
+Ramchandrapur	17.503	78.958
+Ramchandrapur	17.785	78.543
+Ramchandrapur	17.882	78.777
+Ramchandrapuram	17.731	78.242
+Ramdasguda	17.874	78.139
+Ramdaspalli	17.236	78.630
+Ramdeoguda	17.373	78.394
+Ramdev Guda	17.373	78.395
+Rameshwar Banda	17.556	78.278
+Rameshwaram Banda	17.556	78.279
+Rameshwaram Temple	17.013	78.162
+Ramireddiguda	17.208	78.715
+Ramja Thanda	17.779	78.244
+Ramkrishna Puram	17.512	78.931
+Ramlingampalle	17.579	78.698
+Ramlingampalli	17.380	78.852
+Ramlingampalli	17.579	78.698
+Ramnagar X Roads	17.411	78.507
+Ramojipet	17.592	78.989
+Rampalldayara	17.502	78.660
+Rampalli	17.469	78.643
+Rampally	17.470	78.642
+Rampally Daira	17.501	78.660
+Rampur	17.367	78.450
+Rampur	17.994	78.708
+Ramreddibhavi	17.718	78.423
+Ramsagar	17.912	78.916
+Ramsagarpally	17.806	78.592
+Ramsanpalle	17.877	78.023
+Ramsanpalli	17.877	78.023
+Ramsing Thanda	17.207	78.252
+Ramsinghpur	17.377	78.435
+Ramtapur	17.927	78.453
+Ramula Thanda	17.771	78.239
+Ramulavari Devasthanam	17.182	78.803
+Ramulu Thanda	17.722	78.383
+Ramunigundla	17.438	78.847
+Ramwaram	17.563	78.741
+Rangadham	17.078	78.096
+Rangaipalle	17.755	78.505
+Rangaipalli	17.756	78.505
+Rangampalli	17.068	78.136
+Rangampet	17.853	78.623
+Rangampet	17.947	78.116
+Ranganathaswami Temple	17.421	78.344
+Rangapur	17.090	78.715
+Rangapur	17.121	78.292
+Rangapur	17.566	78.714
+Rangapuram	17.472	78.784
+Rangareddiguda	17.035	78.083
+Rangavani Palli	17.983	78.341
+Rangigudem	17.788	78.986
+Rangopalli	17.983	78.341
+Raniganj	17.428	78.494
+Raniratnam	17.853	78.486
+Rasamallegudam	17.097	78.188
+Rasheed Thanda	17.163	78.317
+Rasidgadda Tanda	17.163	78.317
+Rasoolpura	17.447	78.479
+Rasulabad	17.913	78.884
+Rasumallaguda	17.097	78.188
+Ratnapoor	17.826	78.344
+Ratnapur	17.826	78.344
+Ratnapur	17.862	78.488
+Ravalkole	17.660	78.525
+Ravelli	17.820	78.466
+Ravindra Bharathi Jn	17.403	78.468
+Ravindra Nagar	17.983	78.879
+Raviryal	17.216	78.513
+Ravulapalle Kalan	17.442	78.083
+Ravulapally(Khurd)	17.352	78.199
+Rawalkol	17.658	78.525
+Rawalpalli Kalan	17.407	78.835
+Rawiral	17.220	78.510
+Rawiyyal	17.046	78.007
+Rawulapalli	17.352	78.199
+Rawulapalli	17.442	78.084
+Rayagiri	17.535	78.939
+Rayalapur	17.631	78.444
+Rayannaguda	17.246	78.290
+Rayapole	17.936	78.629
+Rayarpet	17.493	78.717
+Rayavaram	17.850	78.771
+Rayawaram	17.850	78.772
+Raythu Nagar	17.626	78.108
+Rayunicheru Thanda	17.944	78.536
+Razdar Khanpet	17.668	78.636
+Redddibai	17.234	78.974
+Reddi Khanapur	17.692	78.169
+Reddikhanapur	17.692	78.168
+Reddinagar	17.349	78.872
+Reddinaikthanda	17.424	78.884
+Reddipalayam	17.166	78.319
+Reddipalem	17.193	78.277
+Reddipalle	17.785	78.263
+Reddipalle	17.987	78.470
+Reddipalli	17.374	78.247
+Reddipalli	17.784	78.263
+Reddipalli	17.987	78.470
+Reddy Thanda	17.977	78.537
+Reddya Thanda	17.767	78.390
+Reddyapalem	17.652	78.216
+Reddygudem	17.892	78.285
+Reddypalli	17.374	78.246
+Regaddoswada	17.219	78.085
+Regadi Doswada	17.219	78.085
+Regadi Ghanapur	17.268	78.065
+Regadimamidipalle	17.246	78.048
+Regulakunta	17.029	78.394
+Regulakunta	17.337	78.862
+Rendla Gudem	17.674	78.273
+Rendlagadda	17.551	78.268
+Rengandi	17.319	78.658
+Renikunta	17.716	78.910
+Renkunta	17.717	78.910
+Retibavdi	17.398	78.432
+Revan Pally	17.357	78.831
+Rimmanguda	17.861	78.740
+Riwampalli	17.357	78.832
+Riyasatnagar	17.341	78.493
+Rolex	17.431	78.407
+Rollapahad	17.900	78.072
+Roopsingh Thanda	17.773	78.384
+Royyaapalle	17.654	78.305
+Royyapalli	17.654	78.306
+Rudra Velly	17.410	78.786
+Rudraram	17.236	78.158
+Rudraram	17.564	78.167
+Rudraram	17.979	78.418
+Rudrawaram	17.236	78.158
+Rudrawaram	17.563	78.167
+Rudraweli	17.410	78.785
+Rukmapur	17.727	78.648
+Rukmapur	17.997	78.491
+Rupla Thanda	17.822	78.312
+Rustumpet	17.742	78.255
+SBH Gun Foundry Jn	17.395	78.476
+SHEERPALLY	17.857	78.682
+SR Nagar	17.445	78.445
+Sabasgudam	17.854	78.881
+Sabaspalli	17.814	78.431
+Sadashivnagar	17.626	78.114
+Sadashivpally	17.901	78.229
+Sadasivanagar	17.940	78.101
+Saddupally	17.363	78.700
+Sadhupalli	17.662	78.966
+Sadhuu Thanda	17.905	78.508
+Sadu Velle	17.661	78.966
+Sadullanagar	17.676	78.215
+Safilguda	17.467	78.540
+Sagarpump (Ui)	17.297	78.715
+Sahibguda	17.200	78.572
+Sahibnagar	17.320	78.576
+Sai Nagar	17.154	78.966
+Saibanpet	17.802	78.092
+Saidabad	17.360	78.515
+Saidabai	17.246	78.975
+Saidapur	17.616	78.945
+Saifabad	17.405	78.466
+Saigonibavi	17.115	78.947
+Sainagar	17.319	78.711
+Sainikpuri	17.489	78.542
+Saireddiguda	17.262	78.148
+Saireddy Guda	17.262	78.148
+Saireddyguda	17.187	78.194
+Saiyid Alipet	17.710	78.259
+Sajjanpalle	17.297	78.218
+Sakalguda	17.266	78.235
+Saket	17.496	78.576
+Sakru Thanda	17.856	78.329
+Salabatpur	17.849	78.176
+Salar Jang Museum	17.372	78.472
+Saligutta Thanda	17.047	78.834
+Sallonigudem	17.354	78.896
+Salojipalle	17.974	78.011
+Salojpalli	17.974	78.011
+Saluwandraguda	17.113	78.285
+Salvapur	17.816	78.882
+Salwapur	17.806	78.592
+Salwapur	17.814	78.881
+Samalapally	17.827	78.593
+Samarampad	17.081	78.070
+Samathapura Colony	17.376	78.553
+Samilbanda	17.024	78.152
+Sampanbole	17.627	78.625
+Samya Thanda	17.763	78.367
+Samya Thanda	17.917	78.186
+Sanath Nagar	17.452	78.445
+Sanatnagar	17.456	78.444
+Sandampet	17.791	78.098
+Sandugudem	17.465	78.225
+Sandupatlaguda	17.439	78.707
+Sangaigudi	17.857	78.277
+Sangaipet	17.930	78.521
+Sangaipet	17.955	78.132
+Sangam	17.027	78.302
+Sangam	17.362	78.932
+Sangam	17.373	78.417
+Sangapur	17.820	78.663
+Sangareddi	17.625	78.087
+Sangareddy	17.616	78.082
+Sangiguda	17.090	78.270
+Sangiguda	17.199	78.386
+Sangupalle	17.849	78.667
+Sangupet	17.787	78.072
+Sangya Thanda	17.751	78.037
+Sangya Thanda	17.761	78.290
+Sangya Thanda	17.974	78.511
+Sanjivapuram	17.035	78.036
+Sanjivareddinagar	17.442	78.448
+Sankanipalli	17.261	78.986
+Sankapally Guda	17.175	78.137
+Sankepalli	17.402	78.064
+Sankepally	17.402	78.064
+Sankerapalliguda	17.175	78.137
+Sanpanbol	17.626	78.625
+Santhosh Nagar	17.151	78.967
+Sapavath Thanda	17.098	78.867
+Sarafpalle	17.730	78.091
+Sarafpalli	17.730	78.092
+Saragudem	17.585	78.410
+Saraswatiguda	17.171	78.499
+Sardarnagar	17.093	78.166
+Sardarnagar	17.223	78.485
+Sari Gutta	17.194	78.811
+Sarlapalli	17.036	78.537
+Sarlapally	17.948	78.862
+Sarlaravulapally	17.036	78.537
+Sarlaravulapally Thanda	17.041	78.536
+Sarnenigudem	17.306	78.998
+Sarojinidevi	17.398	78.451
+Saroor Nagar	17.356	78.532
+Sarvail	17.161	78.929
+Sarvan Lt	17.961	78.365
+Sarwel	17.162	78.930
+Satamrayi	17.283	78.413
+Satavahana Nagar	17.500	78.400
+Sathaliguda	17.402	78.653
+Sathamrai	17.289	78.418
+Sathi Thanda	17.056	78.801
+Savutta Vagu	17.651	78.027
+Sayannaguda	17.451	78.021
+Secunderabad	17.434	78.501
+Secunderabad	17.504	78.543
+Seelam Pally	17.857	78.133
+Seetarampur	17.212	78.130
+Seetharam Thanda	17.759	78.276
+Seetharam Thanda	17.829	78.352
+Seetharam Thanda	17.932	78.158
+Seetharampalle	17.889	78.547
+Seethya Thanda	17.090	78.861
+Serella	17.326	78.895
+Seri	17.898	78.377
+Seri Faizabad	17.841	78.137
+Seri Ramreddiguda	17.725	78.077
+Seri Sultanpur	17.555	78.309
+Seri Thanda	17.884	78.186
+Seriguda	17.080	78.356
+Seriguda	17.177	78.139
+Seriguda	17.213	78.622
+Seriguda	17.478	78.194
+Seriguda Bhadrapalli	17.080	78.356
+Serigudem	17.173	78.905
+Serilingampalle	17.493	78.302
+Seripalle	17.934	78.693
+Seripalli	17.789	78.619
+Seripalli	17.934	78.693
+Seripalli	17.978	78.578
+Seripally	17.979	78.076
+Seripally Bandaram	17.977	78.583
+Seriramreddiguda	17.724	78.077
+Serlulla	17.326	78.895
+Serneni Guda	17.305	78.998
+Sethya Thanda	17.805	78.186
+Settipalle Kalan	17.959	78.304
+Sevdarguda	17.617	78.341
+Shabad	17.162	78.132
+Shabas Gudem	17.854	78.881
+Shabashpalle	17.815	78.430
+Shadnagar	17.067	78.205
+Shah Ali Banda	17.353	78.472
+Shahabad	17.162	78.132
+Shahajadi Guda	17.661	78.523
+Shahidnagar Kalan	17.857	78.402
+Shahmirpet	17.595	78.575
+Shahpur	17.220	78.336
+Shahpur	17.323	78.241
+Shahpurnagar	17.514	78.445
+Shaikpet	17.406	78.401
+Shaireddiguda	17.186	78.194
+Shairkhanpalle	17.668	78.292
+Shakaram	17.775	78.591
+Shakharam	17.777	78.588
+Shambipur	17.565	78.373
+Shambupuram	17.565	78.373
+Shamirpet	17.594	78.574
+Shamirpet Nadi	17.532	78.836
+Shamsabad	17.261	78.396
+Shamshabad	17.261	78.393
+Shanidnagar	17.841	78.381
+Shankar Thanda	17.832	78.389
+Shankaraj Kondapur	17.989	78.346
+Shankarampet Rural	17.987	78.404
+Shankardeopalli	17.445	78.143
+Shankarpalli	17.453	78.132
+Shankarpuram	17.207	78.378
+Shankrajpalli	17.899	78.376
+Shankrampet	17.987	78.404
+Shanti Nagar	17.522	78.580
+Shantinagar	17.399	78.458
+Shapur Tanda	17.215	78.336
+Sheena Thanda	17.444	78.839
+Shekotla	17.970	78.463
+Shekya Thanda	17.956	78.181
+Shemsireddypally	17.864	78.398
+Sheonur	17.940	78.486
+Sheri Guda	17.178	78.139
+Sheriguda	17.209	78.619
+Sherigudam	17.036	78.959
+Sherila	17.888	78.551
+Sherkhanpalli	17.668	78.292
+Sheropally	17.789	78.618
+Shetpalli	17.959	78.304
+Shilpa Kala Vedika	17.451	78.379
+Shilparamam Crafts Village	17.453	78.378
+Shivaigudem	17.737	78.363
+Shivajinagar	17.549	78.211
+Shivampet	17.788	78.371
+Shivannaguda	17.005	78.886
+Shivrampalli	17.327	78.428
+Showripur	17.954	78.586
+Shrihagar	17.362	78.330
+Shyamlal Buildings	17.446	78.461
+Siddapur	17.056	78.353
+Sidenti	17.267	78.392
+Sidiur	17.359	78.001
+Sidloor	17.358	78.001
+Siglipuram	17.157	78.438
+Sikandarpur	17.761	78.196
+Sikandrapuram	17.762	78.195
+Sikindalapuram	17.745	78.433
+Sikindlapur	17.746	78.433
+Singaipalli	17.546	78.543
+Singaipalli	17.694	78.616
+Singaipalli	17.783	78.654
+Singaipalli	17.849	78.667
+Singamarri Thanda	17.824	78.250
+Singannaguba	17.727	78.564
+Singannaguda	17.722	78.548
+Singapoor Township	17.438	78.654
+Singapore Township	17.441	78.649
+Singappagadda	17.359	78.110
+Singappaguda	17.359	78.110
+Singapur	17.469	78.126
+Singaram	17.657	78.425
+Singaram	17.797	78.889
+Singaram	17.924	78.749
+Singari Cheruvu	17.311	78.929
+Singatam	17.907	78.723
+Singawaram	17.797	78.889
+Sirampet	17.672	78.105
+Sirgarpalli	17.818	78.720
+Sirisinagandla	17.997	78.833
+Sirpur	17.811	78.143
+Sirpuram	17.812	78.143
+Sirsangundia	17.998	78.831
+Sirvankunta	17.423	78.914
+Sitaphalmandi	17.430	78.517
+Sitaramguda	17.372	78.548
+Sitarampalle	17.792	78.556
+Sitarampalli	17.792	78.556
+Sitarampet	17.175	78.680
+Sitarampur	17.212	78.130
+Sitarampur	17.473	78.478
+Sitarampur	17.747	78.268
+Sitha Vanigudem	17.350	78.812
+Sitya Thanda	17.794	78.350
+Sivampalli	17.827	78.593
+Sivampet	17.674	78.104
+Sivanagar	17.612	78.272
+Sivar Venkatapur	17.733	78.739
+Sivarampalli	17.327	78.428
+Sivareddigudem	17.367	78.871
+Siwampet	17.788	78.370
+Snow world	17.414	78.481
+Sokla Thanda	17.422	78.869
+Solakpalle	17.640	78.284
+Solakpalle Thanda	17.631	78.267
+Solipet	17.234	78.220
+Solipet	17.605	78.740
+Solipur	17.039	78.211
+Somajiguda	17.426	78.459
+Somakkapet	17.869	78.141
+Somaram	17.678	78.503
+Somaram	17.732	78.994
+Somawaram	17.435	78.765
+Somineni Tanda	17.069	78.616
+Somla Thanda	17.776	78.291
+Somla Thanda	17.862	78.158
+Somla Thanda	17.983	78.510
+Sompet	17.869	78.141
+Songudem	17.355	78.896
+Soraram	17.951	78.399
+Sovati Vagu	17.601	78.099
+Sreenivasulaguda	17.142	78.200
+Sreeram Nagar	17.328	78.994
+Sreerangavaram	17.657	78.425
+Sri Kalki Heights	17.490	78.342
+Srigiripalle	17.818	78.720
+Srinagar	17.198	78.474
+Srinivasapur	17.710	78.786
+Srinivaspuram	17.710	78.786
+Srinivasulaguda	17.142	78.200
+Sriram Nagar	17.268	78.257
+Sriramnagar	17.267	78.255
+Srirampur	17.716	78.558
+Srirangapur	17.091	78.084
+Subhanpur	17.101	78.350
+Subprabhat Colony	17.421	78.646
+Sudhapal Tanda	17.138	78.295
+Sukkamettu	17.156	78.081
+Sulakampalli	17.639	78.284
+Sultan Bazar	17.387	78.488
+Sultannagar	17.456	78.432
+Sultanpalle	17.268	78.303
+Sultanpur	17.277	78.492
+Sultanpur	17.555	78.309
+Sultanpur	17.719	78.090
+Sultanshahi	17.351	78.487
+Sundaraiah Colony	17.256	78.882
+Sundaram colony	17.524	78.512
+Sunkene Palle	17.261	78.987
+Sunset Viewpoint	17.415	78.479
+Suraipalli	17.383	78.909
+Surampalle	17.988	78.610
+Surampalli	17.988	78.612
+Surangal	17.297	78.273
+Suraram	17.548	78.428
+Suraram	17.951	78.400
+Sure Palle	17.383	78.908
+Sureddi Itkyal	17.781	78.025
+Surkanti Guda	17.261	78.932
+Surkantigudem	17.185	78.898
+Surmaiguda	17.293	78.690
+Surmayaguda	17.292	78.687
+Sururnagar	17.356	78.533
+Surya Thanda	17.712	78.267
+Sutaguda	17.607	78.479
+Swamulavari Lingotam	17.295	78.950
+Swamulwadi Lingawatam	17.295	78.951
+Swarnagiri Colony	17.416	78.642
+TSIIC Hill Manchirevula	17.377	78.346
+Tadbund Hyderabad	17.345	78.454
+Taddanpalle	17.701	78.081
+Taddarpalli	17.754	78.678
+Tadla Singawaram	17.265	78.921
+Tadlakalva	17.140	78.594
+Tadlapalle	17.641	78.087
+Tadlapalli	17.236	78.124
+Tadlapalli	17.642	78.086
+Tadlapally	17.236	78.124
+Tadoor	17.987	78.941
+Takapuram	17.483	78.926
+Takkallapally Thanda	17.012	78.685
+Takkellapalli Tanda	17.012	78.685
+Takkinagaram	17.616	78.606
+Talaguda	17.186	78.738
+Talapur	17.467	78.284
+Talawaram	17.359	78.062
+Talkatta	17.298	78.208
+Tallaguda	17.185	78.277
+Tallagudem	17.619	78.991
+Tallapallygadda Thanda	17.799	78.361
+Tallaram	17.360	78.061
+Tallasingaram	17.265	78.921
+Tammadabai Thanda	17.531	78.010
+Tandur	17.987	78.941
+Tangad Palle	17.234	78.893
+Tangadapally	17.374	78.058
+Tangadpalli	17.374	78.059
+Tangallapalli	17.042	78.052
+Tangatoor	17.413	78.179
+Tangatur	17.413	78.179
+Tangedupalli	17.236	78.894
+Tannery	17.521	78.505
+Tapaspalli	17.900	78.846
+Taramati Baradari	17.376	78.378
+Taranagar	17.491	78.317
+Tardanpalli	17.701	78.081
+Tardmatipeta	17.357	78.679
+Tarkhanpet	17.686	78.211
+Tarnaka	17.427	78.535
+Tarnaka Flyover;TGSRTC Hospital	17.426	78.531
+Tarur	17.290	78.614
+Tatabasanpally	17.862	78.477
+Tatamamanpalli	17.861	78.478
+Tatiparti	17.003	78.596
+Teegul	17.820	78.771
+Teegul Narsapur	17.860	78.859
+Tekmal	17.973	78.038
+Tekul Somaram	17.406	78.954
+Tekulapalle	17.144	78.079
+Tellarall Thanda	17.823	78.174
+Telugudam	17.404	78.668
+Tenkampet	17.910	78.608
+Tenugu Guda	17.412	78.670
+Teratpalli	17.053	78.940
+Terpole	17.538	78.025
+Thalla Gudem	17.619	78.991
+Thallagadda Thanda	17.835	78.244
+Thallapalli Guda	17.188	78.737
+Thammmaloni Bai	17.311	78.899
+Thangallagudem	17.151	78.975
+Thapaspalle	17.901	78.847
+Thatiparthy	17.003	78.596
+Theegapur	17.162	78.269
+Thimmakkapalle	17.835	78.705
+Thimmapur	17.129	78.557
+Thimmapur	17.169	78.287
+Thimmapur	17.266	78.001
+Thimmapur	17.777	78.344
+Thimmapur	17.843	78.796
+Thimmapur	17.848	78.242
+Thimmareddy Guda	17.237	78.112
+Thimmareddypally	17.935	78.856
+Thimmayapalli	17.068	78.518
+Thipparam	17.907	78.753
+Thirmalapur	17.807	78.291
+Tholkatta	17.298	78.208
+Thoompalle	17.095	78.010
+Thoorupu Guntur	17.924	78.995
+Thourya Thanda	17.833	78.397
+Thukaram Thnada	17.719	78.283
+Thukkapur	17.968	78.111
+Thukkuguda	17.210	78.479
+Thumbai	17.237	78.974
+Thumkunta	17.592	78.698
+Thumukunta	17.565	78.555
+Thunki	17.807	78.227
+Thurka Guda	17.153	78.619
+Thurpa Khurd	17.156	78.327
+Thurupuguda	17.304	78.922
+Tigal Narsapur	17.860	78.859
+Tigalnagar	17.541	78.278
+Tigapur	17.162	78.269
+Tigula	17.819	78.771
+Tikalpalli	17.144	78.080
+Tikya Thanda	17.758	78.363
+Timinareddipalli	17.936	78.856
+Timmaiguda	17.375	78.654
+Timmaipalli	17.546	78.616
+Timmaipalli	17.834	78.704
+Timmaipalli	17.901	78.495
+Timmaipalli	17.956	78.624
+Timmaipalli	17.978	78.479
+Timmakkapalli	17.955	78.625
+Timmapur	17.129	78.557
+Timmapur	17.175	78.296
+Timmapur	17.266	78.001
+Timmapur	17.579	78.858
+Timmapur	17.644	78.729
+Timmapur	17.718	78.520
+Timmapur	17.777	78.343
+Timmapur	17.844	78.799
+Timmapur	17.848	78.242
+Timmarajgudem	17.772	78.994
+Timmareddiguda	17.237	78.113
+Tippai Guda	17.177	78.776
+Tippaigudam	17.177	78.779
+Tipparam	17.907	78.753
+Tirmalapur	17.222	78.061
+Tirmalapur	17.696	78.813
+Tirmalapur	17.806	78.291
+Tirmalapur	17.942	78.597
+Tirmalgiri	17.539	78.756
+Tirmalgiri	17.552	78.944
+Tirmalgiri	17.976	78.721
+Tirmalpur	17.942	78.596
+Tirpol	17.538	78.026
+Tirumala Enclave	17.524	78.510
+Tirumalagiri	17.475	78.507
+Tirumalapur	17.222	78.061
+Todelguda	17.602	78.067
+Togarpaalli	17.586	78.025
+Togurpalle	17.587	78.025
+Tolichowki	17.400	78.412
+Tolkatta	17.300	78.210
+Tolluruguda	17.535	78.281
+Tonapalli	17.246	78.373
+Tondelguda	17.602	78.067
+Toole Khurd	17.084	78.613
+Top Konda	17.516	78.075
+Topgonda	17.505	78.084
+Topkonda	17.504	78.084
+Topya Thanda	17.892	78.131
+Touriya Thanda	17.748	78.033
+Trimulgherry	17.479	78.514
+Tujalpur	17.821	78.284
+Tukkuguda	17.209	78.477
+Tukya Thanda	17.784	78.340
+Tulanguda	17.008	78.343
+Tule Kalan	17.102	78.630
+Tulekalan	17.100	78.629
+Tuljapur	17.821	78.284
+Tuljarampet	17.722	78.260
+Tulsinagar	17.087	78.451
+Tumbai Tanda	17.198	78.826
+Tumikigadda Thanda	17.599	78.133
+Tumkuhta	17.592	78.699
+Tumkunta	17.565	78.555
+Tumlur	17.128	78.460
+Tummalapalle	17.133	78.015
+Tummalapalle	17.929	78.234
+Tummalpalli	17.133	78.014
+Tummalpalli	17.297	78.852
+Tumpalli	17.095	78.010
+Tunki	17.758	78.574
+Tunki	17.807	78.227
+Tunki Bolarum	17.729	78.591
+Tunki Makta	17.767	78.553
+Tunkibollaram	17.729	78.590
+Tunkikhalasa	17.758	78.573
+Tupakulapalle	17.772	78.445
+Tupakulapalli	17.772	78.444
+Tuprampeta	17.291	78.761
+Tupran	17.841	78.478
+Tupranpet	17.292	78.761
+Turakapally	17.673	78.594
+Turkadayara	17.506	78.662
+Turkaguda	17.105	78.535
+Turkaguda	17.153	78.619
+Turkaguda	17.323	78.808
+Turkagudem	17.654	78.295
+Turkai Khanapur	17.686	78.209
+Turkal Khanapur	17.686	78.211
+Turkapalle	17.654	78.829
+Turkapalli	17.542	78.516
+Turkapalli	17.655	78.830
+Turkapalli	17.673	78.594
+Turkha Daira	17.506	78.662
+Turkonkunta Tanda	17.475	78.215
+Turupguda	17.304	78.925
+Ualapalli	17.284	78.436
+Ubagunta	17.187	78.082
+Udamgadda	17.316	78.458
+Udaypur	17.919	78.602
+Uddemarri	17.618	78.680
+Udepur	17.919	78.602
+Ulli Thimmaipalle	17.979	78.478
+Umarkhanguda	17.265	78.673
+Umerkhanguda	17.272	78.670
+Ummethyal Lalapet	17.157	78.027
+United Palmakole	17.187	78.302
+Upalguda	17.410	78.537
+Upariguda	17.495	78.624
+Uparpalli	17.573	78.587
+Uplingapalli	17.930	78.363
+Uppal	17.403	78.561
+Uppal Kalan	17.406	78.559
+Uppalguda	17.300	78.650
+Upparapalle	17.574	78.588
+Upparguda	17.190	78.616
+Upparguda	17.727	78.067
+Uppargudem	17.727	78.068
+Uppari Domadugu	17.650	78.370
+Upparigudem	17.450	78.549
+Upparpalli	17.359	78.421
+Upperpally	17.358	78.420
+Uppugadda Tanda	17.144	78.412
+Uppuguda	17.341	78.484
+Uppulingapur	17.930	78.363
+Uralla	17.357	78.130
+Usikebhavi	17.523	78.293
+Usirikapalle	17.821	78.396
+Utarpalli	17.548	78.068
+Utharpalle	17.548	78.067
+Utla	17.633	78.309
+Utlapalle	17.014	78.527
+Utlapalli	17.014	78.527
+Utrasualli	17.142	78.070
+Uttaraspalle	17.142	78.070
+VST X Roads	17.405	78.502
+Vachya Thanda	17.111	78.864
+Vadagupalli	17.563	78.297
+Vadlavanibhawi	17.041	78.598
+Vagunuthi	17.680	78.640
+Vaila Palle	17.096	78.896
+Vailakunta Tanda	17.050	78.541
+Vailal	17.622	78.352
+Vakeelsabthanda	17.613	78.133
+Vallabharayunigutta Tanda	17.456	78.209
+Vallyanaik Thanda	17.023	78.688
+Valya Thanda	17.816	78.299
+Valya Thanda	17.938	78.137
+Vanasthalipuram	17.330	78.568
+Vanka Mamidi	17.357	78.883
+Vanneguda	17.516	78.686
+Vantimamidi	17.705	78.610
+Vardarajpur	17.735	78.769
+Vardhavani Cheru Thanda	17.872	78.378
+Variguntham	17.944	78.170
+Vasanth Nagar Colony	17.415	78.496
+Vasuram Thanda	17.828	78.296
+Vasuram Thanda	17.875	78.179
+Vasuram Thanda	17.948	78.229
+Vattinagulapally	17.419	78.292
+Vattipally	17.824	78.851
+Vattur	17.856	78.437
+Vavillakunta Thanda	17.051	78.541
+Vbc Colony	17.548	78.163
+Vechareni	17.936	78.943
+Veera Nagar	17.872	78.609
+Veerabhadranagar Colony	17.666	78.372
+Veeranna Gudem	17.660	78.353
+Veerannapet	17.372	78.229
+Veerannapet	17.870	78.991
+Veerareddypalle	17.871	78.588
+Veerlapalle	17.135	78.224
+Velikattu	17.989	78.903
+Velimela	17.477	78.239
+Veljerla	17.040	78.272
+Vellanki Agros	17.248	78.263
+Velmula	17.476	78.239
+Veltur	17.647	78.001
+Veluru	17.803	78.545
+Vendikol	17.668	78.135
+Vendikole	17.669	78.135
+Vengal Rao Nagar	17.443	78.435
+Venkamma Guda	17.226	78.110
+Venkammaguda	17.169	78.226
+Venkanna Guda	17.170	78.344
+Venkanna Guda	17.337	78.044
+Venkat Raopet (H)	17.823	78.225
+Venkata Kristnapuram	17.687	78.117
+Venkatadri Township	17.421	78.640
+Venkataipalle	17.848	78.523
+Venkatakistapur	17.686	78.118
+Venkatam Bai	17.311	78.910
+Venkatambai Thanda	17.176	78.854
+Venkatapur	17.251	78.246
+Venkatapur	17.297	78.491
+Venkatapur	17.415	78.665
+Venkatapur	17.702	78.974
+Venkatapur	17.732	78.741
+Venkatapur	17.831	78.444
+Venkatapur	17.838	78.281
+Venkatapur	17.861	78.792
+Venkatapur	17.918	78.139
+Venkatapur	17.972	78.209
+Venkatapur(B.C Colony)	17.805	78.807
+Venkatapur(R)	17.839	78.281
+Venkatapuram	17.251	78.246
+Venkatapuram	17.414	78.665
+Venkatapuram	17.496	78.504
+Venkataput Agraharam	17.792	78.510
+Venkataratnapur	17.862	78.489
+Venkateshwara Thanda	17.040	78.739
+Venkatraopet	17.822	78.225
+Venkatraopet	17.986	78.683
+Venkatreddipalli	17.014	78.106
+Venkiryal	17.031	78.044
+Verkat Palle	17.342	78.942
+Vichirani	17.936	78.942
+Vidya Nagar Junction	17.401	78.509
+Vidyanagar	17.402	78.510
+Vijay Nagar Colony	17.398	78.453
+Vijaynagar Colony	17.395	78.453
+Vinayakraonagar	17.454	78.413
+Virabhadraswami Temple	17.372	78.340
+Virlapalli	17.134	78.223
+Virulaguda	17.382	78.966
+Vishwanathpalli	17.973	78.912
+Vishwanathpur	17.044	78.037
+Viswanathapalle	17.972	78.893
+Vithyal	17.019	78.148
+Vittal Thanda	17.809	78.300
+Vitur	17.856	78.437
+Wadakpally	17.562	78.298
+Wadaparti	17.560	78.833
+Waddapalli	17.879	78.578
+Waddepalle	17.670	78.244
+Waddepalle	17.879	78.578
+Waddepalli	17.670	78.244
+Waddera Colony	17.552	78.217
+Waddera Colony	17.557	78.165
+Wadderawada	17.810	78.507
+Wadderawada	17.929	78.789
+Wadderawada	17.966	78.853
+Waddiaram	17.960	78.464
+Wadiaram	17.960	78.465
+Wailal	17.621	78.352
+Wailapall	17.096	78.897
+Walur	17.803	78.544
+Wamal	17.945	78.742
+Wampugudem	17.498	78.568
+Wangapalli	17.575	78.981
+Waniguda	17.516	78.686
+Wankamamidi	17.357	78.882
+Wanpalli	17.120	78.008
+Wardrajpuram	17.734	78.769
+Warga	17.775	78.617
+Wargal	17.775	78.617
+Warigurtam	17.942	78.171
+Warkatpalli	17.344	78.945
+Wasalmari	17.673	78.811
+Wati Nagalapalli	17.418	78.293
+Watipalli	17.823	78.853
+Watli Vagu	17.499	78.634
+Weaker Section Colony	17.556	78.117
+Weavers Colony	17.238	78.894
+Welijorla	17.040	78.272
+Wodayaguda	17.568	78.952
+Wudemari	17.619	78.681
+Yacharam	17.045	78.665
+Yadagirigutta	17.584	78.947
+Yadaram	17.667	78.578
+Yadaram Thanda	17.668	78.575
+Yadawaram	17.668	78.577
+Yadgarpally	17.547	78.632
+Yadgirpalli	17.547	78.633
+Yadgirpalli	17.592	78.955
+Yakutpura	17.359	78.486
+Yalaballi	17.645	78.885
+Yallamma Tanda	17.070	78.754
+Yallampalli	17.089	78.111
+Yaltur	17.647	78.002
+Yamjal	17.269	78.577
+Yankambhavi Tanda	17.175	78.854
+Yankammagudam	17.169	78.227
+Yankataipalli	17.848	78.522
+Yankunta	17.065	78.163
+Yanukunta	17.489	78.231
+Yapral	17.503	78.541
+Yarapalli	17.760	78.756
+Yarapalli	17.926	78.773
+Yarawaram	17.858	78.020
+Yarra Kunta	17.158	78.613
+Yarvaguda	17.410	78.127
+Yasojigudem	17.635	78.996
+Yavapur	17.821	78.510
+Yawapur	17.820	78.511
+Yedarguda	17.527	78.035
+Yedira	17.031	78.003
+Yeelammaguda	17.679	78.251
+Yekya Thanda	17.768	78.385
+Yelchanpalli	17.923	78.813
+Yeldurthy	17.905	78.372
+Yeldurti	17.907	78.372
+Yelgeguttatanda	17.842	78.150
+Yelgonda Guda	17.137	78.121
+Yeliminedu	17.145	78.594
+Yelimineti Vagu	17.192	78.626
+Yelka Guda	17.351	78.228
+Yelkal	17.849	78.580
+Yelkanti	17.850	78.581
+Yelkatur	17.988	78.891
+Yelkicherla	17.075	78.084
+Yelkurthi	17.971	78.074
+Yellagiri	17.268	78.840
+Yellaguda	17.625	78.665
+Yellaiguda	17.859	78.816
+Yellakonda	17.440	78.037
+Yellakurti	17.970	78.074
+Yellambai	17.269	78.849
+Yellamma Thanda	17.068	78.752
+Yellammagudem	17.679	78.250
+Yellampalle	17.986	78.032
+Yellampalli	17.984	78.034
+Yellampet	17.683	78.490
+Yellapur	17.697	78.243
+Yellareddiguda	17.431	78.443
+Yellareddiguda	17.490	78.574
+Yellareddyguda Thanda	17.760	78.242
+Yellargiri	17.267	78.841
+Yelmakanna	17.090	78.958
+Yelmakanna	17.915	78.234
+Yelwarthy	17.429	78.145
+Yelwarti	17.429	78.145
+Yemjal	17.565	78.523
+Yemkunta	17.489	78.231
+Yenagandi Tanda	17.198	78.848
+Yenagulamadugu	17.052	78.317
+Yengalguda	17.217	78.706
+Yengalgudam	17.218	78.707
+Yengondla	17.919	78.088
+Yenigandla	17.920	78.090
+Yenkammaguda	17.226	78.110
+Yenkannaguda	17.166	78.341
+Yenkannaguda	17.337	78.043
+Yenkapalle	17.324	78.311
+Yenkapalli	17.385	78.137
+Yenkatapur	17.494	78.504
+Yenkatapur	17.848	78.591
+Yenkatraopet	17.986	78.683
+Yenkepalle	17.324	78.311
+Yenkepally	17.385	78.137
+Yenteru River	17.274	78.300
+Yenugumidi Thanda	17.162	78.383
+Yenuguwanigudem	17.356	78.818
+Yepur	17.201	78.991
+Yerdanur	17.613	78.163
+Yergipalli	17.633	78.048
+Yerlapalli	17.405	78.143
+Yerra Golla Thanda	17.002	78.684
+Yerra Kunta Thanda	17.807	78.174
+Yerra Thanda	17.877	78.188
+Yerragunta	17.145	78.230
+Yerragunta Vagu	17.275	78.297
+Yerraguntla Bavi	17.363	78.929
+Yerrakunta	17.153	78.913
+Yerrakunta	17.158	78.613
+Yerrakunta	17.305	78.473
+Yerrambelly	17.461	78.954
+Yerraram	17.859	78.020
+Yerroniguda	17.197	78.112
+Yerronigudam	17.196	78.112
+Yerva Guda	17.410	78.127
+Yethbarpalle	17.272	78.207
+Yetla Yerravatti	17.247	78.094
+Yousufguda	17.439	78.428
+Yusufguda	17.435	78.431
+Yusufkhanpalli	17.757	78.735
+ZTC Jn	17.455	78.555
+Zafferguda	17.497	78.657
+Zalaguda	17.272	78.145
+Zamistanpur	17.415	78.501
+Zamistapur	17.414	78.503
+Zapthi Nacharam	17.993	78.866
+Zapthi Singaipalle	17.694	78.615
+Zoopochamma Thanda	17.820	78.194
+alawa bibi	17.366	78.486
+mulugu	17.845	78.681
+old admin bldg opp ladies hostel	17.412	78.522
+park	17.406	78.490
+saigeetha ashramam	17.579	78.502
+shilparamam	17.453	78.379
+subba ram reddy	17.378	78.549

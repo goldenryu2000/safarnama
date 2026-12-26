@@ -1,0 +1,3043 @@
+Acheli	18.516	81.288
+Achkat	18.409	81.187
+Adam Dongri	18.917	81.612
+Adhikariras	18.501	81.615
+Adibasi colony	18.082	81.741
+Admapara	18.930	81.788
+Adpal	18.580	81.569
+Adval	18.716	81.638
+Adval Bade	18.725	81.647
+Adwal	18.924	81.674
+Agruvarapara	18.706	81.345
+Akarapalle	18.346	81.734
+Akharpali	18.347	81.735
+Akkuru	18.557	81.957
+Akru	18.556	81.961
+Alamagunda	18.196	81.136
+Alarmadgu	18.059	81.301
+Alikonda	18.915	81.483
+Allul	18.389	81.821
+Alnar	18.557	81.250
+Alnar	18.957	81.265
+Alupara	18.510	81.417
+Alur	18.388	81.821
+Alva Bade	18.945	81.770
+Alva Chhote	18.979	81.781
+Amapenta	18.040	81.086
+Ambagachhiaguda	18.285	81.922
+Ambaguda	18.093	81.759
+Amirgarh	18.705	81.789
+Amlipara	18.709	81.315
+Andakhodra	18.929	81.488
+Andalguda	18.318	81.958
+Andipara	18.578	81.359
+Andri	18.606	81.121
+Andumpal	18.577	81.710
+Anlaguda	18.285	81.944
+Anna Dongri	18.724	81.552
+Antkariras	18.504	81.618
+Antolipara	18.788	81.456
+Arabati	18.044	81.919
+Aranpur	18.501	81.307
+Araveti	18.048	81.900
+Aravetigudem	18.054	81.891
+Arden Metta	18.748	81.986
+Aretongu	18.044	81.052
+Argatta	18.092	81.457
+Arjalpara	18.782	81.649
+Arkatong	18.552	81.627
+Arlampalli	18.147	81.384
+Arlapenta	18.031	81.053
+Arnamala	18.111	81.872
+Arrapalli	18.224	81.028
+Aru Gutta	18.203	81.601
+Arumapara	18.898	81.572
+Arunamal	18.111	81.872
+Arval Dongri	18.662	81.853
+Arwe	18.542	81.354
+Atamipara	18.489	81.304
+Atapal	18.509	81.507
+Atkanpara	18.623	81.731
+Atrajpad	18.073	81.237
+Attepal	18.704	81.503
+Aunrabhata	18.905	81.347
+Autuguda	18.427	81.799
+Avundapara	18.956	81.634
+Awaspara	18.355	81.253
+Awaspara	18.710	81.789
+Awaspara	18.718	81.855
+Awrabhata	18.907	81.356
+Ayatupara	18.924	81.519
+Aytupara	18.956	81.652
+BADALI	18.163	81.798
+Babupara	18.719	81.491
+Bacheli	18.684	81.269
+Badagadam	18.765	81.659
+Badakhiaguda	18.140	81.863
+Badaliguda	18.200	81.811
+Badaliguda.	18.089	81.880
+Badam Bade	18.997	81.983
+Badam Chhote	18.993	81.990
+Badapara	18.854	81.421
+Badapara	18.922	81.629
+Bade Bacheli	18.699	81.276
+Bade Bedma	18.630	81.423
+Bade Dongri	18.919	81.710
+Bade Gudra	18.848	81.442
+Bade Surokhi	18.993	81.271
+Badebadam	18.997	81.978
+Badebedma	18.630	81.420
+Badegaddopara	18.893	81.668
+Badegudarapara	18.986	81.895
+Badegudra	18.698	81.490
+Badeharmamunda	18.684	81.443
+Badehirma	18.476	81.278
+Badekameli	18.756	81.286
+Badekedwal	18.135	81.208
+Badelakhapal	18.816	81.566
+Badepalli	18.482	81.288
+Badepaneda	18.985	81.442
+Badepara	18.577	81.365
+Badepara	18.772	81.007
+Badesatti	18.417	81.496
+Badhanpal	18.739	81.908
+Badli	18.199	81.787
+Badre	18.464	81.130
+Bagapara	18.536	81.762
+Bagdeguda	18.318	81.383
+Bagmundi	18.957	81.501
+Bagulaghat	18.556	81.725
+Bahalguda	18.451	81.861
+Baidipara	18.773	81.410
+Bailadila Range	18.615	81.231
+Bailadila Range	18.780	81.225
+Bailapalle	18.506	81.949
+Bainpal	18.664	81.266
+Baisupara	18.998	81.474
+Bajaguda	18.144	81.527
+Bakalaghat	18.555	81.726
+Bakaripara	18.967	81.399
+Bakulaghat	18.578	81.728
+Balakati	18.229	81.930
+Balaraja Gutta	18.016	81.118
+Balatekra	18.514	81.782
+Balatikara	18.508	81.767
+Baleras	18.705	81.881
+Baliras	18.682	81.866
+Ballakattiguda	18.233	81.918
+Balood	18.880	81.372
+Balpet	18.907	81.400
+Balu Metta	18.632	81.162
+Balud	18.882	81.405
+Banchi	18.772	81.275
+Bandaguda	18.250	81.929
+Bandalapal	18.967	81.172
+Bandapara	18.976	81.618
+Bandara	18.498	81.739
+Bandaras	18.547	81.588
+Bandaras	18.618	81.712
+Bandaras	18.955	81.817
+Bandarpal	18.678	81.806
+Bandarras	18.618	81.707
+Bandegudem	18.382	81.503
+Bandepara	18.914	81.525
+Bandepara	18.924	81.629
+Bandhaguda	18.328	81.969
+Bandhaguda	18.410	81.968
+Bandhaguda 2	18.325	81.960
+Bandhaguda2	18.453	81.949
+Bandi Revu	18.014	81.980
+Bandiki	18.414	81.811
+Bandingiguda	18.122	81.621
+Bandipara	18.495	81.295
+Bandipara	18.671	81.297
+Bandipara	18.729	81.339
+Bandipara	18.871	81.665
+Bandipara	18.929	81.621
+Bangapal	18.989	81.219
+Bangiri Metta	18.989	81.516
+Bangulmunda	18.176	81.960
+Banjarapara	18.167	81.461
+Banjarapara	18.279	81.205
+Banjarin Nala	18.920	81.671
+Banjepalli	18.414	81.224
+Bankiguda	18.368	81.844
+Bankiguda	18.453	81.920
+Bankopara	18.021	81.302
+Banpalli	18.490	81.185
+Banpur	18.981	81.498
+Bansil	18.130	81.933
+Bantoopara	18.507	81.839
+Bapanam Gutta	18.096	81.577
+Bapanamma Gutta	18.074	81.004
+Bapanapalle	18.118	81.854
+Bapanapalle	18.154	81.586
+Bapanpalli	18.118	81.854
+Bapanpalli	18.152	81.586
+Barmloor	18.136	81.061
+Barrapara	18.322	81.130
+Barrem	18.534	81.383
+Barremoga	18.003	81.473
+Barrupara	18.507	81.806
+Barsapara	18.878	81.541
+Barseras	18.578	81.762
+Barsiguda	18.545	81.603
+Barsipara	18.672	81.611
+Barsiras	18.575	81.761
+Barubeda	18.885	81.683
+Barubedapara	18.907	81.720
+Basanpur	18.821	81.277
+Basaras	18.463	81.615
+Bastamundapara	18.982	81.952
+Bastanar	18.956	81.537
+Bastanar	18.969	81.573
+Bastanar	18.990	81.543
+Basuguda	18.291	81.937
+Bataguda	18.982	81.893
+Bataguda Chote	18.975	81.913
+Batanwada	18.260	81.550
+Batapali	18.333	81.940
+Batkonta	18.971	81.709
+Batriatal	18.405	81.977
+Batrital	18.402	81.969
+Batter	18.468	81.074
+Battigudem	18.198	81.161
+Battunuvada	18.260	81.551
+Bayanpalli	18.492	81.187
+Bayapada	18.050	81.756
+Bazarpara	18.864	81.700
+Bebbal Koyar	18.213	81.515
+Bechapal	18.833	81.159
+Bedma	18.651	81.415
+Bedurpali	18.588	81.980
+Beheraguda	18.103	81.902
+Beheraguda	18.276	81.938
+Behnar	18.723	81.292
+Bejjangivada	18.104	81.895
+Bekopara	18.521	81.755
+Bekupada	18.610	81.911
+Belapara	18.866	81.766
+Belvanbatta	18.965	81.997
+Bendaguda	18.250	81.929
+Bendak Dongri	18.758	81.861
+Bendrapal	18.554	81.708
+Bengloor	18.812	81.604
+Benglur	18.805	81.617
+Bengpal	18.797	81.767
+Bengpal Nadi	18.766	81.812
+Bettipara	18.989	81.598
+Bhadraguda	18.972	81.997
+Bhadrimau	18.817	81.956
+Bhairamband	18.908	81.372
+Bhairambandh	18.899	81.372
+Bhaisbandha	18.986	81.976
+Bhakchandpara	18.995	81.462
+Bhaluguda	18.105	81.981
+Bhaluguda	18.988	81.867
+Bhandaras	18.644	81.755
+Bhandarras	18.512	81.601
+Bhanpur	18.985	81.476
+Bhansi	18.772	81.278
+Bhataguda	18.976	81.912
+Bhatam	18.890	81.538
+Bhatipara	18.656	81.369
+Bhatipara	18.699	81.313
+Bhatipara	18.748	81.283
+Bhattapad	18.203	81.172
+Bhattipara	18.959	81.427
+Bhawsinghpara	18.927	81.423
+Bhejengawada	18.104	81.896
+Bheji	18.019	81.307
+Bhelwapal	18.435	81.754
+Bhimapara	18.722	81.408
+Bhimapara	18.913	81.563
+Bhimapara	18.916	81.514
+Bhimarangini	18.379	81.972
+Bhimras Metta	18.529	81.126
+Bhimsen Nadi	18.630	81.894
+Bhogam	18.908	81.307
+Bhogamguda	18.230	81.632
+Bhogamipara	18.981	81.304
+Bhokarvada	18.625	81.776
+Bhopalpatnam Zamindari	18.885	81.125
+Bhosanras	18.915	81.698
+Bhosdiras	18.918	81.697
+Bhusaras	18.621	81.520
+Bhuvanapalle	18.008	81.598
+Bijapara	18.904	81.673
+Bijla Dongri	18.822	81.833
+Bikrampalli	18.444	81.204
+Bilguda	18.034	81.400
+Bimalapara	18.871	81.449
+Bimapuram	18.314	81.095
+Bimis Dongri	18.680	81.765
+Bindrapani	18.564	81.681
+Bingamipara	18.580	81.358
+Binjam	18.945	81.300
+Birapara	18.856	81.858
+Birkanpara	18.519	81.376
+Birla	18.021	81.461
+Birsatpal	18.519	81.695
+Bisagudapara	18.990	81.883
+Bisenguda	18.326	81.726
+Bispur	18.865	81.748
+Bnamalipur	18.118	81.907
+Bochapara	18.929	81.984
+Bodaguda	18.583	81.959
+Bodako	18.423	81.521
+Bodali	18.994	81.138
+Bodam	18.940	81.324
+Bodavada	18.732	81.914
+Boddagatta	18.048	81.800
+Boddeluguda	18.089	81.736
+Boddeluguda	18.199	81.787
+Bodenar	18.867	81.586
+Bodenar	18.899	81.563
+Bodepalli	18.538	81.202
+Bodepara	18.508	81.396
+Bodetapara	18.892	81.553
+Bodigeta	18.048	81.799
+Bodiguda	18.081	81.426
+Bodiliguda	18.089	81.880
+Bodipara	18.542	81.365
+Bodrajpader	18.062	81.279
+Bodumpad	18.267	81.483
+Bogan	18.675	81.790
+Boilapari	18.513	81.950
+Boilapari1	18.504	81.949
+Bojipara	18.509	81.401
+Bokraodar	18.649	81.855
+Bomdapara	18.941	81.543
+Bomed	18.271	81.047
+Bondaguda	18.231	81.632
+Bondenar	18.887	81.578
+Bondey	18.609	81.936
+Bondikiguda	18.413	81.810
+Bondiyapara	18.593	81.587
+Boorkpal	18.282	81.202
+Bopavada	18.609	81.835
+Bora Kondasanvali	18.515	81.241
+Boragapara	18.739	81.351
+Boraguda	18.347	81.615
+Boraiguda	18.458	81.950
+Borguda	18.413	81.682
+Borikoiliguda	18.360	81.968
+Borkaipara	18.690	81.567
+Borkogudiam	18.425	81.521
+Borrapara	18.532	81.474
+Botaras	18.466	81.755
+Botetong	18.191	81.035
+Botetongu	18.191	81.035
+Boyapara	18.551	81.538
+Btapalli	18.338	81.938
+Buchlagundi Konda	18.037	81.964
+Budaras	18.656	81.726
+Buddapada	18.745	81.851
+Budduguda	18.277	81.942
+Budelmettapada	18.022	81.990
+Budelpada	18.043	81.942
+Budgibhata	18.932	81.826
+Budgibhatapara	18.922	81.839
+Budhupara	18.965	81.578
+Budide	18.452	81.861
+Buduguda	18.285	81.937
+Budupara	18.883	81.900
+Budutikarka	18.776	81.474
+Bui Tulasi	18.685	81.982
+Burdaguda	18.099	81.631
+Burdagudem	18.392	81.457
+Burdi	18.463	81.817
+Burdikarka	18.779	81.474
+Burdipara	18.892	81.553
+Burgalanka	18.083	81.198
+Burgam	18.505	81.400
+Burgatekra	18.503	81.791
+Burgihat	18.931	81.826
+Burgudem	18.320	81.463
+Burgudem	18.357	81.601
+Burgudem	18.434	81.070
+Burgudempad	18.365	81.618
+Burgum	18.506	81.401
+Burideyi	18.465	81.816
+Burji	18.745	81.080
+Burjipara	18.699	81.504
+Burkalanka	18.083	81.198
+Burkalipara	18.939	81.955
+Burkapalli	18.281	81.200
+Burkapara	18.911	81.490
+Burkatpara	18.661	81.616
+Burudi	18.462	81.824
+Burungpal	18.994	81.756
+Busakariguda	18.273	81.940
+Busupaka	18.034	81.891
+Butapara	18.655	81.690
+Butipara	18.690	81.921
+Chakabuka Nadi	18.668	81.902
+Chakiras	18.711	81.775
+Chalanaguda	18.380	81.861
+Chalanpara	18.892	81.579
+Chalanpoda	18.296	81.911
+Chalkipara	18.688	81.270
+Chalkipara	18.926	81.402
+Chalkiras	18.712	81.774
+Challanguda	18.383	81.824
+Challanpara	18.885	81.566
+Champakhai	18.371	81.922
+Champanagar	18.414	81.921
+Chamrupara	18.874	81.916
+Chanda Metta	18.702	81.965
+Chandameta	18.730	81.995
+Chandanguda	18.482	81.925
+Chandenar	18.821	81.387
+Chandragiri	18.884	81.782
+Charikiguda	18.373	81.871
+Chedrapal	18.668	81.809
+Chenchuguda	18.320	81.949
+Chepalaguda	18.987	81.895
+Cherali	18.866	81.170
+Cheriguda	18.208	81.945
+Cherkuguda	18.297	81.625
+Cherli	18.863	81.167
+Cheruguda	18.211	81.952
+Cheruguda	18.297	81.615
+Chheprapara	18.975	81.749
+Chhindgarh	18.523	81.754
+Chhindgupha	18.640	81.494
+Chhindhgarh	18.523	81.753
+Chhote Bodenar	18.952	81.699
+Chhotebedma	18.636	81.431
+Chhotebodenar	18.957	81.698
+Chhotegudra	18.669	81.504
+Chhotegudre	18.824	81.430
+Chhotehadmamunda	18.663	81.408
+Chhotekaklor	18.898	81.609
+Chhotekedwal	18.145	81.192
+Chhotelakhapal	18.676	81.736
+Chhotemuri	18.575	81.529
+Chhotetongpal	18.679	81.675
+Chhuragatta	18.566	81.781
+Chichod	18.416	81.570
+Chichorguda	18.417	81.571
+Chichorguda	18.442	81.112
+Chichorgudem	18.259	81.481
+Chichorvaya	18.471	81.663
+Chidipalli	18.255	81.880
+Chidpal	18.728	81.858
+Chidrapal	18.960	81.198
+Chidupalli	18.453	81.828
+Chikaras	18.524	81.722
+Chikpal	18.280	81.539
+Chikpal	18.753	81.705
+Chikpalle	18.271	81.548
+Chikpalli	18.232	81.363
+Chilkalmamidi	18.033	81.894
+Chilkhalkonta	18.951	81.866
+Chimalipenta	18.407	81.130
+Chimalvencha	18.038	81.487
+Chimili	18.399	81.127
+Chinakurithi	18.092	81.491
+Chindbhatapara	18.995	81.791
+Chindil Dongri	18.764	81.772
+Chindpal	18.728	81.858
+Chindvada	18.877	81.824
+Chinganama Gutta	18.116	81.010
+Chingapal	18.949	81.926
+Chingapal Chhote	18.953	81.926
+Chingpalpara	18.933	81.921
+Chinguppa	18.639	81.502
+Chinna Bodkel	18.365	81.049
+Chinna Hadma Munda	18.663	81.416
+Chinna Kardi	18.953	81.357
+Chinna Karkanguda	18.321	81.063
+Chinna Karli	18.981	81.361
+Chinna Kurti	18.072	81.507
+Chintaguppa	18.250	81.231
+Chintalanka	18.377	81.528
+Chintalavada	18.138	81.945
+Chintalnar	18.342	81.181
+Chiprai	18.045	81.982
+Chipurpal	18.521	81.722
+Chipuru Konda	18.032	81.945
+Chirkopa	18.650	81.903
+Chirmur	18.514	81.461
+Chitalanka	18.920	81.343
+Chitalnar	18.679	81.912
+Chitaloor	18.892	81.441
+Chitalur	18.884	81.437
+Chitapur	18.961	81.807
+Chithapal	18.567	81.925
+Chitrangipalle	18.161	81.770
+Chitrangpalli	18.161	81.769
+Chituguda	18.283	81.964
+Chokhanpal	18.815	81.052
+Cholanuguda	18.386	81.826
+Cholenpara	18.596	81.558
+Cholnar	18.621	81.319
+Chompakari	18.365	81.929
+Chondpara	18.551	81.877
+Chopel	18.510	81.653
+Chotapada	18.394	81.550
+Chotegangulawa	18.336	81.287
+Chotegurbe	18.631	81.762
+Chotehiroli	18.748	81.116
+Choutnar	18.701	81.884
+Chudil Murki	18.571	81.515
+Churbi	18.583	81.637
+Colonyguda	18.092	81.793
+Dabapadar	18.575	81.588
+Dabba	18.709	81.609
+Dabbakonta	18.133	81.275
+Dabbamarka	18.197	81.163
+Dabbapara	18.847	81.579
+Dabbaras	18.457	81.569
+Dabpal	18.931	81.495
+Dabuguda	18.122	81.922
+Dader Nadi	18.622	81.670
+Daigalpada	18.023	81.931
+Daiguda	18.163	81.754
+Dakkerpara	18.596	81.591
+Damaguda	18.212	81.951
+Damaguda	18.347	81.978
+Damaguda1	18.453	81.861
+Damapada	18.390	81.579
+Damar Dongri	18.594	81.506
+Dambaguda	18.453	81.978
+Damkagundem	18.944	81.020
+Dammaguda	18.446	81.871
+Dandabadi	18.494	81.630
+Dandipada	18.508	81.757
+Dandipadar	18.658	81.960
+Dangaguda1	18.510	81.956
+Dangariguda	18.629	81.997
+Dangaskhal	18.336	81.784
+Dangriguda	18.302	81.974
+Dangur Dongri	18.813	81.869
+Daniguda	18.342	81.942
+Dankapara	18.930	81.529
+Danniguda	18.342	81.942
+Danteshpuram	18.007	81.224
+Danteshwari Temple	18.897	81.345
+Dantespuram	18.008	81.230
+Dantewada	18.890	81.348
+Dantewara	18.690	81.639
+Dantewara	18.889	81.351
+Darapal	18.981	81.210
+Darapara	18.847	81.650
+Dararas	18.504	81.591
+Darba	18.870	81.870
+Darbha	18.355	81.731
+Darbha	18.514	81.316
+Darbha	18.869	81.870
+Darel	18.274	81.059
+Dareli	18.281	81.090
+Darraguda	18.354	81.508
+Dauramamidi	18.512	81.613
+Daya	18.605	81.490
+Dayapara	18.572	81.466
+Degalras	18.888	81.329
+Degametta	18.873	81.188
+Degmeta	18.877	81.188
+Demguda	18.151	81.647
+Dendaput	18.026	81.991
+Denga Amba	18.993	81.746
+Denga Ambapara	18.991	81.761
+Dengaamapara	18.985	81.770
+Dengiras	18.949	81.827
+Dengopara	18.684	81.551
+Deoguda	18.269	81.719
+Deoraj Dongri	18.614	81.357
+Deorguda	18.967	81.849
+Devanpara	18.551	81.741
+Devapara	18.519	81.364
+Devapara	18.895	81.708
+Devarapal	18.972	81.816
+Devarpalli	18.167	81.462
+Devipatnam	18.333	81.667
+Dewarpalli	18.176	81.459
+Dhaiguda	18.280	81.855
+Dhakadpara	18.706	81.871
+Dhamankonta	18.736	81.892
+Dhanaguda	18.316	81.872
+Dhangurabhati	18.414	81.826
+Dhanikarka	18.760	81.467
+Dhanikodata	18.680	81.568
+Dhankapada	18.142	81.873
+Dharampalli	18.283	81.678
+Dharapara	18.846	81.651
+Dharmapalle	18.287	81.680
+Dharmaram	18.032	81.066
+Dhondripal	18.633	81.839
+Dhoriguda	18.279	81.855
+Dhosalpara	18.866	81.637
+Dhruvapara	18.871	81.779
+Dhruvapara Bandemayi	18.758	81.758
+Dhurguda	18.043	81.382
+Dhurguda	18.349	81.530
+Dhurlapara	18.531	81.314
+Dhurli	18.803	81.284
+Dhurras	18.947	81.839
+Dhurvaras	18.946	81.840
+Dhurwapara	18.283	81.520
+Dhurwapara	18.430	81.595
+Dhurwapara	18.508	81.336
+Dhurwapara	18.680	81.313
+Dhurwapara	18.686	81.911
+Dhurwapara	18.766	81.446
+Dhurwapara	18.875	81.785
+Dhurwapara	18.885	81.512
+Dhurwapara	18.995	81.645
+Dilmili	18.946	81.757
+Dilmili	18.984	81.727
+Dilmili	18.988	81.772
+Dodapal	18.550	81.555
+Dodapalpara	18.570	81.560
+Doddimetta	18.190	81.873
+Doddimettaguda	18.203	81.872
+Doddl Bhima Konda	18.547	81.031
+Doditumnar	18.598	81.098
+Dodpal	18.569	81.560
+Dodripal	18.987	81.776
+Doginpara	18.390	81.347
+Dogum Dongri	18.775	81.330
+Dokaras	18.537	81.641
+Dokerichua	18.907	81.752
+Dolapara	18.655	81.709
+Doleras	18.623	81.640
+Dolgandi	18.031	81.872
+Dolgandiguda	18.041	81.892
+Dollapara	18.839	81.614
+Dollapara	18.977	81.753
+Domanpal	18.558	81.800
+Domapara	18.892	81.579
+Domapara	18.900	81.717
+Dombpara	18.865	81.769
+Dommi Dongri	18.566	81.506
+Dondabari	18.494	81.630
+Dondrapal	18.645	81.822
+Dongaguda	18.270	81.944
+Dongapara	18.686	81.490
+Dongar	18.833	81.533
+Dongar Tulasi	18.736	81.982
+Dongarayupadu	18.999	81.040
+Dongaripara	18.984	81.222
+Dongeraspara	18.954	81.819
+Dongerpara	18.390	81.347
+Dongerpara	18.482	81.343
+Dongriguda	18.748	81.020
+Dongripara	18.667	81.353
+Dongripara	18.719	81.473
+Dongripara	18.944	81.771
+Dora Metta	18.546	81.140
+Doraguda	18.037	81.765
+Doraguda	18.042	81.382
+Doraguda	18.084	81.799
+Doraguda	18.153	81.759
+Doraguda	18.515	81.944
+Doraguda	18.867	81.197
+Doragundempal	18.459	81.461
+Dorapara	18.501	81.409
+Dorapara	18.698	81.276
+Dorapara	18.738	81.323
+Dorepara	18.510	81.419
+Dorepara	18.873	81.607
+Dorepara	18.918	81.587
+Dorgiras	18.961	81.807
+Doriras	18.677	81.392
+Doriras	18.864	81.198
+Dorma	18.278	81.520
+Dormagudem	18.438	81.490
+Dornapal	18.154	81.509
+Dosalpara	18.686	81.324
+Dotra Dongri	18.776	81.646
+Dubbakonta	18.135	81.271
+Dubbatota	18.201	81.500
+Dubbumarka	18.107	81.113
+Dudamma Falls	18.685	81.962
+Dudhapali	18.097	81.642
+Dudhiras	18.650	81.548
+Dudiras	18.651	81.549
+Duduguda	18.223	81.732
+Duduguda	18.342	81.819
+Dudumeta	18.251	81.937
+Dudumetla	18.190	81.873
+Dugeli	18.676	81.314
+Dugeli	18.711	81.336
+Dukarupara	18.824	81.575
+Dukhalenka	18.086	81.927
+Dukkilanka	18.086	81.926
+Dulagundi	18.022	81.866
+Dulapara	18.996	81.627
+Duled	18.219	81.087
+Duled	18.242	81.122
+Dulgapara	18.922	81.582
+Duma Nadi	18.764	81.703
+Dumam	18.905	81.503
+Dumam Nadi	18.917	81.488
+Duman Nadi	18.998	81.188
+Dummaguda	18.990	81.842
+Dundguda	18.187	81.554
+Durandarbha	18.449	81.083
+Durandarbhac	18.436	81.089
+Duraras	18.643	81.746
+Duraras	18.874	81.827
+Durba	18.351	81.732
+Durbaguda	18.314	81.883
+Durgadevi Metta	18.331	81.373
+Durgaguda	18.414	81.655
+Durkaguda	18.282	81.946
+Durkiguda	18.992	81.924
+Durkitonga	18.642	81.758
+Durkitunga	18.640	81.789
+Durma	18.449	81.225
+Durma	18.505	81.530
+Durma Falls	18.544	81.696
+Durmaguda	18.254	81.683
+Durmaguda	18.282	81.767
+Durmaguda	18.466	81.952
+Durmapara	18.425	81.487
+Durmapara	18.519	81.541
+Durnapalle	18.153	81.518
+Durvapara	18.485	81.361
+Durvapara	18.927	81.753
+Durvaras	18.548	81.513
+Dutalguda	18.245	81.959
+Duvali Karka	18.746	81.487
+Duwalikarka	18.747	81.482
+Duwalipara	18.768	81.023
+Earbanpalli	18.151	81.800
+Edasmeta	18.699	81.036
+Edenar	18.672	81.055
+Edopara	18.444	81.460
+Ellampalli	18.415	81.244
+Ellingnar	18.786	81.896
+Elmagonda	18.201	81.129
+Enchanapalle	18.164	81.568
+Endapadu	18.113	81.246
+Endirinar	18.826	81.166
+Endopara	18.493	81.165
+Enksimetla	18.123	81.666
+Epaguda	18.031	81.724
+Epiya Dongri	18.804	81.407
+Eragapu	18.079	81.644
+Eralgudem	18.573	81.183
+Eranwal	18.769	81.633
+Erbanpalli	18.246	81.618
+Erenduvar	18.997	81.850
+Erinar	18.647	81.069
+Erka Kusum	18.370	81.999
+Ermaguda	18.467	81.953
+Ermapara	18.903	81.562
+Erogonda	18.099	81.799
+Erpa	18.610	81.653
+Erpal	18.593	81.571
+Erra Metta	18.664	81.108
+Erraguda	18.476	81.962
+Erramanapalle	18.246	81.619
+Eskel	18.911	81.706
+Etawarti	18.606	81.034
+Ettaguda	18.267	81.199
+Ettagufa	18.596	81.590
+Ettapara	18.409	81.020
+Ettepal	18.725	81.531
+Faidaguda	18.178	81.502
+Fail	18.622	81.843
+Fandiwar	18.630	81.637
+Fotakaguda	18.275	81.942
+Fulpad	18.606	81.406
+GIralakoti	18.524	81.739
+Gachalbanda	18.061	81.995
+Gachanpadu	18.050	81.241
+Gachapara	18.898	81.600
+Gachhanpalli	18.070	81.220
+Gachipara	18.651	81.337
+Gadamguda	18.971	81.927
+Gadapadar	18.752	81.434
+Gadapal	18.798	81.472
+Gadde Dongri	18.896	81.513
+Gaddiras	18.491	81.543
+Gadempara	18.579	81.454
+Gadia Tong	18.610	81.514
+Gadiam	18.598	81.470
+Gadiguda	18.290	81.675
+Gadiras	18.490	81.543
+Gadmiri	18.765	81.430
+Gaganpalli	18.026	81.413
+Gagarmetla	18.116	81.808
+Gaitapara	18.835	81.602
+Gaitapara	18.872	81.621
+Galli Nala	18.635	81.181
+Gamawada	18.809	81.298
+Gamawada	18.813	81.328
+Gampakonda	18.096	81.817
+Gampur	18.557	81.148
+Gandhari	18.440	81.332
+Gandharigudem	18.405	81.444
+Gandharpara	18.409	81.479
+Gangalaguda	18.346	81.914
+Gangaloor	18.755	81.029
+Gangalur	18.773	81.016
+Gangapara	18.625	81.744
+Gangopara	18.993	81.584
+Gangulawa	18.341	81.280
+Gangupara	18.636	81.659
+Ganjenad	18.538	81.817
+Ganjenar	18.542	81.817
+Ganjenar	18.757	81.386
+Ganjenar	18.783	81.541
+Ganjopara	18.969	81.624
+Ganmettipada	18.086	81.996
+Gantori Dongri	18.850	81.371
+Ganugulava	18.335	81.286
+Garda Dongri	18.781	81.753
+Garda Konda	18.487	81.939
+Garga	18.481	81.493
+Gargargudem	18.325	81.448
+Gariapal	18.625	81.569
+Garipal	18.635	81.567
+Gatam	18.822	81.577
+Gattapad	18.064	81.153
+Gattapad	18.359	81.319
+Gattupallipadu	18.061	81.145
+Gayatapara	18.458	81.086
+Gayatapara	18.747	81.084
+Gayatapara	18.931	81.590
+Gayatapara	18.952	81.253
+Gaytapara	18.397	81.205
+Geedam	18.453	81.677
+Genchapara	18.653	81.337
+Ghaitapara	18.556	81.171
+Ghaitapara	18.661	81.355
+Ghaitapara	18.719	81.329
+Ghaitapara	18.726	81.265
+Gidam	18.712	81.672
+Gidam	18.975	81.397
+Gidam Bade	18.724	81.674
+Gidawarli	18.896	81.730
+Gilarkoti	18.523	81.739
+Gimipali	18.016	81.564
+Ginepalle	18.019	81.566
+Girakanapalle	18.076	81.638
+Girdalpara	18.305	81.578
+Girguma Dongri	18.984	81.557
+Girkanpalli	18.065	81.648
+Giya Kortha	18.703	81.552
+Gochapara	18.861	81.859
+Godelguda	18.224	81.312
+Godrajpad	18.224	81.145
+Godre	18.847	81.441
+Gogonda	18.375	81.373
+Gogunda	18.374	81.381
+Goipad	18.562	81.270
+Golaguda	18.161	81.558
+Golagudiam	18.428	81.187
+Golla Vekur	18.338	81.565
+Gollagudiam	18.173	81.557
+Gollagudiam	18.323	81.552
+Gollagudiam	18.425	81.192
+Gollagudiam	18.431	81.640
+Gollapada	18.472	81.598
+Gollarabudi	18.521	81.339
+Gometguda	18.090	81.994
+Gompakonda	18.095	81.818
+Gonderas	18.455	81.406
+Gondhipali	18.377	81.850
+Gondi Dongri	18.822	81.690
+Gondiguda	18.404	81.147
+Gondiras	18.461	81.386
+Gondoguda	18.337	81.908
+Gondpal	18.887	81.262
+Gondpalli	18.239	81.416
+Gondpalli	18.458	81.462
+Gondpalli	18.478	81.392
+Gondpalli	18.516	81.095
+Gondpara	18.913	81.784
+Gongala	18.370	81.662
+Gongla	18.372	81.656
+Gongla	18.782	81.054
+Gongpal	18.688	81.408
+Gopinathguda	18.169	81.555
+Gorakhpali	18.010	81.490
+Gorakhpalli	18.007	81.492
+Gorali	18.598	81.594
+Gorapanka	18.705	81.825
+Gorepara	18.564	81.548
+Gorga Metta	18.656	81.533
+Gorgepara	18.743	81.088
+Gorgonda	18.174	81.449
+Gorgunda	18.178	81.443
+Gorgutapara	18.899	81.490
+Goriaguda	18.342	81.918
+Goriyapal	18.956	81.723
+Gorli	18.606	81.591
+Gorrapara	18.507	81.354
+Gorreguda	18.333	81.906
+Goru Konda	18.552	81.033
+Gorugupalle	18.009	81.490
+Gotiguda	18.474	81.867
+Gotpalli	18.635	81.060
+Gottanpalli	18.143	81.627
+Gottinapalle	18.143	81.626
+Gotum Dongri	18.578	81.503
+Goudaguda	18.333	81.905
+Goudaguda	18.492	81.977
+Govindapal	18.702	81.911
+Govindapalle	18.372	81.851
+Govindpal	18.706	81.917
+Guchagudapara	18.953	81.926
+Guddipara	18.937	81.511
+Gudelguda	18.221	81.306
+Gudiam	18.448	81.697
+Gudiyapara	18.960	81.637
+Gudra	18.569	81.816
+Gudra	18.678	81.515
+Gudra	18.716	81.491
+Gudra	18.971	81.768
+Gudrapara	18.997	81.850
+Gudse	18.762	81.659
+Gufadi	18.490	81.461
+Gufdi	18.510	81.460
+Gufdigudem	18.482	81.465
+Gujapara	18.606	81.572
+Gujjapara	18.663	81.656
+Gulluripara	18.911	81.591
+Gumada	18.432	81.303
+Gumada Saka	18.462	81.255
+Gumadpal	18.912	81.783
+Gumadpalpara	18.921	81.807
+Gumaka	18.162	81.821
+Gumda	18.904	81.443
+Gumda	18.928	81.411
+Gumiyapal	18.563	81.274
+Gumka	18.751	81.379
+Gumma	18.556	81.877
+Gummudu Metta	18.521	81.247
+Gumodi	18.462	81.255
+Gumta	18.577	81.858
+Gumtapara	18.571	81.855
+Gumuka	18.163	81.820
+Gumukaguda	18.175	81.694
+Gumukaguda.	18.156	81.832
+Gundem Dongri	18.963	81.005
+Gundrajguda	18.244	81.001
+Gunjampara	18.803	81.544
+Gupanpal	18.689	81.834
+Gupansar Cave	18.872	81.935
+Guphadilanka	18.896	81.172
+Guppapal	18.635	81.789
+Gupulanka	18.896	81.166
+Guraghat	18.422	81.827
+Gurakhunta	18.227	81.848
+Gurapa Konda	18.113	81.051
+Gurbayi	18.615	81.666
+Gurbayi Dongri	18.620	81.660
+Gurpa Konda	18.020	81.123
+Gurragunta	18.227	81.849
+Gurupada	18.615	81.960
+Gutaguda	18.479	81.634
+Guter	18.708	81.804
+Guttaguda	18.380	81.701
+Guttapada	18.483	81.628
+Guttaras	18.373	81.682
+Gutturas	18.532	81.580
+Gutumguda	18.458	81.850
+Guturas	18.532	81.580
+Guvinpal	18.538	81.322
+Hadkaras	18.500	81.616
+Hadma Munda	18.682	81.445
+Hadmapara	18.548	81.053
+Hadmapara	18.556	81.167
+Hadmapara	18.806	81.535
+Hadmapara	18.860	81.510
+Hajaripara	18.707	81.739
+Hakwa	18.856	81.034
+Halbapara	18.462	81.262
+Halbaras	18.716	81.446
+Hallur	18.914	81.060
+Halur	18.908	81.061
+Hamirgarh	18.713	81.781
+Handakodra	18.933	81.470
+Handapara	18.488	81.302
+Handi Metta	18.528	81.225
+Handopara	18.956	81.488
+Haram	18.973	81.385
+Hatpasrapara	18.872	81.695
+Haurnar	18.660	81.399
+Haurnar	18.968	81.408
+Hidpal	18.914	81.285
+Hikmiras	18.533	81.695
+Himansupalli	18.325	81.869
+Hiramgunda	18.700	81.071
+Hiriapara	18.922	81.388
+Hirmapara	18.834	81.586
+Hiroli	18.594	81.269
+Hiroli	18.726	81.137
+Hitawar	18.725	81.407
+Homaras	18.631	81.696
+Hulguda	18.249	81.790
+Hungapara	18.841	81.627
+Hurrapal	18.789	81.169
+Hurrapara	18.770	81.414
+Ichkelmamidi	18.009	81.983
+Idamipara	18.503	81.302
+Idjepal	18.630	81.804
+Ikmeras	18.531	81.707
+Ilu Metta	18.506	81.489
+Inchimetla	18.121	81.666
+Indepara	18.611	81.589
+Indripal	18.779	81.180
+Intalguda	18.215	81.728
+Irala Konda	18.419	81.942
+Iralagondi	18.280	81.697
+Iralgundi	18.281	81.697
+Irapuray Konda	18.569	81.015
+Irli	18.730	81.127
+Irpa	18.598	81.651
+Irpa	18.933	81.580
+Irpa	18.966	81.576
+Irpa Dongri	18.638	81.864
+Irsametta	18.698	81.034
+Iskabandha	18.030	81.668
+Iskalmamudi	18.072	81.995
+Itaguda	18.148	81.619
+Itanpalpara	18.273	81.048
+Ittapara	18.381	81.544
+Ittapara	18.435	81.234
+Jabanpalle	18.060	81.684
+Jabanpalli	18.060	81.684
+Jabeli	18.553	81.381
+Jadaput	18.043	81.971
+Jaddaguda	18.510	81.904
+Jaduguda	18.511	81.904
+Jagadpal	18.667	81.899
+Jagamunda	18.652	81.797
+Jagannathguda	18.511	81.958
+Jagannathpalli	18.305	81.851
+Jagaram	18.138	81.310
+Jagargonda	18.447	81.167
+Jagwaram	18.129	81.319
+Jakalgondi	18.010	81.725
+Jakalkonda	18.010	81.724
+Jalaguda	18.077	81.952
+Jalaguda	18.110	81.955
+Jalapara	18.835	81.650
+Jaliras	18.475	81.582
+Jalogal	18.111	81.955
+Jamair	18.709	81.752
+Jamavada	18.974	81.986
+Jamgaon	18.987	81.568
+Jamguda	18.872	81.819
+Jamguda	18.942	81.890
+Jamuguda	18.011	81.757
+Jandraguda	18.640	81.999
+Jangalpara	18.946	81.346
+Jangampai	18.593	81.900
+Jangampal	18.676	81.685
+Jangarpal	18.667	81.899
+Jantri	18.157	81.970
+Japodi	18.999	81.314
+Jaram	18.877	81.494
+Jarapalle	18.459	81.908
+Jarput	18.083	81.297
+Jarripara	18.696	81.473
+Jatha Metta	18.696	81.931
+Jatiya	18.922	81.745
+Jaunga	18.962	81.441
+Jawanga	18.952	81.444
+Jawepara	18.967	81.635
+Jeripara	18.703	81.472
+Jerrareddi	18.480	81.596
+Jeyporeguda	18.360	81.902
+Jhaliyaras	18.473	81.582
+Jhapra	18.397	81.730
+Jharapali	18.457	81.905
+Jharapalli	18.461	81.909
+Jhileruguda	18.482	81.899
+Jhiliguda	18.268	81.572
+Jhirka	18.835	81.262
+Jhitkagudapara	18.987	81.867
+Jhoriyabadam	18.940	81.323
+Jigidipalle	18.231	81.880
+Jigidipalle	18.276	81.585
+Jilanpad	18.265	81.395
+Jilleruguda	18.268	81.571
+Jilleruguda	18.481	81.900
+Jimmepara	18.748	81.323
+Jinhakorta	18.704	81.551
+Jirampal	18.467	81.562
+Jirampara	18.762	81.844
+Jirguda	18.442	81.022
+Jiutipalli	18.231	81.880
+Jiyapara	18.964	81.290
+Jodamba	18.022	81.970
+Jodiapara	18.889	81.677
+Jodiyapadar	18.878	81.668
+Jogal Dongri	18.725	81.985
+Jogapara	18.723	81.314
+Jonaguda	18.110	81.370
+Jondraguda	18.926	81.906
+Jongaras	18.690	81.641
+Jopar	18.914	81.949
+Jorpalle	18.007	81.617
+Jorutonga	18.450	81.779
+Jotiguda	18.415	81.989
+Junaguda	18.414	81.045
+Junapani	18.948	81.862
+Junapara	18.944	81.938
+Junglepara	18.895	81.712
+Kabasiguda	18.060	81.719
+Kacha Dongri	18.907	81.041
+Kachalwada	18.202	81.843
+Kachcheli	18.498	81.864
+Kachchelivada	18.202	81.843
+Kachchelivada	18.249	81.844
+Kacheli	18.498	81.865
+Kacheriras	18.695	81.895
+Kachirras	18.720	81.885
+Kadagondipara	18.905	81.611
+Kadalmetla	18.223	81.833
+Kadambhatapara	18.994	81.906
+Kadamguda	18.108	81.898
+Kadamguda	18.408	81.996
+Kadampal	18.665	81.287
+Kadamtikra	18.990	81.416
+Kadguda	18.498	81.963
+Kadma Bade	18.979	81.846
+Kadma Chhote	18.976	81.852
+Kadtipara	18.880	81.768
+Kadtipara	18.982	81.408
+Kagurukonda	18.135	81.802
+Kahir Dongri	18.950	81.382
+Kaisapara	18.558	81.583
+Kakadi	18.483	81.321
+Kakadi	18.579	81.322
+Kakadipadarpara	18.988	81.819
+Kakadipara	18.583	81.309
+Kakalgur	18.861	81.905
+Kakariguda	18.149	81.674
+Kakarwada	18.952	81.993
+Kakdiama	18.506	81.789
+Kakeri	18.470	81.325
+Kakerlanka	18.223	81.355
+Kakerpara	18.474	81.318
+Kakervada	18.951	81.994
+Kaklur	18.865	81.638
+Kaklur	18.910	81.607
+Kaklur Nala	18.859	81.576
+Kaknar	18.991	81.960
+Kalalpada	18.391	81.571
+Kalardoba	18.575	81.800
+Kalarpada	18.548	81.866
+Kalarpara	18.506	81.301
+Kalarpara	18.522	81.725
+Kalarpara	18.635	81.566
+Kalarpara	18.687	81.601
+Kalarpara	18.733	81.620
+Kalarpara	18.894	81.393
+Kalarpara	18.931	81.653
+Kalarpara	18.948	81.534
+Kalarpara	18.963	81.172
+Kaldapalli	18.115	81.527
+Kaldipalle	18.115	81.526
+Kalepal	18.626	81.336
+Kalewangpara	18.537	81.900
+Kalguda	18.034	81.416
+Kalgunda	18.562	81.567
+Kalimala	18.074	81.749
+Kalimela	18.073	81.749
+Kalingawan	18.544	81.901
+Kamaloor	18.854	81.279
+Kamalur	18.849	81.275
+Kamanar	18.936	81.897
+Kamaraj Konda	18.179	81.620
+Kamaraj Konda	18.222	81.711
+Kamaram	18.104	81.154
+Kamaram	18.412	81.204
+Kamarguda	18.020	81.578
+Kamarguda	18.153	81.529
+Kamarguda	18.491	81.234
+Kamarguda.	18.235	81.612
+Kameli	18.752	81.282
+Kamiliguda	18.225	81.863
+Kamkanar	18.809	81.014
+Kamlapadar	18.461	81.634
+Kamlapadar	18.499	81.818
+Kamlapadar	18.965	81.337
+Kammargudem	18.148	81.527
+Kammariguda	18.380	81.861
+Kammaruguda	18.020	81.578
+Kammarupalle	18.638	81.905
+Kampedaguda	18.147	81.500
+Kamvada	18.219	81.981
+Kanaguda	18.087	81.774
+Kanakpara	18.372	81.373
+Kanamraju Gutta	18.034	81.291
+Kandanar	18.777	81.969
+Kandeguda	18.966	81.909
+Kandiguda	18.021	81.571
+Kandkipara	18.564	81.179
+Kandkipara	18.774	81.682
+Kandkiras	18.950	81.824
+Kangaltong	18.060	81.168
+Kanger Dhara	18.874	81.923
+Kangudipara	18.419	81.491
+Kangurukonda	18.135	81.801
+Kanhayguda	18.539	81.177
+Kanhiguda	18.502	81.116
+Kanhuguda	18.070	81.830
+Kanjamipara	18.725	81.498
+Kanjili	18.513	81.925
+Kanjipani	18.539	81.731
+Kankapal	18.755	81.847
+Kankaturpadu	18.961	81.044
+Kankerpara	18.582	81.091
+Kankiguda	18.949	81.885
+Kankipada	18.445	81.626
+Kankipara	18.569	81.286
+Kankipara	18.850	81.674
+Kankipara	18.905	81.504
+Kapanapalle	18.070	81.587
+Kapanar	18.840	81.661
+Kapanpalli	18.065	81.586
+Kappathotti	18.074	81.999
+Kappegondi	18.617	81.578
+Karagundipara	18.914	81.606
+Karaigundam	18.192	81.246
+Karamguda	18.298	81.605
+Karangal Dongri	18.856	81.874
+Karasipara	18.983	81.989
+Karenjenar	18.859	81.356
+Karigundam	18.059	81.016
+Karipara	18.542	81.045
+Karipara	18.554	81.153
+Karipara	18.578	81.102
+Karka	18.658	81.459
+Karka	18.849	81.615
+Karka	18.863	81.806
+Karkapara	18.467	81.329
+Karkapara	18.523	81.103
+Karkapara	18.667	81.443
+Karkapara	18.907	81.843
+Karkatapalli	18.163	81.947
+Karli	18.955	81.357
+Karlur	18.980	81.533
+Karmamed	18.682	81.032
+Karrigudem	18.488	81.203
+Karrigundam	18.058	81.017
+Karrigundam	18.193	81.247
+Karsatiguda	18.222	81.992
+Kasalpad	18.161	81.285
+Kasanpal	18.695	81.789
+Kasaram	18.045	81.056
+Kasarpara	18.522	81.520
+Kashra bata	18.600	81.972
+Kasorakonda	18.147	81.931
+Kasorkonda	18.148	81.931
+Kasorkonda Colony	18.136	81.925
+Kasripara	18.997	81.983
+Kasturipara	18.495	81.845
+Kasugudem	18.156	81.502
+Katakanda	18.988	81.718
+Katekalyan	18.801	81.642
+Katenar	18.922	81.788
+Katiyarpara	18.911	81.370
+Katulmari	18.664	81.709
+Katyarras	18.896	81.340
+Kaurakuppa	18.690	81.819
+Kausarguda	18.541	81.521
+Kauvaras	18.891	81.832
+Kavanar	18.948	81.694
+Kavaras	18.661	81.898
+Kavasiras	18.539	81.840
+Kawadgaon	18.702	81.107
+Kawadgaon	18.896	81.527
+Kawalnar	18.894	81.275
+Kawanar	18.948	81.693
+Kawaras	18.897	81.843
+Kawasiras	18.539	81.840
+Kawrakopa	18.694	81.800
+Kelaur	18.911	81.740
+Kenduguda	18.003	81.957
+Kenduguda	18.108	81.907
+Kenduguda	18.294	81.963
+Kenduguda 4	18.509	81.971
+Kenduguda1	18.359	81.973
+Kenduguda3	18.349	81.939
+Keraripara	18.635	81.488
+Keratong	18.602	81.695
+Kerguda	18.290	81.888
+Keriaguda	18.152	81.672
+Kerlalpal	18.289	81.554
+Kerlapal	18.300	81.546
+Kerlapenda	18.349	81.249
+Kerriyarpara	18.643	81.491
+Kesab Dongri	18.723	81.723
+Kesapara	18.870	81.710
+Kesapur	18.486	81.340
+Kesapur	18.905	81.262
+Kesapur Bade	18.958	81.942
+Kesapur Chhote	18.948	81.938
+Keshapara	18.449	81.463
+Keshapur	18.949	81.936
+Keshkutul	18.965	81.048
+Ketulnar	18.906	81.158
+Ketur Dongri	18.954	81.098
+Khalepara	18.799	81.348
+Khamarpalli	18.638	81.904
+Kharka	18.468	81.344
+Khaspara	18.550	81.718
+Khaspara	18.762	81.531
+Khirikil	18.336	81.943
+Khirkaliguda	18.516	81.944
+Khotlapara	18.732	81.889
+Khuntapara	18.895	81.690
+Khutepal	18.699	81.360
+Kichchipoda	18.261	81.951
+Kichiveli	18.261	81.952
+Kidindul	18.635	81.272
+Kidriras	18.627	81.447
+Kikirpal	18.612	81.912
+Kikirpara	18.504	81.342
+Kikripal	18.620	81.911
+Kilepal	18.932	81.705
+Kilepal	18.933	81.630
+Kilepal	18.970	81.614
+Kiliras	18.595	81.445
+Kindarwada	18.643	81.874
+Kindaryada	18.627	81.883
+Kindil Dongri	18.838	81.773
+Kirandul	18.635	81.257
+Kirka Dongri	18.759	81.317
+Kirkaliguda	18.333	81.945
+Kirpe Metta	18.648	81.051
+Kirripara	18.767	81.386
+Kisspara	18.407	81.286
+Kistaram	18.015	81.050
+Kistaram	18.364	81.156
+Kiyam Dongar	18.830	81.920
+Kodalipadar	18.490	81.992
+Kodam Metta	18.565	81.101
+Kodamguda	18.488	81.871
+Kodaripal	18.548	81.866
+Kodelguda	18.051	81.600
+Kodelguda	18.391	81.779
+Kodenar	18.656	81.258
+Kodenar	18.963	81.698
+Kodenar	18.981	81.668
+Kodhabatta	18.936	81.931
+Kodialimetta	18.224	81.834
+Kodidulagundi	18.013	81.841
+Kodiliguda	18.447	81.956
+Kodipantulu	18.097	81.988
+Kodmair	18.472	81.166
+Kodner	18.469	81.170
+Kodoli	18.982	81.173
+KodriKusum	18.514	81.687
+Kodripal	18.768	81.573
+Kohalaguda	18.106	81.743
+Koiguda	18.295	81.718
+Koikamari	18.952	81.739
+Koilipari	18.317	81.972
+Koilipari Chowk	18.311	81.962
+Koiluguda	18.302	81.939
+Koimetla	18.072	81.708
+Koimetta	18.072	81.708
+Kokalpal	18.719	81.865
+Kokanar	18.526	81.602
+Kokanar	18.638	81.734
+Kokaras	18.878	81.808
+Kokarpal	18.472	81.782
+Kokarras	18.888	81.824
+Kokartong	18.546	81.770
+Kokavada	18.662	81.866
+Kokdaguda	18.721	81.834
+Kokraju Metta	18.395	81.335
+Kokralpal	18.711	81.855
+Kokralpara	18.614	81.873
+Kolaganda	18.114	81.547
+Kolagonda	18.114	81.547
+Kolagondagudem	18.090	81.531
+Kolagondagudem	18.125	81.540
+Kolaiguda	18.101	81.299
+Kolakpal	18.728	81.777
+Kolapara	18.677	81.374
+Kolapara	18.936	81.634
+Kolengapara	18.733	81.584
+Kolingpara	18.722	81.627
+Koliyanpara	18.597	81.426
+Kollaiguda	18.097	81.275
+Kolupara	18.935	81.679
+Komalguda	18.219	81.866
+Komarguda	18.472	81.198
+Komathiguda	18.498	81.617
+Kombaras	18.634	81.700
+Komtipada	18.487	81.616
+Konaguda	18.061	81.624
+Konaguda	18.484	81.866
+Konamguda	18.389	81.607
+Konangudiam	18.380	81.609
+Kondaguda	18.495	81.851
+Kondalur	18.862	81.816
+Kondanpal	18.641	81.623
+Kondanpal	18.932	81.742
+Kondanpal Dongri	18.651	81.596
+Kondapal	18.831	81.179
+Kondapara	18.481	81.290
+Kondasanvali	18.488	81.218
+Kondasawali	18.487	81.223
+Kondipara	18.920	81.395
+Kondoli	18.936	81.510
+Kondoli	18.952	81.472
+Kondre	18.471	81.519
+Kongargudem	18.409	81.478
+Kongudipara	18.589	81.599
+Konjili	18.510	81.923
+Kontipara	18.852	81.509
+Kopatuli	18.065	81.993
+Kopayi Dongri	18.626	81.545
+Kopayi Gondi	18.614	81.554
+Koppeguda	18.314	81.933
+Korapal	18.780	81.697
+Korapalle	18.318	81.972
+Korengpara	18.936	81.754
+Koripara	18.766	81.633
+Koriras	18.658	81.409
+Korkatekra	18.520	81.778
+Korkodpalle	18.154	81.962
+Kormagondi	18.690	81.584
+Kormagondi	18.725	81.611
+Korra	18.552	81.540
+Korrapad	18.177	81.323
+Korrapal	18.178	81.322
+Kortha	18.729	81.564
+Korukonda	18.102	81.878
+Korukonda	18.277	81.992
+Kosalukonda	18.141	81.930
+Kosampad	18.335	81.174
+Kosapara	18.674	81.499
+Kosapara	18.900	81.549
+Kosapara	18.945	81.716
+Koshabandar	18.376	81.719
+Koshabandar	18.442	81.771
+Kosir Metta	18.940	81.533
+Kosrabata	18.599	81.968
+Kotaguda	18.089	81.772
+Kotaguda	18.149	81.587
+Kotalguda	18.331	81.925
+Kotamateru	18.334	81.686
+Kotapali	18.177	81.967
+Kotapalli1	18.584	81.997
+Kotelgubba	18.331	81.468
+Kothan Dongri	18.929	81.514
+Kothiguda	18.488	81.591
+Koti Dongri	18.562	81.230
+Kotiguda	18.489	81.592
+Kotmetla	18.048	81.662
+Kotomsar	18.891	81.922
+Kotra	18.479	81.794
+Kottaguda	18.435	81.163
+Kottagudapara	18.441	81.160
+Kottagudem	18.335	81.155
+Kottakonda	18.014	81.667
+Kottametta	18.048	81.661
+Kottametta	18.335	81.692
+Kottapalle	18.185	81.980
+Kottapalle	18.593	81.996
+Kottapalli	18.354	81.303
+Kottigudem	18.391	81.618
+Kotturguda	18.206	81.923
+Kotupalli	18.542	81.053
+Kotwalpara	18.734	81.327
+Kotwalpara	18.878	81.576
+Kotwalpara	18.908	81.543
+Kotwarpara	18.807	81.512
+Kovachipara	18.871	81.542
+Kovashapara	18.502	81.426
+Kovvasiguda	18.062	81.722
+Koya Gondi	18.580	81.569
+Koya Konda	18.051	81.994
+Koya Vekur	18.338	81.534
+Koyabekur	18.345	81.552
+Koyagiri	18.304	81.706
+Koyaguda	18.132	81.755
+Koyaguda	18.244	81.885
+Koyanapara	18.598	81.429
+Koyanar	18.996	81.939
+Koyanur	18.994	81.939
+Koyapal	18.977	81.891
+Koyepalpara	18.978	81.894
+Koyi Dongri	18.549	81.324
+Koykimari	18.951	81.737
+Koynapara	18.871	81.840
+Krusibeda	18.249	81.844
+Kuakonda	18.723	81.419
+Kuakonda	18.727	81.450
+Kucharas	18.536	81.499
+Kuchharas	18.544	81.497
+Kuchuru Konda	18.020	81.921
+Kudakras	18.374	81.679
+Kudkipani	18.948	81.882
+Kudmelpara	18.450	81.638
+Kudrepal	18.545	81.860
+Kudripal	18.683	81.854
+Kudukaras	18.384	81.672
+Kuhchepal	18.765	81.331
+Kukanar	18.638	81.735
+Kukdi Dongri	18.768	81.849
+Kukdipanipar	18.949	81.874
+Kukri Metta	18.738	81.939
+Kukudaguda	18.359	81.977
+Kumakolang	18.724	81.904
+Kumanuru	18.017	81.968
+Kumapara	18.967	81.698
+Kumararas	18.392	81.691
+Kumarguda	18.280	81.957
+Kumarguda	18.631	81.925
+Kumariguda	18.292	81.941
+Kumarpada	18.601	81.930
+Kumarpalli	18.616	81.961
+Kumarpara	18.497	81.402
+Kumatongpara	18.274	81.060
+Kumbhariguda	18.130	81.547
+Kumbharuguda	18.242	81.879
+Kumbharuguda	18.281	81.955
+Kumbharuguda	18.299	81.605
+Kumbhiguda	18.281	81.955
+Kumder	18.859	81.116
+Kumharapara	18.687	81.275
+Kumharpara	18.652	81.885
+Kumharpara	18.760	81.512
+Kumharpara	18.944	81.651
+Kumharras	18.392	81.688
+Kumharras	18.640	81.701
+Kumharras	18.848	81.350
+Kumma	18.148	81.379
+Kummakoleng	18.724	81.904
+Kummarupada	18.650	81.885
+Kunampara	18.507	81.333
+Kunchanapalle	18.146	81.549
+Kunchanpali	18.146	81.549
+Kundair	18.460	81.143
+Kundanpal	18.652	81.643
+Kunded	18.455	81.147
+Kundeli	18.845	81.325
+Kundenar	18.979	81.257
+Kunjaguda	18.024	81.759
+Kunjampara	18.626	81.445
+Kunjeraspara	18.767	81.630
+Kunjerras	18.777	81.618
+Kunjhamipara	18.747	81.359
+Kunjharguda	18.159	81.590
+Kunjhiras	18.750	81.640
+Kunna	18.692	81.620
+Kuper	18.874	81.312
+Kupidihi	18.723	81.873
+Kuppadehi	18.714	81.881
+Kuppipara	18.902	81.577
+Kuram Khurd	18.829	81.742
+Kurdi Dongri	18.645	81.843
+Kurely	18.695	81.787
+Kurili	18.694	81.787
+Kurkial	18.340	81.579
+Kurkundi	18.102	81.877
+Kurmiras	18.543	81.837
+Kurti	18.067	81.504
+Kurubu	18.038	81.825
+Kurumanur	18.022	81.964
+Kurumapalle	18.605	81.944
+Kurumaras	18.568	81.849
+Kurumpali	18.613	81.944
+Kurus	18.728	81.086
+Kuruvanghat Dongri	18.804	81.112
+Kusapal	18.827	81.624
+Kusapalpara	18.835	81.632
+Kushalalpara	18.564	81.803
+Kusipal	18.764	81.333
+Kusthuri	18.502	81.855
+Kusurpara	18.439	81.072
+Kutabanupalli	18.055	81.773
+Kutram	18.579	81.297
+Kutrem	18.577	81.301
+Kutuguda	18.206	81.924
+Kutulnar	18.960	81.311
+Kutumanapalle	18.055	81.774
+Kuwapara	18.945	81.957
+Lachapara	18.584	81.720
+Lachkipara	18.583	81.721
+Lakapal	18.672	81.743
+Lakhanpur	18.525	81.969
+Lakhapal	18.349	81.223
+Lakhapal	18.803	81.555
+Lakharas	18.590	81.750
+Lakharas	18.816	81.645
+Lakhmapara	18.786	81.901
+Lakkaras	18.590	81.750
+Lakmapara	18.998	81.408
+Lamdipara	18.980	81.531
+Lankapara	18.997	81.084
+Laskipara	18.580	81.720
+Lathipara	18.556	81.678
+Latipara	18.584	81.746
+Latipara	18.903	81.823
+Lava	18.642	81.181
+Laxmaguda	18.203	81.828
+Laxmanpara	18.964	81.649
+Leda	18.719	81.845
+Lekampara	18.316	81.192
+Lekampara	18.605	81.379
+Lekhampara	18.604	81.377
+Lekhampara	18.625	81.096
+Lendra	18.646	81.380
+Lendra	18.658	81.003
+Lendra	18.959	81.913
+Libupadar	18.448	81.697
+Litiras	18.725	81.798
+Littipal	18.905	81.823
+Littipara	18.957	81.470
+Loa	18.641	81.183
+Loharapara	18.603	81.377
+Loharapara	18.613	81.686
+Loharapara	18.661	81.366
+Loharapara	18.710	81.485
+Loharipara	18.584	81.650
+Loharipara	18.613	81.685
+Loharpara	18.571	81.578
+Loharpara	18.800	81.547
+Lohramudapara	18.996	81.957
+Lokti Dongri	18.643	81.922
+Ludkiras	18.726	81.806
+MPV 03	18.244	81.886
+MPV 1	18.282	81.857
+MPV 10	18.160	81.796
+MPV 11	18.165	81.829
+MPV 12	18.171	81.860
+MPV 13	18.156	81.857
+MPV 14	18.144	81.862
+MPV 15	18.143	81.881
+MPV 17	18.209	81.842
+MPV 18	18.196	81.884
+MPV 19	18.137	81.842
+MPV 2	18.263	81.854
+MPV 20	18.118	81.851
+MPV 21	18.113	81.880
+MPV 22	18.140	81.801
+MPV 23	18.121	81.784
+MPV 24	18.126	81.807
+MPV 25	18.108	81.840
+MPV 26	18.101	81.806
+MPV 27	18.095	81.774
+MPV 29	18.127	81.764
+MPV 30	18.137	81.769
+MPV 32	18.055	81.786
+MPV 34	18.132	81.829
+MPV 37	18.056	81.778
+MPV 38	18.126	81.901
+MPV 39	18.112	81.892
+MPV 4	18.223	81.837
+MPV 43	18.024	81.580
+MPV 44	18.074	81.508
+MPV 48	18.074	81.600
+MPV 49	18.063	81.579
+MPV 5	18.203	81.785
+MPV 51	18.090	81.646
+MPV 52	18.097	81.662
+MPV 54	18.023	81.532
+MPV 56	18.125	81.688
+MPV 6	18.189	81.802
+MPV 60	18.110	81.732
+MPV 63	18.054	81.680
+MPV 64	18.049	81.719
+MPV 65	18.034	81.669
+MPV 66	18.200	81.517
+MPV 67	18.155	81.582
+MPV 68	18.073	81.730
+MPV 69	18.010	81.522
+MPV 70	18.030	81.489
+MPV 71	18.106	81.888
+MPV 74	18.006	81.683
+MPV 75	18.069	81.729
+MPV 76	18.125	81.771
+MPV 77	18.043	81.768
+MPV 8	18.168	81.774
+MPV18A	18.200	81.904
+MV 1	18.354	81.851
+MV 10	18.322	81.922
+MV 100	18.258	81.891
+MV 102	18.500	81.934
+MV 105	18.109	81.824
+MV 107	18.059	81.704
+MV 11	18.329	81.935
+MV 110	18.058	81.506
+MV 112	18.040	81.590
+MV 113	18.038	81.611
+MV 115	18.008	81.554
+MV 116	18.067	81.575
+MV 117	18.105	81.566
+MV 118	18.142	81.709
+MV 12	18.288	81.879
+MV 12	18.318	81.876
+MV 121	18.166	81.960
+MV 123	18.175	81.986
+MV 124	18.121	81.910
+MV 125	18.126	81.676
+MV 126	18.016	81.710
+MV 129	18.039	81.654
+MV 13	18.285	81.844
+MV 13	18.314	81.877
+MV 130	18.116	81.706
+MV 14	18.308	81.832
+MV 15	18.302	81.819
+MV 16	18.280	81.830
+MV 17	18.262	81.821
+MV 18	18.242	81.834
+MV 19	18.233	81.810
+MV 2	18.346	81.871
+MV 20	18.251	81.853
+MV 21	18.249	81.865
+MV 22	18.266	81.931
+MV 23	18.227	81.920
+MV 24	18.221	81.875
+MV 25	18.217	81.887
+MV 26	18.208	81.892
+MV 27	18.223	81.941
+MV 28	18.212	81.978
+MV 29	18.222	81.985
+MV 3	18.331	81.867
+MV 31	18.090	81.762
+MV 31	18.262	81.969
+MV 32	18.268	81.991
+MV 38	18.125	81.904
+MV 4	18.331	81.854
+MV 40	18.202	81.803
+MV 41	18.217	81.799
+MV 42	18.335	81.883
+MV 43	18.323	81.877
+MV 44	18.358	81.843
+MV 45	18.075	81.707
+MV 45	18.338	81.834
+MV 47	18.275	81.873
+MV 48	18.293	81.941
+MV 49	18.225	81.974
+MV 5	18.325	81.838
+MV 50	18.201	81.956
+MV 54.	18.183	81.775
+MV 55	18.186	81.760
+MV 56	18.118	81.686
+MV 57	18.069	81.671
+MV 58	18.143	81.609
+MV 59	18.134	81.566
+MV 6	18.329	81.836
+MV 60	18.043	81.514
+MV 61	18.054	81.536
+MV 62	18.075	81.600
+MV 63	18.178	81.808
+MV 64	18.159	81.800
+MV 65	18.164	81.839
+MV 66	18.101	81.778
+MV 67	18.079	81.700
+MV 68	18.082	81.510
+MV 69	18.064	81.755
+MV 7	18.308	81.855
+MV 70	18.053	81.779
+MV 71	18.004	81.714
+MV 73	18.122	81.822
+MV 74	18.096	81.739
+MV 77	18.030	81.762
+MV 78	18.053	81.646
+MV 8	18.306	81.884
+MV 83	18.508	81.923
+MV 84	18.504	81.915
+MV 86	18.444	81.944
+MV 87	18.454	81.967
+MV 89	18.186	81.745
+MV 9	18.320	81.902
+MV 90	18.054	81.738
+MV 94	18.211	81.752
+MV 95	18.093	81.615
+MV 97	18.464	81.962
+MV 98	18.170	81.748
+MV39	18.208	81.822
+MV46	18.291	81.805
+MV85	18.454	81.911
+MV91	18.372	81.850
+Madadi	18.640	81.299
+Madagaondipara	18.881	81.632
+Madagundipara	18.887	81.630
+Madakamipara	18.608	81.415
+Madakamiras	18.700	81.875
+Madakapara	18.235	81.275
+Madakkapara	18.691	81.336
+Madari	18.642	81.294
+Madenda	18.533	81.331
+Madho Dongri	18.885	81.638
+Madhumal	18.026	81.930
+Madiguda1	18.238	81.617
+Madiguda3	18.251	81.576
+Madimetla	18.181	81.519
+Madkamiguda	18.607	81.995
+Madkamipara	18.849	81.329
+Madkamras	18.596	81.284
+Madkmiras	18.595	81.283
+Madpal	18.851	81.111
+Madvipara	18.818	81.391
+Maghipara	18.744	81.425
+Maharakarka	18.665	81.456
+Maharapara	18.717	81.404
+Maharapara	18.918	81.164
+Mahima	18.610	81.704
+Mahkapal	18.999	81.954
+Mahrahurnar	18.659	81.397
+Mahrapara	18.509	81.726
+Mahrapara	18.701	81.805
+Mahrapara	18.949	81.286
+Mahupadar	18.608	81.974
+Mailasur	18.038	81.238
+Mailasuri	18.036	81.244
+Mailawada	18.705	81.440
+Majharpara	18.675	81.361
+Majhipakal	18.022	81.951
+Majiguda	18.968	81.924
+Majipal	18.890	81.908
+Makardampara	18.733	81.427
+Malakanagiri	18.364	81.889
+Malapara	18.537	81.064
+Malavaram	18.089	81.690
+Malenger River	18.276	81.563
+Malguzar Bedma	18.619	81.430
+Malguzaripara	18.729	81.347
+Malguzarpara	18.986	81.769
+Mali Metta	18.561	81.122
+Mallaguda	18.430	81.699
+Mallapara	18.934	81.566
+Malloor	18.730	81.047
+Malur	18.729	81.052
+Mamadpal	18.894	81.794
+Mamidi Tong	18.576	81.580
+Mamidipal	18.936	81.808
+Manakapal	18.534	81.477
+Mandapalle	18.172	81.861
+Mandava	18.985	81.798
+Mandava Peddapara	18.999	81.801
+Mandimarka	18.530	81.056
+Mandupara	18.436	81.081
+Manga	18.498	81.966
+Mangalguda	18.023	81.043
+Mangalpur	18.917	81.849
+Mangalpurpara	18.909	81.835
+Mangapalle	18.135	81.768
+Mangipalli	18.132	81.769
+Mangitong	18.458	81.746
+Mangnar	18.876	81.295
+Mangnar	18.951	81.891
+Mangukal	18.404	81.435
+Manibhata	18.606	81.791
+Manigatta	18.053	81.821
+Manikonta	18.060	81.453
+Manjarpara	18.991	81.878
+Manjarras	18.955	81.899
+Manjharpara	18.592	81.954
+Manjharpara	18.760	81.023
+Manjharpara	18.872	81.544
+Manjhipara	18.303	81.539
+Manjibhata	18.968	81.700
+Manjidehi	18.677	81.846
+Manjidogipara	18.990	81.623
+Manjipara	18.658	81.698
+Manjipara	18.691	81.275
+Manjipara	18.724	81.322
+Manjipara	18.844	81.569
+Manjipara	18.925	81.729
+Mankapal	18.532	81.480
+Mansukunda	18.357	81.963
+Marabatta	18.476	81.544
+Maraiguda	18.017	81.391
+Maranametta	18.182	81.517
+Maranupalle	18.090	81.691
+Marenga	18.738	81.787
+Mariapara	18.558	81.178
+Marigeli Gutta	18.038	81.696
+Marigeta	18.052	81.821
+Mariguda	18.093	81.968
+Mariguda.	18.020	81.670
+Maripara	18.586	81.691
+Mariwada	18.204	81.915
+Mariwada	18.800	81.065
+Mariyaguda	18.575	81.529
+Marjoom	18.748	81.751
+Marjun	18.750	81.752
+Markaguda	18.235	81.551
+Markaguda	18.318	81.175
+Markaguda	18.369	81.367
+Markaguda	18.547	81.975
+Markagudiam	18.407	81.542
+Markelguda	18.210	81.960
+Marnapalli	18.090	81.692
+Maroki	18.568	81.481
+Maroki	18.600	81.483
+Marooki	18.567	81.472
+Marribata	18.605	81.791
+Marrivada	18.202	81.915
+Marrivadaguda	18.203	81.899
+Marriwada	18.816	81.058
+Martella Gutta	18.104	81.002
+Masagudem	18.279	81.490
+Masapara	18.690	81.808
+Masenar	18.790	81.363
+Mashaguda	18.392	81.805
+Masinga	18.569	81.737
+Masingapara	18.568	81.748
+Masodi	18.938	81.240
+Mastanpara	18.400	81.661
+Masthanpara	18.396	81.667
+Matampalli	18.448	81.428
+Matapaka	18.316	81.728
+Matapara	18.588	81.688
+Matemarka	18.516	81.538
+Matempara	18.438	81.456
+Matenar	18.868	81.430
+Mathadi	18.831	81.585
+Matiguda	18.232	81.633
+Matiguda	18.476	81.961
+Matiguda	18.593	81.995
+Mattapara	18.726	81.273
+Matteru	18.242	81.584
+Matteru	18.334	81.669
+Matteruguda	18.251	81.576
+Mauliguda	18.477	81.924
+Maulipader	18.932	81.923
+Medavaya	18.129	81.436
+Medpal	18.492	81.322
+Medwahi	18.129	81.436
+Meechvar	18.649	81.565
+Mehrapara	18.748	81.422
+Mehrapara	18.881	81.504
+Mehrapara	18.895	81.708
+Mehrapara	18.999	81.063
+Mekabeda	18.613	81.820
+Mendiguda	18.543	81.939
+Mendoli	18.889	81.511
+Mersa Metta	18.333	81.233
+Mesagandhi	18.647	81.910
+Meshipara	18.381	81.560
+Mesipada	18.379	81.574
+Messiguda	18.456	81.372
+Messiguda	18.476	81.236
+Metaguda	18.086	81.589
+Metaguda	18.226	81.052
+Metaguda	18.445	81.161
+Metaguda R	18.246	81.339
+Metaguda1	18.183	81.595
+Metagudem	18.225	81.051
+Metalguda	18.131	81.651
+Metapal	18.709	81.887
+Metapal	18.758	81.093
+Metapal	18.870	81.542
+Metapara	18.575	81.365
+Mettaguda	18.455	81.162
+Mettaguda	18.546	81.922
+Mettagudiam	18.384	81.549
+Mettapal	18.663	81.839
+Michiguda	18.386	81.389
+Michiguda	18.456	81.107
+Midakampara	18.593	81.636
+Midkampara	18.646	81.650
+Midkulnar	18.914	81.256
+Midtul	18.876	81.163
+Midyampara	18.675	81.933
+Milkammipara	18.644	81.647
+Milkanpara	18.517	81.351
+Minagatta	18.312	81.017
+Minagudem	18.312	81.010
+Minapa	18.239	81.177
+Minpa	18.243	81.172
+Mirganghotul	18.544	81.114
+Miria Kuyar	18.433	81.686
+Miriampada	18.684	81.915
+Mirivada	18.538	81.561
+Miriwada	18.539	81.563
+Mirtur	18.880	81.165
+Mirukatta Gutta	18.087	81.007
+Misgondi	18.648	81.912
+Misiguda	18.127	81.611
+Misipara	18.731	81.594
+Misiras	18.533	81.659
+Misma	18.252	81.510
+Mismagudiam	18.262	81.499
+Misopara	18.818	81.473
+Missiguda B	18.461	81.108
+Missiguda M	18.461	81.106
+Missipara	18.156	81.477
+Missipara	18.725	81.577
+Mittuguda	18.628	81.916
+Mohpodoro	18.613	81.967
+Moiaras	18.455	81.606
+Moingudiam	18.364	81.644
+Mokhpal	18.681	81.474
+Molasnar	18.756	81.331
+Molo Dongri	18.712	81.602
+Mondapali	18.171	81.858
+Monder Kuppa	18.671	81.964
+Mondiguda	18.285	81.921
+Mondpalli	18.244	81.480
+Mongopodoro	18.498	81.965
+Moranga	18.733	81.682
+Morpalli	18.311	81.105
+Mosal Tonda	18.603	81.394
+Mosalmadagu	18.101	81.320
+Moshalpara	18.444	81.485
+Mosiligudem	18.446	81.460
+Mosuri Dongri	18.592	81.683
+Motatemrubhata	18.941	81.893
+Motorgudiam	18.435	81.551
+Mottugudiam	18.289	81.556
+Mudakhal	18.155	81.731
+Mudaliguda	18.491	81.879
+Mudapara	18.925	81.788
+Muddapara	18.864	81.511
+Muddhakallu	18.155	81.730
+Mudha	18.631	81.395
+Mudhapara	18.666	81.371
+Mudoom	18.595	81.678
+Muduliguda	18.045	81.964
+Muhander	18.925	81.188
+Mukadtampara	18.736	81.264
+Mukadtampara	18.747	81.298
+Mukapara	18.623	81.099
+Mukaram	18.319	81.181
+Mukram	18.314	81.179
+Mula Dongri	18.775	81.883
+Muler	18.411	81.410
+Muler	18.418	81.377
+Muleras	18.655	81.879
+Mulkamipara	18.499	81.372
+Munas	18.343	81.961
+Munasa	18.385	81.957
+Mundagad	18.918	81.797
+Mundaguda	18.243	81.870
+Mundaguda	18.372	81.877
+Mundaguda	18.632	81.920
+Mundapara	18.669	81.364
+Mundapara	18.866	81.498
+Mundapara	18.917	81.506
+Munder	18.925	81.197
+Mundiguda	18.174	81.856
+Mundipara	18.461	81.624
+Mundpalli	18.243	81.476
+Mundraju Metta	18.300	81.413
+Mundrapara	18.647	81.704
+Mundrupara	18.989	81.371
+Mundum	18.596	81.622
+Mundval	18.655	81.930
+Munga	18.528	81.533
+Munga	18.777	81.640
+Mungabar Nadi	18.915	81.885
+Munjhigudapara	18.968	81.912
+Munnuru Bayalu	18.162	81.208
+Munusa	18.377	81.955
+Munusakonda	18.352	81.972
+Munusukonda	18.354	81.972
+Mupari Nadi	18.709	81.705
+Murbanpalli	18.071	81.603
+Muriaguda	18.472	81.768
+Muriapada	18.607	81.925
+Muriapal	18.487	81.671
+Muriapalli	18.490	81.880
+Muriyapara	18.365	81.646
+Murki	18.596	81.520
+Murki	18.863	81.394
+Murrepal	18.485	81.678
+Murrepalle	18.068	81.612
+Murtanda	18.444	81.641
+Murumguda	18.997	81.928
+Musaguda	18.939	81.778
+Musaltonta	18.620	81.395
+Musarigudapara	18.982	81.883
+Muskel	18.858	81.478
+Musruguda	18.982	81.883
+Mutambo	18.122	81.758
+Muteli	18.611	81.610
+Mutheli	18.607	81.618
+Mutiam Metta	18.355	81.410
+Muttapaka	18.325	81.726
+Muttavada	18.095	81.970
+Mutuvandi	18.679	81.114
+Muyapara	18.456	81.607
+Nadenar	18.809	81.701
+Nadigupa	18.322	81.633
+Nadikhandpara	18.956	81.281
+Nadikontapara	18.800	81.616
+Nadikuntapara	18.898	81.532
+Nadipara	18.405	81.193
+Nadipara	18.741	81.914
+Nadipara	18.899	81.545
+Nagalgonda	18.138	81.487
+Nagalgunda	18.130	81.499
+Nagalsar	18.868	81.979
+Nagaram	18.359	81.284
+Nagaras	18.505	81.578
+Nagarguda	18.542	81.599
+Naglur	18.076	81.953
+Nahari	18.447	81.339
+Nahni Bedma	18.635	81.437
+Nahni Gudra	18.665	81.495
+Naikras	18.523	81.706
+Nainar	18.565	81.604
+Nainiras	18.491	81.563
+Nainpal	18.736	81.038
+Nakamunda	18.155	81.543
+Nakapara	18.592	81.537
+Nakapara	18.817	81.312
+Nakulnar	18.730	81.405
+Nalapara	18.200	81.352
+Nallagunta	18.013	81.692
+Nallagunta	18.280	81.642
+Nallipara	18.438	81.391
+Nama	18.709	81.896
+Namapara	18.717	81.877
+Namkonda	18.105	81.699
+Namkonda	18.280	81.743
+Nampalle	18.279	81.742
+Nandab Dongri	18.726	81.735
+Nandaguda	18.164	81.607
+Nandiguda	18.134	81.817
+Nandiniguda	18.281	81.724
+Nandipara	18.884	81.513
+Nandiraj Nadi	18.800	81.007
+Nandivada	18.317	81.666
+Nandiwada	18.303	81.667
+Nangel	18.863	81.877
+Naori	18.444	81.343
+Narayanguda	18.436	81.832
+Narodipara	18.947	81.502
+Narsapuram	18.388	81.177
+Nathanar	18.608	81.880
+Nauvaguda	18.630	81.748
+Navada	18.645	81.741
+Navapara	18.628	81.625
+Nawagudapara	18.625	81.743
+Nawapara	18.827	81.647
+Nayakguda	18.287	81.957
+Nayanar	18.558	81.584
+Nayanar	18.781	81.614
+Nayapara	18.134	81.387
+Nayapara	18.245	81.522
+Nayapara	18.530	81.805
+Nayapara	18.723	81.922
+Nayapara	18.731	81.876
+Neelawaram	18.428	81.591
+Neelawaya	18.477	81.383
+Neelawaya	18.875	81.183
+Neelbhatti	18.842	81.523
+Neergundipara	18.576	81.470
+Neganar	18.948	81.902
+Nendra	18.661	81.003
+Nerli	18.729	81.266
+Netanar	18.607	81.880
+Netapur	18.821	81.405
+Nikopara	18.855	81.350
+Nilaguda	18.196	81.916
+Nilaguda	18.235	81.537
+Nilagunthi	18.013	81.688
+Nilaraju Gutta	18.018	81.197
+Nilawaram	18.413	81.607
+Nilawaya	18.500	81.364
+Nilawaya	18.874	81.181
+Nilegodipara	18.905	81.693
+Nilegondi Bodenar	18.901	81.715
+Nilguda	18.234	81.536
+Niliguda	18.268	81.640
+Nilimari	18.317	81.944
+Nilimiri	18.320	81.936
+Nilpattipara	18.835	81.516
+Nimalguda	18.225	81.898
+Nimalimetta	18.226	81.896
+Noha Gutta	18.497	81.246
+Nuabondiki	18.424	81.816
+Nuaguda	18.374	81.821
+Nuaguda	18.463	81.975
+Nuaguda	18.925	81.980
+Nuaguda 1	18.190	81.949
+Nuaguda 2	18.301	81.982
+Nuaguda 3	18.164	81.973
+Nuaguda 4	18.374	81.821
+Nuasimagudi	18.410	81.916
+Nuglur	18.075	81.954
+Nunnurupalle	18.257	81.650
+Nunurguda	18.261	81.655
+Nuvada	18.641	81.735
+Odelguda	18.181	81.703
+Oiras	18.515	81.549
+Okenar	18.856	81.206
+Old Niliguda	18.280	81.643
+Oler	18.595	81.953
+Ommaras	18.653	81.680
+Ordeltong	18.219	81.395
+Orelguda	18.191	81.703
+Orkelguda	18.305	81.790
+Ovamukapara	18.612	81.100
+Padamgudem	18.450	81.513
+Padamipara	18.450	81.513
+Padampur	18.428	81.955
+Padapur	18.677	81.257
+Padaras	18.639	81.666
+Padaraspara	18.631	81.662
+Padarchengnipara	18.982	81.970
+Padarpali	18.468	81.988
+Padarpara	18.781	81.904
+Padguphapara	18.631	81.505
+Padhapur	18.676	81.255
+Padmagiri	18.492	81.913
+Padmapara	18.840	81.564
+Pagadanapalle	18.089	81.684
+Pahadguda	18.016	81.488
+Paikapara	18.980	81.646
+Paikmmpuram	18.473	81.598
+Paikpara	18.651	81.570
+Paikpara	18.861	81.695
+Paila	18.447	81.530
+Paila Dongri	18.755	81.677
+Pakanar	18.874	81.689
+Pakela	18.504	81.735
+Pakhanaguda	18.249	81.779
+Pakhanaguda	18.437	81.833
+Pakhnaguda	18.475	81.549
+Paklupara	18.784	81.375
+Paknaguda	18.468	81.541
+Palachalama	18.047	81.136
+Palachelama	18.040	81.134
+Palaguda	18.282	81.019
+Palam	18.255	81.955
+Palamadgu	18.165	81.356
+Palamadugu	18.163	81.356
+Palanar	18.939	81.673
+Palem	18.662	81.776
+Palemgudem	18.282	81.019
+Paliam	18.660	81.772
+Palim	18.662	81.771
+Paliya	18.443	81.530
+Palkonda	18.244	81.796
+Pallewaya	18.981	81.113
+Pallewaya F.V.	18.978	81.117
+Pallewayapara	18.975	81.113
+Palliguda	18.366	81.772
+Palnar	18.616	81.389
+Palodi	18.055	81.060
+Paluguda	18.111	81.909
+Paluru	18.054	81.064
+Pamer Zamindari	18.295	81.027
+Pamgeta	18.182	81.570
+Pamloor	18.088	81.159
+Pamra	18.872	81.069
+Pamugatta	18.183	81.570
+Pancha	18.073	81.923
+Pandalguda	18.403	81.779
+Pande Metta	18.909	81.038
+Pandeguda	18.942	81.915
+Pandegudpara	18.928	81.903
+Pandepara	18.940	81.626
+Pandepara	18.990	81.056
+Panderpara	18.794	81.558
+Pandewar	18.875	81.270
+Pandimetla	18.114	81.744
+Pandivar	18.670	81.629
+Pandriguda	18.516	81.953
+Pandupara	18.474	81.080
+Pandupara	18.870	81.510
+Pandupara	18.949	81.537
+Paneda	18.987	81.449
+Panimetla	18.115	81.744
+Panki Dongri	18.696	81.707
+Pannar	18.263	81.854
+Paplur	18.060	81.974
+Para	18.467	81.465
+Parajaguda	18.140	81.949
+Parajaguda.	18.024	81.783
+Paralgatta	18.509	81.172
+Paralmeta	18.948	81.603
+Paras Mudur	18.959	81.162
+Parasanapalle	18.269	81.608
+Parcheli	18.753	81.686
+Parcheli	18.794	81.665
+Pariya	18.319	81.433
+Pariya	18.563	81.452
+Parjapada	18.721	81.844
+Parlagutta	18.510	81.171
+Parlametta	18.934	81.607
+Parsanpalli	18.273	81.609
+Partagiri	18.705	81.730
+Parvaras	18.567	81.529
+Pata Bheji	18.001	81.300
+Pata Duled	18.242	81.122
+Patakonda	18.138	81.839
+Pataliguda	18.902	81.159
+Patanaikaras	18.560	81.757
+Patarras	18.866	81.359
+Patelapra	18.862	81.814
+Patelpara	18.081	81.426
+Patelpara	18.385	81.569
+Patelpara	18.452	81.475
+Patelpara	18.495	81.537
+Patelpara	18.569	81.923
+Patelpara	18.768	81.369
+Patelpara	18.989	81.642
+Patganapalli	18.094	81.676
+Patinaikuras	18.561	81.756
+Patliguda	18.897	81.155
+Patna	18.396	81.658
+Patnam Surekhi	18.998	81.267
+Pattabheji	18.015	81.317
+Patupara	18.995	81.097
+Paturpara	18.989	81.095
+Pavaras	18.387	81.676
+Pawaras	18.386	81.675
+Pedachanda	18.235	81.016
+Pedaguda	18.076	81.638
+Pedajojer	18.844	81.002
+Pedakonda	18.158	81.892
+Pedakonda	18.463	81.951
+Pedakurthi	18.084	81.487
+Pedalanka	18.044	81.936
+Pedalanka	18.093	81.988
+Pedapal	18.878	81.204
+Pedapara	18.564	81.604
+Pedapara	18.576	81.730
+Pedapara Bakulaghat	18.579	81.727
+Pedarpara	18.899	81.760
+Pedawara	18.054	81.713
+Pedda Bodenar	18.890	81.594
+Pedda Bodkel	18.353	81.084
+Pedda Chanda	18.238	81.013
+Pedda Gubal	18.611	81.520
+Pedda Gudra	18.665	81.486
+Pedda Jojar	18.845	81.006
+Pedda Karkanguda	18.325	81.070
+Pedda Karli	18.997	81.346
+Pedda Kurti	18.077	81.492
+Pedda Para	18.576	81.712
+Pedda Satti	18.419	81.490
+Peddabao Gutta	18.113	81.572
+Peddaguda	18.198	81.887
+Peddakonda	18.161	81.896
+Peddapada	18.621	81.943
+Peddapal	18.870	81.203
+Peddapara	18.466	81.392
+Peddapara	18.503	81.060
+Peddapara	18.509	81.402
+Peddapara	18.546	81.604
+Peddapara	18.552	81.263
+Peddapara	18.566	81.163
+Peddapara	18.569	81.471
+Peddapara	18.585	81.094
+Peddapara	18.609	81.589
+Peddapara	18.617	81.373
+Peddapara	18.631	81.084
+Peddapara	18.668	81.521
+Peddapara	18.692	81.257
+Peddapara	18.722	81.440
+Peddapara	18.732	81.619
+Peddapara	18.741	81.294
+Peddapara	18.754	81.026
+Peddapara	18.862	81.716
+Peddapara	18.881	81.843
+Peddapara	18.883	81.653
+Peddapara	18.918	81.750
+Peddavada	18.054	81.713
+Peddavada	18.888	81.895
+Pedipara	18.853	81.588
+Pediya	18.621	81.097
+Pedka	18.524	81.301
+Pegadapalle	18.235	81.550
+Pegadapalle	18.249	81.911
+Pelbailu	18.020	81.542
+Pemapara	18.459	81.487
+Pendulibai	18.017	81.540
+Pendulnar	18.594	81.636
+Pengudipara	18.818	81.560
+Penta	18.120	81.489
+Penta	18.414	81.125
+Penta	18.632	81.382
+Penta JAG	18.415	81.119
+Pentapad	18.129	81.254
+Penugundi	18.809	81.570
+Pera Metta	18.541	81.115
+Peramapada	18.569	81.822
+Peramapada	18.643	81.875
+Peramarasu	18.599	81.977
+Peramarasu	18.711	81.815
+Perkonda	18.461	81.950
+Permagudem	18.383	81.374
+Permagudem	18.453	81.498
+Permapada	18.454	81.630
+Permapara	18.452	81.399
+Permapara	18.579	81.727
+Permapara	18.670	81.908
+Permapara	18.672	81.589
+Permapara	18.902	81.472
+Permaras	18.888	81.824
+Permaraspara	18.745	81.804
+Perpa	18.616	81.300
+Perubai	18.178	81.660
+Perwai	18.178	81.659
+Pesal Dongri	18.809	81.432
+Pesalpara	18.456	81.480
+Pesalpur	18.103	81.635
+Pettatunga	18.562	81.984
+Petu Metta	18.522	81.249
+Pharaspal	18.937	81.259
+Pharsamadur	18.962	81.158
+Phulabagadi	18.383	81.552
+Phuladi	18.900	81.115
+Phulbagri	18.399	81.557
+Phulgatta	18.906	81.191
+Phulnar	18.859	81.450
+Phulpad	18.596	81.410
+Pichlipara	18.794	81.428
+Pideka	18.522	81.302
+Pidimal	18.163	81.286
+Pidiya	18.612	81.075
+Pilawya	18.071	81.066
+Pillori Dongri	18.720	81.661
+Pina Bacheli	18.694	81.299
+Pina Chanda	18.181	81.006
+Pinachanda	18.178	81.008
+Pinjopara	18.835	81.650
+Pinjupara	18.820	81.661
+Pinkonda	18.949	81.148
+Pinna Bheji	18.250	81.458
+Pinnabheji	18.250	81.458
+Pirmapara	18.743	81.604
+Pirmapara	18.841	81.589
+Pirnar	18.607	81.277
+Pirpa Kuyaru	18.593	81.025
+Pisilipara	18.764	81.409
+Pitakonda	18.183	81.937
+Pitatunga	18.562	81.984
+Pitepal	18.866	81.151
+Pithakata	18.243	81.879
+Pittakonda	18.140	81.840
+Pittakonda	18.188	81.931
+Pittapada	18.527	81.775
+Pittapara	18.527	81.775
+Pittipara	18.734	81.586
+Podaguda	18.560	81.979
+Podakhal	18.178	81.792
+Podamguda	18.434	81.614
+Podia	18.174	81.540
+Podiamiguda	18.172	81.564
+Podiyamipara	18.537	81.748
+Podmogiri	18.492	81.913
+Podorapolle	18.468	81.988
+Pogu Bheji	18.330	81.482
+Poguruguda	18.002	81.751
+Pogurukonda	18.199	81.762
+Polampalli	18.191	81.392
+Polur	18.134	81.603
+Pomdum	18.976	81.090
+Ponarguda	18.256	81.849
+Pondam	18.529	81.654
+Pondum	18.906	81.441
+Pondum	18.918	81.476
+Pondum	18.969	81.088
+Ponpalli	18.218	81.447
+Popular	18.060	81.974
+Pordem	18.526	81.437
+Pordem	18.541	81.472
+Poro Kameli	18.762	81.267
+Porogumodi	18.471	81.261
+Porokakedi	18.490	81.262
+Porokondawawali	18.483	81.251
+Porowada	18.767	81.190
+Posaguda	18.145	81.470
+Posiguda	18.073	81.741
+Posuguda	18.362	81.672
+Potakallu	18.114	81.790
+Potakhal	18.116	81.790
+Potakplli	18.074	81.104
+Potali	18.477	81.369
+Potel	18.062	81.993
+Poteru	18.190	81.797
+Poth Dongri	18.788	81.718
+Pothmarka	18.792	81.430
+Potiapara	18.752	81.032
+Potitanga	18.536	81.964
+Potturu	18.134	81.603
+Potukupalle	18.025	81.522
+Povampara	18.867	81.560
+Powarti	18.414	81.012
+Pratapgiri	18.706	81.730
+Premaguda	18.627	81.932
+Premarasi	18.599	81.978
+Prodhaniguda	18.376	81.873
+Pujariguda	18.038	81.488
+Pujariguda 5	18.654	81.963
+Pujariguda 7	18.628	81.942
+Pujaripada	18.495	81.612
+Pujaripal	18.477	81.393
+Pujaripal	18.483	81.348
+Pujaripal	18.541	81.777
+Pujaripara	18.123	81.481
+Pujaripara	18.534	81.325
+Pujaripara	18.737	81.431
+Pujaripara	18.773	81.633
+Pujaripara	18.855	81.665
+Pujaripara	18.874	81.552
+Pujaripara	18.901	81.649
+Pujaripara	18.921	81.600
+Pujaripara	18.937	81.765
+Pujaripara	18.964	81.686
+Pujaripara	18.999	81.660
+Pujariras	18.541	81.776
+Pul Nadi	18.522	81.750
+Pulghata	18.907	81.180
+Pulimetta	18.167	81.806
+Pulladi	18.901	81.108
+Pulmeta	18.263	81.963
+Pulsur Dongri	18.969	81.239
+Pulutongu Dongri	18.838	81.870
+Punpalli	18.218	81.446
+Puran Tarai	18.896	81.328
+Puranamorpara	18.360	81.103
+Purangel	18.595	81.152
+Puriras	18.586	81.845
+Purngel	18.585	81.156
+Pusam	18.993	81.546
+Pusaripara	18.581	81.134
+Pusem	18.994	81.545
+Pusgunna	18.680	81.656
+Pushamipara	18.425	81.676
+Pushapalli	18.360	81.669
+Pusnar	18.746	81.086
+Pusnar	18.975	81.071
+Puspal	18.640	81.887
+Puspalli	18.247	81.319
+Puswada	18.246	81.318
+Putakbelipadu	18.073	81.105
+Putampalli	18.030	81.523
+Putampara	18.887	81.162
+Putapadu	18.199	81.102
+Putkaras	18.421	81.637
+Putmagudiam	18.276	81.507
+Putmarkapara	18.785	81.438
+Puttepad	18.142	81.174
+Puvarti	18.414	81.010
+Radipal	18.539	81.731
+Rahuliguda	18.199	81.889
+Raiguda	18.371	81.200
+Raigudapara	18.362	81.017
+Railway Schoolpara	18.856	81.274
+Rajamunda	18.464	81.727
+Rajanguda	18.022	81.689
+Rajpenta	18.419	81.257
+Rajpenta	18.422	81.174
+Rajulukonda	18.022	81.794
+Rajur	18.990	81.882
+Ramaguda	18.237	81.650
+Ramaguda	18.280	81.750
+Ramaguda	18.343	81.843
+Ramaraj Gudi	18.335	81.615
+Ramaram	18.319	81.598
+Ramaram	18.363	81.181
+Ramavaram	18.005	81.525
+Ramawaram	18.311	81.603
+Rambhapalli	18.515	81.869
+Rampal	18.882	81.836
+Rampoluguda	18.308	81.822
+Rampur	18.423	81.899
+Rampur	18.469	81.605
+Rangamatiguda	18.168	81.933
+Rangamatiguda	18.475	81.982
+Ranginiguda	18.383	81.975
+Ranibahal	18.529	81.782
+Rantpara	18.513	81.584
+Raogudem	18.344	81.470
+Raopara	18.342	81.461
+Rasabeda	18.002	81.951
+Rasatong	18.429	81.193
+Rasavada	18.581	81.656
+Rasawaya	18.578	81.690
+Rasawaya	18.582	81.638
+Ratinaikras	18.525	81.705
+Ratnaikras	18.521	81.739
+Rauliguda	18.302	81.905
+Ravatpara	18.639	81.652
+Ravatpara	18.925	81.763
+Rawatpara	18.697	81.463
+Rawatpara	18.856	81.654
+Rawatpara	18.877	81.541
+Rawatpara	18.892	81.429
+Rawatpara	18.910	81.521
+Rawatpara	18.952	81.647
+Rawatpara	18.986	81.394
+Rawtpara	18.521	81.589
+Rayagudem	18.349	81.053
+Reddipal	18.546	81.715
+Regadagatta	18.032	81.348
+Regadgutta F	18.045	81.370
+Regadgutta R	18.039	81.346
+Rengabandha	18.378	81.803
+Renganaguda	18.095	81.540
+Renganar	18.790	81.398
+Renganpara	18.347	81.447
+Rengapara	18.261	81.189
+Rengapara	18.922	81.832
+Rengarpara	18.933	81.984
+Reselguda	18.372	81.811
+Retampara	18.624	81.493
+Retbandvadi	18.672	81.857
+Retem	18.625	81.498
+Rewali	18.538	81.405
+Rimanpara	18.677	81.310
+Rimapara	18.584	81.372
+Roadguda	18.147	81.575
+Roadpara	18.504	81.733
+Roagbuta	18.529	81.782
+Rodanpali	18.178	81.585
+Rodapara	18.852	81.589
+Roddanapalle	18.176	81.583
+Rokel	18.568	81.746
+Routpara	18.858	81.656
+Rubi Metta	18.540	81.455
+Rundipara	18.959	81.569
+Sabari Nagar	18.384	81.658
+Sabunguda	18.017	81.978
+Sadakpara	18.050	81.466
+Sadar	18.041	81.927
+Saderpal	18.668	81.809
+Sadiguda 1	18.621	81.943
+Sadra	18.895	81.643
+Sadra Bodenar	18.905	81.632
+Sagunghat	18.699	81.842
+Saidavada	18.990	81.916
+Sakaleru	18.158	81.084
+Saklet	18.155	81.081
+Sakletong	18.152	81.113
+Salaguda	18.497	81.964
+Salimarkonda	18.129	81.825
+Salkiguda	18.994	81.918
+Salphiguda	18.959	81.984
+Samalwar	18.607	81.314
+Samardongripara	18.984	81.970
+Sambaiguda	18.304	81.906
+Sambardongri	18.987	81.976
+Sameli	18.556	81.347
+Samloor	18.983	81.293
+Samlur	18.974	81.305
+Samsatti	18.296	81.479
+Sangampalli	18.013	81.002
+Sangel	18.130	81.696
+Sanyasiguda	18.417	81.974
+Sapgonda Nala	18.897	81.667
+Saragatta	18.038	81.958
+Sarapanchpara	18.972	81.769
+Sarawaka	18.480	81.794
+Sardaguda	18.296	81.952
+Sargiguda 1	18.506	81.861
+Sargipara	18.939	81.352
+Sarigeta	18.040	81.950
+Sariguda	18.437	81.974
+Sarpanchpara	18.088	81.375
+Sarpanchpara	18.416	81.244
+Sarpanchpara	18.497	81.232
+Sarpanchpara	18.611	81.835
+Sarpanchpara	18.708	81.750
+Satu Dongri	18.814	81.749
+Schoolpara	18.410	81.250
+Schoolpara	18.711	81.859
+Schoolpara	18.793	81.289
+Sedwa	18.989	81.917
+Sedwa Dongri	18.845	81.664
+Selumur	18.522	81.424
+Sentapara	18.831	81.585
+Serupalle	18.256	81.881
+Serupalle	18.453	81.828
+Shamgiri	18.701	81.390
+Shyamnagar	18.348	81.762
+Siadimala	18.343	81.846
+Sidipaka	18.140	81.992
+Sikhapali	18.258	81.815
+Sikupalle	18.252	81.834
+Silakattu	18.196	81.637
+Silakjhodi	18.989	81.690
+Silakota	18.201	81.639
+Silger	18.480	81.044
+Silpatguda	18.561	81.516
+Simagudi	18.389	81.920
+Similibancha	18.045	81.493
+Simmagudi	18.389	81.919
+Sindbahar	18.988	81.953
+Sindharimal	18.403	81.935
+Sindhiguda	18.133	81.904
+Sindhiguda	18.233	81.864
+Sindhiguda	18.312	81.965
+Sindhiguda	18.359	81.897
+Sindigar	18.526	81.752
+Sinduramala	18.394	81.941
+Singabaram	18.039	81.777
+Singalguda	18.388	81.827
+Singalguda 2	18.398	81.827
+Singanagudem	18.392	81.485
+Singanama	18.073	81.543
+Singanama Metta	18.379	81.457
+Singanguda	18.211	81.538
+Singaniguda	18.205	81.546
+Singanmadgu	18.419	81.151
+Singapad	18.085	81.176
+Singarajkhunta	18.281	81.796
+Singarajukunta	18.281	81.796
+Singaram	18.426	81.146
+Singaram R	18.406	81.066
+Singavaram	18.040	81.783
+Singavaram	18.595	81.544
+Sirapara	18.508	81.396
+Sirasatti	18.357	81.469
+Sirkuppa	18.650	81.905
+Sirmalava	18.406	81.292
+Sirsatti	18.355	81.465
+Sitapal	18.565	81.933
+Siyanar	18.963	81.297
+Sobbiras	18.434	81.485
+Sodiguda	18.124	81.542
+Sodipara	18.649	81.652
+Soliraspara	18.663	81.657
+Solpiguda	18.957	81.984
+Somapara	18.488	81.254
+Sonakukanar	18.519	81.600
+Sonarpara	18.998	81.401
+Songel	18.127	81.702
+Soraspara	18.994	81.881
+Sorasumala	18.402	81.949
+Sorisamala	18.406	81.952
+Soudpad	18.009	81.951
+Srungvada	18.897	81.981
+Suddagudem	18.326	81.337
+Suddakunta	18.006	81.782
+Suddakuntaguda	18.018	81.777
+Sudhakunda	18.005	81.782
+Suganghat	18.699	81.841
+Suikapara	18.659	81.717
+Sukadapara	18.878	81.604
+Sukalbata	18.519	81.600
+Sukapara	18.659	81.717
+Sukdapara	18.742	81.853
+Sukdapara	18.967	81.056
+Suklapara	18.980	81.623
+Sukma	18.327	81.626
+Sukma	18.393	81.657
+Sukma Kortha	18.675	81.563
+Sukma Zamindari	18.452	81.505
+Sukma Zamindari	18.547	81.833
+Sukmanpara	18.969	81.973
+Sukopara	18.852	81.595
+Suleras	18.651	81.675
+Suliapadar	18.292	81.973
+Sulipara	18.504	81.343
+Sunarpara	18.993	81.397
+Sundipara	18.055	81.013
+Sunkangiri Gutta	18.129	81.592
+Supai	18.196	81.736
+Supail	18.510	81.653
+Supal	18.263	81.384
+Supanar	18.417	81.691
+Supnar	18.421	81.690
+Suppuluru	18.121	81.577
+Supuluru	18.123	81.581
+Surandwada	18.896	81.979
+Surbhiras	18.528	81.658
+Suregutta	18.566	81.749
+Surekhi	18.988	81.274
+Surelu	18.193	81.705
+Suriapal	18.632	81.859
+Surnar	18.767	81.522
+Surpanguda	18.393	81.082
+Surrepal	18.632	81.859
+Syadimala	18.343	81.845
+Syamgiri	18.708	81.388
+Tadker	18.892	81.140
+Tadmetla	18.288	81.150
+Taitora Dongri	18.811	81.364
+Takalaguda	18.327	81.925
+Takalgudiam	18.417	81.002
+Taki	18.640	81.218
+Talaguda	18.358	81.940
+Talaguda3	18.490	81.957
+Talem	18.754	81.586
+Tallaguda	18.362	81.941
+Talnar	18.589	81.875
+Talnar	18.935	81.173
+Tamanpalle	18.047	81.620
+Tamanpalli	18.050	81.614
+Tamasa	18.306	81.865
+Tameribata	18.508	81.726
+Tamodi	18.588	81.134
+Tandapalli	18.525	81.895
+Tandapli	18.291	81.826
+Tandegudem	18.139	81.033
+Tandikonda	18.196	81.985
+Tandikonda R.F.	18.199	81.987
+Taneli	18.534	81.284
+Tangaguda	18.415	81.934
+Tangagudem	18.089	81.521
+Tangapali	18.560	81.926
+Tangaras	18.623	81.687
+Tangargudiam	18.283	81.498
+Tangiajhodi	18.976	81.731
+Tangiyajhodi	18.975	81.725
+Tanikarka	18.758	81.463
+Tankavada	18.745	81.804
+Taraigudapara	18.992	81.888
+Taraitikra	18.558	81.870
+Tarali Metta	18.539	81.238
+Tarapara	18.648	81.638
+Tarem.	18.502	81.008
+Tarlaguda	18.451	81.190
+Tarlaguda R	18.460	81.182
+Tarmetla	18.318	81.186
+Tarpara	18.527	81.414
+Tatiguda	18.138	81.876
+Tatiguda	18.488	81.957
+Tatimpara	18.896	81.573
+Tatipada	18.475	81.625
+Teka Metta	18.513	81.213
+Tekaguda	18.072	81.864
+Tekaguda	18.285	81.927
+Tekal Konda	18.530	81.024
+Tekalpara	18.252	81.241
+Tekguda	18.295	81.912
+Tekguda colony	18.045	81.847
+Tekgura	18.060	81.854
+Tekiguda	18.064	81.860
+Teknar	18.927	81.383
+Tekripada	18.736	81.865
+Telagapara	18.812	81.055
+Telagudem	18.239	81.570
+Telam	18.744	81.564
+Telanguda	18.229	81.573
+Telerai	18.035	81.744
+Telgapara	18.915	81.340
+Teliguda	18.141	81.731
+Telimeta	18.435	81.890
+Tellarai	18.034	81.747
+Telumetta	18.435	81.890
+Tembur Nadi	18.785	81.380
+Temelwada	18.246	81.283
+Temeribata	18.508	81.726
+Temrutikrapara	18.507	81.728
+Tendapali	18.227	81.551
+Tendulipadar	18.354	81.951
+Tendum	18.067	81.151
+Tentuliguda	18.091	81.800
+Tentuliguda	18.234	81.979
+Tentuliguda	18.351	81.948
+Tentuliguda	18.444	81.847
+Tentuliguda2	18.181	81.981
+Tentuliuguda3	18.173	81.871
+Teral Nadi	18.738	81.393
+Terval	18.120	81.154
+Tetam	18.750	81.565
+Tetao	18.489	81.860
+Tetarpara	18.850	81.659
+Tetemadgu	18.106	81.025
+Tetrai	18.089	81.383
+Thakurpali	18.327	81.869
+Thakurpara	18.708	81.409
+Thirigudapara	18.956	81.900
+Tiamamidi	18.089	81.970
+Tianimamudi	18.094	81.982
+Tigal	18.032	81.638
+Tigali	18.043	81.629
+Tikanpal	18.636	81.366
+Tikanpal	18.674	81.364
+Tikarapada	18.022	81.768
+Tikrapara	18.966	81.903
+Tilavarti	18.343	81.645
+Timapenta	18.366	81.330
+Timarwada	18.259	81.293
+Timbia	18.499	81.527
+Timenar	18.758	81.173
+Timinar	18.754	81.177
+Timmapuram	18.451	81.050
+Tinral	18.063	81.931
+Tinral	18.077	81.899
+Tipanpal	18.748	81.793
+Tiratgarh	18.910	81.855
+Tiratgarh Falls	18.914	81.865
+Tirathgadh	18.909	81.855
+Tirtam	18.995	81.698
+Titango	18.483	81.856
+Titibiri	18.376	81.766
+Tittiveru	18.366	81.772
+Toinar	18.908	81.137
+Tokal Banda	18.058	81.429
+Tokanpalli	18.304	81.239
+Tokelguda.	18.274	81.584
+Tolewarti	18.505	81.147
+Toliwarti	18.501	81.149
+Tondamamidi	18.164	81.141
+Tondamareka	18.196	81.168
+Tondapal	18.971	81.971
+Tondapal Chhote	18.960	81.978
+Tondapalle	18.292	81.827
+Tondapalle	18.524	81.887
+Tondapara	18.971	81.969
+Tondepara	18.807	81.551
+Tondiki	18.430	81.823
+Tondur Dongri	18.905	81.591
+Tongapara	18.948	81.958
+Tongaras	18.574	81.581
+Tongguda	18.128	81.433
+Tongguda	18.530	81.826
+Tongipara	18.859	81.593
+Tongoguda	18.427	81.815
+Tongpal	18.676	81.673
+Tongpal	18.733	81.810
+Tongpalli	18.325	81.209
+Tongras	18.572	81.581
+Tongras	18.621	81.689
+Tonguda	18.100	81.404
+Tonguda	18.430	81.823
+Torinar	18.906	81.047
+Torwapara	18.816	81.560
+Totapara	18.386	81.154
+Totapara	18.550	81.883
+Totapara	18.562	81.706
+Totapara	18.704	81.840
+Totapara A	18.721	81.901
+Totapara B	18.702	81.916
+Totapara C	18.674	81.905
+Totapara D	18.725	81.827
+Totiguda	18.138	81.874
+Toyapara	18.162	81.443
+Toyenar	18.910	81.132
+Toylanka	18.800	81.487
+Toynar	18.847	81.683
+Traitikra	18.671	81.611
+Tsalimirikonda	18.129	81.826
+Tuaras	18.961	81.830
+Tudaparas	18.895	81.314
+Tudparas	18.887	81.317
+Tulasi	18.681	81.980
+Tulenguda	18.529	81.950
+Tumadipara	18.309	81.145
+Tumakpal	18.616	81.895
+Tumakpal	18.791	81.627
+Tumalpal F	18.139	81.208
+Tumalpal R.	18.173	81.228
+Tumalpara	18.405	81.035
+Tumasa	18.298	81.870
+Tumasapalle	18.262	81.913
+Tumerelu	18.368	81.768
+Tumeruguda	18.349	81.939
+Tumguda	18.175	81.557
+Tumguda	18.203	81.715
+Tumirpara	18.088	81.494
+Tumkimadka	18.104	81.833
+Tummalapadu	18.140	81.207
+Tummalgudem	18.382	81.050
+Tummalpad	18.389	81.047
+Tummikamadaka	18.104	81.833
+Tumnar	18.580	81.096
+Tumnar	18.993	81.245
+Tumsapali	18.261	81.914
+Tundapara	18.677	81.294
+Tungamipara	18.520	81.324
+Tungapalle	18.560	81.926
+Turem	18.835	81.543
+Turipal	18.508	81.550
+Turipal	18.561	81.567
+Turipalpara	18.500	81.544
+Turrempara	18.833	81.536
+Turrepal	18.503	81.557
+Udayagiri	18.084	81.551
+Udela	18.731	81.373
+Udelapara	18.732	81.374
+Udlatarai	18.442	81.720
+Udoyogiri	18.084	81.552
+Udupa	18.533	81.924
+Uikapara	18.980	81.307
+Uma Dongri	18.867	81.686
+Underkonda	18.109	81.660
+Undrakonda	18.099	81.651
+Undrukonda	18.100	81.651
+Uperpara	18.773	81.992
+Upparapara	18.746	81.275
+Uripal	18.785	81.177
+Uriyapara	18.783	81.440
+Urmaguda	18.252	81.819
+Urmapal	18.587	81.798
+Urpal	18.460	81.359
+Urpal	18.489	81.406
+Urpalpara	18.483	81.341
+Urpan Konda	18.218	81.678
+Ursangal	18.498	81.113
+Uruta	18.199	81.952
+Ushapara	18.980	81.668
+Uskaguda	18.386	81.378
+Uskalavagu	18.300	81.629
+Uskalavagu	18.326	81.806
+Uskalbag	18.299	81.641
+Uskapalle	18.150	81.716
+Uskapalli	18.150	81.716
+Uskapara	18.388	81.377
+Uspal Dongri	18.860	81.530
+Vadgapara	18.997	81.675
+Vagal Dongri	18.589	81.554
+Vaidri	18.469	81.076
+Valasagedda	18.014	81.987
+Vangapara	18.885	81.608
+Vatripara	18.487	81.262
+Vederupalle	18.583	81.960
+Velapara	18.865	81.765
+Velapur	18.297	81.910
+Velempalli	18.037	81.559
+Venchanpalli	18.172	81.575
+Vengur	18.557	81.209
+Venkatapalem	18.119	81.728
+Venketpalam	18.121	81.727
+Vermapara	18.554	81.512
+Vichapara	18.603	81.314
+Vijapara	18.895	81.662
+Vikrampalli	18.448	81.200
+Vilu Dongri	18.705	81.621
+Vimarangini	18.378	81.973
+Voler	18.592	81.956
+Voyaras	18.527	81.552
+Vugragonda	18.325	81.386
+Wolempalle	18.038	81.560
+Yelgu Metta	18.401	81.467
+Yelkanur	18.009	81.834
+Yelkanur Konda	18.022	81.846
+Yelkanurguda	18.018	81.875
+Yengupara	18.806	81.544
+Yetepal	18.786	81.153
+bagheldin	18.501	81.728
+bhandaripara	18.498	81.739
+bhogampara	18.674	81.788
+bodawada	18.639	81.650
+chilikamamudi	18.042	81.893
+chintalwada	18.132	81.935
+detanguda	18.030	81.960
+dhannupara	18.921	81.241
+fulnar	18.862	81.448
+gayatapara	18.902	81.256
+kalepara	18.756	81.332
+kamalapadar	18.320	81.785
+kambeda	18.220	81.982
+kodamguda	18.434	81.975
+kotwarpara	18.727	81.338
+madiyaras	18.573	81.538
+padarpara	18.587	81.778
+pandepara	18.582	81.765
+pandupara	18.685	81.837
+patelpara	18.842	81.352
+pedalnar	18.595	81.636
+pedapara	18.569	81.822
+pedapara	18.578	81.739
+pedapara	18.593	81.959
+permapara	18.732	81.815
+permapara	18.736	81.624
+permaras	18.715	81.811
+pondum	18.530	81.654
+puriras	18.587	81.845
+pushgunna	18.681	81.657
+pushpal	18.641	81.886
+saliguda.	18.626	81.944
+urmapal	18.590	81.779

@@ -1,0 +1,87 @@
+Ahiran	24.517	88.027
+Ahiron	24.519	88.029
+Andharkotha	24.046	88.696
+Ashuria	24.251	88.002
+Aurangabad	24.622	88.027
+Azimganj	24.239	88.256
+Baburbona	24.808	88.065
+Baharampur	24.105	88.252
+Bansloi Nadi	24.496	88.049
+Bara Nadi	24.534	88.000
+Berhampore	24.104	88.251
+Bhagabanpur	24.788	88.012
+Bhagawangola	24.323	88.300
+Bhagirathpur	24.086	88.507
+Bhagwangola	24.333	88.307
+Bhagwangola II	24.308	88.381
+Bholahat	24.951	88.205
+Bholarhat	24.943	88.219
+Brahmani Nadi	24.159	88.000
+Brahmani River	24.158	88.015
+Charghat	24.282	88.751
+Charkhanpur	24.318	88.594
+Cossimbazar	24.118	88.281
+Debipur	24.250	88.618
+Domkal	24.121	88.550
+Dwarka Nadi	24.147	88.000
+Gamri Nadi	24.313	88.000
+Gankar	24.406	88.068
+Garaimari	24.036	88.630
+Gaur	24.869	88.126
+Giria	24.518	88.077
+Godagari	24.458	88.329
+Gokarna	24.043	88.115
+Gokulpur	24.259	88.013
+Gura	24.189	88.075
+Hariharpara	24.044	88.423
+Hetanpur	24.135	88.544
+Hurshi	24.274	88.468
+Ilimpur	24.427	88.166
+Indrani	24.134	88.017
+Inglis	24.595	88.000
+Islampur	24.155	88.467
+Jain Family Merchant House 1850s	24.207	88.267
+Jalangi	24.125	88.693
+Jangipur	24.456	88.107
+Jangipur	24.470	88.077
+Jiaganj	24.237	88.267
+Jiaganj Azimganj	24.238	88.262
+Kaliachak	24.863	88.019
+Kapasdanga	24.205	88.323
+Kasbagoas	24.173	88.499
+Khalilpur	24.268	88.007
+Krishnapur	24.412	88.259
+Kutabpur	24.189	88.000
+Lalbagh	24.166	88.249
+Lalbagh	24.200	88.269
+Lalgola	24.420	88.255
+Mahadipur	24.848	88.126
+Mahalandi	24.075	88.125
+Manigram	24.355	88.120
+Mansarpur	24.307	88.420
+Mirzapur	24.400	88.069
+Mohishkundi	24.050	88.762
+Mor Nadi	24.014	88.085
+Morgram	24.301	88.032
+Mothabari	24.934	88.041
+Murshidabad	24.175	88.272
+Nabagram	24.190	88.093
+Narasinghapur	24.201	88.693
+Nawapara	24.279	88.002
+Nimtita	24.650	88.033
+Pagla Nadi	24.479	88.064
+Pagla Nadi	24.515	88.000
+Panchgram	24.202	88.008
+Phulbari	24.302	88.017
+Raghunathganj	24.462	88.067
+Raninagar	24.222	88.551
+Sagardighi	24.290	88.092
+Sagarpara	24.245	88.701
+Senpara	24.305	88.000
+Sonamasjid	24.834	88.144
+Sujapur	24.911	88.086
+Suti	24.596	88.041
+Tangan	24.967	88.233
+Targram	24.237	88.006
+Umarpur	24.448	88.033
+Yubak sangha	24.464	88.066

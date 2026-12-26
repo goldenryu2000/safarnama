@@ -1,0 +1,443 @@
+Abul Jhora	26.327	89.898
+Agamani	26.202	89.775
+Agamoni	26.199	89.784
+Aksiguri	26.320	89.856
+Alakjhar	26.425	89.943
+Alakjhari	26.257	89.873
+Alakjhari Pahar	26.252	89.864
+Alipur Duar	26.483	89.523
+Alipurduar	26.485	89.525
+Amihora	26.352	89.999
+Anandapur	26.369	89.859
+Atgharitari	26.253	89.802
+Baghdokra	26.353	89.799
+Baichhadrangra	26.891	89.112
+Bajugaon	26.490	89.890
+Bakla	26.388	89.759
+Bakshir Hat	26.324	89.769
+Bakshirhat	26.325	89.766
+Baladia	26.072	89.782
+Balajan	26.154	89.965
+Balakuti	26.296	89.748
+Balarampur	26.249	89.587
+Balimari	26.488	89.985
+Balshi Nadi	26.484	89.751
+Balujora	26.852	89.454
+Bamaijhora	26.394	89.997
+Baman Hat	26.080	89.585
+Bamnal Nadi	26.024	89.995
+Banarhat	26.792	89.027
+Banchukamari	26.527	89.492
+Baneshwar	26.398	89.497
+Bangasonahat	26.102	89.757
+Banjaguri	26.350	89.796
+Bansbari	26.422	89.995
+Bansipara	26.341	89.851
+Bar Jhora	26.282	89.972
+Bar Jhora	26.385	89.922
+Bara Laokuti	26.337	89.812
+Barabadha	26.361	89.907
+Barabisa	26.471	89.821
+Baraibari	26.351	89.240
+Barajangaon	26.329	89.887
+Barakhata	26.204	89.111
+Bararangras	26.443	89.423
+Bariguri	26.536	89.515
+Barjabil	26.491	89.959
+Barjhora	26.277	89.972
+Basbari	26.190	89.903
+Bater	26.275	89.813
+Baura	26.251	89.074
+Beech Tea Garden	26.761	89.349
+Belguri	26.333	89.783
+Belpara	26.323	89.805
+Beltali Bhandani	26.578	89.184
+Bhainskuchi	26.369	89.769
+Bhairiguri	26.444	89.916
+Bhalka	26.461	89.846
+Bhalka	26.507	89.840
+Bhanukumari	26.351	89.765
+Bhaorajhora	26.259	89.976
+Bharnobari Tea Garden	26.749	89.370
+Bhatupara	26.432	89.976
+Bhaulaguri	26.472	89.985
+Bherbherigaon	26.308	89.877
+Bhomrabil	26.465	89.904
+Bidyardabri	26.265	89.787
+Bilasipara Pt	26.335	89.843
+Binnaguri	26.745	89.053
+Binnaguri Cantonment	26.745	89.073
+Birpara	26.490	89.509
+Birpara	26.711	89.139
+Bishanpur	26.349	89.886
+Bjemthang	26.745	89.876
+Botla	26.033	89.279
+Boxirhat	26.322	89.759
+Bugkha	26.869	89.287
+Bura Chara	26.450	89.916
+Burichatan	26.476	89.927
+Buxa Duar	26.759	89.594
+Buxaduar	26.732	89.562
+Campbellpur	26.386	89.874
+Chakchoka	26.472	89.809
+Chakliamuja	26.291	89.782
+Chakma Nadi	26.414	89.967
+Chalnipak	26.433	89.562
+Chamurchi	26.883	89.090
+Chandpur	26.421	89.930
+Chandrapur	26.029	89.293
+Char Bhurungamari	26.141	89.723
+Chhaguli	26.284	89.757
+Chhat Bhalka	26.450	89.841
+Chhu Chhung Chhu	26.740	89.887
+Chhumelakha	26.837	89.560
+Chilakhana	26.310	89.595
+Chillapata	26.546	89.380
+Chongsamling	26.713	89.831
+Chota Balakuti	26.325	89.753
+Chota Guma	26.319	89.767
+Chota Laokuti	26.331	89.770
+Chotona	26.100	89.317
+Chunavati	26.765	89.571
+Chuota Daldali	26.516	89.776
+Cooch Behar	26.322	89.459
+Daikarguri	26.493	89.965
+Dakhin Rampur	26.463	89.803
+Dakshin Chakoakheti	26.506	89.378
+Dakshin Sonapur	26.477	89.392
+Daldali	26.270	89.899
+Daldali	26.540	89.809
+Dalgaon	26.715	89.145
+Dalsingpara	26.792	89.364
+Damdum	26.908	89.096
+Damriguri	26.424	89.906
+Damriguri	26.481	89.890
+Dangapara	26.716	89.098
+Dangreyboog	26.939	89.008
+Daudkhawa Nadi	26.383	89.832
+Dawaguri Nadi	26.463	89.902
+Dawaguri Number One	26.463	89.901
+Dawaguri Number Three	26.458	89.888
+Dawaguri Number Two	26.451	89.910
+Dewan Hat	26.228	89.482
+Dhaldabri	26.358	89.730
+Dhalpal	26.399	89.651
+Dhaulaguri	26.468	89.994
+Dhubri	26.020	89.991
+Dhupgari	26.589	89.007
+Dhupguri	26.589	89.007
+Dhutramari	26.331	89.861
+Diana	26.854	89.001
+Dighaltari	26.256	89.786
+Dimdima	26.704	89.105
+Dingdinga	26.351	89.893
+Dinhata	26.128	89.463
+Diyung Nadi	26.479	89.884
+Doleg	26.819	89.172
+Dolgaon	26.440	89.996
+Dolichen	26.753	89.567
+Doomshinggang	26.819	89.142
+Duduya River	26.474	89.161
+Dugpoling	26.854	89.282
+Duibohin Alma	26.284	89.993
+Dumpha Line	26.745	89.226
+Fadepur	26.358	89.903
+Failaguri	26.396	89.873
+Fakirpara	26.225	89.093
+Falakata	26.518	89.201
+Falimari	26.396	89.822
+Fersabari	26.376	89.781
+Foskadanga	26.533	89.473
+Gadadhar Nadi	26.217	89.693
+Gadadhar River	26.021	89.997
+Gangtokha	26.735	89.878
+Gardanga	26.427	89.822
+Gari	26.739	89.888
+Garoder Hat	26.437	89.775
+Garopara	26.344	89.824
+Garopara	26.358	89.915
+Garumara Chara	26.393	89.843
+Gauripur	26.087	89.965
+Gayerkata	26.700	89.025
+Ghagra	26.508	89.511
+Ghati Bhanji Nadi	26.488	89.789
+Ghoksadanga	26.425	89.277
+Ghoramara Nadi	26.429	89.761
+Gidaibir	26.837	89.272
+Gokulkata	26.477	89.878
+Golakganj	26.105	89.825
+Gomtu	26.819	89.186
+Gopalpur	26.430	89.450
+Gosanimari	26.139	89.359
+Gosanimari Bandar	26.143	89.359
+Goshaingaon	26.439	89.963
+Gossaigaon	26.440	89.979
+Gotamari	26.090	89.226
+Goyerkata	26.700	89.026
+Grahampur	26.352	89.871
+Guma	26.331	89.885
+Gyengu	26.838	89.576
+Habrubil	26.445	89.986
+Hachraobari	26.486	89.948
+Hakma	26.428	89.949
+Halakura	26.252	89.777
+Haldrareydrangra	26.863	89.322
+Hamiltonganj	26.687	89.422
+Haripur	26.323	89.874
+Harirhat	26.180	89.834
+Harjhora	26.260	89.985
+Harwaphuta	26.445	89.916
+Harwaphuta Nadi	26.400	89.840
+Hasimara	26.730	89.350
+Hathidhura	26.323	89.856
+Hatibandha	26.123	89.142
+Hauri	26.835	89.283
+Hauriajhora	26.251	89.969
+Hespech	26.410	89.935
+Hikang Jhora	26.293	89.965
+Hurdrong	26.739	89.881
+Idalghutu	26.405	89.866
+Indrapur	26.471	89.899
+Jacobpur	26.400	89.898
+Jagatber	26.374	89.066
+Jaigaon	26.855	89.377
+Jaigaon View Point	26.850	89.385
+Jaldhaka River	26.267	89.267
+Jaldhoa	26.401	89.785
+Jamduar	26.717	89.883
+Jaraguri	26.496	89.882
+Jaugti Nadi	26.511	89.603
+Jayanti	26.699	89.611
+Jhagra Pt.III	26.040	89.959
+Jhaokuti	26.319	89.750
+Jhinjhini Nadi	26.252	89.827
+Jiadanga	26.374	89.848
+Jibdharer Khuti	26.367	89.417
+Jinkata	26.249	89.760
+Joipur	26.360	89.888
+Jongbandha	26.366	89.824
+Jongra	26.303	89.082
+Jorai	26.456	89.805
+Jorai Nadi	26.414	89.814
+Joteswar Hat	26.605	89.141
+Kacharigaon	26.365	89.851
+Kadamguri	26.456	89.997
+Kaimari	26.295	89.828
+Kaimati	26.319	89.784
+Kairapur	26.359	89.871
+Kalachanpara	26.319	89.828
+Kalarayerkuthi	26.451	89.368
+Kalchini	26.691	89.447
+Kaljani River	26.209	89.695
+Kamakhyaguri	26.471	89.729
+Kamandanga	26.366	89.842
+Kamarpara	26.430	89.966
+Karbala Tea Garden	26.794	89.070
+Karlingpur	26.367	89.891
+Kartika	26.643	89.717
+Kasiabari	26.249	89.315
+Katirampara	26.496	89.927
+Kedar	26.010	89.787
+Kendanapara	26.495	89.990
+Khagribari	26.456	89.753
+Khamarbhati	26.042	89.290
+Khasua	26.321	89.873
+Khoardanga	26.510	89.768
+Khoiraghutu	26.422	89.877
+Kisti Nadi	26.466	89.886
+Koch Bihar	26.325	89.445
+Kokiladanga	26.369	89.833
+Koriabhasa	26.311	89.765
+Kothridrangra	26.896	89.125
+Kuamahal	26.367	89.910
+Kuchlibari	26.316	89.024
+Kulkuli Nadi	26.479	89.789
+Kumarganj	26.272	89.869
+Kumargram	26.616	89.828
+Kursakati	26.267	89.879
+Lachhungthang	26.830	89.190
+Lalmati	26.305	89.886
+Lalpara	26.386	89.914
+Lama Lami Nye	26.727	89.762
+Lamagang	26.860	89.318
+Lankapara Hat	26.795	89.230
+Lapchaka	26.753	89.591
+Laskarpara	26.475	89.809
+Latabari	26.305	89.857
+Lhamozingkha (Kalikhola)	26.717	89.854
+Lhamu Tshering handloom weaver	26.765	89.570
+Lohajani	26.259	89.825
+Lotamari	26.396	89.911
+Lungsilsa	26.721	89.857
+Machandoba	26.389	89.919
+Madari Hat	26.695	89.281
+Madarihat	26.694	89.279
+Madhurbhasha	26.433	89.784
+Madhya Narathali	26.500	89.755
+Mahakalguri	26.540	89.684
+Mahishkuchi	26.395	89.736
+Majer Dabri	26.414	89.872
+Majer Dabri	26.430	89.838
+Malaguri	26.473	89.958
+Malanduba	26.253	89.878
+Malangi Tea Garden	26.748	89.352
+Mandalpara	26.489	89.909
+Mandarkati	26.345	89.899
+Manikpur	26.372	89.889
+Marichbari	26.468	89.494
+Markhan	26.416	89.996
+Marnai Nadi	26.401	89.899
+Marnal Nadi	26.352	89.896
+Maruganj	26.310	89.562
+Marwatraya	26.852	89.311
+Masanikhola viewpoint	26.749	89.567
+Masujhora	26.273	89.880
+Matabhanga	26.341	89.215
+Matiajuri	26.440	89.935
+Matipara	26.498	89.952
+Mauregaon	26.737	89.885
+Mechpara	26.332	89.901
+Mechpara	26.390	89.855
+Meeting Point Jeep Tour	26.696	89.284
+Mohamai	26.253	89.775
+Munshipara	26.589	89.308
+Musalmanpara	26.345	89.862
+Najiran Daoti Khata	26.467	89.840
+Nakarkhana	26.336	89.752
+Narathali	26.499	89.774
+Natabari	26.303	89.782
+Natabari	26.307	89.854
+Natabari Hat	26.389	89.592
+Nathuatari	26.525	89.419
+Nayapara	26.451	89.900
+Nepalipara	26.469	89.882
+Nepalpara	26.459	89.980
+Neygang	26.822	89.246
+Nilai Jhora	26.400	89.944
+Nishiganj	26.315	89.303
+Nizeline	26.746	89.337
+Noishapur	26.377	89.866
+Nojangsa Nyipa	26.879	89.301
+Norbuling	26.893	89.097
+North Balapara	26.016	89.292
+Nowdabas	26.029	89.305
+Nyimaling Maed	26.905	89.113
+Nyoenpalingmaed	26.823	89.225
+Oksiguri	26.450	89.970
+Old Hasimara	26.737	89.367
+Omchhugang	26.739	89.872
+Padmabil	26.436	89.963
+Paglahat	26.210	89.864
+Pakriguri	26.314	89.807
+Pakriguri	26.464	89.970
+Palasguri	26.474	89.935
+Palaskandi	26.361	89.866
+Palika	26.362	89.750
+Pana Forest Basti	26.768	89.470
+Pana River	26.517	89.471
+Panchkolguri	26.481	89.400
+Panwari	26.487	89.955
+Parokata	26.450	89.717
+Pasakha	26.841	89.446
+Paschim Jitpur	26.541	89.529
+Patgram	26.346	89.021
+Pathardubi	26.149	89.620
+Patikapara	26.020	89.274
+Patkapara	26.568	89.430
+Patlakhawa	26.481	89.357
+Petla	26.251	89.851
+Petla Bhati	26.257	89.857
+Petla Maidhya	26.273	89.857
+Petla Ujan	26.293	89.873
+Phuntsholing	26.864	89.384
+Pokalagi	26.268	89.761
+Pokalagi	26.352	89.845
+Pukuritola	26.504	89.446
+Pundibari	26.297	89.764
+Purba Simlabari	26.515	89.356
+Rabhapara	26.255	89.886
+Raidak Nadi	26.255	89.766
+Raigaon	26.841	89.388
+Railway Colony	26.350	89.470
+Raimana	26.634	89.971
+Raimatang	26.766	89.504
+Raipur	26.141	89.838
+Rajabhat Khawa	26.612	89.530
+Rajabhatkhawa	26.618	89.531
+Ramnathpur	26.332	89.845
+Rampur	26.440	89.810
+Ramthenga	26.473	89.216
+Ranchapur	26.389	89.899
+Rangamati	26.808	89.457
+Rangangaon	26.425	89.930
+Rangiaghutu	26.376	89.913
+Ranguapara	26.431	89.931
+Rasik Bil	26.419	89.723
+Rasikbil	26.421	89.752
+Resamguri	26.476	89.989
+Rupsi	26.124	89.927
+Sadar Bazar	26.755	89.576
+Sagunchara	26.322	89.831
+Sahajuri	26.434	89.952
+Saharghutu	26.436	89.904
+Saheb Ganj	26.119	89.601
+Saheberhat	26.236	89.406
+Sahebpara	26.445	89.972
+Sajerpar Ghoramara	26.423	89.345
+Saljuri	26.496	89.981
+Salsabari	26.494	89.593
+Samtse	26.899	89.091
+Samuktala	26.540	89.684
+Santhalpara	26.279	89.903
+Santhalpara	26.453	89.929
+Sarpamari	26.307	89.867
+Satanga River	26.328	89.230
+Satirpar	26.024	89.265
+Sechapani	26.288	89.895
+Serfanguri	26.463	89.948
+Shamaguri	26.410	89.907
+Sharphug	26.737	89.729
+Sherabling	26.878	89.324
+Shilbaji	26.480	89.992
+Shilghagri	26.403	89.926
+Shilkhuri	26.178	89.665
+Shingimari	26.423	89.786
+Silai Nadi	26.102	89.980
+Simaldahi	26.405	89.914
+Simaltapu	26.434	89.874
+Sindurna	26.118	89.134
+Singimari	26.143	89.134
+Singimari River	26.050	89.417
+Sitai	26.048	89.325
+Sitalkuchi	26.171	89.190
+Sitangtola	26.430	89.916
+Soleytar	26.740	89.867
+Sonali Dabri	26.349	89.827
+Sonapur	26.494	89.369
+Srirampur	26.439	89.900
+Sukan Bamnai	26.414	89.940
+Suria Nadi	26.266	89.872
+Tading	26.843	89.298
+Takula Nadi	26.451	89.831
+Takwamari	26.421	89.753
+Taleswarguri	26.515	89.652
+Taluagaon	26.322	89.840
+Tama	26.311	89.841
+Tama Hat	26.301	89.850
+Tama Nadi	26.269	89.853
+Tamarhat	26.301	89.849
+Tangbhanga	26.126	89.142
+Tasti Tea Garden	26.648	89.147
+Taterkuti	26.385	89.753
+Telipara Choupathi	26.476	89.763
+Tengnarpat	26.289	89.801
+Tengnarpat Nadi	26.278	89.804
+Tilabani	26.393	89.884
+Tilai	26.156	89.674
+Tingtingma	26.836	89.261
+Tobchhenthang	26.875	89.320
+Toribari	26.847	89.417
+Totopara	26.836	89.308
+Tserima	26.897	89.108
+Tufanganj	26.314	89.667
+Yugo	26.898	89.084

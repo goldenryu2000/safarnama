@@ -1,0 +1,139 @@
+ASH Area	23.288	81.365
+Amdi	23.866	81.469
+Amgaon	23.094	81.790
+Amjhor	23.540	81.388
+Amjhor	23.678	81.546
+Amlai	23.173	81.592
+Amlai Project Office	23.150	81.552
+Anuppur	23.118	81.699
+Arjula Xing	23.171	81.508
+Badkadol	23.727	81.731
+Badra	23.192	81.929
+Balhoun	23.853	81.188
+Bandhogarh Fort	23.684	81.039
+Barach	23.966	81.430
+Baradahar	23.515	81.255
+Barkhera	23.654	81.114
+Barutara	23.501	81.607
+Batura Sub Area Office	23.163	81.594
+Beherasi	23.615	81.853
+Belbahara	23.288	81.675
+Bharatpur	23.734	81.777
+Bijaur Nadi	23.966	81.610
+Bodri	23.165	81.433
+Budhar Siding Weigh Bridge	23.183	81.570
+Burhar	23.212	81.536
+Burhna	23.235	81.090
+Bypass Road Starting Road	23.170	81.499
+CHP - Feeder Breaker	23.184	81.569
+Chandaora	23.635	81.610
+Chansura	23.920	81.022
+Chhirhatola	23.822	81.670
+Chihriti Village	23.161	81.484
+Chilpa	23.250	81.821
+Chirauja Village	23.145	81.502
+Chitraon	23.727	81.501
+DOCM Old Weigh Bridge	23.167	81.568
+DOCM Project Office	23.148	81.569
+DOCM Road Sale Weigh Bridge	23.145	81.560
+Danera	23.926	81.250
+Deogarhkhoh	23.668	81.962
+Deohra	23.143	81.596
+Devhara	23.148	81.592
+Dhanpuri	23.186	81.555
+Dhanpuri	23.237	81.453
+Dhirauli	23.126	81.605
+Dhurwasin	23.123	81.851
+Dihewa	23.939	81.581
+Doari	23.986	81.938
+Dongritola	23.725	81.708
+Dorka	23.686	81.155
+Gate Dafai	23.165	81.970
+Ghorchhatar Nala	23.443	81.010
+Ghunghuti	23.355	81.193
+Gohparu	23.492	81.408
+Gujar Nala	23.079	81.942
+Hanumaan Dafai	23.146	81.975
+Harchoka	23.850	81.713
+Indawar	23.995	81.018
+Jaisinghnagar	23.688	81.390
+Jaithari	23.043	81.796
+Jaiti	23.567	81.761
+Jaitpur	23.464	81.732
+Jamuna & Kotma Colony	23.164	81.931
+Janakpur	23.716	81.792
+Jawaritola	23.814	81.687
+Johilla River	23.645	81.236
+Kadam Tola	23.169	81.968
+Kaldakhoh Nadi	23.222	81.000
+Kamarwa	23.570	81.086
+Kanaoudi	23.613	81.391
+Kanuahi	23.396	81.497
+Kargari	23.864	81.599
+Karkati Village	23.171	81.510
+Karki	23.810	81.389
+Karwa	23.502	81.391
+Kelhauri	23.187	81.631
+Kerar	23.011	81.610
+Khaira	23.139	81.456
+Khairaha	23.138	81.455
+Khamidol	23.369	81.729
+Kharaini	23.419	81.597
+Khetauli	23.614	81.887
+Koilara	23.582	81.714
+Koilari	23.966	81.515
+Kotma	23.204	81.979
+Kuarpur	23.587	81.708
+Kulua	23.800	81.350
+Kumerhin	23.441	81.844
+Kusmi	23.986	81.991
+Lalpur	23.257	81.485
+Lapri	23.627	81.572
+Lawahi	23.965	81.668
+Line Dafai	23.152	81.976
+Malachua	23.263	81.241
+Manpur	23.765	81.124
+Masira	23.767	81.215
+Mohari	23.121	81.774
+Nargada Nala Xing	23.178	81.556
+Naurava Village	23.168	81.490
+Ninguani	23.306	81.998
+Pali	23.366	81.046
+Panpatha	23.870	81.007
+Pararia Nadi	23.448	81.016
+Pasan	23.165	81.929
+Patnar	23.352	81.210
+Patpara	23.826	81.895
+Patpartola	23.556	81.642
+Piparha Nala	23.305	81.004
+Ponri	23.543	81.519
+Ponri	23.871	81.241
+Raipur	23.460	81.078
+Rajendra Colony	23.143	81.491
+Rajendra Sub Area Office	23.156	81.483
+Ramgura	23.145	81.118
+Rampur	23.216	81.690
+Rohania	23.414	81.399
+Rohania	23.508	81.006
+Sabo	23.215	81.567
+Sakhi	23.533	81.726
+Sakola	23.197	81.932
+Sangma Rail Weigh Bridge	23.140	81.576
+Sangma Siding Receiving Point	23.140	81.573
+Sanjay Nagar	23.149	81.605
+Saraidand	23.078	81.349
+Sarna	23.634	81.279
+Sector D Weigh Bridge	23.155	81.577
+Shahdol	23.300	81.365
+Shahpur	23.024	81.004
+Sharda MTK	23.213	81.593
+Sharda T3	23.218	81.590
+Sidi	23.692	81.660
+Singpur	23.209	81.419
+Sirkhola	23.686	81.678
+Siuni	23.009	81.957
+Sohagpur	23.317	81.352
+Tala	23.722	81.019
+Teloli	23.553	81.679
+Tipan Nadi	23.137	81.708
+Welcome Gate	23.180	81.563

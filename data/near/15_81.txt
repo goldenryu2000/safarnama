@@ -1,0 +1,30 @@
+Basavannapalem	15.927	81.060
+Basvanapalem	15.927	81.061
+Chintakolla	15.958	81.022
+Chintakorla	15.958	81.022
+Dwaraka	15.968	81.043
+Erala	15.949	81.033
+Gollapalem	15.927	81.033
+Hamsaladeevi	15.991	81.096
+Hamsaladeevi / Palakayatippa Beach	15.956	81.116
+Hamsaladevi	15.991	81.096
+Irali	15.949	81.033
+Jarguvanipalem	15.989	81.022
+Jaruguvaripalem	15.989	81.023
+Kistna River	15.969	81.134
+Kothanuru	15.978	81.100
+Kotta Upkali	15.897	81.021
+Lingareddipalem	15.990	81.000
+Nakkavanidari	15.995	81.012
+Nakkavaridari	15.995	81.012
+Padalavaripalem	15.989	81.013
+Palakaya Thippa	15.978	81.100
+Pata Upkali	15.903	81.028
+Patalavaripalem	15.988	81.013
+Pathapakali	15.904	81.029
+Polakaya Tippa	15.957	81.115
+Ramakrishnapuram	15.927	81.033
+Sangamesvaram	15.901	81.017
+Sangameswaram	15.898	81.019
+Utagundam	15.950	81.068
+Utgundum	15.950	81.069

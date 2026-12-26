@@ -1,0 +1,462 @@
+Aamra	22.414	69.936
+Aashapura	22.401	69.028
+Aavad	22.157	69.051
+Adatra	22.450	69.045
+Ahir	22.238	69.287
+Ajad Tapu	22.382	69.332
+Ajd Dara	22.306	69.425
+Ambla Creek	22.357	69.643
+Aniari	22.271	69.130
+Ankit Nakum	22.120	69.276
+Arambhada	22.432	69.038
+Aramda	22.430	69.035
+Aramda	22.455	69.106
+Asambia	22.969	69.451
+Asambiya Mota	22.968	69.452
+Asambiya Nana	22.990	69.452
+Asar Mata	22.833	69.233
+Ashapura	22.836	69.369
+Ashirvad Nagar	22.837	69.361
+Ashota Mota	22.271	69.372
+Asota Mota	22.268	69.378
+Athamna Bara	22.289	69.501
+Baaneshwar	22.098	69.203
+Bada	22.903	69.148
+Baet	22.941	69.178
+Bag	22.850	69.401
+Bagda	22.982	69.789
+Baghwan	22.217	69.068
+Bakuri	22.032	69.343
+Bamanasa	22.087	69.219
+Bambhadai	22.939	69.090
+Bankodi	22.035	69.342
+Bara	22.288	69.503
+Barada	22.197	69.020
+Baradia	22.196	69.020
+Baraya	22.916	69.684
+Batisa	22.347	69.028
+Bayath	22.941	69.178
+Bed	22.432	69.900
+Beh	22.275	69.462
+Beraja	22.231	69.413
+Beraja	22.254	69.910
+Beraja	22.982	69.607
+Bet	22.453	69.096
+Bet Shankhodhar	22.456	69.101
+Beyt	22.453	69.095
+Bhada	22.853	69.204
+Bhadai Moti	22.982	69.338
+Bhadai Nani	22.995	69.333
+Bhadia	22.831	69.485
+Bhadresar	22.910	69.899
+Bhadreswar	22.911	69.898
+Bhadthar	22.078	69.576
+Bhadu Camp Sight Poshitra	22.389	69.197
+Bhains Bid	22.544	69.947
+Bhangor	22.098	69.855
+Bharapar (Mandvi)	22.867	69.322
+Bharatpur	22.126	69.346
+Bharudiya	22.935	69.876
+Bhatel	22.168	69.492
+Bhatiya	22.093	69.274
+Bhatvadiya	22.051	69.223
+Bhavda	22.256	69.074
+Bhimgaj Talav	22.363	69.156
+Bhinsara	22.895	69.188
+Bhopalka	22.120	69.382
+Bhorara	22.899	69.731
+Bhujpur	22.875	69.629
+Bhukari Nagar	22.827	69.359
+Bhukhi Nadi	22.822	69.730
+Bidada	22.900	69.478
+Bimo	22.151	69.052
+Bocha	22.965	69.648
+Boghaba Town	22.153	69.058
+Borana	22.852	69.668
+Buthavri Dhar	22.255	69.352
+Candronga Street	22.873	69.436
+Chandrabhaga	22.204	69.001
+Changdai	22.956	69.110
+Chapar	22.061	69.491
+Charakla	22.201	69.112
+Chavda	22.125	69.233
+Chhad	22.550	69.967
+Chhasra	22.957	69.813
+Chheja Creek	22.372	69.558
+Chhela Nadi	22.917	69.967
+Chok Nadi	22.950	69.003
+Chudeshwar	22.337	69.539
+Chudeswar	22.338	69.538
+Chur	22.023	69.495
+Coururent	22.180	69.331
+Daarukavanam	22.348	69.085
+Daksh	22.239	69.007
+Damnagar	22.145	69.347
+Datrana	22.196	69.413
+Deda	22.550	69.950
+Dedhiya	22.983	69.124
+Depani Fields	22.221	69.039
+Dera	22.521	69.909
+Deshalpar (Mundra)	22.882	69.583
+Dhani Bet	22.398	69.532
+Dharsan Vel	22.289	69.039
+Dhatiriya	22.007	69.582
+Dhaturiya	22.008	69.575
+Dhaval Nagar	22.835	69.338
+Dhindh	22.855	69.375
+Dhinki	22.198	69.071
+Dhokda	22.973	69.367
+Dhrab	22.834	69.680
+Dhrasanvel	22.289	69.039
+Dhrumthal	22.078	69.471
+Dide Ka Bet	22.517	69.917
+Digvijaygram	22.432	69.833
+Dodhiya	22.374	69.968
+Don	22.950	69.319
+Dorne (Godhra)	22.917	69.268
+Durgapar	22.870	69.329
+Duthiya	22.038	69.364
+Ekalya	22.076	69.349
+Faradi	22.941	69.515
+Fuljar River	22.379	69.779
+GSFC Township	22.366	69.862
+Gadhechi	22.355	69.044
+Gadhka	22.098	69.418
+Gaduka	22.383	69.941
+Gaga	22.141	69.196
+Gandhiya Kado Tapu	22.392	69.485
+Ganeshgadh	22.031	69.359
+Garamri	22.144	69.551
+Garu Bet	22.317	69.350
+Gelda	22.918	69.605
+Ghi River	22.300	69.588
+Goarsama	22.843	69.761
+Godhra	22.919	69.265
+Godra	22.920	69.265
+Goersama	22.843	69.761
+Goinj	22.307	69.557
+Gokalpar	22.054	69.256
+Gokeshwar Mount	22.130	69.097
+Gokulpur	22.153	69.479
+Gokulvas	22.841	69.344
+Golan Sherdi	22.079	69.540
+Gomti-Kshetrapal	22.224	69.011
+Goniyasar Mota	22.974	69.426
+Goniyasar Nana	22.972	69.423
+Gop	22.029	69.929
+Gorinja	22.162	69.060
+Gorinja Station	22.176	69.041
+Goriyali	22.341	69.058
+Govind bhai	22.220	69.056
+Gunda	22.009	69.714
+Gundala	22.901	69.764
+Gundiali	22.837	69.419
+Gundiyali	22.836	69.419
+Gunra	22.059	69.964
+Gurgadh	22.197	69.192
+Gurgadh Malek no Killo	22.197	69.191
+Gurgat	22.197	69.192
+Habardi Manipur	22.226	69.375
+Hade	22.243	69.008
+Hadmatiya	22.024	69.305
+Hamusar	22.383	69.055
+Hanjdapar	22.178	69.430
+Hanumangadh	22.058	69.331
+Hari Park	22.840	69.346
+Haripar	22.019	69.459
+Hatdi	22.937	69.937
+Hathi	22.391	69.087
+Hathni	22.408	69.105
+Hathni Island	22.408	69.104
+Hiteshbathiya	22.046	69.242
+Jakhaniya	22.924	69.413
+Jamgadhka	22.106	69.411
+Jampur	22.067	69.468
+Jarpara	22.837	69.651
+Jat malek	22.197	69.191
+Jayesh	22.066	69.401
+Jhakar	22.367	69.817
+Jhankhar	22.361	69.771
+Jhankhar Creek	22.400	69.797
+Jinalaya Jain	22.900	69.414
+Joravar	22.148	69.070
+Juni Dhrevad	22.153	69.081
+Juvangadh	22.155	69.555
+Juvanpur	22.165	69.369
+Kachetiya	22.077	69.281
+Kakarya	22.137	69.251
+Kalianpur	22.018	69.403
+Kalubhar Tapu	22.436	69.622
+Kalyanpur	22.019	69.402
+Kalyanpur in Okhamandhal	22.319	69.040
+Kanakpar	22.095	69.515
+Kanalus	22.320	69.902
+Kandagara Mota	22.843	69.528
+Kandagara Nana	22.953	69.717
+Kangen	22.102	69.293
+Kanjariya	22.034	69.387
+Kanpar Sherdi	22.066	69.533
+Karagoga	22.947	69.657
+Kathda	22.843	69.275
+Kenedi	22.071	69.310
+Keshavpur	22.012	69.353
+Keshod	22.120	69.584
+Khakhar Moti	22.882	69.554
+Khakharda	22.102	69.375
+Khambhaliya	22.213	69.653
+Kharakhetar Sarovar	22.063	69.128
+Khari Nadi	22.783	69.533
+Kharod Nadi	22.833	69.817
+Kharwa Chowk	22.835	69.722
+Khatumba	22.288	69.136
+Khavadi Mota	22.385	69.866
+Khaviraj Mahdi	22.088	69.124
+Khijdad	22.046	69.442
+Khimra Khat Tapu	22.337	69.328
+Khodiyar	22.156	69.330
+Khorada	22.232	69.050
+Khubdi	22.114	69.299
+Kinnu Wadi	22.922	69.425
+Kishorkumar	22.137	69.292
+Kodae	22.897	69.389
+Koday	22.897	69.389
+Kokaliya	22.981	69.102
+Kotdi Creek	22.783	69.533
+Kotha Visotri	22.274	69.583
+Krishna Pranam	22.207	69.008
+Krishnanagar	22.085	69.276
+Kukadsar	22.911	69.938
+Kundrodi	22.966	69.798
+Kuranga	22.044	69.165
+Kuvay	22.923	69.956
+Laeja	22.891	69.221
+Lakhabawal	22.412	69.999
+Lakhapar (Mundra)	22.939	69.725
+Lakula	22.042	69.617
+Lalparda	22.009	69.614
+Lalpur	22.192	69.964
+Lalshingpur	22.365	69.008
+Lathedi	22.993	69.026
+Lavda	22.262	69.017
+Layja Mota	22.892	69.220
+Layja Nana	22.857	69.229
+Lefa Bet	22.367	69.200
+Limbdi	22.157	69.345
+Little Positra	22.362	69.145
+Lovrali	22.177	69.088
+Luni	22.872	69.813
+Lus	22.318	69.902
+Maa	22.224	69.277
+Madanpura	22.906	69.390
+Madhi	22.092	69.101
+Madhpur	22.142	69.535
+Madhuli	22.190	69.206
+Maffat Nagar	22.885	69.222
+Mahadeviya	22.194	69.274
+Mahakali	22.057	69.252
+Mananbhai	22.263	69.105
+Mandvi	22.831	69.351
+Mandvi Gaam	22.840	69.352
+Mandvi Gaam	22.993	69.296
+Mangariya	22.036	69.472
+Mangra	22.865	69.727
+Mapar	22.902	69.166
+Mapar	22.938	69.131
+Maripur	22.141	69.105
+Markhibhai	22.037	69.258
+Mashuri Creek	22.578	69.930
+Maska	22.834	69.362
+Mayur	22.003	69.556
+Meghpar	22.355	69.831
+Meghpur	22.140	69.453
+Megna	22.322	69.941
+Merau	22.876	69.286
+Mevasa	22.225	69.309
+Mevasa	22.298	69.018
+Mithapur	22.413	69.009
+Mithoi	22.316	69.768
+Mochan	22.161	69.440
+Mod Kuba	22.961	69.075
+Modpur	22.265	69.801
+Mokha	22.945	69.818
+Mota Bhadiya	22.857	69.478
+Mota Kapaya	22.878	69.703
+Mota bhavda	22.239	69.067
+Moti Bhujpar	22.875	69.631
+Moti Khavadi	22.387	69.867
+Moti Nagalpar	22.857	69.365
+Motikhavdi	22.386	69.868
+Movan	22.118	69.488
+Mukhdani	22.833	69.365
+Mukte	22.055	69.171
+Mulhidar	22.188	69.215
+Mulvasar	22.276	69.110
+Mulvel	22.337	69.134
+Mulvel	22.337	69.168
+Mulvel Beach	22.338	69.168
+Mundra	22.839	69.725
+Mundra Bandar	22.802	69.726
+Naga Walaria	22.937	69.987
+Nagalpar (Mandvi)	22.856	69.367
+Nagamai	22.162	69.272
+Nagavaladiya	22.969	69.974
+Nageshwar	22.335	69.085
+Naghudiya	22.091	69.411
+Nakum	22.068	69.284
+Nana Ashota	22.268	69.400
+Nana Bhadiya	22.831	69.485
+Nana Bhavda	22.256	69.074
+Nana Kapaya	22.843	69.692
+Nandana	22.129	69.291
+Nani Bhujpar	22.865	69.632
+Nani Khakhar	22.879	69.516
+Nava	22.057	69.431
+Navi Dhrevad	22.146	69.069
+Navi Dhrewad	22.145	69.071
+Navi Mahdi	22.080	69.138
+Navinal	22.832	69.600
+Nayabha Sumniyaa	22.301	69.151
+New Tupani	22.241	69.128
+Nilkanth Nagar	22.841	69.367
+Nylesh	22.213	69.171
+Okeshwar	22.147	69.047
+Okha	22.471	69.075
+Okha Madhi	22.091	69.102
+Okha Madhi Beach	22.083	69.102
+Okha Station	22.094	69.106
+Okhamandal	22.306	69.018
+Old Tupani	22.237	69.134
+Padamapar	22.958	69.180
+Padana	22.331	69.837
+Padli	22.387	69.036
+Padmatirth	22.461	69.094
+Panchatia	22.863	69.179
+Panchatiya	22.864	69.179
+Panchatiya	22.997	69.346
+Panero Tapu	22.354	69.449
+Patelka	22.081	69.394
+Patri	22.979	69.721
+Pavdiara	22.919	69.886
+Pindara	22.244	69.257
+Pindtarak	22.265	69.253
+Pipari	22.875	69.435
+Pipli	22.356	69.949
+Pipriya	22.130	69.526
+Pirotan Island	22.599	69.957
+Poonam Nagar	22.842	69.363
+Positra	22.395	69.173
+Positra Marine SSSanctuary	22.388	69.198
+Pradipsinh	22.123	69.334
+Pragjibha	22.209	69.039
+Pragpar (Mundra)	22.897	69.707
+Pratappar	22.857	69.649
+Puna River	22.394	69.915
+Punja Bhai	22.262	69.108
+Rabari	22.390	69.001
+Raga	22.911	69.775
+Rajapara	22.026	69.535
+Rajda	22.964	69.298
+Rajesh	22.445	69.056
+Rajpar Timbo	22.889	69.367
+Rajpara	22.021	69.536
+Rajpara	22.362	69.108
+Ramaniya	22.960	69.570
+Rameshwar Colony	22.829	69.348
+Rampur	22.240	69.279
+Ran	22.179	69.333
+Rangasar	22.324	69.083
+Rangpar	22.278	69.828
+Ranjitpar	22.183	69.221
+Ranjitpur	22.184	69.216
+Ratadia	22.936	69.761
+Ratadiya Mota	22.937	69.760
+Ratadiya Mota	22.985	69.271
+Rathood	22.072	69.392
+Rayan Moti	22.889	69.357
+Rayan Nani	22.883	69.357
+Reliance Complex	22.344	69.859
+Roji Bet	22.306	69.428
+Rukmawati River	22.822	69.353
+Sadau	22.862	69.747
+Salaya	22.311	69.603
+Samiani Island	22.488	69.087
+Samlasar	22.372	69.106
+Samor	22.251	69.572
+Sapneshwar town	22.182	69.015
+Sarmat	22.456	69.947
+Sasoi River	22.439	69.923
+Savari	22.219	69.267
+Shaktinagar	22.200	69.659
+Shapur	22.405	69.907
+Sheda Bhadthar	22.057	69.559
+Shekhadiya	22.859	69.763
+Shiracha	22.841	69.563
+Shirva	22.861	69.288
+Shivam Sundaram	22.878	69.405
+Shree Ramnagar Colony	22.896	69.446
+Shree Swaminarayan Gorukul (Kodaypul)	22.891	69.409
+Shri Hari Nagar	22.842	69.336
+Sidasara	22.151	69.420
+Sidhpur	22.104	69.464
+Sihan	22.279	69.713
+Sihan River	22.350	69.652
+Sikka	22.429	69.843
+Sikka Port	22.432	69.836
+Sinhan	22.250	69.728
+Sita Wadi	22.170	69.027
+Sodha	22.065	69.392
+Sonagara	22.062	69.223
+Sonardi	22.190	69.455
+Stiyey	22.211	69.294
+Suinesh	22.072	69.180
+Sukhpar (Mundra)	22.891	69.532
+Sultan Nagar	22.901	69.393
+Surajkaradi	22.421	69.020
+Swayamprabha	22.228	69.029
+Talvana	22.904	69.428
+Thakar Sherdi	22.094	69.568
+Tobar	22.289	69.002
+Toda	22.909	69.718
+Tragadi	22.825	69.469
+Trigadi Gaam	22.825	69.469
+Tumbadi Nani	22.995	69.540
+Tunda	22.831	69.535
+Udepur	22.147	69.392
+Undoth Brahmanvali	22.990	69.206
+Undoth Nani	22.987	69.217
+Vachchra	22.186	69.029
+Vachhu	22.196	69.036
+Vachhu deam	22.208	69.035
+Vada (Mandvi)	22.897	69.311
+Vadala	22.918	69.856
+Vadatra	22.207	69.507
+Vadi	22.125	69.279
+Vadinar	22.394	69.718
+Valadiya Bitta (East)	22.985	69.996
+Valadiya Bitta (West)	22.986	69.963
+Vanda	22.809	69.542
+Vanki	22.992	69.702
+Varthara	22.205	69.512
+Varvariya	22.233	69.250
+Vasai	22.430	69.931
+Veeratayan Engineering Instute	22.930	69.430
+Vengdi Nadi	22.890	69.110
+Veravarimaa	22.061	69.151
+Vetaleswar	22.167	69.067
+Vijay Nagar	22.836	69.341
+Vindh	22.969	69.079
+Vinzalpar	22.150	69.601
+Vira	22.940	69.990
+Viraniya	22.922	69.725
+Virpur Lusari	22.254	69.316
+Vivek	22.215	69.249
+Vovar	22.931	69.562
+Vovar	22.959	69.860
+Wadala	22.917	69.856
+Wadi	22.213	69.040
+Wyndham	22.226	69.023
+Yogesh	22.248	69.037
+Zinavari	22.030	69.929
+beach	22.816	69.388
+modhva (fishing village)	22.789	69.436
+windfarm beach	22.822	69.345

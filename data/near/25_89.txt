@@ -1,0 +1,38 @@
+Ampati	25.470	89.937
+Bagar Char	25.263	89.834
+Betasing	25.513	89.956
+Bhaitbari	25.747	89.976
+Bhangamor	25.908	89.626
+Bhurakata	25.627	89.912
+Dangdhara	25.389	89.801
+Dantbhanga	25.655	89.852
+Dhanua	25.282	89.899
+Digligiri	25.410	89.863
+Durgapur	25.998	89.420
+Fulbari	25.949	89.554
+Gangadhar River	25.985	89.833
+Goral	25.988	89.310
+Hakimpur	25.281	89.010
+Hatsingimari	25.710	89.901
+Hatsinigmari	25.723	89.898
+Hili	25.281	89.003
+Kachakata	25.999	89.808
+Kamalpur	25.278	89.860
+Kashipur	25.986	89.608
+Khatta Madhabpara	25.337	89.004
+Mahendraganj	25.303	89.851
+Mankachar	25.535	89.863
+Mogalhat	25.991	89.451
+Naodanga	25.990	89.520
+Narayanpur	25.886	89.834
+Niz chirakhowa	25.595	89.909
+Par Ramrampur	25.317	89.809
+Patakata	25.853	89.988
+Roumari	25.577	89.835
+Saheber Alga	25.693	89.815
+Shimulbari	25.954	89.532
+Shoulmari	25.593	89.855
+Singa Baruna	25.261	89.944
+Singrimari	25.732	89.896
+Zikzak	25.388	89.907
+Zikzak	25.407	89.860

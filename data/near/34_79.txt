@@ -1,0 +1,37 @@
+Bilongtan	34.725	79.311
+Chamkang	34.424	79.226
+Changlung Yokma La	34.494	79.097
+Changping Mountain	34.648	79.006
+Dimior La	34.025	79.184
+Dongyor La;Domjor La	34.024	79.185
+Fenchakou	34.735	79.128
+Gond	34.300	79.106
+Gunnu	34.054	79.183
+Gyabgochaggar	34.242	79.591
+Gyapshan	34.345	79.232
+Honghuangling	34.563	79.649
+Hongshantou	34.766	79.131
+Huoshaoyun	34.605	79.150
+Kepsang	34.257	79.171
+Kepsang La	34.279	79.506
+Kone La	34.163	79.436
+Kongka Pass	34.335	79.036
+Kongka Shankou base	34.330	79.110
+Konka La	34.842	79.678
+Kyapsang Tardad	34.338	79.051
+Kyungang La	34.201	79.109
+Luanshi Daban	34.699	79.149
+Lumkang La	34.445	79.146
+Maanshan	34.638	79.097
+Nischu	34.522	79.108
+Nischu	34.578	79.114
+Niulang Mountain	34.579	79.207
+Nyingri	34.232	79.081
+Pingding	34.125	79.034
+Qudo	34.325	79.045
+Samkang	34.413	79.074
+Shengli Hill (Victory Hill)	34.290	79.041
+Stathrao La	34.233	79.114
+Toglung Marpo La	34.292	79.199
+Wufeng Jian	34.125	79.073
+Zhangtu	34.321	79.054

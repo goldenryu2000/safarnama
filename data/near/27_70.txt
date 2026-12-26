@@ -1,0 +1,93 @@
+Arjana	27.409	70.921
+Asoo Ka Tala	27.215	70.133
+Bada	27.404	70.840
+Baisakhi	27.026	70.893
+Bandha	27.179	70.351
+Baramsar	27.011	70.889
+Bhadasar	27.098	70.787
+Bhojraj Ki Dhani	27.396	70.479
+Bhutowala	27.664	70.805
+Bhuttewala	27.664	70.805
+Biprasar Netsi	27.299	70.496
+Biramsar	27.011	70.890
+Boha	27.275	70.959
+Chaudhariya	27.096	70.927
+Chhali	27.478	70.467
+Danwar	27.402	70.880
+Dewa	27.181	70.996
+Digha	27.409	70.920
+Ditta ka Toba	27.384	70.114
+Dittan Ki Dhani	27.158	70.299
+Drablapar	27.233	70.422
+Ekalpar	27.249	70.420
+Gammneswala	27.488	70.279
+Ghantiyali	27.758	70.403
+Ghotadoo	27.317	70.043
+Ghotaru	27.317	70.042
+Girduwala	27.646	70.432
+Gogade	27.207	70.918
+Gugadi	27.210	70.917
+Habur	27.166	70.554
+Hada	27.433	70.650
+Hema	27.271	70.517
+Indira Gandhi Nahar Project	27.252	70.190
+Joga	27.317	70.635
+Kabeer Basti	27.338	70.786
+Kabil Ki Dhani	27.025	70.437
+Kakab	27.404	70.748
+Kamiyon Ki Dhani	27.360	70.467
+Kandiyala	27.116	70.878
+Kathori	27.117	70.878
+Kharo Kot	27.475	70.135
+Kheenyawas Rarki	27.330	70.855
+Khinya	27.329	70.855
+Khuiyala	27.148	70.426
+Kishangarh	27.870	70.565
+Kuchchri	27.074	70.562
+Kuchhri	27.074	70.561
+Kuriya Beri	27.823	70.492
+Lanela	27.084	70.818
+Langtala	27.386	70.097
+Longewala	27.523	70.154
+Madhu	27.138	70.946
+Mandha	27.331	70.908
+Mandha	27.355	70.982
+Marakh Ki Dhani	27.027	70.489
+Minyon Ki Dhani	27.323	70.548
+Mokal	27.130	70.760
+Mokla	27.130	70.760
+Murdai Ki Dhani	27.243	70.385
+Naga	27.389	70.798
+Nagaon Ki Dhani	27.419	70.718
+Nawaisingh Ki Dhani	27.315	70.549
+Nehdai	27.355	70.982
+Netsi	27.385	70.445
+Pannu Ki Dhani	27.251	70.346
+Parewar	27.266	70.742
+Pohar Doyam	27.057	70.938
+Qilon ki Dhani	27.193	70.870
+Raghua	27.411	70.578
+Ramgarh	27.373	70.497
+Ranau	27.654	70.460
+Ranau Tar	27.655	70.460
+Ratta	27.305	70.915
+Raymal	27.445	70.664
+Roopsi	27.004	70.812
+Sadhan	27.484	70.693
+Sadhawala	27.638	70.237
+Sadhna	27.484	70.693
+Sanu	27.243	70.651
+Sarkari Tala	27.701	70.870
+Sarkari Tala	27.702	70.942
+Satarwall	27.324	70.344
+Selat	27.171	70.820
+Serawa	27.215	70.600
+Shyambhar ki Dhani	27.038	70.302
+Siew	27.409	70.609
+Siyambar	27.040	70.429
+Sonoo	27.242	70.652
+Sultan	27.426	70.895
+Sultana	27.426	70.895
+Tanot	27.796	70.353
+Tejpala	27.415	70.819
+Tulsiram Ki DHani	27.303	70.772

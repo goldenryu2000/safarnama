@@ -1,0 +1,532 @@
+Achyutapuram	16.958	82.180
+Adadanirevu	16.925	82.137
+Adavipadu	16.885	82.212
+Addampalle	16.782	82.106
+Addarilanka	16.687	82.287
+Adivarapupeta	16.809	82.058
+Adivipeta	16.549	82.131
+Agraharam	16.636	82.117
+Ainapuram	16.610	82.142
+Ainavillilanka	16.678	82.020
+Akkapuvaricheruvu	16.633	82.178
+Altapudi	16.799	82.145
+Amalapuram	16.578	82.003
+Ambikapalle Agraharam	16.860	82.066
+Amjuru	16.755	82.010
+Ananthavaram	16.607	82.057
+Andrangi	16.790	82.115
+Annampalli	16.674	82.139
+Aratlakatta	16.937	82.163
+Arikarevula	16.885	82.052
+Aryavatam	16.846	82.159
+Ayinavalli	16.661	82.012
+Balabhadrapuram	16.960	82.004
+Balantharam	16.766	82.114
+Balayogi Agraharam	16.639	82.103
+Balijasettipeta	16.596	82.041
+Balusutippa	16.632	82.264
+Banapuram	16.673	82.190
+Bandarapeta	16.488	82.071
+Bankolu Kalava	16.825	82.350
+Bantumilli	16.582	82.121
+Bapanapalli	16.760	82.212
+Bapandicheruvu	16.761	82.040
+Battucheruvu	16.610	82.214
+Bhairavapalem	16.736	82.313
+Bhairavasvamivasamu Kalava	16.765	82.326
+Bhatlapalika	16.733	82.121
+Bhatnavilli	16.600	82.046
+Bhavanarayanapuram	16.987	82.217
+Bhavaram	16.850	82.108
+Bheem Nagar	16.746	82.118
+Bhimakrosupalem	16.795	82.098
+Bhimanapalli	16.588	82.072
+Bikkavolu	16.961	82.049
+Boddavenkatapalem	16.803	82.250
+Bodduvanilanka	16.790	82.223
+Bodilanka	16.732	82.098
+Bojjavaripeta	16.598	82.217
+Bokkavaripalem	16.634	82.028
+Bondadamalapalli	16.486	82.062
+Bondagunta	16.990	82.257
+Bondanapudi	16.835	82.160
+Bottaleru Kalava	16.766	82.326
+Bottupalem	16.579	82.076
+Brahmapuri	16.722	82.138
+Buchchampeta	16.951	82.182
+Buttaipeta	16.826	82.009
+Chakalipeta	16.583	82.271
+Chakirevumeraka	16.794	82.167
+Challapalli	16.495	82.055
+Cheduvada	16.814	82.165
+Cheediga	16.964	82.213
+Cherukumillivaripeta	16.627	82.224
+Cheyyeru	16.604	82.095
+Cheyyeru Agraharam	16.604	82.118
+Chidiga	16.963	82.212
+Chinagedavalli	16.572	82.115
+Chindadagaruvu	16.556	82.017
+Chinna Boddavenkatapalem	16.806	82.267
+Chinna Bodduvenkatayapalem	16.804	82.249
+Chinna Kottalanka	16.658	82.136
+Chinna Kotturu	16.869	82.121
+Chinna Mamidada	16.880	82.116
+Chinna Valasala	16.790	82.254
+Chinnampeta	16.771	82.058
+Chintaguntacheruvu	16.773	82.045
+Chintalacheruvu	16.604	82.210
+Chintalalanka	16.787	82.133
+Chintalameraka	16.648	82.110
+Chintalapudi	16.639	82.087
+Chintalatota	16.826	82.005
+Chintapalli	16.914	82.088
+Chippalapalem	16.637	82.081
+Chirrayanam	16.518	82.173
+Chitaditota	16.894	82.209
+Chitturivaripalem	16.730	82.064
+Chodavaram	16.851	82.056
+Chollangi	16.897	82.232
+Chollangipeta	16.810	82.027
+Chollangipeta	16.868	82.229
+Corangi	16.812	82.237
+Coringa	16.800	82.233
+Coringa River	16.858	82.276
+Dangeru	16.738	82.080
+Dasarapadu	16.772	82.063
+Degalapeta	16.849	82.178
+Devaguptam	16.493	82.024
+Devarapalli	16.599	82.075
+Dodatippa	16.641	82.190
+Domada	16.954	82.140
+Dommetivaripalem	16.629	82.040
+Dongalagudem	16.739	82.113
+Dontikurru	16.584	82.189
+Dorevu	16.732	82.074
+Draksharama	16.791	82.059
+Draksharamam	16.791	82.064
+Dugguduru	16.781	82.154
+Dullagaruvu	16.802	82.152
+Dummulapeta	16.955	82.256
+Elakallanka	16.676	82.071
+Ellampampu	16.765	82.057
+Eluru River	16.956	82.170
+Erragaruvu	16.667	82.237
+Gachchakayalapora	16.520	82.141
+Gaderu River	16.851	82.316
+Gadilanka	16.664	82.151
+Gadimoga	16.749	82.292
+GajingaTippa	16.575	82.208
+Gandredu	16.931	82.089
+Gandredu Lanka	16.913	82.076
+Ganganapalli	16.970	82.205
+Gangavaram	16.734	82.047
+Garuvu	16.648	82.078
+Gavarammacheruvu	16.603	82.219
+Gayalapeta	16.674	82.006
+Geddadavaripalem	16.727	82.067
+Geddanapalle	16.583	82.174
+Georgepeta	16.741	82.227
+Gerempeta	16.728	82.296
+Gidlavaripalem	16.737	82.092
+Gobbarichettupeta	16.865	82.232
+Godarugunta	16.976	82.256
+Goddetipalem	16.920	82.165
+Gogullanka	16.694	82.272
+Gollacheruvu	16.812	82.078
+Gollagaruvu	16.635	82.234
+Gollala Mamidada	16.935	82.076
+Gollalanka	16.590	82.278
+Gollapalem	16.851	82.169
+Gollapallivari Savaram	16.846	82.147
+Gollavilli	16.560	82.090
+Gopalapuram	16.728	82.170
+Gopavaram	16.522	82.059
+Gopulanka	16.727	82.157
+Goragonamudi	16.593	82.123
+Gorripudi	16.867	82.194
+Govalanka	16.731	82.174
+Govvalavaripalem	16.629	82.023
+Govvaleru Kalava	16.773	82.300
+Gubbalavaripalem	16.610	82.052
+Gubbalavaripalem	16.896	82.131
+Gudala	16.538	82.015
+Gudigalla Bhaga	16.754	82.103
+Gullalu Kalava	16.853	82.274
+Gundammerka	16.669	82.080
+Gundipudi	16.481	82.014
+Gundravaripeta	16.647	82.034
+Gunnepalli	16.603	82.081
+Gurajanapalli	16.898	82.220
+Gurajapulanka	16.687	82.108
+Guttenadeevi	16.691	82.241
+Hasanbada	16.808	82.089
+Idigapalem	16.655	82.038
+Illapalli	16.994	82.055
+Immidivarappadu	16.543	82.004
+Ingilay Kalava	16.844	82.317
+Injaram	16.737	82.176
+Iska Kalava	16.825	82.351
+Jagannadhagiri	16.823	82.123
+Jagannadhapuram	16.640	82.048
+Jagannadhapuram	16.933	82.233
+Jagannaikpur	16.927	82.239
+Jagannaikulapalem	16.798	82.053
+Jagirajupeta	16.682	82.195
+Jalaripeta	16.949	82.252
+Jallapeta	16.822	82.038
+Jallorimalapalli	16.487	82.068
+Jellalu Kalava	16.814	82.289
+Jogirajupalem	16.647	82.026
+Jollagunta	16.598	82.093
+Juvvipadu	16.865	82.103
+Kadapa	16.674	82.230
+Kaikavolu	16.938	82.130
+Kajuluru	16.797	82.173
+Kakinada	16.944	82.235
+Kakinada Port	16.951	82.265
+Kakinada Room	16.964	82.238
+Kakivaripalem	16.728	82.085
+Kamanagaruvu	16.576	82.035
+Kamarajucheruvu	16.620	82.215
+Kamini	16.681	82.106
+Kamujuvaripalem	16.630	82.031
+Kanchampalli	16.602	82.170
+Kandikuppa	16.593	82.202
+Kandregula	16.908	82.137
+Kandulapalem	16.818	82.085
+Kannaditota	16.797	82.084
+Kannayya Kapu Nagar	16.970	82.247
+Kapavaram	16.825	82.096
+Kapavarampatimida	16.831	82.099
+Karakuduru	16.947	82.153
+Karapa	16.903	82.169
+Karavakulanka	16.704	82.238
+Katrenikona	16.581	82.156
+Kavuri vari peta	16.736	82.137
+Kesanakurru	16.640	82.166
+Kesanakurrupalem	16.626	82.176
+Kesavapuram	16.777	82.227
+Kodavativari Lanka	16.660	82.041
+Kodurupadu	16.538	82.000
+Kolanka	16.745	82.158
+Komanapalli	16.672	82.129
+Komaragiripatnam	16.445	82.001
+Komarigiri Agraharam	16.685	82.171
+Komaripalem	16.922	82.006
+Komaticheruvu	16.753	82.068
+Konarevupadu	16.752	82.086
+Kondukuduru	16.660	82.078
+Kongodu	16.865	82.175
+Konkuduru	16.911	82.033
+Konumillipadu	16.735	82.066
+Koppigunta	16.588	82.179
+Koppuchettivanipalli	16.859	82.109
+Korangi bridge	16.809	82.230
+Kota	16.712	82.060
+Kothalanka	16.640	82.139
+Kothalanka	16.727	82.163
+Kotipalle	16.700	82.033
+Kotipalli	16.700	82.041
+Kotta Adi Andhrapeta	16.621	82.226
+Kotta Kompalu	16.730	82.090
+Kotta Kota	16.716	82.040
+Kotta Manjeru	16.818	82.199
+Kotta Patavole	16.833	82.222
+Kottapalem	16.594	82.267
+Kottapalli	16.673	82.204
+Kottapeta	16.808	82.045
+Kotturu	16.853	82.232
+Kotturu	16.859	82.034
+Kovalavari Savaram	16.835	82.010
+Kovvada	16.966	82.197
+Kovvuru	16.939	82.196
+Krapa	16.640	82.077
+Krishnamcheruvu	16.546	82.061
+Kudupuru	16.744	82.101
+Kumarapriyam	16.931	82.110
+Kunavaram	16.528	82.067
+Kundalammacheruvu	16.764	82.069
+Kundaleswaram	16.606	82.161
+Kunduru	16.756	82.060
+Kundurulanka	16.749	82.042
+Kunkuduchettumeraka	16.794	82.138
+Kurada	16.885	82.119
+Kurakallapalle	16.782	82.008
+Kuyyeru	16.769	82.128
+Lachchipalem	16.749	82.204
+Lakshmipatipuram	16.781	82.260
+Lakshmiwada	16.579	82.107
+Lanka	16.928	82.071
+Lanka	16.930	82.039
+Lanukuvada	16.829	82.136
+Madhavapatnam	16.990	82.209
+Madigapeta	16.889	82.154
+Magam	16.632	82.048
+Mahipala Cheruvu	16.615	82.072
+Malapadu	16.865	82.046
+Malapalli	16.597	82.161
+Malapalli	16.742	82.117
+Mallavaram	16.720	82.016
+Mallavaram	16.762	82.239
+Mallayapalem	16.636	82.102
+Mamidigunta	16.778	82.041
+Mangapalem	16.674	82.175
+Masakapalli	16.729	82.124
+Masanitippa	16.642	82.302
+Masanutippa	16.659	82.314
+Matlacheruvu	16.770	82.039
+Matlapalem	16.858	82.232
+Matlapalem Kalava	16.888	82.257
+Matukumilli	16.827	82.155
+Melluru	16.890	82.062
+Mettalanka	16.626	82.147
+Mogallpalem	16.831	82.182
+Molletimoga	16.591	82.266
+Monavaradatippa	16.959	82.354
+Motu Kalava	16.818	82.283
+Muchcheruvu	16.782	82.039
+Muchhumilli	16.833	82.014
+Mukkalatippa	16.630	82.218
+Muktheswaram	16.660	82.020
+Muktheswaram	16.917	82.113
+Mulapalem	16.647	82.247
+Mulapalem	16.662	82.066
+Mummidivaram	16.644	82.108
+Munipalle	16.560	82.103
+Muramalla	16.675	82.163
+Nadakuduru	16.916	82.205
+Nadavapalli	16.595	82.169
+Nadimlanka	16.656	82.136
+Nadurubada	16.872	82.041
+Nagamalli Thota	16.986	82.238
+Nagathorava Kalava	16.856	82.276
+Nakkalamulapalli	16.641	82.248
+Namanipalem	16.764	82.173
+Nangavaram	16.588	82.084
+Narajada	16.731	82.004
+Naralavallupeta	16.812	82.013
+Narasapurapupeta	16.867	82.076
+Navaratnalugaruvu	16.807	82.039
+Neelapalli	16.734	82.228
+Neellarevu	16.544	82.221
+Nelapartipadu	16.778	82.024
+Neredulanka	16.744	82.139
+Nilagiripeta	16.728	82.019
+Nilarevu River	16.736	82.345
+Nimmakayala Kothapalle	16.538	82.124
+Oddupalem	16.854	82.118
+Oduru	16.866	82.088
+Palakurru	16.766	82.239
+Pallam Island	16.555	82.211
+Pallamkurru	16.602	82.199
+Pallavaripalem	16.659	82.084
+Pallepalem	16.478	82.007
+Pallepalem	16.614	82.149
+Pallepalem	16.690	82.135
+Pallepeta	16.893	82.168
+Palligudem	16.790	82.175
+Pallipalem	16.602	82.177
+Pallipalem	16.648	82.120
+Pallipalem	16.761	82.185
+Pamarru	16.758	82.002
+Pandalapaka	16.924	82.020
+Pandigaruvu	16.802	82.170
+Paningapalle	16.751	82.023
+Pasalapudi	16.847	82.008
+Pasuvullanka	16.684	82.151
+Pata Corangi	16.806	82.229
+Pata Manjeru	16.829	82.201
+Patapallipalem	16.469	82.030
+Patarlagadda	16.889	82.191
+Patavala	16.827	82.222
+Pathabatlapalika	16.730	82.117
+Patimida	16.779	82.141
+Patimida	16.945	82.081
+Patimida Kompalu	16.923	82.168
+Pattigondi	16.741	82.244
+Pedagadavilli	16.568	82.110
+Pedalanka	16.664	82.036
+Pedalanka	16.727	82.131
+Pedapudi	16.954	82.129
+Pedda Bodduvenkatayapalem	16.807	82.248
+Pedda Brahmadevam	16.992	82.076
+Pedda Chollangi	16.879	82.234
+Pedda Kotturu	16.872	82.127
+Pedda Madi	16.688	82.197
+Pedda Valasala	16.779	82.263
+Peddada	16.942	82.094
+Peddamalapalli	16.478	82.029
+Peddapalem	16.792	82.144
+Peddapudi	16.967	82.167
+Peddapurappadu	16.843	82.146
+Pekeru	16.752	82.118
+Penkulapadu	16.861	82.063
+Penuguduru	16.905	82.200
+Penumalla	16.806	82.120
+Penumalli	16.585	82.114
+Penumudi	16.971	82.227
+Pepakayalapalem	16.907	82.152
+Peracheruvu	16.525	82.087
+Pillanka	16.727	82.150
+Pillavarava Kalava	16.811	82.349
+Pillavarigaruvu	16.562	82.018
+Polekurru Zamindari	16.773	82.273
+Polinativaripeta	16.873	82.147
+Ponnalu Kalava	16.784	82.346
+Pora Island	16.573	82.237
+Porapeta	16.570	82.174
+Pothukurru	16.633	82.070
+Puntagaruvu	16.793	82.171
+Putrayya Pakalu	16.959	82.354
+Puttakonda	16.919	82.103
+Puttakondagaruvu	16.926	82.100
+Pyna	16.912	82.063
+Raghavulapeta	16.519	82.118
+Rajaweir	16.722	82.075
+Rajulagaruvu	16.828	82.023
+Rajupalem	16.661	82.110
+Rajupalem	16.921	82.066
+Ramachandrapuram	16.834	82.031
+Ramalayapeta	16.708	82.228
+Ramanayyapeta	16.945	82.239
+Ramannapalem	16.839	82.241
+Rameswaram	16.450	82.047
+Rameswaram	16.971	82.193
+Rangapuram	16.567	82.034
+Ravikuntacheruvu	16.621	82.020
+Rayacheruvu	16.763	82.036
+Rayavaram	16.905	82.002
+Rayudumeraka	16.800	82.140
+Rayudupalem	16.607	82.100
+Rayuduvaripalem	16.637	82.092
+Reddipalem	16.561	82.139
+Redipalli	16.583	82.049
+Regubadava	16.780	82.128
+Repuru	16.955	82.192
+Sahapuram	16.917	82.145
+Sahapuramlanka	16.927	82.130
+Saladivaripalem	16.692	82.132
+Salapaka	16.844	82.193
+Samanasa	16.571	82.049
+Samanthakuru	16.475	82.039
+Sampara	16.909	82.106
+Sanapalli Lanka	16.657	82.052
+Sanapallilanka	16.656	82.054
+Sannavalli	16.568	82.098
+Santanamula	16.844	82.214
+Sarihaddu Kalava	16.781	82.302
+Sariyallippa	16.715	82.274
+Satyawada	16.737	82.022
+Savaram	16.614	82.061
+Savaram	16.908	82.015
+Savaram	16.914	82.057
+Savarappalem	16.563	82.051
+Savithri Nagar	16.734	82.307
+Serilanka	16.699	82.122
+Settibalijipeta	16.790	82.123
+Settigulapalem	16.772	82.101
+Settipeta	16.549	82.019
+Settipeta	16.606	82.040
+Sila	16.810	82.184
+Silalanka	16.789	82.206
+Silamvari Savaram	16.830	82.042
+Singarayapalem	16.594	82.067
+Sirigiripallilanka	16.868	82.135
+Siripalle	16.649	82.024
+Siripallerajupalem	16.644	82.028
+Siripuram	16.851	82.095
+Sitarampuram	16.540	82.053
+Sitarampuram	16.791	82.235
+Sivala	16.757	82.088
+Sivara	16.977	82.158
+Somidevarapalem	16.621	82.114
+Sudapalem	16.575	82.069
+Sukuruvaripeta	16.795	82.067
+Sundarapalli	16.714	82.023
+Sunkarapalem	16.745	82.198
+Sunkatarevu	16.760	82.232
+Surasaniyanam	16.493	82.098
+Surayy Cheruvu	16.624	82.124
+Tadigoyya	16.760	82.046
+Tadipalle	16.840	82.086
+Tallacheruvu	16.461	82.010
+Tallapalem	16.814	82.041
+Tammayipalem	16.725	82.011
+Tandavapallilanka	16.546	82.024
+Tangedupampu	16.763	82.200
+Tanukuvada	16.849	82.203
+Tarlampudi	16.821	82.137
+Tarlampudi Mamidada	16.821	82.146
+Thallarevu	16.783	82.231
+Thallarevu room	16.791	82.235
+Thamarapalle	16.737	82.030
+Thandavapalle	16.541	82.036
+Thanelanka	16.665	82.100
+Thillakkuppa	16.630	82.196
+Thotapeta	16.794	82.071
+Thumallapallilanka	16.862	82.151
+Timmapuram	16.586	82.160
+Tipparajupalem	16.808	82.148
+Togavaripeta Savaram	16.804	82.032
+Tollapadu	16.740	82.126
+Tonumalla	16.800	82.130
+Tossipudi	16.928	82.011
+Totagunta	16.725	82.088
+Totharamudi	16.654	82.035
+Totlapalem	16.647	82.144
+Tummalapalli	16.986	82.051
+Turangi	16.936	82.228
+Udumudi	16.724	82.028
+Ulapalli	16.930	82.050
+Unduru	16.812	82.097
+Uppalaguptam	16.548	82.091
+Uppalavallapalem	16.815	82.151
+Uppangala	16.748	82.188
+Uppimilli	16.766	82.145
+Uppudi	16.578	82.137
+Utrumilli	16.813	82.032
+Vadalu Kalava	16.765	82.300
+Vadaparru	16.551	82.083
+Vakada	16.884	82.140
+Valasagangavaram	16.784	82.097
+Valasalatippa	16.695	82.136
+Valasapakalu	16.893	82.158
+Valasapakalu	16.994	82.258
+Vanapallipalem	16.547	82.117
+Vanne Chintalapudi	16.558	82.038
+Vantitadi	16.788	82.212
+Varava Kalava	16.857	82.276
+Vasalarevu	16.725	82.085
+Vasalatippa	16.456	82.055
+Vatrapudi	16.786	82.106
+Veduru Bidiyam Compalu	16.751	82.099
+Vedurupaka	16.895	82.024
+Veeravallipalem	16.688	82.001
+Vegayammapeta	16.780	82.082
+Velampeta	16.936	82.049
+Velangi	16.868	82.111
+Vella	16.826	82.067
+Vellasavaram	16.817	82.076
+Vemavaram	16.687	82.236
+Vemavaram	16.866	82.214
+Vemulavada	16.881	82.147
+Vendra	16.898	82.084
+Venkatayapalem	16.777	82.061
+Vennagoyya Kalava	16.806	82.348
+Venturu	16.806	82.013
+Vetlapalem	16.559	82.142
+Vijay Lakshmi Nagar	16.848	82.167
+Vijayarayudupalem	16.831	82.130
+Vilasa	16.630	82.026
+Vilasavilli	16.580	82.057
+Vrudha Goutami	16.583	82.317
+Yallavari Savaram	16.849	82.151
+Yanam	16.739	82.211
+Yanamadala	16.847	82.074
+Yedurulanka	16.711	82.215
+Yendamuru	16.850	82.130
+Yerraa Pothavaram	16.772	82.092
+Yerupalle	16.819	82.050
+Yetimoga	16.938	82.248
+Zamindari Bhavaram	16.920	82.173
+pedalanka	16.732	82.141

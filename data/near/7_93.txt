@@ -1,0 +1,43 @@
+Anowa	7.961	93.556
+Campbell Bay	7.008	93.894
+Campbell Bay	7.009	93.933
+Dak Tayal	7.041	93.721
+Dak-omkeh	7.083	93.650
+Dakoank	7.033	93.717
+Dit-dak	7.317	93.633
+Enfak	7.358	93.627
+Govind Nagar	7.002	93.885
+Great Nicobar Island	7.035	93.810
+Heya	7.417	93.700
+Hindra	7.966	93.539
+Inroak/Chinlak	7.984	93.556
+Itoi	7.993	93.532
+Katchall Island	7.950	93.367
+Kire-Henpoan	7.983	93.383
+Koi-mekeah	7.917	93.350
+Kondul Island	7.215	93.714
+Laful	7.171	93.876
+Lapat	7.979	93.530
+Little Nicobar Island	7.335	93.683
+Mattai-ta-hoe	7.983	93.567
+Mohean	7.967	93.317
+Mount Thullier	7.151	93.826
+Mus	7.944	93.575
+Nancowry Island	7.983	93.533
+Neang	7.984	93.578
+Oal-hetaih	7.917	93.317
+Olenchi	7.933	93.450
+Pahua	7.367	93.617
+Patua	7.333	93.700
+Pigeon Island	7.079	93.904
+Pulo Kunji	7.033	93.667
+Pulo Milo	7.403	93.687
+Revello Channel	7.978	93.472
+Shake	7.883	93.350
+Tafwap	7.383	93.717
+Tapani	7.989	93.516
+Tapuye	7.900	93.450
+Temain	7.250	93.633
+Tenlaa	7.017	93.900
+Tiden	7.247	93.646
+Trinkat	7.201	93.874

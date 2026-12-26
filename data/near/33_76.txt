@@ -1,0 +1,988 @@
+Abran	33.701	76.555
+Abring	33.689	76.584
+Agalwat Nadi	33.141	76.424
+Aghrer Nadi	33.287	76.185
+Agyasol	33.353	76.351
+Air Gador Nadi	33.308	76.195
+Akanshi Nadi	33.314	76.195
+Akshu	33.716	76.520
+Aliar	33.078	76.014
+Alwan Kud	33.006	76.271
+Alya	33.200	76.377
+Amtia Adwar	33.093	76.389
+Anas Gad	33.365	76.220
+Andruf	33.092	76.475
+Andrun Bhataor	33.145	76.468
+Angaru	33.141	76.051
+Anoh	33.135	76.407
+Antimatterhorn	33.349	76.788
+Aphen	33.272	76.121
+Aphen Na	33.274	76.132
+Arjuna	33.447	76.192
+Arsi	33.110	76.009
+Arthal	33.265	76.164
+Ataruni	33.214	76.041
+Atholi	33.265	76.163
+Ating	33.584	76.731
+Azalar Nadi	33.184	76.243
+Azhal	33.252	76.050
+Azhal Nadi	33.268	76.047
+Baba	33.365	76.284
+Babar Nadi	33.373	76.275
+Badail	33.076	76.440
+Badlan Nadi	33.083	76.455
+Bahai jar	33.094	76.580
+Bai Muthal	33.192	76.363
+Baid Padar	33.225	76.300
+Bainthau	33.214	76.256
+Bakartse	33.646	76.632
+Balasut	33.151	76.406
+Baleli	33.073	76.718
+Baleli Jot	33.070	76.689
+Baliun Paddar	33.159	76.431
+Balos	33.162	76.251
+Balwas	33.018	76.455
+Balwas	33.095	76.387
+Banaser Nadi	33.344	76.067
+Bangar	33.217	76.015
+Bangar Gali	33.196	76.028
+Banju	33.389	76.285
+Bankar Nadi	33.008	76.431
+Banna	33.212	76.273
+Banon	33.034	76.627
+Banu	33.090	76.468
+Banwas	33.128	76.346
+Bardhar	33.233	76.211
+Barmai La	33.904	76.763
+Barnai Nadi	33.429	76.328
+Barnaj I	33.585	76.368
+Barnaj II	33.579	76.380
+Barnaj III	33.552	76.381
+Barnil	33.245	76.241
+Barsal	33.147	76.447
+Barthaun	33.180	76.280
+Barur Nadi	33.276	76.052
+Batha Got	33.085	76.429
+Baurial Got	33.058	76.457
+Bazot	33.172	76.308
+Bedermi Adwar	33.141	76.363
+Bedwan Nadi	33.143	76.443
+Beha	33.070	76.170
+Bentha	33.360	76.214
+Berinaun	33.204	76.243
+Betwas	33.085	76.413
+Bhabanh Nadi	33.143	76.467
+Bhabu ki Tai	33.075	76.143
+Bhaglian Adwar	33.100	76.382
+Bhagotu	33.015	76.280
+Bhagsot	33.266	76.194
+Bhainsari Gali	33.027	76.455
+Bhakon	33.054	76.442
+Bhamsari Gali	33.027	76.456
+Bhamsari Gali	33.061	76.518
+Bharbod	33.004	76.218
+Bharliot	33.215	76.162
+Bhataor	33.146	76.467
+Bhatnag	33.105	76.003
+Bhatokni	33.155	76.433
+Bhatos	33.169	76.348
+Bheel Nadi	33.084	76.475
+Bhera	33.222	76.110
+Bheri Shalaor	33.146	76.460
+Bhote-ka-Dera	33.019	76.288
+Bhujari	33.009	76.056
+Bhujari Nadi	33.004	76.035
+Bhuni Guru-ka-Alias	33.089	76.672
+Bhut Nadi	33.271	76.165
+Bhutu	33.039	76.247
+Bhuzas	33.419	76.452
+Bhuzas Nadi	33.407	76.382
+Biana Nadi	33.119	76.330
+Bichhi Thao	33.129	76.348
+Bilanjot Gali	33.041	76.154
+Binaii Nadi	33.061	76.415
+Bindraban	33.102	76.286
+Bindrabani	33.099	76.260
+Bion	33.366	76.317
+Birang Gol	33.147	76.484
+Birleri Salor	33.147	76.459
+Bistaun	33.165	76.275
+Bobang	33.423	76.120
+Bodosa	33.263	76.252
+Bramah	33.455	76.080
+Bramgar Nadi	33.376	76.058
+Brammah	33.455	76.156
+Brammah	33.456	76.082
+Brammah I	33.503	76.049
+Brammah II	33.455	76.156
+Brammah's Wife	33.514	76.025
+Bugjan	33.393	76.484
+Bugjan	33.437	76.493
+Bugu	33.134	76.422
+Bul Jot	33.126	76.667
+Bulka Jot	33.055	76.647
+Burdun Gompa	33.398	76.913
+Busmas	33.148	76.438
+Buttu	33.105	76.031
+Buzan Pan	33.150	76.344
+Buzuru	33.216	76.249
+Cerro Kishtwar	33.349	76.577
+Chabant	33.221	76.018
+Chabi Got	33.144	76.476
+Chachros	33.049	76.432
+Chajol	33.299	76.213
+Chakdor Ri	33.476	76.701
+Chakot Got	33.063	76.443
+Chali	33.038	76.107
+Chamba Lahul	33.039	76.834
+Chamsho Nadi	33.306	76.195
+Changii	33.068	76.403
+Changskyal Bao	33.807	76.772
+Chaniar	33.099	76.431
+Chanochlor	33.373	76.590
+Chanot	33.170	76.411
+Chanrasrik Ri	33.461	76.722
+Chapra	33.454	76.256
+Chapskang La	33.888	76.801
+Charali	33.022	76.606
+Charoli	33.022	76.608
+Charwas	33.281	76.171
+Chauke	33.337	76.047
+Chaulu Nadi	33.369	76.263
+Chaunsar	33.059	76.440
+Chej	33.222	76.213
+Chemochekore	33.368	76.902
+Cherni	33.002	76.444
+Chhabar	33.571	76.683
+Chhita Bagara	33.124	76.109
+Chhotiri	33.061	76.112
+Chhudong Nadi	33.033	76.809
+Chibra	33.709	76.537
+Chiling-I	33.811	76.161
+Chiling-II	33.817	76.163
+Chiloni	33.133	76.402
+Chilung La	33.861	76.192
+Chimi Chenmo	33.305	76.840
+Chimichenmo	33.377	76.919
+Chinar	33.078	76.408
+Chiring	33.542	76.411
+Chirkuli	33.124	76.045
+Chiroti	33.027	76.613
+Chiruka Pani	33.002	76.263
+Chishot	33.379	76.279
+Chito	33.177	76.228
+Chitoli	33.132	76.404
+Chiuni	33.174	76.265
+Chni Nadi	33.042	76.428
+Chochogori La	33.907	76.917
+Chomochar	33.279	76.554
+Chorila	33.582	76.876
+Chortan Rigib East	33.565	76.637
+Chortan Rigib West	33.566	76.634
+Choshirok	33.260	76.982
+Chositi	33.378	76.278
+Chotzangma East	33.547	76.619
+Chotzangma West	33.546	76.612
+Chotzanmga Central	33.547	76.617
+Chu Karpo	33.630	76.667
+Chug	33.183	76.358
+Chukrasha	33.187	76.138
+Chun Jot	33.056	76.493
+Chunwani Adwar	33.131	76.349
+Chunyali	33.128	76.099
+Cobareror Pass	33.081	76.373
+Cobareror pass	33.082	76.372
+Corner Peak	33.274	76.367
+Crooked Finger	33.508	76.116
+Dabar	33.261	76.143
+Dalingan Nadi	33.029	76.004
+Dam Pan	33.150	76.329
+Damman	33.073	76.458
+Dandagoporum	33.339	76.538
+Danga	33.198	76.642
+Dangail	33.404	76.381
+Dangar	33.413	76.315
+Dangel	33.403	76.383
+Dangrar Nadi	33.404	76.321
+Danhatiru	33.117	76.244
+Dankwani Nadi	33.131	76.409
+Das Na	33.349	76.217
+Dbrat Pass	33.150	76.170
+Debring	33.970	76.599
+Denya	33.629	76.670
+Deori	33.077	76.407
+Derwani	33.074	76.375
+Dethang	33.556	76.766
+Detung	33.569	76.751
+Dhaban	33.331	76.176
+Dhaman Nadi	33.213	76.210
+Dhamarot	33.216	76.284
+Dhamsar Adwar	33.103	76.387
+Dhanwas	33.097	76.395
+Dhargot	33.354	76.181
+Dharlang Nadi	33.411	76.334
+Dharlangwaa Jot	33.237	76.539
+Dharnist	33.180	76.275
+Dharwas	33.118	76.369
+Dhauj	33.294	76.149
+Dheda Nadi	33.091	76.370
+Dheonda	33.038	76.229
+Dheonda pass	33.037	76.227
+Dhera Bhuj	33.070	76.219
+Dhera Bhuj Gali	33.084	76.231
+Dhodarghatti Pass	33.228	76.047
+Dhodarghatti pass	33.227	76.047
+Dhrat	33.123	76.147
+Dhrat Nadi	33.126	76.110
+Dhubdhi	33.281	76.189
+Dhuyar	33.376	76.067
+Diabu	33.149	76.189
+Dibling	33.963	76.646
+Dibri	33.036	76.636
+Digot Got	33.118	76.404
+Dikilwar	33.252	76.228
+Dirhani	33.121	76.269
+Disbra Nadi	33.153	76.265
+Dlaban	33.276	76.166
+Dlabu	33.149	76.191
+Dlager Nadi	33.415	76.350
+Dlihsiun	33.252	76.244
+Doda	33.675	76.308
+Doda River	33.517	76.933
+Dokhang	33.578	76.737
+Dorat pass	33.149	76.169
+Dreikant	33.567	76.204
+Dubas	33.190	76.213
+Dudher	33.137	76.116
+Dudher Nadi	33.107	76.058
+Dudher Nadi	33.236	76.195
+Dudher Nadi	33.361	76.240
+Dudher Pass	33.177	76.119
+Dudher pass	33.177	76.120
+Dugar	33.072	76.396
+Dulhar Nadi	33.404	76.323
+Dumar	33.078	76.419
+Dumdhan	33.163	76.263
+Dunal	33.032	76.312
+Durdu	33.302	76.179
+Entsal	33.433	76.324
+Flat Top	33.466	76.090
+Gabar	33.293	76.163
+Gablan	33.178	76.207
+Gagoi Adwar	33.120	76.374
+Gagot	33.169	76.334
+Gagot	33.205	76.366
+Gagyot	33.328	76.229
+Gaildirun	33.185	76.177
+Galu Nadi	33.137	76.226
+Gama Nadi	33.019	76.607
+Ganar	33.184	76.359
+Gangit	33.097	76.384
+Ganhar	33.460	76.379
+Ganlial	33.165	76.306
+Ganmas	33.148	76.433
+Garardeo	33.302	76.273
+Garh	33.310	76.202
+Garotu Nadi	33.025	76.475
+Garudeo	33.300	76.273
+Garwat Nadi	33.003	76.434
+Gaul Got	33.087	76.413
+Gaura	33.523	76.634
+Gaurwa	33.032	76.446
+Ghanagot	33.264	76.027
+Gharim	33.256	76.189
+Gharim Nadi	33.250	76.145
+Gharol	33.323	76.299
+Ghorna	33.406	76.375
+Ghun	33.144	76.576
+Gindraban	33.099	76.288
+Glil Nadi	33.144	76.457
+Goati	33.098	76.374
+Gointrer	33.078	76.127
+Gointrer Nadi	33.107	76.057
+Gonyok	33.505	76.812
+Gorna	33.407	76.373
+Gosti	33.100	76.384
+Guglala Nadi	33.022	76.014
+Guindan	33.003	76.444
+Gujrar Nadi	33.084	76.436
+Gulabgarh	33.269	76.171
+Gulogi Adwar	33.103	76.380
+Gulsuru village	33.091	76.470
+Gunal Gala	33.023	76.511
+Gunal Gali	33.023	76.505
+Gunhal	33.360	76.224
+Gupta	33.265	76.533
+Guran-di Bai	33.091	76.119
+Gursuip	33.090	76.471
+Guru-ka-Alias	33.130	76.699
+Guthaur	33.184	76.271
+Gutnai	33.175	76.294
+Gwalga	33.189	76.052
+Gwardhar	33.292	76.136
+Gwari	33.028	76.442
+Gyapag	33.494	76.846
+Hachot	33.340	76.180
+Hachot Nadi	33.333	76.039
+Hadal	33.047	76.021
+Haftal Kangri	33.398	76.809
+Hagsho Pass	33.270	76.198
+Hagsho pass	33.271	76.197
+Hagshu	33.545	76.465
+Hagshu La	33.538	76.423
+Hagyot	33.285	76.212
+Hako	33.364	76.225
+Halar	33.055	76.094
+Halarot	33.310	76.158
+Halol	33.313	76.189
+Halot	33.430	76.329
+Halur	33.302	76.202
+Hamiling	33.661	76.629
+Hamirlaun	33.301	76.191
+Hamur	33.403	76.319
+Hanamur	33.719	76.870
+Hango	33.422	76.335
+Hanuma La (Pass)	33.871	76.792
+Hariot	33.332	76.169
+Haryol	33.368	76.203
+Hata Na	33.329	76.203
+Hemiling	33.671	76.625
+Her Pass	33.301	76.114
+Her pass	33.299	76.113
+Hetar Nadi	33.055	76.624
+Hijal	33.336	76.163
+Hilu	33.019	76.606
+Hilu Nadi	33.019	76.607
+Hod	33.257	76.259
+Hod Dhar	33.246	76.295
+Hoeser Nadi	33.267	76.135
+Hongchat	33.527	76.870
+Honia	33.688	76.941
+Honswa	33.267	76.124
+Hudan Bhatori	33.091	76.465
+Hudnal Nadi	33.000	76.583
+Hugai	33.264	76.146
+Hugal	33.094	76.394
+Hunan Nadi	33.085	76.475
+Hundan	33.095	76.463
+Hural Nadi	33.017	76.430
+Huriangwar	33.283	76.175
+Husrer Nadi	33.276	76.052
+Ich Gad	33.365	76.221
+Ichar	33.306	76.998
+Ichos	33.086	76.465
+Ikhib	33.240	76.219
+Isdhar	33.166	76.293
+Jabu Nadi	33.133	76.410
+Jambu Nadi	33.028	76.617
+Jamuni	33.079	76.099
+Janao Nadi	33.197	76.373
+Jangalar	33.247	76.237
+Jantrai Nadi	33.016	76.022
+Javimane	33.355	76.932
+Jawot	33.084	76.090
+Jhalwas	33.100	76.386
+Julas	33.092	76.389
+Junction to Lingsed	33.869	76.885
+Kaban	33.262	76.264
+Kaban La	33.327	76.384
+Kaban Nadi	33.210	76.222
+Kabiaran Nadi	33.414	76.345
+Kachar Na	33.290	76.124
+Kadhel	33.284	76.108
+Kadil	33.314	76.177
+Kadwas	33.146	76.424
+Kahot Nagariun	33.284	76.157
+Kajwar	33.406	76.306
+Kakiot Adwar	33.125	76.386
+Kali Nag	33.139	76.142
+Kali Sappar Nadi	33.010	76.696
+Kalidahar	33.282	76.488
+Kalor	33.053	76.446
+Kamur	33.403	76.318
+Kanalot	33.078	76.180
+Kanarl Nadi	33.376	76.006
+Kandi Pass	33.019	76.216
+Kang La	33.236	76.819
+Kangla Jot	33.191	76.783
+Kanjur	33.288	76.800
+Kanjur	33.306	76.847
+Kankiala	33.088	76.361
+Kankru Sankru	33.085	76.321
+Kansar	33.241	76.115
+Kaot-ka-Kud	33.070	76.383
+Kaotu Nadi	33.069	76.406
+Kapshu	33.701	76.561
+Karai	33.398	76.262
+Karal	33.339	76.246
+Karauni	33.054	76.453
+Karei	33.075	76.404
+Karias	33.100	76.393
+Kariu Adwar	33.131	76.393
+Karna Na	33.300	76.094
+Karoti	33.079	76.417
+Karsha	33.531	76.905
+Karthut	33.187	76.287
+Katkar Kangri (R35)	33.136	76.988
+Kendol Got	33.091	76.419
+Kendool Got	33.092	76.416
+Kendu	33.295	76.055
+Kentha	33.001	76.043
+Kesi La	33.920	76.754
+Khadyali	33.129	76.075
+Khakhosh	33.147	76.438
+Khang Chan Chenmo	33.568	76.588
+Khangsar	33.146	76.468
+Khanna	33.017	76.474
+Khar Na	33.274	76.173
+Khar Nadi	33.241	76.141
+Khar Nadi	33.408	76.367
+Khasar	33.521	76.857
+Khatasar	33.296	76.140
+Khazraun	33.196	76.372
+Khindarde Chho Nadi	33.146	76.487
+Khinor	33.414	76.322
+Khirth	33.003	76.246
+Khori	33.166	76.217
+Khorul Nadi	33.216	76.213
+Khuma	33.270	76.173
+Khumchu Ri	33.242	76.848
+Kidur Nadi	33.314	76.077
+Kija	33.270	76.130
+Kilar	33.080	76.408
+Kilima	33.793	76.850
+Killar	33.080	76.401
+Kinir	33.055	76.053
+Kirkiun Got	33.093	76.490
+Kirkuin Got	33.095	76.487
+Kishrak	33.468	76.884
+Kishtwar Eiger	33.578	76.097
+Kishtwar Kailash	33.313	76.626
+Kishtwar Shivling	33.385	76.445
+Kithar	33.110	76.009
+Kither	33.107	76.016
+Klishu	33.253	76.093
+Klogaya Dost	33.457	76.514
+Kol	33.285	76.174
+Kong La	33.920	76.915
+Konsar Nadi	33.020	76.431
+Koronlompa	33.427	76.296
+Kotbar Nadi	33.163	76.283
+Kothi	33.051	76.437
+Kowas	33.087	76.407
+Kud	33.394	76.238
+Kudiago	33.356	76.193
+Kuheg Nadi	33.334	76.049
+Kukinau	33.358	76.157
+Kukri da Sir	33.015	76.092
+Kukri-da Sir	33.015	76.092
+Kukuthau	33.091	76.393
+Kulan	33.428	76.355
+Kulias	33.251	76.241
+Kulthu	33.032	76.417
+Kumar	33.021	76.460
+Kumik	33.497	76.954
+Kun Long Ri	33.238	76.907
+Kun Puhal	33.006	76.533
+Kuna	33.390	76.064
+Kunal	33.143	76.386
+Kunal	33.259	76.147
+Kunal Gador Na	33.267	76.150
+Kunau	33.162	76.002
+Kunhar	33.320	76.212
+Kunhel	33.359	76.236
+Kuninau	33.358	76.156
+Kursha Gompa	33.535	76.904
+Kurthut	33.186	76.215
+Kushol	33.678	76.602
+Kushool	33.688	76.587
+Kuta	33.011	76.035
+Kutah	33.121	76.368
+Kutdhon Got	33.094	76.407
+Kuthal	33.405	76.198
+Kyupka La	33.923	76.885
+Labar La	33.844	76.954
+Ladar	33.256	76.151
+Lakhan	33.062	76.016
+Lallung II	33.755	76.190
+Lalung III	33.756	76.199
+Lalung-I	33.760	76.236
+Lalung-II	33.782	76.199
+Lama Jimsa Kangri	33.251	76.867
+Lamreru	33.168	76.567
+Landhar Nadi	33.023	76.429
+Langan	33.219	76.000
+Langmi	33.522	76.877
+Lankat	33.811	76.940
+Lankh	33.422	76.352
+Larial Nadi	33.284	76.183
+Larsa	33.977	76.619
+Lashun Nadi	33.128	76.311
+Latiali	33.024	76.458
+Latrot	33.261	76.215
+Latsol	33.287	76.191
+Lauj	33.255	76.141
+Laukishi	33.178	76.261
+Lidrer Nadi	33.323	76.013
+Ligir	33.306	76.182
+Lingshed	33.904	76.825
+Lingshed Sumdo	33.889	76.694
+Lingshed Sumdo	33.933	76.668
+Linshot	33.901	76.823
+Liond	33.286	76.183
+Lios Got	33.089	76.420
+Loharkiri	33.041	76.100
+Losani	33.412	76.359
+Losen	33.269	76.203
+Luj	33.131	76.361
+Lujal Nadi	33.114	76.358
+Luji	33.155	76.370
+Lumlie Galm	33.019	76.450
+Lumur	33.678	76.606
+Lungmur La	33.726	76.640
+Lusen	33.410	76.362
+Machail	33.417	76.344
+Madhav Rigo	33.399	76.420
+Mahal Nadi	33.070	76.406
+Mahe Deo Kud	33.085	76.333
+Mahran	33.162	76.446
+Maisot	33.162	76.440
+Majhernu	33.138	76.012
+Majwas	33.069	76.396
+Malet	33.078	76.406
+Malgoru	33.009	76.096
+Malhyan	33.243	76.140
+Malur	33.009	76.187
+Manda	33.628	76.688
+Mandhotu Adwar	33.146	76.359
+Mandialun Nadi	33.104	76.494
+Mandra	33.139	76.398
+Mangaiwas	33.127	76.354
+Manhas	33.073	76.179
+Manjini	33.058	76.083
+Manjlu	33.095	76.388
+Manmahil	33.079	76.412
+Manmani	33.240	76.162
+Mano	33.021	76.030
+Manzot	33.183	76.266
+Marheg	33.248	76.102
+Marjus	33.166	76.338
+Marotu	33.019	76.152
+Marotu Gali	33.007	76.152
+Marpo La	33.946	76.739
+Mashod	33.030	76.059
+Mashod Nadi	33.004	76.032
+Masmas Adwar	33.137	76.408
+Mat	33.271	76.170
+Matot	33.039	76.442
+Matsel	33.416	76.345
+Matwas	33.167	76.287
+Mau	33.364	76.240
+Mau Gad	33.362	76.241
+Mauch	33.052	76.441
+Mehad	33.001	76.064
+Mehrmu Got	33.058	76.447
+Melhar	33.007	76.106
+Menmi	33.066	76.428
+Miagot	33.379	76.225
+Minal Devi	33.334	76.157
+Minhad Nadi	33.259	76.252
+Minhat	33.317	76.225
+Mirth	33.384	76.233
+Moel Kangri	33.300	76.887
+Moni Nadi	33.046	76.437
+Morthalu Nadi	33.049	76.330
+Mosh	33.313	76.196
+Motgot	33.161	76.210
+Munailiun Pass	33.352	76.146
+Munailiun pass	33.352	76.145
+Mund	33.098	76.735
+Mund Jot	33.095	76.739
+Mundal	33.331	76.157
+Mundharzot	33.271	76.016
+Mune	33.349	76.952
+Muni La	33.411	76.635
+Muni La East	33.379	76.652
+Muni La West	33.381	76.595
+Murgum La	33.899	76.847
+Muthal	33.187	76.364
+Muthal Na	33.284	76.116
+Muthala	33.139	76.063
+Muthala Nadi	33.181	76.357
+Muthil	33.275	76.075
+Mutik Skal	33.177	76.946
+Naerung	33.885	76.913
+Nagdal	33.400	76.159
+Nagiali Got	33.087	76.427
+Nagiei	33.225	76.270
+Nagini	33.169	76.007
+Nagini	33.181	76.339
+Nagini	33.370	76.104
+Nagini Dhar	33.242	76.275
+Nagni Nadi	33.072	76.355
+Nagnu	33.027	76.555
+Nago	33.429	76.332
+Nagru pahad	33.520	76.369
+Nai	33.091	76.389
+Nain	33.080	76.414
+Nain	33.178	76.335
+Naini Got	33.063	76.448
+Nainzot	33.195	76.325
+Nakund	33.227	76.257
+Nalal	33.307	76.197
+Nalhoran	33.302	76.123
+Namche La	33.714	76.969
+Nangma La	33.764	76.686
+Nanot Got	33.090	76.425
+Nara	33.135	76.201
+Narangwari	33.041	76.096
+Nerak	33.878	76.926
+Nerok	33.494	76.860
+Nerol Nadi	33.178	76.353
+Netuke La	33.903	76.857
+Neverseen Tower	33.156	76.820
+Nijan	33.074	76.024
+Niko	33.007	76.159
+Nila Got	33.145	76.422
+Nilan	33.075	76.024
+Nilot	33.167	76.267
+Niru	33.345	76.966
+Nochung Ri	33.566	76.641
+Nun	33.982	76.024
+Nunkun	33.981	76.021
+Nyerak Village Campsite	33.888	76.914
+Nyerak Waterfall	33.892	76.927
+Nyeraks Village Entrance	33.890	76.922
+Nyerog Phulu	33.884	76.920
+Nyusiri Gongma	33.304	76.840
+Nyusiri Yogma	33.317	76.853
+Olaun	33.329	76.204
+Omaa Gordg	33.878	76.896
+Omo Chu	33.809	76.781
+Onkar	33.295	76.943
+Otansi	33.033	76.318
+PHOBRANG	33.466	76.745
+Paburigo	33.408	76.845
+Padam	33.467	76.885
+Padar	33.156	76.317
+Padar	33.199	76.174
+Padar	33.238	76.081
+Padar	33.298	76.155
+Padar	33.385	76.359
+Paddar Valley	33.268	76.170
+Paddi Adwar	33.121	76.379
+Padum	33.469	76.878
+Padum Kangri	33.334	76.718
+Padum Khar Palace	33.459	76.881
+Palel	33.356	76.212
+Palphu	33.036	76.806
+Pan Na	33.321	76.053
+Pananse	33.221	76.726
+Pandel	33.288	76.183
+Pangat La	33.793	76.921
+Pangding	33.680	76.589
+Panhot	33.019	76.428
+Paniog Adwar	33.150	76.436
+Panji Pass	33.219	76.059
+Panji pass	33.219	76.059
+Panjtar Gali	33.009	76.129
+Panting	33.710	76.526
+Pantu	33.069	76.393
+Paphita Nadi	33.075	76.630
+Pargwal	33.089	76.393
+Pari	33.143	76.454
+Paridlaun	33.232	76.202
+Parmar	33.029	76.474
+Parmas	33.081	76.413
+Pasalu	33.321	76.191
+Pasol	33.328	76.219
+Pass	33.888	76.801
+Patok	33.241	76.241
+Payot	33.326	76.185
+Pensi La	33.865	76.358
+Penzi La	33.864	76.358
+Phagarot	33.173	76.299
+Pharkunsa	33.781	76.936
+Pharnal Adwar	33.144	76.359
+Phat	33.076	76.162
+Phati	33.061	76.040
+Phautiar Nadi	33.159	76.290
+Phe	33.611	76.713
+Phey	33.613	76.711
+Philitang	33.627	76.679
+Phinapar	33.024	76.428
+Phindohar	33.027	76.369
+Phindpar	33.023	76.427
+Phindru	33.025	76.434
+Phinphar	33.042	76.404
+Photang	33.454	76.876
+Phulin	33.333	76.075
+Piabu	33.001	76.453
+Pibcha	33.394	76.934
+Pibiting	33.480	76.890
+Pidmo	33.692	76.923
+Pidmu	33.684	76.881
+Pidmu	33.691	76.924
+Pindru	33.025	76.435
+Pingati Got	33.132	76.400
+Pirgao	33.093	76.332
+Piri	33.043	76.471
+Pishu	33.629	76.984
+Pk.6000	33.646	76.402
+Poat La	33.276	76.734
+Pontu	33.067	76.392
+Pratap Jot	33.051	76.747
+Pregaraon	33.085	76.355
+Puchang	33.982	76.344
+Puita	33.602	76.323
+Punchi	33.389	76.255
+Purfi La	33.779	76.834
+Ra Dzong	33.783	76.464
+Radruf	33.092	76.472
+Rai Gad	33.320	76.003
+Rajot	33.222	76.007
+Rakatiori Pass	33.234	76.256
+Rakatiori pass	33.233	76.255
+Ralakung La	33.704	76.714
+Ralhani-di Ser	33.109	76.041
+Ralosh	33.147	76.449
+Ranosi	33.058	76.424
+Rantaksha	33.563	76.761
+Rao Nadi	33.025	76.474
+Raru	33.332	76.969
+Rathu	33.215	76.209
+Rau	33.199	76.125
+Raug	33.020	76.456
+Raul	33.357	76.346
+Raul Nadi	33.398	76.314
+Raun	33.348	76.220
+Rauns Pan	33.145	76.313
+Razur	33.413	76.254
+Rehjos	33.119	76.376
+Rehti	33.052	76.422
+Rejam Ri	33.584	76.603
+Rejing	33.527	76.866
+Rekat Nadi	33.220	76.301
+Remalaye (H5)	33.481	76.728
+Remalaye West	33.480	76.721
+Reru	33.346	76.950
+Rhilu	33.009	76.587
+Ri Pok Te / Sakamoto R4	33.267	76.878
+Rimala	33.636	76.674
+Rinam	33.549	76.987
+Rinamphu	33.612	76.893
+Ringdon Sankpo	33.714	76.545
+Riuntl Adwar	33.101	76.376
+Rotdhar	33.288	76.162
+Rugruk	33.492	76.875
+Ruintl Adwar	33.101	76.375
+Rulagung	33.734	76.828
+Rulen	33.380	76.288
+Sach Pass	33.006	76.240
+Sadari	33.247	76.192
+Sagli	33.053	76.441
+Salar	33.305	76.181
+Saler	33.255	76.126
+Samlot	33.135	76.379
+Samot	33.288	76.152
+Sampuk	33.532	76.645
+San	33.210	76.181
+Sanari	33.009	76.591
+Sang Chakkar	33.029	76.523
+Sang Chakker	33.029	76.525
+Sani	33.509	76.809
+Sanot	33.418	76.336
+Sansari Nadi	33.127	76.314
+Saraunda Gali	33.003	76.177
+Sarkund Adwar	33.104	76.399
+Satiani Got	33.029	76.480
+Satwas	33.088	76.447
+Sauch	33.010	76.476
+Sauoh	33.009	76.475
+Saute	33.118	76.209
+Saute Gali	33.103	76.202
+Sen	33.287	76.099
+Sendo	33.531	76.887
+Sepu Pass	33.140	76.341
+Sepu pass	33.141	76.340
+Seri	33.057	76.443
+Sersank La	33.180	76.612
+Sersank Pass	33.192	76.617
+Sersank Peak	33.166	76.622
+Shafat-III	33.937	76.138
+Shagar	33.211	76.215
+Shagar	33.548	76.762
+Shagargoma	33.560	76.753
+Shakal	33.294	76.205
+Shamant Sund	33.285	76.233
+Shamiling	33.545	76.773
+Shanal	33.255	76.203
+Shanal Na	33.255	76.189
+Shaog Adwar	33.124	76.387
+Shasho	33.321	76.047
+Shats	33.260	76.093
+Shaugun	33.410	76.088
+Shazal	33.338	76.035
+Shel	33.294	76.179
+Shibs Paher	33.358	76.492
+Shibshankar La	33.240	76.557
+Shigilash	33.310	76.169
+Shila	33.431	76.896
+Shila Phu	33.436	76.934
+Shimpan	33.324	76.066
+Shingdhar	33.209	76.080
+Shingrugo	33.460	76.945
+Shiniu	33.418	76.309
+Shirir	33.304	76.054
+Shirot	33.231	76.164
+Sho	33.213	76.222
+Shobal	33.338	76.215
+Shopu Dhar	33.182	76.452
+Shopu Gali	33.128	76.324
+Shuas	33.160	76.297
+Shuklozan	33.263	76.937
+Shunlar Nadi	33.182	76.357
+Siaran Adwar	33.124	76.368
+Sickle Moon	33.607	76.131
+Silapi	33.495	76.844
+Silar	33.111	76.386
+Singe La	33.973	76.902
+Singi La	33.970	76.903
+Singiori Adwar	33.135	76.354
+Singlor	33.146	76.418
+Siog	33.336	76.206
+Sira Kund	33.033	76.684
+Sira Kund Nadi	33.024	76.672
+Siryot	33.227	76.135
+Sitegal	33.170	76.161
+Sitiar Nadi	33.171	76.220
+Skarma Mindruk Ri	33.386	76.813
+Skyagam	33.648	76.649
+Sohal	33.213	76.220
+Sonungwal	33.236	76.101
+Sosar Nadi	33.071	76.403
+Stara	33.509	76.810
+Starikatchan (H7)	33.512	76.724
+Stongde	33.518	76.973
+Stumpatta	33.909	76.875
+Suali Pass	33.052	76.485
+Sukpar	33.088	76.252
+Sumchum Gompa	33.555	76.668
+Sumdo	33.887	76.791
+Sumsam	33.424	76.420
+Sunakkar Nadi	33.136	76.415
+Sundrai Nadi	33.325	76.200
+Sungala Nadi	33.296	76.103
+Sungul	33.277	76.138
+Sural	33.136	76.404
+Sural	33.155	76.493
+Suskian	33.810	76.989
+Tahan	33.528	76.797
+Tai	33.147	76.440
+Tajanu Adwar	33.149	76.432
+Takdung Nadi	33.017	76.829
+Takpachangrigo	33.600	76.952
+Takti La	33.832	76.963
+Takvas	33.087	76.440
+Takwas	33.087	76.442
+Talatun	33.280	76.089
+Tanak	33.812	76.104
+Tanang	33.533	76.865
+Tanglot	33.133	76.515
+Tanktar	33.602	76.712
+Tante Nadi	33.021	76.681
+Tante-da-Gar	33.027	76.684
+Tanur	33.388	76.241
+Taran	33.484	76.842
+Tarer	33.332	76.267
+Tarongsa	33.511	76.797
+Tarparun	33.576	76.108
+Tarundi Nadi	33.028	76.617
+Tatai	33.298	76.183
+Tatan Got	33.090	76.443
+Tataun	33.263	76.129
+Tattan	33.101	76.386
+Techa	33.521	76.865
+Terbhate	33.380	76.004
+Tetleh Kangri	33.212	76.855
+Tewari Kheng	33.497	76.313
+Tham	33.165	76.287
+Thana	33.592	76.716
+Thane Adwar	33.027	76.421
+Tharthu Nadi	33.202	76.234
+Thasil	33.366	76.193
+Thatar ki Topi	33.011	76.105
+Thau	33.163	76.459
+Thonde	33.519	76.975
+Thu Thu Shankar	33.188	76.050
+Tiar	33.162	76.259
+Tiaso Nadi	33.153	76.508
+Tilari	33.391	76.932
+Tilput Got	33.348	76.429
+Tingarjot	33.347	76.185
+Tinglot	33.134	76.518
+Tingloti Pass	33.121	76.478
+Tinglotti Pass	33.122	76.477
+Tipria	33.058	76.443
+Tirtu Pass	33.020	76.217
+Tith Nadi	33.169	76.283
+Titu Adwar	33.130	76.382
+Tlinaun	33.157	76.258
+Toklhathang	33.594	76.714
+Tolam Nadi	33.143	76.469
+Top Pass	33.067	76.374
+Top pass	33.068	76.375
+Topendo I	33.299	76.415
+Topon Jot	33.049	76.658
+Trabo Adwar	33.122	76.377
+Tsag	33.185	76.361
+Tsagot	33.194	76.350
+Tsanai Nadi	33.366	76.252
+Tsantsa Nadi	33.377	76.280
+Tsarap Lingti Chu	33.516	76.934
+Tsaund	33.181	76.350
+Tsaund	33.265	76.178
+Tsirir Nadi	33.326	76.021
+Tsokmetsik	33.341	76.874
+Tuan	33.031	76.619
+Tun	33.202	76.386
+Tunda Got	33.059	76.455
+Tundrar	33.229	76.201
+Tundru	33.087	76.456
+Tundru Nadi	33.084	76.449
+Tungri	33.536	76.789
+Tungring	33.524	76.798
+Tunkhel	33.295	76.185
+Tunnel to Lingshed	33.876	76.845
+Ubarak Kangri	33.417	76.821
+Udeni	33.129	76.354
+Udin	33.009	76.583
+Umasi	33.428	76.578
+Umasi La	33.448	76.577
+Umatanche	33.735	76.480
+Ungai	33.217	76.271
+Ungiar Nadi	33.196	76.240
+Uparang	33.464	76.852
+Upti	33.490	76.889
+Uras Gali	33.118	76.179
+Uthan	33.069	76.647
+Vajrayogni	33.463	76.704
+Wazir Dera	33.061	76.621
+White Needle	33.989	76.038
+Wuchhar	33.302	76.178
+Wuchir	33.260	76.210
+Yalong	33.516	76.896
+Yelchang	33.917	76.867
+Yulang	33.520	76.896
+Yulchung	33.927	76.911
+Zagal	33.428	76.273
+Zamal Nadi	33.155	76.250
+Zangla	33.659	76.991
+Zar	33.278	76.119
+Zariun Nadi	33.174	76.241
+Zaskar	33.583	76.833
+Zaskar Range	33.073	76.862
+Zathlun	33.302	76.033
+Zaunsar	33.213	76.261
+Zoi	33.115	76.100
+Zoir	33.116	76.099

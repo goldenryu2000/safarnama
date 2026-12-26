@@ -1,0 +1,730 @@
+ASHAGIRI CB 42	32.430	77.398
+Ache	32.278	77.718
+Aleo	32.228	77.198
+Aleo Viewpoint	32.239	77.199
+Ali Ratni Tibba	32.098	77.406
+Angdu Ri	32.187	77.569
+Animals Pass	32.136	77.444
+Aramgarh	32.054	77.124
+Archhandi	32.069	77.137
+Arjun Gupha	32.214	77.203
+Atudang	32.092	77.283
+Baan	32.438	77.260
+Badishil	32.059	77.097
+Baga Sharn	32.001	77.246
+Bagani	32.104	77.074
+Bahang	32.276	77.181
+Bahnu	32.212	77.191
+Bainchi	32.049	77.129
+Baladhi	32.003	77.230
+Baltha	32.123	77.194
+Balthar	32.005	77.244
+Bandal	32.118	77.129
+Banhara	32.203	77.207
+Bara Lacha La	32.730	77.435
+Baragran	32.135	77.146
+Baralacha Pass	32.759	77.420
+Baran	32.174	77.176
+Baranigran	32.082	77.152
+Barehigran	32.115	77.196
+Bareonah	32.035	77.350
+Barheta	32.286	77.174
+Bari	32.116	77.141
+Bari Ungli	32.093	77.438
+Bari Wanshil	32.029	77.545
+Barnot	32.072	77.152
+Barogi	32.049	77.138
+Baror	32.208	77.186
+Barsai Falls	32.160	77.200
+Barshaini	32.001	77.438
+Barsheni	32.001	77.440
+Bashist	32.267	77.188
+Bashkola	32.112	77.138
+Batahar	32.143	77.164
+Batal	32.352	77.619
+Baterh	32.072	77.135
+Beas Kund	32.361	77.081
+Beas Rishi	32.377	77.238
+Beaser	32.031	77.094
+Beast	32.460	77.028
+Bel	32.848	77.815
+Berga Songchak	32.950	77.448
+Bharatpur Tent Colony	32.794	77.432
+Bharhka	32.137	77.170
+Bhatgran	32.077	77.119
+Bhatkaral	32.071	77.096
+Bhosh	32.135	77.176
+Bhrigu Peak	32.297	77.245
+Bhujnu	32.108	77.101
+Bhulang	32.096	77.099
+Bhutoling	32.064	77.273
+Bichgran	32.062	77.096
+Bihal	32.195	77.200
+Bijli Weram	32.031	77.308
+Biling	32.572	77.014
+Bisber	32.024	77.139
+Black Pk.	32.072	77.675
+Bolamo La	32.419	77.632
+Boulder	32.252	77.198
+Boulder cave	32.252	77.202
+Brahman Koti	32.106	77.159
+Bran phatta Viewpoint	32.184	77.170
+Bridge 4	32.053	77.262
+Burwa	32.294	77.171
+Buwar	32.000	77.259
+CB 13	32.351	77.556
+CB 16	32.321	77.527
+CB 19	32.332	77.510
+CB 20	32.401	77.526
+CB 22	32.408	77.549
+CB 26	32.373	77.459
+CB 31	32.431	77.471
+CB 32	32.426	77.484
+CB 50	32.517	77.396
+CB 52	32.515	77.418
+CB 52	32.538	77.455
+CB 54	32.542	77.445
+CB-10 Tara Pahar	32.447	77.479
+CB-11	32.381	77.518
+CB-12	32.333	77.549
+CB-14	32.371	77.567
+CB-33 MINAR	32.472	77.487
+CB-9	32.568	77.457
+CB18	32.328	77.521
+Cathedral	32.130	77.662
+Cave	32.233	77.243
+Central Peak	32.240	77.676
+Chachi Mug	32.534	77.134
+Chachogi	32.006	77.150
+Chajogi	32.105	77.177
+Chaklari	32.150	77.177
+Chalaha	32.028	77.004
+Chandarkhani Pass	32.083	77.250
+Chander Khani Pass	32.070	77.241
+Chandratal lake foot route - alt: 4254m	32.467	77.616
+Chanjal Sharn	32.025	77.163
+Charanag	32.123	77.191
+Charjed	32.064	77.098
+Chattan Seri	32.046	77.128
+Chauki	32.008	77.246
+Chauki Thach	32.137	77.119
+Cheling	32.561	77.045
+Chemma	32.286	77.729
+Chhaki	32.125	77.166
+Chhakna	32.000	77.266
+Chhalaal	32.013	77.300
+Chhalchhili	32.029	77.567
+Chhalet	32.222	77.216
+Chhaplang Tibba	32.026	77.054
+Chhatri Seri	32.045	77.119
+Chhatru	32.319	77.365
+Chheti	32.088	77.146
+Chhidukpa	32.445	77.647
+Chhika	32.300	77.250
+Chhohem	32.077	77.862
+Chhorang	32.028	77.464
+Chhota Dara	32.294	77.526
+Chhoti Dalari Tibba	32.109	77.530
+Chhyal	32.231	77.185
+Chichim	32.346	77.985
+Chichoga	32.240	77.195
+Chichong	32.439	77.765
+Chikka	32.201	77.271
+Chikka	32.717	77.167
+Chikzar	32.366	77.935
+Chindan	32.469	77.888
+Choj	32.019	77.326
+Choj bridge	32.017	77.328
+Chugtago	32.116	77.885
+Chumik Nakpo	32.877	77.189
+Chumikgiar	32.945	77.553
+Chumikgiarsa	32.960	77.594
+Concave Peak	32.184	77.697
+Consolation Peak	32.158	77.346
+Convex Peak	32.167	77.720
+Corner Pk.	32.104	77.705
+Crystal waterfall	32.142	77.205
+Dabla Siakche	32.475	77.821
+Dachani	32.104	77.117
+Dali	32.831	77.078
+Damadi	32.121	77.188
+Daman	32.062	77.149
+Darcha	32.674	77.216
+Dartse	32.686	77.261
+Dashal	32.142	77.177
+Debni	32.924	77.502
+Deo Tibba	32.196	77.383
+Deo Tibba Viewpoint	32.264	77.154
+Dephri	32.152	77.154
+Dev Uchha	32.216	77.502
+Dewachand	32.221	77.546
+Dhalar Hill	32.139	77.518
+Dhalogi	32.089	77.097
+Dhamsu	32.168	77.191
+Dhanush	32.429	77.290
+Dhar Hal	32.328	77.955
+Dhara	32.015	77.153
+Dhara	32.091	77.092
+Dharmi Chura	32.069	77.449
+Dharmi Chura	32.073	77.414
+Dharmi Chura	32.160	77.607
+Dhauladhar Viewpoint	32.234	77.239
+Dho Dho dha (Vertical Stone)	32.192	77.300
+Dhundi	32.356	77.127
+Dibibokri Col	32.082	77.746
+Dibibokri Parvat	32.037	77.777
+Dibibokri Pyramid	32.073	77.754
+Didri	32.019	77.122
+Dimchin	32.112	77.077
+Dobha	32.167	77.169
+Dobhi	32.092	77.126
+Doghri	32.010	77.012
+Dohlunala	32.078	77.123
+Dongrimo	32.356	77.776
+Dral	32.106	77.074
+Drilbu Ri	32.540	77.010
+Dudha Toli	32.137	77.571
+Duff Dunbar	32.245	77.187
+Duhangan Col	32.171	77.390
+Dum Sharan	32.140	77.114
+Dumla	32.363	77.994
+Dunghri	32.245	77.177
+Dunkhara	32.003	77.253
+Dunkharamul	32.006	77.263
+Dunkhari	32.000	77.027
+Duwara	32.097	77.124
+End trail	32.247	77.123
+Falls	32.193	77.186
+Falls	32.282	77.152
+Falls 138m	32.206	77.181
+Falls 23m	32.042	77.316
+Fluted Peak	32.003	77.741
+Fluted Pk.	32.333	77.744
+Fojal	32.096	77.089
+Friendship Peak	32.397	77.109
+Friendship peak Viewpoint	32.205	77.202
+Fyanlabte West	32.247	77.706
+Gadherni	32.216	77.185
+Gajan	32.161	77.181
+Galang	32.115	77.062
+Galchhet	32.067	77.108
+Galun waterfall	32.168	77.117
+Ganani	32.035	77.111
+Gangpopo	32.480	77.853
+Garedh	32.061	77.103
+Gargi	32.033	77.335
+Garhu Jot	32.059	77.304
+Gechang	32.044	77.994
+Gemur	32.612	77.146
+Gepang Goh	32.486	77.203
+Gharani Den	32.038	77.152
+Ghat	32.011	77.156
+Ghordraur	32.103	77.153
+Ghyajhon	32.437	77.781
+Girvo Koti Peak	32.151	77.398
+Goh Kincha	32.415	77.153
+Gohar	32.039	77.310
+Gohru	32.028	77.606
+Gohru	32.175	77.317
+Gohru Pass	32.147	77.325
+Goj	32.019	77.332
+Gojra	32.185	77.199
+Gonbo Rangjon	32.957	77.257
+Gondhla	32.513	77.015
+Gondla	32.501	77.030
+Gopathang	32.692	77.096
+Goplang Goh	32.565	77.204
+Goshal	32.274	77.175
+Gotsang	32.559	77.005
+Grahan	32.072	77.100
+Gramag	32.014	77.015
+Gramang	32.015	77.013
+Gramphu	32.393	77.260
+Great Hadimba Weavers welfare	32.257	77.176
+Grimus	32.576	77.044
+Guad	32.113	77.093
+Gulaba	32.322	77.201
+Gunthar Peak	32.193	77.788
+Gunthers col	32.138	77.658
+Gupt Parbat	32.457	77.036
+Gyundi	32.365	77.779
+Halindi View	32.271	77.143
+Hamta Pass	32.270	77.347
+Hamtah	32.226	77.212
+Hamtah Jot	32.267	77.348
+Hamtah Nal	32.288	77.276
+Hanse	32.452	77.861
+Hansi	32.450	77.833
+Hanuman Tibba	32.342	77.042
+Haripur	32.146	77.176
+Harshin Jot	32.290	77.340
+Himri	32.060	77.070
+Himri Pass	32.038	77.049
+Hirni Ser	32.081	77.141
+Holmes Col	32.047	77.763
+Hot Water	32.266	77.188
+Hull	32.334	77.927
+Ice Sail	32.052	77.670
+Indar Kila	32.333	77.307
+Indrasan	32.214	77.396
+Jadaur	32.020	77.115
+Jagatsukh	32.200	77.202
+Jaindi	32.123	77.144
+Jakrel	32.008	77.016
+Jallohra	32.055	77.112
+Jalsa	32.152	77.144
+Jana	32.058	77.157
+Jana waterfalls	32.054	77.173
+Janedh	32.059	77.106
+Jankar Sumdo	32.803	77.114
+Jather	32.108	77.142
+Jeldi	32.145	77.686
+Jhakri	32.095	77.103
+Jilang	32.303	77.443
+Jindi	32.000	77.038
+Jingling	32.132	77.042
+Jispa	32.635	77.177
+Jodo	32.118	77.260
+Jogin	32.151	77.161
+Jogini Viewpoint	32.265	77.174
+Jojomb	32.454	77.068
+Jola	32.026	77.127
+Joling	32.138	77.067
+KR 1	32.668	77.312
+KR 2	32.677	77.319
+KR 3	32.667	77.333
+KR 4	32.653	77.366
+KR 6	32.630	77.389
+KR 7	32.625	77.390
+Kadincha	32.036	77.000
+Kaili Dhar	32.005	77.517
+Kain	32.121	77.136
+Kair Kyoks	32.629	77.064
+Kais	32.019	77.129
+Kaithberh	32.093	77.146
+Kalaksar	32.450	77.750
+Kalang	32.011	77.018
+Kalath	32.189	77.189
+Kalath Chhyal	32.192	77.187
+Kalboti	32.030	77.465
+Kalegalan	32.011	77.287
+Kalihen Jot	32.211	77.042
+Kamarda	32.067	77.114
+Kanan	32.159	77.188
+Kangla Tarbo I	32.058	77.812
+Kangla Tarbo II	32.062	77.816
+Kanial	32.224	77.176
+Kanyal Falls	32.220	77.161
+Kanyal top boulder	32.228	77.168
+Karal	32.068	77.095
+Karasu	32.036	77.136
+Karcha	32.336	77.622
+Karcha Parbat	32.354	77.721
+Kardang	32.567	77.019
+Karjan	32.161	77.189
+Kasheri	32.174	77.122
+Kashmara	32.013	77.505
+Kasol	32.010	77.317
+Kasol Hot Springs	32.013	77.316
+Kasta	32.124	77.060
+Katagala	32.011	77.293
+Katai	32.031	77.138
+Kathi	32.131	77.053
+Kathikukri Jot	32.206	77.030
+Katrain	32.104	77.139
+Kead	32.597	77.135
+Kewak	32.466	77.144
+Keylang	32.572	77.028
+Khadihar	32.087	77.118
+Khakhnal	32.180	77.195
+Kham Krap	32.964	77.333
+Kham Krap Sumdo	32.974	77.413
+Khamirap	32.968	77.433
+Khangsar	32.605	77.139
+Khanpari Tibba	32.224	77.131
+Kharal	32.192	77.191
+Kharka	32.045	77.113
+Kharogi	32.111	77.173
+Kharotal	32.066	77.122
+Khhang Shiling	32.126	77.769
+Kho waterfall	32.249	77.124
+Khoikhundu Tibba	32.100	77.000
+Khoksar	32.409	77.252
+Kholaksar	32.442	77.773
+Khrei Pass	32.307	77.248
+Khrei Ra Jot	32.327	77.263
+Khurik	32.281	77.999
+Kiamo	32.433	77.824
+Kiato	32.445	77.896
+Kilang Sarai	32.838	77.462
+Koksar	32.415	77.234
+Koksar Falls	32.410	77.233
+Kolong	32.595	77.137
+Koshla	32.255	77.191
+Kota	32.018	77.136
+Kotadhar	32.043	77.155
+Kothi	32.314	77.186
+Kuddu	32.850	77.077
+Kukri	32.120	77.054
+Kukri Ser	32.022	77.134
+KulKangri	32.246	77.029
+Kulang	32.302	77.184
+Kulang	32.588	77.134
+Kullu Makalu	32.106	77.682
+Kullu Pumori	32.125	77.710
+Kullu valley view	32.186	77.166
+Kullu valley viewpoint	32.257	77.219
+Kunzum La	32.395	77.635
+Kuta Tach	32.158	77.492
+Kutla	32.032	77.477
+Kwaring	32.581	77.118
+Kyelang	32.572	77.024
+Kyonon	32.963	77.434
+Ladakhi	32.400	77.075
+Lahul	32.583	77.000
+Lahul Valley	32.583	77.000
+Lahuli Thach	32.369	77.095
+Lakang Sumdo	32.941	77.243
+Lalana	32.240	77.541
+Lalana Peak	32.233	77.549
+Laling	32.453	77.156
+Lamadugh	32.236	77.147
+Lamaguru	32.846	77.761
+Lamandi	32.272	77.959
+Lankagarh	32.863	77.784
+Lapas	32.027	77.367
+Laran	32.085	77.152
+Larankelo	32.090	77.145
+Large cave	32.251	77.203
+Larimo	32.374	77.780
+Lhakhang	32.924	77.212
+Liagi	32.008	77.372
+Ligan	32.164	77.159
+Likhim Gongma	32.605	77.512
+Lingti	32.860	77.629
+Lion Pk.	32.235	77.681
+Lohri	32.039	77.113
+Lorhi Achhri Pass	32.014	77.066
+Losar	32.339	77.753
+Losar	32.438	77.750
+Lower Jogini Falls	32.275	77.188
+MULKILA M6	32.532	77.400
+Machchang	32.003	77.120
+Magana	32.143	77.116
+Mahili	32.075	77.136
+Mahili	32.185	77.146
+Mahura	32.272	77.419
+Maih	32.616	77.142
+Maihli	32.104	77.149
+Majhach	32.291	77.164
+Majigh	32.083	77.270
+Malah	32.162	77.153
+Malana	32.062	77.260
+Malogi	32.062	77.124
+Malung	32.942	77.601
+Manali	32.245	77.187
+Manali	32.408	77.077
+Manali pass	32.262	77.027
+Manali viewpoint	32.244	77.201
+Manalsu Nala Viewpoint	32.254	77.167
+Manalsu valley viewpoint	32.225	77.054
+Manalsu valley viewpoint	32.255	77.197
+Mandrol	32.028	77.122
+Mangankot	32.265	77.148
+Manikaran	32.027	77.346
+Manikaran Spires Pt 5120	32.087	77.394
+Manikaran Spires Pt. 5320	32.090	77.390
+Mankot	32.149	77.123
+Mansari	32.154	77.180
+Mapak	32.032	77.104
+Marhi	32.118	77.163
+Marhi	32.349	77.218
+Marjan	32.146	77.124
+Mashara	32.119	77.152
+Mathiana	32.256	77.193
+Mathishil	32.061	77.087
+Maxypa Tan	32.278	77.379
+Meadow viewpoint	32.241	77.145
+Meha	32.108	77.091
+Mindror	32.857	77.182
+Morang	32.315	77.953
+Mt. Phatru	32.316	77.147
+Mujuri	32.209	77.200
+Mukar Beh	32.419	77.076
+Mulahar	32.008	77.143
+Mulari Jot	32.533	77.155
+Mulkila	32.546	77.412
+Nagar	32.114	77.171
+Naggar	32.113	77.164
+Naggar Castle	32.112	77.165
+Nainghar Choti	32.666	77.785
+Nakthan	32.004	77.471
+Nangabagh	32.038	77.126
+Nangcha	32.026	77.113
+Narang	32.051	77.261
+Narhach	32.000	77.112
+Nashala	32.091	77.159
+Nasogi	32.243	77.177
+Nathan	32.076	77.165
+Natural Cave	32.142	77.185
+Natural cave	32.030	77.339
+Neri	32.108	77.069
+Nilgahr Nal	32.505	77.004
+Nilji Waram	32.032	77.306
+Nilmal waterfalls	32.254	77.160
+Niyalag	32.143	77.138
+Norbu	32.160	77.382
+Num Themga	32.360	77.775
+Odi Pass	32.226	77.080
+Old Manali View	32.260	77.172
+Ori Tibba	32.084	77.522
+Orionwaterfall	32.119	77.184
+Pachan Horlo Dumba	32.473	77.775
+Paghran	32.036	77.141
+Pagya	32.929	77.217
+Painyan	32.415	77.996
+Palchan	32.310	77.176
+Paldhar	32.416	77.931
+Pamo	32.363	77.928
+Pangan	32.157	77.161
+Pangmo	32.363	77.924
+Pangpo La	32.635	77.989
+Pangpo La	32.722	77.928
+Papi Chura	32.067	77.439
+Papi Chura	32.129	77.614
+Papsura	32.212	77.554
+Paptula	32.103	77.409
+Parahio Col.	32.112	77.776
+Paralatse La North	32.770	77.421
+Paralatse La South	32.726	77.437
+Parbhi	32.068	77.078
+Parbhi Galu	32.074	77.080
+Parsha	32.206	77.186
+Parvati Parbat	32.091	77.735
+Pashirma	32.182	77.818
+Pass of Obelisk	32.082	77.407
+Patalsu Peak	32.354	77.191
+Pataori Jot	32.320	77.282
+Patar	32.100	77.154
+Patlikuhal	32.118	77.147
+Patlikuhl	32.112	77.142
+Patseo	32.757	77.260
+Peak 6015	32.387	77.788
+Pha Khanda	32.217	77.269
+Phaikal	32.148	77.526
+Phalain	32.084	77.112
+Pharar	32.106	77.079
+Phojal Valley viewpoint	32.106	77.113
+Phulwari	32.825	77.135
+Pih Diringcha	32.147	77.120
+Pingulung Asma	32.507	77.638
+Piukar	32.556	77.077
+Pohal	32.006	77.235
+Poncha	32.083	77.148
+Prini	32.222	77.202
+Pt 6000m	32.826	77.413
+Pujan	32.167	77.162
+Pulag	32.106	77.198
+Purd	32.508	77.027
+Pyaso	32.555	77.058
+Rahani Waterfall	32.251	77.204
+Rahla	32.340	77.213
+Raisan Bagh	32.049	77.123
+Raison	32.058	77.135
+Ram Chukor	32.102	77.438
+Raman	32.119	77.196
+Ramjak	32.850	77.132
+Ramni	32.049	77.151
+Rampur	32.163	77.173
+Rangcha Gali	32.539	77.041
+Rangyo	32.680	77.197
+Rani Sui Lake 360 view point	32.199	77.142
+Raogi	32.052	77.145
+Rarik	32.712	77.169
+Rashkar	32.017	77.374
+Rasogi	32.125	77.132
+Rasol	32.032	77.292
+Rasol Jot	32.044	77.280
+Ratang	32.183	77.834
+Ratang Tower	32.195	77.862
+Ratiruni	32.002	77.679
+Regi	32.020	77.456
+Regrang Chin	32.088	77.274
+Rohtang La	32.372	77.247
+Rohtang Pass	32.371	77.246
+Roman Col	32.069	77.716
+Rubal Kang	32.101	77.676
+Rudgranag	32.003	77.488
+Rukani	32.061	77.073
+Rumsu	32.114	77.179
+Runga	32.088	77.077
+Rushlidhar	32.022	77.122
+SHARMILI CB 53	32.539	77.438
+SUTD	32.257	77.704
+Sacred hot spring	32.266	77.188
+Sacred trees	32.116	77.180
+Sagar Peak	32.619	77.634
+Sagor Jot	32.220	77.049
+Sajla	32.173	77.192
+Sajla Waterfall	32.173	77.202
+Sakar Vehad	32.098	77.151
+Salin	32.196	77.179
+Saman Jot	32.173	77.062
+Samana Nal	32.030	77.000
+Samgar Chhomo	32.418	77.962
+Sangchar	32.166	77.152
+Sangochak	32.015	77.007
+Sar	32.042	77.150
+Sara Nagi	32.196	77.532
+Sara Umga La	32.204	77.514
+Sara Umga Pass	32.202	77.514
+Sara Umga Pass 5050m	32.204	77.514
+Sarang	32.602	77.137
+Sarbari Nala	32.033	77.000
+Sarchu	32.816	77.533
+Sarchu	32.907	77.583
+Sarchu Sarai	32.889	77.534
+Sarkhang	32.476	77.137
+Sarsai	32.139	77.173
+Scenic meadow	32.251	77.198
+Selva Waterfall	32.267	77.191
+Seri	32.182	77.332
+Sethan	32.236	77.223
+Sethan Dome	32.233	77.260
+Shaadhi Hill	32.044	77.032
+Shainshar	32.085	77.166
+Shakkar Kang	32.059	77.675
+Shamshi Thach	32.119	77.481
+Shanag	32.282	77.171
+Shangnah	32.025	77.360
+Shanti Cafe	32.253	77.177
+Sharam Thach	32.065	77.487
+Sharn	32.079	77.144
+Sharn	32.120	77.180
+Sharni	32.065	77.143
+Shegli	32.159	77.135
+Shelidi	32.093	77.104
+Shelter	32.244	77.198
+Shi Jot	32.182	77.062
+Shigri Parbat	32.137	77.776
+Shigrila	32.176	77.584
+Shijuni	32.044	77.106
+Shikar Beh	32.433	77.054
+Shila	32.007	77.379
+Shila Gauru Tibba	32.227	77.087
+Shiletakar	32.425	77.703
+Shilha	32.138	77.124
+Shim	32.093	77.122
+Shingo La	32.909	77.200
+Shingo La	32.917	77.117
+Shingo Ri	32.899	77.225
+Shinkun East	32.891	77.217
+Shirar	32.068	77.124
+Shirgan Tungu	32.165	77.301
+Shirir	32.067	77.123
+Shitidhar	32.396	77.086
+Shugu	32.507	77.048
+Shuru	32.217	77.202
+Sidhgran	32.058	77.111
+Silingcha	32.088	77.106
+Simsa	32.221	77.185
+Simsa viewpoint	32.243	77.202
+Sir Bhum Chun	32.921	77.596
+Sissu	32.469	77.132
+Sissu waterfall	32.467	77.122
+Siyal	32.242	77.185
+Slunidhar	32.090	77.139
+Snow Cone	32.179	77.805
+Snow Dome	32.172	77.600
+Sokhni	32.138	77.140
+Solang	32.316	77.157
+Solang waterfall	32.324	77.163
+South Malana Peak	32.081	77.433
+Soyal	32.034	77.149
+Soyal	32.148	77.186
+Srangbar	32.609	77.141
+Sri Lata	32.481	77.351
+Stingri	32.560	77.072
+Stone carved scriptures	32.573	77.014
+Sumling	32.298	77.977
+Surjaini Jot	32.051	77.293
+Suruj Tal	32.758	77.405
+Swani	32.067	77.116
+TAMBU CB 48	32.468	77.401
+TAPU GIRI CB 57	32.534	77.482
+TARAGIRI M 7	32.523	77.382
+TILAKALHAR CB 49	32.506	77.379
+Tagne	32.591	77.637
+Tagne Col	32.583	77.622
+Tahmo	32.419	77.772
+Tahuk	32.003	77.418
+Takling La	32.503	77.983
+Tandla	32.018	77.164
+Tantgari	32.272	77.027
+Tapachan	32.757	77.139
+Tarashi	32.111	77.123
+Tashi waterfalls	32.332	77.199
+Teling	32.448	77.159
+Tempo La	32.477	77.304
+Tent Pk.	32.488	77.365
+Tenta	32.178	77.351
+Tentu	32.360	77.048
+Thango	32.034	77.949
+Thanod Pass	32.334	77.039
+Thawa	32.108	77.167
+The Stairmaster	32.357	77.164
+Thelaru Sharn	32.023	77.154
+Thino Village	32.585	77.125
+Thochung Ri	32.671	77.913
+Thochuung Ri	32.765	77.827
+Thoyor	32.939	77.475
+Tibetan prayer flags	32.410	77.627
+Tichu Nal	32.057	77.500
+Tiger Tooth Peak	32.142	77.653
+Tiling	32.515	77.026
+Tillasharni	32.095	77.164
+Tingjuta	32.810	77.142
+Tinno	32.581	77.131
+Tisra Peak	32.372	77.148
+Togo waterfall	32.271	77.195
+Tokpo Yogma	32.681	77.478
+Tosh	32.014	77.452
+Toshigri Col	32.166	77.604
+Trashar	32.092	77.109
+Trisri	32.072	77.111
+Tuchaning	32.070	77.274
+Tung	32.391	77.326
+Tung Ringbho	32.408	77.716
+Uehich	32.013	77.376
+Ujla Tichu	32.088	77.555
+Ujli Waram	32.038	77.302
+Unclimbed Pt	32.632	77.644
+Upper Jogini Falls	32.277	77.191
+Valley Viewpoint	32.301	77.189
+Valley viewpoint	32.262	77.178
+Vashisht	32.267	77.188
+Vashisht Hotspring	32.266	77.188
+Vashisht View	32.266	77.172
+View of valley and waterfall across	32.266	77.175
+View to waterfall	32.266	77.176
+Viewpoint	32.152	77.186
+Water	32.269	77.218
+WaterBank	32.258	77.194
+Waterfall Karpich	32.269	77.171
+Wayland viewpoint	32.252	77.156
+Weching	32.096	77.288
+West Horn	32.035	77.627
+Western Dibibokri Gl. - N2 Dibibokri Gl.	32.090	77.689
+White Pk.	32.081	77.685
+White Sail	32.199	77.566
+Yamling	32.478	77.131
+Yangla	32.502	77.022
+Yoche	32.629	77.250
+Yunam	32.819	77.405
+Zangskar	32.928	77.187
+Zing Zing Bar	32.792	77.318
+choti Ungli	32.090	77.417
+misora thach	32.016	77.423
+small Waterfall	32.257	77.200
+topa thach	32.010	77.415
+waterfall viewpoint	32.023	77.463

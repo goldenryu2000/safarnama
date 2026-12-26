@@ -1,0 +1,220 @@
+ALUPATTY	26.509	93.968
+AMOLAPATTY NEW	26.511	93.978
+AMOLAPATTY OLD	26.508	93.979
+AMOLAPATTY REGION EAST	26.511	93.982
+ARENGAPARA	26.506	93.959
+Ahataguri	26.833	93.867
+Akogaon	26.570	93.921
+Amguri	26.571	93.051
+Amraguri	26.301	93.187
+Anjakpani	26.450	93.100
+BAGCHUNG NORAGAON REGION	26.500	93.959
+BENGENAKHOWA	26.505	93.973
+BET MAHAL	26.511	93.961
+BOGORIJENG NARAKANWAR REGION	26.536	93.960
+Bachagaon	26.593	93.451
+Badati	26.951	93.960
+Badulahati	26.953	93.839
+Baghuliaghat	26.057	93.197
+Bagori	26.578	93.279
+Baguliaghat	26.057	93.193
+Balijan	26.949	93.498
+Balijangaon	26.443	93.739
+Bangaon	26.582	93.986
+Bapujar	26.816	93.179
+Bar Dambuk	26.050	93.539
+Barbali	26.077	93.022
+Bargang River	26.752	93.316
+Barpathar	26.277	93.902
+Barua Bamungaon	26.671	93.989
+Bathegaon	26.463	93.726
+Bedeti	26.851	93.386
+Behali	26.832	93.353
+Beloguri	26.678	93.599
+Betoni	26.911	93.847
+Bi Ingli	26.470	93.431
+Bishnath	26.667	93.165
+Bishwanath Charaili	26.728	93.150
+Bishwanath Ghat	26.661	93.166
+Biswanath Chariali	26.726	93.147
+Bokajan	26.024	93.771
+Bokakhat	26.640	93.601
+Borduttighat	26.950	93.967
+Borgang	26.830	93.304
+Borghoria	26.602	93.797
+Borhowa	26.100	93.009
+Borhula	26.031	93.877
+Borpak	26.686	93.741
+Bulldozer Point	26.900	93.851
+Bura Timung	26.175	93.656
+Burai River	26.769	93.445
+Burakek	26.003	93.164
+Burhtarang Anchachegaon	26.541	93.480
+CHANDAN NAGAR	26.505	93.978
+Chakali Pathar	26.279	93.923
+Chakihola	26.452	93.758
+Chaudhari bazar	26.056	93.042
+Chokihola	26.431	93.742
+Chongajan	26.009	93.847
+Chutia	26.738	93.036
+Daflagarh	26.854	93.480
+Daflagarh	26.915	93.494
+Dambukso	26.135	93.565
+Daria	26.633	93.933
+Degramgaon	26.533	93.490
+Dergaon	26.715	93.970
+Dhalpur	26.919	93.797
+Dhansiri River	26.703	93.687
+Dhansirimukh	26.700	93.617
+Dhontola	26.170	93.939
+Diethar Pathargaon	26.578	93.717
+Dijugaon	26.521	93.384
+Dikrum	26.180	93.573
+Dili Terang	26.213	93.678
+Dilibari Tiniali	26.566	93.994
+Diphlu Nadi	26.672	93.423
+Diyung River	26.448	93.954
+Dokmoka	26.211	93.052
+Domgaon	26.680	93.902
+Doss & Co.	26.510	93.969
+Dubia Barigaon	26.908	93.709
+Edeti	26.746	93.213
+Eksekgaon	26.233	93.272
+Erdangkramsa	26.316	93.246
+GOLAGHAT CENTRAL	26.513	93.972
+Gangmohthan	26.771	93.314
+Ganju Basti	26.912	93.422
+Garampani	26.393	93.882
+Gereki	26.812	93.170
+Ghahigaon	26.829	93.520
+Giladhari	26.999	93.148
+Gingia	26.829	93.243
+Ginjia	26.807	93.251
+Gohpur	26.881	93.614
+Golaghat	26.511	93.974
+Habe	26.429	93.082
+Hapheka Bepari	26.190	93.549
+Hatikhuli	26.600	93.350
+Helaigaon	26.302	93.662
+Helem	26.844	93.476
+Himaigaon	26.095	93.192
+Holongi	26.971	93.597
+Howraghat	26.092	93.140
+Howraghat	26.113	93.036
+Inglinggaon	26.192	93.342
+Inti	26.573	93.402
+JUNAKI NAGAR	26.522	93.977
+JYOTI NAGAR	26.526	93.979
+Jamguri	26.387	93.960
+Jamuguri	26.387	93.964
+Jenggaon	26.449	93.212
+Jengpata	26.348	93.674
+Jugalati	26.670	93.665
+Kaki	26.017	93.030
+Kaliani	26.471	93.769
+Kalitagaon	26.899	93.726
+Kamargaon	26.635	93.763
+Kanaighat	26.581	93.758
+Kangjonggaon	26.238	93.280
+Kaolakhat	26.615	93.583
+Kasyabasti	26.304	93.155
+Kathkatiagaon	26.607	93.978
+Kaziranga	26.589	93.408
+Kaziranga Western Range (Elephant Safari Point)	26.581	93.291
+Kekang Adanggaon	26.569	93.696
+Khumtai	26.608	93.839
+Khunbaman Parbat	26.139	93.511
+Kohara	26.587	93.411
+Kohora	26.589	93.396
+Kohora Chariali	26.590	93.400
+Kokila	26.975	93.662
+Kuthari	26.569	93.240
+Kuthari	26.577	93.281
+Lakhaujan	26.585	93.520
+Langkui Pangso	26.548	93.466
+Langra Basti	26.251	93.963
+Laow Dalani	26.798	93.199
+Lengteng	26.467	93.067
+Letekujan	26.583	93.805
+Longkamgaon	26.187	93.375
+MARUWARIPATTY	26.511	93.957
+MISSIONPATTY	26.524	93.970
+MOINAPARA	26.502	93.944
+Mara Dikrang Nadi	26.955	93.927
+Marangaon	26.831	93.296
+Mathani	26.620	93.514
+Maudanga	26.104	93.001
+Mera Bheti	26.492	93.763
+Mijika	26.814	93.147
+Mikirgaon	26.362	93.250
+Mohmaiki	26.636	93.629
+Morangi	26.575	93.823
+Mumgaon	26.381	93.485
+Naharani	26.901	93.676
+Naojan	26.126	93.843
+Narayanpur	26.952	93.855
+Narjan	26.576	93.252
+Naryanpur	26.952	93.856
+Nasbor	26.859	93.402
+Nepaligaon	26.969	93.976
+No. 1 Disiri Pathar	26.787	93.201
+Numaligarh	26.574	93.787
+Numaligarh	26.630	93.727
+Numaligarh Refinery Township	26.589	93.744
+PADUMANI	26.529	93.962
+PULIBOR	26.528	93.973
+Parghat	26.626	93.739
+Perhen	26.519	93.646
+Phangchagaon	26.427	93.821
+Phangchogaon	26.513	93.427
+Phatika	26.741	93.205
+Phuloni	26.176	93.137
+Phuluni	26.204	93.129
+Rajgorh	26.951	93.594
+Ralan	26.002	93.978
+Rangajangaon	26.484	93.903
+Ranghanggaon	26.546	93.478
+Rangterenggaon	26.564	93.530
+Ratan	26.009	93.950
+Rengma Pathar	26.178	93.911
+Rengmapani	26.003	93.904
+Rock	26.563	93.377
+SANTIPUR	26.516	93.966
+SREEMANTA NAGAR	26.509	93.965
+Sadharu Guri	26.754	93.130
+Sagterang Waphang hanse	26.510	93.682
+Sakmuthi	26.517	93.017
+Samukjan	26.436	93.803
+Sankalagaon	26.619	93.811
+Santipur	26.297	93.846
+Sarhed	26.447	93.357
+Sarupathar	26.196	93.864
+Seijosa	26.959	93.011
+Silanijangaon	26.331	93.860
+Sildubi	26.584	93.310
+Silonijan	26.337	93.875
+Silputatinali	26.044	93.157
+Singlijan	26.925	93.463
+Sonapur	26.266	93.117
+Sonarigaon	26.634	93.760
+Sonarijangaon	26.224	93.137
+Sothia	26.739	93.042
+Su-pan-hsi-jih Ho	26.800	93.817
+TAPAN NAGAR	26.508	93.969
+Takbigaon	26.584	93.529
+Tapanpur	26.015	93.053
+Taradon	26.582	93.723
+Taraso	26.950	93.400
+Telgaram	26.572	93.768
+Tiniali	26.566	93.994
+Tipujan	26.581	93.584
+Tipujan Basti	26.576	93.583
+Tulshimukh	26.205	93.205
+Tumpung	26.198	93.156
+Urao Basti	26.876	93.427
+Uriamghat	26.143	93.944
+Viewpoint	26.574	93.189
+kathani	26.682	93.905
+langbaigaon	26.557	93.446
+maliagaon	26.603	93.990
+oegabouga	26.334	93.994

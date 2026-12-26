@@ -1,0 +1,191 @@
+Abochagan	28.314	96.614
+Achumachi	28.266	96.424
+Adokar	28.411	96.693
+Adomla	28.114	96.538
+Ahu Cheko	28.737	96.603
+Airfield Ziro Point	28.075	96.547
+Akhunli	28.669	96.060
+Akukan Pass	28.833	96.083
+Aloh Cheekoh	28.725	96.608
+Amliang	28.059	96.469
+Anose	28.632	96.015
+Apanli	28.670	96.106
+Aphumna	28.325	96.600
+Aruko	28.637	96.007
+Ashiliang	28.353	96.598
+Athunli	28.658	96.022
+Awalin	28.706	96.170
+Azongning	28.324	96.599
+Bahadur Base	28.316	96.985
+Baligam	28.143	96.536
+Balua	28.789	96.363
+Baluwa	28.791	96.362
+Barafu	28.102	96.558
+Barchali	28.773	96.433
+Bhismaknagar	28.050	96.000
+Bhup Singh	28.773	96.520
+Blom	28.078	96.588
+Braptong	28.131	96.628
+Brei Dakhru	28.083	96.767
+Bringkong	28.172	96.650
+Bulimina	28.141	96.658
+Chaglagam	28.310	96.606
+Chakka	28.306	96.571
+Challang	28.155	96.652
+Chameliang	28.082	96.540
+Chamemla	28.129	96.562
+Champhai	28.109	96.574
+Chanli	28.292	96.030
+Chanli	28.603	96.028
+Chareimna	28.170	96.659
+Chengele	28.752	96.218
+Chengele	28.780	96.250
+Cheretong	28.037	96.611
+Chibuni	28.673	96.166
+Chillang	28.036	96.423
+Chinagam	28.163	96.553
+Chingraliang 266703	28.046	96.484
+Chiphugam 266713	28.013	96.401
+Chipra	28.269	96.564
+Chipru	28.150	96.537
+Chirang 266667	28.068	96.407
+Chulipi	28.756	96.229
+Dachu La	28.240	96.828
+Delei Bridge Point	28.081	96.524
+Delei River	28.079	96.529
+Dening	28.010	96.208
+Desali	28.294	96.042
+Dhanbari	28.008	96.621
+Donli	28.284	96.078
+Dou River	28.067	96.533
+Du Dakhru	28.228	96.874
+Emopani	28.740	96.197
+Glei Dakhru	28.433	96.733
+Glotong	28.205	96.685
+Glotong La	28.201	96.697
+Goiliang	28.145	96.639
+Grantong	28.139	96.663
+Grunli	28.633	96.000
+Hanyangdi	28.201	96.685
+Hayugam	28.089	96.544
+Hayuliang	28.076	96.543
+Hoiliang 266714	28.098	96.448
+Huiliang	28.018	96.484
+Idilin	28.669	96.005
+Ithumbra New	28.749	96.478
+Jabmachi	28.284	96.463
+Jiliang	28.219	96.537
+Jiongming	28.037	96.972
+Kalamdia	28.099	96.577
+Kamba	28.067	96.561
+Kandey	28.721	96.597
+Kanning	28.044	96.610
+Kapapu	28.437	96.566
+Kapuda	28.749	96.509
+Karang Po	28.241	96.412
+Karangliang	28.033	96.462
+Karemna	28.072	96.585
+Kasaigam	28.047	96.608
+Kaya La	28.817	96.567
+Kaya La (E)	28.782	96.599
+Kaya La (N)	28.742	96.615
+Kaya La (S)	28.742	96.641
+Kaya La (W)	28.788	96.573
+Keletong	28.123	96.619
+Kelingon	28.717	96.317
+Khaitong	28.025	96.776
+Khalega	28.281	96.572
+Khorlang	28.026	96.487
+Khorolang	28.054	96.616
+Khugam	28.097	96.577
+Khuiliang 266751	28.039	96.604
+Khupa Township	28.065	96.493
+Khupa Village 266673	28.077	96.474
+Klumliang	28.048	96.611
+Kongra	28.070	96.574
+Koro	28.334	96.102
+Krobma	28.006	96.599
+Krosam	28.018	96.583
+Kue Dakhru	28.257	96.371
+Langjon	28.053	96.459
+Langum	28.122	96.611
+Lasong	28.200	96.670
+Lundong	28.038	96.581
+Luogennong	28.060	96.587
+Machinla 266715	28.000	96.406
+Mahikong	28.054	96.483
+Maiunli	28.292	96.152
+Maling	28.283	96.560
+Malinye	28.675	96.153
+Malinye	28.962	96.327
+Marango	28.307	96.032
+Matiliang 266674	28.108	96.445
+Matong	28.059	96.618
+Maukri	28.788	96.272
+Mele 266697	28.053	96.547
+Mepumna	28.108	96.604
+Metengliang	28.205	96.533
+Minutang	28.198	96.532
+Misitong	28.025	96.629
+Mithumna	28.235	96.535
+Mompani	28.051	96.442
+Naraliang	28.027	96.441
+Nenuliang	28.070	96.503
+Netong	28.072	96.535
+New Ptl Base	28.748	96.476
+Nilang	28.176	96.656
+Pailiang	28.197	96.508
+Painlon Pass	28.200	96.150
+Palang	28.011	96.637
+Paluliang	28.117	96.571
+Pangung	28.016	96.630
+Paya	28.008	96.423
+Paya	28.014	96.048
+Pika	28.310	96.013
+Plongliang	28.294	96.566
+Plongri	28.018	96.627
+Ploton	28.020	96.623
+Qunboo	28.003	96.565
+Rochcham	28.225	96.409
+Runli	28.299	96.074
+Salary	28.764	96.234
+Sangma	28.128	96.688
+Sarti	28.008	96.962
+Sethi	28.056	96.980
+Sharktooth Pass	28.375	96.424
+Short arms firing range	28.013	96.204
+Shyam Post	28.327	96.906
+Solari	28.764	96.235
+Supnung	28.057	96.618
+Swami Camp	28.076	96.500
+Tafraliang	28.089	96.453
+Tajobum	28.350	96.633
+Tajobum	28.388	96.672
+Takaliang	28.019	96.416
+Taklung	28.463	96.563
+Talang	28.084	96.582
+Tapatui	28.203	96.373
+Tarafliang	28.154	96.517
+Tarampa	28.342	96.619
+Tasikara	28.283	96.492
+Tatemachi	28.286	96.475
+Tehuliang	28.032	96.621
+Tethaliang	28.183	96.119
+Thamptong 266699	28.068	96.519
+Theronliang	28.275	96.560
+Tikromla	28.097	96.535
+Tikromna	28.118	96.545
+Tololiang	28.126	96.548
+Tonwa	28.308	96.031
+Towan Gong	28.001	96.580
+Tralin	28.656	96.215
+Tuboka	28.122	96.554
+Tummla	28.047	96.583
+Tungkar Chudzom	28.855	96.428
+Upper Traflagam 266829	28.350	96.634
+Warti	28.039	96.973
+Wati	28.039	96.974
+Xiao Madengliang	28.221	96.515
+Yatong	28.023	96.634
+Zapaliang	28.009	96.441
+Zong	28.014	96.598

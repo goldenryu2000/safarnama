@@ -1,0 +1,121 @@
+Alfa-III post	34.431	78.723
+Angtung	34.109	78.298
+Angtung La	34.061	78.343
+Bing Xia	34.655	78.674
+Bingdong	34.910	78.381
+Bugzin	34.062	78.239
+Chagar Tso	34.000	78.340
+Chagra	34.078	78.469
+Chang Chenmo	34.359	78.891
+Chang Chenmo Kangri	34.223	78.658
+Changchenmo	34.176	78.875
+Changchenmo Shan	34.125	78.826
+Changlung Barma La	34.553	78.985
+Changlung Pangtung La	34.583	78.794
+Changlung Phu	34.369	78.896
+Charbagh Kangri	34.526	78.286
+Chenpushan	34.404	78.994
+Chhumed	34.464	78.274
+Chhushku Group	34.883	78.000
+Chigar	34.073	78.203
+Chorkongma	34.084	78.581
+Chota La	34.159	78.444
+Dada	34.369	78.772
+Darbuk	34.117	78.117
+Dehra Compass	34.927	78.693
+Dehra La	34.900	78.725
+Durbuk	34.094	78.123
+Durgu	34.102	78.122
+Galwan Kangri	34.784	78.417
+Gogra	34.362	78.877
+Gunle	34.136	78.687
+Harong	34.001	78.149
+Hekou	34.769	78.213
+Horlam La	34.087	78.222
+Hot Springs	34.299	78.948
+Jia Chakou	34.701	78.405
+Jialewan He	34.706	78.170
+Jianan outpost	34.550	78.630
+Jianan rear base	34.562	78.614
+Jiulongchong	34.718	78.316
+Jotak	34.016	78.147
+Ka-la-kun-lun Shan	34.000	78.000
+Kataklik	34.893	78.102
+Kataklik Kangri I	34.941	78.183
+Kataklik Kangri II	34.902	78.208
+Kiu La	34.047	78.656
+Kota Jilga post	34.504	78.842
+Kunchang Kangri	34.619	78.078
+Kunsang Group	34.485	78.051
+Ladakh Range	34.000	78.000
+Laga	34.089	78.128
+Lamzo La	34.049	78.483
+Lingthran Kangri	34.475	78.063
+Lungba Nakpo	34.060	78.444
+Lungkar	34.076	78.515
+Lungkyok	34.007	78.427
+Madh	34.418	78.846
+Mandaltang	34.702	78.147
+Marsimik La	34.093	78.618
+Marsimik La viewpoint	34.093	78.618
+Mongoose Point	34.019	78.282
+Muglib	34.036	78.268
+Mundro	34.610	78.187
+Nangoucha	34.688	78.436
+Nemgo	34.121	78.103
+Ningri	34.039	78.800
+Nyagzu	34.009	78.905
+Ororotse	34.288	78.431
+Ororotse Viewpoint	34.219	78.405
+Ororotze La	34.236	78.415
+Pamzal	34.240	78.763
+Pangtung	34.530	78.788
+Parta	34.174	78.082
+Phobrang	34.057	78.442
+Phokto Scheyok	34.531	78.008
+Pingtai	34.913	78.391
+Pt 6195	34.557	78.070
+Pumdu	34.173	78.637
+Punpun	34.070	78.140
+Qiangchenmo	34.243	78.643
+Qiangchenmo He	34.290	78.280
+Rada	34.389	78.952
+Rangwang Kangri	34.461	78.059
+Rele	34.155	78.024
+Rimdi	34.126	78.636
+Rongna Gongma	34.117	78.825
+Sachakou	34.835	78.891
+Sagtogpa Kangri	34.537	78.029
+Samzungling	34.680	78.743
+Serkungchan	34.022	78.083
+Shilung La	34.017	78.523
+Shoma	34.320	78.024
+Shukpa Kunzang	34.352	78.299
+Shulalung	34.095	78.797
+Shulung	34.192	78.037
+Shyok	34.178	78.140
+Silung Kongma Peak	34.282	78.973
+Silung Womai Peak	34.225	78.944
+Silungkang	34.153	78.929
+Skyang La	34.160	78.407
+Subdian	34.356	78.666
+Sultan Chhushku	34.972	78.002
+Tablang	34.035	78.428
+Tagar	34.024	78.150
+Tamah	34.032	78.669
+Tamat	34.141	78.906
+Tamatsa	34.161	78.246
+Tangtse	34.030	78.168
+Tangtse	34.069	78.053
+Taruk	34.015	78.137
+Thratsang	34.019	78.628
+Thratsang La	34.027	78.673
+Tondo	34.138	78.795
+Tsogtsalu	34.267	78.747
+Wenquan	34.428	78.921
+Wenquan Camp	34.408	78.919
+Xi'nan Xiagu	34.848	78.297
+Xiongzhai	34.679	78.461
+Yargulak	34.658	78.199
+Yol	34.118	78.107
+Yurgo	34.048	78.425

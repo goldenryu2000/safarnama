@@ -1,0 +1,124 @@
+Alam Shah	30.411	73.993
+Asafwala	30.380	73.959
+Bahram Sar	30.019	73.466
+Bahu Sarhu	30.135	73.816
+Bakain	30.166	73.976
+Bakain Wala	30.166	73.976
+Baku Shah	30.406	73.954
+Balanda Qaimke	30.327	73.892
+Bamba Rangranwala	30.007	73.486
+Bandiwala	30.308	73.997
+Bareka	30.222	73.992
+Bareka Khu	30.221	73.948
+Benke	30.360	73.872
+Bhaini Sulaimanki	30.358	73.874
+Bhangar Khera	30.005	73.990
+Bhangar Khera	30.167	73.990
+Bhanger Khera	30.003	73.989
+Chak Jagga	30.339	73.899
+Chak Pataka	30.333	73.897
+Chak Rohala	30.468	73.984
+Chananwala	30.352	73.954
+Charnu	30.361	73.875
+Chatteka	30.164	73.897
+Chuhriwala Chisti	30.347	73.936
+Dabbar	30.045	73.602
+Dabwali Sharqi	30.309	73.929
+Dalla	30.517	73.915
+Dangorian	30.070	73.748
+Daulatpura	30.024	73.738
+Dhab Ghumanwala	30.269	73.920
+Dhani Partap Singh	30.487	73.990
+Dhari Muhammad Hussaim	30.243	73.955
+Dona Qutab Saru	30.324	73.857
+Dona Sikandari	30.458	73.988
+Dulapur Kheri	30.093	73.877
+Dullapur Kheri	30.093	73.877
+Dulleke Bareke	30.221	73.992
+Fatuhi	30.057	73.863
+Fatuhi Labana	30.037	73.872
+Gharumi	30.373	73.945
+Gul Shah	30.418	73.980
+Hama Khera	30.090	73.817
+Hathari	30.508	73.974
+Hindu Malkot	30.145	73.915
+Hindumalkot	30.144	73.915
+Jajjal Musa	30.195	73.930
+Jajjal Sarhu	30.201	73.937
+Jammu	30.112	73.847
+Jandwala	30.041	73.997
+Jhambera	30.091	73.794
+KONI 5D	30.024	73.813
+Kabul Shah	30.393	73.971
+Kalian	30.001	73.863
+Kallar Khera	30.045	73.953
+Karni Khera	30.371	73.981
+Kerian	30.328	73.973
+Khairpur Madera	30.066	73.823
+Khairpur Maderan	30.066	73.821
+Khairpur Ranoka	30.093	73.837
+Khairpur Ranoke	30.093	73.837
+Khakhian	30.187	73.968
+Khakhiyan	30.187	73.968
+Khanwala	30.326	73.943
+Khat Labana	30.038	73.872
+Koil Khera	30.134	73.982
+Kotha	30.148	73.952
+Kutubdin urf Beriwala	30.383	73.927
+Lahura	30.152	73.871
+Lalu Gudar	30.534	73.983
+Mahatam Nagar	30.476	73.997
+Mandi Hazursingh	30.360	73.963
+Mathranagar	30.077	73.888
+Mathranger	30.076	73.887
+Maujgarh	30.063	73.987
+Muazzam	30.440	73.993
+Muhammad Pira	30.409	73.961
+Muhammad Usman	30.418	73.970
+Muhar Jamsher	30.481	73.940
+Muhar Khiwa	30.449	73.959
+Muhar Sona	30.443	73.950
+Mumbeke	30.388	73.956
+Munianwali	30.036	73.537
+Muradwala	30.282	73.971
+Muthianwali	30.359	73.946
+Nejeke	30.199	73.971
+Nur Mohammed	30.395	73.931
+Odian	30.350	73.994
+Orki	30.093	73.903
+Pacca Chishti	30.363	73.921
+Pakka	30.358	73.906
+Pakki	30.123	73.946
+Paniwala Mahla	30.004	73.965
+Panjawa	30.094	73.958
+Panniwala	30.005	73.965
+Panniwala	30.167	73.964
+Puran	30.535	73.970
+Qadar Baksh	30.400	73.947
+Qasimwala	30.141	73.841
+Rajende Mohar Ki Dhani	30.052	73.903
+Ram Singh Bhaini	30.488	73.998
+Rampura	30.314	73.892
+Rohela Tajeka	30.480	73.976
+Rohela Tejeka	30.526	73.954
+Rohiranwali	30.046	73.800
+Rohiranwali Rathan	30.024	73.813
+Rohiranwali Satharan	30.046	73.801
+Rupnagar	30.210	73.993
+Sabu Kay Mahaar	30.491	73.916
+Sadqi	30.366	73.885
+Sajawalpur	30.128	73.898
+Sammoonwala	30.295	73.904
+Sangatpura	30.027	73.704
+Sarianwala	30.272	73.938
+Shah Muhammad Bareka	30.203	73.963
+Shivpur	30.056	73.864
+Siwana	30.301	73.984
+Sujawalpur Dham	30.127	73.896
+Thakkar Ke Manga Hitar	30.409	73.888
+Thangni	30.386	73.985
+Thatha	30.327	73.870
+Tibbhu	30.321	73.897
+Tutwala	30.054	73.948
+Urang	30.239	73.934
+Usman Khera	30.022	73.912

@@ -1,0 +1,148 @@
+Ajgarhbura	23.967	82.317
+Amadand OCP	23.161	82.065
+Amra	23.437	82.405
+Anandpur	23.401	82.608
+Asandiah	23.820	82.834
+Babhandiha	23.001	82.674
+Bagroudih	23.667	82.417
+Baiha-tola	23.239	82.054
+Baikunthpur	23.265	82.560
+Balshiv	23.370	82.303
+Bangawan	23.193	82.127
+Barbaspur	23.075	82.598
+Bardar	23.058	82.355
+Barenda	23.613	82.224
+Bargaon	23.570	82.131
+Bartarai UG	23.137	82.065
+Baruar	23.605	82.616
+Beharpur	23.403	82.241
+Belia	23.232	82.077
+Beliya	23.231	82.076
+Bhaiswahi	23.848	82.076
+Bhaiswar	23.456	82.420
+Bhaiyathan	23.394	82.851
+Bhatgaon	23.360	82.997
+Bhawaniya Tola	23.265	82.097
+Bijuri	23.251	82.116
+Bijuri Colony	23.268	82.129
+Bishrampur	23.191	82.967
+Bodar	23.246	82.638
+Budhra Nadi	23.000	82.313
+Chachar	23.996	82.542
+Chakdand	23.429	82.440
+Chandha	23.561	82.389
+Chanwari	23.220	82.190
+Chataonda	23.768	82.126
+Chichgohna	23.000	82.034
+Chiraikund	23.900	82.817
+Chirimiri	23.192	82.353
+Chirmiri	23.191	82.353
+Chokan	23.120	82.045
+Colony Gate Sec C	23.196	82.140
+Darripara	23.000	82.989
+Deogarh	23.523	82.264
+Deosil	23.698	82.241
+Devgarh	23.523	82.264
+Dewadand	23.032	82.303
+Dola	23.221	82.133
+Duman Hill	23.194	82.384
+Dumar Kachhar	23.169	82.111
+Dumrahar	23.922	82.981
+Ghutra	23.347	82.263
+Govindpur	23.245	82.969
+Gurwani	23.999	82.305
+Jainagar	23.171	82.993
+Jhagrakhand	23.194	82.198
+Jhilmili	23.397	82.850
+Jhiria Mines	23.151	82.133
+KPDH Mines	23.245	82.149
+Kachhar	23.396	82.538
+Kachowar	23.471	82.320
+Kalua	23.250	82.800
+Kamarji	23.808	82.216
+Kapil Dhara Colony	23.259	82.131
+Karimati	23.233	82.217
+Karkota	23.950	82.660
+Katkona	23.218	82.042
+Katkona	23.357	82.675
+Kelhari	23.413	82.044
+Keshgawan	23.451	82.543
+Khadganva	23.102	82.384
+Khadgawan	23.105	82.350
+Khamraod	23.342	82.004
+Khohir	23.791	82.600
+Khond	23.741	82.815
+Khongapani	23.191	82.163
+Khopa	23.318	82.919
+Khormul	23.517	82.833
+Korea	23.238	82.391
+Kothi	23.339	82.056
+Kpdh W/B	23.245	82.148
+Kurja Tiraha	23.240	82.133
+Kushha	23.419	82.494
+Langha Tola	23.149	82.035
+Latma	23.379	82.578
+Lohari	23.025	82.051
+Lohsara	23.264	82.101
+Mada	23.899	82.502
+Mahan River	23.490	82.849
+Majgaon	23.937	82.055
+Majgaona	23.583	82.546
+Majhartola	23.394	82.586
+Majhauli	23.153	82.038
+Makrohar	23.902	82.649
+Malga Mines	23.152	82.150
+Manendragarh	23.217	82.204
+Mara	23.900	82.508
+Marwahi	23.004	82.057
+Melga Village	23.147	82.066
+Mero	23.134	82.262
+Morne River	23.823	82.780
+Nagar	23.267	82.450
+Nagar	23.313	82.454
+Nagpur	23.290	82.352
+Nai-Ledri	23.177	82.199
+Namna	23.000	82.899
+Nand Gaon	23.231	82.133
+Naogai	23.840	82.922
+Naura	23.277	82.862
+Neur River	23.852	82.211
+New Dola	23.220	82.134
+Nimnan	23.976	82.859
+Oudgi	23.478	82.804
+Paharbula	23.200	82.850
+Parasi	23.066	82.016
+Patna	23.304	82.669
+Payari	23.146	82.001
+Pipra	23.979	82.685
+Purani Ledri	23.176	82.175
+Raj Ngr Stadium Square	23.189	82.138
+Rajnagar	23.192	82.128
+Ram Ngr Check Post	23.218	82.145
+Ram Ngr Road W/B	23.190	82.139
+Ramanujnagar	23.148	82.719
+Ramgarh	23.669	82.422
+Ramkola	23.650	82.989
+SBI Bank (Sub Area)	23.183	82.161
+Saoltikra	23.183	82.950
+Sarigurh	23.988	82.119
+Sarma	23.277	82.906
+Satipara	23.190	82.608
+Seam A KPDH	23.247	82.144
+Semaria	23.718	82.560
+Shakta Village	23.274	82.099
+Shivnandanpur	23.190	82.953
+Shivpur Charcha	23.329	82.528
+Singraul	23.866	82.274
+Sirinagar	23.155	82.725
+Sirsi	23.351	82.854
+Sonhat	23.480	82.517
+Sukhad Nadi	23.000	82.229
+Surajpur	23.213	82.867
+Surta	23.070	82.770
+Tamki	23.627	82.837
+Tanjara	23.466	82.602
+Tarpathar	23.846	82.736
+Thagaon	23.122	82.410
+Thilgaon	23.348	82.981
+Timki Tola	23.147	82.055

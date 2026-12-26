@@ -1,3 +1,4 @@
+import { PLACES_HI, STATES_HI } from './hindi.js';
 import { fold, km } from './util.js';
 
 let states = [], places = [], shapes = [];
@@ -5,8 +6,8 @@ let states = [], places = [], shapes = [];
 export async function loadPlaces(stateFeatures) {
   const d = await (await fetch('data/places.json')).json();
   states = d.states;
-  places = d.places.map(([name, s, lat, lng, kind, pop, alias], i) => ({
-    name, state: states[s], lat, lng, kind, pop, key: fold(name), alias: fold(alias), rank: i,
+  places = d.places.map(([name, s, lat, lng, kind, pop, alias, hi], i) => ({
+    name, state: states[s], lat, lng, kind, pop, key: fold(name), alias: fold(alias), rank: i, hi,
   }));
   shapes = stateFeatures;
 }
@@ -121,6 +122,39 @@ export async function searchPlaces(query, show, signal, limit = 8) {
   if (signal.aborted) return;
   const more = await villages(q);
   if (!signal.aborted) show(rank([...all, ...more], limit), true);
+}
+
+/** The upper line of a station board: the place in Hindi, or failing that its state. */
+export function inHindi(name, state, lat, lng) {
+  return PLACES_HI[name] ?? places.find((p) => p.hi && p.name === name && km(p.lat, p.lng, lat, lng) < 15)?.hi ?? STATES_HI[state] ?? '';
+}
+
+// Villages again, by position: one file per degree, "Name<tab>lat<tab>lng".
+const squares = new Map();
+function square(a, b) {
+  const id = `${a}_${b}`;
+  if (!squares.has(id)) squares.set(id, fetch(`data/near/${id}.txt`).then((r) => (r.ok ? r.text() : '')).then((t) => t.split('\n').filter(Boolean).map((l) => {
+    const [name, lat, lng] = l.split('\t');
+    return { name, lat: +lat, lng: +lng };
+  })).catch(() => { squares.delete(id); return []; }));
+  return squares.get(id);
+}
+
+/** The place a photo was taken: a sight, a village or a town. Null outside India. */
+export async function nameAt(lat, lng) {
+  const d = describe(lat, lng);
+  if (!d) return null;
+  const sight = places.filter((p) => p.kind === 2).map((p) => [km(lat, lng, p.lat, p.lng), p.name]).sort((a, b) => a[0] - b[0])[0];
+  if (sight?.[0] < 1.5) return { ...d, name: sight[1] };
+  // In a town, the town's name says more than the ward's.
+  const town = places.filter((p) => p.pop > 20000 && Math.abs(p.lat - lat) < 0.2 && Math.abs(p.lng - lng) < 0.2)
+    .map((p) => [km(lat, lng, p.lat, p.lng) / (p.pop > 1e6 ? 12 : p.pop > 1e5 ? 5 : 2), p.name]).sort((a, b) => a[0] - b[0])[0];
+  if (town?.[0] < 1) return { ...d, name: town[1] };
+  const ids = new Set([-0.03, 0.03].flatMap((a) => [-0.03, 0.03].map((b) => `${Math.floor(lat + a)},${Math.floor(lng + b)}`)));
+  const list = (await Promise.all([...ids].map((s) => square(...s.split(','))))).flat();
+  let name, best = 3;
+  for (const v of list) if (Math.abs(v.lat - lat) < 0.03 && Math.abs(v.lng - lng) < 0.035) { const far = km(lat, lng, v.lat, v.lng); if (far < best) { best = far; name = v.name; } }
+  return name ? { ...d, name } : d;
 }
 
 export const famousPlaces = () => places.filter((p) => p.kind === 2);

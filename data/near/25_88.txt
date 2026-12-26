@@ -1,0 +1,144 @@
+Adina	25.131	88.151
+Agradigun	25.179	88.704
+Aiho	25.260	88.128
+Aminhat	25.276	88.112
+Atgama	25.036	88.005
+Badimpur	25.267	88.494
+Bagbari	25.014	88.117
+Bagduma	25.364	88.136
+Bahadol	25.271	88.143
+Balurghat	25.223	88.778
+Bamangola	25.169	88.340
+Bamangola	25.183	88.267
+Bansihari	25.390	88.394
+Bansipur	25.367	88.830
+Bara Kundana (H)	25.310	88.234
+Beldangi (H)	25.299	88.243
+Bhaturia	25.830	88.214
+Bhikanpur	25.742	88.023
+Bhupalpur	25.537	88.155
+Bijapur	25.083	88.400
+Binail	25.371	88.889
+Bindola	25.771	88.183
+Botolbari	25.718	88.022
+Chak-Bansi	25.362	88.843
+Chakla	25.114	88.017
+Chakram	25.195	88.806
+Chanchal	25.393	88.008
+Chandmoua	25.357	88.850
+Chhatail	25.700	88.469
+Chhayghara (H)	25.326	88.208
+Chhiramati	25.286	88.183
+Chhoto Bahadol	25.260	88.139
+Churaman	25.430	88.106
+Dakshin Maheshpur	25.297	88.139
+Dangarhat	25.452	88.767
+Dangbiral	25.323	88.878
+Daudpur	25.307	88.540
+Daulatpur	25.331	88.327
+Deotala	25.282	88.292
+Dhamoirhat	25.156	88.833
+Dharampur	25.275	88.126
+Dharmapur	25.563	88.536
+Dighir Par	25.337	88.886
+Dikul	25.503	88.497
+Dumuria	25.908	88.085
+Durgapur	25.206	88.925
+Durgapur	25.529	88.151
+Eklakhi	25.170	88.101
+Eluari	25.506	88.850
+Futtehpoor	25.564	88.340
+Gajol	25.213	88.194
+Gamar Nadi	25.350	88.117
+Gangarampur	25.407	88.516
+Garail	25.209	88.199
+Gazole	25.216	88.193
+Gedura	25.953	88.137
+Goalpara	25.310	88.088
+Goamdighi	25.913	88.080
+Golhat	25.297	88.129
+Gopalganj	25.423	88.738
+Habibpur	25.011	88.300
+Hajipur	25.827	88.287
+Harigram	25.311	88.866
+Haripur	25.831	88.130
+Harirampur	25.377	88.266
+Hemtabad	25.680	88.217
+Hossenpur	25.236	88.794
+Itahar	25.454	88.175
+Jadapur	25.080	88.146
+Jagadal	25.290	88.138
+Jayahat	25.285	88.119
+Jinnatpur	25.930	88.046
+Kadarganj	25.911	88.076
+Kalindri River	25.041	88.132
+Kaliyaganj	25.637	88.328
+Kalugoan	25.922	88.035
+Kamalpur	25.503	88.679
+Kamdebpur	25.430	88.731
+Karanpura	25.497	88.413
+Kardaha	25.295	88.484
+Karmalpur	25.322	88.865
+Katatair	25.451	88.525
+Katla	25.329	88.971
+Kazihal	25.438	88.861
+Khanta	25.850	88.046
+Kharba	25.425	88.090
+Khedra	25.303	88.174
+Khorna (H)	25.309	88.248
+Kochpara (H)	25.321	88.216
+Kokil	25.337	88.318
+Krishnapur	25.363	88.361
+Kulik Bird Sanctuary	25.636	88.122
+Kulik River	25.550	88.050
+Kumardangi	25.538	88.184
+Kumargan	25.213	88.063
+Kumarganj	25.425	88.732
+Kusba Korodho	25.296	88.488
+Kusbah	25.301	88.572
+Kushmandi	25.526	88.368
+Kusumtara	25.501	88.737
+Lachan	25.748	88.304
+Lashkarhat	25.217	88.583
+Maghiapara	25.304	88.138
+Mahanagar	25.250	88.251
+Mahananda River	25.042	88.134
+Malatipur	25.329	88.021
+Malda	25.006	88.140
+Mathurapur	25.550	88.033
+Mobarakpur	25.004	88.027
+Mulahat (H)	25.300	88.264
+Nagar River	25.550	88.033
+Nahanipur	25.304	88.145
+Old Malda	25.042	88.136
+Panchadebati	25.304	88.127
+Pandua	25.133	88.150
+Patiraj	25.472	88.254
+Patiram	25.333	88.764
+Pauram	25.333	88.750
+Porsha	25.025	88.455
+Pouti	25.920	88.080
+Pukhuria	25.141	88.016
+Punatti	25.544	88.795
+Pundari	25.350	88.293
+Purba Mohanpur	25.786	88.031
+Raiganj	25.627	88.132
+Rampur	25.346	88.632
+Rasakhowa	25.848	88.039
+Ruins of Pandua	25.133	88.150
+Samalpur	25.203	88.052
+Samjhia	25.518	88.762
+Samsi	25.278	88.009
+Sarishatuli	25.282	88.135
+Sengaon	25.785	88.306
+Shahargram	25.671	88.482
+Shankarpur	25.540	88.749
+Shasan	25.269	88.134
+Simuldanga (H)	25.307	88.260
+Stalkuri	25.342	88.162
+Suhati	25.012	88.464
+Sukdebpur	25.455	88.509
+Tapan	25.308	88.571
+Tiabari (H)	25.298	88.256
+Tilan Muslimpara	25.933	88.082
+Zamin Nischinta	25.300	88.632

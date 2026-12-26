@@ -1,0 +1,934 @@
+Abada	19.137	84.004
+Abhayapur	19.099	84.526
+Adaba	19.487	84.164
+Adipanka	19.763	84.159
+Akkururu	19.004	84.599
+Aladipur	19.138	84.781
+Alarigan	19.475	84.961
+Alipur	19.283	84.898
+Alipur	19.490	84.798
+Ambagada	19.334	84.756
+Ambapua	19.317	84.847
+Ambapua	19.607	84.730
+Ambapur	19.251	84.796
+Ambatikhambaram	19.012	84.431
+Ammasahebpentha	19.141	84.698
+Amrutulu	19.722	84.393
+Ananga Krupamayapur	19.211	84.491
+Anchuli	19.502	84.900
+Andanda	19.024	84.375
+Angu	19.467	84.923
+Ankushpur	19.364	84.757
+Antarba	19.379	84.176
+Antarbatia	19.293	84.889
+Antirigan	19.492	84.805
+Antoi	19.328	84.727
+Arakabhadra	19.104	84.615
+Arakhapur	19.584	84.880
+Arakhpur	19.579	84.893
+Arjunapuram	19.034	84.577
+Arjyapalli Marine	19.317	84.974
+Arkhapadu	19.028	84.517
+Aruapalli	19.277	84.844
+Aryapalli	19.314	84.971
+Asaragudi	19.350	84.021
+Asika	19.606	84.672
+Asurabandh	19.797	84.365
+Athagada Mountain Range	19.595	84.834
+Athagada Patna	19.604	84.816
+Avadbalaram Puram	19.064	84.662
+Ayyavaripeta	19.082	84.667
+BLN Pur	19.217	84.552
+Baauribagada	19.585	84.836
+Babanasahi	19.026	84.412
+Babanpur	19.626	84.685
+Bada Kelajhari	19.226	84.494
+Bada Ramachandrapur	19.496	84.984
+BadaMadhaPur Hill	19.459	84.952
+Badaagula	19.588	84.790
+Badaakhapalli	19.602	84.900
+Badabaragaon	19.540	84.916
+Badadumula	19.302	84.589
+Badagada	19.557	84.599
+Badagam	19.202	84.574
+Badagarh	19.645	84.408
+Badagumula	19.329	84.835
+Badakhandi	19.422	84.736
+Badakharida	19.550	84.836
+Badakodanda	19.937	84.551
+Badamadhapur	19.455	84.959
+Badamahuri	19.605	84.866
+Badapada	19.054	84.092
+Badapalanka	19.176	84.630
+Badapalli	19.475	84.972
+Badapur	19.304	84.884
+Badaputi	19.303	84.941
+Badasolia	19.272	84.666
+Baghajhari	19.362	84.719
+Baghala	19.455	84.928
+Baghalati	19.257	84.745
+Bahadur Pentho	19.168	84.766
+Bahalapalli	19.606	84.886
+Bahuda River	19.068	84.744
+Bahulagam	19.435	84.951
+Baibali	19.969	84.402
+Baidipada	19.666	84.897
+Baidyanala Sasan	19.246	84.511
+Baiganabadi	19.382	84.712
+Bairadlaputtuga	19.034	84.715
+Bairedlaputtuga	19.034	84.718
+Bajipalli	19.360	84.618
+Bajupinda	19.787	84.238
+Baksipalli	19.564	84.882
+Balajipalli	19.370	84.857
+Balakrishna Puram	19.138	84.678
+Balakrishnapur	19.360	84.964
+Balakrushnapur	19.464	84.819
+Balakrushnapur	19.572	84.859
+Balarampalli	19.419	84.728
+Balarampur	19.238	84.483
+Balasingapalli	19.466	84.984
+Balia	19.495	84.952
+Baliagada	19.229	84.652
+Baliarsinghipalli	19.164	84.610
+Balibagad	19.365	84.952
+Balipada	19.380	84.695
+Balipadar	19.234	84.584
+Ballipada	19.381	84.696
+Ballipadar	19.737	84.708
+Bampada	19.394	84.086
+Banabulapalli	19.349	84.926
+Banae	19.560	84.808
+Banamali	19.226	84.457
+Bananai	19.556	84.824
+Banapur	19.022	84.452
+Bandagudi	19.336	84.010
+Bandhaguda	19.330	84.716
+Bandhaguda	19.567	84.584
+Banjamari	19.233	84.672
+Bankiapali	19.399	84.827
+Bannuputtuga	19.004	84.672
+Banthapalli	19.314	84.719
+Barada	19.146	84.650
+Baragan	19.603	84.682
+Baranga	19.443	84.966
+Baranga Hill	19.444	84.963
+Barapalli	19.306	84.714
+Barapalli	19.394	84.818
+Barapalli H	19.388	84.823
+Barhagarh	19.645	84.408
+Barhaputu	19.497	84.835
+Barkhali	19.126	84.637
+Basanaputi	19.287	84.916
+Basudebpur	19.355	84.629
+Batapalli	19.214	84.623
+Bayali	19.189	84.775
+Belagam	19.021	84.623
+Belaguntha	19.882	84.638
+Belakudi	19.212	84.794
+Belapanthi	19.246	84.515
+Bellaguntha	19.881	84.638
+Bellapada	19.316	84.698
+Bellupada	19.029	84.566
+Bendalia	19.287	84.761
+Benigauri	19.457	84.995
+Benipuru	19.552	84.887
+Bennugam	19.154	84.682
+Bennuganipeta	19.131	84.666
+Beruanbadi	19.642	84.897
+Besavakotturu	19.031	84.610
+Betaljhari	19.257	84.667
+Bhabandha	19.420	84.866
+Bhagabanpur	19.343	84.731
+Bhagirathpur	19.430	84.963
+Bhaguva Nadi	19.528	84.758
+Bhairipuram	19.050	84.552
+Bhairipuram	19.050	84.684
+Bhaliagada	19.192	84.726
+Bhaliapanka	19.414	84.152
+Bhanjanagar	19.925	84.581
+Bhatakumarada	19.439	84.874
+Bhatakusumapur	19.480	84.877
+Bhetasingi	19.534	84.745
+Bhikaripalli	19.375	84.936
+Bhimapalli (Gouda gaon)	19.562	84.872
+Bhinnala Kotturu	19.019	84.587
+Bhirlangi	19.100	84.628
+Bhismagiri	19.383	84.467
+Bholasingi	19.193	84.587
+Bhramarapur	19.187	84.457
+Bhramarpur	19.188	84.456
+Bhuanbhuin	19.483	84.976
+Bhuduki	19.407	84.634
+Bhurjapadu	19.057	84.727
+Bhusandapala	19.945	84.649
+Bhutasarasingi	19.538	84.861
+Bhutasarsing range	19.541	84.866
+Bhuvanapuram	19.015	84.547
+Bijaya Balunkeswarpur	19.542	84.910
+Bijayalaxmi Narayanpur	19.236	84.468
+Bikashpur	19.303	84.692
+Bikrampur	19.271	84.878
+Binnala	19.026	84.581
+Bipulingi	19.402	84.969
+Bira Krishna Chandrapur	19.376	84.803
+Biramekhapur	19.206	84.519
+Birapitambarpursasan	19.283	84.541
+Birikota	19.478	84.097
+Biripur	19.434	84.948
+Bishamagiri	19.385	84.472
+Biswanathpur	19.160	84.773
+Boddavada	19.131	84.604
+Boirani	19.587	84.751
+Borigam	19.358	84.806
+Boripada	19.173	84.681
+Borraputugu	19.034	84.692
+Boulajholi	19.401	84.716
+Bounsiapalli	19.361	84.675
+Boxipalli	19.250	84.884
+Brahamanipalli	19.368	84.936
+Brahmana Nuapada	19.235	84.511
+Brahmanigan	19.651	84.073
+Brahmanigaon	19.656	84.071
+Brahmapalli	19.287	84.821
+Brahmapur	19.310	84.797
+Braja Nagar	19.318	84.809
+Budagurha	19.839	84.227
+Buddepupeta	19.123	84.665
+Budhalundi	19.346	84.718
+Budhamb	19.622	84.862
+Budhamba	19.622	84.863
+Budheisuni	19.710	84.811
+Buduli	19.989	84.562
+Buguda	19.813	84.790
+Burasahi	19.022	84.432
+Buribadha	19.355	84.716
+Buripadara	19.201	84.511
+Burukudi	19.267	84.812
+Burupada	19.023	84.533
+Burupada	19.111	84.539
+Burupada	19.493	84.715
+Chadheigan	19.071	84.505
+Chadhiya Palli	19.518	84.910
+Chaitanyaprasad	19.261	84.531
+Chamakhandi	19.338	84.931
+Chanchadakhola	19.045	84.486
+Chanchadapalli	19.308	84.722
+Chandanabada	19.144	84.787
+Chandapada	19.238	84.517
+Chandapur	19.241	84.516
+Chandapur	19.244	84.751
+Chandipadar A	19.400	84.844
+Chandiput	19.374	84.300
+Chandragiri	19.307	84.286
+Chandrapada	19.330	84.950
+Chandru Putuga	19.006	84.620
+Chasa	19.326	84.950
+Chatamundali	19.521	84.853
+Chemeri	19.954	84.969
+Chepala Kapasukudi	19.022	84.722
+Cheramaria	19.563	84.693
+Chhatrapur	19.356	84.981
+Chheligada	19.194	84.244
+Chikalakhandi	19.381	84.984
+Chikarada	19.227	84.772
+Chikiti	19.201	84.615
+Chikiti Balarama Puram	19.068	84.661
+Chiladi	19.177	84.595
+Chingudi Ghai	19.583	84.924
+Chinna Burjapadu	19.060	84.723
+Chinna Khojiria	19.003	84.619
+Chinnapoleru	19.065	84.581
+Chirikipada Syasan	19.758	84.841
+Choudhuritikarapada	19.199	84.476
+Chudialanji	19.115	84.584
+Daha	19.958	84.499
+Dakhinapur	19.346	84.749
+Dalapalanka	19.173	84.619
+Dalasharakhandi	19.490	84.925
+Damadua	19.556	84.162
+Damodarapalli	19.462	84.889
+Damodarpalli	19.072	84.495
+Danai Berhampur	19.388	84.929
+Danapur	19.167	84.695
+Daringbadi	19.908	84.124
+Daringbarhi	19.907	84.124
+Darubhadra	19.425	84.795
+Dasapur	19.243	84.795
+Dasariputtuga	19.039	84.634
+Daseipur	19.456	84.427
+Dasiamaripalli	19.543	84.850
+Dasingabarhi	19.819	84.068
+Dasingbadi	19.813	84.078
+Dauni	19.214	84.476
+Dayanidhi Pentho	19.148	84.774
+Dayanidhipur	19.487	84.834
+Dayapalli	19.387	84.793
+Degam	19.626	84.875
+Dekhali	19.290	84.549
+Dengadi	19.464	84.635
+Dengapadar	19.378	84.682
+Deppuru	19.143	84.680
+Deuliapada	19.241	84.518
+Devara	19.241	84.523
+Devipur	19.247	84.496
+Dhanaghar	19.191	84.620
+Dhanai	19.539	84.748
+Dhanarasi Sasan	19.226	84.521
+Dharakot	19.642	84.580
+Dharakota	19.641	84.578
+Dharma Nagar	19.310	84.784
+Dharmapuram	19.067	84.680
+Dhepa Nuapada	19.180	84.800
+Dhepagam	19.224	84.594
+Dhepapentha	19.196	84.468
+Dhepasai	19.017	84.513
+Dhobapalli	19.586	84.915
+Dhobarhi	19.458	84.841
+Dhubapalli	19.224	84.867
+Dibyasingapur	19.425	84.957
+Digapada	19.609	84.933
+Digapahandi	19.373	84.572
+Digaparha	19.487	84.826
+Digi	19.979	84.236
+Dolagovindapuram	19.043	84.560
+Dolamadili	19.144	84.669
+Donkuru	19.058	84.745
+Duarabagada	19.607	84.858
+Dumudumi	19.226	84.796
+Dura	19.302	84.850
+Edupuram	19.067	84.703
+Ekasingi	19.161	84.799
+Erendra	19.188	84.706
+Gada Govindapur	19.212	84.551
+Gadapur	19.694	84.040
+Gadarapalli	19.402	84.784
+GadhelePalli	19.386	84.987
+Gajapati Square	19.315	84.786
+Gangadeuri	19.477	84.836
+Gangadharapuram	19.066	84.572
+Gangapur	19.431	84.989
+Gangapur	19.782	84.609
+Garampeta	19.205	84.844
+Gaudagoth	19.623	84.301
+Gauduni	19.015	84.436
+Gazalbarhi	19.847	84.283
+Ghadaghadapalli	19.351	84.942
+Ghati Mukundapuram	19.051	84.543
+Ghati Mukundhapuram Colony	19.054	84.543
+Girisola	19.163	84.711
+Giriya Narayanapur	19.489	84.785
+Goba	19.452	84.964
+Goba	19.484	84.949
+Gobindachandrapur	19.185	84.627
+Gobindapur	19.154	84.756
+Gobindapur	19.491	84.909
+Gobindapur	19.497	84.817
+Gokarnapur	19.370	84.617
+Gola Shasan	19.469	84.899
+Golabandha	19.257	84.871
+Golantara	19.220	84.750
+Golantra	19.219	84.749
+Golia	19.776	84.822
+Golla Belagam	19.017	84.622
+Golla Karapadu	19.036	84.652
+Gollaputtuga	19.016	84.618
+Gondyalaputtugu	19.017	84.689
+Gopalpur	19.260	84.905
+Gopalpur Sea Beach	19.256	84.908
+Gopiapalli	19.456	84.904
+Gopinathapur	19.453	84.895
+Gopinathpur	19.167	84.685
+Gorhaharh	19.500	84.778
+Gorlapadu	19.045	84.620
+Gotha	19.595	84.046
+Gothagam	19.479	84.700
+Goudabagada	19.584	84.838
+Goudagam	19.221	84.480
+Gounju	19.273	84.837
+Goutami	19.407	84.645
+Govindanagar	19.208	84.739
+Govindapur	19.517	84.337
+Govindpur	19.345	84.900
+Gudiali	19.566	84.780
+Gudiapalli	19.617	84.849
+Gudipadar	19.068	84.641
+Guluba	19.417	84.091
+Gundam	19.011	84.564
+Gunthabandha	19.338	84.751
+Gunupur	19.213	84.802
+Gurunthi	19.368	84.835
+Haladiapadar	19.117	84.553
+Haldiapadar	19.277	84.778
+Handighara	19.497	84.909
+Hansapur	19.427	84.998
+Hantosha	19.456	84.850
+Hantulu	19.204	84.813
+Haradanga	19.172	84.777
+Haripur	19.176	84.734
+Haripur	19.266	84.912
+Haripuram	19.115	84.631
+Hatiota	19.684	84.776
+Hatipada	19.241	84.861
+Hindula	19.483	84.931
+Hinjalapalli	19.237	84.784
+Hinjilicut	19.486	84.744
+Hinjiligam	19.172	84.675
+Hitapanga	19.301	84.015
+Hugulapata	19.382	84.847
+IISER Beach	19.197	84.844
+Ichchapuram	19.113	84.689
+Indrakhi	19.198	84.812
+Injigiri	19.051	84.674
+Innispeta	19.071	84.666
+Jadupur	19.229	84.595
+Jagadalpur	19.343	84.787
+Jagamohanpur	19.185	84.647
+Jaganathapur	19.187	84.714
+Jagannath Prasad	19.968	84.776
+Jagannatha Puram	19.094	84.659
+Jagannathaprasad	19.969	84.779
+Jagannathapur	19.180	84.657
+Jagannathapur	19.239	84.501
+Jagannathpur	19.322	84.871
+Jagannathpur Sasan (badakharida)	19.553	84.836
+Jagapur	19.165	84.728
+Jagilipadar	19.640	84.891
+Jakara	19.258	84.530
+Jamedaruputtugu	19.045	84.626
+Jamuni	19.491	84.832
+Janagam	19.034	84.529
+Janaki Manipur	19.168	84.602
+Janibilli	19.665	84.563
+Jarada	19.549	84.803
+Jaradagada	19.077	84.501
+Jararha	19.077	84.503
+Jarau	19.543	84.370
+Jarhapuri Rs	19.027	84.614
+Jaugada	19.523	84.831
+Jayantipur	19.088	84.612
+Jayapur	19.085	84.635
+Jhadabhumi	19.916	84.720
+Jhadankuli	19.346	84.835
+Jhadupudi	19.016	84.614
+Jharapalli	19.210	84.710
+Jharapokhari	19.388	84.964
+Jharipadar	19.315	84.598
+Jhatipadar	19.158	84.741
+Jilluba	19.819	84.653
+Jillunda	19.018	84.555
+Jiniguda	19.332	84.711
+Jinikipadar	19.218	84.739
+Jogiapalli	19.350	84.820
+Jugudi	19.236	84.722
+KUMUTI TRIBE VILLAGE	19.427	84.487
+Kabisuryanagar	19.587	84.751
+Kadipanga New	19.935	84.004
+Kainchapur	19.494	84.996
+Kaitha	19.127	84.755
+Kaithada	19.544	84.882
+Kaithapalli	19.219	84.792
+Kalabada	19.160	84.603
+Kalasandhapur	19.601	84.668
+Kalia Bali	19.344	84.943
+Kaliipalli	19.296	84.921
+Kalimeghi	19.644	84.891
+Kalingadola	19.228	84.552
+Kalingi	19.724	84.029
+Kaluabarhi	19.499	84.974
+Kamakulamanipur	19.151	84.628
+Kamalapur	19.252	84.862
+Kamapalli	19.390	84.954
+Kamuda	19.293	84.742
+Kanamana	19.323	84.960
+Kanchuru	19.421	84.772
+Kandhagobindapur	19.071	84.485
+Kandhalugurumundi	19.329	84.005
+Kanheputia	19.266	84.717
+Kanisi	19.243	84.767
+Kankia	19.236	84.700
+Kannaputuugu	19.025	84.653
+Kantiapalli	19.490	84.981
+Kapasukudi	19.023	84.718
+Kapukapaskuddi	19.027	84.712
+Karachuli	19.897	84.888
+Karadagada	19.936	84.281
+Karanda Palli	19.555	84.900
+Karangabelabania	19.583	84.860
+Karantola	19.394	84.874
+Karapada	19.282	84.564
+Karapadu	19.054	84.631
+Karapalli	19.284	84.880
+Karapalli	19.361	84.915
+Karasingi	19.941	84.911
+Karatali	19.405	84.959
+Kartapalli	19.001	84.578
+Karumaha Daringbadi	19.855	84.093
+Kasapalli	19.488	84.859
+Kasmiri Sasan	19.172	84.614
+Katingia	19.690	84.190
+Katuru	19.131	84.785
+Katuru	19.409	84.964
+Kavisuryanagar	19.581	84.760
+Kaviti	19.012	84.690
+Kedaripuram	19.155	84.689
+Keluapalli	19.213	84.817
+Kesapuram	19.025	84.543
+Kesapuram	19.062	84.712
+Kesaripadu	19.016	84.585
+Keshapur	19.498	84.882
+Khadabhaga	19.568	84.679
+Khairanati	19.963	84.896
+Khairapalli	19.606	84.881
+Khairapanka	19.259	84.530
+Khajuria	19.186	84.603
+Khajuria	19.283	84.808
+Khajuripada	19.064	84.089
+Khajuru	19.038	84.619
+Khallingi	19.446	84.650
+Khandalbandha	19.227	84.655
+Khardar	19.161	84.623
+Khariaguda	19.179	84.463
+Kharirha	19.499	84.763
+Khasada Waterfall	19.256	84.233
+Khatiya Ramchandrapur	19.466	84.981
+Khuntapalli	19.171	84.754
+Khurigam	19.451	84.937
+Kirtipur	19.220	84.836
+Kishore Ch Pur	19.217	84.717
+Kodala	19.624	84.938
+Kodarapalli	19.266	84.861
+Koilikote	19.236	84.686
+Koinphulia	19.046	84.478
+Kojjiria	19.064	84.641
+Kolasingi	19.521	84.863
+Kolathia	19.210	84.582
+Kolathigam	19.244	84.808
+Koligam	19.123	84.615
+Kolihala	19.214	84.553
+Kolluru	19.009	84.572
+Komalalayaputtugu	19.060	84.663
+Kommuputtuga	19.037	84.720
+Konaka	19.018	84.509
+Kondiputtugu	19.023	84.644
+Konkarada	19.464	84.663
+Korakhali	19.237	84.612
+Korraiputtuga	19.033	84.641
+Kotari	19.068	84.695
+Kotha Sasanam	19.094	84.623
+Kotinada	19.389	84.668
+Kotta Khojiria	19.060	84.647
+Kottaputtuga	19.023	84.649
+Kotturu	19.009	84.685
+Krupasindhupur	19.360	84.779
+Krushna Chandra Nagaradiha	19.369	84.881
+Krushna Nagar	19.178	84.693
+Krushnapur	19.219	84.572
+Kujjuputtuga	19.035	84.635
+Kukkudakhandi	19.394	84.755
+Kukudakhandi	19.392	84.754
+Kullada	19.969	84.633
+Kumar Pur	19.278	84.757
+Kumarbegpalli	19.364	84.997
+Kumbarinowgam	19.037	84.534
+Kumbhajhari	19.353	84.702
+Kumpapada	19.942	84.904
+Kushapur	19.458	84.928
+Kusumala	19.010	84.434
+Kusumi	19.266	84.738
+Kutlingi	19.140	84.630
+Lakshmipuram	19.129	84.670
+Lalmenta LN Pur	19.221	84.514
+Lalsingi	19.947	84.571
+Landabaunsa	19.391	84.941
+Landariputtuga	19.018	84.646
+Landariputtugu	19.006	84.634
+Langaladei	19.318	84.742
+Lanjia	19.354	84.742
+Lathi	19.302	84.758
+Lathipada	19.784	84.518
+Laubadi	19.192	84.664
+Laxmipur	19.353	84.886
+Liakhai	19.216	84.580
+Limikudia	19.174	84.687
+Lobersing (Phuntsokling Tibetan settlement)	19.258	84.270
+Lochapada	19.320	84.706
+Lochapada	19.331	84.805
+Loddaputti	19.086	84.667
+Lohajhara	19.350	84.868
+Lokanathapur	19.407	84.957
+Luhagudi	19.464	84.357
+Maa Gayatri Temple	19.481	84.747
+Madan Mohan Pur	19.266	84.769
+Madarangapalli	19.713	84.799
+Madhabandha	19.159	84.651
+Mahanadapur	19.434	84.942
+Mahanadi River	19.596	84.677
+Mahendragada	19.239	84.271
+Mahughara	19.376	84.734
+Mahulapalli	19.387	84.809
+Maisanapur	19.173	84.590
+Majhidiha	19.403	84.881
+Majhigam	19.233	84.793
+Makundapur	19.609	84.675
+Malasapadar	19.882	84.567
+Mandapalli	19.127	84.672
+Mandarada	19.142	84.436
+Mandarajpur	19.183	84.796
+Mandiapalli	19.314	84.875
+Manjatidiha	19.182	84.476
+Mankada Dean waterfall	19.194	84.347
+Mansorkote	19.294	84.905
+Manthapalli	19.389	84.834
+Mantridi	19.191	84.769
+Mardakot	19.651	84.975
+Mardarajpur	19.104	84.531
+Markandi	19.188	84.829
+Marthapalli	19.387	84.842
+Masakhapuram	19.095	84.654
+Masiakhala	19.369	84.783
+Matham Saripalli	19.001	84.568
+Mathura	19.660	84.830
+Matikhala	19.314	84.948
+Maundapur	19.217	84.595
+Mayapatana	19.337	84.948
+Medinipur	19.258	84.713
+Mendhakhai Peak	19.483	84.741
+Mentapur	19.892	84.698
+Merikot	19.714	84.285
+Midhubandha Waterfall	19.804	84.071
+Mishrapalli	19.270	84.838
+Mohana	19.442	84.263
+Mohanapalli	19.559	84.790
+Mohuda	19.297	84.741
+Monohara	19.271	84.762
+Muchchindra	19.159	84.677
+Muktamalachampatipur	19.614	84.862
+Muktapur	19.181	84.620
+Mukundapur	19.179	84.456
+Mukundapur	19.609	84.675
+Mundala	19.036	84.544
+Mundamarai	19.639	84.601
+Mundapotta	19.257	84.526
+Munibhadra	19.131	84.672
+Munisipentha	19.431	84.997
+Mutyalapeta	19.027	84.705
+Naghariadandi Malatentuliagada	19.590	84.884
+Nailaputtugu	19.055	84.709
+Nakamudia	19.204	84.653
+Nalabanta	19.580	84.668
+Nalaghat	19.475	84.063
+Nalihada	19.400	84.679
+Nandanapalli	19.464	84.992
+Nandapandapalli	19.422	84.970
+Nandika	19.477	84.814
+Narasingapur	19.363	84.923
+Narasinghapur	19.487	84.895
+Narayanabatti	19.019	84.560
+Narayanpur	19.056	84.489
+Narayanpur	19.273	84.896
+Narendrapur	19.334	84.869
+Narsinghapur	19.283	84.724
+Nauli	19.356	84.906
+Naupadapenth	19.237	84.514
+Nelavanka	19.039	84.723
+New Aryapalli	19.321	84.969
+New Nagaradiha	19.365	84.877
+Niladripur	19.274	84.845
+Nimakhandi	19.341	84.796
+Nimakhandipenta	19.367	84.467
+Nimmakhandipenth	19.354	84.472
+Nua Hathigurha	19.937	84.489
+Nuagad	19.100	84.048
+Nuagam	19.617	84.687
+Nuagaon	19.219	84.654
+Nuagaon	19.238	84.691
+Nuagaon	19.520	84.824
+Nuapada	19.358	84.685
+Nuapalli	19.372	84.944
+Nuapalli	19.449	84.965
+Nuapalli	19.463	84.885
+Nuapalli	19.499	84.993
+Nuapalli	19.854	84.927
+Nuralrevu	19.112	84.776
+Nutanaramasabagada	19.582	84.831
+Olapur	19.176	84.640
+Old Aryapalli	19.319	84.978
+Paatena	19.568	84.888
+Padmabati	19.416	84.925
+Padmapur	19.225	84.789
+Padripalli	19.371	84.727
+Paikajaganathpur	19.478	84.600
+Paikapada	19.317	84.921
+Paitari	19.399	84.910
+Paithari Keerthipuram	19.123	84.618
+Pakidi	19.544	84.714
+Palasi	19.410	84.818
+Palaspur	19.441	84.577
+Paliama	19.448	84.928
+Palli	19.201	84.722
+Palligumula	19.328	84.847
+Palur	19.184	84.751
+Palur Hill	19.198	84.746
+Panada	19.208	84.708
+Panapana	19.143	84.629
+Panchabhuti	19.974	84.871
+Panchamba	19.053	84.479
+Panchma	19.232	84.745
+Pandarakholli	19.509	84.841
+Pandia	19.513	84.833
+Pandiajholi	19.410	84.695
+Pandiapathara	19.678	84.708
+Pandiri	19.187	84.594
+Pandripada	19.791	84.959
+Pangedikua	19.327	84.022
+Parapentho	19.164	84.800
+Parasamba	19.149	84.607
+Parimal	19.225	84.066
+Partamaha	19.911	84.039
+Pataliguda	19.590	84.669
+Patama Nadi	19.733	84.438
+Patapur	19.402	84.937
+Patapur	19.449	84.594
+Patasilagam	19.038	84.640
+Patha Sasanam	19.095	84.630
+Pathara	19.306	84.848
+Pathara	19.598	84.730
+Pati Gobindapur	19.216	84.522
+Patrachudi	19.240	84.501
+Patrapur	19.132	84.570
+Pedda Ampuram	19.001	84.590
+Pedda Khojiria	19.010	84.621
+Pedda Lakshmipuram	19.078	84.757
+Phasiguda	19.405	84.499
+Phasipada	19.567	84.947
+Phulta	19.271	84.809
+Pinchuli	19.485	84.868
+Pippalapanka	19.826	84.331
+Pitala	19.533	84.727
+Pitatali	19.165	84.660
+Pithapur	19.605	84.800
+Pittal	19.532	84.730
+Polasara	19.698	84.817
+Poleru	19.056	84.571
+Polosara	19.154	84.662
+Polosara	19.408	84.976
+Polrasi	19.491	84.992
+Ponkalo	19.037	84.526
+Porhamari	19.433	84.483
+Potlampur	19.437	84.989
+Pragadaputtugu	19.020	84.695
+Pratap Krushna Chandrapur	19.368	84.793
+Pratapur	19.491	84.933
+Pudamari	19.439	84.470
+Puipadar	19.365	84.018
+Pukkalapalem	19.009	84.692
+Puriasahi	19.035	84.402
+Puripani	19.185	84.335
+Purnatakam	19.070	84.691
+Puruna Patna	19.375	84.979
+Purushotampur	19.520	84.886
+Purushottampur	19.520	84.885
+Purushottampuram	19.150	84.704
+Putiapadara	19.478	84.819
+Raanigaon	19.548	84.887
+Radhamohanpur	19.215	84.728
+Radiguda	19.334	84.025
+Raegara	19.300	84.650
+Ragada	19.847	84.475
+Raghavapuram	19.000	84.558
+Raghunathpalli	19.592	84.790
+Raghunathpalli (kaakara paani)	19.558	84.860
+Raghunathpur	19.331	84.881
+Raghunathpur	19.378	84.756
+Raijhola	19.367	84.750
+Raipada	19.239	84.696
+Raipur	19.492	84.908
+RajanaPalli	19.390	84.994
+Rajanapalli	19.469	84.441
+Rajapur	19.043	84.669
+Rajapuram	19.043	84.669
+Rajin	19.881	84.986
+Rajkishorepur	19.221	84.504
+Rajpur	19.538	84.847
+Rajpur	19.577	84.823
+RajpurHill	19.580	84.841
+Ralaba	19.261	84.785
+Ralabha	19.473	84.801
+Ram Palli	19.241	84.704
+Ramachandrapur	19.023	84.456
+Ramachandrapur	19.178	84.610
+Ramachandrapur	19.391	84.773
+Ramachandrapur	19.467	84.757
+Ramachandrapur	19.522	84.713
+Ramagada	19.304	84.687
+Ramagiri	19.087	84.290
+Ramagiri Udayagiri	19.161	84.143
+Ramaguda	19.200	84.631
+Ramakrishnapur	19.485	84.620
+RamasaNarayanPur	19.590	84.863
+Ramdiha	19.224	84.642
+Rameyapatna	19.137	84.797
+Rampa	19.144	84.653
+Rampur	19.186	84.639
+Ranaba	19.865	84.428
+Ranajhali	19.499	84.869
+Randha	19.233	84.758
+Rangamatia Nalinakhyapur	19.461	84.947
+Rangeilunda	19.293	84.882
+Rangipur	19.261	84.791
+Rangunipalli	19.429	84.724
+Rapakaputtuga	19.025	84.631
+Ratnapur	19.353	84.769
+Rattakanna	19.110	84.669
+Raulapalli	19.497	84.815
+Raya	19.053	84.493
+Regadasingi	19.099	84.009
+Rekhadevipuram	19.034	84.565
+Rengitipalli	19.595	84.926
+Rerhi Summandi	19.142	84.709
+Rishisring Mountain	19.385	84.909
+Risipur	19.590	84.869
+Rohigam	19.404	84.670
+Rougan	19.073	84.482
+Rukunigam	19.424	84.966
+SAURA TRIBE VILLAGE	19.474	84.121
+SB Chaitanyapur	19.238	84.510
+Sabar Baligam	19.024	84.513
+Sabar Govindapuram	19.026	84.527
+Sadashibapur	19.465	84.989
+Sagar Naugam	19.034	84.555
+Sahalalaputtugu	19.009	84.636
+Sahapur	19.460	84.859
+Samantarapur	19.065	84.485
+Samantarapur	19.374	84.927
+Samarjhola	19.422	84.754
+Samiapalli	19.376	84.953
+Sana Ekasingi	19.155	84.792
+Sana Kelajhari	19.217	84.486
+Sana Khajuria	19.286	84.804
+Sana Lakshmipuram	19.063	84.747
+Sanaanchaba	19.022	84.375
+Sanachadhiapada	19.592	84.741
+Sanamuktamalajemadeipur	19.564	84.800
+Sandigam	19.041	84.673
+Santarapur	19.190	84.482
+Santararatnapalli	19.561	84.819
+Sanyasiputtugu	19.058	84.716
+Sapuapalli	19.437	84.786
+Sarabhimapur	19.420	84.985
+Saradapur	19.091	84.661
+Sarakatia	19.269	84.672
+Sasan Ambagam	19.456	84.789
+Sasanapadara	19.215	84.781
+Satakutuni	19.347	84.818
+Satapandia	19.422	84.708
+Saurabadi	19.228	84.695
+Sauralugrumundi	19.318	84.003
+Seragarh	19.513	84.604
+Serang	19.010	84.047
+Serango	19.010	84.047
+Seven Wonders Park Chatrapur Attractions	19.362	84.979
+Sharadapur	19.090	84.646
+Shasanputtugu	19.026	84.633
+Sheragada	19.513	84.604
+Sheragarh	19.513	84.604
+Shikabadi	19.714	84.001
+Shikiri	19.478	84.775
+Sidheswar	19.385	84.645
+Sihala	19.252	84.728
+Sikula	19.572	84.906
+Sikulapali	19.402	84.822
+Silagam	19.030	84.642
+Sileisinga	19.005	84.436
+Simanbadi	19.992	84.073
+Simiri	19.294	84.008
+Sindhigam	19.331	84.911
+Sindhilingi	19.034	84.388
+Sindhuba	19.129	84.012
+Sindurabada	19.026	84.419
+Sindurapalli	19.358	84.946
+Sinduripada	19.594	84.738
+Singabadi	19.252	84.719
+Singapur	19.014	84.506
+Singaraju Parbat	19.017	84.350
+Singipur	19.437	84.949
+Singulipalli	19.487	84.886
+Singuru	19.053	84.724
+Sinkuli	19.012	84.508
+Siriapur	19.316	84.725
+Siripur	19.233	84.499
+Sirthali	19.000	84.574
+Sitalapalli	19.365	84.867
+Sitapur	19.185	84.464
+Solabindha	19.224	84.803
+Solaghara	19.483	84.921
+Somma	19.570	84.926
+Sonapur	19.114	84.776
+Sorada	19.760	84.432
+Sorala	19.131	84.751
+Sri RamChandrapur	19.334	84.940
+Sriramachandrapur	19.325	84.935
+Sriramapur	19.374	84.942
+Sriramchandrapur	19.319	84.932
+Srirampalli	19.704	84.367
+Subalaya	19.663	84.740
+Subarnapur	19.081	84.514
+Subarnapur	19.170	84.656
+Sukunda	19.311	84.751
+Suluma	19.720	84.030
+Sunadei	19.240	84.745
+Sunadhara	19.434	84.916
+Sunapalli	19.606	84.788
+Sunapalli	19.679	84.719
+Sunathar	19.434	84.915
+Sundarapur	19.398	84.915
+Sundarpur	19.368	84.017
+Surangi	19.160	84.527
+Suvani	19.133	84.715
+Tahanra	19.531	84.740
+Takiaya Berhampur	19.336	84.967
+Takkala Berhampuram	19.088	84.635
+Talapadar	19.050	84.466
+Tamana	19.257	84.714
+Tanganapalli	19.373	84.878
+Taptapani	19.485	84.393
+Taptapani (hot spring)	19.485	84.394
+Tara Tarini	19.490	84.904
+Tara Tarini Temple Hill	19.489	84.898
+Taramangada	19.124	84.023
+Tarapaguda	19.279	84.010
+Taribili	19.089	84.012
+Tarinipalli	19.500	84.988
+Tatalapanga	19.364	84.020
+Tella Palli	19.400	84.960
+Telukunchi	19.117	84.651
+Temburu	19.019	84.515
+Tentiapada	19.248	84.547
+Tentuliya Kulmanipur	19.185	84.621
+Thotavooru	19.034	84.652
+Thoturu	19.097	84.637
+Thuruburai	19.475	84.691
+Tikarapada	19.383	84.696
+Timalanji	19.025	84.545
+Tippanaputtugu	19.055	84.701
+Totturu	19.034	84.656
+Toturu	19.117	84.680
+Tulasigam	19.071	84.681
+Tulasipadar	19.422	84.623
+Tulu	19.203	84.810
+Tumbagada	19.026	84.465
+Tumbagarh	19.022	84.456
+Turhukopenta	19.070	84.666
+Turubudi	19.331	84.609
+Ugratara Temple hill	19.395	84.937
+Umuridharmasharanapur	19.461	84.976
+Upalaputi	19.281	84.911
+Vaddiputtuga	19.030	84.701
+Venkataraipur	19.260	84.888
+Venkataraipur	19.471	84.883
+Venkatraipur	19.259	84.888
+Welcome To Ganjam / Gajapati Sign	19.185	84.353
+Yekkala	19.023	84.574
+Yerragovindaputtugu	19.018	84.659
+jeerango	19.272	84.262

@@ -1,0 +1,885 @@
+Abachi Wadi	17.176	75.381
+Achakdani	17.535	75.055
+Achkanhalli	17.094	75.223
+Adhegaon	17.736	75.553
+Agasanal	17.045	75.776
+Agasnal	17.045	75.776
+Ahergaon	17.984	75.285
+Aherwadi	17.511	75.974
+Ahirasanga	17.255	75.938
+Ajansond	17.697	75.396
+Ajnale	17.427	75.072
+Ajoti	17.763	75.308
+Akhumbe	17.987	75.296
+Akkalawadi	17.138	75.626
+Akluj	17.893	75.020
+Akola	17.505	75.368
+Akola	17.982	75.243
+Akola Bk	17.982	75.243
+Akole	17.389	75.158
+Akole	17.595	75.781
+Akolekati	17.796	75.838
+Alegaon	17.370	75.254
+Alegaon Kh	17.993	75.034
+Algi	17.344	75.914
+Alura	17.237	75.997
+Ambe	17.644	75.450
+Ambechincholi	17.604	75.514
+Ambewadi	17.456	75.007
+Anachi	17.358	75.887
+Anakdhai	17.370	75.078
+Anand Nagar Tanda	17.532	75.931
+Anawali	17.632	75.379
+Andhalgaon	17.466	75.345
+Angar	17.898	75.575
+Anjangaon	17.935	75.546
+Anjutagi	17.213	75.862
+Ankalagi	17.119	75.495
+Ankale	17.043	75.024
+Ankalgi	17.338	75.966
+Ankla	17.042	75.024
+Ankoli	17.671	75.609
+Antral	17.170	75.216
+Antroli	17.545	75.709
+Aran	17.932	75.367
+Arbali	17.555	75.614
+Ardha Nari	17.574	75.562
+Arjanala	17.289	75.838
+Arjunsondi	17.755	75.730
+Arubaiwadi	17.479	75.076
+Asabewadi	17.287	75.548
+Asangi Jath	17.085	75.436
+Asbewadi	17.529	75.367
+Ashte	17.810	75.688
+Ashti	17.844	75.410
+Ashti Lake	17.798	75.430
+Auj	17.380	75.812
+Aundhi	17.675	75.571
+Aurad	17.473	75.907
+Autodiwadi	17.305	75.339
+Avandhi	17.220	75.203
+Ave	17.810	75.172
+Babar Wadi	17.380	75.285
+Babhulgaon	17.949	75.163
+Babulgaon	17.766	75.383
+Badalkot	17.850	75.234
+Badhwadi	17.548	75.054
+Bagalwadi	17.197	75.148
+Bagalwadi	17.502	75.077
+Bagewadi	17.073	75.124
+Bairag Wadi	17.860	75.378
+Bairunagi	17.259	75.891
+Baj	17.048	75.063
+Balagi	17.420	75.715
+Balgaon	17.192	75.601
+Ballolli	17.235	75.802
+Balwadi	17.392	75.032
+Bamni	17.484	75.234
+Banali	17.146	75.213
+Bandarakavathe	17.451	75.683
+Banegaon	17.767	75.893
+Bankalagi Tanda	17.485	75.983
+Bankalgi	17.492	75.970
+Banmanwadi	17.259	75.007
+Baradola	17.279	75.727
+Bardevasti	17.961	75.354
+Bardi	17.863	75.345
+Barur	17.422	75.879
+Basanala	17.056	75.795
+Basapawadi	17.031	75.010
+Basavnagar	17.497	75.860
+Bathan	17.596	75.524
+Bavchi	17.334	75.473
+Bavi	17.939	75.427
+Begampur	17.567	75.572
+Belati	17.648	75.828
+Belondgi	17.164	75.582
+Belunki	17.032	75.076
+Bembale	17.949	75.207
+Bembla	17.949	75.207
+Bendwadi	17.537	75.018
+Bevanur	17.205	75.044
+Bhalavani	17.698	75.129
+Bhalewadi	17.342	75.480
+Bhalewadi	17.465	75.514
+Bhalravwadi	17.980	75.700
+Bhalvani	17.409	75.461
+Bhambe Wadi	17.820	75.709
+Bhandeshegaon	17.713	75.216
+Bharatmata Nagar	17.628	75.930
+Bhatagunaki	17.258	75.874
+Bhatewadi	17.600	75.850
+Bhatumbare	17.695	75.334
+Bhavannagar Marathewasti	17.193	75.130
+Bhend	17.980	75.365
+Bhivargi	17.087	75.562
+Bhogaon	17.741	75.889
+Bhosa	17.809	75.284
+Bhose	17.310	75.374
+Bhose	17.808	75.285
+Bhuitewasti Palashi	17.652	75.176
+Bhunjae	17.995	75.288
+Bijwadi	17.924	75.048
+Bilewadi	17.471	75.228
+Birnal	17.098	75.151
+Birnal	17.496	75.912
+Biroba Wasti	17.783	75.970
+Bitle	17.884	75.605
+Boblad	17.226	75.434
+Bohali	17.608	75.251
+Bol Kavathe	17.429	75.901
+Bolegaon	17.088	75.951
+Bor River	17.403	75.685
+Borale	17.494	75.584
+Borgaon	17.836	75.109
+Borgi	17.136	75.588
+Borgi Bk	17.138	75.592
+Brahmapuri	17.560	75.555
+Bramhapuri	17.560	75.554
+Budhehal	17.298	75.005
+Budihala	17.245	75.904
+Budrukwadi	17.972	75.668
+Burlewadi	17.417	75.290
+Burli	17.417	75.290
+Burungale Wadi	17.235	75.090
+Canal Wasti	17.055	75.161
+Chadachana	17.312	75.661
+Chadchan	17.313	75.658
+Chale	17.673	75.422
+Chambarwadi	17.134	75.259
+Chambharwadi	17.601	75.096
+Chandaj	17.997	75.102
+Chanegaon	17.385	75.866
+Chauhanvasti	17.604	75.117
+Chavan Gadade Vasti	17.008	75.099
+Chavanwadi T	17.990	75.216
+Chikhali	17.842	75.548
+Chikhmahud	17.591	75.066
+Chikka Bevanuru	17.191	75.911
+Chikkalgi	17.322	75.444
+Chilaiwadi	17.777	75.319
+Chinake	17.374	75.077
+Chinchale	17.339	75.308
+Chinchani PirK	17.747	75.157
+Chinchaoli	17.488	75.186
+Chincholi (N)	17.446	75.937
+Chincholi Bhose	17.700	75.311
+Chincholikati	17.758	75.807
+Chinke	17.378	75.078
+Chopadi	17.349	75.014
+Chorochi	17.140	75.019
+Chudekhindi	17.120	75.033
+Dadpur	17.675	75.713
+Dahivadi	17.960	75.937
+Daingade Lokhande	17.131	75.052
+Dalgandewadi	17.853	75.643
+Dandachiwadi	17.555	75.084
+Daphalapur	17.002	75.073
+Daphlapur	17.001	75.073
+Darai Halla	17.096	75.530
+Darfal BB	17.799	75.788
+Darfal G	17.918	75.837
+Daribadachi	17.033	75.424
+Darikonur	17.027	75.371
+Darphal	17.919	75.837
+Dasur	17.769	75.143
+Daulat	17.150	75.367
+Daval Malik	17.116	75.386
+Dayalgudevasti	17.378	75.019
+Degaon	17.667	75.860
+Degaon	17.696	75.383
+Degaon	17.941	75.700
+Deginala	17.096	75.805
+Deowadi	17.881	75.507
+Desai Wasti	17.126	75.004
+Devale	17.508	75.283
+Devdi	17.870	75.498
+Devnal	17.003	75.245
+Dewade	17.759	75.224
+Dhagudavasti	17.379	75.014
+Dhalewadi	17.581	75.130
+Dhanore	17.759	75.086
+Dharanwadi	17.458	75.332
+Dharmgaon	17.586	75.446
+Dhavadwadi	17.120	75.072
+Dhavlas	17.574	75.421
+Dhayti	17.531	75.198
+Dhok Babhulgaon	17.744	75.647
+Dholakheda	17.390	75.844
+Dholewadi	17.171	75.047
+Dhondewadi	17.703	75.161
+Diksal	17.198	75.248
+Divase vasti	17.365	75.246
+Diwanmala	17.414	75.088
+Doddi	17.696	75.997
+Doddi Tanda	17.690	75.995
+Doddo Halla	17.381	75.646
+Donaj	17.453	75.556
+Dondvasti	17.773	75.170
+Dongaon	17.607	75.824
+Dongargaon	17.262	75.132
+Dongargaon	17.462	75.418
+Dudhebhavi	17.172	75.023
+Ekhatapur	17.483	75.147
+Eklaspur	17.601	75.391
+Ekruk Lake	17.745	75.915
+Ekruke	17.759	75.926
+Elagi	17.320	75.834
+Falawani	17.663	75.046
+Fatatewadi	17.567	75.980
+Gadegaon	17.659	75.248
+Galanwadi	17.932	75.590
+Galvewadi	17.536	75.105
+Ganapat Tanda	17.734	75.967
+Ganavalaga	17.075	75.933
+Ganeshgaon	17.943	75.116
+Ganeshwadi	17.486	75.371
+Ganeshwadi	17.949	75.035
+Gangewadi	17.840	75.985
+Ganjewadi	17.877	75.946
+Gardi	17.641	75.149
+Gawalewadi	17.885	75.852
+Gawdewadi	17.270	75.330
+Gayakwarwadi	17.953	75.387
+Gejigewadi	17.378	75.156
+Gharniki	17.550	75.391
+Ghatane	17.839	75.672
+Gherdi	17.280	75.281
+Gholeshwar	17.146	75.311
+Ghoti	17.916	75.238
+Girgaon	17.090	75.658
+Godihala	17.311	75.713
+Godsewadi	17.414	75.147
+Gondhalewadi	17.086	75.465
+Gondi	17.926	75.046
+Gonewadi	17.386	75.342
+Gorewadi	17.960	75.562
+Gotewadi	17.736	75.691
+Gotyala	17.288	75.795
+Grampanchayat Angar	17.897	75.573
+Guddapur	17.087	75.406
+Guddewadi	17.344	75.942
+Gulwanchi	17.747	75.866
+Gundavana	17.213	75.807
+Gunjegaon	17.522	75.331
+Gunjegaon	17.595	75.754
+Gursale	17.732	75.316
+Hadalasanga	17.174	75.753
+Hajapur	17.423	75.424
+Halagunaki	17.142	75.804
+Halahalli	17.349	75.623
+Halasangi	17.322	75.860
+Haldahiwadi	17.563	75.184
+Hale Umarani	17.414	75.738
+Halli	17.204	75.598
+Halsangi	17.323	75.860
+Hangirage	17.239	75.311
+Hanjagi	17.138	75.904
+Hanmnatgaon	17.312	75.154
+Haral Wadi	17.616	75.739
+Harijanwasti	17.469	75.008
+Hatid	17.290	75.039
+Hattalli	17.372	75.693
+Hattur	17.549	75.892
+Hattursang	17.401	75.901
+Havinala	17.346	75.674
+Hingani	17.338	75.911
+Hingani	17.857	75.699
+Hipparge	17.720	75.912
+Hiraj	17.689	75.806
+Hirus Halla	17.245	75.582
+Hivare	17.841	75.536
+Hivargaon	17.436	75.442
+Hole	17.754	75.287
+Hole kh	17.994	75.339
+Horti	17.117	75.787
+Hosa Umarani	17.401	75.736
+Hotagi	17.591	75.975
+Hotgi	17.564	75.990
+Hulijanli	17.350	75.554
+Huljanti	17.350	75.554
+Hunnur	17.266	75.375
+Ichgaon	17.602	75.603
+Inchageri	17.110	75.691
+Indi	17.174	75.955
+Indi Road	17.210	75.917
+Indira Nagar	17.798	75.977
+Indiranagar	17.645	75.719
+Indranagar	17.996	75.816
+Ingalagi	17.210	75.994
+Ingolevasti	17.474	75.156
+Irkarmadani Wasti	17.059	75.156
+Jadar Boblad	17.226	75.434
+Jadhav Wasti	17.236	75.093
+Jadhavwadi	17.520	75.073
+Jadhavwadi	17.568	75.075
+Jadhavwadi	17.898	75.352
+Jadhavwasti	17.921	75.093
+Jainwadi	17.675	75.154
+Jalihal	17.397	75.434
+Jalihala	17.057	75.603
+Jalkotwadi S.	17.869	75.912
+Jaloli	17.885	75.233
+Jamagaon	17.571	75.687
+Jambhulwadi	17.135	75.065
+Jambud	17.815	75.163
+Jamgaon	17.567	75.700
+Jamgaon Buzurg	17.571	75.687
+Jamgaon Khurd	17.568	75.688
+Jankar Wasti	17.074	75.155
+Jath	17.049	75.218
+Javale	17.319	75.218
+Jedgevasti	17.430	75.017
+Jevura	17.266	75.774
+Jhalki	17.257	75.803
+Jhapachiwadi	17.339	75.036
+Jigajewani	17.181	75.671
+Jirankalagi	17.277	75.675
+Jitti	17.363	75.488
+Jujarpur	17.246	75.041
+Junoni	17.398	75.371
+Kacherewadi	17.479	75.404
+Kadlas	17.369	75.195
+Kalamwadi	17.658	75.001
+Kale Wasti	17.452	75.779
+Kalkarjal	17.390	75.921
+Kalman	17.931	75.779
+Kamlapur	17.405	75.136
+Kamti Bk	17.640	75.707
+Kamti Kh	17.645	75.727
+Kanakanal	17.126	75.665
+Kandalgaon	17.547	75.757
+Kanhapuri	17.922	75.181
+Kannur	17.032	75.703
+Kanthi	17.061	75.140
+Kanur	17.032	75.702
+Kaodkacnamala	17.410	75.100
+Kapanimbaragi	17.188	75.802
+Karajagi	17.125	75.575
+Karajangi	17.112	75.303
+Karajgi	17.125	75.575
+Karamba	17.766	75.868
+Karandewadi	17.283	75.006
+Kardewadi	17.336	75.062
+Karendewadi	17.637	75.088
+Karkal	17.402	75.771
+Karkamb	17.865	75.296
+Karole	17.871	75.135
+Kasari	17.993	75.968
+Kasegaon	17.617	75.329
+Kasegaon	17.789	75.976
+Kaslingwadi	17.185	75.140
+Katewadi	17.697	75.674
+Katfal	17.571	75.015
+Kati	17.964	75.890
+Kati Tanda	17.962	75.865
+Katral	17.171	75.638
+Katrala	17.172	75.637
+Kavade Wasti	17.738	75.975
+Kavathe	17.631	75.826
+Kedarwadi	17.398	75.178
+Kegaon	17.717	75.849
+Kegaon Bk	17.433	75.951
+Kegaon Kh	17.436	75.952
+Kemwadi	17.900	75.876
+Kerura	17.351	75.757
+Keskarwadi	17.736	75.143
+Khadiki	17.390	75.391
+Khairao	17.216	75.351
+Khairao	17.957	75.612
+Khalati	17.008	75.130
+Khalave	17.789	75.158
+Khanapur	17.353	75.986
+Khanapur	17.496	75.633
+Khandali	17.834	75.045
+Khandali	17.845	75.460
+Khandobachiwadi	17.898	75.526
+Kharat Wasti	17.991	75.131
+Kharat Wasti 2	17.160	75.378
+Kharatwadi	17.549	75.044
+Khardi	17.576	75.270
+Kharsoli	17.675	75.465
+Khavani	17.807	75.577
+Khave	17.374	75.504
+Khed	17.726	75.871
+Khedbhalwani	17.758	75.258
+Khedbhose	17.763	75.256
+Khilarwadi	17.605	75.171
+Khomnal	17.455	75.457
+Khumbhej	17.955	75.605
+Khune Shwar	17.867	75.756
+Khupsangi	17.435	75.371
+Khurdwadi	17.505	75.108
+Kolegaon	17.642	75.053
+Kolegaon	17.794	75.695
+Kolekar Wasti	17.722	75.965
+Kolgiri	17.101	75.345
+Koli wasti	17.430	75.949
+Kolivasti	17.636	75.464
+Koliwasti	17.181	75.145
+Koluragi	17.096	75.764
+Kombadwadi	17.913	75.541
+Kondi	17.739	75.830
+Konheri	17.807	75.517
+Konkanagaon	17.288	75.637
+Kopnur Wasti	17.138	75.087
+Koravali	17.607	75.713
+Korda River	17.432	75.235
+Korsegaon	17.412	75.912
+Korti	17.643	75.266
+Kosari	17.147	75.135
+Kotewadi	17.867	75.597
+Kothale	17.632	75.596
+Kouthali	17.962	75.784
+Kudagi	17.171	75.822
+Kudal	17.390	75.899
+Kulalwadi	17.134	75.457
+Kulkarni Tanda	17.576	75.908
+Kumbhari	17.110	75.117
+Kumbhari	17.650	75.990
+Kumbharwasti	17.115	75.105
+Kumthe	17.428	75.920
+Kunikonur	17.166	75.361
+Kuran Wadi	17.874	75.413
+Kuran Wadi	17.875	75.565
+Kurghot	17.431	75.823
+Kurul	17.673	75.656
+Kusmud	17.703	75.006
+Kuttawadi	17.387	75.106
+Kuttewadi	17.992	75.864
+Kyatanakeri	17.052	75.833
+Lachyan	17.280	75.972
+Lachyana	17.276	75.967
+Lakda	17.183	75.417
+Lakewadi	17.190	75.422
+Lakshmi Dahiwadi	17.477	75.299
+Lamantanda Utagi	17.165	75.508
+Lamboti	17.783	75.723
+Lavanga	17.058	75.637
+Lavangi	17.058	75.637
+Lavangi	17.264	75.489
+Lawang	17.886	75.126
+Lawangi	17.414	75.749
+Ledva Chinchola	17.415	75.314
+Lendve Chinchale	17.415	75.314
+Limbodi	17.910	75.020
+Lingadalli	17.064	75.880
+Lobndhewadi	17.967	75.575
+Lohagaon	17.248	75.213
+Lokhande	17.178	75.003
+Lonar	17.228	75.384
+Lonarwadi	17.419	75.005
+Lonarwadi	17.626	75.165
+Loni	17.312	75.770
+Loni Kedi	17.288	75.949
+Lonvire	17.319	75.168
+Lumewadi	17.907	75.037
+Machanur	17.567	75.563
+Madasanala	17.044	75.654
+Madgyal	17.132	75.412
+Madhavnagar Wadi	17.063	75.074
+Madre	17.550	75.936
+Mahalung	17.870	75.095
+Mahamdabad	17.258	75.393
+Mahanurwadi	17.165	75.128
+Mahim	17.648	75.108
+Mahmadabad	17.523	75.304
+Mahud Budrukh	17.608	75.096
+Mailara	17.259	75.819
+Maithal	17.145	75.365
+Malegaon	17.978	75.162
+Malewadi	17.825	75.137
+Malikpeth	17.874	75.641
+Malinagar	17.898	75.054
+Malkavathe	17.444	75.783
+Malkhambi	17.817	75.118
+Mallewadi	17.563	75.410
+Maloli	17.727	75.038
+Malwadi	17.224	75.152
+Man River	17.611	75.499
+Manankalagi	17.325	75.799
+Mandrup	17.493	75.828
+Mane Wadi	17.089	75.017
+Manegaon	17.305	75.128
+Manegaon	17.990	75.652
+Manewadi	17.271	75.350
+Mangalvedha	17.510	75.447
+Mangalwedha	17.513	75.449
+Mangewadi	17.275	75.067
+Mangoli	17.573	75.817
+Mangoli	17.997	75.721
+Manik Nagar	17.223	75.186
+Maninal	17.114	75.617
+Mansarwadi	17.344	75.351
+Marabgi	17.094	75.608
+Maragura	17.368	75.815
+Marapur	17.546	75.372
+Maravade	17.433	75.516
+Maravda	17.431	75.514
+Marde	17.803	75.899
+Mardi	17.803	75.899
+Maslechaudhari	17.916	75.728
+Mavinahalli	17.221	75.966
+Medshingi	17.400	75.254
+Mendhapur	17.795	75.355
+Methwade	17.519	75.281
+Mharnavarwadi	17.557	75.056
+Mhaswadewasti	17.841	75.085
+Miri	17.553	75.621
+Mitkalwadi	17.956	75.168
+Mitkalwasti	17.944	75.153
+Modnimb	17.912	75.400
+Mohitewadi	17.832	75.813
+Mohod	17.610	75.098
+Mohol	17.809	75.644
+Mokashawadi	17.196	75.165
+Mor Wanchi	17.825	75.752
+Morbagi	17.094	75.608
+Morewadi	17.477	75.119
+Motewadi	17.478	75.060
+Mudhvi	17.591	75.476
+Mulagaon	17.684	75.972
+Mundewadi	17.401	75.949
+Mundhevadi	17.743	75.721
+Mundhewadi	17.516	75.542
+Mundhewadi	17.743	75.721
+Mungshi (w)	17.988	75.752
+Nagjari Nadi	17.870	75.659
+Nagnewadi	17.297	75.341
+Najik Pimpri	17.760	75.627
+Nalband Wadi	17.882	75.546
+Nali	17.603	75.545
+Nallaniwadi	17.311	75.060
+Nanaj	17.837	75.851
+Nandani	17.457	75.852
+Nandaragi	17.201	75.774
+Nandeshwar	17.363	75.374
+Nandgaon	17.723	75.711
+Nandnee	17.457	75.851
+Nandore	17.836	75.201
+Nandrala	17.288	75.901
+Nandrala Tanda	17.292	75.901
+Nandur	17.572	75.837
+Nandura	17.441	75.595
+Nannaj	17.837	75.851
+Nanvaremala	17.596	75.051
+Narale	17.169	75.286
+Narale Wasti	17.157	75.354
+Narkhed	17.904	75.674
+Narlewadi	17.560	75.105
+Narsingpur	17.972	75.131
+Narsinh Tanda	17.973	75.862
+Naval Wasti	17.152	75.352
+Navalwadi	17.222	75.092
+Navatkawadi	17.157	75.412
+Naveen Gaothan	17.347	75.962
+Nazare	17.376	75.047
+Nematwadi	17.840	75.248
+Nevare	17.837	75.182
+Nigadi	17.119	75.272
+Nimaragi	17.478	75.748
+Nimbal	17.104	75.854
+Nimbal Buzurg	17.100	75.850
+Nimbal Khurd	17.100	75.850
+Nimbaragi	17.240	75.679
+Nimboni	17.356	75.460
+Nira Narsinhpur	17.973	75.129
+Nira River	17.970	75.134
+Nivaragi	17.396	75.666
+Ojhewadi	17.590	75.469
+Pachegaon Kh	17.311	75.046
+Pachhapur	17.023	75.295
+Padanura	17.316	75.988
+Padsali	17.895	75.777
+Padsali	17.980	75.391
+Padvalkarwadi	17.204	75.376
+Pakani	17.723	75.774
+Pakni	17.723	75.774
+Palashi	17.667	75.184
+Pandharewadi	17.804	75.334
+Pandharpur	17.677	75.333
+Pandojhari	17.039	75.521
+Pangardharwadi	17.931	75.975
+Panharewadi	17.010	75.468
+Papari	17.826	75.475
+Para	17.221	75.260
+Pardhiwasti	17.849	75.894
+Pare	17.221	75.260
+Parite	17.952	75.267
+Paslewadi	17.924	75.622
+Pathari	17.616	75.780
+Patil Mala	17.188	75.098
+Patil Nagar	17.442	75.751
+Patkhal	17.445	75.386
+Patkul	17.748	75.529
+Patna Halla	17.385	75.650
+Patwardhan Kuroli	17.768	75.195
+Paut	17.338	75.521
+Pawar Wadi	17.146	75.341
+Pawar Wasti	17.792	75.677
+Pawarwadi	17.505	75.249
+Pawarwadi	17.582	75.102
+Pehe	17.829	75.218
+Penur	17.771	75.509
+Pimpalwadi	17.919	75.147
+Pimpri	17.469	75.008
+Pimpri Budruk	17.951	75.059
+Pirchaikuroli	17.749	75.172
+Pisewadi	17.798	75.020
+Pohargaon	17.647	75.473
+Pokhara Pur	17.799	75.594
+Potchutanda	17.739	75.969
+Pratapnagar	17.619	75.874
+Pratapur	17.147	75.075
+Puluj	17.650	75.526
+Pulujwadi	17.652	75.552
+Pulunj	17.650	75.527
+Punarvasan Gaothan	17.709	75.668
+Radde	17.341	75.424
+Rahatewadi	17.531	75.564
+Rajanala	17.025	75.863
+Rajapur	17.443	75.272
+Rajur	17.494	75.918
+Ramlal Nagar	17.627	75.931
+Rampur	17.039	75.187
+Ranmasale	17.845	75.792
+Ranzani	17.631	75.420
+Ratnakarwasti Madhavanandnagar	17.548	75.323
+Revatagaon	17.399	75.637
+Revewadi	17.243	75.353
+Revnal	17.119	75.176
+Roogee	17.089	75.969
+Ropale	17.788	75.402
+Ropla Buzurg	17.788	75.402
+Rople Kh	17.965	75.459
+Rugi	17.088	75.969
+Sadepur	17.423	75.733
+Sagare Wasti	17.218	75.072
+Sajwad	17.470	75.920
+Sakharewadi	17.946	75.758
+Salgar Bk	17.286	75.502
+Salgar Kh	17.308	75.518
+Salmukhwadi	17.682	75.031
+Samshapur	17.561	75.863
+Sanamadi	17.141	75.344
+Sangam	17.969	75.135
+Sangevadi	17.541	75.263
+Sangewadi	17.541	75.264
+Sangola	17.439	75.194
+Sangole	17.436	75.193
+Sangramnagar	17.892	75.006
+Sangvi	17.866	75.214
+Sangvi Kati	17.904	75.982
+Sankh	17.071	75.503
+Sankha	17.405	75.700
+Sarati	17.915	75.006
+Sargar Kharade Wasti	17.067	75.030
+Sarkoli	17.617	75.489
+Sarole	17.806	75.557
+Sarole	17.986	75.922
+Satalagaon	17.185	75.711
+Satapura	17.182	75.985
+Satarkarvasti	17.500	75.006
+Savalasanga	17.115	75.742
+Savantwadi 1	17.966	75.844
+Savantwadi 2	17.959	75.851
+Savargaom	17.908	75.921
+Savargaon	17.907	75.921
+Save	17.480	75.245
+Sawaleshwar	17.752	75.759
+Sawatkhed	17.577	75.945
+Sayyad Varvade	17.723	75.648
+Sehgaon	17.357	75.906
+Sevalal Tanda	17.737	75.961
+Shankargaon	17.638	75.526
+Sharadnagar	17.558	75.412
+Shegaon	17.164	75.179
+Shegaon D	17.675	75.351
+Shejbabhul Gaon	17.686	75.608
+Shelawadi	17.493	75.361
+Shelgaon	17.960	75.831
+Shelkewadi	17.522	75.172
+Shelve	17.754	75.224
+Shendechinch	17.747	75.064
+Shetfal	17.906	75.430
+Shetphal	17.532	75.307
+Shetphal	17.907	75.430
+Shevare	17.978	75.137
+Shevate	17.806	75.249
+Shiganapura	17.214	75.762
+Shindebasti	17.154	75.156
+Shindevadi	17.568	75.407
+Shingade Wasti	17.030	75.091
+Shingoli	17.660	75.771
+Shiragura Khalsa	17.361	75.880
+Shiranala	17.399	75.820
+Shirapur	17.697	75.764
+Shirapur	17.809	75.725
+Shirasi	17.371	75.314
+Shirbhavi	17.562	75.216
+Shirgaon	17.598	75.421
+Shirish Nagar	17.774	75.954
+Shirnandgi	17.298	75.430
+Shirsi	17.371	75.314
+Shivane	17.520	75.146
+Shivangi	17.304	75.566
+Shivani	17.700	75.770
+Shivna	17.520	75.145
+Sholapur	17.672	75.910
+Shreepur	17.852	75.101
+Siddhewadi	17.568	75.407
+Siddhewadi	17.915	75.459
+Sidhankeri	17.367	75.418
+Sina River	17.379	75.897
+Sindewadi	17.389	75.100
+Sindked	17.507	75.928
+Singanhalli	17.227	75.155
+Siradhon	17.374	75.600
+Sohale	17.633	75.636
+Solakarwadi	17.947	75.396
+Solapur	17.670	75.901
+Sonakanahalli	17.154	75.778
+Sonalagi	17.250	75.636
+Sonand	17.279	75.168
+Sonewadi	17.483	75.099
+Sonke	17.622	75.204
+Sonyal	17.177	75.455
+Soradi	17.060	75.386
+Soregaon	17.600	75.887
+Soundane	17.718	75.575
+Sugaon Bhose	17.811	75.297
+Sugaon Khurd	17.775	75.260
+Sulerjavalge	17.460	75.974
+Supali	17.670	75.182
+Suratgaon	17.887	75.980
+Suslad	17.224	75.634
+Suste	17.712	75.454
+Tadavalaga	17.080	75.928
+Tadwal	17.398	75.980
+Takachi Wadi	17.213	75.062
+Takali	17.405	75.763
+Takali	17.422	75.856
+Takali T	17.982	75.068
+Takli	17.726	75.320
+Takli	17.802	75.315
+Takli Sikandar	17.713	75.537
+Taklimala	17.418	75.138
+Talsangi	17.437	75.490
+Tamalwadi	17.841	75.962
+Tamardardi	17.545	75.578
+Tambave	17.924	75.090
+Tambole	17.737	75.590
+Tanali	17.539	75.332
+Tandulvadi	17.702	75.083
+Tannu	17.973	75.095
+Tarapur	17.719	75.476
+Taratgaon	17.780	75.929
+Taratgaon	17.789	75.165
+Tatedeshmukhwasti	17.963	75.135
+Tawashi	17.553	75.373
+Telangwadi	17.885	75.458
+Telgaon	17.476	75.646
+Telgaon	17.594	75.800
+Tenihalli	17.040	75.963
+Thombarewadi	17.523	75.084
+Tikondi	17.032	75.567
+Timdulvadi	17.842	75.962
+Tippehalli	17.096	75.178
+Tirhe	17.659	75.778
+Tirhe Tanda	17.659	75.802
+Tirth	17.659	75.777
+Tisangi	17.590	75.192
+Tondle	17.768	75.117
+Tonewadi	17.181	75.123
+Tonewadi	17.188	75.349
+Tulsi	17.909	75.324
+Tungat	17.743	75.434
+Uchethan	17.598	75.511
+Udanwadi	17.328	75.053
+Ujani	17.774	75.201
+Ujjani Colony	17.649	75.710
+Ule	17.777	75.955
+Ulewadi	17.761	75.966
+Umadi	17.256	75.597
+Umaraja	17.455	75.661
+Umbare Page	17.888	75.191
+Umbre Velapur	17.876	75.190
+Umdi	17.256	75.596
+Umdi Buzurg	17.267	75.600
+Umdi Khurd	17.267	75.600
+Upalai Bk	17.969	75.492
+Upari	17.681	75.203
+Uplai	17.989	75.529
+Uplai Buzurg	17.969	75.492
+Utagi	17.198	75.502
+Vadachiwadi	17.948	75.479
+Vadaji Tanda	17.751	75.995
+Vadakbal	17.537	75.881
+Vadala	17.874	75.834
+Vadapur	17.537	75.661
+Vagholi	17.624	75.658
+Vajhare	17.387	75.042
+Vakav	17.985	75.599
+Vakhari	17.687	75.284
+Valruj	17.968	75.726
+Valsang	17.059	75.316
+Vangi	17.560	75.842
+Varalegaon	17.736	75.985
+Varkute	17.693	75.569
+Varvade	17.970	75.313
+Vasud	17.396	75.161
+Vatambra	17.383	75.110
+Vayphal	17.159	75.254
+Velapur	17.790	75.057
+Vhaspeth	17.114	75.397
+Vinchur	17.510	75.717
+Visawa	17.711	75.352
+Vite	17.649	75.500
+Wadachi Wadi	17.853	75.512
+Wadgaon Kati	17.837	75.892
+Wadhegaon	17.436	75.239
+Wadikuroli	17.740	75.210
+Wadwal	17.783	75.680
+Wafegaon	17.936	75.176
+Waghmodewadi	17.294	75.348
+Wagholi	17.911	75.161
+Wagholi Wadi	17.612	75.658
+Wagmorewadi	17.365	75.294
+Waifal	17.159	75.254
+Wakhari	17.687	75.284
+Waki	17.546	75.141
+Waki(Gheradi)	17.341	75.266
+Walekhindi	17.210	75.113
+Walsang	17.060	75.315
+Wanewadi	17.942	75.857
+Wangi	17.889	75.801
+Waphle	17.913	75.502
+Warkute	17.693	75.569
+Warlegaon	17.734	75.978
+Warvad	17.970	75.313
+Washan	17.037	75.148
+Watambre	17.383	75.110
+Watwate	17.569	75.660
+Wirwade	17.706	75.733
+Yadav-Lavate Vasti	17.360	75.269
+Yadavwadi	17.544	75.364
+Yashwantnagar Wapadi Road	17.888	75.372
+Yavli	17.839	75.597
+Yawali	17.840	75.595
+Yedaake Wasti	17.118	75.198
+Yedgewadi	17.592	75.131
+Yedrav	17.390	75.508
+Yeduchamala	17.337	75.007
+Yelagi	17.329	75.547
+Yelamwadi	17.952	75.650
+Yelavi	17.202	75.313
+Yelmar	17.400	75.106
+Yenaki	17.580	75.629
+Yewati	17.789	75.441
+Zalki	17.255	75.802
+Zopadpatti	17.964	75.894
+hatid	17.290	75.039
+lokhande vasti	17.112	75.148
+mane vasti	17.107	75.149
+pandhare vasti	17.109	75.151
+soddi	17.323	75.580
